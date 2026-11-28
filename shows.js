@@ -70,7 +70,8 @@ function showDate(s){
 }
 function showEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
 /* Upcoming Arizona shows; pass a number to show only the next few */
-function renderShows(el, limit){
+/* more = how many shows to show at a time, with a "Show more shows" button for the rest (0 = all). */
+function renderShows(el, limit, more){
   if (!el) return;
   var today = azToday();
   var list = SHOWS.filter(function(s){ return s.date >= today; }).sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
@@ -81,4 +82,18 @@ function renderShows(el, limit){
     return '<li' + (tonight ? ' class="tonight"' : '') + '><span class="sdate"><b>' + d.md + '</b>' + (tonight ? 'Tonight' : d.dow) + '</span>' +
       '<span class="sinfo"><strong>' + showEsc(s.bands) + '</strong><span>' + showEsc(s.venue) + ' &middot; ' + showEsc(s.city) + ', AZ</span>' + (typeof venueDetails === 'function' ? venueDetails(s.venue) : '') + '</span></li>';
   }).join('') + '</ul>';
+  if (!more || list.length <= more) return;
+  var items = el.querySelectorAll('ul.shows > li'), shown = more;
+  for (var i = more; i < items.length; i++) items[i].hidden = true;
+  var wrap = document.createElement('div'); wrap.className = 'btns';
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'btn ghost';
+  function label(){ var left = items.length - shown; b.textContent = 'Show more shows (' + left + ' more)'; }
+  label(); wrap.appendChild(b); el.appendChild(wrap);
+  b.addEventListener('click', function(){
+    var first = items[shown];
+    for (var j = shown; j < Math.min(shown + more, items.length); j++) items[j].hidden = false;
+    shown = Math.min(shown + more, items.length);
+    if (shown >= items.length) wrap.remove(); else label();
+    if (first){ first.setAttribute('tabindex', '-1'); first.focus({preventScroll: true}); }
+  });
 }

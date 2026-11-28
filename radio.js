@@ -786,6 +786,23 @@
   }
   ['touchstart', 'pointerdown', 'click'].forEach(function(t){ document.addEventListener(t, sameTabOnPhone, {capture: true, passive: true}); });
 
+  /* Same-page links ("#main" skip link, "#az-news" jump buttons). Every page has <base href="/">, so the
+     browser would send "#main" to the home page; keep them on this page, scroll there and move focus
+     (keyboard and screen-reader users rely on the skip link). Caretaker, Nov 28, 2026. */
+  document.addEventListener('click', function(e){
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = decodeURIComponent(a.getAttribute('href').slice(1));
+    var t = id && document.getElementById(id);
+    if (!t) return;
+    e.preventDefault();
+    try { history.replaceState(history.state, '', location.pathname + location.search + '#' + id); } catch (x) {}
+    t.scrollIntoView();
+    if (!/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && !t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+    try { t.focus({preventScroll: true}); } catch (x) { t.focus(); }
+  }, true);
+
   /* Outside links (news stories, YouTube, Instagram...) always open in a new tab,
      so HeavyMusix stays open and the music keeps playing. */
   document.addEventListener('click', function(e){

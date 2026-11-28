@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=UnifrakturCook:wght@700&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=61">
+<link rel="stylesheet" href="style.css?v=62">
 <script src="skin.js?v=6"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -81,21 +81,22 @@
   <p class="kicker">Arizona metal: the home scene</p>
   <h1>Arizona&rsquo;s home for metal.</h1>
   <p class="lead">Phoenix, Tempe, Mesa, Tucson and every dusty corner in between. The shows coming up, the news, and the bands from the desert.</p>
+  <nav class="btns az-jump" aria-label="On this page"><a class="btn" href="#az-shows">Upcoming shows</a><a class="btn ghost" href="#az-news">Arizona news</a><a class="btn ghost" href="#az-bands">Arizona bands</a></nav>
 </div></div></section>
 
-<section><div class="wrap">
+<section id="az-shows"><div class="wrap">
   <h2>Upcoming shows</h2>
   <div id="azshows"></div>
   <div class="btns"><a class="btn ghost" href="arizona-metal-shows.html">Metal shows this week</a></div>
   <p class="wupd">Updated every morning. Show times and tickets are at each venue.</p>
 </div></section>
 
-<section><div class="wrap">
+<section id="az-news"><div class="wrap">
   <h2>Arizona news</h2>
   <div class="grid" id="aznews"></div>
 </div></section>
 
-<section><div class="wrap">
+<section id="az-bands"><div class="wrap">
   <h2>Bands from Arizona</h2>
   <div id="azbands"></div>
   <p class="lead">Arizona band? Submissions open soon and are always free: <a href="submit.html">see how it will work</a>.</p>
@@ -107,8 +108,8 @@
   <div><a href="submit.html">Band submissions open soon</a><br>Everything else: <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
   <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusixradio/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusixradio">Threads</a> &middot; <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M">YouTube Music</a></div>
 </div></footer>
-<script src="news.js?v=14"></script><script src="venues.js?v=2"></script><script src="shows.js?v=3"></script><script>
-renderShows(document.getElementById("azshows"));
+<script src="news.js?v=14"></script><script src="venues.js?v=2"></script><script src="shows.js?v=4"></script><script>
+renderShows(document.getElementById("azshows"), 0, 8);
 (function(){
   var re=/arizona|phoenix|tempe|tucson|mesa|glendale|scottsdale|chandler|flagstaff/i;
   var list=NEWS.filter(function(n){return n.tag==="Arizona"||n.tag==="Shows"||re.test(n.title+" "+n.text.join(" "));}).slice(0,6);
@@ -119,7 +120,7 @@ renderShows(document.getElementById("azshows"));
   }).catch(function(){document.getElementById("azbands").innerHTML='<p class="muted">Arizona bands on the radio show up here.</p>';});
 })();
 </script>
-<script src="radio.js?v=41"></script>
+<script src="radio.js?v=42"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
