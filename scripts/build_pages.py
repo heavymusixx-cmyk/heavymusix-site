@@ -403,7 +403,7 @@ body = f"""<section class="hero"><div class="wrap">
   <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a></div>
 </div></section>"""
 events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["bands"],
-           "startDate": s["date"],
+           "startDate": s["date"], "endDate": s["date"],
            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
            "eventStatus": "https://schema.org/EventScheduled",
            "location": {"@type": "Place", "name": s["venue"],
@@ -411,8 +411,9 @@ events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["b
                                     "addressRegion": "AZ", "addressCountry": "US"}},
            "performer": [{"@type": "MusicGroup", "name": p.strip()} for p in s["bands"].split(",") if p.strip()],
            "image": SITE + "og/default.png",
-           "description": f"{s['bands']} live at {s['venue']} in {s['city']}, Arizona.",
-           "organizer": {"@type": "Organization", "name": s["venue"]}}
+           "description": f"{s['bands']} live at {s['venue']} in {s['city']}, Arizona."}
+          # No "organizer" (we don't know who promotes each show, and Search Console wanted a url we don't have)
+          # and no "offers" (no ticket links or prices we can stand behind). Caretaker, Nov 28, 2026.
           for s in shows[:40]]
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",
