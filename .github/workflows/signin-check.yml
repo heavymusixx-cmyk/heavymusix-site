@@ -1,0 +1,77 @@
+name: YouTube sign-in check
+
+# Checks that the YT_TOKEN secret signs in as the HeavyMusix YouTube channel.
+# Read-only: never touches the playlist. Writes the result (no secrets) to
+# rotator/signin_check.json so Claude and the caretaker can see it.
+# Runs by hand from the Actions tab, whenever rotator/signin_check_request.txt changes,
+# and every Monday as an early warning.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["rotator/signin_check_request.txt"]
+  schedule:
+    - cron: "17 13 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the YouTube tools
+        run: pip install --quiet google-api-python-client google-auth
+      - name: Check the sign-in
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os, datetime
+          out = {"checked_utc": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), "ok": False}
+          raw = os.environ.get("YT_TOKEN", "").strip()
+          try:
+              if not raw:
+                  raise ValueError("YT_TOKEN secret is empty or missing")
+              if not raw.startswith("{"):
+                  raise ValueError("YT_TOKEN is not a sign-in (it does not start with '{'); it may be a pasted link or other text")
+              info = json.loads(raw)
+              from google.oauth2.credentials import Credentials
+              from google.auth.transport.requests import Request
+              from googleapiclient.discovery import build
+              creds = Credentials.from_authorized_user_info(info, ["https://www.googleapis.com/auth/youtube"])
+              creds.refresh(Request())
+              items = build("youtube", "v3", credentials=creds).channels().list(part="snippet", mine=True).execute().get("items", [])
+              name = items[0]["snippet"]["title"] if items else "(no channel)"
+              out["channel"] = name
+              out["ok"] = "heavymusix" in name.lower().replace(" ", "")
+              if not out["ok"]:
+                  out["error"] = "Signed in, but not as the HeavyMusix channel"
+          except Exception as e:
+              msg = str(e)
+              for key in ("client_secret", "refresh_token", "token"):
+                  v = locals().get("info", {}).get(key) if isinstance(locals().get("info"), dict) else None
+                  if v:
+                      msg = msg.replace(v, "***")
+              out["error"] = msg[:300]
+          json.dump(out, open("rotator/signin_check.json", "w"), indent=1)
+          print(json.dumps(out))
+          PY
+      - name: Save the result
+        run: |
+          git config user.name "HeavyMusix Playlist Bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add rotator/signin_check.json
+          if git diff --cached --quiet; then echo "Nothing to save."; else
+            git commit -m "YouTube sign-in check $(date -u '+%F %H:%M')"
+            git pull --rebase
+            git push
+          fi
