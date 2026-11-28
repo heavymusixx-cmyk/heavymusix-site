@@ -20,6 +20,9 @@ UNSIGNED_SLOTS = 3
 NEWS_AFTER_SONG = 6
 BUFFER = 5
 RELEASE_GAP_DAYS = 7
+# Launch hold (Heavy, Nov 28, 2026): episodes can be recorded and marked ready now,
+# but none go live until launch day. On launch day set this to True.
+LAUNCHED = False
 DIR = "show"
 ROOTS_GENRES = {"Classical", "Jazz"}
 AZ = dt.timezone(dt.timedelta(hours=-7))
@@ -414,7 +417,7 @@ def main():
             e["status"] = "ready"
             due = today if last_live is None else last_live + dt.timedelta(days=RELEASE_GAP_DAYS)
             prev = [x for x in eps if x["n"] < e["n"]]
-            if all(x["status"] == "live" for x in prev) and today >= due:
+            if LAUNCHED and all(x["status"] == "live" for x in prev) and today >= due:
                 e["status"] = "live"
                 e["live"] = today.isoformat()
                 last_live = today
