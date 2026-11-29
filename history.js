@@ -102,5 +102,11 @@ var HISTORY = {
     {year: 1993, type: "Album", text: "Motörhead release \"Bastards\", their eleventh studio album.", band: "", source: "I Love Heavy Metal Radio, This Day in Metal"},
     {year: 2013, type: "Album", text: "American heavy metal band Benedictum release their fourth album, \"Obey\".", band: "", source: "I Love Heavy Metal Radio, This Day in Metal"},
     {year: 2019, type: "Album", text: "San Diego's Cattle Decapitation release \"Death Atlas\" on Metal Blade Records.", band: "cattle-decapitation", source: "Wikipedia, Blabbermouth"}
+  ],
+  "11-30": [
+    {year: 1945, type: "Born", text: "Roger Glover is born near Brecon, Wales. He became the bassist of Deep Purple and also played in Rainbow.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1985, type: "Album", text: "Texas progressive metal band Watchtower release their debut album, \"Energetic Disassembly\", their only album with singer Jason McMaster.", band: "watchtower", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1994, type: "Album", text: "Bay Area thrash band Forbidden release their third album, \"Distortion\", on GUN Records.", band: "forbidden", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1997, type: "Album", text: "Shadows Fall release their debut album, \"Somber Eyes to the Sky\", their only studio album with singer Philip Labonte.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"}
   ]
 };

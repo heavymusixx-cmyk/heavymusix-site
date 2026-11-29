@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-11-29",
+    tag: "News",
+    title: "Founding guitarist Chris Garza leaves Suicide Silence after 24 years",
+    text: [
+      "Chris Garza, who co-founded Suicide Silence in 2002 and played on every one of the band's studio albums, has left the band. He announced it on November 28 and said his show in Pittsburgh was his last.",
+      "Garza said leaving had been on his mind for several years and that he had grown apart from the other members. His mother died on November 7, and he stepped away from the tour for her funeral; after coming back, he decided staying was no longer right for him.",
+      "Suicide Silence are on a North American tour with Emmure, AngelMaker and Synestia. Garza said his podcast will return once he has had time to grieve. Our thoughts go out to him and his family.",
+      "Source: NextMosh"
+    ]
+  },
+  {
+    date: "2026-11-29",
+    tag: "News",
+    title: "Metallica's Robert Trujillo says work on the follow-up to \"72 Seasons\" should start pretty soon",
+    text: [
+      "Metallica bassist Robert Trujillo says the band will get together on new material before long. In a new radio interview, he said he and Kirk Hammett have been jamming constantly and that James Hetfield has been coming up with ideas.",
+      "Trujillo said the band should get on that path soon, but with shows still being added, it comes down to time and focus. No recording plans or album timeline have been announced.",
+      "Metallica's \"Life Burns Faster\" residency at the Las Vegas Sphere runs through March 13, 2027, with more M72 tour dates on the calendar. Their last studio album, \"72 Seasons\", came out in April 2023 and debuted at No. 2 on the Billboard 200.",
+      "Source: Blabbermouth and Rolling Stone Canada"
+    ]
+  },
+  {
+    date: "2026-11-29",
+    tag: "Releases",
+    title: "Gojira's Mario Duplantier shares new drum solo video \"In Limbo\"",
+    text: [
+      "Gojira drummer Mario Duplantier has released \"In Limbo\", his third solo drum piece of 2026. The live performance video came out on November 25 and was filmed at the Théâtre de l'Atrium in Dax, France.",
+      "Duplantier calls it more introspective than the earlier pieces in his solo series. He said he played less for technique and more with the rise and fall of intensity, and he suggests listening on headphones.",
+      "It follows \"Avalanche\", the previous entry in the yearly series of drum solo videos he has been sharing.",
+      "Source: Lambgoat"
+    ]
+  },
+  {
+    date: "2026-11-29",
+    tag: "Throwback",
+    title: "On this day in metal: Metallica headline the Old Waldorf in San Francisco, with Exodus and Kirk Hammett opening (1982)",
+    text: [
+      "On November 29, 1982, Metallica headlined the Old Waldorf in San Francisco. Opening the night were Exodus, whose guitarist Kirk Hammett would join Metallica a few months later, in April 1983.",
+      "Metallica played nine originals and two Diamond Head covers. The show was taped and became the famous \"Metal Up Your Ass\" live demo, though the tape ran out before the cover of \"The Prince\".",
+      "\"Metal Up Your Ass\" was also the title the band first wanted for their debut album. When the label said no, the record became \"Kill 'Em All\".",
+      "Source: This Day in Metal and Metal Odyssey"
+    ]
+  },
+  {
     date: "2026-11-28",
     tag: "Tours",
     title: "Hellfest 2027 goes huge for its 20th edition: 308 bands on 10 stages, with Gojira, Judas Priest and Faith No More",
