@@ -1647,7 +1647,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 2
+  "songs": 3
  },
  "filth": {
   "name": "Filth",
@@ -1834,7 +1834,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 4
  },
  "no-cure": {
   "name": "NO CURE",
@@ -1863,6 +1863,39 @@
   "city": "",
   "region": "",
   "country": "USA",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "thrown": {
+  "name": "thrown",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "darkesthourdudes": {
+  "name": "darkesthourdudes",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "paleface-swiss": {
+  "name": "PALEFACE SWISS",
+  "city": "",
+  "region": "",
+  "country": "",
   "genre": "",
   "unsigned": false,
   "links": {},
