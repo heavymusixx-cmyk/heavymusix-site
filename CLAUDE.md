@@ -25,7 +25,7 @@ Fixes and improvements toward this standard never need approval.
 ## Brand lines (owner, Nov 26, 2026)
 
 - The one brand line is **"Where every MetalHead and Band belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
-- **Do not use "Every band gets a turn" anywhere** (owner dropped it). Home page headline is the brand line itself (the small line under the logo is hidden on the home page only, via body class "home"); "Arizona's home for metal." is the headline of the Arizona page (arizona.html).
+- **Do not use "Every band gets a turn" anywhere** (owner dropped it). Home page headline is the brand line itself, and the small line under the logo shows on every page, home included (owner, Nov 29, 2026); "Arizona's home for metal." is the headline of the Arizona page (arizona.html).
 - Use ™ (never ®) on HeavyMusix and the brand line until the USPTO registers them.
 
 ## How the site is built
@@ -44,7 +44,7 @@ The site updates by **5 AM Eastern** every day: stories (Claude task, 4:23 AM ET
 
 ## Skins (owner-approved, automatic)
 
-`skin.js` (in every page's head) picks the look by date; `style.css` holds the colors and art. Every skin stays dark, evil and metal, with metal lettering, and must pass AA contrast.
+`skin.js` (in every page's head) picks the look by date; `style.css` holds the colors and art. Every skin stays dark, evil and metal, with metal lettering that is easy to read (Metal Mania or Pirata One; no blackletter like UnifrakturCook, owner said it was hard to read, Nov 29, 2026), and must pass AA contrast.
 - Weekly rotation every Monday: Blood, Crypt, Toxic, Frost (counted from Mon Nov 16, 2026).
 - Holidays override the week: Valentine's (Feb 7-14), St. Patrick's (Mar 14-17), 4th of July (Jun 28-Jul 5), Halloween (Oct 15-31), Thanksgiving (the Sunday before through the Saturday after the 4th Thursday; owner moved the start up a day, Nov 22, 2026), Christmas (the Sunday after Thanksgiving through Dec 26; owner, Nov 29, 2026), New Year's (Dec 27-Jan 2). Holiday skins use the holiday's colors across the whole page, a skull in a holiday hat, and a garland under the banner. Art lives in `images/skins/`.
 - Preview with `?skin=<name>` (lasts only while browsing in that tab; a normal visit always follows the schedule). The owner will fine-tune the looks later.
