@@ -5,6 +5,7 @@
 },
 "-JjUyiWxpXo": {
 "al": "It Is Going to Get Dark",
+"ok": true,
 "y": 2026
 },
 "-Lijvlq37TM": {
@@ -107,6 +108,7 @@
 },
 "1iaUNBlocSM": {
 "al": "Nebulous",
+"ok": true,
 "y": 2024
 },
 "1jpBdsEKxpo": {
@@ -263,7 +265,9 @@
 "y": 2009
 },
 "5CSx0o7qAHs": {
-"miss": "2026-11-20"
+"al": "Onset of Putrefaction",
+"ok": true,
+"y": 1999
 },
 "5Masd5QqItM": {
 "al": "Exhibit B: The Human Condition",
@@ -527,7 +531,9 @@
 "y": 2026
 },
 "BbxDEnkSI-M": {
-"miss": "2026-11-20"
+"al": "Imperium",
+"ok": true,
+"y": 2019
 },
 "BfDaJREgrw0": {
 "al": "The Way of All Flesh",
@@ -658,6 +664,7 @@
 },
 "EWGoAVxiVRU": {
 "al": "Repose of the Soul",
+"ok": true,
 "y": 2025
 },
 "EZ0X8hR7XgY": {
@@ -940,8 +947,9 @@
 "y": 1990
 },
 "LCwnXzA3Gtg": {
-"al": "It's A Verb",
-"y": 1998
+"al": "Spirit",
+"ok": true,
+"y": 1988
 },
 "LECXm0kZujA": {
 "al": "Blood In Blood Out",
@@ -994,6 +1002,8 @@
 "y": 1985
 },
 "MpVrOYQ57so": {
+"al": "Rise to Fall",
+"ok": true,
 "y": 2026
 },
 "MrmAyUXu-Cg": {
@@ -1005,10 +1015,19 @@
 "y": 2006
 },
 "MvKcJoGRtyk": {
-"miss": "2026-11-20"
+"al": "Descent",
+"ok": true,
+"y": 2023
+},
+"N1rIFiCuoq0": {
+"al": "UNWANTED",
+"ok": true,
+"y": 2026
 },
 "NBvVAxEJDMM": {
-"miss": "2026-11-20"
+"al": "Possession",
+"ok": true,
+"y": 2019
 },
 "NDryr3zuv64": {
 "al": "Reign Supreme",
@@ -1247,7 +1266,8 @@
 "y": 2016
 },
 "T1NfOluDr0o": {
-"al": "Arriba la L",
+"al": "Arriba La L",
+"ok": true,
 "y": 2026
 },
 "T3Nx2wSb9c8": {
@@ -1279,6 +1299,7 @@
 },
 "TIZxnEY-iB4": {
 "al": "Ydos",
+"ok": true,
 "y": 2026
 },
 "TK81YePqfZE": {
@@ -1458,6 +1479,7 @@
 },
 "Y9YmsilUiFg": {
 "al": "Urge to Kill",
+"ok": true,
 "y": 2026
 },
 "YA_B5TKG9U8": {
@@ -1559,7 +1581,8 @@
 "y": 2021
 },
 "_Fc8XReTHOk": {
-"al": "Arriba la L",
+"al": "Arriba La L",
+"ok": true,
 "y": 2026
 },
 "_JkK0IlEDB4": {
@@ -1796,6 +1819,7 @@
 },
 "eBa0SgvxQXo": {
 "al": "Concrete Jungle",
+"ok": true,
 "y": 2019
 },
 "eCI2C8ibi5A": {
@@ -1916,6 +1940,7 @@
 },
 "gGuowImzSxU": {
 "al": "Crocodile.",
+"ok": true,
 "y": 2026
 },
 "gMCXDcfa3T0": {
@@ -2144,7 +2169,9 @@
 "y": 2012
 },
 "kt73lLGEOXE": {
-"miss": "2026-11-20"
+"al": "The Nightmare",
+"ok": true,
+"y": 2023
 },
 "kufTGPDQf2w": {
 "al": "Blood In Blood Out",
@@ -2232,7 +2259,8 @@
 "y": 2016
 },
 "mWDqgM3BJ3U": {
-"al": "Arriba la L",
+"al": "Arriba La L",
+"ok": true,
 "y": 2026
 },
 "ml0Wiyk2tZk": {
@@ -2313,6 +2341,7 @@
 },
 "p1lxV8dLpX4": {
 "al": "Concrete Jungle",
+"ok": true,
 "y": 2019
 },
 "p5-4thmZs28": {
@@ -2355,7 +2384,8 @@
 "y": 2022
 },
 "qB82xnoX9XM": {
-"al": "Arriba la L",
+"al": "Arriba La L",
+"ok": true,
 "y": 2026
 },
 "qIB_tQ3F_DU": {
@@ -2384,6 +2414,7 @@
 },
 "qh-H671MH4s": {
 "al": "Concrete Jungle",
+"ok": true,
 "y": 2019
 },
 "qqX-k2aFma0": {
@@ -2492,7 +2523,8 @@
 },
 "soq5DEdDZCY": {
 "al": "Spirit",
-"y": 1999
+"ok": true,
+"y": 1988
 },
 "sp-eWHnvXvU": {
 "al": "Catch Thirtythree",
@@ -2586,7 +2618,9 @@
 "y": 2025
 },
 "uM0PEvqlzkQ": {
-"miss": "2026-11-20"
+"al": "The Nightmare",
+"ok": true,
+"y": 2023
 },
 "uaFzmZrKKKw": {
 "al": "Torture",
@@ -2655,6 +2689,7 @@
 },
 "vxHc2il8T-8": {
 "al": "Burn Eternal",
+"ok": true,
 "y": 2027
 },
 "w-SL2mZXLng": {

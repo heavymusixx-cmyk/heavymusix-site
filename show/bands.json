@@ -205,8 +205,21 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Fusion Bomb have been stirring up mosh pits in Luxembourg since 2010, four thrash lifers who like it fast. They warmed up with Pravda, a six-song blast in 2016, and signed with Berlin's Iron Shield Records. On January 25, 2019 came Concrete Jungle, their first full-length: ten tracks of whiplash riffs led by 'Zest of Scorn' and 'Slam Tornado', closing with a cover of Excel's 'I Never Denied'. Fusion Bomb are proof that Luxembourg can thrash with anybody.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Pravda (EP)",
+    "y": 2016
+   },
+   {
+    "t": "Concrete Jungle",
+    "y": 2019,
+    "rd": "2019-01-25"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "testament": {
   "name": "Testament",
@@ -249,8 +262,25 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 5
+  "bio": "Funeral Dancer crawled out of Long Island in 2019 with black metal in their blood and rock and roll in their swagger. The Nightmare EP in 2023 set the hook, and its closer 'Slaugh' later got a music video of its own. In April 2025 came a second EP, Fiends of the Outer Wave, fronted by the creature-feature single 'Manananggal'. Dark Empire Records took notice and signed them, and in January 2026 the band delivered Inner Gate, their first full-length: eight songs of cosmic darkness with a hard-rock swing.",
+  "songs": 5,
+  "albums": [
+   {
+    "t": "The Nightmare (EP)",
+    "y": 2023
+   },
+   {
+    "t": "Fiends of the Outer Wave (EP)",
+    "y": 2025,
+    "rd": "2025-04-04"
+   },
+   {
+    "t": "Inner Gate",
+    "y": 2026
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "gorod": {
   "name": "Gorod",
@@ -733,8 +763,18 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Walls of Blood is Glen Drover's heavy-metal war room. The Canadian guitarist and Megadeth veteran wrote the songs, played every guitar and keyboard, and ran the engineering himself. Then he called in an all-star line of singers to carry them: Testament's Chuck Billy, Tim 'Ripper' Owens, Queensryche's Todd La Torre, Henning Basse and Pagan's Mind's Nils K. Rue. The result was Imperium, released February 22, 2019 through Metalville Records: a riff-heavy, solo-packed record that closes with a crushing take on Alice in Chains' 'Junkhead'.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Imperium",
+    "y": 2019,
+    "rd": "2019-02-22",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "death": {
   "name": "Death",
@@ -799,8 +839,26 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Designing Creation dig their riffs out of the darkest corners of history. Their 2021 debut Lineage came out on their own dime and charged through the 1918 pandemic, Black Thursday, the Galveston storm and H.H. Holmes' Murder Castle, then closed with a Pennywise cover. Descent followed in 2023 with songs like 'Elm Street', 'Groom Lake', 'Scarface' and 'Operation Overlord'. Origin landed on Valentine's Day 2025 with eleven more heavy tales, from 'Proctor's Ledge' to 'Dirty '30s'. Three albums in four years, all of them do-it-yourself and all of them heavy.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Lineage",
+    "y": 2021,
+    "rd": "2021-05-21"
+   },
+   {
+    "t": "Descent",
+    "y": 2023
+   },
+   {
+    "t": "Origin",
+    "y": 2025,
+    "rd": "2025-02-14"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "release": {
   "name": "Release",
@@ -931,8 +989,27 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Overt Enemy have been grinding out thrash from Mission, Texas, down in the Rio Grande Valley, since 2013. Leo Ortiz and Rob Hahn share guitar and vocal duties, Laura 'Slayerella' Ortiz holds down the bass and sings too, and Saul Castillo drives the drums. After two EPs, Inception in 2018 and Possession in 2019, which ended with a fierce run through Slayer's 'At Dawn They Sleep', they planned another short release. It grew into their first full-length, Insurrection, which they put out themselves in September 2025.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Inception (EP)",
+    "y": 2018
+   },
+   {
+    "t": "Possession (EP)",
+    "y": 2019,
+    "rd": "2019-08-09"
+   },
+   {
+    "t": "Insurrection",
+    "y": 2025,
+    "rd": "2025-09-26",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "entombed": {
   "name": "Entombed",
@@ -1250,8 +1327,21 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Up Front came roaring out of the New York straight-edge hardcore scene of the late 1980s with fists up and nothing to hide. Their 1988 LP Spirit captured that era's fast, urgent energy in short, sharp blasts like 'Once And For All' and 'Break It Up'. Nearly a decade later they came back with the Movement LP in 1997, proof the fire hadn't faded, and a final 7-inch followed in 1999. Up Front is a true piece of the old-school hardcore story.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Spirit",
+    "y": 1988,
+    "top": true
+   },
+   {
+    "t": "Movement",
+    "y": 1997
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "unburier": {
   "name": "Unburier",
@@ -1261,8 +1351,25 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Unburier digs its death metal out of the south of England. Ben Champion and Blake Hibberd share guitars and vocals, Stan Mitchell plays bass and Kim Hughes pounds the drums. The band came up swinging with the Twisted Existence EP in 2022, then struck again in 2024 with Nebulous, a tight four-song attack led by 'Over The Worlds They Create'. The singles 'Survive the Vermin' and 'Abyssal Uncertainty' set up a third EP, As Time Awaits, which landed in February 2026. Fast, sharp riffs, and not a second wasted.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Twisted Existence (EP)",
+    "y": 2022
+   },
+   {
+    "t": "Nebulous (EP)",
+    "y": 2024,
+    "top": true
+   },
+   {
+    "t": "As Time Awaits (EP)",
+    "y": 2026
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "periphery": {
   "name": "Periphery",
@@ -1459,8 +1566,26 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Vilnius, Lithuania built Black Spikes, and they've been sharpening the blade ever since. Agni fronts the five-piece, with Yaga and Mazvis on guitars, Sime on bass and Titas behind the kit. They came out with Šesėlių Vedami in 2020 and followed it with NIL in 2025. Nominations at Lithuania's M.A.M.A. Music Awards and a run with Infected Rain caught Napalm Records' attention, and their label debut Ydos landed in August 2026: ten songs, each one a portrait of a human vice, from lies to greed to revenge. Heavy, theatrical and proud of where it comes from.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Šesėlių Vedami",
+    "y": 2020
+   },
+   {
+    "t": "NIL",
+    "y": 2025
+   },
+   {
+    "t": "Ydos",
+    "y": 2026,
+    "rd": "2026-08-28",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "boundaries": {
   "name": "Boundaries",
@@ -1536,8 +1661,17 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Burn Eternal reunites two voices of a famous partnership: Killswitch Engage guitarist Adam Dutkiewicz and the band's former singer Howard Jones. Jones started it simply, asking his old bandmate for riffs to sing over, and by August 2023 they had 13 demos. With no label and no deadline, the pair built the album at their own pace, then signed with Metal Blade in October 2026. The first single, 'Wounds I've Made', hit that November, and the self-titled debut album lands February 26, 2027.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Burn Eternal",
+    "y": 2027,
+    "rd": "2027-02-26"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "distant": {
   "name": "DISTANT",
@@ -1613,8 +1747,22 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "When Alissa White-Gluz walked away from Arch Enemy, she didn't stay quiet for long. Blue Medusa surfaced in 2026 with Alyssa Day and Dani Sophia on guitars, Alicia Vigil on bass and Delaney Jaster on drums. They opened their account with 'Checkmate' that March, then struck again with 'Flying Monkey' and the dark, venomous 'Crocodile.' By autumn they were on the stages of Louder Than Life and Aftershock, and Wacken and Summer Breeze have already booked them for summer 2027. The serpent is only getting started.",
+  "songs": 1,
+  "albums": [],
+  "tour": [
+   {
+    "d": "2027-07-28",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air (festival Jul 28-31)"
+   },
+   {
+    "d": "2027-08-18",
+    "city": "Dinkelsbühl, Germany",
+    "venue": "Summer Breeze Open Air (festival Aug 18-21)"
+   }
+  ],
+  "tour_checked": "2026-11-29"
  },
  "200-stab-wounds": {
   "name": "200 STAB WOUNDS",
@@ -1712,8 +1860,21 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Chained Saint came out of a South Florida garage in 2022: four schoolmates who refused to wait until they were grown up to play loud. Ethan Kahn handles guitar, Sean Sterling sings, Sebastian De Avila plays bass and Cameron Cottrell hits the drums. Their debut album Blindside arrived in August 2024 on Patriark Records, with Alice in Chains singer William DuVall producing, and 'Animosity' from it landed on a WWE 2K24 trailer. In 2026 they toured Europe with Slaughter to Prevail, played Louder Than Life, and released the five-song EP Rise to Fall that October.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Blindside",
+    "y": 2024,
+    "top": true
+   },
+   {
+    "t": "Rise to Fall (EP)",
+    "y": 2026
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-29"
  },
  "officialclutch": {
   "name": "OfficialClutch",
@@ -1789,8 +1950,71 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "Ladrones came roaring out of Guadalajara in 2021, two MCs and a wall of guitars with an attitude you can't fake. Zxmyr and Cirujano Resendez trade verses while José Macario's guitar and Diego Zornoza's drums keep the pit moving, a mix of rap, metal and Mexican regional music they call 'Flow Pesado'. Their debut Flow Pesado arrived in 2024 and Mexican Pesado followed in 2025. Rise Records signed them, and Arriba La L hit in August 2026. They've toured the US with Bloodywood, and next they hit the road with Polyphia.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "Flow Pesado",
+    "y": 2024
+   },
+   {
+    "t": "Mexican Pesado",
+    "y": 2025
+   },
+   {
+    "t": "Arriba La L",
+    "y": 2026,
+    "rd": "2026-08-28"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-05",
+    "city": "Phoenix, AZ",
+    "venue": "Arizona Financial Theatre"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Salt Lake City, UT",
+    "venue": "The Depot"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Denver, CO",
+    "venue": "The Fillmore Auditorium"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Minneapolis, MN",
+    "venue": "Uptown Theater"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Chicago, IL",
+    "venue": "Aragon Ballroom"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Detroit, MI",
+    "venue": "The Fillmore Detroit"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Washington, DC",
+    "venue": "Echostage"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Raleigh, NC",
+    "venue": "The Ritz"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "St. Petersburg, FL",
+    "venue": "Jannus Live"
+   }
+  ],
+  "tour_checked": "2026-11-29"
  },
  "bullet-for-my-valentine": {
   "name": "Bullet For My Valentine",
@@ -1844,8 +2068,63 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Alabama breeds them mean, and NO CURE is living proof. Led by vocalist Blaythe Steuer, this Deep South crew hits with a metal-soaked hardcore assault built for pit carnage. SharpTone Records signed them and put out the 2024 EP I Hope I Die Here, a short, brutal blast of misery. On July 10, 2026 they dropped their first full-length, It Is Going To Get Dark: twelve tracks of crushing weight, including 'Slowly Turning Blue'. Now they're tearing across Europe and the UK alongside thrown and Counterparts.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "I Hope I Die Here (EP)",
+    "y": 2024
+   },
+   {
+    "t": "It Is Going To Get Dark",
+    "y": 2026,
+    "rd": "2026-07-10",
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-11-30",
+    "city": "Berlin, Germany",
+    "venue": "Huxleys Neue Welt"
+   },
+   {
+    "d": "2026-12-01",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2026-12-03",
+    "city": "Munich, Germany",
+    "venue": "Tonhalle"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Cologne, Germany",
+    "venue": "Palladium"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Paris, France",
+    "venue": "Elysée Montmartre"
+   },
+   {
+    "d": "2026-12-12",
+    "city": "Glasgow, UK",
+    "venue": "O2 Academy Glasgow"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "London, UK",
+    "venue": "Troxy"
+   }
+  ],
+  "tour_checked": "2026-11-29"
  },
  "nathan-cejas": {
   "name": "Nathan Cejas",
@@ -1877,8 +2156,68 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Sweden has a new wrecking crew, and they spell their name in lowercase. thrown, with guitarist Johan Liljeblad and drum powerhouse Buster Odeholm, broke out with the 2022 EP Extended Pain. The 2024 debut album Excessive Guilt on Arising Empire followed: a slab of bouncing, furious riffs that spread their name fast. In 2026 they lashed out with the singles 'split', 'rehearsed' and 'critic' before unloading the second album UNWANTED on November 6. Now they're headlining across Europe and the UK, with Counterparts and NO CURE on the bill.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Extended Pain (EP)",
+    "y": 2022
+   },
+   {
+    "t": "Excessive Guilt",
+    "y": 2024,
+    "rd": "2024-08-30",
+    "top": true
+   },
+   {
+    "t": "UNWANTED",
+    "y": 2026,
+    "rd": "2026-11-06"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-11-30",
+    "city": "Berlin, Germany",
+    "venue": "Huxleys Neue Welt"
+   },
+   {
+    "d": "2026-12-01",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2026-12-03",
+    "city": "Munich, Germany",
+    "venue": "Tonhalle"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Cologne, Germany",
+    "venue": "Palladium"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Paris, France",
+    "venue": "Elysée Montmartre"
+   },
+   {
+    "d": "2026-12-12",
+    "city": "Glasgow, UK",
+    "venue": "O2 Academy Glasgow"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "London, UK",
+    "venue": "Troxy"
+   }
+  ],
+  "tour_checked": "2026-11-29"
  },
  "darkesthourdudes": {
   "name": "darkesthourdudes",
