@@ -472,7 +472,8 @@
   {
    "band": "Ministry",
    "song": "Crickets",
-   "status": "failed"
+   "status": "sent",
+   "videoId": "_CSmDXG9sPU"
   },
   {
    "band": "Pro-Pain",
@@ -489,47 +490,51 @@
   {
    "band": "Soulfly",
    "song": "Storm the Gates",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "NvbDz9nCrVQ"
   },
   {
    "band": "Lorna Shore",
    "song": "Unbreakable",
-   "status": "queued"
+   "status": "failed"
   },
   {
    "band": "Bloodywood, Babymetal",
    "song": "Bekhauf",
-   "status": "queued"
+   "status": "failed"
   },
   {
    "band": "Decessus",
    "song": "Dark Flames",
-   "status": "queued"
+   "status": "failed"
   },
   {
    "band": "Guilt Trip",
    "song": "Angel Eyes",
-   "status": "queued"
+   "status": "failed"
   },
   {
    "band": "Lorna Shore",
    "song": "Oblivion",
-   "status": "queued"
+   "status": "failed"
   },
   {
    "band": "Parkway Drive",
    "song": "Sacred",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "QOHlB5Hvl8k"
   },
   {
    "band": "Periphery",
    "song": "Mr. God",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "g0e3YXE4LhE"
   },
   {
    "band": "Sepultura",
    "song": "Dead Embryonic Cells",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "75rhSf6ORGg"
   },
   {
    "band": "Alestorm",
