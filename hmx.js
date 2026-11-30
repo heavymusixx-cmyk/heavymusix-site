@@ -83,15 +83,15 @@ var HMX = window.HMX || {};
         });
         if (!term){
           var keys = Object.keys(bandsOk).filter(function(k){ return bandsOk[k].songs; }).sort(function(a, b){ return bandsOk[a].name.localeCompare(bandsOk[b].name); });
-          // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed HeavyMusix deal lead the page.
+          // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed merch deal lead the page, labeled openly as HeavyMusix Partners (decision #1).
           var ours = keys.filter(function(k){ return bandsOk[k].merch_deal; });
-          var oursHtml = ours.length ? '<h2 class="sub">HeavyMusix bands</h2><ul class="az">' + ours.map(function(k){
+          var oursHtml = ours.length ? '<h2 class="sub">HeavyMusix Partners</h2><p class="muted">Bands that sell their merch through HeavyMusix. <a href="about.html#partners">What partners get</a></p><ul class="az">' + ours.map(function(k){
             var b = bandsOk[k];
-            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix band</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix Partner</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>' : '';
           out.innerHTML = oursHtml + '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2><ul class="az">' + keys.map(function(k){
             var b = bandsOk[k];
-            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix band</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Partner</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>';
           return;
         }
