@@ -83,16 +83,22 @@ var HMX = window.HMX || {};
         });
         if (!term){
           var keys = Object.keys(bandsOk).filter(function(k){ return bandsOk[k].songs; }).sort(function(a, b){ return bandsOk[a].name.localeCompare(bandsOk[b].name); });
-          out.innerHTML = '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2><ul class="az">' + keys.map(function(k){
+          // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed HeavyMusix deal lead the page.
+          var ours = keys.filter(function(k){ return bandsOk[k].merch_deal; });
+          var oursHtml = ours.length ? '<h2 class="sub">HeavyMusix bands</h2><ul class="az">' + ours.map(function(k){
             var b = bandsOk[k];
-            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix band</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+          }).join('') + '</ul>' : '';
+          out.innerHTML = oursHtml + '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2><ul class="az">' + keys.map(function(k){
+            var b = bandsOk[k];
+            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix band</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>';
           return;
         }
         var hits = d.catalog.filter(function(s){
           var b = bandsOk[s.b]; if (!b) return false;
           return (s.t + ' ' + b.name + ' ' + where(b)).toLowerCase().indexOf(term) > -1;
-        }).slice(0, 120);
+        }).sort(function(x, y){ return (bandsOk[y.b].merch_deal ? 1 : 0) - (bandsOk[x.b].merch_deal ? 1 : 0); }).slice(0, 120);   // HeavyMusix bands first
         out.innerHTML = hits.length ? '<h2 class="sub">' + hits.length + (hits.length === 120 ? '+' : '') + ' songs</h2><ul class="songs">' + hits.map(function(s){
           var b = bandsOk[s.b], ep = epsBy[s.v];
           return '<li>' + playBtn(s.v, b.name + ' – ' + s.t) + '<span class="sinfo"><strong>' + esc(s.t) + '</strong><a href="bands/' + esc(s.b) + '.html">' + esc(b.name) + '</a>' +

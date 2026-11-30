@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=5"></script>
+<script src="hmx.js?v=6"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -333,7 +333,7 @@ for key, b in bands.items():
     _same_place = [k for k, x in bands.items() if k != key and x.get("songs")
                    and any(c.get("b") == k for c in catalog)
                    and ((b.get("city") and x.get("city") == b.get("city")) or (b.get("country") and x.get("country") == b.get("country")))]
-    _same_place.sort(key=lambda k: (bands[k].get("city") != b.get("city"), bands[k]["name"].lower()))
+    _same_place.sort(key=lambda k: (not bands[k].get("merch_deal"), bands[k].get("city") != b.get("city"), bands[k]["name"].lower()))   # HeavyMusix bands first
     _place_word = b.get("city") if b.get("city") and any(bands[k].get("city") == b.get("city") for k in _same_place[:1]) else b.get("country")
     more_place = (f'<h2 class="sub">More metal from {esc(_place_word)} on HeavyMusix Radio</h2><ul class="bandchips">'
                   + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:8])
@@ -376,7 +376,7 @@ for key, b in bands.items():
         + (f' <span class="muted">from {esc(song_meta(s["v"]))}</span>' if song_meta(s["v"]) else '')
         + '</span></li>' for s in songs)
     body = f"""<section class="hero"><div class="wrap">
-  <p class="kicker">{'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
+  <p class="kicker">{'HeavyMusix band' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>
   <p>{esc(intro)}</p>
