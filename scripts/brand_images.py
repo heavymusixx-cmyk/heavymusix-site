@@ -76,7 +76,8 @@ im.save("images/brand/profile.png")
 
 im = canvas(1280, 1280)
 words(im, [[("Heavy", BONE), ("Musix", RED)]], 250, 640, 600, maxw=1060)
-small(im, "RADIO", 90, 640, 800)
+small(im, "RADIO", 90, 640, 790)
+small(im, "WHERE EVERY METALHEAD AND BAND BELONGS", 34, 640, 1010, spacing=.16)   # brand line (owner, Nov 30, 2026)
 im.save("images/brand/playlist.png")
 
 im = canvas(1500, 500)
