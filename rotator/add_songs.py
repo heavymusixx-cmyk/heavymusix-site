@@ -164,8 +164,8 @@ def run(yt, playlist_id, search, queue, max_add, apply, fetch_items, main_id=Non
             added += 1
             continue
         try:
-            yt.playlistItems().insert(part="snippet", body={"snippet": {
-                "playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
             q["status"], q["videoId"] = "sent", vid
             have_vids.add(vid); done_vids.add(vid); done_songs.add(key)
             added += 1
@@ -179,6 +179,22 @@ def run(yt, playlist_id, search, queue, max_add, apply, fetch_items, main_id=Non
                 break
     return added
 
+
+
+def _retry(call):
+    """YouTube sometimes answers 409 "operation aborted" or 5xx; wait and try again."""
+    for attempt in range(4):
+        try:
+            return call()
+        except Exception as e:
+            m = str(e)
+            busy = any(w in m for w in ("SERVICE_UNAVAILABLE", "aborted", "backendError",
+                                        "HttpError 409", "HttpError 500", "HttpError 503"))
+            if not busy or attempt == 3:
+                raise
+            wait = 3 * (attempt + 1)
+            print(f"   YouTube was busy, waiting {wait} seconds and trying again...")
+            time.sleep(wait)
 
 def main():
     ap = argparse.ArgumentParser()
