@@ -406,12 +406,33 @@ for key, b in bands.items():
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
   <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a></div>
 </div></section>"""
-    desc = (f"{b['name']}: metal from {loc}. Listen to {len(songs)} song{'s' if len(songs) != 1 else ''} free on HeavyMusix Radio."
-            if loc else f"{b['name']} on HeavyMusix Radio: listen to {len(songs)} songs free.")
+    # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
+    # "<band> tour dates", "<band> albums", "<band> bio", and describe the band in its own words.
+    _tour_up = [t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()]
+    if b.get("bio"):
+        _first = re.split(r"(?<=[.!?])\s", b["bio"].strip(), maxsplit=1)[0]
+        _next = (f" Next show: {fmt_date(_tour_up[0]['d'])}, {_tour_up[0].get('city', '')}." if _tour_up else "")
+        desc = f"{_first}{_next} Bio, albums, tour dates and free songs on HeavyMusix."
+        _what = "Bio, Albums & Tour Dates" if _tour_up else "Bio, Albums & Songs"
+        title = f"{b['name']}: {_what} | HeavyMusix"
+    else:
+        desc = (f"{b['name']}: metal from {loc}. Listen to {len(songs)} song{'s' if len(songs) != 1 else ''} free on HeavyMusix Radio."
+                if loc else f"{b['name']} on HeavyMusix Radio: listen to {len(songs)} songs free.")
+        title = f"{b['name']} | Metal{' from ' + (b.get('city') or b.get('country')) if (b.get('city') or b.get('country')) else ''} | HeavyMusix"
     ld = {"@context": "https://schema.org", "@type": "MusicGroup", "name": b["name"], "url": f"{SITE}bands/{key}.html"}
     ld["genre"] = "Metal"
     if loc: ld["foundingLocation"] = {"@type": "Place", "name": loc}
-    page(f"bands/{key}.html", f"{b['name']} | Metal{' from ' + (b.get('city') or b.get('country')) if (b.get('city') or b.get('country')) else ''} | HeavyMusix",
+    if b.get("bio"): ld["description"] = b["bio"]
+    if b.get("albums"):
+        ld["album"] = [{"@type": "MusicAlbum", "name": a["t"], "datePublished": a.get("rd") or str(a.get("y", ""))}
+                       for a in b["albums"] if a.get("t")]
+    if _tour_up:
+        ld["event"] = [{"@type": "MusicEvent", "name": f"{b['name']} live in {t.get('city', '')}",
+                        "startDate": t["d"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                        "performer": {"@type": "MusicGroup", "name": b["name"]},
+                        "location": {"@type": "Place", "name": t.get("venue", ""), "address": t.get("city", "")}}
+                       for t in _tour_up[:20]]
+    page(f"bands/{key}.html", title,
          cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))])
     pages.append((f"bands/{key}.html", TODAY.isoformat()))
 
