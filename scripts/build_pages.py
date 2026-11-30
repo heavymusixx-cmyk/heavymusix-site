@@ -284,6 +284,16 @@ catalog = load_json("show/catalog.json", [])
 _roots_vids = {x.get("v") for x in load_json("show/roots.json", [])}
 catalog = [x for x in catalog if x.get("v") not in _roots_vids]   # classical/jazz never on the site
 UNPLAYABLE = {x["v"] for x in load_json("show/unplayable.json", {"songs": []}).get("songs", [])}
+try:
+    _HIST_FOR_BANDS = js_data("history.js", "HISTORY")
+except Exception:
+    _HIST_FOR_BANDS = {}
+band_history = {}   # band key -> [(month-day key, history item)], so band pages can show their history moments
+for _hk, _items in _HIST_FOR_BANDS.items():
+    for _h in _items:
+        if _h.get("band"):
+            band_history.setdefault(_h["band"], []).append((_hk, _h))
+
 
 
 def play_button(v, label):
@@ -303,9 +313,26 @@ for key, b in bands.items():
         continue
     loc = where(b)
     bits = [x for x in (loc,) if x]
+    # Thin pages don't get indexed by Google, so band pages also show real data we already have:
+    # history moments, news, and other bands from the same place. (Album/year data in songinfo.json
+    # has known mistakes, e.g. Master of Puppets listed on the 1991 album, so it stays off pages until checked.)
     intro = b.get("bio") or (f"{b['name']} is a metal band"
                              + (f" from {loc}" if loc else "")
-                             + (". HeavyMusix Radio plays 1 song." if len(songs) == 1 else f". HeavyMusix Radio plays {len(songs)} of their songs."))
+                             + (". HeavyMusix Radio plays 1 song" if len(songs) == 1 else f". HeavyMusix Radio plays {len(songs)} of their songs")
+                             + ". Hit play on any song below to hear it free, right here, while you keep browsing.")
+    _same_place = [k for k, x in bands.items() if k != key and x.get("songs")
+                   and any(c.get("b") == k for c in catalog)
+                   and ((b.get("city") and x.get("city") == b.get("city")) or (b.get("country") and x.get("country") == b.get("country")))]
+    _same_place.sort(key=lambda k: (bands[k].get("city") != b.get("city"), bands[k]["name"].lower()))
+    _place_word = b.get("city") if b.get("city") and any(bands[k].get("city") == b.get("city") for k in _same_place[:1]) else b.get("country")
+    more_place = (f'<h2 class="sub">More metal from {esc(_place_word)} on HeavyMusix Radio</h2><ul class="bandchips">'
+                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:8])
+                  + "</ul>") if _same_place and _place_word else ""
+    _hist = sorted(band_history.get(key, []), key=lambda t: t[1].get("year", 0))
+    hist_html = ('<h2 class="sub">' + esc(b['name']) + ' in metal history</h2><ul class="morenews">'
+                 + "".join(f'<li><a href="history/{esc(hk)}.html">{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
+                           f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[:6])
+                 + "</ul>") if _hist else ""
     links = {k: v for k, v in (b.get("links") or {}).items() if v}
     link_html = "".join(f'<a class="btn ghost" href="{esc(v)}">{esc("Band merch" if k == "merch" else k.capitalize())}</a>'
                         for k, v in links.items())
@@ -322,6 +349,8 @@ for key, b in bands.items():
   <h2 class="sub">{len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</h2>
   <ul class="songs">{song_list}</ul>
   {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:8]) + '</ul>') if story_bands.get(key) else ''}
+  {hist_html}
+  {more_place}
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this band</button></div>
   <details class="followbox"><summary>In {esc(b['name'])}? Add the HeavyMusix Radio badge to your site</summary>
     <p><img src="assets/badge.svg" alt="Played on HeavyMusix Radio" width="240" height="64"></p>
