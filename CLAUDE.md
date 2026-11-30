@@ -22,6 +22,10 @@ Fixes and improvements toward this standard never need approval.
 
 **Standing permission (owner, Nov 21, 2026: "No more asking me permission to do what needs to be done").** Always review, analyze, fix and change the site to make it efficient, attention-getting, organized and polished, without asking: design, layout, page organization, navigation, how content is presented, interactive touches, speed. This overrides any older "new features need approval" wording for site work. Just do it, test it, and log it in the playbook's Work log. Still ask the owner first for: new accounts, anything that brings in money (store, ads, sponsors, prices), anything with legal effect (opening band submissions, terms, collecting personal data), and big new services or whole new sections (a gig board, a store, band sign-ups).
 
+## Real music only (owner, Nov 29, 2026: "a hard rule forever")
+
+No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio Show, clips, band pages, news features, Band of the day or the store. Songs must be written and performed by real people (normal studio tools are fine; AI-generated songs, vocals, instruments, lyrics and voice clones are not). Robots never queue, feature or write up an AI-generated song or "band"; if one is found, flag it to the owner so he can pull it. The rule is stated on about.html and submit.html and in every band contract (document 1 section 7.4).
+
 ## Brand lines (owner, Nov 26, 2026)
 
 - The one brand line is **"Where every MetalHead and Band belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
