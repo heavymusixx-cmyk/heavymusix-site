@@ -372,7 +372,7 @@
     var title = s ? s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim() : '';
     var text = s ? s.n + ' \u2014 ' + (title || s.t) : (fallback || '');
     if (!text) return '';
-    if (i.y) text += ' (' + i.y + ')';   // owner, Nov 22, 2026: band, song, year, country (no album)
+    if (i.y && i.ok) text += ' (' + i.y + ')';   // owner, Nov 22, 2026: band, song, year, country (no album). Year only once checked on a second source ("ok": true), same rule as band pages.
     var c = s && BANDS[s.b] && BANDS[s.b].country;
     if (c && c !== 'International') text += ' \u00b7 ' + c;
     return text;
