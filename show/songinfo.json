@@ -48,6 +48,7 @@
 },
 "0bxJhYiJDB0": {
 "al": "Kill Grid",
+"ok": true,
 "y": 2021
 },
 "0dZ6ufs5uCA": {
@@ -183,6 +184,7 @@
 },
 "3L9DIDuhJlg": {
 "al": "Helldorado",
+"ok": true,
 "y": 2025
 },
 "3dbRdzATXBE": {
@@ -198,6 +200,7 @@
 },
 "3t-7_E8XlWQ": {
 "al": "Datalysium",
+"ok": true,
 "y": 2023
 },
 "3vDOxfAs6ss": {
@@ -355,6 +358,7 @@
 },
 "7O2ol7NMzRE": {
 "al": "The Wilted",
+"ok": true,
 "y": 2026
 },
 "7RrHzz2Tq10": {
@@ -805,6 +809,7 @@
 },
 "I7V1iMlROlk": {
 "al": "Embracing Oblivion",
+"ok": true,
 "y": 2014
 },
 "I86iUvkgQeM": {
@@ -936,6 +941,7 @@
 },
 "L6I5JhdJUxk": {
 "al": "Svart",
+"ok": true,
 "y": 2017
 },
 "L8HhOMNrulE": {
@@ -1047,6 +1053,7 @@
 },
 "NQY-RV7Z9W8": {
 "al": "Numen",
+"ok": true,
 "y": 2023
 },
 "NbTVAXNyA2c": {
@@ -1130,6 +1137,7 @@
 },
 "PcxBP9IdFfM": {
 "al": "Dasein",
+"ok": true,
 "y": 2016
 },
 "PisYLIqTT4Y": {
@@ -1412,6 +1420,7 @@
 },
 "Wb9NRFBq_6M": {
 "al": "Unwelcome Guest",
+"ok": true,
 "y": 2026
 },
 "WdoXZf-FZyA": {
@@ -1471,6 +1480,7 @@
 },
 "Y1sALnm2_vE": {
 "al": "Desolate",
+"ok": true,
 "y": 2021
 },
 "Y9YmsilUiFg": {
@@ -1756,6 +1766,7 @@
 },
 "dGvZjk-6HjA": {
 "al": "Quiescence",
+"ok": true,
 "y": 2022
 },
 "dLA4KLhe-e0": {
@@ -2150,7 +2161,9 @@
 "y": 2016
 },
 "kQqFzZOshf4": {
-"miss": "2026-11-20"
+"al": "Echoes of Eternity",
+"ok": true,
+"y": 2024
 },
 "kSzJjlq_LT0": {
 "al": "Violence Unimagined",
@@ -2325,7 +2338,9 @@
 "miss": "2026-11-29"
 },
 "oawPn5VEaWg": {
-"miss": "2026-11-24"
+"al": "BRIGHTS",
+"ok": true,
+"y": 2026
 },
 "okjbuPE7OX8": {
 "al": "Periphery",
@@ -2394,6 +2409,7 @@
 },
 "qJaoeE1U3No": {
 "al": "Bionic Swarm",
+"ok": true,
 "y": 2021
 },
 "qJhllGf87dY": {
@@ -2475,6 +2491,7 @@
 },
 "s9kxHQwj4lU": {
 "al": "4x4",
+"ok": true,
 "y": 2026
 },
 "sAvlB7eTXGA": {
@@ -2548,6 +2565,7 @@
 },
 "t4nXEYX1HHI": {
 "al": "Trample the Weak, Devour the Dead",
+"ok": true,
 "y": 2023
 },
 "t7LKvIZHkQw": {
@@ -2733,6 +2751,7 @@
 },
 "wsM6VKYgAaM": {
 "al": "MoshPirit",
+"ok": true,
 "y": 2009
 },
 "wvD02gPgOQw": {

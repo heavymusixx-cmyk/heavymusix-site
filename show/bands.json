@@ -23,14 +23,31 @@
  },
  "aggression": {
   "name": "Aggression",
-  "city": "Montreal",
-  "region": "Quebec",
-  "country": "Canada",
+  "city": "Barcelona",
+  "region": "Catalonia",
+  "country": "Spain",
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "This Aggression is the Barcelona crew formed in 2005, not the Canadian veterans who share the name. Xtreem Music signed them on the strength of their 2008 mini-CD Thrashing Your Brain, and they re-recorded much of it for the full-length MoshPirit in 2009: a fast, riff-first assault in the spirit of the classic Bay Area and German bands. Frontman Pol Luengo sings and plays guitar, with Oscar Reka on second guitar, Carlos Leonardo on bass and Jose Rosendo on drums. Viocracy followed in 2012 and pushed the playing into more technical territory.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Thrashing Your Brain (EP)",
+    "y": 2008
+   },
+   {
+    "t": "MoshPirit",
+    "y": 2009
+   },
+   {
+    "t": "Viocracy",
+    "y": 2012
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "spiritbox": {
   "name": "Spiritbox",
@@ -95,19 +112,66 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "The Zenith Passage grew out of Los Angeles in 2012, led from day one by guitarist and main writer Justin McKinney. The 2013 EP Cosmic Dissonance and the 2016 debut Solipsist, on Unique Leader, gave them a name as one of the most brain-bending bands in the underground. After a near-total lineup overhaul, which brought in vocalist Derek Rydquist, they moved to Metal Blade. Datalysium arrived in 2023, a dense, cold-eyed record about technology swallowing the human spirit. Expect knotted riffs, jazzy detours, synth and orchestral shading, and a voice that flips from guttural roar to clean melody.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Cosmic Dissonance (EP)",
+    "y": 2013,
+    "rd": "2013-01-29"
+   },
+   {
+    "t": "Solipsist",
+    "y": 2016,
+    "rd": "2016-04-15"
+   },
+   {
+    "t": "Datalysium",
+    "y": 2023,
+    "rd": "2023-07-21",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "hannes-grossmann": {
   "name": "Hannes Grossmann",
-  "city": "",
-  "region": "",
+  "city": "Nuremberg",
+  "region": "Bavaria",
   "country": "Germany",
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Hannes Grossmann is the Nuremberg-based drummer who powered Necrophagist and Obscura through some of their most celebrated years. He went solo in 2014 with The Radial Covenant, playing drums and guitars himself and bringing in heavyweight guests for lead guitar. Linus Klausenitzer on bass, Christian Muenzner on guitar and Morean on vocals have become regular collaborators. The Crypts of Sleep, Apophenia and To Where the Light Retreats followed, each a whirlwind of precise blasting, twisting riffs and soaring melodic leads. The 2024 EP Echoes of Eternity paid tribute to his old bands' style, and Worlds Beyond the Sun landed in November 2026.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Radial Covenant",
+    "y": 2014
+   },
+   {
+    "t": "The Crypts of Sleep",
+    "y": 2016
+   },
+   {
+    "t": "Apophenia",
+    "y": 2019
+   },
+   {
+    "t": "To Where the Light Retreats",
+    "y": 2021
+   },
+   {
+    "t": "Worlds Beyond the Sun",
+    "y": 2026,
+    "rd": "2026-11-06"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "anthrax": {
   "name": "Anthrax",
@@ -406,13 +470,33 @@
  "cryptosis": {
   "name": "Cryptosis",
   "city": "Enschede",
-  "region": "",
+  "region": "Overijssel",
   "country": "Netherlands",
   "genre": "Progressive thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Out of Enschede in the eastern Netherlands, Cryptosis rose in 2020 from the ashes of an old-school riff trio called Distillator. Guitarist and vocalist Laurens Houvast, bassist Frank te Riet and drummer Marco Prij traded retro worship for a cold, futuristic vision and landed on Century Media. Their 2021 debut Bionic Swarm hit like a machine uprising: whiplash riffs, twisting song shapes and icy synth atmosphere over a dystopian story. The 2023 EP The Silent Call and 2025's Celestial Death pushed further into cosmic dread without losing an ounce of speed. Three players, one relentless wall of sci-fi aggression.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Bionic Swarm",
+    "y": 2021,
+    "rd": "2021-03-26",
+    "top": true
+   },
+   {
+    "t": "The Silent Call (EP)",
+    "y": 2023
+   },
+   {
+    "t": "Celestial Death",
+    "y": 2025,
+    "rd": "2025-03-07"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "down": {
   "name": "Down",
@@ -473,12 +557,38 @@
   "name": "Fayence Dream",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Canada",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Fayence Dream is the solo project of Canadian guitarist Brandon Mullen. Since the 2016 debut Distraction he has kept up a steady run of self-released records, from Find You and Fade Away to Shrinking Violet. His stated goal is to fuse the dizzying, technical fretwork of Necrophagist and Death with the hooks of his alt-rock and pop-punk roots. 2025's Repose of the Soul packs that idea into eight tight songs in under half an hour, and its tracks are his most played to date. Expect tangled, precise riffing with a melodic heart.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Distraction",
+    "y": 2016
+   },
+   {
+    "t": "Find You",
+    "y": 2017
+   },
+   {
+    "t": "Fade Away",
+    "y": 2021
+   },
+   {
+    "t": "Shrinking Violet",
+    "y": 2023
+   },
+   {
+    "t": "Repose of the Soul",
+    "y": 2025,
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "gojira": {
   "name": "Gojira",
@@ -532,8 +642,29 @@
   "genre": "Crossover thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Richmond, Virginia's Enforced is a five-piece war machine fronted by vocalist Knox Colby, with guitarist Will Wagstaff on the riff assault. Their 2019 debut At The Walls, released on WAR Records, rebuilt their early demo songs into a full-length beating. Century Media came calling, and 2021's Kill Grid delivered nine tracks of punk-fast drumming, bulldozer riffs and barked fury, mixed by Arthur Rizk. War Remains followed in 2023, harder and meaner, and the 2024 EP A Leap Into The Dark kept the tanks rolling. No frills, no mercy, all impact.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "At The Walls",
+    "y": 2019
+   },
+   {
+    "t": "Kill Grid",
+    "y": 2021,
+    "rd": "2021-03-12",
+    "top": true
+   },
+   {
+    "t": "War Remains",
+    "y": 2023,
+    "rd": "2023-04-28",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "analepsy": {
   "name": "Analepsy",
@@ -543,8 +674,29 @@
   "genre": "Brutal death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Analepsy carry the banner for Portugal's most brutal underground, and they carry it worldwide. The 2015 EP Dehumanization by Supremacy got them noticed, and the full-length Atrocities from Beyond (2017) followed with a wall of slamming riffs and bottom-heavy grooves. Quiescence (2022) sharpened every edge: tighter, heavier and laced with flashes of melody, with guest spots from Ricky Myers, Angel Ochoa and Wilson Ng. Guitarist Marco Martins anchors the band through lineup changes, and a string of new singles since 2025, starting with \"Cryogenic Rebirth\", says the next onslaught is coming.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Dehumanization by Supremacy (EP)",
+    "y": 2015
+   },
+   {
+    "t": "Atrocities from Beyond",
+    "y": 2017,
+    "rd": "2017-01-27",
+    "top": true
+   },
+   {
+    "t": "Quiescence",
+    "y": 2022,
+    "rd": "2022-04-15",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "cryptopsy": {
   "name": "Cryptopsy",
@@ -631,8 +783,27 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Chronosphere came roaring out of Athens, Greece in 2012, led by singer and guitarist Spyros Lafias with Thanos Krommidas pounding the drums. Their sound is classic and fast: speed-driven riffs, relentless double bass and big, gang-ready choruses with a darker, deadlier edge. The debut Envirusment (2012) put them on the map, and Embracing Oblivion (2014, Punishment 18 Records) is the one to start with, kicking off with the full-throttle \"Killing My Sins\". Red n' Roll (2017) closed their run of three albums with the same no-brakes attitude.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Envirusment",
+    "y": 2012
+   },
+   {
+    "t": "Embracing Oblivion",
+    "y": 2014,
+    "rd": "2014-06-16",
+    "top": true
+   },
+   {
+    "t": "Red n' Roll",
+    "y": 2017
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "battlecross": {
   "name": "Battlecross",
@@ -659,13 +830,34 @@
  "alkaloid": {
   "name": "Alkaloid",
   "city": "",
-  "region": "",
+  "region": "Bavaria",
   "country": "Germany",
   "genre": "Progressive death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Alkaloid hail from Bavaria, Germany. Drummer Hannes Grossmann started the band after leaving Obscura and teamed up with singer-guitarist and composer Morean (Florian Magnus Maier), with Linus Klausenitzer on bass. The Malkuth Grimoire (2015) and Liquid Anatomy (2018) earned a cult following with riffs that twist and mutate and songs soaked in Lovecraftian dread. Numen (2023) went all in: a sprawling two-disc monster on Season of Mist that runs from the vicious \"Clusterfuck\" to a 13-minute closer. With players from Obscura, Dark Fortress and Triptykon, Alkaloid are absurdly technical and still built to crush.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Malkuth Grimoire",
+    "y": 2015,
+    "top": true
+   },
+   {
+    "t": "Liquid Anatomy",
+    "y": 2018,
+    "top": true
+   },
+   {
+    "t": "Numen",
+    "y": 2023,
+    "rd": "2023-09-15",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "protest-the-hero": {
   "name": "Protest The Hero",
@@ -879,8 +1071,25 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Terrifier come out of Vancouver, British Columbia, swinging a hammer first forged in 2003, when the band went by Skull Hammer. They traded in the old name and announced themselves with Destroyers of the Faith in 2012, and Weapons of Thrash Destruction followed in 2017 on Test Your Metal. By 2023's Trample the Weak, Devour the Dead the lineup was a lean, mean trio: Chase Thibodeau barking and playing bass, Rene Wilkinson on guitar and Kyle Sheppard on drums. Their sound is breakneck 80s-style riffing, gang-shout energy and pure speed with no fat on it. In 2025 they signed to Listenable Records and played Alcatraz and Dynamo in Europe.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Destroyers of the Faith",
+    "y": 2012
+   },
+   {
+    "t": "Weapons of Thrash Destruction",
+    "y": 2017
+   },
+   {
+    "t": "Trample the Weak, Devour the Dead",
+    "y": 2023
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "fear-factory": {
   "name": "Fear Factory",
@@ -956,8 +1165,23 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Ophidian I rose from Reykjavík, Iceland, in 2010, built around guitarist Símon Þórólfsson and bassist Þórður Hermannsson. The 2012 debut Solvet Saeclum was a brutal, finger-twisting assault with melody hiding in the chaos. Then the band went quiet for nearly a decade. They came back with Desolate in 2021 on Season of Mist, now a five-piece with guitarist Daníel Máni Konráðsson, vocalist John Olgeirsson and drummer Ragnar Sverrisson. The result is dazzling: lightning-fast, intricate riffing wrapped in soaring, sky-high lead melodies, as technical as anything out there but still built on real hooks.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Solvet Saeclum",
+    "y": 2012
+   },
+   {
+    "t": "Desolate",
+    "y": 2021,
+    "rd": "2021-07-16",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "between-the-buried-and-me": {
   "name": "Between the Buried and Me",
@@ -1272,8 +1496,46 @@
   "genre": "Death / thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Feared crawled out of Stockholm in 2007 as a two-man project between guitarist Ola Englund and vocalist Mario Ramos. By the time of 2013's Vinter, drummer Kevin Talley and bassist Jocke Skog had locked in a lineup built for punishment. Through the 2010s the band kept up a relentless release pace, from Rejects and Furor Incarnatus to Synder. Then came 2017's Svart, their leanest strike: under 25 minutes of chugging, precise riffs, crushing grooves and Ramos' savage roar, framed by short Swedish-titled interludes. Short, sharp and built to bruise.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Feared",
+    "y": 2010
+   },
+   {
+    "t": "Rejects",
+    "y": 2011
+   },
+   {
+    "t": "Refeared",
+    "y": 2012
+   },
+   {
+    "t": "Furor Incarnatus",
+    "y": 2013
+   },
+   {
+    "t": "Vinter",
+    "y": 2013
+   },
+   {
+    "t": "Synder",
+    "y": 2015
+   },
+   {
+    "t": "Reborn",
+    "y": 2016
+   },
+   {
+    "t": "Svart",
+    "y": 2017,
+    "rd": "2017-12-08"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "dr-living-dead": {
   "name": "Dr. Living Dead",
@@ -1428,14 +1690,33 @@
  },
  "first-fragment": {
   "name": "First Fragment",
-  "city": "",
+  "city": "Longueuil",
   "region": "Quebec",
   "country": "Canada",
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "First Fragment formed in Longueuil, Quebec, in 2007, built around guitarists Gabriel Brault-Pilon and Philippe Tougas with Gabriel's brother David Alexandre Brault-Pilon roaring on top. After the 2010 EP The Afterthought Ecstasy, they spent years sharpening a sound where dizzying, classically inspired guitar runs collide with brutal speed. Unique Leader unleashed their debut Dasein in 2016, nearly an hour of fretboard fireworks under French song titles. 2021's Gloire Éternelle went even bigger and more grandiose. Few bands make pure virtuosity sound this vicious.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Afterthought Ecstasy (EP)",
+    "y": 2010
+   },
+   {
+    "t": "Dasein",
+    "y": 2016,
+    "rd": "2016-05-20"
+   },
+   {
+    "t": "Gloire Éternelle",
+    "y": 2021,
+    "rd": "2021-10-29"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "symphony-x": {
   "name": "Symphony X",
@@ -1456,8 +1737,27 @@
   "genre": "Death-thrash / western",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "SpiritWorld rode out of Las Vegas, Nevada, in 2017 as the brainchild of frontman Stu Folsom, a Vegas native with a love for punk, outlaw country and metal. Pagan Rhythms (2020) planted the flag, then Century Media picked it up and gave it a wider release. Deathwestern (2022) made their name: a blood-soaked frontier tale set to whiplash riffs, pounding hardcore force and death-metal savagery. Helldorado (2025) doubled down on the desert apocalypse in under half an hour. Think spaghetti-western gunfights scored with chainsaws: fast, filthy and drenched in dust and gore.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Pagan Rhythms",
+    "y": 2020
+   },
+   {
+    "t": "Deathwestern",
+    "y": 2022,
+    "top": true
+   },
+   {
+    "t": "Helldorado",
+    "y": 2025,
+    "rd": "2025-03-21"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "destrage": {
   "name": "Destrage",
@@ -1549,14 +1849,24 @@
  },
  "tornadic": {
   "name": "TORNADIC",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Orange County",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Tornadic took shape in Orange County, California, around the end of 2018, when Dylan Castiglione and Andres Vaca started a band while they were still kids. They came up through the local scene and turned out the independent four-track EP Awakening in 2022, which won an 8/10 rave from a German metal zine. In June 2026 they came back swinging with the single BRIGHTS. Expect fast, hungry, old-school riffing from a band that learned it young and plays it like they mean it.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Awakening (EP)",
+    "y": 2022,
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "black-spikes": {
   "name": "Black Spikes",
@@ -1600,14 +1910,37 @@
  },
  "left-to-suffer": {
   "name": "Left to Suffer",
-  "city": "",
-  "region": "",
+  "city": "Atlanta",
+  "region": "Georgia",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Left to Suffer crawled out of Atlanta, Georgia, firing off their first singles in 2019 and turning lockdown into a launching pad. Frontman Taylor Barber leads the charge. Their 2020 debut A Year of Suffering is the one that broke them, and Feral and Leap of Death pushed the sound bigger and nastier. In 2026 they signed with Hopeless Records and unleashed Unwelcome Guest, their fourth full-length. Expect bottom-of-the-barrel low guitars, savage breakdowns and vocals that swing from guttural roars to unhinged shrieks, plus a weird, experimental streak that keeps every record unpredictable.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "A Year of Suffering",
+    "y": 2020,
+    "top": true
+   },
+   {
+    "t": "Feral",
+    "y": 2023
+   },
+   {
+    "t": "Leap of Death",
+    "y": 2024,
+    "top": true
+   },
+   {
+    "t": "Unwelcome Guest",
+    "y": 2026
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "nails": {
   "name": "NAILS",
@@ -1644,14 +1977,24 @@
  },
  "justifications": {
   "name": "Justifications",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Manchester",
+  "region": "New Hampshire",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Justifications is a five-piece from Manchester, New Hampshire, built around two founding members of The Red Chord: vocalist Guy Kozowyk and guitarist Kevin Rampelberg. Guitarist Mark MacDonald of Austrian Death Machine, bassist Jason Edney and drummer Tony Hersey round out the lineup. The band surfaced in September 2026 with Urge to Kill, a two-minute burst recorded by Kevin Billingslea and mixed and mastered by Zeuss, and played its first show the next night alongside Deadguy. A debut album is due in 2027 on Kozowyk's own Black Market Activities label. Short, blunt and built to start pits.",
+  "songs": 1,
+  "albums": [],
+  "tour": [
+   {
+    "d": "2026-12-10",
+    "city": "Worcester, MA",
+    "venue": "The Palladium (Upstairs)"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "burn-eternal": {
   "name": "Burn Eternal",
@@ -1821,14 +2164,106 @@
  },
  "gideon": {
   "name": "Gideon",
-  "city": "",
-  "region": "",
+  "city": "Tuscaloosa",
+  "region": "Alabama",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Gideon came out of Tuscaloosa, Alabama, in 2008 and have spent close to two decades making mosh-pit violence sound like a hometown tradition. Vocalist Daniel McWhorter fronts a lineup with guitarist Tyler Riley, bassist Caleb DeRusha and drummer Jake Smelley. The early records Costs and Milestone built the following, and 2014's Calloused broke them wide. Cold, Out of Control and More Power. More Pain. kept the riffs blunt and the grooves mean. In 2026 they signed with Sumerian and dropped the 4x4 EP, all big, stomping breakdowns, shouted hooks and a swagger that only comes from the Deep South.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Costs",
+    "y": 2011
+   },
+   {
+    "t": "Milestone",
+    "y": 2012
+   },
+   {
+    "t": "Calloused",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "Cold",
+    "y": 2017
+   },
+   {
+    "t": "Out of Control",
+    "y": 2019
+   },
+   {
+    "t": "More Power. More Pain.",
+    "y": 2023,
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-02",
+    "city": "Denver, CO",
+    "venue": "The Oriental Theater"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Sauget, IL",
+    "venue": "Pop's"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Chicago, IL",
+    "venue": "Avondale Music Hall"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Detroit, MI",
+    "venue": "Saint Andrew's Hall"
+   },
+   {
+    "d": "2026-12-07",
+    "city": "New Kensington, PA",
+    "venue": "Preserving Underground"
+   },
+   {
+    "d": "2026-12-08",
+    "city": "New York, NY",
+    "venue": "Gramercy Theatre"
+   },
+   {
+    "d": "2026-12-09",
+    "city": "Asbury Park, NJ",
+    "venue": "House of Independents"
+   },
+   {
+    "d": "2026-12-11",
+    "city": "Boston, MA",
+    "venue": "Paradise Rock Club"
+   },
+   {
+    "d": "2026-12-12",
+    "city": "Baltimore, MD",
+    "venue": "Ottobar"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Virginia Beach, VA",
+    "venue": "Elevation 27"
+   },
+   {
+    "d": "2026-12-14",
+    "city": "Greenville, SC",
+    "venue": "The Radio Room"
+   },
+   {
+    "d": "2026-12-16",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Hell)"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "suicide-silence": {
   "name": "Suicide Silence",
@@ -2029,14 +2464,30 @@
  },
  "empty-shell-casing": {
   "name": "Empty Shell Casing",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Fort Worth",
+  "region": "Texas",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Empty Shell Casing came out of the Dallas-Fort Worth DIY scene in early 2024 and played their first show that June. Vocalist Jakaree Murphy fronts a crew of guitarist Zachary Best, bassist Aden Jabri, drummer Benjamin Rodgers and Christian Smith, who works as the band's DJ. A scrappy demo, with vocals recorded in a closet, led to the two-song Empty single in 2025 and a deal with Deep Love/Atlantic. October 2026 brought the UNLIMITED EP, then back-to-back North American runs with Spy and Ladrones. Rapped, shouted vocals slam into low, bouncing riffs, and their live sets have a reputation for mayhem.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "UNLIMITED (EP)",
+    "y": 2026,
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-04",
+    "city": "Colorado Springs, CO",
+    "venue": "Black Sheep"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "castle-rat": {
   "name": "Castle Rat",
@@ -2232,14 +2683,185 @@
  },
  "paleface-swiss": {
   "name": "PALEFACE SWISS",
-  "city": "",
+  "city": "Zurich",
   "region": "",
-  "country": "",
+  "country": "Switzerland",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Out of Zurich, Switzerland, Paleface Swiss deal in pure punishment: breakdowns that land like falling concrete under Marc \"Zelli\" Zellweger's swing from guttural roar to raw-nerve scream. A run of numbered \"Chapter\" EPs led into their first full-length, Chapter 3: The Last Selection (2020), and Fear & Dagger (2022) spread the word far beyond the Alps. Cursed, unleashed on January 3, 2025, became their breakout and put them on ever bigger stages. The Wilted EP followed in January 2026, led by the bruising single \"Let Me Sleep\". Next up are a 2027 Australian headline run and arena support across Europe with Trivium and In Flames.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Chapter 3: The Last Selection",
+    "y": 2020
+   },
+   {
+    "t": "Fear & Dagger",
+    "y": 2022,
+    "top": true
+   },
+   {
+    "t": "Cursed",
+    "y": 2025,
+    "rd": "2025-01-03",
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-27",
+    "city": "Perth, Australia",
+    "venue": "The Astor"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Adelaide, Australia",
+    "venue": "Froth & Fury Festival"
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Melbourne, Australia",
+    "venue": "The Forum"
+   },
+   {
+    "d": "2027-02-02",
+    "city": "Canberra, Australia",
+    "venue": "UC Hub"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Sydney, Australia",
+    "venue": "Roundhouse"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Brisbane, Australia",
+    "venue": "The Tivoli"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Townsville, Australia",
+    "venue": "The Warehouse"
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Glasgow, UK",
+    "venue": "OVO Hydro"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Manchester, UK",
+    "venue": "Co-op Live"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "London, UK",
+    "venue": "Alexandra Palace"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Cardiff, UK",
+    "venue": "Utilita Arena Cardiff"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Paris, France",
+    "venue": "Zénith"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Hamburg, Germany",
+    "venue": "Sporthalle"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dresden, Germany",
+    "venue": "Messe Dresden"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Berlin, Germany",
+    "venue": "Velodrom"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Esch-sur-Alzette, Luxembourg",
+    "venue": "Rockhal"
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Bern, Switzerland",
+    "venue": "Festhalle"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Frankfurt, Germany",
+    "venue": "Festhalle"
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Düsseldorf, Germany",
+    "venue": "PSD Bank Dome"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Amsterdam, Netherlands",
+    "venue": "AFAS Live"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Prague, Czech Republic",
+    "venue": "O2 Universum"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Vienna, Austria",
+    "venue": "Stadthalle"
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Stuttgart, Germany",
+    "venue": "Schleyer-Halle"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Munich, Germany",
+    "venue": "Zenith"
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Bamberg, Germany",
+    "venue": "Brose Arena"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Copenhagen, Denmark",
+    "venue": "K.B. Hallen"
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Oslo, Norway",
+    "venue": "Spektrum"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Stockholm, Sweden",
+    "venue": "Avicii Arena"
+   },
+   {
+    "d": "2027-05-03",
+    "city": "Tampere, Finland",
+    "venue": "Nokia Arena"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "darkest-hour": {
   "name": "Darkest Hour",
