@@ -345,7 +345,16 @@ for key, b in bands.items():
                  + "</ul>") if _hist else ""
     # Owner's rule (Nov 29, 2026): "Bands first with me only." Outside links (band site, Bandcamp, socials)
     # show ONLY for bands with a signed HeavyMusix merch deal ("merch_deal": true in show/bands.json).
-    links = {k: v for k, v in (b.get("links") or {}).items() if v} if b.get("merch_deal") else {}
+    # Owner, Nov 29, 2026 (decision #2): a band that signed the FREE permission form ("permission_signed": true)
+    # gets ONE link to its official site or socials; store and merch links stay for merch-deal bands only.
+    _all_links = {k: v for k, v in (b.get("links") or {}).items() if v}
+    if b.get("merch_deal"):
+        links = _all_links
+    elif b.get("permission_signed"):
+        _one = next((k for k in ("site", "website", "instagram", "facebook", "youtube", "bluesky", "tiktok", "x", "threads") if _all_links.get(k)), None)
+        links = {_one: _all_links[_one]} if _one else {}
+    else:
+        links = {}
     # Discography (owner, Nov 29, 2026): every album with its year, oldest first; the band's most popular
     # albums are marked "Fan favorite" in words (never color alone). Data: "albums": [{"t", "y", "top"}].
     _albs = sorted([a for a in (b.get("albums") or []) if a.get("t")], key=lambda a: (a.get("y") or 9999, a["t"].lower()))
