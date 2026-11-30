@@ -1,6 +1,6 @@
 /*
   HEAVYMUSIX: BAND SURVIVAL KIT TIPS
-  One tip a day (changes at midnight Arizona time), shown on series.html and the home page.
+  Three tips a day (change at midnight Arizona time; owner, Nov 30, 2026), shown on series.html and the home page.
   Each tip: id (never reused), cat, title, text (HeavyMusix's own words), src (only when the tip states a fact), added (YYYY-MM-DD).
   Categories: save, make, protect, shows, tour, run.
 
@@ -163,22 +163,28 @@ var TIPS = [
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
 function hmxTipDay(){ return Math.floor((Date.now() - 7*3600e3) / 864e5); }
-function hmxTipToday(){
-  var start = Math.floor(Date.UTC(2026,10,30) / 864e5);   // Nov 30, 2026 = first tip
-  var n = ((hmxTipDay() - start) % TIPS.length + TIPS.length) % TIPS.length;
-  return TIPS[n];
+function hmxTipsToday(count){   // owner, Nov 30, 2026: 3 tips a day, each from a different topic
+  count = count || 3;
+  var start = Math.floor(Date.UTC(2026,10,30) / 864e5);   // Nov 30, 2026 = first day
+  var day = hmxTipDay() - start, out = [];
+  for (var i = 0; i < count; i++){
+    var n = (((day * count + i) % TIPS.length) + TIPS.length) % TIPS.length;
+    out.push(TIPS[n]);
+  }
+  return out;
 }
+function hmxTipToday(){ return hmxTipsToday(1)[0]; }
 function hmxEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
 
-/* Tip of the day card. compact = home page version with a link to the full kit. */
+/* Today's 3 tips. compact = home page version with a link to the full kit. */
 function renderTipOfDay(el, compact){
   if (!el) return;
-  var t = hmxTipToday();
-  el.innerHTML = '<div class="card tipday"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p>' +
-    '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
-    (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') +
-    (compact ? '<div class="btns"><a class="btn ghost" href="series.html#tips">More tips for bands</a></div>' : '') +
-    '</div>';
+  el.innerHTML = '<div class="grid tipgrid tipday3">' + hmxTipsToday(3).map(function(t){
+    return '<div class="card tipday"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p>' +
+      '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
+      (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
+  }).join('') + '</div>' +
+    (compact ? '<div class="btns"><a class="btn ghost" href="series.html#tips">More tips for bands</a></div>' : '');
 }
 
 /* Full tip library with category buttons and "Show more". */
