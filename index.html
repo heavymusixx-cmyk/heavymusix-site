@@ -110,7 +110,7 @@
   <div><a href="submit.html">Band submissions open soon</a><br>Everything else: <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
   <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusixradio/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusixradio">Threads</a> &middot; <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M">YouTube Music</a></div>
 </div></footer>
-<script src="news.js?v=14"></script><script src="venues.js?v=2"></script><script src="shows.js?v=4"></script><script>renderShows(document.getElementById("azshows"),6)</script><script>renderLatest(document.getElementById("latest"))</script>
+<script src="news.js?v=14"></script><script src="venues.js?v=2"></script><script src="shows.js?v=4"></script><script>renderShows(document.getElementById("azshows"),3)</script><script>renderLatest(document.getElementById("latest"))</script>
 <script src="history.js?v=1"></script>
 <script>
 (function(){
@@ -134,8 +134,8 @@
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   Promise.all([fetch('show/bands.json').then(function(r){return r.json();}),fetch('show/catalog.json').then(function(r){return r.json();})]).then(function(d){
     var B=d[0], C=d[1], picks=Object.keys(B).filter(function(k){return B[k].unsigned && B[k].songs>0;}).sort();
-    if(!picks.length){   // Band of the Day is only for unsigned bands Heavy has selected
-      el.innerHTML='<div class="card"><h2 style="margin:0">Your band could be here</h2><p>Band of the Day spotlights the unsigned bands hand-picked for HeavyMusix Radio. Band submissions open soon.</p><div class="btns"><a class="btn" href="submit.html">Submissions: opening soon</a><a class="btn ghost" href="bands.html">Find a band</a></div></div>';
+    if(!picks.length){   // Band of the Day is only for unsigned bands Heavy has selected; until there are any, hide it (the Coming soon section already covers submissions)
+      var sec=document.getElementById('botd-sec'); if(sec) sec.hidden=true;
       return;
     }
     var day=Math.floor((Date.now()-7*3600e3)/864e5);           // changes at midnight Arizona time
@@ -148,7 +148,7 @@
   }).catch(function(){el.innerHTML='<p><a href="bands.html">Find a band</a></p>';});
 })();
 </script>
-<script src="radio.js?v=42"></script>
+<script src="radio.js?v=43"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

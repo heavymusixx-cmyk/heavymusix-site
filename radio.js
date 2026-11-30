@@ -30,7 +30,8 @@
     p.id = 'hmx-follow'; p.className = 'followpanel'; p.hidden = true;
     p.setAttribute('role', 'region'); p.setAttribute('aria-labelledby', 'hmx-follow-h');
     var svg = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + d + '"/></svg>'; };
-    p.innerHTML = '<p class="followh" id="hmx-follow-h">Follow HeavyMusix</p><ul>' + FOLLOW.map(function(f){
+    // Only live accounts show; "Coming soon" rows were dead ends (5 of 9 on Nov 29, 2026). Fill in href to make one appear.
+    p.innerHTML = '<p class="followh" id="hmx-follow-h">Follow HeavyMusix</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
       var inner = svg(f.icon) + '<span><strong>' + f.name + '</strong><small>' + f.note + '</small></span>';
       if (!f.href) return '<li class="f-' + f.k + ' is-soon"><span class="frow" aria-disabled="true">' + inner + '</span></li>';
       var out = /^https?:/.test(f.href);
