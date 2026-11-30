@@ -108,5 +108,13 @@ var HISTORY = {
     {year: 1985, type: "Album", text: "Texas progressive metal band Watchtower release their debut album, \"Energetic Disassembly\", their only album with singer Jason McMaster.", band: "watchtower", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1994, type: "Album", text: "Bay Area thrash band Forbidden release their third album, \"Distortion\", on GUN Records.", band: "forbidden", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1997, type: "Album", text: "Shadows Fall release their debut album, \"Somber Eyes to the Sky\", their only studio album with singer Philip Labonte.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"}
+  ],
+  "12-01": [
+    {year: 1957, type: "Born", text: "Guitarist Chris Poland is born in Dunkirk, New York. He later played lead guitar in Megadeth.", band: "megadeth", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1973, type: "Album", text: "Black Sabbath release their fifth studio album, \"Sabbath Bloody Sabbath\".", band: "black-sabbath", source: "Loudwire, This Day in Metal"},
+    {year: 1975, type: "Album", text: "Black Sabbath's compilation \"We Sold Our Soul for Rock 'n' Roll\" comes out in the UK; the U.S. release follows in February 1976.", band: "black-sabbath", source: "This Day in Metal, Black-Sabbath.com"},
+    {year: 1989, type: "Album", text: "Savatage release \"Gutter Ballet\" on Atlantic Records, produced by Paul O'Neill.", band: "", source: "This Day in Metal, Wikipedia"},
+    {year: 1993, type: "Remembering", text: "Ray Gillen, singer of Badlands who also fronted Black Sabbath for a time from 1986, dies in New York City at 34.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 2017, type: "Album", text: "Morbid Angel release their ninth album, \"Kingdoms Disdained\", Steve Tucker's first with the band since 2003's \"Heretic\".", band: "", source: "Decibel, Wikipedia"}
   ]
 };

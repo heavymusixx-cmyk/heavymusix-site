@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-11-30",
+    tag: "News",
+    title: "Mastodon's Brann Dailor recovering after open-heart surgery to repair an aortic aneurysm",
+    text: [
+      "Mastodon drummer Brann Dailor has revealed that he went through open-heart surgery last week to repair a 5.2 cm aneurysm on his ascending aortic root. He said he had no symptoms at all; the problem turned up during a standard heart workup with his cardiologist.",
+      "Dailor called it the scariest and most painful experience of his life, thanked the surgical team at Emory St. Joseph's Hospital in Atlanta, and said he is \"so happy to still be here.\" He also urged fans of every age to get a full heart checkup, and pointed people to the John Ritter Foundation for information about aortic aneurysms.",
+      "He admits there is a long road to recovery ahead, but his goal is clear: he wants to be back behind the kit when Mastodon tour Europe and the UK this spring. No changes to that tour have been announced. Everyone at HeavyMusix wishes him a strong recovery.",
+      "Source: Lambgoat, Blunt Magazine"
+    ]
+  },
+  {
+    date: "2026-11-30",
+    tag: "Releases",
+    title: "New metal releases this week: Iron Maiden's \"Somewhere in Time\" 40th anniversary vinyl and Parkway Drive live at the Sydney Opera House",
+    text: [
+      "Iron Maiden fans get the big one this Friday, December 4: a 40th anniversary pressing of \"Somewhere in Time\" on limited oxblood-colored vinyl, using the 2015 remaster. An Amazon-only version adds a full-size poster.",
+      "It is the warm-up for a much bigger release. The 10-LP box \"Iron Maiden: 50th Anniversary Studio Album Collection, Part One: 1980-1992\" gathers the band's first nine studio albums, from the 1980 debut through \"Fear of the Dark\", each on its own color of vinyl. It lands December 11, with the U.S. date set for January 8.",
+      "Also out December 4: Parkway Drive's \"Home - Live At The Sydney Opera House\" on Epitaph, recorded at their hometown show with a live orchestra and released alongside a concert film of the same name.",
+      "Source: Iron Maiden, Loudwire, Impericon Magazine"
+    ]
+  },
+  {
+    date: "2026-11-30",
+    tag: "Tours",
+    title: "Prong book nearly 40 dates for the summer 2027 \"Uprising\" tour of Europe and the UK",
+    text: [
+      "Prong are heading back across the Atlantic. Tommy Victor and company will take the \"Uprising\" tour across Europe and the UK from June 8, 2027 in Stuttgart to September 4 in Saarbrücken, close to 40 dates in all.",
+      "The run supports their self-titled new album, out since November 6 on Napalm Records and mixed and mastered by Andy Sneap. Victor has called it possibly the best Prong album yet.",
+      "Festival stops include Graspop Metal Meeting in Belgium on June 20, Into The Grave in the Netherlands, Headbangers Open Air in Germany, Tolminator in Slovenia, Motocultor in France and Rebellion in Manchester on August 25. The UK and Ireland leg runs August 23 to 31, from Southampton to London's Underworld, with stops in Bristol, Dublin, Belfast, Glasgow, Leeds and Nottingham. No North American dates have been announced.",
+      "Source: Lambgoat, ThePRP"
+    ]
+  },
+  {
+    date: "2026-11-30",
+    tag: "Throwback",
+    title: "On this day in metal: Nightwish release \"Imaginaerum\" (2011)",
+    text: [
+      "On November 30, 2011, Finland's Nightwish released their seventh studio album, \"Imaginaerum\", at home in Finland. Nuclear Blast put it out across the rest of Europe two days later, and Roadrunner handled North America.",
+      "The album came with a feature film of the same name, directed by Stobe Harju, built around the songs. It started fast: lead single \"Storytime\" went to No. 1 in Finland, and the album sold around 50,000 copies there within days of release.",
+      "It turned out to be the band's last album with singer Anette Olzon. Floor Jansen took over the following year.",
+      "Source: Louder, Blabbermouth"
+    ]
+  },
+  {
     date: "2026-11-29",
     tag: "News",
     title: "Founding guitarist Chris Garza leaves Suicide Silence after 24 years",
