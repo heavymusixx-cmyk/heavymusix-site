@@ -24,7 +24,7 @@ Fixes and improvements toward this standard never need approval.
 
 ## Real music only (owner, Nov 29, 2026: "a hard rule forever")
 
-No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio Show, clips, band pages, news features, Band of the day or the store. Songs must be written and performed by real people (normal studio tools are fine; AI-generated songs, vocals, instruments, lyrics and voice clones are not). Robots never queue, feature or write up an AI-generated song or "band"; if one is found, flag it to the owner so he can pull it. The rule is stated on about.html and submit.html and in every band contract (document 1 section 7.4).
+No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio Show, clips, band pages, news features, Band of the day or the store. Songs must be written and performed by real people (normal studio tools are fine; AI-generated songs, vocals, instruments, lyrics and voice clones are not). Robots never queue, feature or write up an AI-generated song or "band"; if one is found, flag it to the owner, saying whether the evidence is obvious or only a suspicion. How a flagged song is handled (owner decision #5, Nov 29, 2026): obvious evidence (credits or descriptions naming an AI music generator, or the "band" admits it) = pull it right away; only a suspicion (warning signs such as no real members, no live shows, a flood of releases) = ask the band privately first to show how it was made, and pull it only if they can't or won't. The rule is stated on about.html and submit.html and in every band contract (document 1 section 7.4).
 
 ## Brand lines (owner, Nov 26, 2026)
 
