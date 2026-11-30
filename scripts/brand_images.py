@@ -84,4 +84,10 @@ im = canvas(1500, 500)
 words(im, [[("Heavy", BONE), ("Musix", RED)]], 230, 750, 230, maxw=1200)
 small(im, "WHERE EVERY METALHEAD AND BAND BELONGS", 36, 750, 400, spacing=.18)
 im.save("images/brand/banner.png")
+
+# YouTube channel banner: 2560x1440, everything inside the 1546x423 middle strip every device shows
+im = canvas(2560, 1440)
+words(im, [[("Heavy", BONE), ("Musix", RED)]], 240, 1280, 660, maxw=1300)
+small(im, "WHERE EVERY METALHEAD AND BAND BELONGS", 40, 1280, 830, spacing=.18)
+im.save("images/brand/youtube-banner.png")
 print("brand images written")
