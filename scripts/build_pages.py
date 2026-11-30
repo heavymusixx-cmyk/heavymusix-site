@@ -284,6 +284,16 @@ catalog = load_json("show/catalog.json", [])
 _roots_vids = {x.get("v") for x in load_json("show/roots.json", [])}
 catalog = [x for x in catalog if x.get("v") not in _roots_vids]   # classical/jazz never on the site
 UNPLAYABLE = {x["v"] for x in load_json("show/unplayable.json", {"songs": []}).get("songs", [])}
+SONGINFO = load_json("show/songinfo.json", {})
+
+
+def song_meta(v):
+    """Album and year, ONLY when checked against a second source ("ok": true). The automatic lookup
+    has known mistakes (e.g. Master of Puppets listed on the 1991 album), so unchecked entries never show."""
+    i = SONGINFO.get(v) or {}
+    if not i.get("ok") or not i.get("al"):
+        return ""
+    return f'{i["al"]} ({i["y"]})' if i.get("y") else i["al"]
 try:
     _HIST_FOR_BANDS = js_data("history.js", "HISTORY")
 except Exception:
@@ -333,13 +343,17 @@ for key, b in bands.items():
                  + "".join(f'<li><a href="history/{esc(hk)}.html">{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
                            f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[:6])
                  + "</ul>") if _hist else ""
-    links = {k: v for k, v in (b.get("links") or {}).items() if v}
+    # Owner's rule (Nov 29, 2026): "Bands first with me only." Outside links (band site, Bandcamp, socials)
+    # show ONLY for bands with a signed HeavyMusix merch deal ("merch_deal": true in show/bands.json).
+    links = {k: v for k, v in (b.get("links") or {}).items() if v} if b.get("merch_deal") else {}
     link_html = "".join(f'<a class="btn ghost" href="{esc(v)}">{esc("Band merch" if k == "merch" else k.capitalize())}</a>'
                         for k, v in links.items())
     on_eps = [e for e in live if any(s.get("b") == key for s in e.get("songs", []))]
     song_list = "".join(
         f'<li>{play_button(s["v"], b["name"] + " – " + s["t"])}'
-        f'<span class="sinfo"><strong>{esc(s["t"])}</strong></span></li>' for s in songs)
+        f'<span class="sinfo"><strong>{esc(s["t"])}</strong>'
+        + (f' <span class="muted">from {esc(song_meta(s["v"]))}</span>' if song_meta(s["v"]) else '')
+        + '</span></li>' for s in songs)
     body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">{'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
