@@ -85,7 +85,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 57
+  "songs": 58
  },
  "the-zenith-passage": {
   "name": "The Zenith Passage",
@@ -1174,7 +1174,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 0
  },
  "make-them-suffer": {
   "name": "Make Them Suffer",
@@ -1504,7 +1504,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 0
  },
  "godflesh": {
   "name": "Godflesh",
@@ -1856,7 +1856,7 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 0
  },
  "clutch": {
   "name": "Clutch",
@@ -1889,10 +1889,21 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 0
  },
  "paleface-swiss": {
   "name": "PALEFACE SWISS",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "darkest-hour": {
+  "name": "Darkest Hour",
   "city": "",
   "region": "",
   "country": "",

@@ -29,7 +29,7 @@ AZ = dt.timezone(dt.timedelta(hours=-7))
 
 # Channel names that are not the band's own name
 ALIASES = {
-    "Jinjer Metal Band": "Jinjer", "Jinjer Metal Band and Napalm Records": "Jinjer",
+    "Jinjer Metal Band": "Jinjer", "Jinjer Metal Band and Napalm Records": "Jinjer", "darkesthourdudes": "Darkest Hour",
     "Dr. Otep Shamaya, Esquire": "Otep", "Cryptopsy Official": "Cryptopsy", "OfficialClutch": "Clutch", "Orbit Culture Official": "Orbit Culture",
     "HAVOKband": "Havok", "Spiritbox Official": "Spiritbox", "Annihilator Official": "Annihilator",
     "Diamond Head Official": "Diamond Head", "OfficialIcedEarth": "Iced Earth",
@@ -42,7 +42,7 @@ ALIASES = {
 }
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
-             "Ola Englund", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
+             "Ola Englund", "Nathan Cejas", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
 TITLE_FIX = {"EVILE": "Evile", "FEARED": "Feared", "Havok": "Havok", "Psycroptic": "Psycroptic", "Aggression": "Aggression"}
 
 
