@@ -1,0 +1,229 @@
+/*
+  HEAVYMUSIX: BAND SURVIVAL KIT TIPS
+  One tip a day (changes at midnight Arizona time), shown on series.html and the home page.
+  Each tip: id (never reused), cat, title, text (HeavyMusix's own words), src (only when the tip states a fact), added (YYYY-MM-DD).
+  Categories: save, make, protect, shows, tour, run.
+
+  QUALITY GATE (owner, Nov 30, 2026: tips must be useful, efficient and smart). Every tip, including the weekly robot's, must pass ALL of these or it stays out:
+   1. Useful: a band can act on it this week. No vague "work hard" advice.
+   2. Efficient: it saves the band money or time, makes money, or prevents a real loss.
+   3. Smart: every fact, number, rule or deadline is confirmed on two independent sources (pages copying each other count as one) and listed in src. No guessing.
+   4. Safe: general education, never legal or tax advice for a specific situation; contracts and taxes point to a pro. No genre labels, no paid placement, no AI music.
+   5. New: not a repeat or near-repeat of an existing tip.
+  New tips go at the END of the list so the daily order never jumps.
+*/
+var TIP_CATS = {
+  save:    "Save money",
+  make:    "Make money",
+  protect: "Protect your band",
+  shows:   "Booking and shows",
+  tour:    "Touring and gear",
+  run:     "Running the band"
+};
+
+var TIPS = [
+  {id:"s1", cat:"save", added:"2026-11-30", title:"Get studio-ready before the clock starts",
+   text:"Studio hours are where the money goes. Rehearse every song to a click and record rough demos at home first, and fix the arrangements there. Put fresh strings and drum heads on the day before, not on the studio's time."},
+  {id:"m1", cat:"make", added:"2026-11-30", title:"Drop merch on Bandcamp Fridays",
+   text:"On Bandcamp Fridays, Bandcamp waives its share of sales, so more of every dollar reaches the band. On a normal day it keeps 15% of digital sales (10% once you pass $5,000 in sales) and 10% of physical items, plus payment fees. Save new shirts, preorders and bundles for those Fridays.",
+   src:"Bandcamp help center, Billboard"},
+  {id:"p1", cat:"protect", added:"2026-11-30", title:"Fill out a split sheet the day you write the song",
+   text:"A split sheet is one page that says who wrote the song and what percentage each writer owns, signed by everyone in the room. Do it while everyone agrees and remembers. Years later, when the song finally earns money or a member leaves, that page ends the argument before it starts."},
+  {id:"b1", cat:"shows", added:"2026-11-30", title:"Know your deal before you load in",
+   text:"Shows usually pay one of three ways: a guarantee (a set amount), a door deal (a share of ticket money) or a versus deal (the guarantee or a share of the door, whichever is bigger). Get the deal, set time and set length in writing. An email counts. \"We'll take care of you\" is not a deal."},
+  {id:"t1", cat:"tour", added:"2026-11-30", title:"Photograph every piece of gear with its serial number",
+   text:"Make a list of every instrument, amp, pedal and mic, with serial numbers and photos, and keep it in your band's shared folder. If gear gets stolen, you can hand the police and pawn shops proof in minutes, and an insurance claim needs it anyway."},
+  {id:"r1", cat:"run", added:"2026-11-30", title:"Give every member a job",
+   text:"Bands stall when everyone thinks someone else is handling it. Assign owners: booking, money, merch, socials, gear and van. One person owns each job and reports at the band meeting. It spreads the work and makes it obvious when something is falling through."},
+
+  {id:"s2", cat:"save", added:"2026-11-30", title:"Split a rehearsal room with another band",
+   text:"Sharing a room with a band that practices on different nights can cut your rent a lot. Put the schedule, the rent split and the rules for gear and locks in writing before anyone moves in. Lock up your own small gear like pedals, mics and cymbals."},
+  {id:"m2", cat:"make", added:"2026-11-30", title:"Take cards at the merch table",
+   text:"Plenty of fans don't carry cash, and \"I'll buy it online later\" usually means never. Bring a phone card reader and a printed QR code to your store, and post clear prices big enough to read in a dark club. Card fees cost less than the sales you lose without them."},
+  {id:"p2", cat:"protect", added:"2026-11-30", title:"Put the band agreement in writing",
+   text:"Write down who owns the band name, the logo, the shared gear and the band fund, how money gets split, and what happens if someone quits or gets kicked out. Every member signs it. It feels awkward now, but it's far worse to sort out in the middle of a breakup. Have a music lawyer look it over when you can."},
+  {id:"b2", cat:"shows", added:"2026-11-30", title:"Advance every show",
+   text:"A few days out, email the venue or promoter to confirm load-in time, set time and length, shared gear, the merch split, parking and the guest list. Bands that advance their shows get fewer surprises, and promoters remember who made their night easy."},
+  {id:"t2", cat:"tour", added:"2026-11-30", title:"Never leave gear visible in the van overnight",
+   text:"Gear theft from band vans is one of the most common ways tours fall apart. Take the expensive gear into the hotel or house, park under lights where you can see the van, and cover or lock whatever stays. A cheap tracker hidden in a road case is worth it."},
+  {id:"r2", cat:"run", added:"2026-11-30", title:"Open a separate band bank account",
+   text:"Never run band money through someone's personal account. A separate account keeps show pay, merch money and expenses clean, makes splits easy to prove, and saves you a headache at tax time. Two members can sign off on big spends."},
+
+  {id:"s3", cat:"save", added:"2026-11-30", title:"Track every expense from day one",
+   text:"Snap a photo of every receipt (strings, gas, rehearsal rent, printing, studio) and log it in one shared spreadsheet the same day. Write-offs you can't prove are write-offs you don't get. Ask a tax pro what counts for your band and where you live."},
+  {id:"m3", cat:"make", added:"2026-11-30", title:"Pitch your song on Spotify at least 7 days early",
+   text:"In Spotify for Artists you can pitch one upcoming, unreleased song to Spotify's playlist editors. If you pitch at least 7 days before release day, Spotify adds that song to your followers' Release Radar. Pitching doesn't guarantee an editorial playlist, but skipping it throws away free reach.",
+   src:"Spotify for Artists support (Pitching music; Getting music on Release Radar)"},
+  {id:"p3", cat:"protect", added:"2026-11-30", title:"Search your band name before you print anything",
+   text:"Before you put a name on shirts, a logo or a release, search it on the streaming services, on social media and in the USPTO trademark search (or your country's trademark office). Finding another band with your name after the merch is printed is the expensive way to learn."},
+  {id:"b3", cat:"shows", added:"2026-11-30", title:"Ask about the merch cut before you sign",
+   text:"Some venues take a percentage of merch sold in the building, and some have their own people sell it. Ask before you confirm the show, not at the table. Then price your merch so you still make money after the cut."},
+  {id:"t3", cat:"tour", added:"2026-11-30", title:"Check the van before you leave, not on the shoulder",
+   text:"Tires, oil, brakes, wipers, lights and a working spare, checked before the first drive. One breakdown can wipe out a tour's profit with tow bills, a missed show and a lost guarantee. Keep a jump starter and a basic tool kit in the van."},
+  {id:"r3", cat:"run", added:"2026-11-30", title:"Put everything on one shared band calendar",
+   text:"Shows, rehearsals, studio days, release dates and who's out of town all go on one calendar everyone can see on their phone. Most double-bookings and \"I didn't know\" fights disappear the week you start."},
+
+  {id:"s4", cat:"save", added:"2026-11-30", title:"Buy used gear the smart way",
+   text:"Used gear can save a lot of money. Meet in a public place, play it through an amp before you pay, and check the serial number online for stolen-gear reports when you can. Ask the seller for a receipt or a written bill of sale with their name and the serial number on it."},
+  {id:"m4", cat:"make", added:"2026-11-30", title:"Collect fan emails at every show",
+   text:"Followers on an app belong to the app, and an algorithm change can bury your posts overnight. An email list belongs to you. Put a QR code on the merch table and a sign-up sheet by the stage, and send fans something worth opening: new music, show dates, first dibs on merch."},
+  {id:"p4", cat:"protect", added:"2026-11-30", title:"Register your copyrights, and on time",
+   text:"Your song is copyrighted the moment it's recorded or written down. In the US, though, you generally have to register it with the Copyright Office before you can sue someone for stealing it. To be able to claim statutory damages and attorney's fees, register before the infringement starts or within 3 months of release.",
+   src:"US Copyright Act, 17 U.S.C. sections 411 and 412; Authors Guild"},
+  {id:"b4", cat:"shows", added:"2026-11-30", title:"Settle up before you leave the venue",
+   text:"At the end of the night, find the person paying you, ask to see the count if you're on a door deal, and get paid before you load out. Write down the numbers and who paid you. Chasing money by email a week later rarely works."},
+  {id:"t4", cat:"tour", added:"2026-11-30", title:"Set a daily tour budget",
+   text:"Work out gas, food and a place to sleep per day before you leave, and keep a band float for it. A buy-on, an expensive hotel or a long drive will blow the budget, and you want to know that before you agree to it, not after."},
+  {id:"r4", cat:"run", added:"2026-11-30", title:"Hold a short weekly band meeting",
+   text:"Fifteen minutes, same time every week, with a short list: money, upcoming shows, releases, and who's doing what before next week. Decisions made at practice between songs get forgotten. Decisions written down at a meeting get done."},
+
+  {id:"s5", cat:"save", added:"2026-11-30", title:"Share gear on multi-band bills",
+   text:"When several bands play the same night, ask the promoter and the other bands about sharing a drum kit and bass rig. It means less to haul, faster changeovers and fewer trips. Agree ahead of time who brings what and what's off limits, like snares, cymbals and pedals."},
+  {id:"m5", cat:"make", added:"2026-11-30", title:"Spotify only pays once a track hits 1,000 streams a year",
+   text:"Since April 2024, a track has to reach at least 1,000 streams in the past 12 months (plus a minimum number of different listeners) before Spotify pays recorded royalties on it. Push your strongest songs hard instead of spreading thin across a dozen tracks nobody finds.",
+   src:"Spotify for Artists support (Track monetization eligibility), Spotify newsroom"},
+  {id:"p5", cat:"protect", added:"2026-11-30", title:"Give every recording its own ISRC",
+   text:"An ISRC is a 12-character code that identifies one recording, and every version needs its own: a radio edit, a live take or a remix each gets a new one. Streaming services and royalty groups use it to count plays and pay the right people. Most distributors assign ISRCs for you, so check before release and keep a list.",
+   src:"IFPI, US ISRC agency (usisrc.org)"},
+  {id:"b5", cat:"shows", added:"2026-11-30", title:"Think hard before pay-to-play",
+   text:"Some shows ask bands to buy tickets up front or presell a quota, and make the band pay what's left unsold. Ask exactly what you get for it: the slot, the crowd, the pay. If the band takes all the risk and gets none of the reward, it's not an opportunity."},
+  {id:"t5", cat:"tour", added:"2026-11-30", title:"Pack a show survival kit",
+   text:"Spare cables, strings, picks, sticks, a drum key, batteries, fuses, gaffer tape, a multi-tool and a power strip, all in one labeled case that never leaves the van. The show where something breaks is the one that matters."},
+  {id:"r5", cat:"run", added:"2026-11-30", title:"Get a band email and a domain",
+   text:"A band email at your own domain looks professional to bookers and press, and it stays with the band if a member leaves. Forward it to whoever handles booking. Keep the logins in a password manager the band can share."},
+
+  {id:"s6", cat:"save", added:"2026-11-30", title:"Print merch in smart runs",
+   text:"Don't tie up the band's cash in boxes of shirts in sizes nobody buys. Track what sells at every show by design and size, reorder your best sellers, and test new designs in small runs first. Cash sitting in boxes can't pay for gas or studio time."},
+  {id:"m6", cat:"make", added:"2026-11-30", title:"Sell bundles, not just single items",
+   text:"Pair a shirt with a CD or a download code, or two items with a sticker, at a price slightly under buying them separately. Bundles raise the average sale, move slower items, and make a fan feel like they got a deal."},
+  {id:"p6", cat:"protect", added:"2026-11-30", title:"Covers need the right license",
+   text:"Playing a cover live is usually covered by the venue's licenses. Releasing one is different. Mark it as a cover and credit the original writers. In the US, downloads and physical copies need a mechanical license, which many distributors can arrange, while streaming services pay the songwriters themselves. A music video of a cover needs separate permission.",
+   src:"CD Baby support, Songtrust, US Copyright Act section 115"},
+  {id:"b6", cat:"shows", added:"2026-11-30", title:"Write booking emails people actually read",
+   text:"Keep it short: band name, hometown, the date you want, how many people you can realistically bring, links to your two or three best songs, and one live video. Bookers get piles of emails. The short, clear ones get answers."},
+  {id:"t6", cat:"tour", added:"2026-11-30", title:"Count merch before and after every show",
+   text:"Count every item by design and size when you set up and again when you pack up. The difference has to match the money. It catches mistakes and theft, and it shows you exactly what to reorder before you run out of your best seller."},
+  {id:"r6", cat:"run", added:"2026-11-30", title:"Keep one shared folder with everything",
+   text:"Logo files, high-res photos, a short and a long bio, your stage plot, input list, lyrics, signed agreements and the gear list, all in one cloud folder. When a promoter or blog asks for something, you can send it in two minutes instead of two days."},
+
+  {id:"s7", cat:"save", added:"2026-11-30", title:"Know what every platform takes",
+   text:"Distributors charge in different ways: a yearly fee, a fee per release, or a percentage of your earnings. The cheapest one depends on how often you release and how much you earn. Read the fee page before signing up, and read it again every year."},
+  {id:"m7", cat:"make", added:"2026-11-30", title:"Join a PRO and The MLC",
+   text:"Songwriting money doesn't find you on its own. Join a performing rights organization (ASCAP or BMI in the US, PRS in the UK, GEMA in Germany) and register every song with its writers and splits. In the US, also register with The MLC to collect streaming mechanical royalties. Keep names and splits identical everywhere.",
+   src:"The MLC, Hypebot"},
+  {id:"p7", cat:"protect", added:"2026-11-30", title:"Get your logo ownership in writing",
+   text:"When an artist designs your logo or album art, the artist usually owns the copyright unless it's transferred to you in writing. Get a signed agreement that says the band owns the design and can use it on merch forever. Do it before you print the first shirt."},
+  {id:"b7", cat:"shows", added:"2026-11-30", title:"Build a one-page EPK",
+   text:"An EPK (electronic press kit) is the band's resume: a short bio, two or three songs, a live video, good photos, past shows, your socials and one contact email. Put it on one web page so you can send a single link to every booker and blog."},
+  {id:"t7", cat:"tour", added:"2026-11-30", title:"Get a real phone number for every show",
+   text:"Before tour, collect a day-of phone number for every venue or promoter, not just an email. When you're lost, late or the van breaks down two hours out, an inbox nobody checks on show day won't help you."},
+  {id:"r7", cat:"run", added:"2026-11-30", title:"Have a stage plot and input list ready",
+   text:"A stage plot is a simple drawing of where everyone stands and what gear goes where. The input list shows every mic and line the sound engineer needs to plug in. Send both when you advance the show. Sound checks go faster and you sound better."},
+
+  {id:"s8", cat:"save", added:"2026-11-30", title:"Route tours to keep drives short",
+   text:"Gas and places to sleep eat most tour budgets. Book the strongest dates first, then fill the days between them with towns close together instead of zigzagging. Ask promoters and other bands about places to stay. A floor and a shower beat a hotel bill."},
+  {id:"m8", cat:"make", added:"2026-11-30", title:"Register with SoundExchange for digital radio",
+   text:"In the US, internet and satellite radio pay royalties to the people who own and perform the recording, and SoundExchange collects them. If your band owns its recordings, register as both the artist and the rights owner, or that money can sit unclaimed.",
+   src:"SoundExchange, Hypebot"},
+  {id:"p8", cat:"protect", added:"2026-11-30", title:"Clear samples before release",
+   text:"Using a piece of someone else's recording, even a few seconds, usually needs permission from two owners: whoever owns the recording and whoever owns the song. Get both before release, or build the part from scratch yourself. Pulling a song after it's out costs far more."},
+  {id:"b8", cat:"shows", added:"2026-11-30", title:"Track your draw",
+   text:"Your draw is how many people come to see your band, and it's the first thing bookers ask about. Count it honestly at every show: ask the door person, use a promo code or a guest list. Real numbers get you better slots and better pay."},
+  {id:"t8", cat:"tour", added:"2026-11-30", title:"Ask about insurance before tour",
+   text:"Personal home or renter's policies may not cover gear used for paid work, and some venues ask bands for liability coverage. Ask an insurance agent what covers your gear, your van and your band before you go. Small costs now beat losing everything later."},
+  {id:"r8", cat:"run", added:"2026-11-30", title:"Plan releases backwards from release day",
+   text:"Pick the release date, then count backwards: final masters and artwork done, upload to your distributor several weeks ahead, Spotify pitch at least 7 days before, preorders and announcement before that. Rushed releases lose their best shot at playlists and press."},
+
+  {id:"s9", cat:"save", added:"2026-11-30", title:"Record smart: track what you can at home",
+   text:"Many bands save money by tracking guitars direct or demos at home, then paying a pro for drums, mixing and mastering, where a real room and ears matter most. Agree on the plan with your engineer first so your home files work in their studio."},
+  {id:"m9", cat:"make", added:"2026-11-30", title:"Keep your music ready for sync",
+   text:"Sync is music in shows, games, ads and trailers. If your band owns both the recording and the song, you can say yes fast, and fast is what music supervisors need. Keep clean instrumentals, a split sheet, signed band approval and contact info ready to send."},
+  {id:"p9", cat:"protect", added:"2026-11-30", title:"Get permission to use photos",
+   text:"The photographer usually owns the copyright to their photos, even photos of your band. Get written permission before you put a photo on merch, posters or ads, and credit the photographer where they ask. A short email agreement beats a takedown or a bill."},
+  {id:"b9", cat:"shows", added:"2026-11-30", title:"Show up early, finish on time",
+   text:"Be loaded in when you said you would, and get off stage on time even if the crowd wants more. Sound crews and bookers talk to each other. A reputation for being easy to work with gets you booked again."},
+  {id:"t9", cat:"tour", added:"2026-11-30", title:"Check border rules months ahead",
+   text:"Playing in another country can take work permits, visas or special paperwork for the band and its gear, and the rules change. Check each country's official government pages well ahead of time. Getting turned away at the border costs the show and the trip."},
+  {id:"r9", cat:"run", added:"2026-11-30", title:"Claim your artist profiles",
+   text:"Claim your band on Spotify for Artists, Apple Music for Artists and YouTube as soon as your first release is out. You get your stats, control of your photo and bio, and tools like Spotify pitching. Check your credits a couple of weeks after every release."},
+
+  {id:"s10", cat:"save", added:"2026-11-30", title:"Make your own flyers and content",
+   text:"Free design apps and a phone camera can cover most of what a band needs: show flyers, release posts and short live clips. Make one template in your band's colors and fonts and reuse it. Save paid designers for the logo and album art."},
+  {id:"m10", cat:"make", added:"2026-11-30", title:"Give superfans a way to back you monthly",
+   text:"Some fans want to do more than buy one shirt. A fan subscription or membership (Bandcamp and Patreon both offer one) lets them pay monthly for demos, early releases and behind-the-scenes posts. Even a small group of steady backers can cover rehearsal rent."},
+  {id:"p10", cat:"protect", added:"2026-11-30", title:"Spot the contract red flags",
+   text:"Be careful with any deal that lasts forever, grabs rights \"throughout the universe,\" takes a cut of everything you earn, gives you no way to check their math, or has no way out. Never sign the same day. Have a music lawyer read it first. It costs far less than a bad deal."},
+  {id:"b10", cat:"shows", added:"2026-11-30", title:"Promote your own shows",
+   text:"Never assume the venue will fill the room. Make one clean flyer with the date, venue, time and ticket link, post it more than once, tag the venue and the other bands, and personally invite people. Promoters book bands that bring a crowd."},
+  {id:"t10", cat:"tour", added:"2026-11-30", title:"Build tours around anchor dates",
+   text:"Lock in the best-paying or biggest shows first. Those are your anchors. Then fill in the nights between them. A tour planned around anchors pays for itself more often than one booked in calendar order."},
+  {id:"r10", cat:"run", added:"2026-11-30", title:"Agree on money splits before money shows up",
+   text:"Decide now how much of every payday goes into the band fund for gas, merch and recording, and how the rest gets split. Write it down and have everyone sign. Money fights start when the first real check arrives and nobody agreed on anything."}
+];
+
+/* Day number in Arizona time (UTC-7, no daylight saving). */
+function hmxTipDay(){ return Math.floor((Date.now() - 7*3600e3) / 864e5); }
+function hmxTipToday(){
+  var start = Math.floor(Date.UTC(2026,10,30) / 864e5);   // Nov 30, 2026 = first tip
+  var n = ((hmxTipDay() - start) % TIPS.length + TIPS.length) % TIPS.length;
+  return TIPS[n];
+}
+function hmxEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+
+/* Tip of the day card. compact = home page version with a link to the full kit. */
+function renderTipOfDay(el, compact){
+  if (!el) return;
+  var t = hmxTipToday();
+  el.innerHTML = '<div class="card tipday"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p>' +
+    '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
+    (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') +
+    (compact ? '<div class="btns"><a class="btn ghost" href="series.html#tips">More tips for bands</a></div>' : '') +
+    '</div>';
+}
+
+/* Full tip library with category buttons and "Show more". */
+function renderTipLibrary(el){
+  if (!el) return;
+  var cat = 'all', shown = 0, STEP = 8;
+  var keys = Object.keys(TIP_CATS);
+  el.innerHTML = '<div class="tagbtns" role="group" aria-label="Show tips about">' +
+    '<button type="button" class="tagbtn on" aria-pressed="true" data-c="all">All tips</button>' +
+    keys.map(function(k){ return '<button type="button" class="tagbtn" aria-pressed="false" data-c="' + k + '">' + hmxEsc(TIP_CATS[k]) + '</button>'; }).join('') +
+    '</div><p class="muted" id="tipcount" aria-live="polite"></p><div class="grid tipgrid" id="tiplist"></div>' +
+    '<div class="btns"><button type="button" class="btn ghost" id="tipmore" hidden>Show more tips</button></div>';
+  var list = el.querySelector('#tiplist'), more = el.querySelector('#tipmore'), count = el.querySelector('#tipcount');
+  function items(){
+    var a = TIPS.slice().reverse().filter(function(t){ return cat === 'all' || t.cat === cat; });  // newest first
+    return a;
+  }
+  function card(t){
+    return '<div class="card" id="tip-' + hmxEsc(t.id) + '"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p><h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
+      (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
+  }
+  function draw(reset){
+    var a = items();
+    if (reset){ shown = 0; list.innerHTML = ''; }
+    var next = a.slice(shown, shown + STEP);
+    list.insertAdjacentHTML('beforeend', next.map(card).join(''));
+    shown += next.length;
+    count.textContent = a.length + (a.length === 1 ? ' tip' : ' tips') + (cat === 'all' ? '' : ' in ' + TIP_CATS[cat]);
+    more.hidden = shown >= a.length;
+    if (!more.hidden) more.textContent = 'Show more tips (' + (a.length - shown) + ' more)';
+  }
+  el.querySelectorAll('.tagbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      cat = b.dataset.c;
+      el.querySelectorAll('.tagbtn').forEach(function(x){ x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+      draw(true);
+    });
+  });
+  more.addEventListener('click', function(){ draw(false); });
+  draw(true);
+  /* A link to one tip (series.html#tip-p4) opens it even if it's past the first page. */
+  var h = location.hash.match(/^#tip-([a-z0-9]+)$/);
+  if (h){
+    while (!document.getElementById('tip-' + h[1]) && !more.hidden) draw(false);
+    var target = document.getElementById('tip-' + h[1]);
+    if (target) target.scrollIntoView();
+  }
+}

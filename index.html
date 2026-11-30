@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=63">
+<link rel="stylesheet" href="style.css?v=64">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusixradio/", "https://www.threads.com/@heavymusixradio", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -59,7 +59,7 @@
     <input type="search" name="q" placeholder="Find a band, song, city or story" aria-label="Search HeavyMusix">
     <button type="submit">Search</button>
   </form>
-  <nav class="jump" aria-label="On this page"><a href="#az">Arizona shows</a><a href="#news">Latest news</a><a href="newsletter.html">Email sign-up</a><a href="#history">Today in metal</a><a href="#botd-sec">Band of the day</a><a href="#soon">Coming soon</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#az">Arizona shows</a><a href="#news">Latest news</a><a href="newsletter.html">Email sign-up</a><a href="#history">Today in metal</a><a href="#tip-sec">Band tip</a><a href="#botd-sec">Band of the day</a><a href="#soon">Coming soon</a></nav>
 </div></section>
 
 <section id="az"><div class="wrap">
@@ -89,6 +89,11 @@
 </div></section>
 
 
+<section id="tip-sec"><div class="wrap">
+  <p class="kicker">Band Survival Kit: tip of the day</p>
+  <div id="hometip"><p class="muted">Loading today&rsquo;s tip&hellip;</p></div>
+</div></section>
+
 <section id="botd-sec"><div class="wrap">
   <p class="kicker">Band of the day</p>
   <div id="botd"><p class="muted">Loading today's band&hellip;</p></div>
@@ -112,6 +117,7 @@
 </div></footer>
 <script src="news.js?v=14"></script><script src="venues.js?v=2"></script><script src="shows.js?v=4"></script><script>renderShows(document.getElementById("azshows"),3)</script><script>renderLatest(document.getElementById("latest"))</script>
 <script src="history.js?v=1"></script>
+<script src="tips.js?v=1"></script><script>renderTipOfDay(document.getElementById("hometip"),true)</script>
 <script>
 (function(){
   var el=document.getElementById('tihist'); if(!el||!window.HISTORY) return;
