@@ -466,7 +466,7 @@ body = f"""<section class="hero"><div class="wrap">
   <h2 class="sub">Coming up</h2>
   {show_rows(later)}
   <p class="wupd">Playing a show in Arizona? Send the details to info@heavymusix.com.</p>
-  <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a></div>
+  <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a><a class="btn ghost" href="arizona-metal-tours.html">Tours coming to Arizona</a></div>
 </div></section>"""
 events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["bands"],
            "startDate": s["date"], "endDate": s["date"],
@@ -543,6 +543,78 @@ for key, items in sorted(HIST.items()):
     page(f"history/{key}.html", f"{label} in metal history: albums, birthdays and more | HeavyMusix",
          cut(f"What happened in metal on {label}: " + "; ".join(h["text"].rstrip(".") for h in items[:2]) + ".", 155), body, nav="index.html#history", image=f"og/history-{key}.png")
     pages.append((f"history/{key}.html", TODAY.isoformat()))
+
+# ---------------------------------------------------------------- album anniversaries (owner OK, Nov 29, 2026)
+# Built only from album years the band-page task has confirmed on multiple sources ("albums" in show/bands.json).
+# "rd" (full release date, YYYY-MM-DD) is optional; with it an album can show under "This week".
+MILESTONES = (10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60)
+wk_end = TODAY + datetime.timedelta(days=6)
+this_week, this_year = [], {}
+for key, b in bands.items():
+    if not os.path.exists(f"bands/{key}.html"):
+        continue
+    for a in b.get("albums") or []:
+        y = a.get("y")
+        if not isinstance(y, int) or not a.get("t"):
+            continue
+        age = TODAY.year - y
+        if age in MILESTONES:
+            this_year.setdefault(age, []).append((b["name"], key, a))
+            rd = a.get("rd") or ""
+            if len(rd) == 10:
+                try:
+                    md = datetime.date(TODAY.year, int(rd[5:7]), int(rd[8:10]))
+                    if TODAY <= md <= wk_end:
+                        this_week.append((md, age, b["name"], key, a))
+                except ValueError:
+                    pass
+def _alb_li(name, key, a, extra=""):
+    return (f'<li><a href="bands/{esc(key)}.html">{esc(name)}</a><span><strong>{esc(a["t"])}</strong> ({a["y"]})'
+            + (' &middot; Fan favorite' if a.get("top") else '') + extra + '</span></li>')
+ann_count = sum(len(v) for v in this_year.values())
+if True:
+    wk_html = ""
+    if this_week:
+        wk_html = ('<h2 class="sub">Turning a big number this week</h2><ul class="morenews">'
+                   + "".join(_alb_li(n, k, a, f' &middot; {age} years on {md.strftime("%B %-d")}') for md, age, n, k, a in sorted(this_week)) + '</ul>')
+    yr_html = "".join(
+        f'<h2 class="sub">{age} years old in {TODAY.year}</h2><ul class="morenews">'
+        + "".join(_alb_li(n, k, a) for n, k, a in sorted(this_year[age], key=lambda t: (not t[2].get("top"), t[0].lower())))
+        + '</ul>' for age in sorted(this_year, reverse=True))
+    body = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">Album anniversaries</p>
+  <h1>{('Metal albums turning ' + ', '.join(str(x) for x in sorted(this_year)[:3]) + (' and more' if len(this_year) > 3 else '') + ' in ' + str(TODAY.year)) if this_year else 'Metal album anniversaries'}</h1>
+  <p class="lead">Classic and modern metal records hitting big birthdays this year, from bands on HeavyMusix Radio. Every album and year is checked against multiple sources.</p>
+  {wk_html}
+  {yr_html or '<p>Album years are being added and double-checked band by band. Check back soon.</p>'}
+  <div class="btns"><a class="btn ghost" href="bands.html">Find a band</a><a class="btn ghost" href="index.html#history">Today in metal history</a></div>
+</div></section>"""
+    page("album-anniversaries.html", f"Metal album anniversaries {TODAY.year}" + (f": {ann_count} albums hitting big birthdays" if ann_count else "") + " | HeavyMusix",
+         cut(f"Metal albums hitting big birthdays in {TODAY.year}, from bands on HeavyMusix Radio.", 158), body, nav="news.html",
+         extra_head="" if ann_count else '<meta name="robots" content="noindex, follow">')
+    if ann_count:
+        pages.append(("album-anniversaries.html", TODAY.isoformat()))
+
+# ---------------------------------------------------------------- tours coming to Arizona (from band tour dates)
+AZ_TOWN = re.compile(r"\b(AZ|Arizona|Phoenix|Tempe|Mesa|Tucson|Scottsdale|Glendale|Chandler|Gilbert|Peoria|Flagstaff|Prescott|Bisbee|Surprise|Goodyear|Avondale|Yuma|Sedona)\b")
+az_tour = sorted(((t["d"], b["name"], key, t) for key, b in bands.items() if os.path.exists(f"bands/{key}.html")
+                  for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat() and AZ_TOWN.search(t.get("city", ""))),
+                 key=lambda x: (x[0], x[1].lower()))
+if True:
+    rows = "".join(f'<li><strong>{esc(fmt_date(d))}</strong><span><a href="bands/{esc(k)}.html">{esc(n)}</a> &middot; '
+                   f'{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span></li>' for d, n, k, t in az_tour)
+    body = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">Arizona metal</p>
+  <h1>Metal tours coming to Arizona</h1>
+  <p class="lead">Announced tour dates in Phoenix, Tempe, Tucson and the rest of Arizona from bands on HeavyMusix Radio, months ahead. Dates are checked against the band and the venue; always confirm with the venue before you go.</p>
+  {('<ul class="morenews">' + rows + '</ul>') if rows else '<p>Tour dates are being added and checked band by band. Meanwhile, see this week&rsquo;s shows.</p>'}
+  <div class="btns"><a class="btn ghost" href="arizona-metal-shows.html">Metal shows this week</a><a class="btn ghost" href="arizona.html">Arizona metal scene</a></div>
+</div></section>"""
+    page("arizona-metal-tours.html", "Metal tours coming to Phoenix and Arizona" + (f": {len(az_tour)} dates" if az_tour else "") + " | HeavyMusix",
+         cut("Upcoming metal tour dates in Arizona" + (f": {', '.join(n for _, n, _, _ in az_tour[:4])} and more." if az_tour else " from bands on HeavyMusix Radio."), 158), body, nav="arizona-metal-shows.html",
+         extra_head="" if az_tour else '<meta name="robots" content="noindex, follow">')
+    if az_tour:
+        pages.append(("arizona-metal-tours.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",

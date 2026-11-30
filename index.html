@@ -124,7 +124,7 @@
   el.innerHTML='<h2>'+esc(label)+' in metal</h2><ul class="morenews">'+list.slice(0,6).map(function(h){
     var ago=yr-h.year, who=h.band?' <a href="bands/'+esc(h.band)+'.html">Listen on HeavyMusix Radio</a>':'';
     return '<li><strong>'+h.year+' &middot; '+esc(h.type)+(ago>0?' &middot; '+ago+' years ago':'')+'</strong>'+(AZRE.test(h.text)?'<span class="azb">Arizona connection</span>':'')+'<span>'+esc(h.text)+who+'</span></li>';
-  }).join('')+'</ul><div class="btns"><a class="btn ghost" href="history/'+key+'.html">More from '+esc(label)+'</a></div>';
+  }).join('')+'</ul><div class="btns"><a class="btn ghost" href="history/'+key+'.html">More from '+esc(label)+'</a><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a></div>';
 })();
 </script>
 <script src="hmx.js?v=6"></script>
