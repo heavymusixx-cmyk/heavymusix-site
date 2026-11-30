@@ -43,7 +43,7 @@ var HMX = window.HMX || {};
       var h = '';
       if (!live.length){
         h += '<div class="card"><h3>No episodes yet</h3><p>Show #1 of the HeavyMusix Radio Show is being recorded now. When it drops, it will be right here with its full track list.</p>' +
-             '<p class="muted">New here? Follow <a href="https://www.instagram.com/heavymusixradio/">@heavymusixradio</a> to hear the moment Show #1 is live.</p></div>';
+             '<p class="muted">New here? Follow <a href="https://www.instagram.com/heavymusix/">@heavymusix</a> to hear the moment Show #1 is live.</p></div>';
       } else {
         h += '<div class="eplist">' + live.map(function(e){
           return '<article class="card ep"><p class="date"><a href="episodes/' + e.n + '.html">Show #' + e.n + '</a>' + (e.live ? ' &middot; ' + esc(e.live) : '') + '</p><h3>' + esc(e.title) + '</h3>' +

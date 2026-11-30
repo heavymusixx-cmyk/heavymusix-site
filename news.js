@@ -1171,7 +1171,7 @@ var NEWS = [
     text: [
       "Power metal takes over The Van Buren tonight: DragonForce, with Ensiferum and Rhapsody of Fire, Sunday Nov 15 at 7:30 PM.",
       "Coming up: Imminence with Dying Wish at The Van Buren on Nov 27, and Trivium at Arizona Financial Theatre on Dec 2.",
-      "Heading out? Tag @heavymusixradio in your show pics. Band submissions open soon. Follow @heavymusixradio for the date."
+      "Heading out? Tag @heavymusix in your show pics. Band submissions open soon. Follow @heavymusix for the date."
     ]
   },
   {
@@ -1191,7 +1191,7 @@ var NEWS = [
     text: [
       "HeavyMusix is being built in public, and this site is the new home base.",
       "HeavyMusix Radio is live right now on the home page. Coming soon: the Band Survival Kit animated comedy, HeavyMusix shirts and stickers, and features on hand-picked unsigned bands.",
-      "Follow @heavymusixradio on Instagram and Threads to see each piece as it lands."
+      "Follow @heavymusix on Instagram and Threads to see each piece as it lands."
     ]
   },
   {
@@ -1209,7 +1209,7 @@ var NEWS = [
     tag: "Bands",
     title: "Band submissions are opening soon",
     text: [
-      "Band submissions aren't open yet. We're finishing the legal setup first so every band is protected. When they open, we'll announce the date here and on @heavymusixradio. Please don't send anything until then.",
+      "Band submissions aren't open yet. We're finishing the legal setup first so every band is protected. When they open, we'll announce the date here and on @heavymusix. Please don't send anything until then.",
       "Unsigned metal band, anywhere in the world? When submissions open, you'll send a full album or EP, or at least 4 tracks, plus a bio, photos and contact info. Full details are on the Submit page.",
       "Every submission will be reviewed by hand, but not every band is selected, and reviews take time. It's free, always."
     ]

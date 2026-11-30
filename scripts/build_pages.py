@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=7"></script>
+<script src="hmx.js?v=8"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -118,7 +118,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 
 ORG = {"@type": "Organization", "name": "HeavyMusix", "url": SITE,
        "logo": {"@type": "ImageObject", "url": SITE + "og/default.png"},
-       "sameAs": ["https://www.instagram.com/heavymusixradio/", "https://www.threads.net/@heavymusixradio",
+       "sameAs": ["https://www.instagram.com/heavymusix/", "https://www.threads.net/@heavymusix",
                   "https://www.youtube.com/@HeavyMusix"]}
 HEAVY = {"@type": "Person", "name": "Heavy", "url": SITE + "about.html", "jobTitle": "Editor and DJ, HeavyMusix"}
 
@@ -229,7 +229,7 @@ for i, n in enumerate(news):
       <div class="date muted"><time datetime="{n['date']}">{fmt_date(n['date'])}</time> &middot; By <a href="about.html#heavy">Heavy</a> &middot; <a href="about.html#news-standards">How we write the news</a></div>
       <h1>{esc(n['title'])}</h1>
       {paras}
-      <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this story</button><a class="sharebtn" href="https://www.instagram.com/heavymusixradio/">Follow @heavymusixradio</a></div>
+      <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this story</button><a class="sharebtn" href="https://www.instagram.com/heavymusix/">Follow @heavymusix</a></div>
       {chips}
     </article>
     <h2 class="sub">More metal news</h2>

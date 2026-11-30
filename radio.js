@@ -12,8 +12,8 @@
      One opens at a time. Close with the X, Escape, a click outside, or by picking something. */
   var FOLLOW = [
     {k: 'email', name: 'Get the HeavyMusix email', note: 'Free, once a week. Unsubscribe any time with one click.', href: 'newsletter.html', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
-    {k: 'instagram', name: 'Instagram', note: '@heavymusixradio', href: 'https://www.instagram.com/heavymusixradio/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
-    {k: 'threads', name: 'Threads', note: '@heavymusixradio', href: 'https://www.threads.com/@heavymusixradio', icon: 'M16 12a4 4 0 1 1-1.2-2.8M16 9v4.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1'},
+    {k: 'instagram', name: 'Instagram', note: '@heavymusix', href: 'https://www.instagram.com/heavymusix/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
+    {k: 'threads', name: 'Threads', note: '@heavymusix', href: 'https://www.threads.com/@heavymusix', icon: 'M16 12a4 4 0 1 1-1.2-2.8M16 9v4.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1'},
     {k: 'youtube', name: 'YouTube', note: '@HeavyMusix', href: 'https://www.youtube.com/@HeavyMusix', icon: 'M8 5v14l11-7z'},
     {k: 'facebook', name: 'Facebook', note: 'Coming soon', href: '', icon: 'M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5a.5.5 0 0 1 .5-.5z'},
     {k: 'tiktok', name: 'TikTok', note: 'Coming soon', href: '', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
