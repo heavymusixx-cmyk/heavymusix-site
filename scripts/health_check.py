@@ -168,6 +168,16 @@ try:
                  + (": " + ", ".join(noc[:15]) if noc else "") + ".")
 except Exception as e:
     notes.append(f"Radio scroll check skipped ({e})")
+# YouTube playlists hold at most 5,000 songs (owner, Nov 29, 2026: warn at 4,500 so a "HeavyMusix Radio 2"
+# can be started and the site radio set to mix both playlists into one station).
+try:
+    size = len(json.load(open("show/catalog.json", encoding="utf-8"))) + len(json.load(open("show/roots.json", encoding="utf-8")))
+    if size >= 4500:
+        problems.append(f"HeavyMusix Radio has about {size} songs; YouTube's limit is 5,000 per playlist. Time to start HeavyMusix Radio 2 and have the site radio mix both.")
+    else:
+        notes.append(f"HeavyMusix Radio has about {size} of YouTube's 5,000-song playlist limit (warning at 4,500).")
+except Exception as e:
+    notes.append(f"Playlist size check skipped ({e})")
 cut = []
 for f in glob.glob("*.html") + glob.glob("*/*.html"):
     m = re.search(r'name="description" content="([^"]*)"', open(f, encoding="utf-8").read())
