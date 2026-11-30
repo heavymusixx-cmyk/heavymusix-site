@@ -338,14 +338,35 @@ for key, b in bands.items():
     more_place = (f'<h2 class="sub">More metal from {esc(_place_word)} on HeavyMusix Radio</h2><ul class="bandchips">'
                   + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:8])
                   + "</ul>") if _same_place and _place_word else ""
-    _hist = sorted(band_history.get(key, []), key=lambda t: t[1].get("year", 0))
+    _hist = sorted(band_history.get(key, []), key=lambda t: (t[0] != TODAY.strftime("%m-%d"), t[1].get("year", 0)))   # today's moment first
     hist_html = ('<h2 class="sub">' + esc(b['name']) + ' in metal history</h2><ul class="morenews">'
-                 + "".join(f'<li><a href="history/{esc(hk)}.html">{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
+                 + "".join(f'<li><a href="history/{esc(hk)}.html">{"On this day: " if hk == TODAY.strftime("%m-%d") else ""}{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
                            f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[:6])
                  + "</ul>") if _hist else ""
     # Owner's rule (Nov 29, 2026): "Bands first with me only." Outside links (band site, Bandcamp, socials)
     # show ONLY for bands with a signed HeavyMusix merch deal ("merch_deal": true in show/bands.json).
     links = {k: v for k, v in (b.get("links") or {}).items() if v} if b.get("merch_deal") else {}
+    # Discography (owner, Nov 29, 2026): every album with its year, oldest first; the band's most popular
+    # albums are marked "Fan favorite" in words (never color alone). Data: "albums": [{"t", "y", "top"}].
+    _albs = sorted([a for a in (b.get("albums") or []) if a.get("t")], key=lambda a: (a.get("y") or 9999, a["t"].lower()))
+    _alb_li = [f'<li><strong>{esc(a["t"])}</strong><span>{esc(str(a.get("y") or ""))}'
+               + (' &middot; Fan favorite' if a.get("top") else '') + '</span></li>' for a in _albs]
+    _tops = [a for a in _albs if a.get("top")]
+    disc_html = ""
+    if _albs:
+        disc_html = ('<h2 class="sub">' + esc(b['name']) + ' albums, in order</h2>'
+                     + (f'<p>Most popular: {esc(", ".join(a["t"] + (" (" + str(a["y"]) + ")" if a.get("y") else "") for a in _tops))}.</p>' if _tops else '')
+                     + '<ul class="morenews">' + "".join(_alb_li[:8]) + '</ul>'
+                     + (f'<details><summary>Show all {len(_albs)} albums</summary><ul class="morenews">' + "".join(_alb_li[8:]) + '</ul></details>' if len(_alb_li) > 8 else ''))
+    # Tour dates (owner, Nov 29, 2026): upcoming shows only, with the date they were last checked.
+    # No ticket links (owner's no-outside-links rule). Data: "tour": [{"d": "YYYY-MM-DD", "city", "venue"}], "tour_checked".
+    _tour = sorted([t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()], key=lambda t: t["d"])
+    tour_html = ""
+    if _tour:
+        _tli = [f'<li><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span></li>' for t in _tour]
+        tour_html = ('<h2 class="sub">' + esc(b['name']) + ' tour dates</h2><ul class="morenews">' + "".join(_tli[:10]) + '</ul>'
+                     + (f'<details><summary>Show all {len(_tli)} dates</summary><ul class="morenews">' + "".join(_tli[10:]) + '</ul></details>' if len(_tli) > 10 else '')
+                     + (f'<p class="wupd">Dates checked {esc(fmt_date(b["tour_checked"]))}. Always confirm with the venue before you go.</p>' if b.get("tour_checked") else ''))
     link_html = "".join(f'<a class="btn ghost" href="{esc(v)}">{esc("Band merch" if k == "merch" else k.capitalize())}</a>'
                         for k, v in links.items())
     on_eps = [e for e in live if any(s.get("b") == key for s in e.get("songs", []))]
@@ -362,6 +383,8 @@ for key, b in bands.items():
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <h2 class="sub">{len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</h2>
   <ul class="songs">{song_list}</ul>
+  {tour_html}
+  {disc_html}
   {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:8]) + '</ul>') if story_bands.get(key) else ''}
   {hist_html}
   {more_place}
