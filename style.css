@@ -706,3 +706,18 @@ ul.shows li[hidden]{display:none}
 .lb-icon{display:inline-block;transition:transform .2s}
 @media (prefers-reduced-motion:reduce){.lb-icon{transition:none}}
 .listenbox>ul.songs{margin-top:14px}
+
+/* Shorter pages (owner, Dec 1, 2026): venue details and extra lists open with one tap */
+details.vdet{display:block;margin-top:6px}
+details.vdet>summary{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;cursor:pointer;list-style:none;border:1px solid var(--blood-text);background:rgba(0,0,0,.45);color:var(--bone);font:600 15px/1 var(--text)}
+details.vdet>summary::-webkit-details-marker{display:none}
+details.vdet>summary::before{content:"\27A4\FE0E";display:inline-block;transition:transform .2s}
+details.vdet[open]>summary::before{transform:rotate(90deg)}
+details.vdet>summary:hover{color:var(--blood-text)}
+details.vdet>summary:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+details.vdet .vaddr{display:block;margin:8px 0 6px}
+details.vdet .vlinks{display:flex;flex-wrap:wrap;gap:8px}
+@media (prefers-reduced-motion:reduce){details.vdet>summary::before{transition:none}}
+details.morebox{margin:6px 0 18px}
+details.morebox>summary{cursor:pointer;min-height:40px;display:inline-flex;align-items:center;color:var(--blood-text);font:600 16px/1.2 var(--text);text-decoration:underline}
+details.morebox>summary:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}

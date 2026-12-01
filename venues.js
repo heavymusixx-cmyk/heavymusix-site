@@ -34,8 +34,9 @@ function venueDetails(name){
   var e = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
   var full = v.address + ", " + v.city + ", AZ " + (v.zip || "");
   var maps = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(name + ", " + full);
-  return '<span class="vdet"><span class="vaddr">' + e(full.trim()) + '</span><span class="vlinks">' +
+  // Address, phone and Directions sit behind one tap (owner, Dec 1, 2026: shorter pages)
+  return '<details class="vdet"><summary>Address &amp; directions</summary><span class="vaddr">' + e(full.trim()) + '</span><span class="vlinks">' +
     (v.phone ? '<a class="vcall" href="tel:+1' + v.phone.replace(/\D/g, "") + '" aria-label="Call ' + e(name) + ' at ' + e(v.phone) + '">&#9742;&#xFE0E; ' + e(v.phone) + '</a>' : '') +
     '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' +
-    '</span></span>';
+    '</span></details>';
 }

@@ -356,15 +356,19 @@ for key, b in bands.items():
     else:
         _more_title = ""
     more_place = (f'<h2 class="sub">{esc(_more_title)} on HeavyMusix Radio</h2><ul class="bandchips">'
-                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:8])
+                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:4])
                   + "</ul>") if _same_place and _more_title else ""
     if b.get("region") == "Arizona":   # Arizona bands always point to the local scene (owner, Dec 1, 2026)
         more_place += '<div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal scene</a><a class="btn ghost" href="arizona-metal-shows.html">Arizona shows this week</a></div>'
     _hist = sorted(band_history.get(key, []), key=lambda t: (t[0] != TODAY.strftime("%m-%d"), t[1].get("year", 0)))   # today's moment first
     hist_html = ('<h2 class="sub">' + esc(b['name']) + ' in metal history</h2><ul class="morenews">'
                  + "".join(f'<li><a href="history/{esc(hk)}.html">{"On this day: " if hk == TODAY.strftime("%m-%d") else ""}{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
-                           f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[:6])
-                 + "</ul>") if _hist else ""
+                           f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[:3])
+                 + "</ul>"
+                 + (('<details class="morebox"><summary>More ' + esc(b['name']) + ' history</summary><ul class="morenews">'
+                     + "".join(f'<li><a href="history/{esc(hk)}.html">{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
+                               f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[3:6])
+                     + "</ul></details>") if len(_hist) > 3 else "")) if _hist else ""
     # Owner's rule (Nov 29, 2026): "Bands first with me only." Outside links (band site, Bandcamp, socials)
     # show ONLY for bands with a signed HeavyMusix merch deal ("merch_deal": true in show/bands.json).
     # Owner, Nov 29, 2026 (decision #2): a band that signed the FREE permission form ("permission_signed": true)
@@ -416,7 +420,7 @@ for key, b in bands.items():
   <ul class="songs">{song_list}</ul></details>
   {tour_html}
   {disc_html}
-  {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:8]) + '</ul>') if story_bands.get(key) else ''}
+  {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:3]) + '</ul>' + (('<details class="morebox"><summary>More ' + esc(b['name']) + ' news</summary><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[3:8]) + '</ul></details>') if len(story_bands.get(key, [])) > 3 else '')) if story_bands.get(key) else ''}
   {hist_html}
   {more_place}
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this band</button></div>
@@ -515,8 +519,8 @@ def venue_html(name):
     maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{name}, {full}", safe="")
     call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
             if v.get("phone") else "")
-    return (f'<span class="vdet"><span class="vaddr">{esc(full)}</span><span class="vlinks">{call}'
-            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a></span></span>')
+    return (f'<details class="vdet"><summary>Address &amp; directions</summary><span class="vaddr">{esc(full)}</span><span class="vlinks">{call}'
+            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a></span></details>')
 
 
 cities = sorted({s["city"] for s in shows})
@@ -527,7 +531,8 @@ body = f"""<section class="hero"><div class="wrap">
   <h2 class="sub">This week: {TODAY.strftime('%a, %b %-d')} to {(TODAY + datetime.timedelta(days=6)).strftime('%a, %b %-d')}</h2>
   {show_rows(this_week)}
   <h2 class="sub">Coming up</h2>
-  {show_rows(later)}
+  {show_rows(later[:10])}
+  {('<details class="morebox"><summary>Show ' + str(len(later) - 10) + ' more shows</summary>' + show_rows(later[10:]) + '</details>') if len(later) > 10 else ''}
   <p class="wupd">Playing a show in Arizona? Send the details to info@heavymusix.com.</p>
   <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a><a class="btn ghost" href="arizona-metal-tours.html">Tours coming to Arizona</a></div>
 </div></section>"""

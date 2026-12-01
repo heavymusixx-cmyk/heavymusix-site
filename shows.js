@@ -87,7 +87,7 @@ function renderShows(el, limit, more){
     var d = showDate(s.date), tonight = s.date === today, wknd = !tonight && showWeekendSoon(s.date, today);
     var badge = tonight ? '<span class="sbadge">Tonight</span>' : wknd ? '<span class="sbadge wk">This weekend</span>' : '';
     return '<li' + (tonight ? ' class="tonight"' : '') + '><span class="sdate"><b>' + d.md + '</b>' + (tonight ? 'Tonight' : d.dow) + '</span>' +
-      '<span class="sinfo">' + badge + '<strong>' + showEsc(s.bands) + '</strong><span>' + showEsc(s.venue) + ' &middot; ' + showEsc(s.city) + ', AZ</span>' + (typeof venueDetails === 'function' ? venueDetails(s.venue) : '') + '</span></li>';
+      '<div class="sinfo">' + badge + '<strong>' + showEsc(s.bands) + '</strong><span>' + showEsc(s.venue) + ' &middot; ' + showEsc(s.city) + ', AZ</span>' + (typeof venueDetails === 'function' ? venueDetails(s.venue) : '') + '</div></li>';
   }).join('') + '</ul>';
   if (!more || list.length <= more) return;
   var items = el.querySelectorAll('ul.shows > li'), shown = more;
