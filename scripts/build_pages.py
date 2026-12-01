@@ -330,14 +330,36 @@ for key, b in bands.items():
                              + (f" from {loc}" if loc else "")
                              + (". HeavyMusix Radio plays 1 song" if len(songs) == 1 else f". HeavyMusix Radio plays {len(songs)} of their songs")
                              + ". Hit play on any song below to hear it free, right here, while you keep browsing.")
+    # "More metal from ..." (owner, Dec 1, 2026: "from USA" is too broad): same city first, then same state or
+    # region (Arizona bands show "More Arizona metal"), and only then the country, written naturally ("the USA").
+    def _near(x):
+        if b.get("city") and x.get("city") == b.get("city") and x.get("region") == b.get("region"):
+            return 0
+        if b.get("region") and x.get("region") == b.get("region") and x.get("country") == b.get("country"):
+            return 1
+        if b.get("country") and x.get("country") == b.get("country"):
+            return 2
+        return 9
     _same_place = [k for k, x in bands.items() if k != key and x.get("songs")
-                   and any(c.get("b") == k for c in catalog)
-                   and ((b.get("city") and x.get("city") == b.get("city")) or (b.get("country") and x.get("country") == b.get("country")))]
-    _same_place.sort(key=lambda k: (not bands[k].get("merch_deal"), bands[k].get("city") != b.get("city"), bands[k]["name"].lower()))   # HeavyMusix bands first
-    _place_word = b.get("city") if b.get("city") and any(bands[k].get("city") == b.get("city") for k in _same_place[:1]) else b.get("country")
-    more_place = (f'<h2 class="sub">More metal from {esc(_place_word)} on HeavyMusix Radio</h2><ul class="bandchips">'
+                   and any(c.get("b") == k for c in catalog) and _near(x) < 9]
+    _same_place.sort(key=lambda k: (_near(bands[k]), not bands[k].get("merch_deal"), bands[k]["name"].lower()))   # closest first, then HeavyMusix bands
+    _tier = _near(bands[_same_place[0]]) if _same_place else 9
+    _same_place = [k for k in _same_place if _near(bands[k]) <= max(_tier, 1)] or _same_place
+    _the = {"USA": "the USA", "UK": "the UK", "Netherlands": "the Netherlands", "Czech Republic": "the Czech Republic",
+            "Philippines": "the Philippines", "United States": "the USA", "United Kingdom": "the UK"}
+    if _tier == 0:
+        _more_title = f"More metal from {b['city']}"
+    elif _tier == 1:
+        _more_title = f"More {b['region']} metal"
+    elif _tier == 2:
+        _more_title = f"More metal from {_the.get(b['country'], b['country'])}"
+    else:
+        _more_title = ""
+    more_place = (f'<h2 class="sub">{esc(_more_title)} on HeavyMusix Radio</h2><ul class="bandchips">'
                   + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:8])
-                  + "</ul>") if _same_place and _place_word else ""
+                  + "</ul>") if _same_place and _more_title else ""
+    if b.get("region") == "Arizona":   # Arizona bands always point to the local scene (owner, Dec 1, 2026)
+        more_place += '<div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal scene</a><a class="btn ghost" href="arizona-metal-shows.html">Arizona shows this week</a></div>'
     _hist = sorted(band_history.get(key, []), key=lambda t: (t[0] != TODAY.strftime("%m-%d"), t[1].get("year", 0)))   # today's moment first
     hist_html = ('<h2 class="sub">' + esc(b['name']) + ' in metal history</h2><ul class="morenews">'
                  + "".join(f'<li><a href="history/{esc(hk)}.html">{"On this day: " if hk == TODAY.strftime("%m-%d") else ""}{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
