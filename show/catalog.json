@@ -144,12 +144,6 @@
   "b": "jinjer"
  },
  {
-  "v": "MrmAyUXu-Cg",
-  "t": "Aethra",
-  "n": "Gorod",
-  "b": "gorod"
- },
- {
   "v": "vxHc2il8T-8",
   "t": "Wounds I've Made",
   "n": "Burn Eternal",
@@ -160,6 +154,12 @@
   "t": "Joseph",
   "n": "Falling In Reverse",
   "b": "falling-in-reverse"
+ },
+ {
+  "v": "MrmAyUXu-Cg",
+  "t": "Aethra",
+  "n": "Gorod",
+  "b": "gorod"
  },
  {
   "v": "MpVrOYQ57so",
@@ -2058,64 +2058,10 @@
   "b": "megadeth"
  },
  {
-  "v": "mP0-1urIlb8",
-  "t": "Lucretia",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "muoHUavIyMU",
-  "t": "This Was My Life",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "qfbcI5UMGAs",
-  "t": "We’ll Be Back",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "kfTcE89sBXU",
-  "t": "Mechanix",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "_KAFfjzWsjE",
-  "t": "I Don't Care",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "mAIdrXFJh1o",
-  "t": "Conquer Or Die",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "AgaeUV1Zj0k",
-  "t": "The Killing Road",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
-  "v": "bNVcktiS6C4",
-  "t": "Countdown To Extinction",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
   "v": "rAfC0vmwbhk",
   "t": "Bite the Pain",
   "n": "Death",
   "b": "death"
- },
- {
-  "v": "L8HhOMNrulE",
-  "t": "Tornado Of Souls",
-  "n": "Megadeth",
-  "b": "megadeth"
  },
  {
   "v": "ChBHghE29o4",
@@ -2130,28 +2076,40 @@
   "b": "watchtower"
  },
  {
+  "v": "y5L7dbYZ1gk",
+  "t": "Diminished To B",
+  "n": "Necrophagist",
+  "b": "necrophagist"
+ },
+ {
+  "v": "LECXm0kZujA",
+  "t": "Salt the Wound",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
   "v": "eCI2C8ibi5A",
   "t": "Trial of Traitors",
   "n": "Crypta",
   "b": "crypta"
  },
  {
-  "v": "CLtP8GYdpoY",
-  "t": "The Evil Has Landed",
-  "n": "Testament",
-  "b": "testament"
+  "v": "Fm9fLq4SKZs",
+  "t": "Home Back",
+  "n": "Jinjer",
+  "b": "jinjer"
  },
  {
-  "v": "YdgHleDy-ik",
-  "t": "King of Rock and Roll",
-  "n": "DIO",
-  "b": "dio"
+  "v": "YkaVO-eza3k",
+  "t": "The Hum",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
  },
  {
-  "v": "y5L7dbYZ1gk",
-  "t": "Diminished To B",
-  "n": "Necrophagist",
-  "b": "necrophagist"
+  "v": "hNaUw1huZeA",
+  "t": "The Celestial Antidote",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
  },
  {
   "v": "_zLVaI_NbjY",
@@ -2160,16 +2118,10 @@
   "b": "between-the-buried-and-me"
  },
  {
-  "v": "pbg7bIMxEcM",
-  "t": "Back Door Epoque",
-  "n": "Destrage",
-  "b": "destrage"
- },
- {
-  "v": "k0lXE1sbwD4",
-  "t": "Repentless",
-  "n": "Slayer",
-  "b": "slayer"
+  "v": "gCGYfG-Zggg",
+  "t": "I Am That Thirst",
+  "n": "Meshuggah",
+  "b": "meshuggah"
  },
  {
   "v": "OtyJNH3o6rI",
@@ -2178,28 +2130,16 @@
   "b": "f-k-ü"
  },
  {
+  "v": "55ISbbSopXA",
+  "t": "Hallowed Be Thy Name (2015 Remaster)",
+  "n": "Iron Maiden",
+  "b": "iron-maiden"
+ },
+ {
   "v": "kGNHwLicV2g",
   "t": "Cowboys from Hell",
   "n": "Pantera",
   "b": "pantera"
- },
- {
-  "v": "ieGmNnn_ytA",
-  "t": "Victim of Changes (Live)",
-  "n": "Judas Priest",
-  "b": "judas-priest"
- },
- {
-  "v": "0dZ6ufs5uCA",
-  "t": "Battle Ready",
-  "n": "Otep",
-  "b": "otep"
- },
- {
-  "v": "j4fOYBs9zJY",
-  "t": "Argonne Forest",
-  "n": "Watchtower",
-  "b": "watchtower"
  },
  {
   "v": "WVCsRxwBkDE",
@@ -2214,16 +2154,16 @@
   "b": "sepultura"
  },
  {
+  "v": "YdgHleDy-ik",
+  "t": "King of Rock and Roll",
+  "n": "DIO",
+  "b": "dio"
+ },
+ {
   "v": "BfDaJREgrw0",
   "t": "Oroborus",
   "n": "Gojira",
   "b": "gojira"
- },
- {
-  "v": "fLK0DgdZB5U",
-  "t": "One Night In the City",
-  "n": "DIO",
-  "b": "dio"
  },
  {
   "v": "o1cD17A3H0k",
@@ -2232,22 +2172,94 @@
   "b": "vader"
  },
  {
-  "v": "R2dPFBRSLOU",
-  "t": "Native Blood",
+  "v": "drISyzDT0Io",
+  "t": "Call Me A Symbol",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "WWCnUV2qocU",
+  "t": "Conspiring With the Damned",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "mP0-1urIlb8",
+  "t": "Lucretia",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "CLtP8GYdpoY",
+  "t": "The Evil Has Landed",
   "n": "Testament",
   "b": "testament"
  },
  {
-  "v": "up8taupsRwY",
-  "t": "Stabwound",
-  "n": "Necrophagist",
-  "b": "necrophagist"
+  "v": "L4uuOeut4CU",
+  "t": "The Bad Thing",
+  "n": "Periphery",
+  "b": "periphery"
  },
  {
-  "v": "eN0jFOynzUY",
-  "t": "High Speed Dirt",
-  "n": "Megadeth",
-  "b": "megadeth"
+  "v": "pbg7bIMxEcM",
+  "t": "Back Door Epoque",
+  "n": "Destrage",
+  "b": "destrage"
+ },
+ {
+  "v": "k0lXE1sbwD4",
+  "t": "Repentless",
+  "n": "Slayer",
+  "b": "slayer"
+ },
+ {
+  "v": "T422RlRw7yI",
+  "t": "A Sorrow-Filled Moon",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "5T7Xne4HG70",
+  "t": "The Spiraling Void",
+  "n": "The Faceless",
+  "b": "the-faceless"
+ },
+ {
+  "v": "0dZ6ufs5uCA",
+  "t": "Battle Ready",
+  "n": "Otep",
+  "b": "otep"
+ },
+ {
+  "v": "ieGmNnn_ytA",
+  "t": "Victim of Changes (Live)",
+  "n": "Judas Priest",
+  "b": "judas-priest"
+ },
+ {
+  "v": "we3uRu9cVwc",
+  "t": "The Age of Disinformation",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
+  "v": "hjh6Wn2qXeY",
+  "t": "Perennial",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "yUg99Ryrk00",
+  "t": "March of the Sycophants",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
+  "v": "EdRCmC1pxew",
+  "t": "Dead Seeds",
+  "n": "Lamb of God",
+  "b": "lamb-of-god"
  },
  {
   "v": "j0ohZcoeTs8",
@@ -2256,22 +2268,22 @@
   "b": "lazarus-a-d"
  },
  {
+  "v": "j4fOYBs9zJY",
+  "t": "Argonne Forest",
+  "n": "Watchtower",
+  "b": "watchtower"
+ },
+ {
+  "v": "up8taupsRwY",
+  "t": "Stabwound",
+  "n": "Necrophagist",
+  "b": "necrophagist"
+ },
+ {
   "v": "_XpjH8uH3dQ",
   "t": "The New Black",
   "n": "Every Time I Die",
   "b": "every-time-i-die"
- },
- {
-  "v": "wmQp6H3j284",
-  "t": "At the Cost of Pleasure",
-  "n": "Destrage",
-  "b": "destrage"
- },
- {
-  "v": "Za3R2Mdsqo4",
-  "t": "Vices",
-  "n": "Slayer",
-  "b": "slayer"
  },
  {
   "v": "X8aixHaubKs",
@@ -2286,46 +2298,40 @@
   "b": "protest-the-hero"
  },
  {
-  "v": "zMAYyimekGk",
-  "t": "Evil Eyes",
-  "n": "DIO",
-  "b": "dio"
- },
- {
-  "v": "_vxJTaUrbME",
-  "t": "L'enfant sauvage",
-  "n": "Gojira",
-  "b": "gojira"
- },
- {
   "v": "BMdhVpTfuAU",
   "t": "Wishing Well (2008 Remaster)",
   "n": "Black Sabbath",
   "b": "black-sabbath"
  },
  {
-  "v": "UUAQXMf2hp4",
-  "t": "March Of The Martyrs",
-  "n": "Otep",
-  "b": "otep"
+  "v": "muoHUavIyMU",
+  "t": "This Was My Life",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "A3bIRQetoSo",
+  "t": "Nightbringers",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "F-GBjyJFBVI",
+  "t": "Judgement (& Punishment)",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "Ya_Gwy_w3-M",
+  "t": "The Deity Misconception",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
  },
  {
   "v": "sZs2RjEpNcw",
   "t": "Godless Deceiver",
   "n": "Cryptopsy",
   "b": "cryptopsy"
- },
- {
-  "v": "gZkYB81FeDc",
-  "t": "Over the Wall",
-  "n": "Testament",
-  "b": "testament"
- },
- {
-  "v": "raSPfWK_Hu8",
-  "t": "My Green Neighbour",
-  "n": "Destrage",
-  "b": "destrage"
  },
  {
   "v": "gkjn2MUMFuI",
@@ -2340,28 +2346,34 @@
   "b": "dying-fetus"
  },
  {
+  "v": "fLK0DgdZB5U",
+  "t": "One Night In the City",
+  "n": "DIO",
+  "b": "dio"
+ },
+ {
+  "v": "_vxJTaUrbME",
+  "t": "L'enfant sauvage",
+  "n": "Gojira",
+  "b": "gojira"
+ },
+ {
+  "v": "qqX-k2aFma0",
+  "t": "All New Materials",
+  "n": "Periphery",
+  "b": "periphery"
+ },
+ {
   "v": "a_ITtP033RI",
   "t": "Battery (Remastered)",
   "n": "Metallica",
   "b": "metallica"
  },
  {
-  "v": "sm7SjWokC6I",
-  "t": "Dissident Aggressor",
-  "n": "Judas Priest",
-  "b": "judas-priest"
- },
- {
-  "v": "TnRZhLRv6eM",
-  "t": "Angel Of Death",
-  "n": "Slayer",
-  "b": "slayer"
- },
- {
-  "v": "CO5eQLy47ZI",
-  "t": "Wanderlust",
-  "n": "Every Time I Die",
-  "b": "every-time-i-die"
+  "v": "SacqOKJ_bn8",
+  "t": "Be Quick Or Be Dead (Bonus Track)",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
  },
  {
   "v": "2p2vnhR4EAw",
@@ -2370,10 +2382,40 @@
   "b": "decapitated"
  },
  {
-  "v": "ADu6Va8y3QU",
-  "t": "Holy Diver",
-  "n": "DIO",
-  "b": "dio"
+  "v": "R2dPFBRSLOU",
+  "t": "Native Blood",
+  "n": "Testament",
+  "b": "testament"
+ },
+ {
+  "v": "3vDOxfAs6ss",
+  "t": "Until the End",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "wmQp6H3j284",
+  "t": "At the Cost of Pleasure",
+  "n": "Destrage",
+  "b": "destrage"
+ },
+ {
+  "v": "7SWSaJzk58U",
+  "t": "Children of the Damned (2015 Remaster)",
+  "n": "Iron Maiden",
+  "b": "iron-maiden"
+ },
+ {
+  "v": "Za3R2Mdsqo4",
+  "t": "Vices",
+  "n": "Slayer",
+  "b": "slayer"
+ },
+ {
+  "v": "jgzxQA7KD1k",
+  "t": "My Last Nerve",
+  "n": "Exodus",
+  "b": "exodus"
  },
  {
   "v": "kt73lLGEOXE",
@@ -2382,10 +2424,52 @@
   "b": "funeral-dancer"
  },
  {
+  "v": "sDI6uBNbAkc",
+  "t": "Closed Eye Visuals",
+  "n": "Meshuggah",
+  "b": "meshuggah"
+ },
+ {
+  "v": "rYYFEYtXiz8",
+  "t": "The Sun Gave Me Ashes so I Sought Out the Moon",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "qfbcI5UMGAs",
+  "t": "We’ll Be Back",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "xf5f7VkN4hw",
+  "t": "Moonlight Equilibrium",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "UUAQXMf2hp4",
+  "t": "March Of The Martyrs",
+  "n": "Otep",
+  "b": "otep"
+ },
+ {
+  "v": "sm7SjWokC6I",
+  "t": "Dissident Aggressor",
+  "n": "Judas Priest",
+  "b": "judas-priest"
+ },
+ {
   "v": "EFv0tXSZnus",
   "t": "Flesh and the Power It Holds",
   "n": "Death",
   "b": "death"
+ },
+ {
+  "v": "wLBGnDUg7t8",
+  "t": "Hypocrites & Critics",
+  "n": "Jinjer",
+  "b": "jinjer"
  },
  {
   "v": "diNCLgEM1xM",
@@ -2394,10 +2478,22 @@
   "b": "lazarus-a-d"
  },
  {
-  "v": "i1PceyvqBlg",
-  "t": "Skin O' My Teeth (2004 Remastered)",
-  "n": "Megadeth",
-  "b": "megadeth"
+  "v": "Bqb6UKy7hU0",
+  "t": "XenoChrist",
+  "n": "The Faceless",
+  "b": "the-faceless"
+ },
+ {
+  "v": "CO5eQLy47ZI",
+  "t": "Wanderlust",
+  "n": "Every Time I Die",
+  "b": "every-time-i-die"
+ },
+ {
+  "v": "l-d96an1-Ek",
+  "t": "512",
+  "n": "Lamb of God",
+  "b": "lamb-of-god"
  },
  {
   "v": "1jpBdsEKxpo",
@@ -2412,10 +2508,154 @@
   "b": "fusion-bomb"
  },
  {
+  "v": "Bpo8VbR4xU8",
+  "t": "Into the Storm",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
   "v": "u9dy4a4Xs5Y",
   "t": "They Are 237",
   "n": "F.K.Ü.",
   "b": "f-k-ü"
+ },
+ {
+  "v": "7NtJKotSmMA",
+  "t": "New Gods, New Masters",
+  "n": "Revocation",
+  "b": "revocation"
+ },
+ {
+  "v": "U6pfJEieW2Y",
+  "t": "Swarm",
+  "n": "Meshuggah",
+  "b": "meshuggah"
+ },
+ {
+  "v": "n4GdaMWCF8A",
+  "t": "Strings Of Hypocrisy",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "k3Ziiq5-WoA",
+  "t": "Ragnarok",
+  "n": "Periphery",
+  "b": "periphery"
+ },
+ {
+  "v": "0k3I-Y1V1dw",
+  "t": "Exposed as a Liar",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "zMAYyimekGk",
+  "t": "Evil Eyes",
+  "n": "DIO",
+  "b": "dio"
+ },
+ {
+  "v": "hVxyJrVVpG8",
+  "t": "Mouth of Kala",
+  "n": "Gojira",
+  "b": "gojira"
+ },
+ {
+  "v": "kfTcE89sBXU",
+  "t": "Mechanix",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "bjGtBqP5rvY",
+  "t": "Receipt",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "S6HfZ4PJlwY",
+  "t": "Left Behind",
+  "n": "Slipknot",
+  "b": "slipknot"
+ },
+ {
+  "v": "q7baXE1MsC0",
+  "t": "Hello Death",
+  "n": "Decapitated",
+  "b": "decapitated"
+ },
+ {
+  "v": "OuFba4XhCNg",
+  "t": "Blacklist",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
+  "v": "gZkYB81FeDc",
+  "t": "Over the Wall",
+  "n": "Testament",
+  "b": "testament"
+ },
+ {
+  "v": "raSPfWK_Hu8",
+  "t": "My Green Neighbour",
+  "n": "Destrage",
+  "b": "destrage"
+ },
+ {
+  "v": "0kO8xqCe_qc",
+  "t": "Obeisant",
+  "n": "Cryptopsy",
+  "b": "cryptopsy"
+ },
+ {
+  "v": "TnRZhLRv6eM",
+  "t": "Angel Of Death",
+  "n": "Slayer",
+  "b": "slayer"
+ },
+ {
+  "v": "du4UwKVkQSU",
+  "t": "Give Me Liberty…Or Give Me Death",
+  "n": "Havok",
+  "b": "havok"
+ },
+ {
+  "v": "8u_oAhW6lN8",
+  "t": "Rogue",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "IcdlMBvMCjs",
+  "t": "Rational Gaze (Remastered 2006)",
+  "n": "Meshuggah",
+  "b": "meshuggah"
+ },
+ {
+  "v": "5CSx0o7qAHs",
+  "t": "Necrophagist - Extreme Unction (Live) [HQ]",
+  "n": "Ektonorth",
+  "b": "ektonorth"
+ },
+ {
+  "v": "_NYabS_axpI",
+  "t": "The Synthetic Sea",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "ucY0l-7auSo",
+  "t": "Still Corrupt",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
+  "v": "NL3lt71pD_0",
+  "t": "Fillthee",
+  "n": "Otep",
+  "b": "otep"
  },
  {
   "v": "15xlMohu9os",
@@ -2430,40 +2670,16 @@
   "b": "death"
  },
  {
-  "v": "q7baXE1MsC0",
-  "t": "Hello Death",
-  "n": "Decapitated",
-  "b": "decapitated"
+  "v": "lBWuLyIqUGQ",
+  "t": "Steal Away (The Night)",
+  "n": "Ozzy Osbourne",
+  "b": "ozzy-osbourne"
  },
  {
-  "v": "hVxyJrVVpG8",
-  "t": "Mouth of Kala",
-  "n": "Gojira",
-  "b": "gojira"
- },
- {
-  "v": "7NtJKotSmMA",
-  "t": "New Gods, New Masters",
-  "n": "Revocation",
-  "b": "revocation"
- },
- {
-  "v": "S6HfZ4PJlwY",
-  "t": "Left Behind",
-  "n": "Slipknot",
-  "b": "slipknot"
- },
- {
-  "v": "0kO8xqCe_qc",
-  "t": "Obeisant",
-  "n": "Cryptopsy",
-  "b": "cryptopsy"
- },
- {
-  "v": "SprY9eL8ZPg",
-  "t": "Shadow People",
-  "n": "Testament",
-  "b": "testament"
+  "v": "ttYYODfH-QY",
+  "t": "Invaders (2015 Remaster)",
+  "n": "Iron Maiden",
+  "b": "iron-maiden"
  },
  {
   "v": "k-HE3EGrAu4",
@@ -2472,58 +2688,40 @@
   "b": "lazarus-a-d"
  },
  {
-  "v": "xnS1Cbi9OSU",
-  "t": "13 Steps to Nowhere",
-  "n": "Pantera",
-  "b": "pantera"
- },
- {
-  "v": "NL3lt71pD_0",
-  "t": "Fillthee",
-  "n": "Otep",
-  "b": "otep"
- },
- {
-  "v": "du4UwKVkQSU",
-  "t": "Give Me Liberty…Or Give Me Death",
-  "n": "Havok",
-  "b": "havok"
- },
- {
-  "v": "5CSx0o7qAHs",
-  "t": "Necrophagist - Extreme Unction (Live) [HQ]",
-  "n": "Ektonorth",
-  "b": "ektonorth"
- },
- {
   "v": "wogFGbywzjM",
   "t": "Hostile Architecture",
   "n": "Every Time I Die",
   "b": "every-time-i-die"
  },
  {
-  "v": "oKdRLlOq9nU",
-  "t": "I Speed at Night (2016 Remaster)",
-  "n": "DIO",
-  "b": "dio"
- },
- {
-  "v": "lBWuLyIqUGQ",
-  "t": "Steal Away (The Night)",
-  "n": "Ozzy Osbourne",
-  "b": "ozzy-osbourne"
- },
- {
-  "v": "SYmf4DIC__A",
-  "t": "Angry Again",
+  "v": "_KAFfjzWsjE",
+  "t": "I Don't Care",
   "n": "Megadeth",
   "b": "megadeth"
  },
  {
-  "v": "l8_j7y1U5Qo",
-  "t": "Skeletons Of Society (Album Version)",
-  "n": "Slayer",
-  "b": "slayer"
+  "v": "uFfpX2OX1qA",
+  "t": "Someone's Daughter",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "fr6zYYeudhI",
+  "t": "What a Horrible Night to Have a Curse",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "xnS1Cbi9OSU",
+  "t": "13 Steps to Nowhere",
+  "n": "Pantera",
+  "b": "pantera"
+ },
+ {
+  "v": "sf4oYHSBD4M",
+  "t": "Blood Eagle",
+  "n": "Periphery",
+  "b": "periphery"
  },
  {
   "v": "4zK7AlL65c4",
@@ -2538,10 +2736,52 @@
   "b": "black-sabbath"
  },
  {
+  "v": "D08-i2UUXnQ",
+  "t": "Marrow",
+  "n": "Meshuggah",
+  "b": "meshuggah"
+ },
+ {
+  "v": "1SEdCT_-JXg",
+  "t": "Wake Up Dead",
+  "n": "Lamb of God",
+  "b": "lamb-of-god"
+ },
+ {
+  "v": "TFaUrogeR24",
+  "t": "Coalescing Prophecy",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "ADu6Va8y3QU",
+  "t": "Holy Diver",
+  "n": "DIO",
+  "b": "dio"
+ },
+ {
+  "v": "IWlQi-R10To",
+  "t": "Downfall",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
+  "v": "GCageMb_ZcU",
+  "t": "Legion of the Serpent",
+  "n": "The Faceless",
+  "b": "the-faceless"
+ },
+ {
   "v": "86HYHjTfhXE",
   "t": "Can't Kill the Dead",
   "n": "Dr. Living Dead",
   "b": "dr-living-dead"
+ },
+ {
+  "v": "yTMekmMCIyk",
+  "t": "Wallflower- Audiotree performance",
+  "n": "Jinjer",
+  "b": "jinjer"
  },
  {
   "v": "cXGt_Dtil2c",
@@ -2550,10 +2790,16 @@
   "b": "cannibal-corpse"
  },
  {
-  "v": "55ISbbSopXA",
-  "t": "Hallowed Be Thy Name (2015 Remaster)",
-  "n": "Iron Maiden",
-  "b": "iron-maiden"
+  "v": "wWmFLePAF24",
+  "t": "Reborn",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
+  "v": "SprY9eL8ZPg",
+  "t": "Shadow People",
+  "n": "Testament",
+  "b": "testament"
  },
  {
   "v": "rQqgjVAklHQ",
@@ -2568,16 +2814,22 @@
   "b": "destrage"
  },
  {
+  "v": "l8_j7y1U5Qo",
+  "t": "Skeletons Of Society (Album Version)",
+  "n": "Slayer",
+  "b": "slayer"
+ },
+ {
   "v": "wd3CnH3MXqs",
   "t": "Grandfather's Axe",
   "n": "Protest The Hero",
   "b": "protest-the-hero"
  },
  {
-  "v": "xQoGnJs3o54",
-  "t": "Running Wild (Live)",
-  "n": "Judas Priest",
-  "b": "judas-priest"
+  "v": "mAIdrXFJh1o",
+  "t": "Conquer Or Die",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
   "v": "g6AQu2R7-a4",
@@ -2586,46 +2838,34 @@
   "b": "crypta"
  },
  {
-  "v": "5T7Xne4HG70",
-  "t": "The Spiraling Void",
-  "n": "The Faceless",
-  "b": "the-faceless"
+  "v": "4fAS5ZZefOA",
+  "t": "Deathmask Divine",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
  },
  {
-  "v": "YkaVO-eza3k",
-  "t": "The Hum",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
-  "v": "gCGYfG-Zggg",
-  "t": "I Am That Thirst",
-  "n": "Meshuggah",
-  "b": "meshuggah"
- },
- {
-  "v": "L4uuOeut4CU",
-  "t": "The Bad Thing",
-  "n": "Periphery",
-  "b": "periphery"
- },
- {
-  "v": "LECXm0kZujA",
-  "t": "Salt the Wound",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
-  "v": "hNaUw1huZeA",
-  "t": "The Celestial Antidote",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
+  "v": "_paSxDMuGZI",
+  "t": "A Tongue So Sly",
+  "n": "Jinjer",
+  "b": "jinjer"
  },
  {
   "v": "ilWMxOA9bd8",
   "t": "Amazonia",
   "n": "Gojira",
   "b": "gojira"
+ },
+ {
+  "v": "WUs8hJzKcas",
+  "t": "Into the Crystalline Crypts",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "xQoGnJs3o54",
+  "t": "Running Wild (Live)",
+  "n": "Judas Priest",
+  "b": "judas-priest"
  },
  {
   "v": "Z72riwP4930",
@@ -2652,58 +2892,16 @@
   "b": "vader"
  },
  {
-  "v": "OCFmWFF3RyM",
-  "t": "Infanticide A.I.",
-  "n": "Testament",
-  "b": "testament"
- },
- {
-  "v": "WWCnUV2qocU",
-  "t": "Conspiring With the Damned",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "we3uRu9cVwc",
-  "t": "The Age of Disinformation",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
-  "v": "EdRCmC1pxew",
-  "t": "Dead Seeds",
-  "n": "Lamb of God",
-  "b": "lamb-of-god"
- },
- {
-  "v": "7SWSaJzk58U",
-  "t": "Children of the Damned (2015 Remaster)",
-  "n": "Iron Maiden",
-  "b": "iron-maiden"
+  "v": "f9Q8RI6xycY",
+  "t": "Luck As A Constant",
+  "n": "Periphery",
+  "b": "periphery"
  },
  {
   "v": "tl_kMbxWNjw",
   "t": "Ignominious & Pale",
   "n": "Necrophagist",
   "b": "necrophagist"
- },
- {
-  "v": "bexwj3gTiBg",
-  "t": "We Rock",
-  "n": "DIO",
-  "b": "dio"
- },
- {
-  "v": "yUg99Ryrk00",
-  "t": "March of the Sycophants",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
-  "v": "qqX-k2aFma0",
-  "t": "All New Materials",
-  "n": "Periphery",
-  "b": "periphery"
  },
  {
   "v": "hN8XncMtwAA",
@@ -2718,16 +2916,34 @@
   "b": "exhorder"
  },
  {
+  "v": "sI_PQZvz5js",
+  "t": "The Toxic Waltz",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
+  "v": "k7tZ8gcrJ3I",
+  "t": "Disclosure!",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "W5tEiM3XgzY",
+  "t": "We Stand Alone",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
+  "v": "ESgBunzLJyI",
+  "t": "Broken Cog",
+  "n": "Meshuggah",
+  "b": "meshuggah"
+ },
+ {
   "v": "A239nkeBM1k",
   "t": "Your Treachery Will Die with You",
   "n": "Dying Fetus",
   "b": "dying-fetus"
- },
- {
-  "v": "T422RlRw7yI",
-  "t": "A Sorrow-Filled Moon",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
  },
  {
   "v": "R18pqnsUG1I",
@@ -2736,10 +2952,58 @@
   "b": "kreator"
  },
  {
+  "v": "AgaeUV1Zj0k",
+  "t": "The Killing Road",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "wBzFgGn8g2Y",
+  "t": "2 Minutes to Midnight (2015 Remaster)",
+  "n": "Iron Maiden",
+  "b": "iron-maiden"
+ },
+ {
+  "v": "7E7xBMebANM",
+  "t": "Beyond the Chemical Doorway",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "cHr0AGwbAm4",
+  "t": "Of Darkness Spawned",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "oKdRLlOq9nU",
+  "t": "I Speed at Night (2016 Remaster)",
+  "n": "DIO",
+  "b": "dio"
+ },
+ {
+  "v": "5fYSayEEZu4",
+  "t": "Desolation",
+  "n": "Lamb of God",
+  "b": "lamb-of-god"
+ },
+ {
   "v": "mDATU5_jeC0",
   "t": "Domination",
   "n": "Pantera",
   "b": "pantera"
+ },
+ {
+  "v": "OCFmWFF3RyM",
+  "t": "Infanticide A.I.",
+  "n": "Testament",
+  "b": "testament"
+ },
+ {
+  "v": "w-SL2mZXLng",
+  "t": "When Two Empires Collide",
+  "n": "Jinjer",
+  "b": "jinjer"
  },
  {
   "v": "01KNCulsHvw",
@@ -2772,16 +3036,10 @@
   "b": "cattle-decapitation"
  },
  {
-  "v": "A3bIRQetoSo",
-  "t": "Nightbringers",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "xghjnKMZOmw",
-  "t": "The Ripper (Live)",
-  "n": "Judas Priest",
-  "b": "judas-priest"
+  "v": "ntISKKjf0gk",
+  "t": "Stengah (Remastered 2006)",
+  "n": "Meshuggah",
+  "b": "meshuggah"
  },
  {
   "v": "M0rXjxVhcXI",
@@ -2790,22 +3048,58 @@
   "b": "release"
  },
  {
-  "v": "sDI6uBNbAkc",
-  "t": "Closed Eye Visuals",
-  "n": "Meshuggah",
-  "b": "meshuggah"
- },
- {
-  "v": "Fm9fLq4SKZs",
-  "t": "Home Back",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
   "v": "IxCoQovJysw",
   "t": "Easy Tiger",
   "n": "Every Time I Die",
   "b": "every-time-i-die"
+ },
+ {
+  "v": "B-hAJHCMnWk",
+  "t": "Ministry of God",
+  "n": "Angelus Apatrida",
+  "b": "angelus-apatrida"
+ },
+ {
+  "v": "zGT1VuHt5ck",
+  "t": "Muramasa",
+  "n": "Periphery",
+  "b": "periphery"
+ },
+ {
+  "v": "0VN0TAynWQQ",
+  "t": "Black Discharge",
+  "n": "Job For A Cowboy",
+  "b": "job-for-a-cowboy"
+ },
+ {
+  "v": "o49vZIdW0rM",
+  "t": "On the Top",
+  "n": "Jinjer",
+  "b": "jinjer"
+ },
+ {
+  "v": "bNVcktiS6C4",
+  "t": "Countdown To Extinction",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "xghjnKMZOmw",
+  "t": "The Ripper (Live)",
+  "n": "Judas Priest",
+  "b": "judas-priest"
+ },
+ {
+  "v": "ml0Wiyk2tZk",
+  "t": "R.E.M.F.",
+  "n": "Exodus",
+  "b": "exodus"
+ },
+ {
+  "v": "OfXEG0Y4jlc",
+  "t": "Funeral Thirst",
+  "n": "The Black Dahlia Murder",
+  "b": "the-black-dahlia-murder"
  },
  {
   "v": "qPtxytP_DF4",
@@ -2814,22 +3108,10 @@
   "b": "lazarus-a-d"
  },
  {
-  "v": "Ya_Gwy_w3-M",
-  "t": "The Deity Misconception",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
   "v": "0rimMs7i0mA",
   "t": "Inhumane Harvest",
   "n": "Cannibal Corpse",
   "b": "cannibal-corpse"
- },
- {
-  "v": "jgzxQA7KD1k",
-  "t": "My Last Nerve",
-  "n": "Exodus",
-  "b": "exodus"
  },
  {
   "v": "8PF3rcDeMB0",
@@ -2838,28 +3120,34 @@
   "b": "decapitated"
  },
  {
-  "v": "k3Ziiq5-WoA",
-  "t": "Ragnarok",
-  "n": "Periphery",
-  "b": "periphery"
+  "v": "L8HhOMNrulE",
+  "t": "Tornado Of Souls",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
-  "v": "drISyzDT0Io",
-  "t": "Call Me A Symbol",
-  "n": "Jinjer",
-  "b": "jinjer"
+  "v": "eN0jFOynzUY",
+  "t": "High Speed Dirt",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
-  "v": "U6pfJEieW2Y",
-  "t": "Swarm",
-  "n": "Meshuggah",
-  "b": "meshuggah"
+  "v": "i1PceyvqBlg",
+  "t": "Skin O' My Teeth (2004 Remastered)",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
-  "v": "l-d96an1-Ek",
-  "t": "512",
-  "n": "Lamb of God",
-  "b": "lamb-of-god"
+  "v": "SYmf4DIC__A",
+  "t": "Angry Again",
+  "n": "Megadeth",
+  "b": "megadeth"
+ },
+ {
+  "v": "bexwj3gTiBg",
+  "t": "We Rock",
+  "n": "DIO",
+  "b": "dio"
  },
  {
   "v": "7CGV5MRK6_k",
@@ -2874,46 +3162,10 @@
   "b": "revocation"
  },
  {
-  "v": "xf5f7VkN4hw",
-  "t": "Moonlight Equilibrium",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "SacqOKJ_bn8",
-  "t": "Be Quick Or Be Dead (Bonus Track)",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
   "v": "F7jqtnN1kqI",
   "t": "Lascivious Undivine",
   "n": "Cryptopsy",
   "b": "cryptopsy"
- },
- {
-  "v": "rYYFEYtXiz8",
-  "t": "The Sun Gave Me Ashes so I Sought Out the Moon",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
-  "v": "hjh6Wn2qXeY",
-  "t": "Perennial",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
-  "v": "1SEdCT_-JXg",
-  "t": "Wake Up Dead",
-  "n": "Lamb of God",
-  "b": "lamb-of-god"
- },
- {
-  "v": "F-GBjyJFBVI",
-  "t": "Judgement (& Punishment)",
-  "n": "Jinjer",
-  "b": "jinjer"
  },
  {
   "v": "SI8CnN2NuHI",
@@ -2922,40 +3174,10 @@
   "b": "gojira"
  },
  {
-  "v": "Bpo8VbR4xU8",
-  "t": "Into the Storm",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
   "v": "jgmHnqVFMDI",
   "t": "Covered in Sick/The Barfer",
   "n": "Municipal Waste",
   "b": "municipal-waste"
- },
- {
-  "v": "ttYYODfH-QY",
-  "t": "Invaders (2015 Remaster)",
-  "n": "Iron Maiden",
-  "b": "iron-maiden"
- },
- {
-  "v": "OuFba4XhCNg",
-  "t": "Blacklist",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
-  "v": "3vDOxfAs6ss",
-  "t": "Until the End",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
-  "v": "IcdlMBvMCjs",
-  "t": "Rational Gaze (Remastered 2006)",
-  "n": "Meshuggah",
-  "b": "meshuggah"
  },
  {
   "v": "GI4MKy4w5lY",
@@ -2964,28 +3186,10 @@
   "b": "pantera"
  },
  {
-  "v": "wLBGnDUg7t8",
-  "t": "Hypocrites & Critics",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
   "v": "B2lmOei7qfk",
   "t": "Duality",
   "n": "Slipknot",
   "b": "slipknot"
- },
- {
-  "v": "n4GdaMWCF8A",
-  "t": "Strings Of Hypocrisy",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
-  "v": "bjGtBqP5rvY",
-  "t": "Receipt",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
  },
  {
   "v": "TWDdcyyzG3o",
@@ -2994,22 +3198,10 @@
   "b": "revocation"
  },
  {
-  "v": "0k3I-Y1V1dw",
-  "t": "Exposed as a Liar",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
   "v": "3dbRdzATXBE",
   "t": "Electric Eye",
   "n": "Judas Priest",
   "b": "judas-priest"
- },
- {
-  "v": "sf4oYHSBD4M",
-  "t": "Blood Eagle",
-  "n": "Periphery",
-  "b": "periphery"
  },
  {
   "v": "4Z3TPK0ggn4",
@@ -3024,12 +3216,6 @@
   "b": "vader"
  },
  {
-  "v": "ucY0l-7auSo",
-  "t": "Still Corrupt",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
   "v": "dRx2qP8yXuY",
   "t": "Crystal Mountain",
   "n": "Death",
@@ -3042,52 +3228,16 @@
   "b": "watchtower"
  },
  {
-  "v": "_NYabS_axpI",
-  "t": "The Synthetic Sea",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
   "v": "BIwqw5XvBw4",
   "t": "In the Trenches",
   "n": "Dying Fetus",
   "b": "dying-fetus"
  },
  {
-  "v": "Bqb6UKy7hU0",
-  "t": "XenoChrist",
-  "n": "The Faceless",
-  "b": "the-faceless"
- },
- {
-  "v": "5fYSayEEZu4",
-  "t": "Desolation",
-  "n": "Lamb of God",
-  "b": "lamb-of-god"
- },
- {
-  "v": "8u_oAhW6lN8",
-  "t": "Rogue",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
-  "v": "IWlQi-R10To",
-  "t": "Downfall",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
   "v": "tEjAqCAJYpY",
   "t": "Man Kills Mankind",
   "n": "Testament",
   "b": "testament"
- },
- {
-  "v": "D08-i2UUXnQ",
-  "t": "Marrow",
-  "n": "Meshuggah",
-  "b": "meshuggah"
  },
  {
   "v": "rUz_wTsJLDU",
@@ -3100,18 +3250,6 @@
   "t": "Seasons In The Abyss (Album Version)",
   "n": "Slayer",
   "b": "slayer"
- },
- {
-  "v": "fr6zYYeudhI",
-  "t": "What a Horrible Night to Have a Curse",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "uFfpX2OX1qA",
-  "t": "Someone's Daughter",
-  "n": "Jinjer",
-  "b": "jinjer"
  },
  {
   "v": "lJYkBcHbsyU",
@@ -3132,12 +3270,6 @@
   "b": "every-time-i-die"
  },
  {
-  "v": "wWmFLePAF24",
-  "t": "Reborn",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
   "v": "wvHYAyha9VM",
   "t": "Who I Really Am",
   "n": "Lazarus A.D.",
@@ -3150,46 +3282,16 @@
   "b": "megadeth"
  },
  {
-  "v": "yTMekmMCIyk",
-  "t": "Wallflower- Audiotree performance",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
-  "v": "TFaUrogeR24",
-  "t": "Coalescing Prophecy",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
   "v": "QRlVTJ-3G5g",
   "t": "Spheres of Madness",
   "n": "Decapitated",
   "b": "decapitated"
  },
  {
-  "v": "wBzFgGn8g2Y",
-  "t": "2 Minutes to Midnight (2015 Remaster)",
-  "n": "Iron Maiden",
-  "b": "iron-maiden"
- },
- {
   "v": "j_dzLt_l0w4",
   "t": "Blindfolds Aside",
   "n": "Protest The Hero",
   "b": "protest-the-hero"
- },
- {
-  "v": "f9Q8RI6xycY",
-  "t": "Luck As A Constant",
-  "n": "Periphery",
-  "b": "periphery"
- },
- {
-  "v": "_paSxDMuGZI",
-  "t": "A Tongue So Sly",
-  "n": "Jinjer",
-  "b": "jinjer"
  },
  {
   "v": "Cdru3Z_F_Sw",
@@ -3216,34 +3318,10 @@
   "b": "cattle-decapitation"
  },
  {
-  "v": "WUs8hJzKcas",
-  "t": "Into the Crystalline Crypts",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
-  "v": "k7tZ8gcrJ3I",
-  "t": "Disclosure!",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
   "v": "68G3Yfb6PSE",
   "t": "Toxic garbage island",
   "n": "Gojira",
   "b": "gojira"
- },
- {
-  "v": "4fAS5ZZefOA",
-  "t": "Deathmask Divine",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "sI_PQZvz5js",
-  "t": "The Toxic Waltz",
-  "n": "Exodus",
-  "b": "exodus"
  },
  {
   "v": "jD_nlU1rbfk",
@@ -3256,24 +3334,6 @@
   "t": "Over the Mountain",
   "n": "Ozzy Osbourne",
   "b": "ozzy-osbourne"
- },
- {
-  "v": "W5tEiM3XgzY",
-  "t": "We Stand Alone",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
-  "v": "w-SL2mZXLng",
-  "t": "When Two Empires Collide",
-  "n": "Jinjer",
-  "b": "jinjer"
- },
- {
-  "v": "ESgBunzLJyI",
-  "t": "Broken Cog",
-  "n": "Meshuggah",
-  "b": "meshuggah"
  },
  {
   "v": "voSyN2Uucfw",
@@ -3294,18 +3354,6 @@
   "b": "exhorder"
  },
  {
-  "v": "GCageMb_ZcU",
-  "t": "Legion of the Serpent",
-  "n": "The Faceless",
-  "b": "the-faceless"
- },
- {
-  "v": "7E7xBMebANM",
-  "t": "Beyond the Chemical Doorway",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
- },
- {
   "v": "4PpEZRqm940",
   "t": "Vanitas",
   "n": "Revocation",
@@ -3318,46 +3366,16 @@
   "b": "crypta"
  },
  {
-  "v": "zGT1VuHt5ck",
-  "t": "Muramasa",
-  "n": "Periphery",
-  "b": "periphery"
- },
- {
-  "v": "cHr0AGwbAm4",
-  "t": "Of Darkness Spawned",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
   "v": "rDDqA4QR8Ck",
   "t": "Scumbag In Disguise",
   "n": "Havok",
   "b": "havok"
  },
  {
-  "v": "ntISKKjf0gk",
-  "t": "Stengah (Remastered 2006)",
-  "n": "Meshuggah",
-  "b": "meshuggah"
- },
- {
   "v": "B1czQ56luiU",
   "t": "I'm Broken (2014 Remaster)",
   "n": "Pantera",
   "b": "pantera"
- },
- {
-  "v": "B-hAJHCMnWk",
-  "t": "Ministry of God",
-  "n": "Angelus Apatrida",
-  "b": "angelus-apatrida"
- },
- {
-  "v": "ml0Wiyk2tZk",
-  "t": "R.E.M.F.",
-  "n": "Exodus",
-  "b": "exodus"
  },
  {
   "v": "Ge7gxWxisOc",
@@ -3370,12 +3388,6 @@
   "t": "The Number of the Beast (2015 Remaster)",
   "n": "Iron Maiden",
   "b": "iron-maiden"
- },
- {
-  "v": "0VN0TAynWQQ",
-  "t": "Black Discharge",
-  "n": "Job For A Cowboy",
-  "b": "job-for-a-cowboy"
  },
  {
   "v": "JLbkqGtvrhs",
@@ -3406,18 +3418,6 @@
   "t": "Spill The Blood",
   "n": "Slayer",
   "b": "slayer"
- },
- {
-  "v": "OfXEG0Y4jlc",
-  "t": "Funeral Thirst",
-  "n": "The Black Dahlia Murder",
-  "b": "the-black-dahlia-murder"
- },
- {
-  "v": "o49vZIdW0rM",
-  "t": "On the Top",
-  "n": "Jinjer",
-  "b": "jinjer"
  },
  {
   "v": "cZx2VXlkkTk",
