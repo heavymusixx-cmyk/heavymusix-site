@@ -18,8 +18,34 @@
   "genre": "Death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 41
+  "bio": "Job For A Cowboy are Glendale, Arizona's own. Jonny Davy and four friends, all still teenagers, started the band in December 2003, and their 2005 EP Doom spread fast enough online to put them on Metal Blade. The 2007 debut Genesis landed on the Billboard 200, and Ruination, Demonocracy and Sun Eater pushed them from raw, breakdown-heavy beginnings into sharp, technical death metal. After going quiet for close to a decade, they came back in 2024 with Moon Healer, a twisting, cosmic record that critics praised across the board. Davy, the last founding member, is still out front. Arizona heavy, worldwide reach.",
+  "songs": 41,
+  "albums": [
+   {
+    "t": "Genesis",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "Ruination",
+    "y": 2009
+   },
+   {
+    "t": "Demonocracy",
+    "y": 2012
+   },
+   {
+    "t": "Sun Eater",
+    "y": 2014
+   },
+   {
+    "t": "Moon Healer",
+    "y": 2024,
+    "rd": "2024-02-23",
+    "top": true
+   }
+  ],
+  "country_checked": "2026-12-01"
  },
  "aggression": {
   "name": "Aggression",
