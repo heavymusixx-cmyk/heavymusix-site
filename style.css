@@ -663,3 +663,16 @@ ul.shows li[hidden]{display:none}
 .tipsrc{font-size:14px;margin-bottom:0}
 .tipgrid .card h3{margin:0 0 6px}
 .tipgrid .card:target{outline:3px solid var(--blood-text);outline-offset:3px}
+
+/* Header balance (owner, Nov 30, 2026): smaller Follow button, bigger logo and brand line. */
+.logo{font-size:56px}
+.brand-tag{font-size:16px;margin-top:6px}
+.followbtn{height:40px;padding:0 14px 0 11px;font-size:16px;gap:6px}
+.followbtn svg{width:14px;height:14px}
+@media (max-width:640px){.brand-tag{font-size:12.5px;max-width:none}}
+@media (max-width:480px){
+  .logo{font-size:36px !important}
+  .followbtn{height:38px;padding:0 10px 0 8px;font-size:15px;gap:5px}
+}
+@media (max-width:380px){.logo{font-size:32px !important}.brand-tag{font-size:11.5px}}
+@media (max-width:340px){.logo{font-size:28px !important}}
