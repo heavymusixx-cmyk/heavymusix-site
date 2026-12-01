@@ -56,7 +56,7 @@
     <button type="button" class="btn ghost" data-follow aria-controls="hmx-follow" aria-expanded="false">&#10010; Follow HeavyMusix</button>
   </div>
   <form class="hsearch" action="search.html" role="search">
-    <input type="search" name="q" placeholder="Find a band, song, city or story" aria-label="Search HeavyMusix">
+    <input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix">
     <button type="submit">Search</button>
   </form>
   <nav class="jump" aria-label="On this page"><a href="#az">Arizona shows</a><a href="#news">Latest news</a><a href="newsletter.html">Email sign-up</a><a href="#history">Today in metal</a><a href="#tip-sec">Band tips</a><a href="#botd-sec">Band of the day</a><a href="#soon">Coming soon</a></nav>
@@ -127,7 +127,7 @@
   var AZRE=/\b(Alice Cooper|Flotsam|Sacred Reich|Job For A Cowboy|Soulfly|Gatecreeper|Rob Halford|Jason Newsted|Vehemence|Blessthefall|Knights of the Abyss|Chester Bennington|Spirit Adrift|Six Million Dead|St\. Madness|Landmine Marathon|Arizona|Phoenix|Tempe|Tucson|Mesa|Glendale|Scottsdale)\b/i;   // same list as scripts/build_pages.py
   var list=(HISTORY[key]||[]).slice().sort(function(a,b){return a.year-b.year;});
   if(!list.length){ el.innerHTML='<h2>'+esc(label)+' in metal</h2><p class="muted">Today\'s history is being dug up. Check back after 3 AM Arizona time (5 AM Eastern).</p>'; return; }
-  el.innerHTML='<h2>'+esc(label)+' in metal</h2><ul class="morenews">'+list.slice(0,6).map(function(h){
+  el.innerHTML='<h2>'+esc(label)+' in metal</h2><ul class="morenews">'+list.slice(0,4).map(function(h){
     var ago=yr-h.year, who=h.band?' <a href="bands/'+esc(h.band)+'.html">Listen on HeavyMusix Radio</a>':'';
     return '<li><strong>'+h.year+' &middot; '+esc(h.type)+(ago>0?' &middot; '+ago+' years ago':'')+'</strong>'+(AZRE.test(h.text)?'<span class="azb">Arizona connection</span>':'')+'<span>'+esc(h.text)+who+'</span></li>';
   }).join('')+'</ul><div class="btns"><a class="btn ghost" href="history/'+key+'.html">More from '+esc(label)+'</a><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a></div>';
