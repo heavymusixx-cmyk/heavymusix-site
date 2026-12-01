@@ -184,52 +184,5 @@ function renderTipOfDay(el, compact){
       '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
       (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
   }).join('') + '</div>' +
-    (compact ? '<div class="btns"><a class="btn ghost" href="series.html#tips">More tips for bands</a></div>' : '');
-}
-
-/* Full tip library with category buttons and "Show more". */
-function renderTipLibrary(el){
-  if (!el) return;
-  var cat = 'all', shown = 0, STEP = 8;
-  var keys = Object.keys(TIP_CATS);
-  el.innerHTML = '<div class="tagbtns" role="group" aria-label="Show tips about">' +
-    '<button type="button" class="tagbtn on" aria-pressed="true" data-c="all">All tips</button>' +
-    keys.map(function(k){ return '<button type="button" class="tagbtn" aria-pressed="false" data-c="' + k + '">' + hmxEsc(TIP_CATS[k]) + '</button>'; }).join('') +
-    '</div><p class="muted" id="tipcount" aria-live="polite"></p><div class="grid tipgrid" id="tiplist"></div>' +
-    '<div class="btns"><button type="button" class="btn ghost" id="tipmore" hidden>Show more tips</button></div>';
-  var list = el.querySelector('#tiplist'), more = el.querySelector('#tipmore'), count = el.querySelector('#tipcount');
-  function items(){
-    var a = TIPS.slice().reverse().filter(function(t){ return cat === 'all' || t.cat === cat; });  // newest first
-    return a;
-  }
-  function card(t){
-    return '<div class="card" id="tip-' + hmxEsc(t.id) + '"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p><h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
-      (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
-  }
-  function draw(reset){
-    var a = items();
-    if (reset){ shown = 0; list.innerHTML = ''; }
-    var next = a.slice(shown, shown + STEP);
-    list.insertAdjacentHTML('beforeend', next.map(card).join(''));
-    shown += next.length;
-    count.textContent = a.length + (a.length === 1 ? ' tip' : ' tips') + (cat === 'all' ? '' : ' in ' + TIP_CATS[cat]);
-    more.hidden = shown >= a.length;
-    if (!more.hidden) more.textContent = 'Show more tips (' + (a.length - shown) + ' more)';
-  }
-  el.querySelectorAll('.tagbtn').forEach(function(b){
-    b.addEventListener('click', function(){
-      cat = b.dataset.c;
-      el.querySelectorAll('.tagbtn').forEach(function(x){ x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
-      draw(true);
-    });
-  });
-  more.addEventListener('click', function(){ draw(false); });
-  draw(true);
-  /* A link to one tip (series.html#tip-p4) opens it even if it's past the first page. */
-  var h = location.hash.match(/^#tip-([a-z0-9]+)$/);
-  if (h){
-    while (!document.getElementById('tip-' + h[1]) && !more.hidden) draw(false);
-    var target = document.getElementById('tip-' + h[1]);
-    if (target) target.scrollIntoView();
-  }
+    (compact ? '<div class="btns"><a class="btn ghost" href="series.html">More from the Band Survival Kit</a></div>' : '');
 }
