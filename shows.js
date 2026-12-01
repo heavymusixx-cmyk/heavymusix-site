@@ -71,6 +71,12 @@ function showDate(s){
 function showEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
 /* Upcoming Arizona shows; pass a number to show only the next few */
 /* more = how many shows to show at a time, with a "Show more shows" button for the rest (0 = all). */
+/* Fri, Sat or Sun within the next 6 days (owner, Dec 1, 2026: make this weekend's shows stand out) */
+function showWeekendSoon(date, today){
+  var a = Date.UTC(+date.slice(0,4), +date.slice(5,7)-1, +date.slice(8,10)), b = Date.UTC(+today.slice(0,4), +today.slice(5,7)-1, +today.slice(8,10));
+  var days = (a - b) / 864e5, dow = new Date(a).getUTCDay();
+  return days >= 0 && days <= 6 && (dow === 5 || dow === 6 || dow === 0);
+}
 function renderShows(el, limit, more){
   if (!el) return;
   var today = azToday();
@@ -78,9 +84,10 @@ function renderShows(el, limit, more){
   if (limit) list = list.slice(0, limit);
   if (!list.length){ el.innerHTML = '<p class="lead">New Arizona shows are added every morning.</p>'; return; }
   el.innerHTML = '<ul class="shows">' + list.map(function(s){
-    var d = showDate(s.date), tonight = s.date === today;
+    var d = showDate(s.date), tonight = s.date === today, wknd = !tonight && showWeekendSoon(s.date, today);
+    var badge = tonight ? '<span class="sbadge">Tonight</span>' : wknd ? '<span class="sbadge wk">This weekend</span>' : '';
     return '<li' + (tonight ? ' class="tonight"' : '') + '><span class="sdate"><b>' + d.md + '</b>' + (tonight ? 'Tonight' : d.dow) + '</span>' +
-      '<span class="sinfo"><strong>' + showEsc(s.bands) + '</strong><span>' + showEsc(s.venue) + ' &middot; ' + showEsc(s.city) + ', AZ</span>' + (typeof venueDetails === 'function' ? venueDetails(s.venue) : '') + '</span></li>';
+      '<span class="sinfo">' + badge + '<strong>' + showEsc(s.bands) + '</strong><span>' + showEsc(s.venue) + ' &middot; ' + showEsc(s.city) + ', AZ</span>' + (typeof venueDetails === 'function' ? venueDetails(s.venue) : '') + '</span></li>';
   }).join('') + '</ul>';
   if (!more || list.length <= more) return;
   var items = el.querySelectorAll('ul.shows > li'), shown = more;

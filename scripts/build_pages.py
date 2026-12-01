@@ -468,9 +468,20 @@ def show_rows(lst):
     if not lst:
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
-        f'<li><strong>{esc(s["bands"])}</strong><span class="wsrc">'
+        f'<li>{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
         f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}</span>{venue_html(s["venue"])}</li>'
         for s in lst) + "</ul>"
+
+
+def show_badge(date):
+    """Tonight / This weekend badge (owner, Dec 1, 2026), same rules as showWeekendSoon() in shows.js."""
+    d = datetime.date.fromisoformat(date)
+    days = (d - TODAY).days
+    if days == 0:
+        return '<span class="sbadge">Tonight</span>'
+    if 0 < days <= 6 and d.weekday() in (4, 5, 6):
+        return '<span class="sbadge wk">This weekend</span>'
+    return ""
 
 
 def venue_html(name):
