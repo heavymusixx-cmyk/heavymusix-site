@@ -116,5 +116,11 @@ var HISTORY = {
     {year: 1989, type: "Album", text: "Savatage release \"Gutter Ballet\" on Atlantic Records, produced by Paul O'Neill.", band: "", source: "This Day in Metal, Wikipedia"},
     {year: 1993, type: "Remembering", text: "Ray Gillen, singer of Badlands who also fronted Black Sabbath for a time from 1986, dies in New York City at 34.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 2017, type: "Album", text: "Morbid Angel release their ninth album, \"Kingdoms Disdained\", Steve Tucker's first with the band since 2003's \"Heretic\".", band: "", source: "Decibel, Wikipedia"}
+  ],
+  "12-02": [
+    {year: 1960, type: "Born", text: "Rick Savage, bassist of Def Leppard, is born in Sheffield, England.", band: "", source: "Wikipedia, Def Leppard official site"},
+    {year: 1985, type: "Album", text: "British band Demon release \"Heart of Our Time\" on Clay Records.", band: "", source: "This Day in Metal, Metal Music Archives"},
+    {year: 2003, type: "Event", text: "Alice Cooper receives his star on the Hollywood Walk of Fame, at 7000 Hollywood Boulevard, in front of about 300 fans.", band: "", source: "Blabbermouth, Hollywood Walk of Fame"},
+    {year: 2014, type: "Album", text: "AC/DC's \"Rock or Bust\" comes out in the U.S. on Columbia Records.", band: "", source: "This Day in Metal, Sony Music"}
   ]
 };

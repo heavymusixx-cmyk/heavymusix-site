@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-01",
+    tag: "Tours",
+    title: "Louder Than Life sets 2027 dates: September 16-19 in Louisville",
+    text: [
+      "America's biggest rock and metal festival has locked in its next edition. Louder Than Life returns to the Kentucky Exposition Center in Louisville from Thursday, September 16 through Sunday, September 19, 2027.",
+      "Organizer Danny Wimmer Presents is pairing it again with its sister festival the week before. That event, known until now as Bourbon & Beyond, is renamed simply \"& Beyond\" and runs September 9-12 at the same grounds. No 2027 lineup has been announced yet; the 2026 edition was headlined by Iron Maiden, Tool, My Chemical Romance and Limp Bizkit.",
+      "Presales start Thursday, December 3 and Friday, December 4, and general admission, VIP and Top Shelf VIP passes go on sale Monday, December 7 at noon Eastern.",
+      "Source: Knotfest, Rock Sound and Spectrum News 1"
+    ]
+  },
+  {
+    date: "2026-12-01",
+    tag: "News",
+    title: "Sumerian Records founder Ash Avildsen plans Bands.com, a music and video platform with no AI music, for March 2027",
+    text: [
+      "Ash Avildsen, who founded Sumerian Records, has announced Bands.com, a new home for music videos, films, documentaries and visual albums that he says will be made and curated by humans only. It is set to go live on March 16, 2027.",
+      "In a long statement posted November 30, Avildsen said new Sumerian songs with videos will premiere on the platform first, and that services which let AI music sit next to real music will not get first access to Sumerian artists. He said the site is open to artists on any label, signed or unsigned, and that fans will be able to take a share in it.",
+      "How the platform will make money, and how it will check that music is human-made, has not been explained yet. Avildsen called the move \"a line in the sand\" and said Sumerian will never be sold.",
+      "Source: Lambgoat and ThePRP"
+    ]
+  },
+  {
+    date: "2026-12-01",
+    tag: "News",
+    title: "Napalm Death's Barney Greenway speaks out against AI and shares advice for young bands",
+    text: [
+      "Napalm Death singer Mark \"Barney\" Greenway says he does not like where artificial intelligence is heading. In a backstage interview before the band's November 28 show in Sofia, Bulgaria, he said the idea of machines replacing people in everyday jobs is now a real possibility, and that he sees it as a threat to part of humanity.",
+      "Asked what he would tell young hardcore and grindcore musicians, Greenway kept it simple: make music to express yourself, listen to feedback, and do what you believe is right.",
+      "He also said Napalm Death are demoing songs for their 17th studio album, which he loosely aims at late 2027. The interview was filmed by The Doomed Youth Media during the band's \"Campaign For Musical Destruction\" tour.",
+      "Source: Blabbermouth"
+    ]
+  },
+  {
+    date: "2026-12-01",
+    tag: "Throwback",
+    title: "On this day in metal: Black Sabbath release \"Sabbath Bloody Sabbath\" (1973)",
+    text: [
+      "On December 1, 1973, Black Sabbath released their fifth album, \"Sabbath Bloody Sabbath\". The band rented Clearwell Castle in the Forest of Dean, England, and worked on the songs in its dungeon.",
+      "The album was finished at Morgan Studios in London, and Rick Wakeman added synthesizer to \"Sabbra Cadabra\". The orchestral parts were recorded at Pye Studios.",
+      "It went gold in the United States in March 1974 and platinum in 1986, and it remains a fan favorite from the Ozzy Osbourne years.",
+      "Source: Loudwire and Ultimate Classic Rock"
+    ]
+  },
+  {
     date: "2026-11-30",
     tag: "News",
     title: "Mastodon's Brann Dailor recovering after open-heart surgery to repair an aortic aneurysm",
