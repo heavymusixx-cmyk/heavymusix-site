@@ -186,3 +186,22 @@ function renderTipOfDay(el, compact){
   }).join('') + '</div>' +
     (compact ? '<div class="btns"><a class="btn ghost" href="series.html">More from the Band Survival Kit</a></div>' : '');
 }
+
+/* Email sign-up gift (owner, Nov 30, 2026): band-kit.html shows every tip, grouped by topic.
+   Not linked in the menu or sitemap; subscribers get the link in the HeavyMusix email. */
+function renderTipKit(el){
+  if (!el) return;
+  var keys = Object.keys(TIP_CATS);
+  el.innerHTML = '<nav class="jump noprint" aria-label="Tip topics">' +
+    keys.map(function(k){ return '<a href="band-kit.html#kit-' + k + '">' + hmxEsc(TIP_CATS[k]) + '</a>'; }).join('') + '</nav>' +
+    keys.map(function(k){
+      var a = TIPS.filter(function(t){ return t.cat === k; });
+      if (!a.length) return '';
+      return '<section class="kitsec" aria-labelledby="kit-' + k + '"><h2 id="kit-' + k + '">' + hmxEsc(TIP_CATS[k]) +
+        ' <span class="muted">(' + a.length + ')</span></h2><div class="grid tipgrid">' +
+        a.map(function(t){
+          return '<div class="card" id="tip-' + hmxEsc(t.id) + '"><h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
+            (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
+        }).join('') + '</div></section>';
+    }).join('');
+}
