@@ -59,14 +59,19 @@
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function get(f){return fetch('show/'+f,{cache:'no-cache'}).then(function(r){return r.json();}).catch(function(){return null;});}
   function where(b){return [b.city,b.region,b.country].filter(Boolean).join(', ');}
-  Promise.all([get('bands.json'),get('catalog.json')]).then(function(r){D={bands:r[0]||{},cat:r[1]||[]};draw();});
-  function draw(){
+  Promise.all([get('bands.json'),get('catalog.json')]).then(function(r){D={bands:r[0]||{},cat:r[1]||[]};draw(true);});
+  function draw(e){
     var term=q.value.trim().toLowerCase();
     try{history.replaceState(null,'',term?'search.html?q='+encodeURIComponent(q.value.trim()):'search.html');}catch(x){}
     if(!term||!D){out.innerHTML='<p class="lead">Type a band, song, city, country or word like tour or album.</p>';return;}
     var has=function(s){return String(s||'').toLowerCase().indexOf(term)>-1;};
+    /* Owner, Dec 1, 2026: a band name goes straight to that band's page; song results match song titles only
+       (so a band search doesn't dump every song) and always show the band. */
+    var norm=function(s){return String(s||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9\u00c0-\u024f]+/g,'');};
+    var exact=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&norm(b.name)===norm(term);});
+    if(exact.length===1&&(e===true||(e&&e.type==='submit'))){var u='bands/'+exact[0]+'.html';if(window.hmxReplace)window.hmxReplace(u);else location.replace(u);return;}
     var bands=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&(has(b.name)||has(where(b)));}).slice(0,30);
-    var songs=D.cat.filter(function(s){return has(s.t)||has(s.n);}).slice(0,40);
+    var songs=D.cat.filter(function(s){return has(s.t);}).slice(0,40);
     var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
     var today=new Date().toISOString().slice(0,10);
     var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
@@ -78,11 +83,11 @@
     out.innerHTML=h||'<p class="lead">Nothing yet for that. Try a band name, a song, a city or a country.</p>';
   }
   var pre=new URLSearchParams(location.search).get('q'); if(pre) q.value=pre;
-  q.addEventListener('input',draw); q.form.addEventListener('submit',draw);
+  q.addEventListener('input',draw); q.form.addEventListener('submit',function(ev){ev.preventDefault();draw(ev);});
 })();
 </script>
 <script src="hmx.js?v=9"></script>
-<script src="radio.js?v=46"></script>
+<script src="radio.js?v=47"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

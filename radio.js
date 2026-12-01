@@ -778,6 +778,12 @@
     }).catch(function(){ location.href = url; });
   }
 
+  /* Search: jump straight to a band page in place (music keeps playing) and replace the search entry,
+     so Back doesn't bounce into the jump again. Owner, Dec 1, 2026. */
+  window.hmxReplace = function(url){
+    return load(url, false).then(function(){ try { history.replaceState({hmx: 1}, '', url); } catch(e){} });
+  };
+
   function isPhone(){ return matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches; }
   /* Phones: take target="_blank" off outside links before the tap lands, so the phone opens them in this tab. */
   function sameTabOnPhone(e){
