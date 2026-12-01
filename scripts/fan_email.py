@@ -2,8 +2,9 @@
 "HeavyMusix Fans" (fans who signed up and confirmed by email).
 
 Content: the week's top stories, "New on HeavyMusix" (site updates from
-social/updates.json), newly announced Arizona shows coming up, and a link back to
-the radio. Built only from the site's own data (news.js, shows.js, updates.json).
+social/updates.json), newly announced Arizona shows coming up, 3 Band Survival Kit
+tips (tips.js; the newest ones, each from a different topic), and a link back to
+the radio. Built only from the site's own data (news.js, shows.js, updates.json, tips.js).
 
 Announcements: `python scripts/fan_email.py --announce` sends the one-off email in
 social/announcement.json (launch day, band submissions open, a merch drop...) once,
@@ -52,6 +53,26 @@ def call(method, path, key, body=None):
         return json.loads(raw) if raw else {}
 
 
+def pick_tips(today, week_ago, n=3):
+    """3 tips for the email (owner, Nov 30, 2026): newest first (added in the last 7 days),
+    each from a different topic; the rest filled by a weekly rotation so emails don't repeat."""
+    try:
+        tips = js_data("tips.js", "TIPS")
+    except Exception:
+        return []
+    out, cats = [], set()
+    def add(t):
+        if len(out) < n and t not in out and t["cat"] not in cats:
+            out.append(t); cats.add(t["cat"])
+    for t in reversed(tips):  # new tips go at the end of the list
+        if t.get("added", "") > week_ago:
+            add(t)
+    week = (today - dt.date(2026, 11, 27)).days // 7
+    for i in range(len(tips)):
+        add(tips[(week * n + i) % len(tips)])
+    return out
+
+
 def build(today):
     news = js_data("news.js", "NEWS")
     shows = js_data("shows.js", "SHOWS")
@@ -74,6 +95,11 @@ def build(today):
     show_rows = "".join(
         f'<li style="margin:6px 0"><strong>{esc(s["bands"])}</strong> &middot; {esc(s["venue"])}, {esc(s["city"])} &middot; {esc(s["date"])}</li>'
         for s in soon)
+    tip_rows = "".join(
+        f'<div style="margin:0 0 12px;padding-left:12px;border-left:4px solid {red}">'
+        f'<div style="font:700 16px Georgia,serif;color:{bone}">{esc(t["title"])}</div>'
+        f'<div style="font:15px/1.5 Arial,sans-serif;color:#cfc7b4;margin-top:4px">{esc(t["text"])}</div></div>'
+        for t in pick_tips(today, week_ago))
     up_rows = "".join(
         f'<li style="margin:6px 0">{esc(u["text"])}' + (f' <a href="{esc(u["link"])}{"&" if "?" in u["link"] else "?"}ref=email" style="color:#ff4a52">See it</a>' if u.get("link") else "") + '</li>'
         for u in ups)
@@ -83,10 +109,11 @@ def build(today):
 <tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}
 {f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">Coming up in Arizona</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
+{f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:8px">3 tips for bands this week</div>{tip_rows}<a href="{SITE}band-kit.html?ref=email" style="color:#ff4a52">Want them all? Open your Band Survival Kit</a></td></tr>' if tip_rows else ''}
 <tr><td style="padding:18px 22px 24px;font:15px/1.5 Arial,sans-serif;color:{bone}">
 <a href="{SITE}?ref=email" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">&#9654; Listen to HeavyMusix Radio</a>
 <p style="margin:16px 0 0;color:#cfc7b4">In a band? Band submissions open soon at <a href="https://heavymusix.com/submit?ref=email" style="color:#cfc7b4">heavymusix.com/submit</a>. Free, always: where every MetalHead and Band belongs.</p>
-<p style="margin:12px 0 0;color:#cfc7b4"><strong style="color:{bone}">Your free Band Survival Kit:</strong> every music business tip we&rsquo;ve posted, in one place. <a href="{SITE}band-kit.html?ref=email" style="color:#ff4a52">Open your kit</a><br>&mdash; Heavy</p></td></tr>
+<p style="margin:12px 0 0;color:#cfc7b4">&mdash; Heavy</p></td></tr>
 <tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.</td></tr>
 </table></div>"""
     lead_title = lead[0]["title"] if lead else "This week in metal"
