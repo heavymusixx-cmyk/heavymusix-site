@@ -45,7 +45,9 @@
     "top": true
    }
   ],
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "tour": [],
+  "tour_checked": "2026-12-01"
  },
  "aggression": {
   "name": "Aggression",
@@ -94,8 +96,82 @@
   "genre": "Technical death / thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 12
+  "bio": "Revocation are Boston's technical-thrash-meets-death-metal machine. Guitarist and singer Dave Davidson started out in a band called Cryptic Warning, which became Revocation in 2006. Existence Is Futile and Chaos of Forms on Relapse turned heads with riffs that twist and snap like live wire. After moving to Metal Blade they kept raising the bar with Deathless, Great Is Our Sin and The Outer Ones. New Gods, New Masters in 2025 brought in guests like Travis Ryan, Jonny Davy and Gorguts' Luc Lemay. Twenty years in, Davidson's fretwork still makes guitarists wince.",
+  "songs": 12,
+  "albums": [
+   {
+    "t": "Empire of the Obscene",
+    "y": 2008
+   },
+   {
+    "t": "Existence Is Futile",
+    "y": 2009,
+    "rd": "2009-09-29",
+    "top": true
+   },
+   {
+    "t": "Chaos of Forms",
+    "y": 2011,
+    "rd": "2011-08-16"
+   },
+   {
+    "t": "Revocation",
+    "y": 2013
+   },
+   {
+    "t": "Deathless",
+    "y": 2014
+   },
+   {
+    "t": "Great Is Our Sin",
+    "y": 2016,
+    "rd": "2016-07-22"
+   },
+   {
+    "t": "The Outer Ones",
+    "y": 2018,
+    "top": true
+   },
+   {
+    "t": "Netherheaven",
+    "y": 2022,
+    "rd": "2022-09-09"
+   },
+   {
+    "t": "New Gods, New Masters",
+    "y": 2025,
+    "rd": "2025-09-26"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-16",
+    "city": "Berlin, Germany",
+    "venue": "SO36"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Munich, Germany",
+    "venue": "Feierwerk Hansa 39"
+   },
+   {
+    "d": "2027-04-26",
+    "city": "Barcelona, Spain",
+    "venue": "Sala Wolf"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Madrid, Spain",
+    "venue": "Sala Revi Live"
+   },
+   {
+    "d": "2027-05-03",
+    "city": "London, UK",
+    "venue": "The Underworld"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "the-red-chord": {
   "name": "The Red Chord",
@@ -105,8 +181,32 @@
   "genre": "Grindcore / deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "The Red Chord came roaring out of Revere, Massachusetts in 1999, a collision of death metal players and hardcore kids that sounded like nothing else in the scene. Their 2002 debut Fused Together in Revolving Doors got them noticed, and Metal Blade picked them up for Clients, Prey for Eyes and Fed Through the Teeth Machine, each one more twisted and precise than the last. Frontman Guy Kozowyk and guitarist Mike 'Gunface' McKenzie are the core, serving up jagged riffs, lurching tempos and pure chaos. New England grind with a mean streak.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Fused Together in Revolving Doors",
+    "y": 2002
+   },
+   {
+    "t": "Clients",
+    "y": 2005,
+    "top": true
+   },
+   {
+    "t": "Prey for Eyes",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "Fed Through the Teeth Machine",
+    "y": 2009,
+    "rd": "2009-10-27"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "nile": {
   "name": "Nile",
@@ -296,8 +396,23 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 12
+  "bio": "Necrophagist were the work of German guitarist and singer Muhammed Suiçmez, who started the band in 1992. Their 1999 debut Onset of Putrefaction was practically a one-man record, with Suiçmez handling vocals, guitars, bass and programmed drums himself. Relapse released Epitaph in 2004, and its neoclassical solos and brutally exact riffing became a blueprint for a whole generation of technical death metal players. A long-teased third album never appeared, the band went quiet after 2010, and it is now considered finished. Two albums, endless influence.",
+  "songs": 12,
+  "albums": [
+   {
+    "t": "Onset of Putrefaction",
+    "y": 1999
+   },
+   {
+    "t": "Epitaph",
+    "y": 2004,
+    "rd": "2004-08-03",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "kreator": {
   "name": "Kreator",
@@ -715,8 +830,52 @@
   "genre": "Bay Area thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Vio-Lence came roaring out of the San Francisco Bay Area in 1985 and helped give that scene its sharpest teeth. Singer Sean Killian, with Phil Demmel and Robb Flynn on guitars, spat out the 1988 debut Eternal Nightmare, a frantic, snarling record that is still a Bay Area cult classic. Oppressing the Masses followed in 1990 and Nothing to Gain in 1993, and then the band fell apart at the end of that year. They came back for good in 2019, and the 2022 Metal Blade EP Let the World Burn was their first new music in nearly three decades. Killian, the one constant, still leads the charge.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Eternal Nightmare",
+    "y": 1988,
+    "top": true
+   },
+   {
+    "t": "Oppressing the Masses",
+    "y": 1990
+   },
+   {
+    "t": "Nothing to Gain",
+    "y": 1993
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-02",
+    "city": "Berlin, Germany",
+    "venue": "Kesselhaus"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Pratteln, Switzerland",
+    "venue": "Z7"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Munich, Germany",
+    "venue": "Backstage Werk"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Hamburg, Germany",
+    "venue": "Fabrik"
+   },
+   {
+    "d": "2026-12-18",
+    "city": "West Hollywood, CA",
+    "venue": "Whisky a Go Go"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "trivium": {
   "name": "Trivium",
@@ -812,8 +971,49 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 32
+  "bio": "Angelus Apatrida are Albacete, Spain's thrash battering ram. The band took shape in 2000, and the core of Guillermo Izquierdo on lead vocals and guitar, David G. Álvarez on guitar, José Izquierdo on bass and Víctor Valera on drums has driven them ever since. Clockwork in 2010 put them on Century Media and on the world map, and The Call and Hidden Evolution kept the pace savage. Their 2021 self-titled album went to number one on Spain's official album chart, a rare feat for a band this fast and this heavy. In 2026 they signed with Napalm Records and fired off The Reckoning EP. Tight, furious, built for the pit.",
+  "songs": 32,
+  "albums": [
+   {
+    "t": "Evil Unleashed",
+    "y": 2006
+   },
+   {
+    "t": "Give 'Em War",
+    "y": 2007
+   },
+   {
+    "t": "Clockwork",
+    "y": 2010,
+    "rd": "2010-06-21"
+   },
+   {
+    "t": "The Call",
+    "y": 2012
+   },
+   {
+    "t": "Hidden Evolution",
+    "y": 2015,
+    "rd": "2015-01-19"
+   },
+   {
+    "t": "Cabaret de la Guillotine",
+    "y": 2018
+   },
+   {
+    "t": "Angelus Apatrida",
+    "y": 2021,
+    "top": true
+   },
+   {
+    "t": "Aftermath",
+    "y": 2023,
+    "rd": "2023-10-20"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "fayence-dream": {
   "name": "Fayence Dream",
@@ -968,8 +1168,176 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 6
+  "bio": "Cryptopsy are Montreal's gift to the extreme. With the unhinged Lord Worm as their original voice, they unleashed Blasphemy Made Flesh in 1994 and then None So Vile in 1996, a record still held up as one of the most savage ever pressed. Whisper Supremacy put them on Century Media, and Once Was Not and The Unspoken King kept the chaos coming. Longtime drummer Flo Mounier's inhuman speed is the engine, and with Matt McGachy roaring out front, As Gomorrah Burns (2023) and the JUNO-nominated An Insatiable Violence (2025) proved the fury never cooled. Next up: a North American run with Dying Fetus in early 2027. Quebec brutality, no brakes.",
+  "songs": 6,
+  "albums": [
+   {
+    "t": "Blasphemy Made Flesh",
+    "y": 1994
+   },
+   {
+    "t": "None So Vile",
+    "y": 1996,
+    "top": true
+   },
+   {
+    "t": "Whisper Supremacy",
+    "y": 1998,
+    "rd": "1998-09-22",
+    "top": true
+   },
+   {
+    "t": "...And Then You'll Beg",
+    "y": 2000
+   },
+   {
+    "t": "Once Was Not",
+    "y": 2005,
+    "rd": "2005-10-18"
+   },
+   {
+    "t": "The Unspoken King",
+    "y": 2008
+   },
+   {
+    "t": "Cryptopsy",
+    "y": 2012
+   },
+   {
+    "t": "As Gomorrah Burns",
+    "y": 2023,
+    "rd": "2023-09-08"
+   },
+   {
+    "t": "An Insatiable Violence",
+    "y": 2025,
+    "rd": "2025-06-20"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-11",
+    "city": "Washington, DC",
+    "venue": "Pearl Street Warehouse"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Baltimore, MD",
+    "venue": "Metro Baltimore"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Philadelphia, PA",
+    "venue": "Ukie Club"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Asbury Park, NJ",
+    "venue": "House of Independents"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Brooklyn, NY",
+    "venue": "Saint Vitus"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Cambridge, MA",
+    "venue": "Sonia"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Toronto, Canada",
+    "venue": "Hard Luck Bar"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Pittsburgh, PA",
+    "venue": "Preserving Underground"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Cleveland, OH",
+    "venue": "Mahall's"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Detroit, MI",
+    "venue": "Catacombs @ TSDMAAC"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Chicago, IL",
+    "venue": "Cobra Lounge"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Colorado Springs, CO",
+    "venue": "The Black Sheep"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Salt Lake City, UT",
+    "venue": "Kilby Court"
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Seattle, WA",
+    "venue": "Baba Yaga"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Portland, OR",
+    "venue": "High Limit Room"
+   },
+   {
+    "d": "2027-03-04",
+    "city": "San Francisco, CA",
+    "venue": "Rickshaw Stop"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "San Diego, CA",
+    "venue": "Soda Bar"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Phoenix, AZ",
+    "venue": "The Rebel Lounge"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Dallas, TX",
+    "venue": "Puzzles Deep Ellum"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Austin, TX",
+    "venue": "Brushy Street Commons"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Purgatory)"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Winter Park, FL",
+    "venue": "The Conduit"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Tampa, FL",
+    "venue": "Orpheum"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Durham, NC",
+    "venue": "Motorco Music Hall"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "the-faceless": {
   "name": "The Faceless",
@@ -979,8 +1347,35 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 15
+  "bio": "The Faceless come out of Encino, in Los Angeles, where guitarist Michael Keene and bassist Brandon Giffin got the band going in 2004. Their 2006 debut Akeldama was the very first release on Sumerian Records, and 2008's Planetary Duality crashed onto the Billboard 200, a rare feat for music this dense. Autotheism followed in 2012, opening with a three-part suite that pushed their songwriting even further. In Becoming a Ghost arrived in 2017 and even bent a Depeche Mode song to their will. Alien riffs, sci-fi dread, zero wasted notes.",
+  "songs": 15,
+  "albums": [
+   {
+    "t": "Akeldama",
+    "y": 2006,
+    "rd": "2006-11-14",
+    "top": true
+   },
+   {
+    "t": "Planetary Duality",
+    "y": 2008,
+    "rd": "2008-11-11",
+    "top": true
+   },
+   {
+    "t": "Autotheism",
+    "y": 2012,
+    "rd": "2012-08-14"
+   },
+   {
+    "t": "In Becoming a Ghost",
+    "y": 2017,
+    "rd": "2017-12-01"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "power-trip": {
   "name": "Power Trip",
@@ -1197,8 +1592,56 @@
   "genre": "Progressive metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 8
+  "bio": "Protest The Hero come out of Whitby, Ontario, where they got going in 1999 under the name Happy Go Lucky before settling on the name that stuck. The 2005 debut Kezia announced a band with too many ideas and the chops to use every one of them, and Fortress in 2008 sharpened that chaos into something massive. Scurrilous, Volition and Palimpsest kept the riffs knotted and the hooks soaring, with Rody Walker's acrobatic voice riding over guitarists Luke Hoskin and Tim MacMillar. In July 2026 they put out Within on their own terms and hauled it across Europe and Canada. Dizzy, defiant and dead serious about the craft.",
+  "songs": 8,
+  "albums": [
+   {
+    "t": "Kezia",
+    "y": 2005,
+    "rd": "2005-08-30",
+    "top": true
+   },
+   {
+    "t": "Fortress",
+    "y": 2008,
+    "rd": "2008-01-29",
+    "top": true
+   },
+   {
+    "t": "Scurrilous",
+    "y": 2011,
+    "rd": "2011-03-22"
+   },
+   {
+    "t": "Volition",
+    "y": 2013,
+    "rd": "2013-10-29"
+   },
+   {
+    "t": "Palimpsest",
+    "y": 2020,
+    "rd": "2020-06-18"
+   },
+   {
+    "t": "Within",
+    "y": 2026,
+    "rd": "2026-07-17"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-03",
+    "city": "Vancouver, Canada",
+    "venue": "The Pearl"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Victoria, Canada",
+    "venue": "Wicket"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "slipknot": {
   "name": "Slipknot",
@@ -1317,8 +1760,39 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Havok have been flying the flag for Denver, Colorado thrash since 2004, with frontman David Sanchez barking out the orders. Burn arrived in 2009, and Time Is Up in 2011 and Unnatural Selection in 2013 sharpened their razor-fast, old-school attack into something that could stand with the genre's elders. Conformicide in 2017 and V in 2020 added angrier, more political edges and deeper grooves. After the independent New Eyes EP in 2024, they signed with BLKIIBLK in 2026, brought in guitarist Brett Rechtfertig, and dropped the single Fifth Generation Warfare before a fall headline run across North America. Fast, tight and furious.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Burn",
+    "y": 2009,
+    "rd": "2009-06-02"
+   },
+   {
+    "t": "Time Is Up",
+    "y": 2011,
+    "rd": "2011-03-29",
+    "top": true
+   },
+   {
+    "t": "Unnatural Selection",
+    "y": 2013,
+    "rd": "2013-06-25"
+   },
+   {
+    "t": "Conformicide",
+    "y": 2017,
+    "rd": "2017-03-10"
+   },
+   {
+    "t": "V",
+    "y": 2020,
+    "rd": "2020-05-01"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "walls-of-blood": {
   "name": "Walls Of Blood",
@@ -1727,8 +2201,94 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Obscura were forged in Landshut, Germany, where guitarist and singer Steffen Kummerer started the band in 2002. After the 2006 debut Retribution they landed on Relapse Records, and 2009's Cosmogenesis, with fretless bass wizard Jeroen Paul Thesseling in the lineup, turned heads across the metal world. Omnivium, Akróasis and Diluvium pushed their cosmic concept further, before A Valediction (2021) and A Sonication (2025) arrived through Nuclear Blast. Expect dizzying lead work, slippery fretless runs and riffs that twist like planets in orbit. Their Shred Fest tour storms Europe in early 2027.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Retribution",
+    "y": 2006
+   },
+   {
+    "t": "Cosmogenesis",
+    "y": 2009,
+    "rd": "2009-02-17",
+    "top": true
+   },
+   {
+    "t": "Omnivium",
+    "y": 2011,
+    "top": true
+   },
+   {
+    "t": "Akróasis",
+    "y": 2016,
+    "rd": "2016-02-05"
+   },
+   {
+    "t": "Diluvium",
+    "y": 2018,
+    "rd": "2018-07-13"
+   },
+   {
+    "t": "A Valediction",
+    "y": 2021,
+    "rd": "2021-11-19"
+   },
+   {
+    "t": "A Sonication",
+    "y": 2025,
+    "rd": "2025-02-07"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-20",
+    "city": "Aschaffenburg, Germany",
+    "venue": "Colos-Saal"
+   },
+   {
+    "d": "2027-01-23",
+    "city": "Dortmund, Germany",
+    "venue": "Junkyard"
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Berlin, Germany",
+    "venue": "Lido"
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Vienna, Austria",
+    "venue": "Szene"
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Salzburg, Austria",
+    "venue": "Rockhouse"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Hamburg, Germany",
+    "venue": "Uebel & Gefährlich"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Trockau, Germany",
+    "venue": "Music Center"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Lindau, Germany",
+    "venue": "Club Vaudeville"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Munich, Germany",
+    "venue": "Feierwerk"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "every-time-i-die": {
   "name": "Every Time I Die",
@@ -1919,8 +2479,67 @@
   "genre": "Death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 7
+  "bio": "Vader are the old guard of Polish death metal. Piotr \"Peter\" Wiwczarek co-founded the band in Olsztyn in 1983 and is the one member who has been there through it all. The 1990 demo Morbid Reich spread far beyond Poland and led to a deal with Earache, which put out the 1992 debut The Ultimate Incantation. De Profundis, Black to the Blind and Litany followed, fast, tight and militant, and the war machine never stopped, from Necropolis and Welcome to the Morbid Reich to 2020's Solitude in Madness. More than four decades in, Vader still hit like a tank at full throttle.",
+  "songs": 7,
+  "albums": [
+   {
+    "t": "The Ultimate Incantation",
+    "y": 1992,
+    "top": true
+   },
+   {
+    "t": "De Profundis",
+    "y": 1995,
+    "top": true
+   },
+   {
+    "t": "Black to the Blind",
+    "y": 1997
+   },
+   {
+    "t": "Litany",
+    "y": 2000,
+    "top": true
+   },
+   {
+    "t": "Revelations",
+    "y": 2002
+   },
+   {
+    "t": "The Beast",
+    "y": 2004
+   },
+   {
+    "t": "Impressions in Blood",
+    "y": 2006
+   },
+   {
+    "t": "Necropolis",
+    "y": 2009,
+    "rd": "2009-08-21"
+   },
+   {
+    "t": "Welcome to the Morbid Reich",
+    "y": 2011,
+    "rd": "2011-08-12"
+   },
+   {
+    "t": "Tibi et Igni",
+    "y": 2014
+   },
+   {
+    "t": "The Empire",
+    "y": 2016
+   },
+   {
+    "t": "Solitude in Madness",
+    "y": 2020,
+    "rd": "2020-05-01"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "the-haunted": {
   "name": "The Haunted",
@@ -1963,8 +2582,39 @@
   "genre": "Metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Make Them Suffer started in Perth, Western Australia in 2008 and grew from local favourites into one of the country's heaviest exports. Sean Harmanis's savage roar leads the charge, with keys and clean vocals now coming from Alex Reade. The 2012 debut Neverbloom paired brutal breakdowns with dark, orchestral keys, and Old Souls and Worlds Apart widened that sound into something bigger and moodier. How to Survive a Funeral in 2020 and the 2024 self-titled record leaned harder into hooks without losing the crush. In November 2026 they returned with the single Black Sheep. Huge riffs, big choruses and pure Perth venom.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Neverbloom",
+    "y": 2012,
+    "rd": "2012-05-25"
+   },
+   {
+    "t": "Old Souls",
+    "y": 2015,
+    "rd": "2015-05-29",
+    "top": true
+   },
+   {
+    "t": "Worlds Apart",
+    "y": 2017,
+    "rd": "2017-07-28",
+    "top": true
+   },
+   {
+    "t": "How to Survive a Funeral",
+    "y": 2020,
+    "rd": "2020-06-19"
+   },
+   {
+    "t": "Make Them Suffer",
+    "y": 2024
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "feared": {
   "name": "Feared",
@@ -2078,8 +2728,72 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 7
+  "bio": "Decapitated were born in the small Polish town of Krosno in 1996, when guitarist Wacław \"Vogg\" Kiełtyka was 15 and his drummer brother Witold \"Vitek\" was just 12. Their 2000 debut Winds of Creation came out on Earache, and Nihility, The Negation and Organic Hallucinosis built a name for cold, surgical precision. Tragedy hit in 2007, when a tour bus crash near the Russia-Belarus border killed Vitek at 23 and left singer Covan badly hurt. Vogg rebuilt the band and came roaring back with Carnival Is Forever in 2011, then Blood Mantra, Anticult and Cancer Culture. Grief turned into groove, and the riffs still cut to the bone.",
+  "songs": 7,
+  "albums": [
+   {
+    "t": "Winds of Creation",
+    "y": 2000
+   },
+   {
+    "t": "Nihility",
+    "y": 2002,
+    "rd": "2002-02-19",
+    "top": true
+   },
+   {
+    "t": "The Negation",
+    "y": 2004
+   },
+   {
+    "t": "Organic Hallucinosis",
+    "y": 2006,
+    "top": true
+   },
+   {
+    "t": "Carnival Is Forever",
+    "y": 2011
+   },
+   {
+    "t": "Blood Mantra",
+    "y": 2014,
+    "rd": "2014-09-26"
+   },
+   {
+    "t": "Anticult",
+    "y": 2017,
+    "rd": "2017-07-07"
+   },
+   {
+    "t": "Cancer Culture",
+    "y": 2022,
+    "rd": "2022-05-27"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-10",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Kraków, Poland",
+    "venue": "Klub Studio"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Wrocław, Poland",
+    "venue": "Centrum Koncertowe A2"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Gdańsk, Poland",
+    "venue": "B90"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "up-front": {
   "name": "Up Front",
@@ -2261,8 +2975,41 @@
   "genre": "Technical deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Rings of Saturn started in the San Francisco Bay Area in 2009 as a studio project by three teenagers: guitarist Lucas Mann, singer Peter Pawlak and drummer Brent Silletto. The 2010 debut Embryonic Anomaly got them signed to Unique Leader, and Dingir, Lugal Ki En and their outer-space themes won them a big following. Nuclear Blast put out Ultu Ulla in 2017 and Gidim in 2019 before the two sides parted ways. Members have come and gone, but Mann, the last founder standing, has kept the band going and now runs it from Texas. Riffs that sound like a malfunctioning alien warship.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Embryonic Anomaly",
+    "y": 2010,
+    "rd": "2010-05-25"
+   },
+   {
+    "t": "Dingir",
+    "y": 2013,
+    "rd": "2013-02-05",
+    "top": true
+   },
+   {
+    "t": "Lugal Ki En",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "Ultu Ulla",
+    "y": 2017
+   },
+   {
+    "t": "Gidim",
+    "y": 2019
+   },
+   {
+    "t": "Rings of Saturn",
+    "y": 2022
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "crypta": {
   "name": "Crypta",
@@ -2535,8 +3282,38 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Archspire are Vancouver's kings of speed. Guitarists Dean Lamb and Tobi Morelli were there from the start, and the band took the Archspire name in 2009 before debuting with All Shall Align in 2011. The Lucid Collective and Relentless Mutation on Season of Mist made their machine-gun vocals and dizzying riffs a calling card. Bleed the Future won the 2022 Juno for Metal/Hard Music Album of the Year. In 2026 they went fully independent: fans crowdfunded Too Fast to Die, which came out that April with a new drummer behind the kit. Precision at a speed that shouldn't be humanly possible.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "All Shall Align",
+    "y": 2011
+   },
+   {
+    "t": "The Lucid Collective",
+    "y": 2014
+   },
+   {
+    "t": "Relentless Mutation",
+    "y": 2017,
+    "rd": "2017-09-22",
+    "top": true
+   },
+   {
+    "t": "Bleed the Future",
+    "y": 2021,
+    "rd": "2021-10-29",
+    "top": true
+   },
+   {
+    "t": "Too Fast to Die",
+    "y": 2026,
+    "rd": "2026-04-10"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "sikth": {
   "name": "SikTh",
@@ -2546,8 +3323,27 @@
   "genre": "Progressive metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "SikTh came out of Watford, England at the turn of the millennium and sounded like nobody else. Two singers, Mikee Goodman and Justin Hill, traded snarls, rants and soaring melodies over Dan Weller and Graham Pinney's tangled, stop-start guitar work. The 2003 debut The Trees Are Dead & Dried Out Wait for Something Wild and 2006's Death of a Dead Day became bibles for a whole generation of technical heavy bands. They split in 2008, returned in 2014, and followed up with the Opacities EP in 2015 and The Future in Whose Eyes? in 2017. Early in 2026 they played Death of a Dead Day in full for its 20th birthday. Chaotic, brilliant, one of a kind.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "The Trees Are Dead & Dried Out Wait for Something Wild",
+    "y": 2003,
+    "top": true
+   },
+   {
+    "t": "Death of a Dead Day",
+    "y": 2006,
+    "top": true
+   },
+   {
+    "t": "The Future in Whose Eyes?",
+    "y": 2017
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "lamb-of-god": {
   "name": "Lamb of God",
@@ -2584,14 +3380,94 @@
  },
  "heathen": {
   "name": "Heathen",
-  "city": "",
-  "region": "",
+  "city": "San Francisco",
+  "region": "California",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Heathen were born in the San Francisco Bay Area in 1984, right in the thick of the scene that gave the world Exodus, Testament and Forbidden. Their 1987 debut Breaking the Silence and 1991's Victims of Deception made them cult heroes of high-speed, melody-loaded thrash. After a long silence they returned with The Evolution of Chaos in 2010 and Empire of the Blind in 2020. Today singer David White and guitarist Kragen Lum front a reloaded lineup, now on Napalm Records, with the new album Lifetime In Hell set for early 2027. Classic Bay Area fire, still burning.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Breaking the Silence",
+    "y": 1987,
+    "top": true
+   },
+   {
+    "t": "Victims of Deception",
+    "y": 1991,
+    "top": true
+   },
+   {
+    "t": "The Evolution of Chaos",
+    "y": 2010
+   },
+   {
+    "t": "Empire of the Blind",
+    "y": 2020,
+    "rd": "2020-09-18"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-25",
+    "city": "Karlsruhe, Germany",
+    "venue": "Substage"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Geiselwind, Germany",
+    "venue": "Strohofer"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Andernach, Germany",
+    "venue": "JUZ Live Club"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Lindau, Germany",
+    "venue": "Club Vaudeville"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Aschaffenburg, Germany",
+    "venue": "Colos-Saal"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Hamburg, Germany",
+    "venue": "Gruenspan"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Göttingen, Germany",
+    "venue": "Musa"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Berlin, Germany",
+    "venue": "Bi Nuu"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Munich, Germany",
+    "venue": "Backstage Halle"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Bochum, Germany",
+    "venue": "Matrix"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "tornadic": {
   "name": "TORNADIC",
@@ -2690,14 +3566,38 @@
  },
  "nails": {
   "name": "NAILS",
-  "city": "",
-  "region": "",
+  "city": "Oxnard",
+  "region": "California",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Nails were started in Oxnard, California in 2007 by guitarist and vocalist Todd Jones, and they have made a career out of songs that hit like a car crash and are over before you can brace. Unsilent Death, Abandon All Life and You Will Never Be One of Us built their name as one of the most violent bands around, short, savage and drenched in feedback. After an eight-year wait, Jones returned in 2024 with a new lineup and Every Bridge Burning. In 2026 they signed with Closed Casket Activities and dropped the two-song Fear Based Life, with a fifth album due in summer 2027. Short songs, maximum damage.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Unsilent Death",
+    "y": 2010
+   },
+   {
+    "t": "Abandon All Life",
+    "y": 2013,
+    "top": true
+   },
+   {
+    "t": "You Will Never Be One of Us",
+    "y": 2016,
+    "top": true
+   },
+   {
+    "t": "Every Bridge Burning",
+    "y": 2024,
+    "rd": "2024-08-30"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "big-ass-truck-i-e": {
   "name": "BIG ASS TRUCK I.E.",
@@ -3070,14 +3970,46 @@
  },
  "forbidden": {
   "name": "Forbidden",
-  "city": "",
-  "region": "",
+  "city": "San Francisco Bay Area",
+  "region": "California",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Forbidden rose out of the San Francisco Bay Area in 1985, first as Forbidden Evil, then trimmed to just Forbidden. The 1988 debut Forbidden Evil and 1990's Twisted into Form made them a cornerstone of Bay Area thrash, all razor riffs and soaring vocals. The band later pushed into heavier, groovier ground on Distortion and Green, and returned after a long break with Omega Wave in 2010. In October 2026, guitarist Craig Locicero and bassist Matt Camacho led a refreshed lineup with singer Norman Skinner into a self-titled album, their first in 16 years. Old-school precision, brand-new bite.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Forbidden Evil",
+    "y": 1988,
+    "top": true
+   },
+   {
+    "t": "Twisted into Form",
+    "y": 1990,
+    "top": true
+   },
+   {
+    "t": "Distortion",
+    "y": 1994
+   },
+   {
+    "t": "Green",
+    "y": 1997
+   },
+   {
+    "t": "Omega Wave",
+    "y": 2010
+   },
+   {
+    "t": "Forbidden",
+    "y": 2026,
+    "rd": "2026-10-23"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "crown-magnetar": {
   "name": "Crown Magnetar",
@@ -3638,13 +4570,92 @@
  },
  "darkest-hour": {
   "name": "Darkest Hour",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Darkest Hour came out of Washington, D.C. in 1995, starting as a raw four-piece rooted in hardcore before sharpening into a riff machine built on twin-guitar melody and pure fury. Records like Hidden Hands of a Sadist Nation, Undoing Ruin and Deliver Us turned them into one of the most respected names in the heavy underground. Singer John Henry and guitarist Mike Schleibaum still lead the charge three decades on. In October 2026 they dropped Suffer Divine, their eleventh studio album, and took it straight on the road. Melodic, vicious and still hungry.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Mark of the Judas",
+    "y": 2000
+   },
+   {
+    "t": "So Sedated, So Secure",
+    "y": 2001
+   },
+   {
+    "t": "Hidden Hands of a Sadist Nation",
+    "y": 2003
+   },
+   {
+    "t": "Undoing Ruin",
+    "y": 2005,
+    "top": true
+   },
+   {
+    "t": "Deliver Us",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "The Eternal Return",
+    "y": 2009
+   },
+   {
+    "t": "The Human Romance",
+    "y": 2011
+   },
+   {
+    "t": "Darkest Hour",
+    "y": 2014
+   },
+   {
+    "t": "Godless Prophets & the Migrant Flora",
+    "y": 2017
+   },
+   {
+    "t": "Perpetual | Terminal",
+    "y": 2024,
+    "rd": "2024-02-23"
+   },
+   {
+    "t": "Suffer Divine",
+    "y": 2026,
+    "rd": "2026-10-30"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-04",
+    "city": "Chicago, IL",
+    "venue": "Reggies Rock Club"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "New Kensington, PA",
+    "venue": "Preserving Underground"
+   },
+   {
+    "d": "2026-12-09",
+    "city": "Albany, NY",
+    "venue": "Empire Underground"
+   },
+   {
+    "d": "2026-12-10",
+    "city": "Worcester, MA",
+    "venue": "Worcester Palladium Upstairs"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Washington, DC",
+    "venue": "The Atlantis"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  }
 }
