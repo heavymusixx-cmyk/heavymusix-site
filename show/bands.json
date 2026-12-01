@@ -214,8 +214,42 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Evile hail from Huddersfield, England. Brothers Matt and Ol Drake, drummer Ben Carter and bassist Mike Alexander formed the band in 2004, growing it out of a Metallica cover band. Their 2007 debut Enter the Grave, produced by Metallica's old producer Flemming Rasmussen, put them at the front of a new wave of UK thrash. They pushed through the 2009 death of Alexander on tour in Sweden, with Joel Graham taking over bass. Since 2020 Ol Drake has fronted the band, and Hell Unleashed (2021) and The Unknown (2023) show the riffs are as sharp and savage as ever.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Enter the Grave",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "Infected Nations",
+    "y": 2009,
+    "rd": "2009-09-21"
+   },
+   {
+    "t": "Five Serpent's Teeth",
+    "y": 2011,
+    "rd": "2011-09-26"
+   },
+   {
+    "t": "Skull",
+    "y": 2013
+   },
+   {
+    "t": "Hell Unleashed",
+    "y": 2021,
+    "rd": "2021-04-30"
+   },
+   {
+    "t": "The Unknown",
+    "y": 2023,
+    "rd": "2023-07-14"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "diamond-head": {
   "name": "Diamond Head",
@@ -298,14 +332,47 @@
  },
  "crisix": {
   "name": "Crisix",
-  "city": "Igualada",
+  "city": "Barcelona",
   "region": "Catalonia",
   "country": "Spain",
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Crisix fire out of Catalonia, Spain, where they started in 2008 as Crysys and switched to Crisix after Sony objected that the name was too close to its video game Crysis. Singer Julián Baz, guitarists Marc Busqué and Albert Requena and drummer Javi Carrión drive a fast, fun, pit-starting attack built on old-school speed and gang shouts. The Menace (2011) kicked the door in, From Blue to Black (2016) and Against the Odds (2018) kept the throttle down, and Full HD landed in 2022. In between they cut a whole record of covers saluting the American bands that lit their fuse.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Menace",
+    "y": 2011,
+    "rd": "2011-09-26"
+   },
+   {
+    "t": "Rise... Then Rest",
+    "y": 2013
+   },
+   {
+    "t": "From Blue to Black",
+    "y": 2016,
+    "rd": "2016-03-18"
+   },
+   {
+    "t": "Against the Odds",
+    "y": 2018
+   },
+   {
+    "t": "Sessions #1: American Thrash",
+    "y": 2019,
+    "rd": "2019-11-08"
+   },
+   {
+    "t": "Full HD",
+    "y": 2022,
+    "rd": "2022-04-15"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "iced-earth": {
   "name": "Iced Earth",
@@ -354,8 +421,113 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Gorod formed in Bordeaux, France in 1997 under the name Gorgasm, then switched to Gorod in 2005 to avoid mix-ups with an American band. Founders Mathieu Pascal on guitar and Benoit Claus on bass are still at the core, with Julien \"Nutz\" Deyres on vocals since 2010. Their songs twist through jazzy runs, odd grooves and sudden melodies without ever losing the punch. Process of a New Decline, A Perfect Absolution and Æthra built a loyal following among fans of clever, punishing guitar work. The Ember Gone arrived in 2026 on Season of Mist. Pure musicianship with teeth.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Neurotripsicks",
+    "y": 2005
+   },
+   {
+    "t": "Leading Vision",
+    "y": 2006
+   },
+   {
+    "t": "Process of a New Decline",
+    "y": 2009
+   },
+   {
+    "t": "A Perfect Absolution",
+    "y": 2012
+   },
+   {
+    "t": "A Maze of Recycled Creeds",
+    "y": 2015
+   },
+   {
+    "t": "Æthra",
+    "y": 2018,
+    "rd": "2018-10-19"
+   },
+   {
+    "t": "The Orb",
+    "y": 2023
+   },
+   {
+    "t": "The Ember Gone",
+    "y": 2026,
+    "rd": "2026-08-28"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-09",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Oslo, Norway",
+    "venue": "John Dee"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Vienna, Austria",
+    "venue": "Arena Wien"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Milan, Italy",
+    "venue": "Legend Club"
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Lyon, France",
+    "venue": "La Rayonne"
+   },
+   {
+    "d": "2027-04-26",
+    "city": "Barcelona, Spain",
+    "venue": "Wolf"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Madrid, Spain",
+    "venue": "Revi Live"
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Paris, France",
+    "venue": "La Machine du Moulin Rouge"
+   },
+   {
+    "d": "2027-05-03",
+    "city": "London, UK",
+    "venue": "The Underworld"
+   },
+   {
+    "d": "2027-05-04",
+    "city": "Glasgow, UK",
+    "venue": "Slay"
+   },
+   {
+    "d": "2027-05-06",
+    "city": "Manchester, UK",
+    "venue": "Rebellion"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "annihilator": {
   "name": "Annihilator",
@@ -420,8 +592,72 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Psycroptic were born in Hobart, Tasmania in 1999, built around brothers Joe Haley on guitar and Dave Haley on drums. Joe writes riffs that twist and spiral at insane speed, and Dave's drumming is a precision blast machine. Jason Peppiatt has roared up front since 2005, with Todd Stern on bass since 2015. Records like The Scepter of the Ancients and Ob(Servant) carried them from the bottom of the world to stages across the globe, and Nuclear Blast and Prosthetic came calling. In 2026 they joined Metal Blade with The Pulse of Annihilation. Fast, tight and furious, they prove brains and brutality can share a stage.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "The Isle of Disenchantment",
+    "y": 2001
+   },
+   {
+    "t": "The Scepter of the Ancients",
+    "y": 2003
+   },
+   {
+    "t": "Symbols of Failure",
+    "y": 2006
+   },
+   {
+    "t": "Ob(Servant)",
+    "y": 2008
+   },
+   {
+    "t": "The Inherited Repression",
+    "y": 2012
+   },
+   {
+    "t": "Psycroptic",
+    "y": 2015
+   },
+   {
+    "t": "As the Kingdom Drowns",
+    "y": 2018
+   },
+   {
+    "t": "Divine Council",
+    "y": 2022,
+    "rd": "2022-08-05"
+   },
+   {
+    "t": "The Pulse of Annihilation",
+    "y": 2026,
+    "rd": "2026-07-17"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-01",
+    "city": "Denver, CO",
+    "venue": "HQ"
+   },
+   {
+    "d": "2026-12-02",
+    "city": "Omaha, NE",
+    "venue": "Reverb Lounge"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Indianapolis, IN",
+    "venue": "Black Circle Brewing Co."
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Brooklyn, NY",
+    "venue": "The Wood Shop"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "armida-quartett": {
   "name": "Armida Quartett",
@@ -761,8 +997,23 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 9
+  "bio": "Lazarus A.D. rose out of Kenosha, Wisconsin, in spring 2005: Jeff Paulick on bass and lead vocals, Dan Gapen and Alex Lackner on guitars, and Ryan Shutler on drums. They opened for Anthrax in 2006 and put out their debut The Onslaught themselves in 2007, a whiplash-fast, riff-first blast that got them signed to Metal Blade, which reissued it in 2009. Black Rivers Flow followed in 2011, heavier on groove without losing the speed. Shutler died suddenly in May 2015 and the band has been silent since, but those two records still tear.",
+  "songs": 9,
+  "albums": [
+   {
+    "t": "The Onslaught",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "Black Rivers Flow",
+    "y": 2011,
+    "rd": "2011-02-01"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "vision-of-disorder": {
   "name": "Vision Of Disorder",
@@ -772,8 +1023,37 @@
   "genre": "Metallic hardcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Vision of Disorder rose out of the Long Island hardcore scene in 1992, hitting with the weight of a metal band and the chaos of a basement show. Singer Tim Williams leads the charge, flipping from raw-throat screams to haunting melody in a single breath, with guitarist Mike Kennedy, bassist Mike Fleischmann and drummer Brendon Cohen pounding behind him. Their 1996 self-titled debut and 1998's Imprint on Roadrunner made their name, followed by For the Bleeders (1999) and From Bliss to Devastation (2001). They came back swinging with The Cursed Remain Cursed (2012) and Razed to the Ground (2015). Loud, bruising and pure Long Island.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Vision of Disorder",
+    "y": 1996
+   },
+   {
+    "t": "Imprint",
+    "y": 1998
+   },
+   {
+    "t": "For the Bleeders",
+    "y": 1999
+   },
+   {
+    "t": "From Bliss to Devastation",
+    "y": 2001
+   },
+   {
+    "t": "The Cursed Remain Cursed",
+    "y": 2012
+   },
+   {
+    "t": "Razed to the Ground",
+    "y": 2015
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "chronosphere": {
   "name": "Chronosphere",
@@ -813,8 +1093,32 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Battlecross came roaring out of Canton, Michigan in 2003 with one mission: riffs fast enough to start a pit on the first bar. Guitarists Tony Asta and Hiran Deraniyagala whip up the storm, and Kyle Gunther barks over it like a drill sergeant who means every word. Push Pull Destroy (2010) and Pursuit of Honor (2011) got them started, then War of Will (2013) and Rise to Power (2015) on Metal Blade pushed them onto the big stages. That run put them on Metallica's Orion Fest, the Mayhem Festival and Download in the UK. Tight, sweaty and relentless, this is Midwest metal with its fists up.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Push Pull Destroy",
+    "y": 2010
+   },
+   {
+    "t": "Pursuit of Honor",
+    "y": 2011
+   },
+   {
+    "t": "War of Will",
+    "y": 2013,
+    "top": true
+   },
+   {
+    "t": "Rise to Power",
+    "y": 2015,
+    "rd": "2015-08-21",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "exodus": {
   "name": "Exodus",
@@ -889,8 +1193,28 @@
   "genre": "Progressive thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 6
+  "bio": "Born in Austin, Texas in 1982, Watchtower took thrash speed and bent it into shapes nobody had heard before. The first lineup of singer Jason McMaster, bassist Doug Keyser, drummer Rick Colaluca and guitarist Billy White put out Energetic Disassembly in 1985 on their own label, a dizzy blast of odd time signatures and razor riffs. With guitar wizard Ron Jarzombek and singer Alan Tecchio, they cut Control and Resistance in 1989, still a holy text for players everywhere. The 2016 mini-album Concepts of Math: Book One proved the math still adds up. Brainy, brutal and impossibly tight, this is the band your favorite guitarist studies.",
+  "songs": 6,
+  "albums": [
+   {
+    "t": "Energetic Disassembly",
+    "y": 1985,
+    "top": true
+   },
+   {
+    "t": "Control and Resistance",
+    "y": 1989,
+    "top": true
+   },
+   {
+    "t": "Concepts of Math: Book One (EP)",
+    "y": 2016,
+    "rd": "2016-10-07"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "nothingface": {
   "name": "Nothingface",
@@ -900,8 +1224,31 @@
   "genre": "Alternative metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Nothingface came out of Washington, D.C. in the mid-'90s and never sounded like anybody else. Matt Holt's voice could turn from a raw scream to an eerie croon in one bar, while Tom Maxwell's guitar dropped low, heavy riffs that bent in odd directions. Bill Gaal on bass and Chris Houck on drums made up the core lineup. The early records Pacifier and An Audio Guide to Everyday Atrocity came out on the DC label DCide, and Violence in 2000 took the band to TVT Records and a bigger audience. Skeletons followed in 2003. Dark, tense and catchy all at once, their songs still bite.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Pacifier",
+    "y": 1997
+   },
+   {
+    "t": "An Audio Guide to Everyday Atrocity",
+    "y": 1998,
+    "rd": "1998-09-22"
+   },
+   {
+    "t": "Violence",
+    "y": 2000,
+    "top": true
+   },
+   {
+    "t": "Skeletons",
+    "y": 2003
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "melvins": {
   "name": "Melvins",
@@ -987,8 +1334,40 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "F.K.Ü. crawled out of Uppsala, Sweden, where the idea was born in 1987 and the band got truly rolling in the late 1990s. Short for Freddy Krueger's Ünderwear, they turn slasher films and video-shop horror into breakneck, gang-shouted riff attacks. Frontman Larry Lethal leads the charge with guitarist Pete Stooaahl and bassist Pat Splat. Where Moshers Dwell (2009) and 4: Rise of the Mosh Mongers (2013) spread the gospel of the mosh, and 1981 (2017) paid tribute to that year's horror films. Songs are short, fast and built to start pits.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "Metal Moshing Mad",
+    "y": 1999
+   },
+   {
+    "t": "Sometimes They Come Back... to Mosh",
+    "y": 2005
+   },
+   {
+    "t": "Where Moshers Dwell",
+    "y": 2009
+   },
+   {
+    "t": "4: Rise of the Mosh Mongers",
+    "y": 2013,
+    "rd": "2013-04-26"
+   },
+   {
+    "t": "1981",
+    "y": 2017,
+    "rd": "2017-11-03"
+   },
+   {
+    "t": "The Horror and the Metal",
+    "y": 2024,
+    "rd": "2024-02-09"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "riot": {
   "name": "Riot",
@@ -1020,8 +1399,29 @@
   "genre": "Groove / thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Grip Inc. came together in Los Angeles in 1993, built around the thunder of Slayer drummer Dave Lombardo. German guitarist and producer Waldemar Sorychta wrote the twisting, heavy riffs, and British singer Gus Chambers spat every line like a threat. Across four albums, Power of Inner Strength (1995), Nemesis (1997), Solidify (1999) and Incorporated (2004), they mixed thrash fury with deep groove and strange, exotic touches. The band fell silent in the mid-2000s and later lost Chambers, but those records still hit like a battering ram.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Power of Inner Strength",
+    "y": 1995
+   },
+   {
+    "t": "Nemesis",
+    "y": 1997
+   },
+   {
+    "t": "Solidify",
+    "y": 1999
+   },
+   {
+    "t": "Incorporated",
+    "y": 2004
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "designing-creation": {
   "name": "Designing Creation",
@@ -1121,8 +1521,33 @@
   "genre": "Death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Baest rose from Aarhus, Denmark, in 2015, first spelled Bæst, the Danish word for 'beast'. Vocalist Simon Olsen, guitarists Lasse Revsbech and Svend Karlsson, bassist Mattias Melchiorsen and drummer Sebastian Abildsten signed with Century Media in 2018. Their debut, Danse Macabre, followed that summer, then Venenum (2019) and Necro Sapiens (2021). Colossal (2025) brought in guest spots from Jesper Binzer of D-A-D and from ORM. The sound is thick, rotten and groovy, with crushing mid-tempo riffs and a roar that seems to come from the crypt.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Danse Macabre",
+    "y": 2018,
+    "rd": "2018-08-17"
+   },
+   {
+    "t": "Venenum",
+    "y": 2019,
+    "rd": "2019-09-13"
+   },
+   {
+    "t": "Necro Sapiens",
+    "y": 2021,
+    "rd": "2021-03-05"
+   },
+   {
+    "t": "Colossal",
+    "y": 2025,
+    "rd": "2025-08-15"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "the-black-dahlia-murder": {
   "name": "The Black Dahlia Murder",
@@ -1353,8 +1778,25 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Beyond Creation started in Montreal, Quebec in 2005, founded by singer and guitarist Simon Girard. With Kevin Chartré on second guitar, the band built a sound full of dizzying fretwork, rolling grooves and a bass that sings its own lines under the storm. Their 2011 debut The Aura was self-released, then picked up and reissued by Season of Mist in 2013, putting them on stages across Europe, the US and Japan. Earthborn Evolution and Algorythm pushed the playing even further. In 2026 they marked 15 years of The Aura by playing it in full for the first time. Mind-bending, yet always heavy.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Aura",
+    "y": 2011
+   },
+   {
+    "t": "Earthborn Evolution",
+    "y": 2014
+   },
+   {
+    "t": "Algorythm",
+    "y": 2018
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "whitechapel": {
   "name": "Whitechapel",
@@ -1386,8 +1828,18 @@
   "genre": "Hardcore / thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Ekulu come from New York City, where they play the city's tough, chant-along street sound with a heavy shot of 1980s speed-metal riffing. A three-song demo in 2018 made the scene take notice, and Triple B Records later pressed it on 7-inch vinyl. The two-song Half Alive/Emulation (2019) came next. Their debut full-length, Unscrew My Head, arrived on June 11, 2021, through Cash Only Records. Members have also played in Candy, Ecostrike and Glory. The playing is sharp and clean, but it still hits like a two-step to the jaw.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Unscrew My Head",
+    "y": 2021,
+    "rd": "2021-06-11"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "slayer": {
   "name": "Slayer",
@@ -1545,8 +1997,30 @@
   "genre": "Crossover thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Dr. Living Dead! come from Stockholm, Sweden, and cut their first demo in 2007. The four members hide behind masks and 'Dr.' aliases, and their masked look is as loud as the music. Their self-titled debut landed on High Roller Records in 2011, and Radioactive Intervention followed in 2012. Century Media then put out Crush the Sublime Gods (2015) and Cosmic Conqueror (2017). Expect short, fast songs with gang shouts and lyrics about breaking away from authority, all driven by hard-snapping riffs.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Dr. Living Dead!",
+    "y": 2011
+   },
+   {
+    "t": "Radioactive Intervention",
+    "y": 2012
+   },
+   {
+    "t": "Crush the Sublime Gods",
+    "y": 2015
+   },
+   {
+    "t": "Cosmic Conqueror",
+    "y": 2017,
+    "rd": "2017-10-27"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "berliner-philharmoniker": {
   "name": "Berliner Philharmoniker",
@@ -1652,8 +2126,95 @@
   "genre": "Thrash / groove metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 8
+  "bio": "New Orleans spawned Exhorder in the mid-1980s, and the swampy, crushing groove they pioneered still shakes the floor. Singer Kyle Thomas and guitarist Vinnie LaBella were there from the start, and Slaughter in the Vatican (1990) and The Law (1992) became underground scripture: thrash speed welded to a heavy, swinging bounce. After a 27-year gap between records, they roared back on Nuclear Blast with Mourn the Southern Skies (2019) and Defectum Omnium (2024). Thomas is still out front, howling like the Gulf heat is on his back. Raw, mean and proudly Southern.",
+  "songs": 8,
+  "albums": [
+   {
+    "t": "Slaughter in the Vatican",
+    "y": 1990,
+    "top": true
+   },
+   {
+    "t": "The Law",
+    "y": 1992,
+    "rd": "1992-03-15",
+    "top": true
+   },
+   {
+    "t": "Mourn the Southern Skies",
+    "y": 2019,
+    "rd": "2019-09-20"
+   },
+   {
+    "t": "Defectum Omnium",
+    "y": 2024,
+    "rd": "2024-03-08"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-25",
+    "city": "Karlsruhe, Germany",
+    "venue": "Substage"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Geiselwind, Germany",
+    "venue": "MusicHall Geiselwind"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Andernach, Germany",
+    "venue": "Juz Live Club"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Lindau, Germany",
+    "venue": "Club Vaudeville"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Aschaffenburg, Germany",
+    "venue": "Colos-Saal"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Hamburg, Germany",
+    "venue": "Gruenspan"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Utrecht, Netherlands",
+    "venue": "TivoliVredenburg"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Göttingen, Germany",
+    "venue": "musa e.V."
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Berlin, Germany",
+    "venue": "Bi Nuu"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Munich, Germany",
+    "venue": "Backstage Halle"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Bochum, Germany",
+    "venue": "Matrix"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "metamorphose-string-orchestra": {
   "name": "Metamorphose String Orchestra",
@@ -1685,8 +2246,23 @@
   "genre": "Death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 5
+  "bio": "Crypta formed in São Paulo, Brazil, in 2019, after bassist and vocalist Fernanda Lira and drummer Luana Dametto left Nervosa. Guitarist Tainá Bergamaschi has been there from the start, and Victoria Villarreal joined as the band's permanent second guitarist in April 2026. Their debut Echoes of the Soul (2021) came out on Napalm Records. Shades of Sorrow (2023) widened the attack, and the 2026 single A Portrait of Decay opens a new chapter. The songs are dark, punishing and full of hooks, with Lira's throat-shredding growl over hammering drums and razor-sharp twin guitars.",
+  "songs": 5,
+  "albums": [
+   {
+    "t": "Echoes of the Soul",
+    "y": 2021,
+    "rd": "2021-06-11"
+   },
+   {
+    "t": "Shades of Sorrow",
+    "y": 2023,
+    "rd": "2023-08-04"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "first-fragment": {
   "name": "First Fragment",
@@ -1767,8 +2343,39 @@
   "genre": "Progressive metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 13
+  "bio": "Destrage came out of Milan, Italy, in 2002, led by singer Paolo Colavolpe and guitarist Matteo Di Gioia, with drummer Federico Paulovich and second guitarist Ralph Salati locking in a few years later. Their sound was a wild, shape-shifting attack: crushing grooves, sudden left turns and a sense of humor most heavy bands would never dare. Third album Are You Kidding Me? No. (2014, Metal Blade) made their name far beyond Italy, and The Chosen One (2019) and SO MUCH. too much. (2022) pushed the chaos even further. After more than 20 years they called it a day in 2024, signing off with a final show at Milan's Alcatraz on October 20.",
+  "songs": 13,
+  "albums": [
+   {
+    "t": "Urban Being",
+    "y": 2007
+   },
+   {
+    "t": "The King Is Fat 'n' Old",
+    "y": 2010
+   },
+   {
+    "t": "Are You Kidding Me? No.",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "A Means to No End",
+    "y": 2016
+   },
+   {
+    "t": "The Chosen One",
+    "y": 2019,
+    "rd": "2019-05-24"
+   },
+   {
+    "t": "SO MUCH. too much.",
+    "y": 2022
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "mental-cruelty": {
   "name": "Mental Cruelty",
@@ -1778,8 +2385,121 @@
   "genre": "Deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Mental Cruelty hail from Karlsruhe in southwest Germany, and they hit like a falling cathedral. Guitarists Nahuel Lozano and Marvin Kessler pile up crushing breakdowns and grand, orchestral sweeps, while vocalist Lukas Nicolai, who joined for Zwielicht, swings from guttural roars to high shrieks. Inferis and A Hill to Die Upon made their name worldwide, and the move to Century Media brought Zwielicht in 2023. Echoes of a Forlorn Land landed in October 2026, full of Norse myth and closing with their own take on Ride of the Valkyries. Huge, cold and merciless, they sound like an army marching.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Purgatorium",
+    "y": 2018
+   },
+   {
+    "t": "Inferis",
+    "y": 2019
+   },
+   {
+    "t": "A Hill to Die Upon",
+    "y": 2021
+   },
+   {
+    "t": "Zwielicht",
+    "y": 2023,
+    "rd": "2023-06-23"
+   },
+   {
+    "t": "Echoes of a Forlorn Land",
+    "y": 2026,
+    "rd": "2026-10-23"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-02",
+    "city": "Manchester, UK",
+    "venue": "Academy 3"
+   },
+   {
+    "d": "2026-12-03",
+    "city": "London, UK",
+    "venue": "Downstairs at The Dome"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Paris, France",
+    "venue": "Glazart"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Antwerp, Belgium",
+    "venue": "Kavka Zappa"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Hamburg, Germany",
+    "venue": "Bahnhof Pauli"
+   },
+   {
+    "d": "2026-12-07",
+    "city": "Copenhagen, Denmark",
+    "venue": "Hotel Cecil"
+   },
+   {
+    "d": "2026-12-08",
+    "city": "Stockholm, Sweden",
+    "venue": "Kollektivet Livet"
+   },
+   {
+    "d": "2026-12-10",
+    "city": "Jyväskylä, Finland",
+    "venue": "Lutakko"
+   },
+   {
+    "d": "2026-12-11",
+    "city": "Helsinki, Finland",
+    "venue": "Ääniwalli"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Gothenburg, Sweden",
+    "venue": "Monument"
+   },
+   {
+    "d": "2026-12-14",
+    "city": "Berlin, Germany",
+    "venue": "Hole44"
+   },
+   {
+    "d": "2026-12-15",
+    "city": "Prague, Czech Republic",
+    "venue": "Rock Café"
+   },
+   {
+    "d": "2026-12-16",
+    "city": "Frankfurt, Germany",
+    "venue": "Das Bett"
+   },
+   {
+    "d": "2026-12-17",
+    "city": "Munich, Germany",
+    "venue": "Backstage"
+   },
+   {
+    "d": "2026-12-18",
+    "city": "Aarau, Switzerland",
+    "venue": "KIFF"
+   },
+   {
+    "d": "2026-12-19",
+    "city": "Schweinfurt, Germany",
+    "venue": "Alter Stattbahnhof"
+   },
+   {
+    "d": "2026-12-20",
+    "city": "Karlsruhe, Germany",
+    "venue": "Substage"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "archspire": {
   "name": "Archspire",
@@ -2491,14 +3211,41 @@
  },
  "castle-rat": {
   "name": "Castle Rat",
-  "city": "",
-  "region": "",
+  "city": "Brooklyn",
+  "region": "New York",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Castle Rat storm out of Brooklyn, New York, where singer and guitarist Riley Pinkerton, the sword-swinging Rat Queen, got the band going in 2019. A last-minute Halloween gig that year put them in costume, and the medieval fantasy world they built on stage has never come off since. Franco Vittore shreds the leads and Joshua Strmic pounds the drums. The 2024 debut Into the Realm swung like a slow, heavy battle-axe, and 2025's The Bestiary followed as a 13-song saga of wolves, wizards, sirens and dragons. Huge riffs, staged sword fights and pure sword-and-sorcery spirit make every show an event.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Into the Realm",
+    "y": 2024,
+    "rd": "2024-04-12"
+   },
+   {
+    "t": "The Bestiary",
+    "y": 2025,
+    "rd": "2025-09-19",
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-27",
+    "city": "London, UK",
+    "venue": "Electric Ballroom"
+   },
+   {
+    "d": "2027-06-11",
+    "city": "Potsdam, Germany",
+    "venue": "Lindenpark"
+   }
+  ],
+  "tour_checked": "2026-11-30",
+  "country_checked": "2026-11-30"
  },
  "mastodon": {
   "name": "Mastodon",
