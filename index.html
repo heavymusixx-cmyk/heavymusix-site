@@ -52,7 +52,7 @@
     </button>
   </div>
   <div class="btns">
-    <button type="button" class="btn" onclick="startRadio()">&#9654; Play HeavyMusix Radio</button>
+    <button type="button" class="btn" onclick="startRadio()">&#9654;&#xFE0E; Play HeavyMusix Radio</button>
     <button type="button" class="btn ghost" data-follow aria-controls="hmx-follow" aria-expanded="false">&#10010; Follow HeavyMusix</button>
   </div>
   <form class="hsearch" action="search.html" role="search">
@@ -129,7 +129,7 @@
   }).join('')+'</ul><div class="btns"><a class="btn ghost" href="history/'+key+'.html">More from '+esc(label)+'</a><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a></div>';
 })();
 </script>
-<script src="hmx.js?v=8"></script>
+<script src="hmx.js?v=9"></script>
 <script>
 (function(){
   var el=document.getElementById('botd'); if(!el) return;
@@ -145,12 +145,12 @@
     var songs=C.filter(function(s){return s.b===k;}).slice(0,3);
     var where=[b.city,b.region,b.country].filter(Boolean).join(', ');
     el.innerHTML='<div class="card"><h2 style="margin:0">'+esc(b.name)+'</h2><p class="muted">'+esc(where)+'</p>'+(b.bio?'<p>'+esc(b.bio)+'</p>':'')+
-      '<ul class="songs">'+songs.map(function(s){var l=b.name+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(l)+'" aria-label="Play '+esc(l)+'">&#9654; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong></span></li>';}).join('')+'</ul>'+
+      '<ul class="songs">'+songs.map(function(s){var l=b.name+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(l)+'" aria-label="Play '+esc(l)+'">&#9654;&#xFE0E; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong></span></li>';}).join('')+'</ul>'+
       '<div class="btns"><a class="btn ghost" href="bands/'+esc(k)+'.html">All '+b.songs+' songs by '+esc(b.name)+'</a><a class="btn ghost" href="bands.html">Find a band</a></div></div>';
   }).catch(function(){el.innerHTML='<p><a href="bands.html">Find a band</a></p>';});
 })();
 </script>
-<script src="radio.js?v=45"></script>
+<script src="radio.js?v=46"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

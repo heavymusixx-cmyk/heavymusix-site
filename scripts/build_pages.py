@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=8"></script>
+<script src="hmx.js?v=9"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -220,7 +220,7 @@ for i, n in enumerate(news):
     for k in in_story:
         story_bands.setdefault(k, []).append(n)
     chips = ("<h2 class=\"sub\">Bands in this story</h2><ul class=\"bandchips\">" +
-             "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])} on HeavyMusix Radio</a></li>' for k in in_story) +
+             "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])} on HeavyMusix Radio</a></li>' for k in in_story) +
              "</ul>") if in_story else ""
     share_picture(f"og/{slug}.png", n["title"], f"heavymusix.com  ·  {n['tag']}  ·  {fmt_date(n['date'])}")
     body = f"""<section><div class="wrap">
@@ -310,9 +310,9 @@ def play_button(v, label):
     """Play button, or a YouTube link for songs whose owners only allow them on YouTube."""
     if v in UNPLAYABLE:
         return (f'<a class="playbtn yt" href="https://www.youtube.com/watch?v={esc(v)}" target="_blank" rel="noopener" '
-                f'aria-label="{esc(label)} (plays on YouTube, opens a new tab)">&#9654; YouTube &#8599;</a>')
+                f'aria-label="{esc(label)} (plays on YouTube, opens a new tab)">&#9654;&#xFE0E; YouTube &#8599;</a>')
     return (f'<button type="button" class="playbtn" data-v="{esc(v)}" data-label="{esc(label)}" '
-            f'aria-label="Play {esc(label)}">&#9654; Play</button>')
+            f'aria-label="Play {esc(label)}">&#9654;&#xFE0E; Play</button>')
 eps = load_json("show/episodes.json", {}).get("episodes", [])
 live = [e for e in eps if e.get("status") == "live"]
 where = lambda b: ", ".join(x for x in (b.get("city"), b.get("region"), b.get("country")) if x)
@@ -344,19 +344,18 @@ for key, b in bands.items():
                    and any(c.get("b") == k for c in catalog) and _near(x) < 9]
     _same_place.sort(key=lambda k: (_near(bands[k]), not bands[k].get("merch_deal"), bands[k]["name"].lower()))   # closest first, then HeavyMusix bands
     _tier = _near(bands[_same_place[0]]) if _same_place else 9
-    _same_place = [k for k in _same_place if _near(bands[k]) <= max(_tier, 1)] or _same_place
+    _same_place = [k for k in _same_place if _near(bands[k]) <= 1]
     _the = {"USA": "the USA", "UK": "the UK", "Netherlands": "the Netherlands", "Czech Republic": "the Czech Republic",
             "Philippines": "the Philippines", "United States": "the USA", "United Kingdom": "the UK"}
     if _tier == 0:
         _more_title = f"More metal from {b['city']}"
     elif _tier == 1:
         _more_title = f"More {b['region']} metal"
-    elif _tier == 2:
-        _more_title = f"More metal from {_the.get(b['country'], b['country'])}"
+    # Country-only matches are dropped (owner, Dec 1, 2026, decision #14): a country list is random, a local scene isn't.
     else:
         _more_title = ""
     more_place = (f'<h2 class="sub">{esc(_more_title)} on HeavyMusix Radio</h2><ul class="bandchips">'
-                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:4])
+                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:4])
                   + "</ul>") if _same_place and _more_title else ""
     if b.get("region") == "Arizona":   # Arizona bands always point to the local scene (owner, Dec 1, 2026)
         more_place += '<div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal scene</a><a class="btn ghost" href="arizona-metal-shows.html">Arizona shows this week</a></div>'
@@ -471,7 +470,7 @@ for e in live:
   <p class="kicker">HeavyMusix Radio Show{(' &middot; ' + esc(e['live'])) if e.get('live') else ''}</p>
   <h1>{esc(e['title'])}</h1>
   <p class="lead">An hour of unsigned and heavy-hitting metal from around the world, hosted by Heavy.</p>
-  <button type="button" class="btn playep" data-n="{e['n']}">&#9654; Play Show #{e['n']}</button>
+  <button type="button" class="btn playep" data-n="{e['n']}">&#9654;&#xFE0E; Play Show #{e['n']}</button>
   <h2 class="sub">Track list</h2>
   <ol class="tracks">{tracks}</ol>
   <div class="btns"><a class="btn ghost" href="show.html">All episodes</a></div>

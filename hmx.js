@@ -18,8 +18,8 @@ var HMX = window.HMX || {};
   function where(b){ return [b.city, b.region, b.country].filter(Boolean).join(', '); }
   function playBtn(v, label){
     if (HMX._bad && HMX._bad[v])   // the owner only allows this video on YouTube (or it was removed)
-      return '<a class="playbtn yt" href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener" aria-label="' + esc(label) + ' (plays on YouTube, opens a new tab)">&#9654; YouTube &#8599;</a>';
-    return '<button type="button" class="playbtn" data-v="' + esc(v) + '" data-label="' + esc(label) + '" aria-label="Play ' + esc(label) + '">&#9654; Play</button>';
+      return '<a class="playbtn yt" href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener" aria-label="' + esc(label) + ' (plays on YouTube, opens a new tab)">&#9654;&#xFE0E; YouTube &#8599;</a>';
+    return '<button type="button" class="playbtn" data-v="' + esc(v) + '" data-label="' + esc(label) + '" aria-label="Play ' + esc(label) + '">&#9654;&#xFE0E; Play</button>';
   }
   if (!window.__hmxClicks) { window.__hmxClicks = true; document.addEventListener('click', function(e){
     var b = e.target.closest('.playbtn');
@@ -48,7 +48,7 @@ var HMX = window.HMX || {};
         h += '<div class="eplist">' + live.map(function(e){
           return '<article class="card ep"><p class="date"><a href="episodes/' + e.n + '.html">Show #' + e.n + '</a>' + (e.live ? ' &middot; ' + esc(e.live) : '') + '</p><h3>' + esc(e.title) + '</h3>' +
             '<ol class="tracks">' + e.songs.map(function(s){ return '<li><a href="bands/' + esc(s.b) + '.html">' + esc(s.band) + '</a> &ndash; ' + esc(s.song) + '</li>'; }).join('') + '</ol>' +
-            '<button type="button" class="btn playep" data-n="' + e.n + '">&#9654; Play Show #' + e.n + '</button></article>';
+            '<button type="button" class="btn playep" data-n="' + e.n + '">&#9654;&#xFE0E; Play Show #' + e.n + '</button></article>';
         }).join('') + '</div>';
       }
       if (coming && live.length) h += '<p class="wupd">' + coming + ' more episode' + (coming > 1 ? 's are' : ' is') + ' in the works.</p>';

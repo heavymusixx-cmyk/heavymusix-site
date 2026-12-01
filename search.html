@@ -72,7 +72,7 @@
     var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
     var h='';
     if(bands.length) h+='<h2>Bands</h2><ul class="bandchips">'+bands.map(function(k){var b=D.bands[k];return '<li><a href="bands/'+esc(k)+'.html">'+esc(b.name)+'</a></li>';}).join('')+'</ul>';
-    if(songs.length) h+='<h2>Songs</h2><ul class="songs">'+songs.map(function(s){var lab=s.n+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(lab)+'" aria-label="Play '+esc(lab)+'">&#9654; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong><a href="bands/'+esc(s.b)+'.html">'+esc(s.n)+'</a></span></li>';}).join('')+'</ul>';
+    if(songs.length) h+='<h2>Songs</h2><ul class="songs">'+songs.map(function(s){var lab=s.n+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(lab)+'" aria-label="Play '+esc(lab)+'">&#9654;&#xFE0E; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong><a href="bands/'+esc(s.b)+'.html">'+esc(s.n)+'</a></span></li>';}).join('')+'</ul>';
     if(news.length) h+='<h2>News</h2><ul class="morenews">'+news.map(function(n){return '<li><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a><span class="wsrc">'+fmtDate(n.date)+'</span></li>';}).join('')+'</ul>';
     if(shows.length) h+='<h2>Arizona shows</h2><ul class="morenews">'+shows.map(function(s){return '<li><strong>'+esc(s.bands)+'</strong><span class="wsrc">'+esc(s.date)+' &middot; '+esc(s.venue)+', '+esc(s.city)+'</span></li>';}).join('')+'</ul>';
     out.innerHTML=h||'<p class="lead">Nothing yet for that. Try a band name, a song, a city or a country.</p>';
@@ -81,8 +81,8 @@
   q.addEventListener('input',draw); q.form.addEventListener('submit',draw);
 })();
 </script>
-<script src="hmx.js?v=8"></script>
-<script src="radio.js?v=45"></script>
+<script src="hmx.js?v=9"></script>
+<script src="radio.js?v=46"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

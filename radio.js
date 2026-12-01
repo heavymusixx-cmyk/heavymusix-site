@@ -638,7 +638,7 @@
   function showResume(){
     var box = document.querySelector('#hmx-dock .dock-video'); if (!box || box.querySelector('.dock-resume')) return;
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'dock-resume'; b.innerHTML = '&#9654; Keep listening';
+    b.type = 'button'; b.className = 'dock-resume'; b.innerHTML = '&#9654;&#xFE0E; Keep listening';
     b.addEventListener('click', function(){ try { player.playVideo(); } catch (x) {} b.remove(); });
     box.appendChild(b);
   }
