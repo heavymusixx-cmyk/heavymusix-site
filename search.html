@@ -71,7 +71,9 @@
     var exact=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&norm(b.name)===norm(term);});
     if(exact.length===1&&(e===true||(e&&e.type==='submit'))){var u='bands/'+exact[0]+'.html';if(window.hmxReplace)window.hmxReplace(u);else location.replace(u);return;}
     var bands=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&(has(b.name)||has(where(b)));}).slice(0,30);
-    var songs=D.cat.filter(function(s){return has(s.t);}).slice(0,40);
+    var songs=D.cat.filter(function(s){return has(s.t)&&!has(s.n);}).slice(0,40);
+    /* Only one band matches and no song title does: open that band too (works for every band, partial names included). */
+    if(bands.length===1&&!songs.length&&(e===true||(e&&e.type==='submit'))){var u1='bands/'+bands[0]+'.html';if(window.hmxReplace)window.hmxReplace(u1);else location.replace(u1);return;}
     var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
     var today=new Date().toISOString().slice(0,10);
     var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
