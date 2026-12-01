@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=9"></script>
+<script src="hmx.js?v=10"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -207,6 +207,13 @@ def bands_in(text, title=""):
 
 
 story_bands = {}
+# "Listen to <band>" under story headlines (owner, Dec 1, 2026): news readers become radio listeners.
+_early_roots = {x.get("v") for x in load_json("show/roots.json", [])}
+_early_bad = {x["v"] for x in load_json("show/unplayable.json", {"songs": []}).get("songs", [])}
+_band_ids = {}
+for _x in load_json("show/catalog.json", []):
+    if _x.get("v") and _x.get("b") and _x["v"] not in _early_roots and _x["v"] not in _early_bad:
+        _band_ids.setdefault(_x["b"], []).append(_x["v"])
 
 # ---------------------------------------------------------------- news stories
 news = js_data("news.js", "NEWS")
@@ -228,6 +235,7 @@ for i, n in enumerate(news):
       <span class="tag">{esc(n['tag'])}</span>
       <div class="date muted"><time datetime="{n['date']}">{fmt_date(n['date'])}</time> &middot; By <a href="about.html#heavy">Heavy</a> &middot; <a href="about.html#news-standards">How we write the news</a></div>
       <h1>{esc(n['title'])}</h1>
+      {''.join(f'<div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(_band_ids[k]))}" data-label="{esc(bands[k]["name"])}">&#9654;&#xFE0E; Listen to {esc(bands[k]["name"])}</button></div>' for k in in_story[:1] if _band_ids.get(k))}
       {paras}
       <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this story</button><a class="sharebtn" href="https://www.instagram.com/heavymusix/">Follow @heavymusix</a></div>
       {chips}
@@ -413,6 +421,7 @@ for key, b in bands.items():
   <p class="kicker">{'HeavyMusix Partner' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>
+  {(f'<div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}">&#9654;&#xFE0E; Play {esc(b["name"])}</button></div>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}
   <p>{esc(intro)}</p>
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <details class="listenbox"{' open' if len(songs) <= 3 else ''}><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> Listen: {len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</summary>

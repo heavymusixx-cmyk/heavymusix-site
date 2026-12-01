@@ -721,3 +721,15 @@ details.vdet .vlinks{display:flex;flex-wrap:wrap;gap:8px}
 details.morebox{margin:6px 0 18px}
 details.morebox>summary{cursor:pointer;min-height:40px;display:inline-flex;align-items:center;color:var(--blood-text);font:600 16px/1.2 var(--text);text-decoration:underline}
 details.morebox>summary:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+
+/* Play this band, A-Z jump, compact Band of the day (owner, Dec 1, 2026) */
+.btn.playband{font-size:20px}
+nav.azjump{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+nav.azjump a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;border:1px solid var(--edge,#444);color:var(--bone);text-decoration:none;font:700 16px/1 var(--text)}
+nav.azjump a:hover,nav.azjump a:focus-visible{border-color:var(--blood-text);color:var(--blood-text)}
+nav.azjump a:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+h3.azletter{margin:22px 0 6px;font-size:28px;color:var(--blood-text);scroll-margin-top:210px}
+h3.azletter a.uplink{font:600 14px/1 var(--text);margin-left:12px;color:var(--bone);vertical-align:middle}
+p.totop{margin-top:22px}
+.botdline h2{margin:0 0 4px}
+nav.azjump{scroll-margin-top:210px}

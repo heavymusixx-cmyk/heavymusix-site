@@ -295,6 +295,7 @@
     if (!player || !mode){ window.startRadio(); return; }
     try {
       if (mode.kind === 'song'){ startDefault(); return; }
+      if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }   // band's songs done: back to the radio
       if (atEpisodeEnd()){ if (mode.kind === 'radio') nextChunk(); else nextEpisode(); return; }
       player.nextVideo();
     } catch (x) {}
@@ -599,6 +600,7 @@
     if (e.data === 1){ errors = 0; var r = document.querySelector('#hmx-dock .dock-resume'); if (r) r.remove(); }
     if (e.data !== 0 || !mode) return;               // 0 = ended
     if (mode.kind === 'song'){ startDefault(); return; }
+    if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
     if (mode.kind === 'episode' && atEpisodeEnd()) nextEpisode();
     if (mode.kind === 'radio' && atEpisodeEnd()) nextChunk();
   }
@@ -613,6 +615,7 @@
     }
     if (errors > 10){ setLabel(' \u00b7 trouble loading, tap \u25c9 to try again'); errors = 0; return; }   // never skip forever
     try { var vd = player.getVideoData && player.getVideoData(); if (vd && vd.video_id) BAD[vd.video_id] = 1; } catch (x) {}
+    if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
     if (mode.kind === 'episode' && atEpisodeEnd()){ nextEpisode(); return; }
     if (mode.kind === 'radio' && atEpisodeEnd()){ nextChunk(); return; }
     setTimeout(function(){ try { player.nextVideo(); } catch (x) {} }, 400);
@@ -627,6 +630,7 @@
       var st = {m: mode.kind, t: Math.floor(player.getCurrentTime() || 0), ts: Date.now()};
       if (mode.kind === 'radio') st.idx = radioIndex();
       if (mode.kind === 'episode'){ st.i = mode.i; st.idx = player.getPlaylistIndex(); }
+      if (mode.kind === 'band'){ st.ids = mode.ids; st.label = mode.label || ''; st.idx = player.getPlaylistIndex(); }
       if (mode.kind === 'song'){ var vd = player.getVideoData && player.getVideoData(); st.v = (vd && vd.video_id) || mode.v; st.label = mode.label || ''; }
       sessionStorage.setItem(KEY, JSON.stringify(st));
       localStorage.setItem(KEY, JSON.stringify(st));
@@ -655,6 +659,9 @@
     if (st.m === 'song' && st.v){
       mode = {kind: 'song', v: st.v, label: st.label};
       withPlayer(function(){ player.setLoop(false); player.loadVideoById({videoId: st.v, startSeconds: st.t || 0}); setLabel(st.label ? ' \u00b7 ' + st.label : ''); checkStarted(); });
+    } else if (st.m === 'band' && st.ids && st.ids.length){
+      mode = {kind: 'band', ids: st.ids, label: st.label};
+      withPlayer(function(){ player.setLoop(false); player.loadPlaylist(st.ids, st.idx || 0, st.t || 0); setLabel(st.label ? ' \u00b7 ' + st.label : ''); checkStarted(); });
     } else if (st.m === 'episode'){
       loadEpisodes().then(function(eps){
         if (!eps.length) return;
@@ -692,6 +699,7 @@
   }
   function runCmd(m){
     if (m.cmd === 'song'){ mode = {kind: 'song', v: m.v, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadVideoById(m.v); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
+    if (m.cmd === 'band' && m.ids){ mode = {kind: 'band', ids: m.ids, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadPlaylist(m.ids, 0); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
     if (m.cmd === 'episode') window.hmxPlayEpisode(m.n);
     if (m.cmd === 'radio') playRadio();
     if (m.cmd === 'toggle' || m.cmd === 'next' || m.cmd === 'prev' || m.cmd === 'size' || m.cmd === 'off') act(m.cmd);
@@ -711,6 +719,17 @@
     mode = {kind: 'song', v: v, label: label};
     withPlayer(function(){ player.setLoop(false); player.loadVideoById(v); setLabel(label ? ' · ' + label : ''); });
   };
+  /* "Play this band" (owner, Dec 1, 2026): every song by one band, in a shuffled order, then back to the radio. */
+  window.hmxPlayBand = function(ids, label){
+    ids = (ids || []).filter(function(v){ return v && !BAD[v]; });
+    if (!ids.length) return;
+    for (var i = ids.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = ids[i]; ids[i] = ids[j]; ids[j] = t; }
+    ids = ids.slice(0, 50);
+    if (tellPopout({cmd: 'band', ids: ids, label: label}, function(){ window.hmxPlayBand(ids, label); })) return;
+    if (wantsPopout() && launchPopout({cmd: 'band', ids: ids, label: label})) return;
+    mode = {kind: 'band', ids: ids, label: label};
+    withPlayer(function(){ player.setLoop(false); player.loadPlaylist(ids, 0); setLabel(label ? ' \u00b7 ' + label : ''); });
+  };
   window.hmxPlayEpisode = function(n){
     if (tellPopout({cmd: 'episode', n: n}, function(){ window.hmxPlayEpisode(n); })) return;
     if (wantsPopout() && launchPopout({cmd: 'episode', n: n})) return;
@@ -719,6 +738,12 @@
       playRadio();
     });
   };
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('[data-playband]');
+    if (!b) return;
+    e.preventDefault();
+    window.hmxPlayBand(String(b.getAttribute('data-playband') || '').split(',').filter(Boolean), b.getAttribute('data-label') || '');
+  });
   window.hmxPlayRadio = function(){
     if (tellPopout({cmd: 'radio'}, window.hmxPlayRadio)) return;
     if (wantsPopout() && launchPopout({cmd: 'radio'})) return;

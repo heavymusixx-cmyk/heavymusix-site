@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=69">
+<link rel="stylesheet" href="style.css?v=70">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -129,7 +129,7 @@
   }).join('')+'</ul><div class="btns"><a class="btn ghost" href="history/'+key+'.html">More from '+esc(label)+'</a><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a></div>';
 })();
 </script>
-<script src="hmx.js?v=9"></script>
+<script src="hmx.js?v=10"></script>
 <script>
 (function(){
   var el=document.getElementById('botd'); if(!el) return;
@@ -138,19 +138,20 @@
     var B=d[0], C=d[1], picks=Object.keys(B).filter(function(k){return B[k].unsigned && B[k].songs>0;}).sort();
     if(!picks.length){   // Band of the Day is only for unsigned bands Heavy has selected; until there are any, hide it (the Coming soon section already covers submissions)
       var sec=document.getElementById('botd-sec'); if(sec) sec.hidden=true;
+      var jl=document.querySelector('nav.jump a[href="#botd-sec"]'); if(jl) jl.remove();   // no link to a hidden section
       return;
     }
     var day=Math.floor((Date.now()-7*3600e3)/864e5);           // changes at midnight Arizona time
     var k=picks[day%picks.length], b=B[k];
-    var songs=C.filter(function(s){return s.b===k;}).slice(0,3);
+    // Compact (owner, Dec 1, 2026): one line, one Play button, the band page for the rest.
+    var ids=C.filter(function(s){return s.b===k;}).map(function(s){return s.v;});
     var where=[b.city,b.region,b.country].filter(Boolean).join(', ');
-    el.innerHTML='<div class="card"><h2 style="margin:0">'+esc(b.name)+'</h2><p class="muted">'+esc(where)+'</p>'+(b.bio?'<p>'+esc(b.bio)+'</p>':'')+
-      '<ul class="songs">'+songs.map(function(s){var l=b.name+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(l)+'" aria-label="Play '+esc(l)+'">&#9654;&#xFE0E; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong></span></li>';}).join('')+'</ul>'+
-      '<div class="btns"><a class="btn ghost" href="bands/'+esc(k)+'.html">All '+b.songs+' songs by '+esc(b.name)+'</a><a class="btn ghost" href="bands.html">Find a band</a></div></div>';
+    el.innerHTML='<div class="botdline"><h2>'+esc(b.name)+'</h2><span class="muted">'+esc(where)+'</span>'+
+      '<div class="btns"><button type="button" class="btn playband" data-playband="'+esc(ids.join(','))+'" data-label="'+esc(b.name)+'">&#9654;&#xFE0E; Play '+esc(b.name)+'</button><a class="btn ghost" href="bands/'+esc(k)+'.html">Band page</a></div></div>';
   }).catch(function(){el.innerHTML='<p><a href="bands.html">Find a band</a></p>';});
 })();
 </script>
-<script src="radio.js?v=47"></script>
+<script src="radio.js?v=48"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
