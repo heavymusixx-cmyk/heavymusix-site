@@ -694,3 +694,15 @@ ul.shows li[hidden]{display:none}
 #latest .card p.muted{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #soon{padding-top:40px;padding-bottom:40px}
 .soonline a{white-space:nowrap}
+
+/* Band pages (owner, Dec 1, 2026): songs tucked behind a Listen button so bio, tour and albums come first */
+.listenbox{margin:22px 0 8px}
+.listenbox>summary{list-style:none;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;cursor:pointer;background:var(--blood);color:#fff;border:2px solid var(--bone);font:400 20px/1.2 var(--ui);letter-spacing:.03em}
+.listenbox>summary::-webkit-details-marker{display:none}
+.listenbox>summary:hover,.listenbox>summary:focus-visible{background:var(--blood-hot);box-shadow:0 0 18px rgba(var(--glow),.6)}
+.listenbox>summary:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.listenbox[open]>summary{background:#000;color:var(--bone)}
+.listenbox[open] .lb-icon{transform:rotate(90deg)}
+.lb-icon{display:inline-block;transition:transform .2s}
+@media (prefers-reduced-motion:reduce){.lb-icon{transition:none}}
+.listenbox>ul.songs{margin-top:14px}
