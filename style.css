@@ -872,3 +872,17 @@ body:not(.az) section.hero.ab-hero{min-height:0;padding-bottom:130px}
 /* Band page "official site" link (Dec 2, 2026): small, at the very bottom, after everything HeavyMusix offers. */
 .offsite{margin-top:28px;font-size:15px}
 .offsite a{display:inline-flex;align-items:center;min-height:44px;color:var(--blood-text);text-underline-offset:3px}
+/* Home (Dec 2, 2026, owner): small play button with a short label; the scroll bar shows the song and band. */
+.hm-hero .hm-onair{display:inline-flex;gap:14px;padding:10px 18px 10px 10px;margin:4px 0 18px;box-shadow:none;border-radius:999px}
+.hm-onair .player.hm-mini{width:56px;height:56px}
+.hm-mini .playcover{width:56px;height:56px;border-width:2px}
+.hm-mini .playcover .pc-tri{margin-left:4px;border-width:11px 0 11px 18px}
+.hm-playlabel{font:800 17px/1.2 var(--text);font-stretch:80%;letter-spacing:.02em}
+#az .hm-stub{margin:0 0 18px;max-width:560px;display:block}
+.hm-azmore{margin-top:16px}
+#unsigned-sec .hm-bandcta{margin:0 0 22px}
+/* Home layout tidy (Dec 2, 2026): no tall empty hero, tighter even spacing between sections. */
+body.home section.hero.hm-hero{min-height:0;padding:44px 0 52px}
+body.home main>section:not(.hero){padding:52px 0}
+body.home .hm-heads h3{font:400 clamp(24px,3vw,30px)/1.1 var(--display);margin:0 0 12px}
+body.home #history .hm-card{max-width:760px}
