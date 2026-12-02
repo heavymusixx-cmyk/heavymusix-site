@@ -216,8 +216,202 @@
   "genre": "Technical death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Nile rose from Greenville, South Carolina in 1993, founded by guitarist and vocalist Karl Sanders. Their 1998 debut Amongst the Catacombs of Nephren-Ka on Relapse opened the gates, and records like In Their Darkened Shrines and Annihilation of the Wicked made their name for suffocating density and ritual grandeur. Drummer George Kollias brings relentless, machine-gun speed behind the band's towering, ancient-sounding riffs and guttural roars. Vile Nilotic Rites arrived on Nuclear Blast in 2019, and The Underworld Awaits Us All followed on Napalm Records in 2024, three decades into the reign.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Amongst the Catacombs of Nephren-Ka",
+    "y": 1998
+   },
+   {
+    "t": "Black Seeds of Vengeance",
+    "y": 2000
+   },
+   {
+    "t": "In Their Darkened Shrines",
+    "y": 2002
+   },
+   {
+    "t": "Annihilation of the Wicked",
+    "y": 2005
+   },
+   {
+    "t": "Ithyphallic",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "Those Whom the Gods Detest",
+    "y": 2009
+   },
+   {
+    "t": "At the Gate of Sethu",
+    "y": 2012
+   },
+   {
+    "t": "What Should Not Be Unearthed",
+    "y": 2015
+   },
+   {
+    "t": "Vile Nilotic Rites",
+    "y": 2019,
+    "rd": "2019-11-01"
+   },
+   {
+    "t": "The Underworld Awaits Us All",
+    "y": 2024,
+    "rd": "2024-08-23"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-12",
+    "city": "London, UK",
+    "venue": "The Dome"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Greenville, SC",
+    "venue": "Radio Room"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Nashville, TN",
+    "venue": "The Basement East"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Dallas, TX",
+    "venue": "AM/FM"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Corpus Christi, TX",
+    "venue": "House of Rock"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Austin, TX",
+    "venue": "Come and Take It Live"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Boise, ID",
+    "venue": "Shrine Social Club"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Spokane, WA",
+    "venue": "Knitting Factory"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Seattle, WA",
+    "venue": "El Corazon"
+   },
+   {
+    "d": "2027-03-15",
+    "city": "Portland, OR",
+    "venue": "Hawthorne Theatre"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Roseville, CA",
+    "venue": "Goldfield Trading Post"
+   },
+   {
+    "d": "2027-03-18",
+    "city": "San Francisco, CA",
+    "venue": "Great American Music Hall"
+   },
+   {
+    "d": "2027-03-19",
+    "city": "Santa Ana, CA",
+    "venue": "The Observatory"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Los Angeles, CA",
+    "venue": "Whisky a Go Go"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "San Diego, CA",
+    "venue": "House of Blues"
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Lincoln, NE",
+    "venue": "Bourbon Theatre"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Des Moines, IA",
+    "venue": "Wooly's"
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Milwaukee, WI",
+    "venue": "The Rave"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Joliet, IL",
+    "venue": "The Forge"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Lakewood, OH",
+    "venue": "Mercury Music Lounge"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Sayreville, NJ",
+    "venue": "Starland Ballroom"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "New York, NY",
+    "venue": "Gramercy Theatre"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Worcester, MA",
+    "venue": "The Palladium Upstairs"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Lititz, PA",
+    "venue": "Mickey's Black Box"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Baltimore, MD",
+    "venue": "Baltimore Soundstage"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Pittsburgh, PA",
+    "venue": "Preserving Underground"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Columbus, OH",
+    "venue": "King of Clubs"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Leesburg, VA",
+    "venue": "Tally Ho Theater"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "jinjer": {
   "name": "Jinjer",
@@ -318,8 +512,63 @@
   "genre": "Deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Carnifex came together in December 2005 in Fallbrook, in San Diego County, California, founded by vocalist Scott Ian Lewis and drummer Shawn Cameron. The 2007 debut Dead in My Arms, with the savage 'Lie to My Face,' set the tone: punishing breakdowns, blistering speed and Lewis's venomous howl. Over the years their sound turned darker and more sinister on records like Die Without Hope, Slow Death and World War X. Necromanteum followed in 2023, and More Than Misery arrived in November 2026 as their tenth album and their first on Sumerian Records.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Dead in My Arms",
+    "y": 2007,
+    "rd": "2007-07-12"
+   },
+   {
+    "t": "The Diseased and the Poisoned",
+    "y": 2008
+   },
+   {
+    "t": "Hell Chose Me",
+    "y": 2010
+   },
+   {
+    "t": "Until I Feel Nothing",
+    "y": 2011
+   },
+   {
+    "t": "Die Without Hope",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "Slow Death",
+    "y": 2016,
+    "top": true
+   },
+   {
+    "t": "World War X",
+    "y": 2019
+   },
+   {
+    "t": "Graveside Confessions",
+    "y": 2021
+   },
+   {
+    "t": "Necromanteum",
+    "y": 2023
+   },
+   {
+    "t": "More Than Misery",
+    "y": 2026,
+    "rd": "2026-11-06"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-20",
+    "city": "Las Vegas, NV",
+    "venue": "Desert Breeze Event Center"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "veil-of-maya": {
   "name": "Veil of Maya",
@@ -329,8 +578,46 @@
   "genre": "Progressive deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Veil of Maya came together in the Chicago area in 2004, built around guitarist Marc Okubo and drummer Sam Applebaum. Okubo's twisting, stop-start riffing became the band's calling card, all lurching rhythms and razor-sharp precision. The Common Man's Collapse in 2008 landed them on Sumerian Records, and Matriarch in 2015 brought in new vocalist Lukas Magyar with the single 'Phoenix.' False Idol and [m]other kept the assault going before the band went on hiatus in September 2024. Magyar left at the end of 2025, and Okubo has promised that when Veil returns, it will come back heavy.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "All Things Set Aside",
+    "y": 2006
+   },
+   {
+    "t": "The Common Man's Collapse",
+    "y": 2008,
+    "rd": "2008-04-01"
+   },
+   {
+    "t": "[id]",
+    "y": 2010
+   },
+   {
+    "t": "Eclipse",
+    "y": 2012,
+    "top": true
+   },
+   {
+    "t": "Matriarch",
+    "y": 2015,
+    "rd": "2015-05-12",
+    "top": true
+   },
+   {
+    "t": "False Idol",
+    "y": 2017,
+    "top": true
+   },
+   {
+    "t": "[m]other",
+    "y": 2023
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "evile": {
   "name": "Evile",
@@ -385,8 +672,48 @@
   "genre": "NWOBHM",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Diamond Head formed in Stourbridge, England, in 1976, built around guitarist Brian Tatler and singer Sean Harris. Their 1980 debut, Lightning to the Nations, carried 'Am I Evil?', 'The Prince', 'Helpless' and 'It's Electric', songs a young Metallica later covered and carried to stadiums worldwide. Borrowed Time followed in 1982 and Canterbury in 1983, before the band split in the mid-80s and returned in waves. Tatler kept the fire burning, with Rasmus Bom Andersen singing on 2016's Diamond Head and 2019's The Coffin Train. In 2025 Tatler put the band on hold while he plays guitar in Saxon.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Lightning to the Nations",
+    "y": 1980,
+    "top": true
+   },
+   {
+    "t": "Borrowed Time",
+    "y": 1982,
+    "top": true
+   },
+   {
+    "t": "Canterbury",
+    "y": 1983,
+    "top": true
+   },
+   {
+    "t": "Death and Progress",
+    "y": 1993
+   },
+   {
+    "t": "All Will Be Revealed",
+    "y": 2005
+   },
+   {
+    "t": "What's in Your Head?",
+    "y": 2007
+   },
+   {
+    "t": "Diamond Head",
+    "y": 2016
+   },
+   {
+    "t": "The Coffin Train",
+    "y": 2019
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "necrophagist": {
   "name": "Necrophagist",
@@ -678,8 +1005,88 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Annihilator rose out of Ottawa in 1984 as the brainchild of guitarist Jeff Waters, the one constant through every lineup the band has had. The 1989 debut Alice in Hell on Roadrunner, with Randy Rampage on vocals, hit like a buzzsaw: lightning-fast, needle-precise riffing that still sets the bar. Never, Neverland followed in 1990, and the two still stand as cornerstones of Canadian thrash. Waters has kept the machine rolling for decades, often stepping up to sing himself, with Ballistic, Sadistic arriving in 2020.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Alice in Hell",
+    "y": 1989,
+    "rd": "1989-04-17",
+    "top": true
+   },
+   {
+    "t": "Never, Neverland",
+    "y": 1990,
+    "top": true
+   },
+   {
+    "t": "Set the World on Fire",
+    "y": 1993
+   },
+   {
+    "t": "King of the Kill",
+    "y": 1994,
+    "rd": "1994-10-10"
+   },
+   {
+    "t": "Refresh the Demon",
+    "y": 1996
+   },
+   {
+    "t": "Remains",
+    "y": 1997,
+    "rd": "1997-07-21"
+   },
+   {
+    "t": "Criteria for a Black Widow",
+    "y": 1999
+   },
+   {
+    "t": "Carnival Diablos",
+    "y": 2001
+   },
+   {
+    "t": "Waking the Fury",
+    "y": 2002,
+    "rd": "2002-03-18"
+   },
+   {
+    "t": "All for You",
+    "y": 2004
+   },
+   {
+    "t": "Schizo Deluxe",
+    "y": 2005
+   },
+   {
+    "t": "Metal",
+    "y": 2007
+   },
+   {
+    "t": "Annihilator",
+    "y": 2010
+   },
+   {
+    "t": "Feast",
+    "y": 2013
+   },
+   {
+    "t": "Suicide Society",
+    "y": 2015
+   },
+   {
+    "t": "For the Demented",
+    "y": 2017
+   },
+   {
+    "t": "Ballistic, Sadistic",
+    "y": 2020,
+    "rd": "2020-01-24"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "deftones": {
   "name": "Deftones",
@@ -700,8 +1107,61 @@
   "genre": "Nu metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 10
+  "bio": "Otep came roaring out of Los Angeles in 2000, built around frontwoman Otep Shamaya, the one member who has stayed through every lineup change. The debut Sevas Tra landed on Capitol in 2002, followed by House of Secrets and The Ascension. The band then moved to Victory Records for Smash the Control Machine, Atavist and Hydra, and to Napalm for Generation Doom and Kult 45. The God Slayer arrived in 2023. Expect vocals that swing from a menacing whisper to a full-throated roar over thick, downtuned riffs, and lyrics that pick fights with power and never back down.",
+  "songs": 10,
+  "albums": [
+   {
+    "t": "Sevas Tra",
+    "y": 2002,
+    "rd": "2002-06-18",
+    "top": true
+   },
+   {
+    "t": "House of Secrets",
+    "y": 2004,
+    "top": true
+   },
+   {
+    "t": "The Ascension",
+    "y": 2007,
+    "rd": "2007-10-30"
+   },
+   {
+    "t": "Smash the Control Machine",
+    "y": 2009
+   },
+   {
+    "t": "Atavist",
+    "y": 2011
+   },
+   {
+    "t": "Hydra",
+    "y": 2013,
+    "rd": "2013-01-22",
+    "top": true
+   },
+   {
+    "t": "Generation Doom",
+    "y": 2016
+   },
+   {
+    "t": "Kult 45",
+    "y": 2018
+   },
+   {
+    "t": "The God Slayer",
+    "y": 2023
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-14",
+    "city": "Columbus, OH",
+    "venue": "Historic Crew Stadium (Sonic Temple)"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "pantera": {
   "name": "Pantera",
@@ -722,8 +1182,70 @@
   "genre": "Progressive metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "After the Burial rose out of Minneapolis in 2004, and guitarist Trent Hafdahl is the one founder still in the ranks. Their 2008 album Rareform, released on Sumerian Records, put them on the map with lurching, ultra-low riffs and slippery rhythms that hit like a landslide. In Dreams (2010) and Wolves Within (2013) made that attack even sharper. In 2015 the band lost founding guitarist Justin Lowe, and they came back swinging with Dig Deep in 2016 and Evergreen in 2019. Expect riffs that stutter, lock in and then flatten the room.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Forging a Future Self",
+    "y": 2006
+   },
+   {
+    "t": "Rareform",
+    "y": 2008,
+    "top": true
+   },
+   {
+    "t": "In Dreams",
+    "y": 2010,
+    "top": true
+   },
+   {
+    "t": "Wolves Within",
+    "y": 2013
+   },
+   {
+    "t": "Dig Deep",
+    "y": 2016
+   },
+   {
+    "t": "Evergreen",
+    "y": 2019
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-07",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville (Daytona International Speedway)"
+   },
+   {
+    "d": "2027-05-13",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple (Historic Crew Stadium)"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Nuremberg, Germany",
+    "venue": "Rock im Park (Zeppelinfeld)"
+   },
+   {
+    "d": "2027-06-06",
+    "city": "Nürburg, Germany",
+    "venue": "Rock am Ring (Nürburgring)"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Gdańsk, Poland",
+    "venue": "Mystic Festival (Gdańsk Shipyard)"
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Dessel, Belgium",
+    "venue": "Graspop Metal Meeting"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "psycroptic": {
   "name": "Psycroptic",
@@ -938,8 +1460,28 @@
   "genre": "Deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "As Blood Runs Black came charging out of Los Angeles with a sound built on hard-swinging breakdowns, frantic guitar runs and throat-shredding vocals. Their 2006 debut Allegiance, released on Mediaskare Records, made them a name in the underground. Instinct followed in March 2011 and is their high-water mark: eleven tight, punishing tracks that pair groove with real speed. Ground Zero landed in 2014 and closed out a trilogy of records that still hit like a fist to the chest.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Allegiance",
+    "y": 2006,
+    "top": true
+   },
+   {
+    "t": "Instinct",
+    "y": 2011,
+    "rd": "2011-03-15",
+    "top": true
+   },
+   {
+    "t": "Ground Zero",
+    "y": 2014
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "cannibal-corpse": {
   "name": "Cannibal Corpse",
@@ -1071,8 +1613,65 @@
   "genre": "Death metal / grind",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Aborted are Belgium's gore-soaked wrecking crew, started in 1995 by vocalist Sven de Caluwe, the band's one constant member. Albums like Goremageddon (2003) and The Archaic Abattoir (2005) built their name on blast-beat fury, grisly horror themes and grooves heavy enough to crack concrete. The lineup has changed many times over the years, but de Caluwe has kept the machine grinding through Global Flatline, The Necrotic Manifesto, TerrorVision and ManiaCult. Their twelfth album, Vault of Horrors, arrived in March 2024 packed with guest vocalists. Nobody does surgical brutality with more gleeful menace.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Purity of Perversion",
+    "y": 1999
+   },
+   {
+    "t": "Engineering the Dead",
+    "y": 2001
+   },
+   {
+    "t": "Goremageddon: The Saw and the Carnage Done",
+    "y": 2003,
+    "top": true
+   },
+   {
+    "t": "The Archaic Abattoir",
+    "y": 2005
+   },
+   {
+    "t": "Slaughter & Apparatus: A Methodical Overture",
+    "y": 2007
+   },
+   {
+    "t": "Strychnine.213",
+    "y": 2008
+   },
+   {
+    "t": "Global Flatline",
+    "y": 2012,
+    "top": true
+   },
+   {
+    "t": "The Necrotic Manifesto",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "Retrogore",
+    "y": 2016
+   },
+   {
+    "t": "TerrorVision",
+    "y": 2018
+   },
+   {
+    "t": "ManiaCult",
+    "y": 2021
+   },
+   {
+    "t": "Vault of Horrors",
+    "y": 2024,
+    "rd": "2024-03-15"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "body-count": {
   "name": "Body Count",
@@ -1385,8 +1984,25 @@
   "genre": "Crossover thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Power Trip came roaring out of Dallas in 2008, blending crossover grit with ruthless riffing. Their debut Manifest Decimation hit in June 2013 on Southern Lord. Nightmare Logic followed in February 2017 and became a modern landmark, with a pit-starting live version of 'Executioner's Tax (Swing of the Axe)' later earning a Grammy nomination. Frontman Riley Gale died in 2020, and the band regrouped with longtime friend Seth Gilmore on vocals. The double single 'Precinct 3' / 'Scavenger' (October 2026) proved the fire is still raging, and a new album is due in spring 2027.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Manifest Decimation",
+    "y": 2013,
+    "rd": "2013-06-11",
+    "top": true
+   },
+   {
+    "t": "Nightmare Logic",
+    "y": 2017,
+    "rd": "2017-02-24",
+    "top": true
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "machine-head": {
   "name": "Machine Head",
@@ -1877,8 +2493,83 @@
   "genre": "Heavy / power metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Riot were born in New York City in 1975, when guitarist and chief songwriter Mark Reale built a band around singer Guy Speranza. Rock City (1977) and Narita (1979) set the stage, and Fire Down Under (1981) blasted off with the reckless gallop of 'Swords and Tequila'. Thundersteel (1988) turned up the speed and the soaring vocals and is still a heavy metal touchstone. After Reale died in 2012, the band carried on as Riot V, keeping the twin-guitar fire alive on Unleash the Fire, Armor of Light and 2024's Mean Streets.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Rock City",
+    "y": 1977
+   },
+   {
+    "t": "Narita",
+    "y": 1979
+   },
+   {
+    "t": "Fire Down Under",
+    "y": 1981,
+    "top": true
+   },
+   {
+    "t": "Restless Breed",
+    "y": 1982
+   },
+   {
+    "t": "Born in America",
+    "y": 1983
+   },
+   {
+    "t": "Thundersteel",
+    "y": 1988,
+    "top": true
+   },
+   {
+    "t": "The Privilege of Power",
+    "y": 1990
+   },
+   {
+    "t": "Nightbreaker",
+    "y": 1993
+   },
+   {
+    "t": "The Brethren of the Long House",
+    "y": 1995
+   },
+   {
+    "t": "Inishmore",
+    "y": 1997
+   },
+   {
+    "t": "Sons of Society",
+    "y": 1999
+   },
+   {
+    "t": "Through the Storm",
+    "y": 2002
+   },
+   {
+    "t": "Army of One",
+    "y": 2006
+   },
+   {
+    "t": "Immortal Soul",
+    "y": 2011
+   },
+   {
+    "t": "Unleash the Fire",
+    "y": 2014
+   },
+   {
+    "t": "Armor of Light",
+    "y": 2018
+   },
+   {
+    "t": "Mean Streets",
+    "y": 2024
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "dying-fetus": {
   "name": "Dying Fetus",
@@ -1888,8 +2579,154 @@
   "genre": "Brutal death metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 5
+  "bio": "Dying Fetus crawled out of Upper Marlboro, Maryland, in 1991. Guitarist and vocalist John Gallagher started it with bassist and vocalist Jason Netherton, and Gallagher has steered the band ever since, stacking bone-snapping grooves on top of fast, technical riffing and a two-pronged vocal assault of deep growls and harsher roars. Purification Through Violence, Killing on Adrenaline and Destroy the Opposition built their name in the underground. Descend into Depravity and Reign Supreme on Relapse made them a fixture at the heavy end of the scene. Make Them Beg for Death arrived in 2023, and they're still hammering stages across North America.",
+  "songs": 5,
+  "albums": [
+   {
+    "t": "Purification Through Violence",
+    "y": 1996
+   },
+   {
+    "t": "Killing on Adrenaline",
+    "y": 1998
+   },
+   {
+    "t": "Destroy the Opposition",
+    "y": 2000,
+    "top": true
+   },
+   {
+    "t": "Stop at Nothing",
+    "y": 2003
+   },
+   {
+    "t": "War of Attrition",
+    "y": 2007
+   },
+   {
+    "t": "Descend into Depravity",
+    "y": 2009
+   },
+   {
+    "t": "Reign Supreme",
+    "y": 2012,
+    "rd": "2012-06-19",
+    "top": true
+   },
+   {
+    "t": "Wrong One to Fuck With",
+    "y": 2017,
+    "top": true
+   },
+   {
+    "t": "Make Them Beg for Death",
+    "y": 2023
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-12",
+    "city": "Los Angeles, CA",
+    "venue": "The Belasco (For the Children)"
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Washington, DC",
+    "venue": "Pearl Street Warehouse"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Baltimore, MD",
+    "venue": "Metro Baltimore"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Philadelphia, PA",
+    "venue": "Ukie Club"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Asbury Park, NJ",
+    "venue": "House of Independents"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Brooklyn, NY",
+    "venue": "Saint Vitus"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Cambridge, MA",
+    "venue": "Sonia"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Toronto, Canada",
+    "venue": "Hard Luck Bar"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Pittsburgh, PA",
+    "venue": "Preserving Underground"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Cleveland, OH",
+    "venue": "Mahall's"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Detroit, MI",
+    "venue": "Catacombs @ TSDMAAC"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Chicago, IL",
+    "venue": "Cobra Lounge"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Colorado Springs, CO",
+    "venue": "The Black Sheep"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Portland, OR",
+    "venue": "High Limit Room"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "San Diego, CA",
+    "venue": "Soda Bar"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Phoenix, AZ",
+    "venue": "The Rebel Lounge"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Dallas, TX",
+    "venue": "Puzzles Deep Ellum"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Purgatory)"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Winter Park, FL",
+    "venue": "The Conduit"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Durham, NC",
+    "venue": "Motorco Music Hall"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "grip-inc": {
   "name": "Grip Inc.",
@@ -2079,8 +2916,49 @@
   "genre": "Deathgrind",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "Cattle Decapitation formed in San Diego in 1996 and grew from raw, gore-soaked noise into one of extreme music's most savage and inventive forces. Vocalist Travis Ryan, with his inhuman range of shrieks, gurgles and soaring wails, fronts the band, and guitarist Josh Elmore has been on board for most of the ride. Metal Blade has been their home since To Serve Man in 2002. The Harvest Floor and Monolith of Inhumanity sharpened the attack, and The Anthropocene Extinction and Death Atlas turned their disgust at humanity's damage to the planet into apocalyptic, blast-driven epics. Terrasite followed in 2023.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "To Serve Man",
+    "y": 2002
+   },
+   {
+    "t": "Humanure",
+    "y": 2004
+   },
+   {
+    "t": "Karma.Bloody.Karma",
+    "y": 2006
+   },
+   {
+    "t": "The Harvest Floor",
+    "y": 2009
+   },
+   {
+    "t": "Monolith of Inhumanity",
+    "y": 2012,
+    "top": true
+   },
+   {
+    "t": "The Anthropocene Extinction",
+    "y": 2015,
+    "top": true
+   },
+   {
+    "t": "Death Atlas",
+    "y": 2019,
+    "top": true
+   },
+   {
+    "t": "Terrasite",
+    "y": 2023,
+    "rd": "2023-05-12"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "ophidian-i": {
   "name": "Ophidian I",
@@ -2298,8 +3176,55 @@
   "genre": "Metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 10
+  "bio": "Every Time I Die tore out of Buffalo, New York, in 1998 and spent more than two decades as one of the most unhinged live bands in heavy music. Vocalist Keith Buckley and guitarist Jordan Buckley led the charge. The final lineup also had Andy Williams on guitar, Stephen Micciche on bass and Clayton 'Goose' Holyoak on drums. Hot Damn!, Gutter Phenomenon and The Big Dirty set swaggering, Southern-fried riffs against pure chaos and sharp, wisecracking lyrics, and From Parts Unknown, Low Teens and Radical kept the fire burning. The band played its last show in December 2021 and announced the split in January 2022, leaving nine studio albums behind.",
+  "songs": 10,
+  "albums": [
+   {
+    "t": "Last Night in Town",
+    "y": 2001
+   },
+   {
+    "t": "Hot Damn!",
+    "y": 2003
+   },
+   {
+    "t": "Gutter Phenomenon",
+    "y": 2005
+   },
+   {
+    "t": "The Big Dirty",
+    "y": 2007,
+    "rd": "2007-09-04",
+    "top": true
+   },
+   {
+    "t": "New Junk Aesthetic",
+    "y": 2009,
+    "rd": "2009-09-15"
+   },
+   {
+    "t": "Ex Lives",
+    "y": 2012
+   },
+   {
+    "t": "From Parts Unknown",
+    "y": 2014,
+    "top": true
+   },
+   {
+    "t": "Low Teens",
+    "y": 2016,
+    "top": true
+   },
+   {
+    "t": "Radical",
+    "y": 2021,
+    "rd": "2021-10-22"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "judas-priest": {
   "name": "Judas Priest",
@@ -2392,8 +3317,210 @@
   "genre": "Deathcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Whitechapel crawled out of Knoxville, Tennessee in February 2006 and took their name from the London district where Jack the Ripper hunted. Vocalist Phil Bozeman leads a three-guitar front line of Ben Savage, Alex Wade and Zach Householder, and the result is a wall of crushing, low-tuned devastation. A New Era of Corruption and the self-titled album built the buzz on Metal Blade, and Our Endless War, led by the single 'The Saw Is the Law,' became their breakout. Mark of the Blade, The Valley and Kin widened their range, and Hymns in Dissonance in 2025 brought them roaring back to full brutality.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "The Somatic Defilement",
+    "y": 2007
+   },
+   {
+    "t": "This Is Exile",
+    "y": 2008
+   },
+   {
+    "t": "A New Era of Corruption",
+    "y": 2010,
+    "rd": "2010-06-08",
+    "top": true
+   },
+   {
+    "t": "Whitechapel",
+    "y": 2012,
+    "rd": "2012-06-19",
+    "top": true
+   },
+   {
+    "t": "Our Endless War",
+    "y": 2014,
+    "rd": "2014-04-29",
+    "top": true
+   },
+   {
+    "t": "Mark of the Blade",
+    "y": 2016,
+    "rd": "2016-06-24"
+   },
+   {
+    "t": "The Valley",
+    "y": 2019,
+    "rd": "2019-03-29"
+   },
+   {
+    "t": "Kin",
+    "y": 2021,
+    "rd": "2021-10-29"
+   },
+   {
+    "t": "Hymns in Dissonance",
+    "y": 2025,
+    "rd": "2025-03-07"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-22",
+    "city": "Leipzig, Germany",
+    "venue": "Hellraiser"
+   },
+   {
+    "d": "2027-01-23",
+    "city": "Frankfurt am Main, Germany",
+    "venue": "Batschkapp"
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix"
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Dublin, Ireland",
+    "venue": "The Academy"
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Glasgow, UK",
+    "venue": "SWG3 Galvanizers"
+   },
+   {
+    "d": "2027-01-29",
+    "city": "London, UK",
+    "venue": "Electric Ballroom"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Manchester, UK",
+    "venue": "Manchester Academy 2"
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Bristol, UK",
+    "venue": "O2 Academy"
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Birmingham, UK",
+    "venue": "XOYO"
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Paris, France",
+    "venue": "Trabendo"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Madrid, Spain",
+    "venue": "Sala Lab/Wagon"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Barcelona, Spain",
+    "venue": "Razzmatazz 2"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Lyon, France",
+    "venue": "Rayonne"
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Milan, Italy",
+    "venue": "Magazzini Generali"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pratteln, Switzerland",
+    "venue": "Z7 Konzertfabrik"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Cologne, Germany",
+    "venue": "Live Music Hall"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Hamburg, Germany",
+    "venue": "Große Freiheit 36"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Utrecht, Netherlands",
+    "venue": "Tivoli Vredenburg - Ronda"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Prague, Czech Republic",
+    "venue": "Roxy"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Vienna, Austria",
+    "venue": "Arena"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Munich, Germany",
+    "venue": "Backstage"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Berlin, Germany",
+    "venue": "Metropol"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Copenhagen, Denmark",
+    "venue": "Amager Bio"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Oslo, Norway",
+    "venue": "Rockefeller"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Stockholm, Sweden",
+    "venue": "Fållan"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Tampere, Finland",
+    "venue": "Tavara-asema"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Helsinki, Finland",
+    "venue": "Ääniwalli"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Tallinn, Estonia",
+    "venue": "Helitehas"
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Riga, Latvia",
+    "venue": "Spelet"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "overkill": {
   "name": "Overkill",
@@ -2446,8 +3573,44 @@
   "genre": "Crossover thrash",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Municipal Waste kicked the door down in Richmond, Virginia, in 2001 and became the band with the most staying power from the wave of young, fast, beer-soaked thrash bands. Vocalist Tony Foresta's barked shouts and guitarist Ryan Waste's chugging, ripping riffs drive the whole machine. Hazardous Mutation and especially The Art of Partying, released by Earache in 2007, made them a mosh-pit institution. They kept the throttle down on Massive Aggressive, The Fatal Feast, Slime and Punishment and 2022's Electrified Brain. The songs are short, sharp and built for crowd surfing, with a sense of humor as loud as the guitars.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Waste 'Em All",
+    "y": 2003
+   },
+   {
+    "t": "Hazardous Mutation",
+    "y": 2005,
+    "top": true
+   },
+   {
+    "t": "The Art of Partying",
+    "y": 2007,
+    "rd": "2007-06-12",
+    "top": true
+   },
+   {
+    "t": "Massive Aggressive",
+    "y": 2009
+   },
+   {
+    "t": "The Fatal Feast",
+    "y": 2012
+   },
+   {
+    "t": "Slime and Punishment",
+    "y": 2017
+   },
+   {
+    "t": "Electrified Brain",
+    "y": 2022
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "metal-church": {
   "name": "Metal Church",
@@ -2457,8 +3620,139 @@
   "genre": "Heavy / thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Metal Church took shape in 1980 when guitarist Kurdt Vanderhoof started a band in the San Francisco area, then moved north and built the lineup that made the records in Aberdeen, Washington. With David Wayne howling over Vanderhoof's riffs, the 1984 self-titled debut and 1986's The Dark set the template: speed, muscle and a sinister edge that never let up. Mike Howe later took over the mic and became the other great voice of the band. Vanderhoof has kept the church open through every lineup shift since. Dead to Rights arrived in 2026 with David Ellefson on bass and Brian Allen on vocals.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Metal Church",
+    "y": 1984,
+    "top": true
+   },
+   {
+    "t": "The Dark",
+    "y": 1986,
+    "top": true
+   },
+   {
+    "t": "Blessing in Disguise",
+    "y": 1989,
+    "top": true
+   },
+   {
+    "t": "The Human Factor",
+    "y": 1991
+   },
+   {
+    "t": "Hanging in the Balance",
+    "y": 1993
+   },
+   {
+    "t": "Masterpeace",
+    "y": 1999
+   },
+   {
+    "t": "The Weight of the World",
+    "y": 2004
+   },
+   {
+    "t": "A Light in the Dark",
+    "y": 2006
+   },
+   {
+    "t": "This Present Wasteland",
+    "y": 2008
+   },
+   {
+    "t": "Generation Nothing",
+    "y": 2013
+   },
+   {
+    "t": "XI",
+    "y": 2016
+   },
+   {
+    "t": "Damned If You Do",
+    "y": 2018
+   },
+   {
+    "t": "Congregation of Annihilation",
+    "y": 2023
+   },
+   {
+    "t": "Dead to Rights",
+    "y": 2026,
+    "rd": "2026-04-10"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-19",
+    "city": "Austin, TX",
+    "venue": "Come and Take It Live"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Dallas, TX",
+    "venue": "Granada Theater"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Greenville, SC",
+    "venue": "Radio Room"
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Leesburg, VA",
+    "venue": "Tally Ho Theater"
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Brooklyn, NY",
+    "venue": "Saint Vitus"
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Stroudsburg, PA",
+    "venue": "Sherman Theater"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Lakewood, OH",
+    "venue": "Mercury Music Lounge"
+   },
+   {
+    "d": "2027-04-01",
+    "city": "Columbus, OH",
+    "venue": "The King of Clubs"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Flint, MI",
+    "venue": "The Machine Shop"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Green Bay, WI",
+    "venue": "EPIC Event Center"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Des Moines, IA",
+    "venue": "Wooly's"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Las Vegas, NV",
+    "venue": "House of Blues"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville (Daytona International Speedway)"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "iron-maiden": {
   "name": "Iron Maiden",
@@ -2549,8 +3843,63 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "The Haunted rose out of Gothenburg, Sweden, in 1996, born in the wake of At the Gates' split, with drummer Adrian Erlandsson and bassist Jonas Björler in the ranks alongside guitarist Patrik Jensen. Their 1998 self-titled debut hit like a fist to the jaw, and Made Me Do It in 2000 kept the pressure on with Marco Aro roaring up front. Peter Dolving came back for rEVOLVEr in 2004 and a run of razor-edged records followed through the late 2000s. After eight years of silence, Songs of Last Resort landed in 2025 on Century Media, with Aro back on vocals and Ola Englund on guitar.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "The Haunted",
+    "y": 1998
+   },
+   {
+    "t": "Made Me Do It",
+    "y": 2000,
+    "top": true
+   },
+   {
+    "t": "One Kill Wonder",
+    "y": 2003
+   },
+   {
+    "t": "rEVOLVEr",
+    "y": 2004,
+    "rd": "2004-10-18",
+    "top": true
+   },
+   {
+    "t": "The Dead Eye",
+    "y": 2006
+   },
+   {
+    "t": "Versus",
+    "y": 2008
+   },
+   {
+    "t": "Unseen",
+    "y": 2011
+   },
+   {
+    "t": "Exit Wounds",
+    "y": 2014
+   },
+   {
+    "t": "Strength in Numbers",
+    "y": 2017
+   },
+   {
+    "t": "Songs of Last Resort",
+    "y": 2025,
+    "rd": "2025-05-30"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-08",
+    "city": "Zurich, Switzerland",
+    "venue": "Dynamo (Meh Suff! Winter-Festival)"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "kittie": {
   "name": "Kittie",
@@ -2560,8 +3909,54 @@
   "genre": "Alternative metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Kittie came screaming out of London, Ontario, in 1996, started by teenage sisters Morgan and Mercedes Lander with guitarist Fallon Bowman. Their debut Spit dropped in January 2000 and went gold in the US, turning a band of Canadian teens into a worldwide force. Oracle, Until the End, Funeral for Yesterday, In the Black and I've Failed You followed, with the Lander sisters the one constant through every lineup change. After 13 years away from the studio, Fire hit in 2024 on Sumerian Records. The 2025 Spit XXV EP re-cut four early songs with original producer Garth Richardson.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Spit",
+    "y": 2000,
+    "rd": "2000-01-11",
+    "top": true
+   },
+   {
+    "t": "Oracle",
+    "y": 2001
+   },
+   {
+    "t": "Until the End",
+    "y": 2004
+   },
+   {
+    "t": "Funeral for Yesterday",
+    "y": 2007
+   },
+   {
+    "t": "In the Black",
+    "y": 2009
+   },
+   {
+    "t": "I've Failed You",
+    "y": 2011
+   },
+   {
+    "t": "Fire",
+    "y": 2024
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-11",
+    "city": "Manchester, UK",
+    "venue": "Albert Hall"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville (Daytona International Speedway)"
+   }
+  ],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "howdytoons": {
   "name": "Howdytoons",
@@ -2717,8 +4112,34 @@
   "genre": "NWOBHM",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Angel Witch came out of London in the late 1970s, starting life under the name Lucifer, and grew into one of the darkest bands of the British metal wave that broke around 1980. Their 1980 self-titled debut is the one the faithful swear by, loaded with occult menace, haunting melodies and riffs built to last. Frontman and guitarist Kevin Heybourne has steered the band through decades of lineup changes. Screamin' n' Bleedin' and Frontal Assault followed in the mid-80s, and the band came roaring back with As Above, So Below in 2012 and Angel of Light in 2019.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Angel Witch",
+    "y": 1980,
+    "top": true
+   },
+   {
+    "t": "Screamin' n' Bleedin'",
+    "y": 1985
+   },
+   {
+    "t": "Frontal Assault",
+    "y": 1986
+   },
+   {
+    "t": "As Above, So Below",
+    "y": 2012
+   },
+   {
+    "t": "Angel of Light",
+    "y": 2019
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-01",
+  "country_checked": "2026-12-01"
  },
  "decapitated": {
   "name": "Decapitated",
