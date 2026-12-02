@@ -42,7 +42,7 @@ ALIASES = {
 }
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
-             "Ola Englund", "Nathan Cejas", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
+             "Ola Englund", "Nathan Cejas", "Ektonorth", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
 TITLE_FIX = {"EVILE": "Evile", "FEARED": "Feared", "Havok": "Havok", "Psycroptic": "Psycroptic", "Aggression": "Aggression"}
 
 

@@ -724,7 +724,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Necrophagist were the work of German guitarist and singer Muhammed Suiçmez, who started the band in 1992. Their 1999 debut Onset of Putrefaction was practically a one-man record, with Suiçmez handling vocals, guitars, bass and programmed drums himself. Relapse released Epitaph in 2004, and its neoclassical solos and brutally exact riffing became a blueprint for a whole generation of technical death metal players. A long-teased third album never appeared, the band went quiet after 2010, and it is now considered finished. Two albums, endless influence.",
-  "songs": 12,
+  "songs": 13,
   "albums": [
    {
     "t": "Onset of Putrefaction",
@@ -1563,7 +1563,7 @@
   "region": "",
   "country": "Canada",
   "genre": "",
-  "unsigned": false,
+  "unsigned": true,
   "links": {},
   "bio": "Fayence Dream is the solo project of Canadian guitarist Brandon Mullen. Since the 2016 debut Distraction he has kept up a steady run of self-released records, from Find You and Fade Away to Shrinking Violet. His stated goal is to fuse the dizzying, technical fretwork of Necrophagist and Death with the hooks of his alt-rock and pop-punk roots. 2025's Repose of the Soul packs that idea into eight tight songs in under half an hour, and its tracks are his most played to date. Expect tangled, precise riffing with a melodic heart.",
   "songs": 1,
@@ -2766,7 +2766,7 @@
   "region": "South Carolina",
   "country": "USA",
   "genre": "",
-  "unsigned": false,
+  "unsigned": true,
   "links": {},
   "bio": "Designing Creation dig their riffs out of the darkest corners of history. Their 2021 debut Lineage came out on their own dime and charged through the 1918 pandemic, Black Thursday, the Galveston storm and H.H. Holmes' Murder Castle, then closed with a Pennywise cover. Descent followed in 2023 with songs like 'Elm Street', 'Groom Lake', 'Scarface' and 'Operation Overlord'. Origin landed on Valentine's Day 2025 with eleven more heavy tales, from 'Proctor's Ledge' to 'Dirty '30s'. Three albums in four years, all of them do-it-yourself and all of them heavy.",
   "songs": 1,
@@ -3014,7 +3014,7 @@
   "region": "Texas",
   "country": "USA",
   "genre": "",
-  "unsigned": false,
+  "unsigned": true,
   "links": {},
   "bio": "Overt Enemy have been grinding out thrash from Mission, Texas, down in the Rio Grande Valley, since 2013. Leo Ortiz and Rob Hahn share guitar and vocal duties, Laura 'Slayerella' Ortiz holds down the bass and sings too, and Saul Castillo drives the drums. After two EPs, Inception in 2018 and Possession in 2019, which ended with a fierce run through Slayer's 'At Dawn They Sleep', they planned another short release. It grew into their first full-length, Insurrection, which they put out themselves in September 2025.",
   "songs": 1,
@@ -4246,7 +4246,7 @@
   "region": "",
   "country": "",
   "genre": "",
-  "unsigned": false,
+  "unsigned": true,
   "links": {},
   "bio": "Unburier digs its death metal out of the south of England. Ben Champion and Blake Hibberd share guitars and vocals, Stan Mitchell plays bass and Kim Hughes pounds the drums. The band came up swinging with the Twisted Existence EP in 2022, then struck again in 2024 with Nebulous, a tight four-song attack led by 'Over The Worlds They Create'. The singles 'Survive the Vermin' and 'Abyssal Uncertainty' set up a third EP, As Time Awaits, which landed in February 2026. Fast, sharp riffs, and not a second wasted.",
   "songs": 1,
@@ -4776,17 +4776,6 @@
   "links": {},
   "bio": "",
   "songs": 14
- },
- "ektonorth": {
-  "name": "Ektonorth",
-  "city": "",
-  "region": "",
-  "country": "",
-  "genre": "",
-  "unsigned": false,
-  "links": {},
-  "bio": "",
-  "songs": 1
  },
  "devildriver": {
   "name": "DevilDriver",
