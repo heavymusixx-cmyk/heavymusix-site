@@ -144,5 +144,58 @@ var HMX = window.HMX || {};
         (eps.length ? '<p class="wupd">Played on ' + eps.map(function(e){ return 'Show #' + e.n; }).join(', ') + '.</p>' : '');
     });
   };
+
+  /* My bands (Dec 2, 2026): fans star bands; the list is saved ONLY in this browser
+     (localStorage). No account, nothing is sent to HeavyMusix. */
+  var MYKEY = 'hmx-mybands';
+  function myList(){ try { var v = JSON.parse(localStorage.getItem(MYKEY) || '[]'); return Array.isArray(v) ? v : []; } catch(e){ return []; } }
+  function mySave(list){ try { localStorage.setItem(MYKEY, JSON.stringify(list)); return true; } catch(e){ return false; } }
+  HMX.myBands = myList;
+  function syncStars(){
+    var keys = {}; myList().forEach(function(b){ keys[b.k] = 1; });
+    document.querySelectorAll('[data-myband]').forEach(function(btn){
+      var on = !!keys[btn.getAttribute('data-myband')];
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on ? '&#9733;&#xFE0E; In My bands' : '&#9734;&#xFE0E; Add to My bands';
+    });
+  }
+  function rx(name){ return new RegExp('(^|[^A-Za-z0-9])' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^A-Za-z0-9])'); }
+  HMX.renderMyBands = function(el){
+    if (!el) return;
+    var list = myList(), hideEmpty = el.hasAttribute('data-hide-empty');
+    if (!list.length){
+      if (hideEmpty){ el.hidden = true; el.innerHTML = ''; return; }
+      el.hidden = false;
+      el.innerHTML = '<div class="mybands-empty"><h2 class="sub">My bands</h2><p class="muted">Tap &#9734;&#xFE0E; <strong>Add to My bands</strong> on any band page to keep your favorites here, with their Arizona shows and news. Saved only on this device. No account, nothing sent to us.</p></div>';
+      return;
+    }
+    var today = new Date(Date.now() - 7 * 3600e3).toISOString().slice(0, 10);   // Arizona date
+    var shows = (typeof SHOWS !== 'undefined' ? SHOWS : []).filter(function(s){ return s.date >= today; });
+    var news = typeof NEWS !== 'undefined' ? NEWS : [];
+    el.hidden = false;
+    el.innerHTML = '<h2 class="sub">My bands</h2><ul class="mybands">' + list.map(function(b){
+      var r = rx(b.n), lines = [];
+      shows.filter(function(s){ return s.bands.split(',').some(function(x){ return x.trim().toLowerCase() === b.n.toLowerCase(); }); })
+        .slice(0, 2).forEach(function(s){ lines.push('Live: ' + esc(s.date.slice(5).replace('-', '/')) + ' &middot; ' + esc(s.venue) + ', ' + esc(s.city)); });
+      news.filter(function(m){ return r.test(m.title); }).slice(0, 2)
+        .forEach(function(m){ lines.push('News: ' + (typeof slugOf === 'function' ? '<a href="news/' + esc(slugOf(m)) + '.html">' + esc(m.title) + '</a>' : esc(m.title))); });
+      return '<li><a href="bands/' + esc(b.k) + '.html">' + esc(b.n) + '</a>' +
+        (lines.length ? '<span class="muted">' + lines.join('<br>') + '</span>' : '<span class="muted">No Arizona shows or fresh news yet.</span>') +
+        '<button type="button" class="linkbtn" data-myband-remove="' + esc(b.k) + '" aria-label="Remove ' + esc(b.n) + ' from My bands">Remove</button></li>';
+    }).join('') + '</ul><p class="muted small">Saved only on this device. Nothing is sent to HeavyMusix.</p>';
+  };
+  function refreshAll(){ syncStars(); document.querySelectorAll('#mybands').forEach(HMX.renderMyBands); }
+  if (!window.__hmxMyClicks){ window.__hmxMyClicks = true; document.addEventListener('click', function(e){
+    var star = e.target.closest && e.target.closest('[data-myband]');
+    var rm = e.target.closest && e.target.closest('[data-myband-remove]');
+    if (!star && !rm) return;
+    var list = myList(), k = (star || rm).getAttribute(star ? 'data-myband' : 'data-myband-remove');
+    var i = list.map(function(b){ return b.k; }).indexOf(k);
+    if (i >= 0) list.splice(i, 1);
+    else if (star) list.unshift({k: k, n: star.getAttribute('data-name') || k});
+    if (!mySave(list) && star){ star.textContent = 'Your browser blocks saving'; return; }
+    refreshAll();
+  }); }
+  syncStars();
   window.HMX = HMX;
 })();

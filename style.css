@@ -738,3 +738,14 @@ nav.azjump{scroll-margin-top:210px}
 .vlinks>a.vcal{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;margin-top:6px;border:1px solid var(--edge,#444);background:rgba(0,0,0,.45);color:var(--bone);text-decoration:none;font:600 15px/1 var(--text)}
 .vlinks>a.vcal:hover{border-color:var(--blood-text);color:var(--blood-text)}
 .vlinks>a.vcal:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+
+/* My bands: favorites saved on the fan's own device (Dec 2, 2026) */
+ul.mybands{list-style:none;padding:0;margin:12px 0 6px;display:grid;gap:10px}
+ul.mybands li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:start;padding:12px 14px;border:1px solid var(--edge,#444);background:rgba(0,0,0,.35)}
+ul.mybands li>a{font:700 18px/1.3 var(--text);color:var(--blood-text)}
+ul.mybands li>.muted{grid-column:1;font-size:15px}
+ul.mybands li>button{grid-column:2;grid-row:1/span 2;min-height:44px}
+.mybands-empty p{max-width:60ch}
+.mystar[aria-pressed=true]{border-color:var(--blood-text);color:var(--blood-text)}
+p.small{font-size:14px}
+ul.mybands li>.muted a{color:var(--bone);text-decoration:underline}
