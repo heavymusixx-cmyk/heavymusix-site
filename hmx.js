@@ -196,6 +196,7 @@ var HMX = window.HMX || {};
     if (!mySave(list) && star){ star.textContent = 'Your browser blocks saving'; return; }
     refreshAll();
   }); }
+  HMX.syncStars = syncStars;
   syncStars();
   window.HMX = HMX;
 })();

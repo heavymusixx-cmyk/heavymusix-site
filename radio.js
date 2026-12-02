@@ -412,6 +412,9 @@
   }
 
   function setTicker(text, next, live){
+    var on = document.getElementById('onair-now'), onx = document.getElementById('onair-next');   // home page on-air box (Dec 2, 2026)
+    if (on && text) on.textContent = text;
+    if (onx && text) onx.textContent = next ? 'Up next: ' + next : '';
     var tk = document.querySelector('#hmx-now .hmx-tick');
     if (!tk || !text) return;
     var key = text + '|' + next + '|' + live;
