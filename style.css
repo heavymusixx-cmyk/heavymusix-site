@@ -950,3 +950,12 @@ details.azgroup[open]>summary::after{transform:rotate(45deg)}
 @media (max-width:640px){#newslist .post h2{font-size:25px}}
 .navhome{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:800;font-size:18px;color:var(--bone);text-decoration:none;border-bottom:1px solid var(--edge,#3a1416);margin-bottom:6px}
 .navhome:hover,.navhome:focus-visible{color:var(--blood-text)}
+/* Weekly UX review (Dec 2, 2026): compact news cards on phones, about twice as many stories per screen; whole card is the tap target. */
+@media (max-width:640px){
+  #newslist article.post{padding:16px 18px;margin-bottom:14px;position:relative}
+  #newslist .post>.tag{margin:0 10px 6px 0;vertical-align:middle}
+  #newslist .post>.date{display:inline;font-size:14px;vertical-align:middle}
+  #newslist .post h2{font-size:22px;line-height:1.2;margin:8px 0 6px}
+  #newslist .post>p{-webkit-line-clamp:2;margin:0;font-size:15px}
+  #newslist .post a.hl::after{content:"";position:absolute;inset:0}
+}

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=93">
+<link rel="stylesheet" href="style.css?v=94">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -76,13 +76,22 @@
     /* Only one band matches and no song title does: open that band too (works for every band, partial names included). */
     if(bands.length===1&&!songs.length&&(e===true||(e&&e.type==='submit'))){var u1='bands/'+bands[0]+'.html';if(window.hmxReplace)window.hmxReplace(u1);else location.replace(u1);return;}
     var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
-    var today=new Date().toISOString().slice(0,10);
+    /* Local date, so tonight's shows still show in the evening (UTC had already moved to tomorrow). */
+    var d0=new Date(), today=d0.getFullYear()+'-'+String(d0.getMonth()+1).padStart(2,'0')+'-'+String(d0.getDate()).padStart(2,'0');
     var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
+    /* Weekly UX review (Dec 2, 2026): short, useful lists first (shows before news), 5 of each with the rest one tap away. */
+    function group(title,cls,items,row,noun,more){
+      if(!items.length) return '';
+      var first=items.slice(0,5), rest=items.slice(5);
+      return '<h2>'+title+'</h2><ul class="'+cls+'">'+first.map(row).join('')+'</ul>'
+        +(rest.length?'<details><summary>Show '+rest.length+' more '+noun+'</summary><ul class="'+cls+'">'+rest.map(row).join('')+'</ul></details>':'')
+        +(more||'');
+    }
     var h='';
     if(bands.length) h+='<h2>Bands</h2><ul class="bandchips">'+bands.map(function(k){var b=D.bands[k];return '<li><a href="bands/'+esc(k)+'.html">'+esc(b.name)+'</a></li>';}).join('')+'</ul>';
-    if(songs.length) h+='<h2>Songs</h2><ul class="songs">'+songs.map(function(s){var lab=s.n+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(lab)+'" aria-label="Play '+esc(lab)+'">&#9654;&#xFE0E; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong><a href="bands/'+esc(s.b)+'.html">'+esc(s.n)+'</a></span></li>';}).join('')+'</ul>';
-    if(news.length) h+='<h2>News</h2><ul class="morenews">'+news.map(function(n){return '<li><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a><span class="wsrc">'+fmtDate(n.date)+'</span></li>';}).join('')+'</ul>';
-    if(shows.length) h+='<h2>Arizona shows</h2><ul class="morenews">'+shows.map(function(s){return '<li><strong>'+esc(s.bands)+'</strong><span class="wsrc">'+esc(s.date)+' &middot; '+esc(s.venue)+', '+esc(s.city)+'</span></li>';}).join('')+'</ul>';
+    h+=group('Songs','songs',songs,function(s){var lab=s.n+' – '+s.t;return '<li><button type="button" class="playbtn" data-v="'+esc(s.v)+'" data-label="'+esc(lab)+'" aria-label="Play '+esc(lab)+'">&#9654;&#xFE0E; Play</button><span class="sinfo"><strong>'+esc(s.t)+'</strong><a href="bands/'+esc(s.b)+'.html">'+esc(s.n)+'</a></span></li>';},'songs');
+    h+=group('Arizona shows','morenews',shows,function(s){return '<li><strong>'+esc(s.bands)+'</strong><span class="wsrc">'+esc(fmtDate(s.date))+' &middot; '+esc(s.venue)+', '+esc(s.city)+'</span></li>';},'shows','<p><a href="arizona-metal-shows.html">All Arizona shows, with address and directions</a></p>');
+    h+=group('News','morenews',news,function(n){return '<li><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a><span class="wsrc">'+fmtDate(n.date)+'</span></li>';},'stories');
     out.innerHTML=h||'<p class="lead">Nothing yet for that. Try a band name, a song, a city or a country.</p>';
   }
   var pre=new URLSearchParams(location.search).get('q'); if(pre) q.value=pre;

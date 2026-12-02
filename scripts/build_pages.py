@@ -421,16 +421,20 @@ for key, b in bands.items():
     if _albs:
         disc_html = ('<h2 class="sub">' + esc(b['name']) + ' albums, in order</h2>'
                      + (f'<p>Most popular: {esc(", ".join(a["t"] + (" (" + str(a["y"]) + ")" if a.get("y") else "") for a in _tops))}.</p>' if _tops else '')
-                     + '<ul class="morenews">' + "".join(_alb_li[:8]) + '</ul>'
-                     + (f'<details><summary>Show all {len(_albs)} albums</summary><ul class="morenews">' + "".join(_alb_li[8:]) + '</ul></details>' if len(_alb_li) > 8 else ''))
+                     + '<ul class="morenews">' + "".join(_alb_li[:5]) + '</ul>'
+                     + (f'<details><summary>Show all {len(_albs)} albums</summary><ul class="morenews">' + "".join(_alb_li[5:]) + '</ul></details>' if len(_alb_li) > 5 else ''))
     # Tour dates (owner, Nov 29, 2026): upcoming shows only, with the date they were last checked.
     # No ticket links (owner's no-outside-links rule). Data: "tour": [{"d": "YYYY-MM-DD", "city", "venue"}], "tour_checked".
     _tour = sorted([t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()], key=lambda t: t["d"])
     tour_html = ""
     if _tour:
         _tli = [f'<li><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span></li>' for t in _tour]
-        tour_html = ('<h2 class="sub">' + esc(b['name']) + ' tour dates</h2><ul class="morenews">' + "".join(_tli[:10]) + '</ul>'
-                     + (f'<details><summary>Show all {len(_tli)} dates</summary><ul class="morenews">' + "".join(_tli[10:]) + '</ul></details>' if len(_tli) > 10 else '')
+        # Weekly UX review (Dec 2, 2026): the next 5 dates show, plus any Arizona dates (our home fans), the rest one tap away.
+        _az = [bool(re.search(r'(,\s*AZ\b|Arizona)', t.get("city") or "")) for t in _tour]
+        _show = [li for i, li in enumerate(_tli) if i < 5 or _az[i]]
+        _rest = [li for i, li in enumerate(_tli) if not (i < 5 or _az[i])]
+        tour_html = ('<h2 class="sub">' + esc(b['name']) + ' tour dates</h2><ul class="morenews">' + "".join(_show) + '</ul>'
+                     + (f'<details><summary>Show {len(_rest)} more dates</summary><ul class="morenews">' + "".join(_rest) + '</ul></details>' if _rest else '')
                      + (f'<p class="wupd">Dates checked {esc(fmt_date(b["tour_checked"]))}. Always confirm with the venue before you go.</p>' if b.get("tour_checked") else ''))
     link_html = "".join(f'<a class="btn ghost" href="{esc(v)}">{esc("Band merch" if k == "merch" else k.capitalize())}</a>'
                         for k, v in links.items())
