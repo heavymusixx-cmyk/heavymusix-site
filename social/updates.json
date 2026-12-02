@@ -1,6 +1,11 @@
 [
  {
   "date": "2026-12-02",
+  "text": "New home page: today's band, shows, news and tips as cards. Tap one to open it right there.",
+  "link": "https://heavymusix.com/"
+ },
+ {
+  "date": "2026-12-02",
   "text": "Band pages are getting a link to each band's official site, at the bottom of the page.",
   "link": "bands.html"
  },
@@ -93,10 +98,5 @@
   "date": "2026-11-24",
   "text": "Arizona metal shows are now the first thing on the home page, with address, phone and directions for every show.",
   "link": "https://heavymusix.com/arizona-metal-shows.html"
- },
- {
-  "date": "2026-11-22",
-  "text": "The Live Now bar under the banner now shows each song's band, title, year and the band's country.",
-  "link": "https://heavymusix.com/"
  }
 ]
