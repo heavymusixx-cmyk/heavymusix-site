@@ -948,3 +948,5 @@ details.azgroup>summary::-webkit-details-marker{display:none}
 details.azgroup>summary::after{content:"";margin-left:auto;margin-right:6px;width:10px;height:10px;border-right:3px solid var(--blood-text);border-bottom:3px solid var(--blood-text);transform:rotate(-45deg)}
 details.azgroup[open]>summary::after{transform:rotate(45deg)}
 @media (max-width:640px){#newslist .post h2{font-size:25px}}
+.navhome{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:800;font-size:18px;color:var(--bone);text-decoration:none;border-bottom:1px solid var(--edge,#3a1416);margin-bottom:6px}
+.navhome:hover,.navhome:focus-visible{color:var(--blood-text)}

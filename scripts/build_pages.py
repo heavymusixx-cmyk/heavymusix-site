@@ -632,7 +632,7 @@ for key, items in sorted(HIST.items()):
     first = sorted(items, key=lambda h: h["year"])[0]
     share_picture(f"og/history-{key}.png", f"{label} in metal history", f"heavymusix.com  ·  {len(items)} moment{'s' if len(items) != 1 else ''} from {first['year']} on")
     page(f"history/{key}.html", f"{label} in metal history: albums, birthdays and more | HeavyMusix",
-         cut(f"What happened in metal on {label}: " + "; ".join(h["text"].rstrip(".") for h in items[:2]) + ".", 155), body, nav="index.html#history", image=f"og/history-{key}.png")
+         cut(f"What happened in metal on {label}: " + "; ".join(h["text"].rstrip(".") for h in items[:2]) + ".", 155), body, nav="index.html#t-hist", image=f"og/history-{key}.png")
     pages.append((f"history/{key}.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- album anniversaries (owner OK, Nov 29, 2026)
@@ -678,7 +678,7 @@ if True:
   <p class="lead">Classic and modern metal records hitting big birthdays this year, from bands on HeavyMusix Radio. Every album and year is checked against multiple sources.</p>
   {wk_html}
   {yr_html or '<p>Album years are being added and double-checked band by band. Check back soon.</p>'}
-  <div class="btns"><a class="btn ghost" href="bands.html">Find a band</a><a class="btn ghost" href="index.html#history">Today in metal history</a></div>
+  <div class="btns"><a class="btn ghost" href="bands.html">Find a band</a><a class="btn ghost" href="index.html#t-hist">Today in metal history</a></div>
 </div></section>"""
     page("album-anniversaries.html", f"Metal album anniversaries {TODAY.year}" + (f": {ann_count} albums hitting big birthdays" if ann_count else "") + " | HeavyMusix",
          cut(f"Metal albums hitting big birthdays in {TODAY.year}, from bands on HeavyMusix Radio.", 158), body, nav="news.html",
