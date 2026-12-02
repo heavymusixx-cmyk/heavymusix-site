@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=82">
+<link rel="stylesheet" href="style.css?v=83">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -62,6 +62,11 @@
   </form>
  </div>
  <aside class="hm-stub" id="hm-tonight" aria-label="Next Arizona show"></aside>
+</div></section>
+
+<section id="unsigned-sec"><div class="wrap">
+  <div id="unsigned" hidden></div>
+  <div class="hm-bandcta"><p><strong>In a band?</strong> Get heard on HeavyMusix Radio. Free, always, never exclusive.</p><a class="btn ghost" href="submit.html">For bands</a></div>
 </div></section>
 
 <section id="mybands-sec"><div class="wrap" id="mybands" data-hide-empty hidden></div></section>
@@ -166,6 +171,20 @@
       '<div class="hm-postside">'+(fav?'<p><strong>Fan favorites</strong><br>'+fav+'</p>':'')+(pick.length?'<p><strong>Keep listening</strong></p><p class="hm-chips">'+pick.map(function(x){return '<a href="bands/'+esc(x)+'.html">'+esc(B[x].name)+'</a>';}).join('')+'</p>':'')+'</div>';
     if(window.HMX&&HMX.syncStars) HMX.syncStars();
   }).catch(function(){el.innerHTML='<p><a href="bands.html">Find a band</a></p>';});
+})();
+</script>
+<script>
+(function(){
+  var el=document.getElementById('unsigned'); if(!el) return;
+  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  Promise.all([fetch('show/bands.json').then(function(r){return r.json();}),fetch('show/catalog.json').then(function(r){return r.json();})]).then(function(d){
+    var B=d[0],C=d[1],keys=Object.keys(B).filter(function(k){return B[k].unsigned&&B[k].songs>0;});
+    if(!keys.length) return;   // no unsigned picks yet: only the "In a band?" line shows
+    var day=Math.floor((Date.now()-7*3600e3)/864e5); keys.sort(); var start=day%keys.length; keys=keys.slice(start).concat(keys.slice(0,start)).slice(0,8);
+    el.innerHTML='<div class="hm-head"><h2>Unsigned picks</h2><a href="bands.html">Find a band</a></div><div class="hm-row" tabindex="0" role="region" aria-label="Unsigned picks, scroll sideways">'+keys.map(function(k){var b=B[k],ids=C.filter(function(s){return s.b===k;}).map(function(s){return s.v;});
+      return '<article class="hm-show"><span class="hm-showd">'+esc([b.city,b.country].filter(Boolean).join(', '))+'</span><strong><a href="bands/'+esc(k)+'.html">'+esc(b.name)+'</a></strong>'+(b.bio?'<span class="muted">'+esc(b.bio.split(/(?<=\.)\s/)[0])+'</span>':'')+'<button type="button" class="btn playband" data-playband="'+esc(ids.join(','))+'" data-label="'+esc(b.name)+'">&#9654;&#xFE0E; Play</button></article>';}).join('')+'</div>';
+    el.hidden=false;
+  }).catch(function(){});
 })();
 </script>
 <script src="radio.js?v=49"></script>
