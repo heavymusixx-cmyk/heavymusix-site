@@ -191,10 +191,9 @@
     var where=[b.city,b.region,b.country].filter(Boolean).join(', ');
     var bio=(b.bio||'').split(/(?<=\.)\s+/).slice(0,2).join(' ');
     var fav=(b.albums||[]).filter(function(a){return a.top;}).map(function(a){return esc(a.t)+' ('+a.y+')';}).join(' &middot; ');
-    var more=Object.keys(B).filter(function(x){return x!==k&&B[x].bio;}); var pick=[]; for(var i=0;i<3&&more.length;i++){pick.push(more.splice((day*7+i*13)%more.length,1)[0]);}
     el.innerHTML='<div class="hm-postmain"><p class="hm-postk">Band of the day</p><h2>'+esc(b.name)+'</h2><p class="hm-where">'+esc(where)+'</p>'+(bio?'<p>'+esc(bio)+'</p>':'')+
       '<div class="btns"><button type="button" class="btn playband" data-playband="'+esc(ids.join(','))+'" data-label="'+esc(b.name)+'">&#9654;&#xFE0E; Play '+esc(b.name)+'</button><button type="button" class="btn ghost mystar" data-myband="'+esc(k)+'" data-name="'+esc(b.name)+'" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button><a class="btn ghost" href="bands/'+esc(k)+'.html">Band page</a></div></div>'+
-      '<div class="hm-postside">'+(fav?'<p><strong>Fan favorites</strong><br>'+fav+'</p>':'')+(pick.length?'<p><strong>Keep listening</strong></p><p class="hm-chips">'+pick.map(function(x){return '<a href="bands/'+esc(x)+'.html">'+esc(B[x].name)+'</a>';}).join('')+'</p>':'')+'</div>';
+      '<div class="hm-postside">'+(fav?'<p><strong>Fan favorites</strong><br>'+fav+'</p>':'')+'</div>';
     if(window.HMX&&HMX.syncStars) HMX.syncStars();
   }).catch(function(){el.innerHTML='<p><a href="bands.html">Find a band</a></p>';});
 })();
