@@ -1290,7 +1290,6 @@ function renderLatest(el){
       <div class="date">${fmtDate(n.date)}</div>
       <h3><a class="hl" href="${storyUrl(n)}">${esc(n.title)}</a></h3>
       <p class="muted">${esc(n.text[0])}</p>
-      <a href="${storyUrl(n)}">Read the story</a>
     </div>`).join("");
 }
 /* News page: search + category buttons, then every matching headline, newest first */
@@ -1324,7 +1323,6 @@ function renderAll(el){
       <div class="date muted">${fmtDate(n.date)}</div>
       <h2><a class="hl" href="${storyUrl(n)}">${esc(n.title)}</a></h2>
       <p>${esc(n.text[0])}</p>
-      <a href="${storyUrl(n)}">Read the story</a>
     </article>`;}).join("") : '<p class="lead">No stories match that yet. Try a band, a city, or a word like tour or album.</p>';
   }
   q.addEventListener("input", draw);

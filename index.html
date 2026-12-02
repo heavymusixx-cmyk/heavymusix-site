@@ -99,7 +99,7 @@
    <summary><span class="tile-ico" aria-hidden="true">&#9760;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">This day in metal</span><span class="tile-live" id="live-t-hist">Births, albums and moments</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <div id="tihist"><p class="muted">Loading today in metal&hellip;</p></div>
-    <p class="tile-foot"><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+    <p class="tile-foot"><a class="btn ghost" href="album-anniversaries.html" id="hist-more">Album anniversaries</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
   <details class="hm-tile" name="hmtile" id="t-tips">
@@ -136,7 +136,7 @@
   <div><a href="submit.html">Band submissions open soon</a><br>Everything else: <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
   <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M">YouTube Music</a></div>
 </div></footer>
-<script src="news.js?v=16"></script><script src="venues.js?v=4"></script><script src="shows.js?v=7"></script><script>
+<script src="news.js?v=17"></script><script src="venues.js?v=4"></script><script src="shows.js?v=7"></script><script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   var today=new Date(Date.now()-7*3600e3).toISOString().slice(0,10);
@@ -171,7 +171,8 @@
   el.innerHTML='<h2>'+esc(label)+' in metal</h2><ul class="morenews">'+list.filter(function(h){return AZRE.test(h.text);}).concat(list.filter(function(h){return !AZRE.test(h.text);})).slice(0,2).map(function(h){
     var ago=yr-h.year, who=h.band?' <a href="bands/'+esc(h.band)+'.html">Listen on HeavyMusix Radio</a>':'';
     return '<li><strong>'+h.year+' &middot; '+esc(h.type)+(ago>0?' &middot; '+ago+' years ago':'')+'</strong>'+(AZRE.test(h.text)?'<span class="azb">Arizona connection</span>':'')+'<span>'+esc(h.text)+who+'</span></li>';
-  }).join('')+'</ul><a href="history/'+key+'.html">More from '+esc(label)+'</a> &middot; <a href="album-anniversaries.html">Album anniversaries</a>';
+  }).join('')+'</ul>';
+  var hm=document.getElementById('hist-more'); if(hm){ hm.href='history/'+key+'.html'; hm.textContent='More from '+label; }   // the card's one button: the full day (Dec 2, 2026)
 })();
 </script>
 <script src="hmx.js?v=15"></script><script>HMX.renderMyBands(document.getElementById("mybands"));(function(){var s=document.getElementById("mybands-sec"),m=document.getElementById("mybands");if(s&&m)s.hidden=m.hidden})()</script>
