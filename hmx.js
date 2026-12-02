@@ -83,11 +83,11 @@ var HMX = window.HMX || {};
         });
         if (!term){
           var keys = Object.keys(bandsOk).filter(function(k){ return bandsOk[k].songs; }).sort(function(a, b){ return bandsOk[a].name.localeCompare(bandsOk[b].name); });
-          // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed merch deal lead the page, labeled openly as HeavyMusix Partners (decision #1).
+          // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed merch deal lead the page, labeled openly as the HeavyMusix Bloodline (decision #1; renamed from "Partner" Dec 1, 2026).
           var ours = keys.filter(function(k){ return bandsOk[k].merch_deal; });
-          var oursHtml = ours.length ? '<h2 class="sub">HeavyMusix Partners</h2><p class="muted">Bands that sell their merch through HeavyMusix. <a href="about.html#partners">What partners get</a></p><ul class="az">' + ours.map(function(k){
+          var oursHtml = ours.length ? '<h2 class="sub">The HeavyMusix Bloodline</h2><p class="muted">Bands that sell their merch through HeavyMusix. <a href="about.html#bloodline">What Bloodline bands get</a></p><ul class="az">' + ours.map(function(k){
             var b = bandsOk[k];
-            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix Partner</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+            return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix Bloodline</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>' : '';
           // A-Z jump letters (owner, Dec 1, 2026): tap a letter instead of scrolling 170+ bands.
           var letterOf = function(k){ var c = bandsOk[k].name.replace(/^the\s+/i, '').charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; };
@@ -99,7 +99,7 @@ var HMX = window.HMX || {};
           out.innerHTML = oursHtml + '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2>' + jump + order.map(function(L){
             return '<h3 class="azletter" id="' + idOf(L) + '">' + L + ' <a class="uplink" href="#azjump">&#9650;&#xFE0E; Letters</a></h3><ul class="az">' + groups[L].sort(function(a, b){ return bandsOk[a].name.replace(/^the\s+/i, '').localeCompare(bandsOk[b].name.replace(/^the\s+/i, '')); }).map(function(k){
               var b = bandsOk[k];
-              return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Partner</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+              return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Bloodline</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
             }).join('') + '</ul>';
           }).join('') + '<p class="totop"><a href="#main">Back to the top</a></p>';
           return;

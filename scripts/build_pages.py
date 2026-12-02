@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=12"></script>
+<script src="hmx.js?v=13"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -420,7 +420,7 @@ for key, b in bands.items():
         + (f' <span class="muted">from {esc(song_meta(s["v"]))}</span>' if song_meta(s["v"]) else '')
         + '</span></li>' for s in songs)
     body = f"""<section class="hero"><div class="wrap">
-  <p class="kicker">{'HeavyMusix Partner' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
+  <p class="kicker">{'HeavyMusix Bloodline' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>
   <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}">&#9654;&#xFE0E; Play {esc(b["name"])}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div>
