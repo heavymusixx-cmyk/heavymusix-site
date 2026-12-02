@@ -123,6 +123,27 @@ ORG = {"@type": "Organization", "name": "HeavyMusix", "url": SITE,
 HEAVY = {"@type": "Person", "name": "Heavy", "url": SITE + "about.html", "jobTitle": "Editor and DJ, HeavyMusix"}
 
 
+def tour_place(t):
+    """schema.org Place for a tour date ("City, ST" or "City, Country"), so search engines can read the event."""
+    city = t.get("city", "") or ""
+    parts = [x.strip() for x in city.rsplit(",", 1)]
+    addr = {"@type": "PostalAddress", "addressLocality": parts[0]}
+    if len(parts) == 2:
+        if re.fullmatch(r"[A-Z]{2}", parts[1]) and parts[1] not in ("UK",):
+            addr["addressRegion"] = parts[1]
+            addr["addressCountry"] = "CA" if parts[1] in ("ON", "QC", "BC", "AB", "MB", "NS", "NB", "SK") else "US"
+        else:
+            addr["addressCountry"] = parts[1]
+    return {"@type": "Place", "name": t.get("venue") or parts[0], "address": addr}
+
+
+def tour_event(name, t):
+    return {"@type": "MusicEvent", "name": f"{name} live in {t.get('city', '')}",
+            "startDate": t["d"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "performer": {"@type": "MusicGroup", "name": name}, "location": tour_place(t)}
+
+
 def crumbs(*items):
     """Breadcrumb trail for Google: crumbs(("News", "news.html"), ("Story title", "news/x.html"))."""
     trail = [("Home", "")] + list(items)
@@ -465,11 +486,7 @@ for key, b in bands.items():
         ld["album"] = [{"@type": "MusicAlbum", "name": a["t"], "datePublished": a.get("rd") or str(a.get("y", ""))}
                        for a in b["albums"] if a.get("t")]
     if _tour_up:
-        ld["event"] = [{"@type": "MusicEvent", "name": f"{b['name']} live in {t.get('city', '')}",
-                        "startDate": t["d"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                        "performer": {"@type": "MusicGroup", "name": b["name"]},
-                        "location": {"@type": "Place", "name": t.get("venue", ""), "address": t.get("city", "")}}
-                       for t in _tour_up[:20]]
+        ld["event"] = [tour_event(b["name"], t) for t in _tour_up[:20]]
     page(f"bands/{key}.html", title,
          cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))])
     pages.append((f"bands/{key}.html", TODAY.isoformat()))
@@ -703,6 +720,7 @@ if True:
 </div></section>"""
     page("arizona-metal-tours.html", "Metal tours coming to Phoenix and Arizona" + (f": {len(az_tour)} dates" if az_tour else "") + " | HeavyMusix",
          cut("Upcoming metal tour dates in Arizona" + (f": {', '.join(n for _, n, _, _ in az_tour[:4])} and more." if az_tour else " from bands on HeavyMusix Radio."), 158), body, nav="arizona-metal-shows.html",
+         ld=([{"@context": "https://schema.org", **tour_event(n, t)} for _, n, _, t in az_tour[:50]] + [crumbs(("Arizona", "arizona.html"), ("Tours coming to Arizona", "arizona-metal-tours.html"))]) if az_tour else None,
          extra_head="" if az_tour else '<meta name="robots" content="noindex, follow">')
     if az_tour:
         pages.append(("arizona-metal-tours.html", TODAY.isoformat()))
