@@ -503,7 +503,7 @@ def show_rows(lst):
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
         f'<li>{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
-        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}</span>{venue_html(s["venue"])}</li>'
+        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}</span>{venue_html(s["venue"], s)}</li>'
         for s in lst) + "</ul>"
 
 
@@ -518,17 +518,28 @@ def show_badge(date):
     return ""
 
 
-def venue_html(name):
-    """Address, tap-to-call and Directions (same markup as venueDetails() in venues.js)."""
+def calendar_html(s):
+    """Add to calendar: an all-day Google Calendar event (same as calendarLink() in venues.js)."""
+    d = datetime.date.fromisoformat(s["date"])
+    url = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + quote(f'{s["bands"]} at {s["venue"]}', safe="")
+           + f'&dates={d:%Y%m%d}/{d + datetime.timedelta(days=1):%Y%m%d}&location=' + quote(f'{s["venue"]}, {s["city"]}, AZ', safe="")
+           + "&details=" + quote("Found on HeavyMusix: https://heavymusix.com/arizona-metal-shows.html", safe=""))
+    return (f'<a class="vcal" href="{url}" target="_blank" rel="noopener" aria-label="Add {esc(s["bands"])} at {esc(s["venue"])} '
+            f'to Google Calendar (opens in a new tab)">&#43; Add to calendar</a>')
+
+
+def venue_html(name, show=None):
+    """Address, tap-to-call, Directions and Add to calendar (same markup as venueDetails() in venues.js)."""
     v = VENUES.get(name)
+    cal = calendar_html(show) if show else ""
     if not v:
-        return ""
+        return f'<span class="vlinks">{cal}</span>' if cal else ""
     full = f'{v["address"]}, {v["city"]}, AZ {v.get("zip", "")}'.strip()
     maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{name}, {full}", safe="")
     call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
             if v.get("phone") else "")
-    return (f'<details class="vdet"><summary>Address &amp; directions</summary><span class="vaddr">{esc(full)}</span><span class="vlinks">{call}'
-            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a></span></details>')
+    return (f'<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">{esc(full)}</span><span class="vlinks">{call}'
+            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
 
 
 cities = sorted({s["city"] for s in shows})

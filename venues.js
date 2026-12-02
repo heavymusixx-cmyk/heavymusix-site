@@ -28,15 +28,27 @@ var VENUES = {
 };
 
 /* Address, tap-to-call and Directions for one venue (used by shows.js and the Arizona pages). */
-function venueDetails(name){
+function venueDetails(name, show){
   var v = (typeof VENUES !== "undefined") && VENUES[name];
-  if (!v) return "";
   var e = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
+  var cal = show ? calendarLink(show, e) : "";
+  if (!v) return cal ? '<span class="vlinks">' + cal + '</span>' : "";
   var full = v.address + ", " + v.city + ", AZ " + (v.zip || "");
   var maps = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(name + ", " + full);
   // Address, phone and Directions sit behind one tap (owner, Dec 1, 2026: shorter pages)
-  return '<details class="vdet"><summary>Address &amp; directions</summary><span class="vaddr">' + e(full.trim()) + '</span><span class="vlinks">' +
+  return '<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">' + e(full.trim()) + '</span><span class="vlinks">' +
     (v.phone ? '<a class="vcall" href="tel:+1' + v.phone.replace(/\D/g, "") + '" aria-label="Call ' + e(name) + ' at ' + e(v.phone) + '">&#9742;&#xFE0E; ' + e(v.phone) + '</a>' : '') +
-    '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' +
+    '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' + cal +
     '</span></details>';
+}
+
+/* "Add to calendar" for one show: an all-day Google Calendar event (Dec 2, 2026). */
+function calendarLink(s, e){
+  var d1 = s.date.replace(/-/g, ""), n = new Date(s.date + "T12:00:00Z");
+  n.setUTCDate(n.getUTCDate() + 1);
+  var d2 = n.toISOString().slice(0, 10).replace(/-/g, "");
+  var url = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(s.bands + " at " + s.venue) +
+    "&dates=" + d1 + "/" + d2 + "&location=" + encodeURIComponent(s.venue + ", " + s.city + ", AZ") +
+    "&details=" + encodeURIComponent("Found on HeavyMusix: https://heavymusix.com/arizona-metal-shows.html");
+  return '<a class="vcal" href="' + url + '" target="_blank" rel="noopener" aria-label="Add ' + e(s.bands) + ' at ' + e(s.venue) + ' to Google Calendar (opens in a new tab)">&#43; Add to calendar</a>';
 }

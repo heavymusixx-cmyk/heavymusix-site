@@ -733,3 +733,8 @@ h3.azletter a.uplink{font:600 14px/1 var(--text);margin-left:12px;color:var(--bo
 p.totop{margin-top:22px}
 .botdline h2{margin:0 0 4px}
 nav.azjump{scroll-margin-top:210px}
+
+/* Add to calendar on shows with no venue details yet (Dec 2, 2026) */
+.vlinks>a.vcal{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;margin-top:6px;border:1px solid var(--edge,#444);background:rgba(0,0,0,.45);color:var(--bone);text-decoration:none;font:600 15px/1 var(--text)}
+.vlinks>a.vcal:hover{border-color:var(--blood-text);color:var(--blood-text)}
+.vlinks>a.vcal:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
