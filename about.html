@@ -44,12 +44,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <ul class="ab-stats" aria-label="HeavyMusix today">
-    <li><b id="ab-bands">100+</b><span>bands on the radio</span></li>
-    <li><b id="ab-shows">30+</b><span>Arizona shows listed</span></li>
-    <li><b id="ab-news">100+</b><span>stories written</span></li>
-    <li><b>24/7</b><span>free radio, no sign-up</span></li>
-  </ul>
+  <p class="lead">Everything here is free for fans: no sign-up, no paywall. And bands never pay to be heard.</p>
   <div class="ab-two">
     <div class="hm-card">
       <h2>For MetalHeads</h2>
@@ -133,16 +128,6 @@
   <div><a href="submit.html">Band submissions open soon</a><br>Everything else: <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
   <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M">YouTube Music</a></div>
 </div></footer>
-<script src="news.js?v=16"></script><script src="shows.js?v=7"></script>
-<script>
-(function(){
-  var t=new Date(Date.now()-7*3600e3).toISOString().slice(0,10);
-  function set(id,n){var e=document.getElementById(id); if(e&&n) e.textContent=n;}
-  if(window.SHOWS) set('ab-shows',SHOWS.filter(function(s){return s.date>=t;}).length);
-  if(window.NEWS) set('ab-news',NEWS.length);
-  fetch('show/bands.json').then(function(r){return r.json();}).then(function(b){set('ab-bands',Object.keys(b).filter(function(k){return b[k].songs>0;}).length);}).catch(function(){});
-})();
-</script>
 <script src="radio.js?v=50"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
