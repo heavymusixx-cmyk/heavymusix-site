@@ -105,7 +105,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {body}
 </main>
 {FOOTER}
-<script src="hmx.js?v=14"></script>
+<script src="hmx.js?v=15"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

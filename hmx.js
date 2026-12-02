@@ -89,7 +89,7 @@ var HMX = window.HMX || {};
             var b = bandsOk[k];
             return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix Bloodline</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>' : '';
-          // A-Z jump letters (owner, Dec 1, 2026): tap a letter instead of scrolling 170+ bands.
+          // A-Z jump letters (owner, Dec 1, 2026): tap a letter instead of scrolling 170+ bands; each letter is a tap-to-open group (Dec 2, 2026).
           var letterOf = function(k){ var c = bandsOk[k].name.replace(/^the\s+/i, '').charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; };
           var groups = {}, order = [];
           keys.forEach(function(k){ var L = letterOf(k); if (!groups[L]){ groups[L] = []; order.push(L); } groups[L].push(k); });
@@ -97,11 +97,14 @@ var HMX = window.HMX || {};
           var idOf = function(L){ return 'az-' + (L === '#' ? 'num' : L); };
           var jump = '<nav class="azjump" id="azjump" aria-label="Jump to a letter">' + order.map(function(L){ return '<a href="#' + idOf(L) + '">' + L + '</a>'; }).join('') + '</nav>';
           out.innerHTML = oursHtml + '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2>' + jump + order.map(function(L){
-            return '<h3 class="azletter" id="' + idOf(L) + '">' + L + ' <a class="uplink" href="#azjump">&#9650;&#xFE0E; Letters</a></h3><ul class="az">' + groups[L].sort(function(a, b){ return bandsOk[a].name.replace(/^the\s+/i, '').localeCompare(bandsOk[b].name.replace(/^the\s+/i, '')); }).map(function(k){
+            return '<details class="azgroup" id="' + idOf(L) + '"' + (L === order[0] ? ' open' : '') + '><summary><span class="azl">' + L + '</span> ' + groups[L].length + ' band' + (groups[L].length === 1 ? '' : 's') + '</summary><ul class="az">' + groups[L].sort(function(a, b){ return bandsOk[a].name.replace(/^the\s+/i, '').localeCompare(bandsOk[b].name.replace(/^the\s+/i, '')); }).map(function(k){
               var b = bandsOk[k];
               return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Bloodline</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
-            }).join('') + '</ul>';
+            }).join('') + '</ul></details>';
           }).join('') + '<p class="totop"><a href="#main">Back to the top</a></p>';
+          // Letters (Dec 2, 2026): each letter opens in place, so the list is short; a letter tap opens its group.
+          var jn = out.querySelector('#azjump');
+          if (jn) jn.addEventListener('click', function(e){ var a = e.target.closest('a'); if (!a) return; var g = out.querySelector(a.getAttribute('href')); if (g && g.tagName === 'DETAILS'){ e.preventDefault(); g.open = true; g.querySelector('summary').focus(); g.scrollIntoView({block: 'start'}); } });
           return;
         }
         var hits = d.catalog.filter(function(s){
