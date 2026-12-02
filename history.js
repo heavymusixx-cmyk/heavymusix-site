@@ -122,5 +122,11 @@ var HISTORY = {
     {year: 1985, type: "Album", text: "British band Demon release \"Heart of Our Time\" on Clay Records.", band: "", source: "This Day in Metal, Metal Music Archives"},
     {year: 2003, type: "Event", text: "Alice Cooper receives his star on the Hollywood Walk of Fame, at 7000 Hollywood Boulevard, in front of about 300 fans.", band: "", source: "Blabbermouth, Hollywood Walk of Fame"},
     {year: 2014, type: "Album", text: "AC/DC's \"Rock or Bust\" comes out in the U.S. on Columbia Records.", band: "", source: "This Day in Metal, Sony Music"}
+  ],
+  "12-03": [
+    {year: 1948, type: "Born", text: "Ozzy Osbourne, the voice of Black Sabbath and the Prince of Darkness, is born in Birmingham, England.", band: "ozzy-osbourne", source: "Britannica, Metal Odyssey"},
+    {year: 1980, type: "Event", text: "Ace Frehley plays his last KISS show of his first run with the band, at Western Springs Stadium in Auckland, New Zealand.", band: "", source: "Ultimate Classic Rock, Metal Odyssey"},
+    {year: 1983, type: "Album", text: "Slayer release their debut album \"Show No Mercy\" on Metal Blade, paid for by the band themselves.", band: "slayer", source: "This Day in Metal, Wikipedia"},
+    {year: 1993, type: "Album", text: "Sweden's Dissection release their debut album \"The Somberlain\" on No Fashion Records.", band: "", source: "This Day in Metal, Wikipedia"}
   ]
 };

@@ -6,6 +6,49 @@
 */
 var NEWS = [
   {
+    date: "2026-12-02",
+    tag: "Arizona",
+    title: "Coming to Arizona: Power Trip bring Nails and 200 Stab Wounds to Mesa's Nile Theater on April 13",
+    text: [
+      "Power Trip will play the Nile Theater in Mesa on Tuesday, April 13, 2027, with Nails, 200 Stab Wounds and Steel Bearing Hand. It is one of 25 dates on the \"Disrupting the Order\" North American headline tour, which runs from March 20 in Lawrence, Kansas, to April 24 in Denver.",
+      "Nails and 200 Stab Wounds are on every date, Crossspitter joins most of the run, and Converge and Xibalba each turn up for one night. The presale starts today, December 2, at noon Eastern, and general tickets go on sale Friday, December 4, at 10 a.m. local time.",
+      "The tour comes as Power Trip work on a new album for 2027, their first full-length since \"Nightmare Logic\" in 2017. Singer Seth Gilmore, who joined in 2023, fronts the band on \"Precinct 3\" and \"Scavenger\", the two songs they shared in October.",
+      "Source: Loudwire, NextMosh"
+    ]
+  },
+  {
+    date: "2026-12-02",
+    tag: "World",
+    title: "Brazil's Krisiun sign with Napalm Records after 25 years with Century Media",
+    text: [
+      "Brazilian death metal veterans Krisiun have signed a worldwide deal with Napalm Records, closing a run of about 25 years on Century Media, the label they joined in 2000.",
+      "The three-piece of brothers Alex Camargo, Moyses Kolesne and Max Kolesne are writing the follow-up to 2022's \"Mortem Solis\" and plan to head into the studio in late December, with Napalm releasing the album in 2027. The band call the move a fresh start and promise the new songs will be fast and brutal.",
+      "Moyses Kolesne also said he was not happy with how \"Mortem Solis\" sounded, feeling its production came out thin and squeezed, and wants the next record to hit harder. Krisiun have made twelve full-length albums since forming in 1990.",
+      "Source: Blabbermouth, Lambgoat"
+    ]
+  },
+  {
+    date: "2026-12-02",
+    tag: "Tours",
+    title: "Milwaukee Metal Fest 2027 adds Overkill, Ingested, Party Cannon and Lockjaw",
+    text: [
+      "Milwaukee Metal Fest has added Overkill, Ingested, Party Cannon and Lockjaw to its 2027 edition, which runs May 14 to 16 at The Rave/Eagles Club in Milwaukee, Wisconsin.",
+      "They join a bill that already has Meshuggah, Testament, Fear Factory (playing \"Obsolete\"), Shadows Fall, Crowbar, YOB, Pig Destroyer and Repulsion. The festival says more bands are still to come.",
+      "Source: Theprp, Metal Anarchy"
+    ]
+  },
+  {
+    date: "2026-12-02",
+    tag: "Throwback",
+    title: "On this day in metal: Alice Cooper gets his star on the Hollywood Walk of Fame (2003)",
+    text: [
+      "On December 2, 2003, Alice Cooper received his star on the Hollywood Walk of Fame, at 7000 Hollywood Boulevard in front of the Hollywood Roosevelt Hotel. About 300 fans turned out, and Cooper posed for pictures with a fan's pet python around his neck.",
+      "His was the 2,243rd star on the Walk. Cooper remembered walking over the stars of horror greats Vincent Price, Boris Karloff and Bela Lugosi with his bandmates back when they could not afford a cheap plate of steak and eggs, and promised to polish his own star every time he passed it.",
+      "Arizona claims him too: long before the star, the young Vincent Furnier formed his first band with schoolmates in Phoenix.",
+      "Source: Blabbermouth, Hollywood Walk of Fame"
+    ]
+  },
+  {
     date: "2026-12-01",
     tag: "Tours",
     title: "Louder Than Life sets 2027 dates: September 16-19 in Louisville",
