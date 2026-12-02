@@ -801,6 +801,7 @@
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: location.pathname + location.search, title: document.title}); } catch(e){}
       var hash = new URL(url, location.href).hash;
       var target = hash && document.getElementById(hash.slice(1));
+      if (target) openAround(target);
       if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
       return runScripts(scripts).then(markHome);
     }).catch(function(){ location.href = url; });
@@ -813,6 +814,19 @@
   };
 
   function radioPlaying(){ try { return !!player && player.getPlayerState() === 1; } catch (x) { return false; } }
+
+  /* Fold-out cards (class "hm-tile", Dec 2, 2026): headlines first, tap to open in place, Close folds it
+     back. A link to something inside a folded card (about.html#bloodline) opens that card first. */
+  function openAround(el){ for (var d = el; d; d = d.parentElement){ if (d.tagName === 'DETAILS') d.open = true; } }
+  window.hmxOpenAround = openAround;
+  var calmMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.addEventListener('toggle', function(e){ var t = e.target; if (!t.classList || !t.classList.contains('hm-tile') || !t.open) return;
+    var r = t.getBoundingClientRect(); if (r.top < 0 || r.top > innerHeight * 0.4) t.scrollIntoView({block: 'start', behavior: calmMotion ? 'auto' : 'smooth'}); }, true);
+  document.addEventListener('click', function(e){ var b = e.target.closest && e.target.closest('.tile-close'); if (!b) return;
+    var t = b.closest('details'); t.open = false; var sm = t.querySelector('summary'); sm.focus(); sm.scrollIntoView({block: 'center', behavior: calmMotion ? 'auto' : 'smooth'}); });
+  function openHash(){ var h = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (h){ openAround(h); h.scrollIntoView(); } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openHash); else openHash();
+  window.addEventListener('hashchange', openHash);
   function isPhone(){ return matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches; }
   /* Phones: take target="_blank" off outside links before the tap lands, so the phone opens them in this tab. */
   function sameTabOnPhone(e){
@@ -833,6 +847,7 @@
     var t = id && document.getElementById(id);
     if (!t) return;
     e.preventDefault();
+    openAround(t);
     try { history.replaceState(history.state, '', location.pathname + location.search + '#' + id); } catch (x) {}
     t.scrollIntoView();
     if (!/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && !t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');

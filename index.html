@@ -227,14 +227,9 @@
     set('live-t-tips',cut(txt('#hometip h3'),70));
   }
   [300,1200,3000].forEach(function(ms){setTimeout(fill,ms);});
-  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.addEventListener('toggle',function(e){var t=e.target; if(!t.classList||!t.classList.contains('hm-tile')||!t.open) return;
-    var r=t.getBoundingClientRect(); if(r.top<0||r.top>innerHeight*0.4) t.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});},true);
-  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.tile-close'); if(!b) return;
-    var t=b.closest('details'); t.open=false; var s=t.querySelector('summary'); s.focus(); s.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});});
 })();
 </script>
-<script src="radio.js?v=50"></script>
+<script src="radio.js?v=51"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
