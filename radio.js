@@ -812,6 +812,7 @@
     return load(url, false).then(function(){ try { history.replaceState({hmx: 1}, '', url); } catch(e){} });
   };
 
+  function radioPlaying(){ try { return !!player && player.getPlayerState() === 1; } catch (x) { return false; } }
   function isPhone(){ return matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches; }
   /* Phones: take target="_blank" off outside links before the tap lands, so the phone opens them in this tab. */
   function sameTabOnPhone(e){
@@ -848,6 +849,10 @@
          navigation). A real tap on an Instagram, YouTube, Threads or Maps link hands it to the app and leaves
          HeavyMusix open right where it was; any other site opens in this tab and Back returns here. A new tab
          (or a script-made jump) was left behind as a blank white page (owner, Nov 26, 2026). */
+      /* Band page "official site" links (data-leave): on phones the tap leaves HeavyMusix and stops the radio,
+         so ask first while music is playing (owner, Dec 2, 2026). Cancel keeps the fan here. */
+      if (isPhone() && a.hasAttribute('data-leave') && radioPlaying() &&
+          !window.confirm('Leaving HeavyMusix? The radio will stop.')){ e.preventDefault(); return; }
       if (isPhone()){ return; }
       e.preventDefault();
       window.open(a.href, '_blank', 'noopener');

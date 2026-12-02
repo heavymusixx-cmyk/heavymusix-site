@@ -378,18 +378,18 @@ for key, b in bands.items():
                      + "".join(f'<li><a href="history/{esc(hk)}.html">{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
                                f'<span>{esc(h.get("text", ""))}</span></li>' for hk, h in _hist[3:6])
                      + "</ul></details>") if len(_hist) > 3 else "")) if _hist else ""
-    # Owner's rule (Nov 29, 2026): "Bands first with me only." Outside links (band site, Bandcamp, socials)
-    # show ONLY for bands with a signed HeavyMusix merch deal ("merch_deal": true in show/bands.json).
-    # Owner, Nov 29, 2026 (decision #2): a band that signed the FREE permission form ("permission_signed": true)
-    # gets ONE link to its official site or socials; store and merch links stay for merch-deal bands only.
-    _all_links = {k: v for k, v in (b.get("links") or {}).items() if v}
-    if b.get("merch_deal"):
-        links = _all_links
-    elif b.get("permission_signed"):
-        _one = next((k for k in ("site", "website", "instagram", "facebook", "youtube", "bluesky", "tiktok", "x", "threads") if _all_links.get(k)), None)
-        links = {_one: _all_links[_one]} if _one else {}
-    else:
-        links = {}
+    # Outside links (owner, Dec 1, 2026, decision 15d, replacing the Nov 29 "no links unless signed" rule):
+    # EVERY band gets ONE small "Official site" link at the very bottom of its page, only once the address is
+    # confirmed as the band's own ("official": url, "official_ok": true in show/bands.json). Bloodline bands
+    # ("merch_deal": true) get the HeavyMusix shop "Buy merch" button up top; the band's own store, Bandcamp
+    # and socials are never shown, so merch sales stay with the HeavyMusix shop. Clicks are counted (GoatCounter)
+    # to review after 30 days (from Dec 2, 2026).
+    _shop = (b.get("links") or {}).get("merch") if b.get("merch_deal") else None
+    links = {"merch": _shop} if _shop else {}
+    _official = b.get("official") if b.get("official_ok") and str(b.get("official", "")).startswith("https://") else None
+    official_html = (f'<p class="offsite"><a href="{esc(_official)}" target="_blank" rel="noopener" data-leave '
+                     f'data-goatcounter-click="out-{esc(key)}" data-goatcounter-title="Official site: {esc(b["name"])}">'
+                     f'{esc(b["name"])} official site<span class="hmx-sr"> (opens a new tab)</span> <span aria-hidden="true">&#8599;</span></a></p>') if _official else ""
     # Discography (owner, Nov 29, 2026): every album with its year, oldest first; the band's most popular
     # albums are marked "Fan favorite" in words (never color alone). Data: "albums": [{"t", "y", "top"}].
     _albs = sorted([a for a in (b.get("albums") or []) if a.get("t")], key=lambda a: (a.get("y") or 9999, a["t"].lower()))
@@ -441,6 +441,7 @@ for key, b in bands.items():
   </details>
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
   <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a></div>
+  {official_html}
 </div></section>"""
     # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
     # "<band> tour dates", "<band> albums", "<band> bio", and describe the band in its own words.
@@ -459,6 +460,7 @@ for key, b in bands.items():
     ld["genre"] = "Metal"
     if loc: ld["foundingLocation"] = {"@type": "Place", "name": loc}
     if b.get("bio"): ld["description"] = b["bio"]
+    if _official: ld["sameAs"] = [_official]
     if b.get("albums"):
         ld["album"] = [{"@type": "MusicAlbum", "name": a["t"], "datePublished": a.get("rd") or str(a.get("y", ""))}
                        for a in b["albums"] if a.get("t")]

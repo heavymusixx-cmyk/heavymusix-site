@@ -869,3 +869,6 @@ body:not(.az) section.hero.ab-hero{min-height:0;padding-bottom:130px}
 #unsigned-sec{padding-top:20px;padding-bottom:10px}
 #unsigned .hm-show strong a{color:var(--bone);text-decoration:none}
 #unsigned .hm-show .btn{margin-top:auto;align-self:flex-start}
+/* Band page "official site" link (Dec 2, 2026): small, at the very bottom, after everything HeavyMusix offers. */
+.offsite{margin-top:28px;font-size:15px}
+.offsite a{display:inline-flex;align-items:center;min-height:44px;color:var(--blood-text);text-underline-offset:3px}
