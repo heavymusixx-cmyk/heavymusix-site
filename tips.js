@@ -176,7 +176,7 @@ function hmxTipsToday(count){   // owner, Nov 30, 2026: 3 tips a day, each from 
 function hmxTipToday(){ return hmxTipsToday(1)[0]; }
 function hmxEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
 
-/* Today's 3 tips. compact = home page version with a link to the full kit. */
+/* Today's 3 tips. compact = home page version (its card carries the link to the full kit). */
 function renderTipOfDay(el, compact){
   if (!el) return;
   el.innerHTML = '<div class="grid tipgrid tipday3">' + hmxTipsToday(3).map(function(t){
@@ -184,7 +184,7 @@ function renderTipOfDay(el, compact){
       '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
       (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
   }).join('') + '</div>' +
-    (compact ? '<div class="btns"><a class="btn ghost" href="series.html">More from the Band Survival Kit</a></div>' : '');
+    '';   // home page card already has its own "The Band Survival Kit" button (Dec 2, 2026)
 }
 
 /* Email sign-up gift (owner, Nov 30, 2026): band-kit.html shows every tip, grouped by topic.
