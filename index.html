@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=87">
+<link rel="stylesheet" href="style.css?v=89">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -57,9 +57,58 @@
   </form>
 </div></section>
 
-<section id="unsigned-sec"><div class="wrap">
-  <div class="hm-bandcta"><p><strong>Got a band?</strong> Get heard on HeavyMusix Radio. Free, always, never exclusive.</p><a class="btn ghost" href="submit.html">For bands</a></div>
-  <div id="unsigned" hidden></div>
+<section id="hm-grid"><div class="wrap">
+  <h2 class="hmx-sr">What&rsquo;s on HeavyMusix today</h2>
+  <div class="hm-tiles">
+  <details class="hm-tile" name="hmtile" id="t-band">
+   <summary><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live" id="live-t-band">Get heard free. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <p>Get heard on HeavyMusix Radio. Free, always, never exclusive. Here are today&rsquo;s unsigned picks:</p>
+    <div id="unsigned" hidden></div>
+    <p class="tile-foot"><a class="btn ghost" href="submit.html">For bands: how it works</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <details class="hm-tile" name="hmtile" id="t-botd">
+   <summary><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Band of the day</span><span class="tile-live" id="live-t-botd">Today&rsquo;s unsigned pick</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div id="botd" class="hm-poster"><p class="muted">Loading today's band&hellip;</p></div>
+    <p class="tile-foot"><a class="btn ghost" href="bands.html">Find a band</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <details class="hm-tile" name="hmtile" id="t-az">
+   <summary><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows</span><span class="tile-live" id="live-t-az">Every metal show in Arizona</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <aside class="hm-stub" id="hm-tonight" aria-label="Next Arizona show"></aside>
+    <div class="hm-row" id="azshows" tabindex="0" role="region" aria-label="Upcoming Arizona metal shows, scroll sideways"></div>
+    <p><a href="arizona.html">Arizona metal news</a></p>
+    <p class="tile-foot"><a class="btn ghost" href="arizona-metal-shows.html" id="hm-allshows">Every Arizona show</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <details class="hm-tile" name="hmtile" id="t-news">
+   <summary><span class="tile-ico" aria-hidden="true">&#9998;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal news</span><span class="tile-live" id="live-t-news">Today&rsquo;s headlines</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div class="hm-news">
+     <div class="hm-lead" id="hm-lead"></div>
+     <div class="hm-heads"><h3>More headlines</h3><div id="latest"></div><a href="this-week-in-metal.html">This week in metal</a></div>
+    </div>
+    <p class="tile-foot"><a class="btn ghost" href="news.html">All news</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <details class="hm-tile" name="hmtile" id="t-hist">
+   <summary><span class="tile-ico" aria-hidden="true">&#9760;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">This day in metal</span><span class="tile-live" id="live-t-hist">Births, albums and moments</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div id="tihist"><p class="muted">Loading today in metal&hellip;</p></div>
+    <p class="tile-foot"><a class="btn ghost" href="album-anniversaries.html">Album anniversaries</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <details class="hm-tile" name="hmtile" id="t-tips">
+   <summary><span class="tile-ico" aria-hidden="true">&#9874;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Tips for bands</span><span class="tile-live" id="live-t-tips">3 new tips every day</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div id="hometip"><p class="muted">Loading today&rsquo;s tip&hellip;</p></div>
+    <p class="tile-foot"><a class="btn ghost" href="series.html">The Band Survival Kit</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  </div>
 </div></section>
 
 <section id="why-sec"><div class="wrap">
@@ -70,33 +119,6 @@
     <li><a href="arizona-metal-shows.html">Every Arizona show</a> with address, phone and directions.</li>
     <li><a href="radio/">Free radio, no sign-up.</a> Just press play.</li>
    </ul></div>
-</div></section>
-
-<section id="botd-sec"><div class="wrap">
-  <div id="botd" class="hm-poster"><p class="muted">Loading today's band&hellip;</p></div>
-</div></section>
-
-<section id="az"><div class="wrap">
-  <div class="hm-head"><h2>This week in Arizona</h2><a href="arizona-metal-shows.html" id="hm-allshows">Every Arizona show</a></div>
-  <aside class="hm-stub" id="hm-tonight" aria-label="Next Arizona show"></aside>
-  <div class="hm-row" id="azshows" tabindex="0" role="region" aria-label="Upcoming Arizona metal shows, scroll sideways"></div>
-  <p class="hm-azmore"><a class="btn ghost" href="arizona.html">Arizona metal news</a></p>
-</div></section>
-
-<section id="news"><div class="wrap">
-  <div class="hm-head"><h2>Metal news</h2><a href="news.html">All news</a></div>
-  <div class="hm-news">
-  <div class="hm-lead" id="hm-lead"></div>
-  <div class="hm-heads"><h3>More headlines</h3><div id="latest"></div><a href="this-week-in-metal.html">This week in metal</a></div>
-  </div>
-</div></section>
-
-<section id="history"><div class="wrap">
-  <div class="hm-card"><div id="tihist"><p class="muted">Loading today in metal&hellip;</p></div></div>
-</div></section>
-
-<section id="tips-home"><div class="wrap">
-  <div class="hm-card" id="tip-sec"><h2>Tips for bands</h2><div id="hometip"><p class="muted">Loading today&rsquo;s tip&hellip;</p></div></div>
 </div></section>
 
 <section id="mybands-sec"><div class="wrap" id="mybands" data-hide-empty hidden></div></section>
@@ -159,7 +181,7 @@
   Promise.all([fetch('show/bands.json').then(function(r){return r.json();}),fetch('show/catalog.json').then(function(r){return r.json();})]).then(function(d){
     var B=d[0], C=d[1], picks=Object.keys(B).filter(function(k){return B[k].unsigned && B[k].songs>0;}).sort();
     if(!picks.length){   // Band of the Day is only for unsigned bands Heavy has selected; until there are any, hide it (the Coming soon section already covers submissions)
-      var sec=document.getElementById('botd-sec'); if(sec) sec.hidden=true;
+      var sec=document.getElementById('t-botd'); if(sec) sec.hidden=true;
             return;
     }
     var day=Math.floor((Date.now()-7*3600e3)/864e5);           // changes at midnight Arizona time
@@ -190,6 +212,27 @@
       return '<article class="hm-show"><span class="hm-showd">'+esc([b.city,b.country].filter(Boolean).join(', '))+'</span><strong><a href="bands/'+esc(k)+'.html">'+esc(b.name)+'</a></strong>'+(b.bio?'<span class="muted">'+esc(b.bio.split(/(?<=\.)\s/)[0])+'</span>':'')+'<button type="button" class="btn playband" data-playband="'+esc(ids.join(','))+'" data-label="'+esc(b.name)+'">&#9654;&#xFE0E; Play</button></article>';}).join('')+'</div>';
     el.hidden=false;
   }).catch(function(){});
+})();
+</script>
+<script>
+/* Home tiles (Dec 2, 2026, owner): each card shows one live line; tap opens it in place, Close or See all. */
+(function(){
+  function txt(sel){var e=document.querySelector(sel);return e?e.textContent.replace(/\s+/g,' ').trim():'';}
+  function cut(t,n){return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'\u2026':t;}
+  function set(id,t){var e=document.getElementById(id); if(e&&t) e.textContent=t;}
+  function fill(){
+    set('live-t-botd',txt('#botd h2'));
+    var d=txt('#hm-tonight .hm-stubtop strong'); if(d){ var when=(txt('#hm-tonight .hm-stubk').indexOf('Tonight')===0)?'Tonight: ':(txt('#hm-tonight > p:not(.hm-stubk)')||'').split(' \u00b7 ')[0]+': '; set('live-t-az',cut(when+d,70)); }
+    set('live-t-news',cut(txt('#hm-lead .hm-leadh'),80));
+    var h=document.querySelector('#tihist li span'); if(h){var c=h.cloneNode(true);[].forEach.call(c.querySelectorAll('a'),function(a){a.remove();}); set('live-t-hist',cut(c.textContent.trim(),80));}
+    set('live-t-tips',cut(txt('#hometip h3'),70));
+  }
+  [300,1200,3000].forEach(function(ms){setTimeout(fill,ms);});
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.addEventListener('toggle',function(e){var t=e.target; if(!t.classList||!t.classList.contains('hm-tile')||!t.open) return;
+    var r=t.getBoundingClientRect(); if(r.top<0||r.top>innerHeight*0.4) t.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});},true);
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.tile-close'); if(!b) return;
+    var t=b.closest('details'); t.open=false; var s=t.querySelector('summary'); s.focus(); s.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});});
 })();
 </script>
 <script src="radio.js?v=50"></script>
