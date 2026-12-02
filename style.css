@@ -837,3 +837,5 @@ ul.hm-why{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .hm-stub .vaddr{color:#120c0c!important}
 label.chk{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
 label.chk input[type=checkbox]{width:22px;height:22px;accent-color:var(--blood-text)}
+img.hm-leadart{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;background:none}
+img.storyart{display:block;width:100%;max-width:800px;height:auto;aspect-ratio:2/1;margin:8px 0 18px;border-bottom:3px solid var(--blood)}

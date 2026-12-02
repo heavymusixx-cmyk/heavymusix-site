@@ -1278,6 +1278,8 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;","
 /* Each story has its own page: news/<slug>.html (built by scripts/build_pages.py) */
 function slugOf(n){return n.date+"-"+n.title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60);}
 function storyUrl(n){return "news/"+slugOf(n)+".html";}
+/* Original HeavyMusix story pictures, picked by tag (owner approved, Dec 1, 2026). Same map as STORY_ART in scripts/build_pages.py. */
+function storyArt(n){var m={News:"news",Tours:"tours",Shows:"tours",Releases:"releases",Arizona:"arizona",Throwback:"throwback"};return "images/story/"+(m[n.tag]||"default")+".svg";}
 function bodyHtml(n){return n.text.map(p=>/^Source:/i.test(p)?`<p class="src">${esc(p)}</p>`:`<p>${esc(p)}</p>`).join("");}
 
 /* Home page: latest 6 headlines, each opening our own story */

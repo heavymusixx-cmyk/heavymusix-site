@@ -216,6 +216,7 @@ for _x in load_json("show/catalog.json", []):
         _band_ids.setdefault(_x["b"], []).append(_x["v"])
 
 # ---------------------------------------------------------------- news stories
+STORY_ART = {"News": "news", "Tours": "tours", "Shows": "tours", "Releases": "releases", "Arizona": "arizona", "Throwback": "throwback"}   # original HeavyMusix story pictures (owner approved, Dec 1, 2026)
 news = js_data("news.js", "NEWS")
 fresh_dir("news")
 for i, n in enumerate(news):
@@ -235,6 +236,7 @@ for i, n in enumerate(news):
       <span class="tag">{esc(n['tag'])}</span>
       <div class="date muted"><time datetime="{n['date']}">{fmt_date(n['date'])}</time> &middot; By <a href="about.html#heavy">Heavy</a> &middot; <a href="about.html#news-standards">How we write the news</a></div>
       <h1>{esc(n['title'])}</h1>
+      <img class="storyart" src="images/story/{STORY_ART.get(n['tag'], 'default')}.svg" alt="" width="800" height="400" decoding="async">
       {''.join(f'<div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(_band_ids[k]))}" data-label="{esc(bands[k]["name"])}">&#9654;&#xFE0E; Listen to {esc(bands[k]["name"])}</button></div>' for k in in_story[:1] if _band_ids.get(k))}
       {paras}
       <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this story</button><a class="sharebtn" href="https://www.instagram.com/heavymusix/">Follow @heavymusix</a></div>
