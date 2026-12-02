@@ -85,7 +85,7 @@ var HMX = window.HMX || {};
           var keys = Object.keys(bandsOk).filter(function(k){ return bandsOk[k].songs; }).sort(function(a, b){ return bandsOk[a].name.localeCompare(bandsOk[b].name); });
           // Owner (Nov 29, 2026): "When joined with me, bands first." Bands with a signed merch deal lead the page, labeled openly as the HeavyMusix Bloodline (decision #1; renamed from "Partner" Dec 1, 2026).
           var ours = keys.filter(function(k){ return bandsOk[k].merch_deal; });
-          var oursHtml = ours.length ? '<h2 class="sub">The HeavyMusix Bloodline</h2><p class="muted">Bands that sell their merch through HeavyMusix. <a href="about.html#bloodline">What Bloodline bands get</a></p><ul class="az">' + ours.map(function(k){
+          var oursHtml = ours.length ? '<h2 class="sub">The HeavyMusix Bloodline</h2><p class="muted">Metal is in our blood. Bands that sell their merch through HeavyMusix. <a href="about.html#bloodline">What Bloodline bands get</a></p><ul class="az">' + ours.map(function(k){
             var b = bandsOk[k];
             return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a> <span class="badge">HeavyMusix Bloodline</span><span class="wsrc">' + esc(where(b) || '') + '</span></li>';
           }).join('') + '</ul>' : '';
