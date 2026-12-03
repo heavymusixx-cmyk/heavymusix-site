@@ -7,8 +7,59 @@
   "genre": "Heavy metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 12
+  "bio": "DIO was born in late 1982, when Ronnie James Dio and drummer Vinny Appice walked out of Black Sabbath and built their own band, adding guitarist Vivian Campbell and bassist Jimmy Bain. The 1983 debut Holy Diver delivered two anthems, the title track and Rainbow in the Dark, and became a cornerstone of heavy metal. The Last in Line and Sacred Heart kept the fire roaring through the mid-80s. Dio's soaring voice and tales of dragons, demons and rebellion carried the band across ten studio albums, through Master of the Moon in 2004. The band ended with Dio's death in 2010, but those records still rule.",
+  "songs": 12,
+  "albums": [
+   {
+    "t": "Holy Diver",
+    "y": 1983,
+    "rd": "1983-05-25",
+    "top": true
+   },
+   {
+    "t": "The Last in Line",
+    "y": 1984,
+    "rd": "1984-07-02",
+    "top": true
+   },
+   {
+    "t": "Sacred Heart",
+    "y": 1985
+   },
+   {
+    "t": "Dream Evil",
+    "y": 1987
+   },
+   {
+    "t": "Lock Up the Wolves",
+    "y": 1990
+   },
+   {
+    "t": "Strange Highways",
+    "y": 1993
+   },
+   {
+    "t": "Angry Machines",
+    "y": 1996
+   },
+   {
+    "t": "Magica",
+    "y": 2000
+   },
+   {
+    "t": "Killing the Dragon",
+    "y": 2002
+   },
+   {
+    "t": "Master of the Moon",
+    "y": 2004
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.ronniejamesdio.com/",
+  "official_ok": true
  },
  "job-for-a-cowboy": {
   "name": "Job For A Cowboy",
@@ -85,8 +136,45 @@
   "genre": "Metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Spiritbox came out of Victoria, British Columbia in 2017, built around vocalist Courtney LaPlante and guitarist Mike Stringer, both formerly of iwrestledabearonce. The 2020 single Holy Roller was their breakout, and the 2021 debut album Eternal Blue confirmed them as one of heavy music's biggest new forces. The Fear of Fear EP in 2023 brought Jaded, which earned a Grammy nomination for Best Metal Performance. Tsunami Sea followed in March 2025. LaPlante can go from a haunting clean melody to a shredding scream in a heartbeat, over riffs that hit like a landslide.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Eternal Blue",
+    "y": 2021,
+    "rd": "2021-09-17",
+    "top": true
+   },
+   {
+    "t": "The Fear of Fear",
+    "y": 2023
+   },
+   {
+    "t": "Tsunami Sea",
+    "y": 2025,
+    "rd": "2025-03-07",
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-04",
+    "city": "Melbourne, Australia",
+    "venue": "Flemington Racecourse (Good Things Festival)"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Sydney, Australia",
+    "venue": "Sydney Showground (Good Things Festival)"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Brisbane, Australia",
+    "venue": "Brisbane Showgrounds (Good Things Festival)"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "revocation": {
   "name": "Revocation",
@@ -536,8 +624,268 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 5
+  "bio": "Anthrax came roaring out of New York City in 1981 and earned a permanent seat in thrash metal's Big Four next to Metallica, Megadeth and Slayer. Spreading the Disease set the fuse in 1985, and Among the Living in 1987 blew it wide open with speed, crunch and a street-smart swagger nobody else had. Joey Belladonna's soaring voice riding over that rhythm-guitar buzzsaw is the classic sound. In 2026 Belladonna, Scott Ian, Charlie Benante, Frank Bello and Jonathan Donais returned with Cursum Perficio, their first studio album in a decade. Forty-five years in, they still play like the pit is the only place that matters.",
+  "songs": 5,
+  "albums": [
+   {
+    "t": "Fistful of Metal",
+    "y": 1984
+   },
+   {
+    "t": "Spreading the Disease",
+    "y": 1985
+   },
+   {
+    "t": "Among the Living",
+    "y": 1987,
+    "rd": "1987-03-22",
+    "top": true
+   },
+   {
+    "t": "State of Euphoria",
+    "y": 1988
+   },
+   {
+    "t": "Persistence of Time",
+    "y": 1990,
+    "top": true
+   },
+   {
+    "t": "Sound of White Noise",
+    "y": 1993,
+    "top": true
+   },
+   {
+    "t": "Stomp 442",
+    "y": 1995
+   },
+   {
+    "t": "Volume 8: The Threat Is Real",
+    "y": 1998
+   },
+   {
+    "t": "We've Come for You All",
+    "y": 2003
+   },
+   {
+    "t": "Worship Music",
+    "y": 2011,
+    "rd": "2011-09-13"
+   },
+   {
+    "t": "For All Kings",
+    "y": 2016
+   },
+   {
+    "t": "Cursum Perficio",
+    "y": 2026,
+    "rd": "2026-09-18"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-14",
+    "city": "Albuquerque, NM",
+    "venue": "First Financial Credit Union Amphitheater"
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Phoenix, AZ",
+    "venue": "Talking Stick Resort Amphitheatre"
+   },
+   {
+    "d": "2027-05-18",
+    "city": "Chula Vista, CA",
+    "venue": "North Island Credit Union Amphitheatre"
+   },
+   {
+    "d": "2027-05-19",
+    "city": "Los Angeles, CA",
+    "venue": "Kia Forum"
+   },
+   {
+    "d": "2027-05-21",
+    "city": "Ridgefield, WA",
+    "venue": "Cascades Amphitheater"
+   },
+   {
+    "d": "2027-05-22",
+    "city": "Auburn, WA",
+    "venue": "White River Amphitheatre"
+   },
+   {
+    "d": "2027-05-24",
+    "city": "West Valley City, UT",
+    "venue": "Utah First Credit Union Amphitheatre"
+   },
+   {
+    "d": "2027-05-26",
+    "city": "Morrison, CO",
+    "venue": "Red Rocks Amphitheatre"
+   },
+   {
+    "d": "2027-05-28",
+    "city": "Tinley Park, IL",
+    "venue": "Credit Union 1 Amphitheatre"
+   },
+   {
+    "d": "2027-05-29",
+    "city": "Shakopee, MN",
+    "venue": "Mystic Lake Amphitheater"
+   },
+   {
+    "d": "2027-05-31",
+    "city": "Kansas City, MO",
+    "venue": "Morton Amphitheater"
+   },
+   {
+    "d": "2027-06-02",
+    "city": "Grand Rapids, MI",
+    "venue": "Acrisure Amphitheater"
+   },
+   {
+    "d": "2027-06-04",
+    "city": "Clarkston, MI",
+    "venue": "Pine Knob Music Theatre"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Cincinnati, OH",
+    "venue": "Riverbend Music Center"
+   },
+   {
+    "d": "2027-06-07",
+    "city": "Burgettstown, PA",
+    "venue": "The Pavilion at Star Lake"
+   },
+   {
+    "d": "2027-06-08",
+    "city": "Bristow, VA",
+    "venue": "Jiffy Lube Live"
+   },
+   {
+    "d": "2027-06-10",
+    "city": "Toronto, Canada",
+    "venue": "RBC Amphitheatre"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Mansfield, MA",
+    "venue": "Xfinity Center"
+   },
+   {
+    "d": "2027-06-13",
+    "city": "Camden, NJ",
+    "venue": "Freedom Mortgage Pavilion"
+   },
+   {
+    "d": "2027-06-15",
+    "city": "New York, NY",
+    "venue": "Madison Square Garden"
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Charlotte, NC",
+    "venue": "Truliant Amphitheater"
+   },
+   {
+    "d": "2027-06-18",
+    "city": "Alpharetta, GA",
+    "venue": "Ameris Bank Amphitheatre"
+   },
+   {
+    "d": "2027-06-20",
+    "city": "The Woodlands, TX",
+    "venue": "The Cynthia Woods Mitchell Pavilion"
+   },
+   {
+    "d": "2027-06-22",
+    "city": "Irving, TX",
+    "venue": "The Pavilion at Toyota Music Factory"
+   },
+   {
+    "d": "2027-06-23",
+    "city": "Austin, TX",
+    "venue": "Germania Insurance Amphitheater"
+   },
+   {
+    "d": "2027-09-06",
+    "city": "North Little Rock, AR",
+    "venue": "Simmons Bank Arena"
+   },
+   {
+    "d": "2027-09-07",
+    "city": "Biloxi, MS",
+    "venue": "Mississippi Coast Coliseum"
+   },
+   {
+    "d": "2027-09-09",
+    "city": "Nashville, TN",
+    "venue": "Bridgestone Arena"
+   },
+   {
+    "d": "2027-09-11",
+    "city": "Virginia Beach, VA",
+    "venue": "Veterans United Home Loans Amphitheater at Virginia Beach"
+   },
+   {
+    "d": "2027-09-12",
+    "city": "Allentown, PA",
+    "venue": "PPL Center"
+   },
+   {
+    "d": "2027-09-14",
+    "city": "Laval, Canada",
+    "venue": "Place Bell"
+   },
+   {
+    "d": "2027-09-16",
+    "city": "Buffalo, NY",
+    "venue": "KeyBank Center"
+   },
+   {
+    "d": "2027-09-18",
+    "city": "Toledo, OH",
+    "venue": "The Huntington Center"
+   },
+   {
+    "d": "2027-09-19",
+    "city": "Columbus, OH",
+    "venue": "Schottenstein Center"
+   },
+   {
+    "d": "2027-09-21",
+    "city": "Milwaukee, WI",
+    "venue": "BMO Pavilion"
+   },
+   {
+    "d": "2027-09-22",
+    "city": "Fargo, ND",
+    "venue": "Fargodome"
+   },
+   {
+    "d": "2027-09-24",
+    "city": "Lincoln, NE",
+    "venue": "Pinnacle Bank Arena"
+   },
+   {
+    "d": "2027-09-25",
+    "city": "Wichita, KS",
+    "venue": "INTRUST Bank Arena"
+   },
+   {
+    "d": "2027-09-28",
+    "city": "Nampa, ID",
+    "venue": "Ford Idaho Center Arena"
+   },
+   {
+    "d": "2027-09-29",
+    "city": "Missoula, MT",
+    "venue": "Adams Center"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "carnifex": {
   "name": "Carnifex",
@@ -779,24 +1127,197 @@
  "kreator": {
   "name": "Kreator",
   "city": "Essen",
-  "region": "",
+  "region": "North Rhine-Westphalia",
   "country": "Germany",
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Kreator were born in Essen, Germany in 1982, with Mille Petrozza on guitar and vocals and Jürgen 'Ventor' Reil behind the kit. Their 1986 album Pleasure to Kill is a thrash landmark that fed straight into the death metal explosion, and Terrible Certainty, Extreme Aggression and Coma of Souls kept the assault coming. Decades later they're still climbing: Gods of Violence hit number one in Germany in 2017. Today Petrozza and Ventor ride with guitarist Sami Yli-Sirniö and bassist Frédéric Leclercq, and their 16th album, Krushers of the World, landed in January 2026. Ruhr steel, razor riffs and zero mercy.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Endless Pain",
+    "y": 1985
+   },
+   {
+    "t": "Pleasure to Kill",
+    "y": 1986,
+    "top": true
+   },
+   {
+    "t": "Terrible Certainty",
+    "y": 1987,
+    "rd": "1987-09-22"
+   },
+   {
+    "t": "Extreme Aggression",
+    "y": 1989,
+    "rd": "1989-06-19"
+   },
+   {
+    "t": "Coma of Souls",
+    "y": 1990,
+    "rd": "1990-11-06"
+   },
+   {
+    "t": "Renewal",
+    "y": 1992,
+    "rd": "1992-10-26"
+   },
+   {
+    "t": "Cause for Conflict",
+    "y": 1995
+   },
+   {
+    "t": "Outcast",
+    "y": 1997
+   },
+   {
+    "t": "Endorama",
+    "y": 1999
+   },
+   {
+    "t": "Violent Revolution",
+    "y": 2001,
+    "rd": "2001-09-25"
+   },
+   {
+    "t": "Enemy of God",
+    "y": 2005
+   },
+   {
+    "t": "Hordes of Chaos",
+    "y": 2009,
+    "rd": "2009-01-13"
+   },
+   {
+    "t": "Phantom Antichrist",
+    "y": 2012
+   },
+   {
+    "t": "Gods of Violence",
+    "y": 2017,
+    "top": true
+   },
+   {
+    "t": "Hate Über Alles",
+    "y": 2022
+   },
+   {
+    "t": "Krushers of the World",
+    "y": 2026,
+    "rd": "2026-01-16"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-05",
+    "city": "Bogotá, Colombia",
+    "venue": "Vive Claro"
+   },
+   {
+    "d": "2026-12-10",
+    "city": "Santiago, Chile",
+    "venue": "Estadio Santa Laura"
+   },
+   {
+    "d": "2026-12-14",
+    "city": "Buenos Aires, Argentina",
+    "venue": "Movistar Arena"
+   },
+   {
+    "d": "2026-12-17",
+    "city": "São Paulo, Brazil",
+    "venue": "Allianz Parque"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.kreator-terrorzone.de/",
+  "official_ok": true
  },
  "sepultura": {
   "name": "Sepultura",
   "city": "Belo Horizonte",
-  "region": "",
+  "region": "Minas Gerais",
   "country": "Brazil",
   "genre": "Thrash / groove metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Sepultura came roaring out of Belo Horizonte, Minas Gerais, in 1984, with brothers Max and Igor Cavalera at the core of the early lineup alongside bassist Paulo Jr. Beneath the Remains in 1989 and Arise in 1991 put a Brazilian band at the front of the world's fastest, angriest metal. Chaos A.D. and Roots then slowed the tempo and dug in, mixing pounding Brazilian percussion into crushing riffs. With Derrick Green on the mic from Against onward and Andreas Kisser on lead guitar, they cut 15 studio albums through Quadra in 2020, then played their final show in Sao Paulo on November 7, 2026.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Morbid Visions",
+    "y": 1986
+   },
+   {
+    "t": "Schizophrenia",
+    "y": 1987
+   },
+   {
+    "t": "Beneath the Remains",
+    "y": 1989,
+    "rd": "1989-04-07",
+    "top": true
+   },
+   {
+    "t": "Arise",
+    "y": 1991
+   },
+   {
+    "t": "Chaos A.D.",
+    "y": 1993,
+    "top": true
+   },
+   {
+    "t": "Roots",
+    "y": 1996,
+    "top": true
+   },
+   {
+    "t": "Against",
+    "y": 1998
+   },
+   {
+    "t": "Nation",
+    "y": 2001
+   },
+   {
+    "t": "Roorback",
+    "y": 2003
+   },
+   {
+    "t": "Dante XXI",
+    "y": 2006
+   },
+   {
+    "t": "A-Lex",
+    "y": 2009
+   },
+   {
+    "t": "Kairos",
+    "y": 2011
+   },
+   {
+    "t": "The Mediator Between Head and Hands Must Be the Heart",
+    "y": 2013
+   },
+   {
+    "t": "Machine Messiah",
+    "y": 2017
+   },
+   {
+    "t": "Quadra",
+    "y": 2020,
+    "rd": "2020-02-07"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.sepultura.com.br",
+  "official_ok": true
  },
  "fusion-bomb": {
   "name": "Fusion Bomb",
@@ -1685,8 +2206,71 @@
   "genre": "Heavy metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 6
+  "bio": "Birmingham, England gave metal its most famous voice. After Black Sabbath fired him in 1979, Ozzy Osbourne struck back hard with Blizzard of Ozz in 1980, built on the blazing guitar of Randy Rhoads, and doubled down a year later with Diary of a Madman. Rhoads died in a 1982 plane crash, but Ozzy kept the machine rolling, bringing in a young Zakk Wylde for No Rest for the Wicked in 1988 and pushing on through No More Tears all the way to Patient Number 9 in 2022. He took his final bow at Villa Park in Birmingham on July 5, 2025, with the original Sabbath lineup beside him, and died on July 22, 2025. Pure madness, pure legend.",
+  "songs": 6,
+  "albums": [
+   {
+    "t": "Blizzard of Ozz",
+    "y": 1980,
+    "top": true
+   },
+   {
+    "t": "Diary of a Madman",
+    "y": 1981,
+    "top": true
+   },
+   {
+    "t": "Bark at the Moon",
+    "y": 1983
+   },
+   {
+    "t": "The Ultimate Sin",
+    "y": 1986
+   },
+   {
+    "t": "No Rest for the Wicked",
+    "y": 1988,
+    "rd": "1988-09-28"
+   },
+   {
+    "t": "No More Tears",
+    "y": 1991,
+    "top": true
+   },
+   {
+    "t": "Ozzmosis",
+    "y": 1995
+   },
+   {
+    "t": "Down to Earth",
+    "y": 2001
+   },
+   {
+    "t": "Under Cover",
+    "y": 2005
+   },
+   {
+    "t": "Black Rain",
+    "y": 2007
+   },
+   {
+    "t": "Scream",
+    "y": 2010
+   },
+   {
+    "t": "Ordinary Man",
+    "y": 2020
+   },
+   {
+    "t": "Patient Number 9",
+    "y": 2022
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.ozzy.com",
+  "official_ok": true
  },
  "vio-lence": {
   "name": "Vio-Lence",
@@ -1751,8 +2335,253 @@
   "genre": "Heavy metal / metalcore",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "Orlando, Florida's heavy export, formed in 1999. Trivium tore onto the scene with Ascendancy on Roadrunner in 2005, the record that made their name. Matt Heafy on vocals and guitar, Corey Beaulieu on guitar and Paolo Gregoletto on bass have powered the band ever since, through The Crusade, Shogun, In Waves and beyond, with Alex Rudinger now pounding the drums. Their sound is relentless riffing, dueling leads and huge hooks that crash straight into full-throttle aggression. Crown in the Grave, their 11th studio album, hit on November 20, 2026.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "Ember to Inferno",
+    "y": 2003
+   },
+   {
+    "t": "Ascendancy",
+    "y": 2005,
+    "top": true
+   },
+   {
+    "t": "The Crusade",
+    "y": 2006
+   },
+   {
+    "t": "Shogun",
+    "y": 2008
+   },
+   {
+    "t": "In Waves",
+    "y": 2011
+   },
+   {
+    "t": "Vengeance Falls",
+    "y": 2013
+   },
+   {
+    "t": "Silence in the Snow",
+    "y": 2015
+   },
+   {
+    "t": "The Sin and the Sentence",
+    "y": 2017
+   },
+   {
+    "t": "What the Dead Men Say",
+    "y": 2020,
+    "rd": "2020-04-24"
+   },
+   {
+    "t": "In the Court of the Dragon",
+    "y": 2021
+   },
+   {
+    "t": "Crown in the Grave",
+    "y": 2026,
+    "rd": "2026-11-20"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-03",
+    "city": "Las Vegas, NV",
+    "venue": "The Pearl"
+   },
+   {
+    "d": "2026-12-04",
+    "city": "Inglewood, CA",
+    "venue": "YouTube Theater"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "San Francisco, CA",
+    "venue": "The Masonic"
+   },
+   {
+    "d": "2026-12-07",
+    "city": "Penticton, Canada",
+    "venue": "Penticton Trade & Convention Centre"
+   },
+   {
+    "d": "2026-12-08",
+    "city": "Vancouver, Canada",
+    "venue": "Doug Mitchell Thunderbird Sports Centre"
+   },
+   {
+    "d": "2026-12-09",
+    "city": "Seattle, WA",
+    "venue": "Paramount Theatre"
+   },
+   {
+    "d": "2026-12-11",
+    "city": "Reno, NV",
+    "venue": "Grand Sierra Resort - Grand Theatre"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Denver, CO",
+    "venue": "Mission Ballroom"
+   },
+   {
+    "d": "2026-12-15",
+    "city": "Tulsa, OK",
+    "venue": "Tulsa Theatre"
+   },
+   {
+    "d": "2026-12-16",
+    "city": "Omaha, NE",
+    "venue": "Steelhouse"
+   },
+   {
+    "d": "2026-12-18",
+    "city": "Pittsburgh, PA",
+    "venue": "Citizen's Live at The Wylie"
+   },
+   {
+    "d": "2026-12-19",
+    "city": "Charlotte, NC",
+    "venue": "The Fillmore"
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Glasgow, UK",
+    "venue": "OVO Hydro"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Manchester, UK",
+    "venue": "Co-op Live"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "London, UK",
+    "venue": "Alexandra Palace"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Cardiff, UK",
+    "venue": "Utilita Arena Cardiff"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Brussels, Belgium",
+    "venue": "Lotto Arena"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Paris, France",
+    "venue": "Zenith"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Hamburg, Germany",
+    "venue": "Sporthalle"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dresden, Germany",
+    "venue": "Messe Dresden"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Berlin, Germany",
+    "venue": "Velodrom"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Esch-sur-Alzette, Luxembourg",
+    "venue": "Rockhal"
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Bern, Switzerland",
+    "venue": "Festhalle"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Frankfurt, Germany",
+    "venue": "Festhalle"
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Dusseldorf, Germany",
+    "venue": "PSD Bank Dome"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Amsterdam, Netherlands",
+    "venue": "AFAS Live"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Prague, Czech Republic",
+    "venue": "O2 Universum"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Vienna, Austria",
+    "venue": "Stadthalle"
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Stuttgart, Germany",
+    "venue": "Schleyer-Halle"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Munich, Germany",
+    "venue": "Zenith"
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Bamberg, Germany",
+    "venue": "Brose Arena"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Copenhagen, Denmark",
+    "venue": "K.B. Hallen"
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Oslo, Norway",
+    "venue": "Spektrum"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Stockholm, Sweden",
+    "venue": "Avicii Arena"
+   },
+   {
+    "d": "2027-05-03",
+    "city": "Tampere, Finland",
+    "venue": "Nokia Arena"
+   },
+   {
+    "d": "2027-05-05",
+    "city": "Riga, Latvia",
+    "venue": "Xiaomi Arena"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Katowice, Poland",
+    "venue": "Spodek"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.trivium.org",
+  "official_ok": true
  },
  "cryptosis": {
   "name": "Cryptosis",
@@ -1793,8 +2622,39 @@
   "genre": "Sludge / stoner metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Down rose from the swamps of New Orleans in 1991, when Phil Anselmo, Pepper Keenan, Kirk Windstein and Jimmy Bower joined forces with bassist Todd Strange. Their 1995 debut NOLA dragged thick, Southern-fried riffs through the mud and became an instant classic. Down II: A Bustle in Your Hedgerow and Down III: Over the Under followed, along with the two Down IV EPs. The grooves are slow, heavy and soaked in Louisiana heat, with Anselmo howling over the top. In November 2026 they returned with Volume V on Nuclear Blast, with Pat Bruders now on bass.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "NOLA",
+    "y": 1995,
+    "top": true
+   },
+   {
+    "t": "Down II: A Bustle in Your Hedgerow",
+    "y": 2002
+   },
+   {
+    "t": "Down III: Over the Under",
+    "y": 2007
+   },
+   {
+    "t": "Volume V",
+    "y": 2026,
+    "rd": "2026-11-20"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-05",
+    "city": "Denver, CO",
+    "venue": "Fillmore Auditorium (Decibel Magazine Metal & Beer Fest)"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://down-nola.com/",
+  "official_ok": true
  },
  "as-blood-runs-black": {
   "name": "As Blood Runs Black",
@@ -1925,8 +2785,100 @@
   "genre": "Heavy metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 10
+  "bio": "Birmingham, England, 1968: Tony Iommi, Geezer Butler, Bill Ward and Ozzy Osbourne got together and changed heavy music for good. Their self-titled debut landed on Friday the 13th of February 1970, and Paranoid followed that same year to become their first UK No. 1 album. Iommi's crushing, doom-soaked riffs set the template that everything heavy still builds on. When Ronnie James Dio took the mic, Heaven and Hell and Mob Rules kicked open a second great era. The Rock and Roll Hall of Fame inducted them in 2006. On July 5, 2025, the original four played together one last time at Villa Park in their hometown, closing the book on the band that started it all.",
+  "songs": 10,
+  "albums": [
+   {
+    "t": "Black Sabbath",
+    "y": 1970,
+    "rd": "1970-02-13",
+    "top": true
+   },
+   {
+    "t": "Paranoid",
+    "y": 1970,
+    "rd": "1970-09-18",
+    "top": true
+   },
+   {
+    "t": "Master of Reality",
+    "y": 1971,
+    "top": true
+   },
+   {
+    "t": "Vol. 4",
+    "y": 1972
+   },
+   {
+    "t": "Sabbath Bloody Sabbath",
+    "y": 1973
+   },
+   {
+    "t": "Sabotage",
+    "y": 1975,
+    "rd": "1975-07-28"
+   },
+   {
+    "t": "Technical Ecstasy",
+    "y": 1976
+   },
+   {
+    "t": "Never Say Die!",
+    "y": 1978
+   },
+   {
+    "t": "Heaven and Hell",
+    "y": 1980,
+    "rd": "1980-04-18"
+   },
+   {
+    "t": "Mob Rules",
+    "y": 1981,
+    "rd": "1981-11-04"
+   },
+   {
+    "t": "Born Again",
+    "y": 1983
+   },
+   {
+    "t": "Seventh Star",
+    "y": 1986
+   },
+   {
+    "t": "The Eternal Idol",
+    "y": 1987
+   },
+   {
+    "t": "Headless Cross",
+    "y": 1989,
+    "rd": "1989-04-17"
+   },
+   {
+    "t": "Tyr",
+    "y": 1990,
+    "rd": "1990-08-20"
+   },
+   {
+    "t": "Dehumanizer",
+    "y": 1992
+   },
+   {
+    "t": "Cross Purposes",
+    "y": 1994,
+    "rd": "1994-01-31"
+   },
+   {
+    "t": "Forbidden",
+    "y": 1995
+   },
+   {
+    "t": "13",
+    "y": 2013
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "angelus-apatrida": {
   "name": "Angelus Apatrida",
@@ -2783,8 +3735,63 @@
   "genre": "Groove / thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Machine Head roared out of Oakland, California, in 1991, led from day one by singer and guitarist Robb Flynn. The 1994 debut Burn My Eyes hit like a wrecking ball, and The Burning Red, Through the Ashes of Empires and the epic, long-form The Blackening in 2007 kept raising the stakes. Huge, chugging grooves, sing-along hooks and Flynn's raw roar make their shows a full-on pit war. Unto the Locust, Bloodstone & Diamonds, Catharsis, Of Kingdom and Crown and 2025's Unatoned carried the fight into a fourth decade. In October 2026 they closed the Unatoned chapter, dropped the surprise single Sutures and stepped back for a well-earned rest.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Burn My Eyes",
+    "y": 1994,
+    "top": true
+   },
+   {
+    "t": "The More Things Change...",
+    "y": 1997
+   },
+   {
+    "t": "The Burning Red",
+    "y": 1999,
+    "rd": "1999-08-09"
+   },
+   {
+    "t": "Supercharger",
+    "y": 2001
+   },
+   {
+    "t": "Through the Ashes of Empires",
+    "y": 2003
+   },
+   {
+    "t": "The Blackening",
+    "y": 2007,
+    "rd": "2007-03-27",
+    "top": true
+   },
+   {
+    "t": "Unto the Locust",
+    "y": 2011
+   },
+   {
+    "t": "Bloodstone & Diamonds",
+    "y": 2014
+   },
+   {
+    "t": "Catharsis",
+    "y": 2018
+   },
+   {
+    "t": "Of Kingdom and Crown",
+    "y": 2022
+   },
+   {
+    "t": "Unatoned",
+    "y": 2025
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.machinehead1.com/",
+  "official_ok": true
  },
  "hagen-quartett": {
   "name": "Hagen Quartett",
@@ -2994,7 +4001,9 @@
     "rd": "2026-03-20"
    }
   ],
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "tour": [],
+  "tour_checked": "2026-12-02"
  },
  "alkaloid": {
   "name": "Alkaloid",
@@ -3097,8 +4106,144 @@
   "genre": "Nu / alternative metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Slipknot crawled out of Des Moines, Iowa in 1995: nine members, a wall of drums and percussion, and Corey Taylor screaming over all of it. Their 1999 self-titled debut on Roadrunner broke the band wide open, and 2001's Iowa came back even uglier and heavier. Vol. 3: (The Subliminal Verses) followed in 2004, and its single Before I Forget won them the Grammy for Best Metal Performance in 2006. They've kept the chaos going through The End, So Far in 2022 and new single Arsenal, and in 2027 they take the (Sic)est Stadium Tour worldwide, from Wembley Stadium to Phoenix's Chase Field.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Slipknot",
+    "y": 1999,
+    "top": true
+   },
+   {
+    "t": "Iowa",
+    "y": 2001,
+    "rd": "2001-08-28",
+    "top": true
+   },
+   {
+    "t": "Vol. 3: (The Subliminal Verses)",
+    "y": 2004,
+    "rd": "2004-05-25"
+   },
+   {
+    "t": "All Hope Is Gone",
+    "y": 2008,
+    "rd": "2008-08-26"
+   },
+   {
+    "t": ".5: The Gray Chapter",
+    "y": 2014
+   },
+   {
+    "t": "We Are Not Your Kind",
+    "y": 2019
+   },
+   {
+    "t": "The End, So Far",
+    "y": 2022
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-07-03",
+    "city": "London, UK",
+    "venue": "Wembley Stadium"
+   },
+   {
+    "d": "2027-07-16",
+    "city": "Washington, DC",
+    "venue": "Nationals Park"
+   },
+   {
+    "d": "2027-07-18",
+    "city": "Queens, NY",
+    "venue": "Citi Field"
+   },
+   {
+    "d": "2027-07-21",
+    "city": "Montréal, Canada",
+    "venue": "Parc Jean-Drapeau"
+   },
+   {
+    "d": "2027-07-23",
+    "city": "Toronto, Canada",
+    "venue": "Rogers Stadium"
+   },
+   {
+    "d": "2027-07-25",
+    "city": "Chicago, IL",
+    "venue": "Soldier Field"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Hershey, PA",
+    "venue": "Hersheypark Stadium"
+   },
+   {
+    "d": "2027-07-31",
+    "city": "Boston, MA",
+    "venue": "Fenway Park"
+   },
+   {
+    "d": "2027-08-03",
+    "city": "Nashville, TN",
+    "venue": "FirstBank Stadium"
+   },
+   {
+    "d": "2027-08-06",
+    "city": "Houston, TX",
+    "venue": "Daikin Park"
+   },
+   {
+    "d": "2027-08-09",
+    "city": "Commerce City, CO",
+    "venue": "Dick's Sporting Goods Park"
+   },
+   {
+    "d": "2027-08-13",
+    "city": "Inglewood, CA",
+    "venue": "SoFi Stadium"
+   },
+   {
+    "d": "2027-08-15",
+    "city": "San Francisco, CA",
+    "venue": "Golden Gate Park"
+   },
+   {
+    "d": "2027-08-18",
+    "city": "Phoenix, AZ",
+    "venue": "Chase Field"
+   },
+   {
+    "d": "2027-09-04",
+    "city": "São Paulo, Brazil",
+    "venue": "The Town"
+   },
+   {
+    "d": "2027-09-08",
+    "city": "Buenos Aires, Argentina",
+    "venue": "Estadio Huracán"
+   },
+   {
+    "d": "2027-09-12",
+    "city": "Santiago, Chile",
+    "venue": "Estadio Nacional"
+   },
+   {
+    "d": "2027-09-14",
+    "city": "Lima, Peru",
+    "venue": "Estadio Nacional"
+   },
+   {
+    "d": "2027-09-16",
+    "city": "Bogotá, Colombia",
+    "venue": "Vive Claro"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://slipknot1.com/",
+  "official_ok": true
  },
  "watchtower": {
   "name": "Watchtower",
@@ -3184,8 +4329,184 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "Metallica was born in Los Angeles in 1981 when James Hetfield and Lars Ulrich teamed up, then pulled up stakes for San Francisco, the city they've called home ever since. Kill 'Em All and Ride the Lightning lit the fuse, and Master of Puppets in 1986 became the record every metal kid still measures against. The 1991 self-titled album, the Black Album, hit No. 1 and carried their riffs to every corner of the planet. Hetfield and Ulrich have been there through it all, and the band entered the Rock and Roll Hall of Fame in 2009. They're thrash's Big Four royalty, and 72 Seasons in 2023 proved the hammer still swings.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "Kill 'Em All",
+    "y": 1983
+   },
+   {
+    "t": "Ride the Lightning",
+    "y": 1984
+   },
+   {
+    "t": "Master of Puppets",
+    "y": 1986,
+    "rd": "1986-03-03",
+    "top": true
+   },
+   {
+    "t": "...And Justice for All",
+    "y": 1988,
+    "top": true
+   },
+   {
+    "t": "Metallica",
+    "y": 1991,
+    "rd": "1991-08-12",
+    "top": true
+   },
+   {
+    "t": "Load",
+    "y": 1996
+   },
+   {
+    "t": "Reload",
+    "y": 1997
+   },
+   {
+    "t": "St. Anger",
+    "y": 2003
+   },
+   {
+    "t": "Death Magnetic",
+    "y": 2008
+   },
+   {
+    "t": "Hardwired... to Self-Destruct",
+    "y": 2016
+   },
+   {
+    "t": "72 Seasons",
+    "y": 2023,
+    "rd": "2023-04-14"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-28",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-03-04",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Las Vegas, NV",
+    "venue": "Sphere"
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Vancouver, Canada",
+    "venue": "BC Place"
+   },
+   {
+    "d": "2027-05-13",
+    "city": "San Diego, CA",
+    "venue": "Snapdragon Stadium"
+   },
+   {
+    "d": "2027-05-18",
+    "city": "El Paso, TX",
+    "venue": "Sun Bowl Stadium"
+   },
+   {
+    "d": "2027-05-22",
+    "city": "San Antonio, TX",
+    "venue": "Alamodome"
+   },
+   {
+    "d": "2027-05-26",
+    "city": "Fayetteville, AR",
+    "venue": "Razorback Stadium"
+   },
+   {
+    "d": "2027-05-29",
+    "city": "Kansas City, MO",
+    "venue": "Arrowhead Stadium"
+   },
+   {
+    "d": "2027-06-02",
+    "city": "Raleigh, NC",
+    "venue": "Carter-Finley Stadium"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Indianapolis, IN",
+    "venue": "Lucas Oil Stadium"
+   },
+   {
+    "d": "2027-06-08",
+    "city": "Buffalo, NY",
+    "venue": "Highmark Stadium"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Madison, WI",
+    "venue": "Camp Randall Stadium"
+   },
+   {
+    "d": "2027-06-15",
+    "city": "Cleveland, OH",
+    "venue": "Huntington Bank Field"
+   },
+   {
+    "d": "2027-06-19",
+    "city": "Salt Lake City, UT",
+    "venue": "Rice-Eccles Stadium"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "cradle-of-filth": {
   "name": "Cradle Of Filth",
@@ -3703,8 +5024,55 @@
   "genre": "Industrial metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Los Angeles machine metal at its most brutal. Fear Factory was built by guitarist Dino Cazares, singer Burton C. Bell and drummer Raymond Herrera, who welded crushing, locked-tight riffs and machine-gun kick drums to cold industrial electronics and samples. Demanufacture in 1995 and Obsolete in 1998 made their name, and those records still sound like the future crashing through the speakers. Bell left in 2020, leaving Cazares as the last original member, and Milo Silvestro took over the mic in 2023. Their 11th studio album, Roboticist, is set for April 9, 2027 on Nuclear Blast.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Soul of a New Machine",
+    "y": 1992
+   },
+   {
+    "t": "Demanufacture",
+    "y": 1995,
+    "top": true
+   },
+   {
+    "t": "Obsolete",
+    "y": 1998,
+    "top": true
+   },
+   {
+    "t": "Digimortal",
+    "y": 2001
+   },
+   {
+    "t": "Archetype",
+    "y": 2004
+   },
+   {
+    "t": "Transgression",
+    "y": 2005
+   },
+   {
+    "t": "Mechanize",
+    "y": 2010
+   },
+   {
+    "t": "The Industrialist",
+    "y": 2012
+   },
+   {
+    "t": "Genexus",
+    "y": 2015
+   },
+   {
+    "t": "Aggression Continuum",
+    "y": 2021
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "meshuggah": {
   "name": "Meshuggah",
@@ -3714,8 +5082,259 @@
   "genre": "Progressive / extreme metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 33
+  "bio": "Meshuggah came out of Umeå, Sweden, in 1987, built around singer Jens Kidman and lead guitarist Fredrik Thordendal, with Mårten Hagström, drummer Tomas Haake and bassist Dick Lövgren completing the machine. Destroy Erase Improve in 1995 tore up the rulebook, and Chaosphere, Nothing and obZen pushed the attack even further. Their riffs lurch in odd, looping patterns while the drums hold a steady pulse, so every song feels like a gear grinding against itself. Koloss, The Violent Sleep of Reason and Immutable proved the grip never loosened. In 2027 they mark forty years with The Forty-Year Anomaly world tour.",
+  "songs": 33,
+  "albums": [
+   {
+    "t": "Contradictions Collapse",
+    "y": 1991
+   },
+   {
+    "t": "Destroy Erase Improve",
+    "y": 1995,
+    "rd": "1995-05-12",
+    "top": true
+   },
+   {
+    "t": "Chaosphere",
+    "y": 1998
+   },
+   {
+    "t": "Nothing",
+    "y": 2002,
+    "top": true
+   },
+   {
+    "t": "Catch Thirtythree",
+    "y": 2005
+   },
+   {
+    "t": "obZen",
+    "y": 2008,
+    "rd": "2008-03-07",
+    "top": true
+   },
+   {
+    "t": "Koloss",
+    "y": 2012
+   },
+   {
+    "t": "The Violent Sleep of Reason",
+    "y": 2016,
+    "rd": "2016-10-07"
+   },
+   {
+    "t": "Immutable",
+    "y": 2022,
+    "rd": "2022-04-01"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-12",
+    "city": "Toronto, Canada",
+    "venue": "Coca-Cola Coliseum"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Laval, Canada",
+    "venue": "Place Bell"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Detroit, MI",
+    "venue": "Masonic Temple Theatre"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Chicago, IL",
+    "venue": "The Salt Shed"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Minneapolis, MN",
+    "venue": "The Armory"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Kansas City, MO",
+    "venue": "The Midland Theatre"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Omaha, NE",
+    "venue": "Steelhouse Omaha"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Chesterfield, MO",
+    "venue": "The Factory"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Nashville, TN",
+    "venue": "The Truth"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Virginia Beach, VA",
+    "venue": "The Dome by Rutter Mills"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Baltimore, MD",
+    "venue": "The Paramount"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Pittsburgh, PA",
+    "venue": "Citizens Live at The Wylie"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Philadelphia, PA",
+    "venue": "The Met"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Brooklyn, NY",
+    "venue": "Brooklyn Paramount"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "New Haven, CT",
+    "venue": "College Street Music Hall"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Boston, MA",
+    "venue": "MGM Music Hall at Fenway"
+   },
+   {
+    "d": "2027-04-15",
+    "city": "Vancouver, Canada",
+    "venue": "PNE Forum"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Portland, OR",
+    "venue": "Theater of the Clouds"
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Seattle, WA",
+    "venue": "Paramount Theatre"
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Salt Lake City, UT",
+    "venue": "The Union Event Center"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Morrison, CO",
+    "venue": "Red Rocks Amphitheatre"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Oakland, CA",
+    "venue": "Fox Theater"
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Inglewood, CA",
+    "venue": "YouTube Theater"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Phoenix, AZ",
+    "venue": "Arizona Financial Theatre"
+   },
+   {
+    "d": "2027-04-30",
+    "city": "Houston, TX",
+    "venue": "Bayou Music Center"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "San Antonio, TX",
+    "venue": "Boeing Center at Tech Port"
+   },
+   {
+    "d": "2027-05-02",
+    "city": "Oklahoma City, OK",
+    "venue": "The Criterion"
+   },
+   {
+    "d": "2027-05-04",
+    "city": "Irving, TX",
+    "venue": "Pavilion at Toyota Music Factory"
+   },
+   {
+    "d": "2027-05-06",
+    "city": "New Orleans, LA",
+    "venue": "The Fillmore"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Atlanta, GA",
+    "venue": "Coca-Cola Roxy"
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville"
+   },
+   {
+    "d": "2027-05-09",
+    "city": "Fort Lauderdale, FL",
+    "venue": "War Memorial"
+   },
+   {
+    "d": "2027-05-11",
+    "city": "Greensboro, NC",
+    "venue": "Greensboro Special Events Center"
+   },
+   {
+    "d": "2027-05-13",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple"
+   },
+   {
+    "d": "2027-05-14",
+    "city": "Milwaukee, WI",
+    "venue": "Milwaukee Metal Fest"
+   },
+   {
+    "d": "2027-09-29",
+    "city": "Copenhagen, Denmark",
+    "venue": "KB Hallen"
+   },
+   {
+    "d": "2027-10-01",
+    "city": "Rotterdam, Netherlands",
+    "venue": "RTM Stage Rotterdam Ahoy"
+   },
+   {
+    "d": "2027-10-02",
+    "city": "Cologne, Germany",
+    "venue": "Palladium"
+   },
+   {
+    "d": "2027-10-05",
+    "city": "Frankfurt, Germany",
+    "venue": "Jahrhunderthalle"
+   },
+   {
+    "d": "2027-10-06",
+    "city": "Esch-sur-Alzette, Luxembourg",
+    "venue": "Rockhal"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.meshuggah.net/",
+  "official_ok": true
  },
  "baest": {
   "name": "Baest",
@@ -4065,8 +5684,66 @@
   "genre": "Progressive metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Between the Buried and Me came out of Raleigh, North Carolina, in 2000 and turned heavy music into a maze worth getting lost in. Singer Tommy Rogers, guitarist Paul Waggoner, bassist Dan Briggs and drummer Blake Richardson weld crushing heaviness to long, winding songs full of sudden left turns. Alaska and Colors made their name, and The Parallax II: Future Sequence and the two-part Automata pushed the scale even bigger. Their 2025 album The Blue Nowhere, their first as a four-piece, proved the madness is far from done. Strap in: nothing here sits still.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Between the Buried and Me",
+    "y": 2002
+   },
+   {
+    "t": "The Silent Circus",
+    "y": 2003
+   },
+   {
+    "t": "Alaska",
+    "y": 2005,
+    "top": true
+   },
+   {
+    "t": "Colors",
+    "y": 2007,
+    "top": true
+   },
+   {
+    "t": "The Great Misdirect",
+    "y": 2009
+   },
+   {
+    "t": "The Parallax II: Future Sequence",
+    "y": 2012,
+    "rd": "2012-10-09",
+    "top": true
+   },
+   {
+    "t": "Coma Ecliptic",
+    "y": 2015
+   },
+   {
+    "t": "Automata I",
+    "y": 2018,
+    "rd": "2018-03-09"
+   },
+   {
+    "t": "Automata II",
+    "y": 2018,
+    "rd": "2018-07-13"
+   },
+   {
+    "t": "Colors II",
+    "y": 2021
+   },
+   {
+    "t": "The Blue Nowhere",
+    "y": 2025,
+    "rd": "2025-09-12"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.betweentheburiedandme.com",
+  "official_ok": true
  },
  "arch-enemy": {
   "name": "Arch Enemy",
@@ -4130,8 +5807,220 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Slayer guitarist Kerry King built a band of his own, and it is a wrecking crew. Mark Osegueda of Death Angel handles vocals, ex-Machine Head guitarist Phil Demmel trades riffs with King, Kyle Sanders of Hellyeah is on bass and Slayer's own Paul Bostaph is behind the kit. The debut, From Hell I Rise, landed on May 17, 2024 through Reigning Phoenix Music with Josh Wilbur producing: fast, nasty, no-frills thrash fury straight from one of the riff-writers who built it. Second album The End of All Gods is due February 12, 2027, and the band hits North America in 2027 as guests on Megadeth's tour with Anthrax.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "From Hell I Rise",
+    "y": 2024,
+    "rd": "2024-05-17",
+    "top": true
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-14",
+    "city": "Albuquerque, NM",
+    "venue": "First Financial Credit Union Amphitheater"
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Phoenix, AZ",
+    "venue": "Talking Stick Resort Amphitheatre"
+   },
+   {
+    "d": "2027-05-18",
+    "city": "Chula Vista, CA",
+    "venue": "North Island Credit Union Amphitheatre"
+   },
+   {
+    "d": "2027-05-19",
+    "city": "Inglewood, CA",
+    "venue": "Kia Forum"
+   },
+   {
+    "d": "2027-05-21",
+    "city": "Ridgefield, WA",
+    "venue": "Cascades Amphitheater"
+   },
+   {
+    "d": "2027-05-22",
+    "city": "Auburn, WA",
+    "venue": "White River Amphitheatre"
+   },
+   {
+    "d": "2027-05-24",
+    "city": "West Valley City, UT",
+    "venue": "Utah First Credit Union Amphitheatre"
+   },
+   {
+    "d": "2027-05-26",
+    "city": "Morrison, CO",
+    "venue": "Red Rocks Amphitheatre"
+   },
+   {
+    "d": "2027-05-28",
+    "city": "Tinley Park, IL",
+    "venue": "Credit Union 1 Amphitheatre"
+   },
+   {
+    "d": "2027-05-29",
+    "city": "Shakopee, MN",
+    "venue": "Mystic Lake Amphitheater"
+   },
+   {
+    "d": "2027-05-31",
+    "city": "Kansas City, MO",
+    "venue": "Morton Amphitheater"
+   },
+   {
+    "d": "2027-06-02",
+    "city": "Grand Rapids, MI",
+    "venue": "Acrisure Amphitheater"
+   },
+   {
+    "d": "2027-06-04",
+    "city": "Clarkston, MI",
+    "venue": "Pine Knob Music Theatre"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Cincinnati, OH",
+    "venue": "Riverbend Music Center"
+   },
+   {
+    "d": "2027-06-07",
+    "city": "Burgettstown, PA",
+    "venue": "The Pavilion at Star Lake"
+   },
+   {
+    "d": "2027-06-08",
+    "city": "Bristow, VA",
+    "venue": "Jiffy Lube Live"
+   },
+   {
+    "d": "2027-06-10",
+    "city": "Toronto, Canada",
+    "venue": "RBC Amphitheatre"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Mansfield, MA",
+    "venue": "Xfinity Center"
+   },
+   {
+    "d": "2027-06-13",
+    "city": "Camden, NJ",
+    "venue": "Freedom Mortgage Pavilion"
+   },
+   {
+    "d": "2027-06-15",
+    "city": "New York, NY",
+    "venue": "Madison Square Garden"
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Charlotte, NC",
+    "venue": "Truliant Amphitheater"
+   },
+   {
+    "d": "2027-06-18",
+    "city": "Alpharetta, GA",
+    "venue": "Ameris Bank Amphitheatre"
+   },
+   {
+    "d": "2027-06-20",
+    "city": "The Woodlands, TX",
+    "venue": "Cynthia Woods Mitchell Pavilion"
+   },
+   {
+    "d": "2027-06-22",
+    "city": "Irving, TX",
+    "venue": "The Pavilion at Toyota Music Factory"
+   },
+   {
+    "d": "2027-06-23",
+    "city": "Austin, TX",
+    "venue": "Germania Insurance Amphitheater"
+   },
+   {
+    "d": "2027-09-06",
+    "city": "North Little Rock, AR",
+    "venue": "Simmons Bank Arena"
+   },
+   {
+    "d": "2027-09-07",
+    "city": "Biloxi, MS",
+    "venue": "Mississippi Coast Coliseum"
+   },
+   {
+    "d": "2027-09-09",
+    "city": "Nashville, TN",
+    "venue": "Bridgestone Arena"
+   },
+   {
+    "d": "2027-09-11",
+    "city": "Virginia Beach, VA",
+    "venue": "Veterans United Home Loans Amphitheater"
+   },
+   {
+    "d": "2027-09-12",
+    "city": "Allentown, PA",
+    "venue": "PPL Center"
+   },
+   {
+    "d": "2027-09-14",
+    "city": "Laval, Canada",
+    "venue": "Place Bell"
+   },
+   {
+    "d": "2027-09-16",
+    "city": "Buffalo, NY",
+    "venue": "KeyBank Center"
+   },
+   {
+    "d": "2027-09-18",
+    "city": "Toledo, OH",
+    "venue": "Huntington Center"
+   },
+   {
+    "d": "2027-09-19",
+    "city": "Columbus, OH",
+    "venue": "Schottenstein Center"
+   },
+   {
+    "d": "2027-09-21",
+    "city": "Milwaukee, WI",
+    "venue": "BMO Pavilion"
+   },
+   {
+    "d": "2027-09-22",
+    "city": "Fargo, ND",
+    "venue": "Fargodome"
+   },
+   {
+    "d": "2027-09-24",
+    "city": "Lincoln, NE",
+    "venue": "Pinnacle Bank Arena"
+   },
+   {
+    "d": "2027-09-25",
+    "city": "Wichita, KS",
+    "venue": "INTRUST Bank Arena"
+   },
+   {
+    "d": "2027-09-28",
+    "city": "Nampa, ID",
+    "venue": "Ford Idaho Center Arena"
+   },
+   {
+    "d": "2027-09-29",
+    "city": "Missoula, MT",
+    "venue": "Adams Center"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "opeth": {
   "name": "Opeth",
@@ -4426,13 +6315,156 @@
  "accept": {
   "name": "Accept",
   "city": "Solingen",
-  "region": "",
+  "region": "North Rhine-Westphalia",
   "country": "Germany",
   "genre": "Heavy metal",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Accept broke out of Solingen, Germany, in 1976, and guitarist Wolf Hoffmann has driven the machine ever since. With Udo Dirkschneider's razor-wire scream up front, Restless and Wild in 1982 kicked off with the breakneck Fast as a Shark, and Balls to the Wall in 1983 became the record that defined them. Former TT Quick singer Mark Tornillo took over the mic in 2009, and Blood of the Nations in 2010 proved the band still hit like a steel hammer. Humanoid landed in 2024, and the 50th anniversary brought Teutonic Titans 1976-2026, a set of reworked '80s classics packed with guest players.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Accept",
+    "y": 1979
+   },
+   {
+    "t": "I'm a Rebel",
+    "y": 1980
+   },
+   {
+    "t": "Breaker",
+    "y": 1981
+   },
+   {
+    "t": "Restless and Wild",
+    "y": 1982,
+    "top": true
+   },
+   {
+    "t": "Balls to the Wall",
+    "y": 1983,
+    "top": true
+   },
+   {
+    "t": "Metal Heart",
+    "y": 1985,
+    "top": true
+   },
+   {
+    "t": "Russian Roulette",
+    "y": 1986
+   },
+   {
+    "t": "Eat the Heat",
+    "y": 1989
+   },
+   {
+    "t": "Objection Overruled",
+    "y": 1993
+   },
+   {
+    "t": "Death Row",
+    "y": 1994
+   },
+   {
+    "t": "Predator",
+    "y": 1996
+   },
+   {
+    "t": "Blood of the Nations",
+    "y": 2010,
+    "rd": "2010-08-20"
+   },
+   {
+    "t": "Stalingrad",
+    "y": 2012
+   },
+   {
+    "t": "Blind Rage",
+    "y": 2014
+   },
+   {
+    "t": "The Rise of Chaos",
+    "y": 2017
+   },
+   {
+    "t": "Too Mean to Die",
+    "y": 2021
+   },
+   {
+    "t": "Humanoid",
+    "y": 2024
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-04",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2026-12-05",
+    "city": "Zlin, Czech Republic",
+    "venue": "Sports Hall Datart"
+   },
+   {
+    "d": "2026-12-06",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra"
+   },
+   {
+    "d": "2026-12-08",
+    "city": "Berlin, Germany",
+    "venue": "Uber Eats Music Hall"
+   },
+   {
+    "d": "2026-12-09",
+    "city": "Gliwice, Poland",
+    "venue": "Arena Gliwice"
+   },
+   {
+    "d": "2026-12-11",
+    "city": "Hamburg, Germany",
+    "venue": "Inselpark Arena"
+   },
+   {
+    "d": "2026-12-12",
+    "city": "Offenbach, Germany",
+    "venue": "Stadthalle Offenbach"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Brussels, Belgium",
+    "venue": "Ancienne Belgique"
+   },
+   {
+    "d": "2026-12-15",
+    "city": "Herford, Germany",
+    "venue": "Kulturwerk"
+   },
+   {
+    "d": "2026-12-16",
+    "city": "Tilburg, Netherlands",
+    "venue": "013"
+   },
+   {
+    "d": "2026-12-18",
+    "city": "Ulm, Germany",
+    "venue": "Ratiopharm Arena"
+   },
+   {
+    "d": "2026-12-19",
+    "city": "Geiselwind, Germany",
+    "venue": "Eventhalle Geiselwind"
+   },
+   {
+    "d": "2026-12-20",
+    "city": "Munich, Germany",
+    "venue": "Zenith"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "death-angel": {
   "name": "Death Angel",
@@ -5729,7 +7761,142 @@
     "rd": "2023-03-10"
    }
   ],
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "tour": [
+   {
+    "d": "2027-03-08",
+    "city": "Perth, Australia",
+    "venue": "Astor Theatre"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Adelaide, Australia",
+    "venue": "The Gov"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Melbourne, Australia",
+    "venue": "Forum Melbourne"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Sydney, Australia",
+    "venue": "Metro Theatre"
+   },
+   {
+    "d": "2027-03-15",
+    "city": "Canberra, Australia",
+    "venue": "The Basement"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Brisbane, Australia",
+    "venue": "The Tivoli"
+   },
+   {
+    "d": "2027-09-29",
+    "city": "Copenhagen, Denmark",
+    "venue": "KB Hallen"
+   },
+   {
+    "d": "2027-10-01",
+    "city": "Rotterdam, Netherlands",
+    "venue": "RTM Stage Rotterdam Ahoy"
+   },
+   {
+    "d": "2027-10-02",
+    "city": "Cologne, Germany",
+    "venue": "Palladium"
+   },
+   {
+    "d": "2027-10-05",
+    "city": "Frankfurt, Germany",
+    "venue": "Jahrhunderthalle"
+   },
+   {
+    "d": "2027-10-06",
+    "city": "Esch-sur-Alzette, Luxembourg",
+    "venue": "Rockhal"
+   },
+   {
+    "d": "2027-10-07",
+    "city": "Hamburg, Germany",
+    "venue": "Inselpark Arena"
+   },
+   {
+    "d": "2027-10-09",
+    "city": "Berlin, Germany",
+    "venue": "Uber Eats Music Hall"
+   },
+   {
+    "d": "2027-10-10",
+    "city": "Warsaw, Poland",
+    "venue": "COS Torwar"
+   },
+   {
+    "d": "2027-10-12",
+    "city": "Prague, Czech Republic",
+    "venue": "Forum Karlin"
+   },
+   {
+    "d": "2027-10-13",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra"
+   },
+   {
+    "d": "2027-10-14",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2027-10-16",
+    "city": "Munich, Germany",
+    "venue": "Zenith"
+   },
+   {
+    "d": "2027-10-17",
+    "city": "Padova, Italy",
+    "venue": "Gran Teatro Geox"
+   },
+   {
+    "d": "2027-10-19",
+    "city": "Lyon, France",
+    "venue": "Halle Tony Garnier"
+   },
+   {
+    "d": "2027-10-21",
+    "city": "Madrid, Spain",
+    "venue": "Palacio Vistalegre"
+   },
+   {
+    "d": "2027-10-22",
+    "city": "Lisbon, Portugal",
+    "venue": "Sagres Campo Pequeno"
+   },
+   {
+    "d": "2027-10-24",
+    "city": "Paris, France",
+    "venue": "La Seine Musicale"
+   },
+   {
+    "d": "2027-10-27",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena"
+   },
+   {
+    "d": "2027-10-29",
+    "city": "Manchester, UK",
+    "venue": "Aviva Studios"
+   },
+   {
+    "d": "2027-10-30",
+    "city": "London, UK",
+    "venue": "OVO Arena Wembley"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "official": "https://periphery.net/",
+  "official_ok": true
  },
  "exhorder": {
   "name": "Exhorder",
@@ -6801,13 +8968,90 @@
  "hatebreed": {
   "name": "Hatebreed",
   "city": "",
-  "region": "",
+  "region": "Connecticut",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 3
+  "bio": "Connecticut's Hatebreed have been swinging the hammer since 1994, led by frontman Jamey Jasta. The debut Satisfaction Is the Death of Desire arrived in 1997 and lit up the underground, then Perseverance in 2002 and The Rise of Brutality in 2003 pushed them onto the national stage. Their songs are built for the pit: short, brutal, chantable and packed with self-belief. Three decades in, they keep the pressure on, and Fatal Paradox, released November 6, 2026, even brings in Obituary's John Tardy as a guest. Positive mental attitude, delivered at maximum volume.",
+  "songs": 3,
+  "albums": [
+   {
+    "t": "Satisfaction Is the Death of Desire",
+    "y": 1997
+   },
+   {
+    "t": "Perseverance",
+    "y": 2002,
+    "top": true
+   },
+   {
+    "t": "The Rise of Brutality",
+    "y": 2003,
+    "top": true
+   },
+   {
+    "t": "Supremacy",
+    "y": 2006
+   },
+   {
+    "t": "Hatebreed",
+    "y": 2009
+   },
+   {
+    "t": "The Divinity of Purpose",
+    "y": 2013
+   },
+   {
+    "t": "The Concrete Confessional",
+    "y": 2016
+   },
+   {
+    "t": "Weight of the False Self",
+    "y": 2020
+   },
+   {
+    "t": "Fatal Paradox",
+    "y": 2026,
+    "rd": "2026-11-06"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-07-02",
+    "city": "Hünxe, Germany",
+    "venue": "Ruhrpott Rodeo, Flugplatz Schwarze Heide"
+   },
+   {
+    "d": "2027-07-03",
+    "city": "London, UK",
+    "venue": "Wembley Stadium (with Slipknot)"
+   },
+   {
+    "d": "2027-09-08",
+    "city": "Buenos Aires, Argentina",
+    "venue": "Estadio Huracán (with Slipknot)"
+   },
+   {
+    "d": "2027-09-12",
+    "city": "Santiago, Chile",
+    "venue": "Estadio Nacional (with Slipknot)"
+   },
+   {
+    "d": "2027-09-14",
+    "city": "Lima, Peru",
+    "venue": "Estadio Nacional (with Slipknot)"
+   },
+   {
+    "d": "2027-09-16",
+    "city": "Bogotá, Colombia",
+    "venue": "Vive Claro (with Slipknot)"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02",
+  "official": "https://www.hatebreed.com",
+  "official_ok": true
  },
  "filth": {
   "name": "Filth",
@@ -7230,14 +9474,189 @@
  },
  "mastodon": {
   "name": "Mastodon",
-  "city": "",
-  "region": "",
+  "city": "Atlanta",
+  "region": "Georgia",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 4
+  "bio": "Mastodon came roaring out of Atlanta, Georgia in 2000, built around Troy Sanders on bass and vocals, Brann Dailor on drums and vocals, and guitarists Bill Kelliher and Brent Hinds. Their 2004 album Leviathan turned the Moby-Dick saga into a tidal wave of riffs, and 2009's Crack the Skye pushed them even deeper into sprawling, mind-bending territory. In 2018 they took home the Grammy for Best Metal Performance with Sultan's Curse. After Hinds left in 2025 and died later that year, the band channeled the grief into 2026's Marrow Deep. Three singers, a drummer who plays like a storm front and riffs heavy enough to move continents: that's Mastodon.",
+  "songs": 4,
+  "albums": [
+   {
+    "t": "Remission",
+    "y": 2002
+   },
+   {
+    "t": "Leviathan",
+    "y": 2004,
+    "rd": "2004-08-31",
+    "top": true
+   },
+   {
+    "t": "Blood Mountain",
+    "y": 2006
+   },
+   {
+    "t": "Crack the Skye",
+    "y": 2009,
+    "rd": "2009-03-24",
+    "top": true
+   },
+   {
+    "t": "The Hunter",
+    "y": 2011
+   },
+   {
+    "t": "Once More 'Round the Sun",
+    "y": 2014,
+    "rd": "2014-06-24"
+   },
+   {
+    "t": "Emperor of Sand",
+    "y": 2017,
+    "rd": "2017-03-31"
+   },
+   {
+    "t": "Hushed and Grim",
+    "y": 2021,
+    "rd": "2021-10-29"
+   },
+   {
+    "t": "Marrow Deep",
+    "y": 2026,
+    "rd": "2026-08-28"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-14",
+    "city": "Paris, France",
+    "venue": "L'Olympia"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Bilbao, Spain",
+    "venue": "Santana 27"
+   },
+   {
+    "d": "2027-03-18",
+    "city": "Gijón, Spain",
+    "venue": "Gijón Arena"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Lisbon, Portugal",
+    "venue": "MEO Arena (Sala Tejo)"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Madrid, Spain",
+    "venue": "La Riviera"
+   },
+   {
+    "d": "2027-03-22",
+    "city": "Barcelona, Spain",
+    "venue": "Razzmatazz"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Lausanne, Switzerland",
+    "venue": "Les Docks"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "London, UK",
+    "venue": "O2 Academy Brixton"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Manchester, UK",
+    "venue": "O2 Victoria Warehouse"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Glasgow, UK",
+    "venue": "O2 Academy Glasgow"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Birmingham, UK",
+    "venue": "O2 Academy Birmingham"
+   },
+   {
+    "d": "2027-04-05",
+    "city": "Brussels, Belgium",
+    "venue": "Ancienne Belgique"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof Wiesbaden"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Munich, Germany",
+    "venue": "Backstage Werk"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2027-04-12",
+    "city": "Brno, Czech Republic",
+    "venue": "Sono Centrum"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Berlin, Germany",
+    "venue": "Huxleys Neue Welt"
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Helsinki, Finland",
+    "venue": "Ice Hall"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Stockholm, Sweden",
+    "venue": "Fållan"
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Oslo, Norway",
+    "venue": "Sentrum Scene"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Gothenburg, Sweden",
+    "venue": "Filmstudion"
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Copenhagen, Denmark",
+    "venue": "Vega"
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Hamburg, Germany",
+    "venue": "Große Freiheit 36"
+   }
+  ],
+  "tour_checked": "2026-12-02",
+  "country_checked": "2026-12-02"
  },
  "no-cure": {
   "name": "NO CURE",

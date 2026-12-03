@@ -49,6 +49,7 @@
 },
 "0Z8UTty9dgM": {
 "al": "Volume V",
+"ok": true,
 "y": 2026
 },
 "0Zz5tWsDSw0": {
@@ -103,6 +104,7 @@
 },
 "1DtDTj_4D_Q": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "1J5sSE7rcmY": {
@@ -167,6 +169,7 @@
 },
 "23gPkJYoaNM": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "2FsfryL4mao": {
@@ -180,6 +183,7 @@
 },
 "2RTfZGysTZE": {
 "al": "obZen",
+"ok": true,
 "y": 2008
 },
 "2oBjoi0zy8g": {
@@ -198,9 +202,12 @@
 },
 "3DJaLFW0PJ4": {
 "al": "Crown in the Grave",
+"ok": true,
 "y": 2026
 },
 "3GqnNSlrV18": {
+"al": "Heaven and Hell",
+"ok": true,
 "y": 1980
 },
 "3ITzVRTKYqE": {
@@ -506,6 +513,7 @@
 },
 "950wnDB4eWw": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "9MHW-fDabBA": {
@@ -560,6 +568,7 @@
 },
 "ADu6Va8y3QU": {
 "al": "Holy Diver",
+"ok": true,
 "y": 1983
 },
 "AIOdIj3eo2E": {
@@ -568,10 +577,12 @@
 },
 "ALkpjGInZTA": {
 "al": "Holy Diver",
+"ok": true,
 "y": 1983
 },
 "AP9412LFP0o": {
 "al": "Destroy Erase Improve",
+"ok": true,
 "y": 1995
 },
 "ATb-Ea9kZzQ": {
@@ -594,6 +605,8 @@
 "y": 1994
 },
 "AkvHFBC35Oc": {
+"al": "Mob Rules",
+"ok": true,
 "y": 1981
 },
 "ArgsNAiP_ag": {
@@ -613,14 +626,17 @@
 },
 "B2lmOei7qfk": {
 "al": "Vol. 3: (The Subliminal Verses)",
+"ok": true,
 "y": 2004
 },
 "BDbQHBzzSZU": {
 "al": "Spreading the Disease",
+"ok": true,
 "y": 1985
 },
 "BGcN03PR46g": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "BIwqw5XvBw4": {
@@ -629,7 +645,9 @@
 "y": 2012
 },
 "BMdhVpTfuAU": {
-"y": 1981
+"al": "Heaven and Hell",
+"ok": true,
+"y": 1980
 },
 "BYOLgULQfNM": {
 "al": "Count Your Blessings | Repented",
@@ -709,11 +727,14 @@
 "y": 2012
 },
 "Cc39UwE2sBE": {
-"miss": "2026-11-20"
+"al": "Blood of the Nations",
+"ok": true,
+"y": 2010
 },
 "Cdru3Z_F_Sw": {
 "al": "Metallica",
-"y": 2021
+"ok": true,
+"y": 1991
 },
 "Cel-3ojNUpg": {
 "al": "Youthanasia",
@@ -740,6 +761,7 @@
 },
 "D08-i2UUXnQ": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "DAR2NKoIvK8": {
@@ -792,6 +814,7 @@
 },
 "ESgBunzLJyI": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "EWGoAVxiVRU": {
@@ -806,6 +829,7 @@
 },
 "Ebq3t1VIPwg": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "EdRCmC1pxew": {
@@ -820,6 +844,7 @@
 },
 "EkGI9VXncQw": {
 "al": "What the Dead Men Say",
+"ok": true,
 "y": 2020
 },
 "EvHKhO0ZVro": {
@@ -869,7 +894,8 @@
 },
 "F_t06tUFI_A": {
 "al": "Eternal Blue",
-"y": 2020
+"ok": true,
+"y": 2021
 },
 "Fas1dkyd-5w": {
 "al": "Peace Sells… but Who's Buying?",
@@ -936,6 +962,7 @@
 },
 "H2Qw6H2pLvQ": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "HCGPxEO5Q4c": {
@@ -1013,6 +1040,8 @@
 "miss": "2026-11-20"
 },
 "IcdlMBvMCjs": {
+"al": "Nothing",
+"ok": true,
 "y": 2002
 },
 "IifrLz2BlAE": {
@@ -1050,8 +1079,9 @@
 "y": 2014
 },
 "JNm6bucMPmY": {
-"al": "Diary of a Madman",
-"y": 2011
+"al": "Blizzard of Ozz",
+"ok": true,
+"y": 1980
 },
 "JP72ujulJYc": {
 "al": "Carnivore",
@@ -1063,7 +1093,8 @@
 "y": 2024
 },
 "JScaa2kBtxQ": {
-"al": "Cursum perficio",
+"al": "Cursum Perficio",
+"ok": true,
 "y": 2026
 },
 "JUeOwTTDDU8": {
@@ -1072,6 +1103,8 @@
 "y": 2026
 },
 "JYALpvUGNk8": {
+"al": "Master of Puppets",
+"ok": true,
 "y": 1986
 },
 "Jr0ZdJm0hNU": {
@@ -1091,6 +1124,7 @@
 },
 "K2wKFQbryP0": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "K4Dc9-iKYX4": {
@@ -1186,6 +1220,7 @@
 },
 "MbaC1fkJRTg": {
 "al": "Diary of a Madman",
+"ok": true,
 "y": 1981
 },
 "MeoVwfeR5lk": {
@@ -1234,6 +1269,7 @@
 },
 "NDstOkt5ibo": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "NGtzawgJJPk": {
@@ -1365,7 +1401,8 @@
 "y": 2025
 },
 "Q5w7053diyY": {
-"al": "Cursum perficio",
+"al": "Cursum Perficio",
+"ok": true,
 "y": 2026
 },
 "QQ8qNqMGZFA": {
@@ -1435,7 +1472,8 @@
 "y": 2015
 },
 "RTOd_ivYqg0": {
-"al": "Sutures",
+"al": "Sutures (single)",
+"ok": true,
 "y": 2026
 },
 "RV2uFK5piII": {
@@ -1471,6 +1509,7 @@
 },
 "S6HfZ4PJlwY": {
 "al": "Iowa",
+"ok": true,
 "y": 2001
 },
 "SI8CnN2NuHI": {
@@ -1523,10 +1562,12 @@
 },
 "T5qsIPxLBgA": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "T65_WNfqLVc": {
 "al": "Quadra",
+"ok": true,
 "y": 2020
 },
 "T6R4QASBJQQ": {
@@ -1549,7 +1590,9 @@
 "y": 2026
 },
 "TK81YePqfZE": {
-"miss": "2026-11-20"
+"al": "Eternal Blue",
+"ok": true,
+"y": 2021
 },
 "TWDdcyyzG3o": {
 "al": "Great Is Our Sin",
@@ -1573,6 +1616,7 @@
 },
 "U6pfJEieW2Y": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "UAgAmg82Ntg": {
@@ -1582,6 +1626,7 @@
 },
 "UObs94oZRUU": {
 "al": "Diary of a Madman",
+"ok": true,
 "y": 1981
 },
 "UUAQXMf2hp4": {
@@ -1621,10 +1666,13 @@
 "y": 2027
 },
 "Ve_lslfE5to": {
+"al": "Mob Rules",
+"ok": true,
 "y": 1981
 },
 "Vf4telkiYio": {
 "al": "Worship Music",
+"ok": true,
 "y": 2011
 },
 "VoQQfszPn9k": {
@@ -1707,10 +1755,12 @@
 },
 "Ws3H0OOyJSA": {
 "al": "Diary of a Madman",
+"ok": true,
 "y": 1981
 },
 "WvHkiJ8KokA": {
 "al": "The Burning Red",
+"ok": true,
 "y": 1999
 },
 "WzRhYXDSJn4": {
@@ -1724,6 +1774,7 @@
 },
 "X8aixHaubKs": {
 "al": "No Rest for the Wicked",
+"ok": true,
 "y": 1988
 },
 "XArNmpxyK6M": {
@@ -1771,6 +1822,7 @@
 },
 "YdgHleDy-ik": {
 "al": "Sacred Heart",
+"ok": true,
 "y": 1985
 },
 "YkJ2fttcA54": {
@@ -1799,11 +1851,13 @@
 },
 "Z-pFNdFtORA": {
 "al": "Crown in the Grave",
+"ok": true,
 "y": 2026
 },
 "Z3LRHlUDClk": {
-"al": "Metallica",
-"y": 1991
+"al": "Master of Puppets",
+"ok": true,
+"y": 1986
 },
 "Z46G70ZbisA": {
 "al": "Reign Supreme",
@@ -1843,7 +1897,8 @@
 "y": 2007
 },
 "Zmu6_1HCalQ": {
-"al": "Cursum perficio",
+"al": "Cursum Perficio",
+"ok": true,
 "y": 2026
 },
 "ZwB8pkzGSoQ": {
@@ -1860,6 +1915,7 @@
 },
 "_7XHQ09C_6I": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "_Do089rzJhY": {
@@ -1918,6 +1974,7 @@
 },
 "_zLVaI_NbjY": {
 "al": "Between the Buried and Me",
+"ok": true,
 "y": 2002
 },
 "_zqNjPiy5Vs": {
@@ -1931,6 +1988,7 @@
 },
 "aJvR8jZ3htA": {
 "al": "All Hope Is Gone",
+"ok": true,
 "y": 2008
 },
 "aY1OJM6dHvo": {
@@ -1944,6 +2002,8 @@
 "y": 2021
 },
 "a_ITtP033RI": {
+"al": "Master of Puppets",
+"ok": true,
 "y": 1986
 },
 "as1j4UbGHAo": {
@@ -2001,6 +2061,7 @@
 },
 "bexwj3gTiBg": {
 "al": "The Last in Line",
+"ok": true,
 "y": 1984
 },
 "bfhNe15ishE": {
@@ -2022,6 +2083,11 @@
 "al": "Houdini",
 "y": 1993
 },
+"btufuvhR__Y": {
+"al": "Fatal Paradox",
+"ok": true,
+"y": 2026
+},
 "cA7tB7TdJK8": {
 "al": "Clear",
 "y": 2014
@@ -2038,6 +2104,7 @@
 },
 "cSFJ7Dnp-KI": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "cXGt_Dtil2c": {
@@ -2065,6 +2132,7 @@
 },
 "cwayxbPzxGU": {
 "al": "Marrow Deep",
+"ok": true,
 "y": 2026
 },
 "cy0pIj9aK9I": {
@@ -2096,6 +2164,7 @@
 },
 "dQZ7QerXE2k": {
 "al": "Beneath the Remains",
+"ok": true,
 "y": 1989
 },
 "dR7Qv-S_Okk": {
@@ -2113,6 +2182,8 @@
 "y": 2009
 },
 "dV1xF_It1qc": {
+"al": "Mob Rules",
+"ok": true,
 "y": 1981
 },
 "dgn1996N-XE": {
@@ -2127,6 +2198,7 @@
 },
 "dkSpH6wueNY": {
 "al": "Marrow Deep",
+"ok": true,
 "y": 2026
 },
 "drISyzDT0Io": {
@@ -2200,6 +2272,7 @@
 },
 "eXtVeHqmCZw": {
 "al": "Fatal Paradox",
+"ok": true,
 "y": 2026
 },
 "eYaXaLQYTQI": {
@@ -2232,9 +2305,12 @@
 },
 "fLK0DgdZB5U": {
 "al": "The Last in Line",
+"ok": true,
 "y": 1984
 },
 "fMWIC7LMsKU": {
+"al": "Heaven and Hell",
+"ok": true,
 "y": 1980
 },
 "fNHYIdXaYnE": {
@@ -2258,6 +2334,7 @@
 },
 "fo8UR-04WnA": {
 "al": "From Hell I Rise",
+"ok": true,
 "y": 2024
 },
 "fr6zYYeudhI": {
@@ -2267,10 +2344,12 @@
 },
 "fvPAfWLnXV0": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "g1TM_o5lslY": {
 "al": "Restless and Wild",
+"ok": true,
 "y": 1982
 },
 "g6AQu2R7-a4": {
@@ -2292,6 +2371,7 @@
 },
 "gCGYfG-Zggg": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "gGuowImzSxU": {
@@ -2301,9 +2381,12 @@
 },
 "gMCXDcfa3T0": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "gRBo1CttowE": {
+"al": "Holy Diver",
+"ok": true,
 "y": 1983
 },
 "gZkYB81FeDc": {
@@ -2335,6 +2418,8 @@
 "y": 2015
 },
 "hAMQIvEtcJM": {
+"al": "Mob Rules",
+"ok": true,
 "y": 1981
 },
 "hEihQoMJC98": {
@@ -2373,6 +2458,7 @@
 },
 "i-DXmEiRkKk": {
 "al": "Holy Diver",
+"ok": true,
 "y": 1983
 },
 "i1PceyvqBlg": {
@@ -2387,6 +2473,7 @@
 },
 "iGeIJMISjmA": {
 "al": "Marrow Deep",
+"ok": true,
 "y": 2026
 },
 "iW4lbxYLyRo": {
@@ -2554,6 +2641,7 @@
 },
 "kQnBUnOZ1CE": {
 "al": "The Violent Sleep of Reason",
+"ok": true,
 "y": 2016
 },
 "kQqFzZOshf4": {
@@ -2611,10 +2699,12 @@
 },
 "lBWuLyIqUGQ": {
 "al": "Blizzard of Ozz",
+"ok": true,
 "y": 1980
 },
 "lCm8CIS-0dE": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "lJYkBcHbsyU": {
@@ -2641,6 +2731,7 @@
 },
 "lcdsa4AmRis": {
 "al": "Volume V",
+"ok": true,
 "y": 2026
 },
 "llOWHE2U0rI": {
@@ -2725,6 +2816,7 @@
 },
 "nSOz159YS1E": {
 "al": "Holy Diver",
+"ok": true,
 "y": 1983
 },
 "ngJy7pAIfN0": {
@@ -2733,6 +2825,8 @@
 "y": 2001
 },
 "ntISKKjf0gk": {
+"al": "Nothing",
+"ok": true,
 "y": 2002
 },
 "o1cD17A3H0k": {
@@ -2754,7 +2848,9 @@
 "y": 2016
 },
 "oKdRLlOq9nU": {
-"y": 1983
+"al": "The Last in Line",
+"ok": true,
+"y": 1984
 },
 "oSnonrSrPOA": {
 "al": "Suffer Divine",
@@ -2777,6 +2873,7 @@
 },
 "oqHunVqNaJA": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "p1lxV8dLpX4": {
@@ -2821,6 +2918,7 @@
 },
 "pvgR0yZpLrE": {
 "al": "Koloss",
+"ok": true,
 "y": 2012
 },
 "q1Oz1t-gBsM": {
@@ -2909,6 +3007,7 @@
 },
 "rUz_wTsJLDU": {
 "al": "The Blackening",
+"ok": true,
 "y": 2007
 },
 "rYYFEYtXiz8": {
@@ -2927,6 +3026,7 @@
 },
 "rlPOGaeTwjE": {
 "al": "Marrow Deep",
+"ok": true,
 "y": 2026
 },
 "rp692atsiXA": {
@@ -2950,6 +3050,7 @@
 },
 "sDI6uBNbAkc": {
 "al": "Nothing",
+"ok": true,
 "y": 2002
 },
 "sI_PQZvz5js": {
@@ -2962,6 +3063,7 @@
 },
 "sSjpH5aVQUk": {
 "al": "Fatal Paradox",
+"ok": true,
 "y": 2026
 },
 "sYXz3vZvtL8": {
@@ -2984,8 +3086,9 @@
 "y": 2019
 },
 "skVaKPQ72tA": {
-"al": "The Last in Line",
-"y": 2012
+"al": "Holy Diver",
+"ok": true,
+"y": 1983
 },
 "sm7SjWokC6I": {
 "al": "Sin After Sin",
@@ -2999,10 +3102,12 @@
 },
 "sp-eWHnvXvU": {
 "al": "Catch Thirtythree",
+"ok": true,
 "y": 2005
 },
 "spfiiRlu0JM": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "sq7DG1NFXAw": {
@@ -3017,6 +3122,7 @@
 },
 "t0KUzIZggIs": {
 "al": "Immutable",
+"ok": true,
 "y": 2022
 },
 "t4nXEYX1HHI": {
@@ -3063,6 +3169,8 @@
 "y": 2007
 },
 "th5xbXGdlOQ": {
+"al": "Heaven and Hell",
+"ok": true,
 "y": 1980
 },
 "tj3L7r1_ntg": {
@@ -3081,6 +3189,8 @@
 "y": 1982
 },
 "u1lJV0W83LQ": {
+"al": "Heaven and Hell",
+"ok": true,
 "y": 1980
 },
 "u9NPfACzahM": {
@@ -3129,10 +3239,12 @@
 },
 "uuLpCTsw8Bo": {
 "al": "Destroy Erase Improve",
+"ok": true,
 "y": 1995
 },
 "v1hRXEoBk0Q": {
 "al": "Destroy Erase Improve",
+"ok": true,
 "y": 1995
 },
 "v8iGBTfh8Z8": {
@@ -3172,6 +3284,7 @@
 },
 "ve6be0D8J04": {
 "al": "Destroy Erase Improve",
+"ok": true,
 "y": 1995
 },
 "viKML-1iIXQ": {
@@ -3186,6 +3299,7 @@
 },
 "vw1_ap71c9A": {
 "al": "Automata II",
+"ok": true,
 "y": 2018
 },
 "vxHc2il8T-8": {
@@ -3261,6 +3375,8 @@
 "y": 2007
 },
 "wvR9_d901OE": {
+"al": "Mob Rules",
+"ok": true,
 "y": 1981
 },
 "x5A9Aa-WU5E": {
@@ -3269,10 +3385,13 @@
 "y": 1990
 },
 "xA-qx8ht2j0": {
-"y": 1995
+"al": "Nothing",
+"ok": true,
+"y": 2002
 },
 "xNGtIOGNWNE": {
 "al": "Crown in the Grave",
+"ok": true,
 "y": 2026
 },
 "xQoGnJs3o54": {
@@ -3320,7 +3439,8 @@
 "y": 2004
 },
 "yCxKf3H3PLU": {
-"al": "Holy Diver",
+"al": "The Last in Line",
+"ok": true,
 "y": 1984
 },
 "yRxg8yVhbQY": {
@@ -3352,7 +3472,8 @@
 "y": 2012
 },
 "zMAYyimekGk": {
-"al": "Holy Diver",
+"al": "The Last in Line",
+"ok": true,
 "y": 1984
 },
 "zU6SzyzSfEk": {
