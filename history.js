@@ -128,5 +128,11 @@ var HISTORY = {
     {year: 1980, type: "Event", text: "Ace Frehley plays his last KISS show of his first run with the band, at Western Springs Stadium in Auckland, New Zealand.", band: "", source: "Ultimate Classic Rock, Metal Odyssey"},
     {year: 1983, type: "Album", text: "Slayer release their debut album \"Show No Mercy\" on Metal Blade, paid for by the band themselves.", band: "slayer", source: "This Day in Metal, Wikipedia"},
     {year: 1993, type: "Album", text: "Sweden's Dissection release their debut album \"The Somberlain\" on No Fashion Records.", band: "", source: "This Day in Metal, Wikipedia"}
+  ],
+  "12-04": [
+    {year: 1976, type: "Remembering", text: "Guitarist Tommy Bolin, who replaced Ritchie Blackmore in Deep Purple and earlier played in the James Gang, dies in Miami at 25.", band: "", source: "Wikipedia, Metal Odyssey"},
+    {year: 1977, type: "Album", text: "Scorpions release their fifth album, \"Taken by Force\", on RCA, the first with drummer Herman Rarebell and the last with guitarist Uli Jon Roth.", band: "", source: "Scorpions official site, This Day in Metal"},
+    {year: 1980, type: "Event", text: "Led Zeppelin announce they are breaking up after the death of drummer John Bonham, saying they could not continue as they were.", band: "", source: "Ultimate Classic Rock, Metal Odyssey"},
+    {year: 1990, type: "Album", text: "Germany's Rage release their sixth album, \"Reflections of a Shadow\", on Noise Records.", band: "", source: "Wikipedia, Metal Music Archives"}
   ]
 };

@@ -6,6 +6,63 @@
 */
 var NEWS = [
   {
+    date: "2026-12-03",
+    tag: "Arizona",
+    title: "Metal in Arizona this weekend: Dec 4 to Dec 6",
+    text: [
+      "A short but strong weekend for Arizona metal: Silent Civilian head south to Bisbee on Friday, and Finland's Amorphis and Insomnium share one bill in Mesa on Sunday night.",
+      "Friday, December 4: Silent Civilian at The Bisbee Grand, Bisbee.",
+      "Saturday, December 5: no metal shows on our calendar yet. Know of one? Tell us at info@heavymusix.com.",
+      "Sunday, December 6: Amorphis, Insomnium and Hinayana at the Nile Theater, Mesa.",
+      "Every show has the venue's address, phone and directions on our Arizona show calendar at heavymusix.com/az.",
+      "Source: HeavyMusix Arizona show calendar"
+    ]
+  },
+  {
+    date: "2026-12-03",
+    tag: "Arizona",
+    title: "Coming to Arizona: masked band President bring their 2027 \"rallies\" to Phoenix's Arizona Financial Theatre on April 24",
+    text: [
+      "President will play the Arizona Financial Theatre in Phoenix on Saturday, April 24, 2027, one of 25 dates on \"President: Live Across North America 2027\", the masked British band's biggest North American headline run so far. Holding Absence, SACE6 and Ando San open.",
+      "The tour starts April 8 at The Pageant in St. Louis and ends May 17 at Radio City Music Hall in New York, which has already sold out. Along the way the band also stop at Welcome to Rockville and Sonic Temple, and in June they play Download in the UK. The band call their shows \"rallies\".",
+      "The run backs President's debut album \"Blood of Your Empire\", out now on Atlantic Records. Their first North American headline tour in 2026 sold out. Presales started December 2, and general tickets go on sale Friday, December 4, at 10 a.m. local time.",
+      "Source: Blabbermouth, Loudwire, Live Nation"
+    ]
+  },
+  {
+    date: "2026-12-03",
+    tag: "World",
+    title: "Heilung book their biggest European tour yet for late 2027, with Wembley Arena, and release \"Sagas\" on December 11",
+    text: [
+      "Heilung, the ritual music collective from Denmark, Norway and Germany, will play 18 arena and large hall shows across 14 countries on the \"Eldgeitfardha\" European tour, from November 10, 2027 at Copenhagen's Royal Arena to December 16 at the Sporthalle in Hamburg. The London stop is Wembley Arena on December 8.",
+      "Other stops include Gothenburg's Scandinavium, Katowice's Spodek, Berlin's Velodrom, Madrid's Movistar Arena and Rotterdam's Ahoy. Lilith Max supports from the second night on, with John Cxnnor as a special guest in Copenhagen. Tickets went on sale November 27.",
+      "First comes \"Sagas\", due December 11 on Season of Mist. It collects the music Heilung made with Ninja Theory for the video game \"Senua's Saga: Hellblade II\", including recordings that never made the game, and a \"Sagas + Ambient\" edition adds a disc of eight soundscapes. The band also began work on their fourth studio album in October, the follow-up to 2022's \"Drif\", and play Australia and New Zealand in March.",
+      "Source: Metal Hammer (Louder), Karlobag.eu"
+    ]
+  },
+  {
+    date: "2026-12-03",
+    tag: "News",
+    title: "Nevermore hope to release their first new single in years before their spring 2027 European tour",
+    text: [
+      "Seattle's Nevermore are writing new songs and hope to have a new single out by the time their spring European tour starts, guitarist Jeff Loomis and drummer Van Williams said in a new interview with Poisoned Rock TV. No release date has been set.",
+      "The two founders now lead a five-piece lineup with singer Berzan Önen, guitarist Jack Cattoi and bassist Semir Özerkan. That lineup played its first show on April 1, 2026, in Istanbul, then spent the summer at festivals including Wacken Open Air and on dates with Savatage and Judas Priest. Williams said the band did things \"a little bit backwards\" by touring before recording. The band recently signed with Reigning Phoenix Music.",
+      "The 21-date \"Liminal Spaces\" European tour starts April 29 in Berlin and ends with two shows in Turkey, Istanbul on May 27 and Ankara on May 28, with Rivers of Nihil and Urne as special guests on most dates. As headliners, Nevermore plan to dig deeper into their older albums than their short festival sets allowed.",
+      "Source: Blabbermouth, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-03",
+    tag: "Throwback",
+    title: "On this day in metal: Slayer release their debut album \"Show No Mercy\" (1983)",
+    text: [
+      "On December 3, 1983, Slayer released their first album, \"Show No Mercy\", on Metal Blade Records. Label founder Brian Slagel had offered the young Los Angeles band a deal after hearing \"Aggressive Perfector\", their song for the \"Metal Massacre III\" compilation.",
+      "The band paid for the record themselves, about $1,500 in all: Tom Araya put in money from his job as a respiratory therapist, and Kerry King borrowed the rest from his father. They recorded it in about a week at Track Record in Los Angeles, working through the night.",
+      "The lineup was Tom Araya, Jeff Hanneman, Kerry King and Dave Lombardo. Songs like \"The Antichrist\", \"Die by the Sword\" and \"Black Magic\" stayed in their live sets for years, and the album became Metal Blade's best-selling release at the time.",
+      "Source: Loudwire, Wikipedia"
+    ]
+  },
+  {
     date: "2026-12-02",
     tag: "Arizona",
     title: "Coming to Arizona: Power Trip bring Nails and 200 Stab Wounds to Mesa's Nile Theater on April 13",
