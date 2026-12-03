@@ -465,7 +465,7 @@ for key, b in bands.items():
     <pre class="snippet">&lt;a href="{SITE}bands/{esc(key)}.html"&gt;&lt;img src="{SITE}assets/badge.svg" alt="Played on HeavyMusix Radio" width="240" height="64"&gt;&lt;/a&gt;</pre>
   </details>
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
-  <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a><a class="btn btn-band" href="submit.html">In a band?</a></div>
+  <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a></div>
   {official_html}
 </div></section>"""
     # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
