@@ -966,3 +966,12 @@ details.azgroup[open]>summary::after{transform:rotate(45deg)}
   #newslist .post>p{-webkit-line-clamp:3}
   #newslist>.lead{grid-column:1/-1}
 }
+
+/* Colored headlines (owner, Dec 2, 2026: news headlines were hard to read in plain white).
+   Every list of story/news headlines uses the skin's text color; dates stay muted underneath.
+   --head-text is lightened on skins whose card color is too close to red (AA 4.5:1). */
+:root{--head-text:var(--blood-text)}
+html[data-skin="christmas"],html[data-skin="july4"]{--head-text:#ff9a9d}
+ul.morenews a,ul.wire li a,a.hl{color:var(--head-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+ul.morenews a:hover,ul.morenews a:focus-visible,ul.wire li a:hover,ul.wire li a:focus-visible,a.hl:hover,a.hl:focus-visible{color:var(--bone);text-decoration-thickness:2px}
+ul.morenews .wsrc{font-size:14px;color:var(--bone-dim)}
