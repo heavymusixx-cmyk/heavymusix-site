@@ -165,6 +165,7 @@
 },
 "2-a0LgKC99o": {
 "al": "The Allfather Awakens",
+"ok": true,
 "y": 2026
 },
 "23gPkJYoaNM": {
@@ -188,6 +189,7 @@
 },
 "2oBjoi0zy8g": {
 "al": "Strike and Kill",
+"ok": true,
 "y": 2026
 },
 "2p2vnhR4EAw": {
@@ -426,7 +428,8 @@
 "y": 2024
 },
 "7GDGDHhn0oE": {
-"al": "Play Dead",
+"al": "Play Dead (single)",
+"ok": true,
 "y": 2026
 },
 "7NtJKotSmMA": {
@@ -651,6 +654,7 @@
 },
 "BYOLgULQfNM": {
 "al": "Count Your Blessings | Repented",
+"ok": true,
 "y": 2026
 },
 "BbxDEnkSI-M": {
@@ -1085,6 +1089,7 @@
 },
 "JP72ujulJYc": {
 "al": "Carnivore",
+"ok": true,
 "y": 2020
 },
 "JR33edRUERg": {
@@ -1153,6 +1158,7 @@
 },
 "L2ZYRrWkTB4": {
 "al": "Underworld",
+"ok": true,
 "y": 2015
 },
 "L4uuOeut4CU": {
@@ -1294,6 +1300,7 @@
 },
 "NbTVAXNyA2c": {
 "al": "The Last Will and Testament",
+"ok": true,
 "y": 2024
 },
 "O5PNMMs_Dl4": {
@@ -1301,7 +1308,8 @@
 "y": 2012
 },
 "O5lkqSb-V48": {
-"al": "Framing Armageddon: Something Wicked, Part 1",
+"al": "Framing Armageddon: Something Wicked Part 1",
+"ok": true,
 "y": 2007
 },
 "O9Mr2ov9nbc": {
@@ -1330,6 +1338,7 @@
 },
 "OFAdLIYk5ws": {
 "al": "The Grinding Wheel",
+"ok": true,
 "y": 2017
 },
 "OTiQADZf3ss": {
@@ -1377,8 +1386,9 @@
 "y": 1984
 },
 "PIF4So6xcU8": {
-"al": "My Own Summer (Shove It)",
-"y": 2005
+"al": "Around the Fur",
+"ok": true,
+"y": 1997
 },
 "POLrpeXdUKI": {
 "al": "Anticult",
@@ -2018,6 +2028,7 @@
 },
 "b0hyL0aQg7c": {
 "al": "Wolverine Blues",
+"ok": true,
 "y": 1993
 },
 "b2gqFM2HZKU": {
@@ -2081,6 +2092,7 @@
 },
 "btaTUNbdD6s": {
 "al": "Houdini",
+"ok": true,
 "y": 1993
 },
 "btufuvhR__Y": {
@@ -2282,6 +2294,7 @@
 },
 "ea5CNoYjiYY": {
 "al": "Blood Dynasty",
+"ok": true,
 "y": 2025
 },
 "ebOa6m2OGBg": {
@@ -2363,6 +2376,7 @@
 },
 "g9QqN74MZRE": {
 "al": "The Allfather Awakens",
+"ok": true,
 "y": 2026
 },
 "gBB1OJL-4Ew": {
@@ -2573,7 +2587,8 @@
 },
 "jiKjcrniJKY": {
 "al": "Calculating Infinity",
-"y": 1998
+"ok": true,
+"y": 1999
 },
 "jjlj_SAobrQ": {
 "al": "Necro Sapiens",
@@ -2661,6 +2676,7 @@
 },
 "ksbX6a0hbmU": {
 "al": "Strike and Kill",
+"ok": true,
 "y": 2026
 },
 "ksoUWJXpEtA": {
@@ -2713,7 +2729,8 @@
 "y": 2004
 },
 "lKVZKG7CcMU": {
-"al": "Joseph",
+"al": "Joseph (single)",
+"ok": true,
 "y": 2026
 },
 "lNyyWFrWAF8": {
@@ -2722,7 +2739,9 @@
 "y": 2015
 },
 "lbBym2PgYbI": {
-"miss": "2026-11-23"
+"al": "Wasted Lands (single)",
+"ok": true,
+"y": 2026
 },
 "lcYM9eZmBM0": {
 "al": "The Bestiary",
@@ -2798,7 +2817,8 @@
 "y": 1992
 },
 "my8kOqVAHTU": {
-"al": "The Never Was",
+"al": "The Never Was (single)",
+"ok": true,
 "y": 2026
 },
 "n2TmAzVO3As": {
@@ -2841,6 +2861,7 @@
 },
 "oFryS0Z6HBk": {
 "al": "Damnation and a Day",
+"ok": true,
 "y": 2003
 },
 "oIvj-uYq9So": {
@@ -3491,8 +3512,9 @@
 "y": 2016
 },
 "zhasTtlEoLs": {
-"al": "Social Apocalypse",
-"y": 2027
+"al": "I Don't Trust Tomorrow (single)",
+"ok": true,
+"y": 2026
 },
 "zpOlgWZ2oSw": {
 "al": "Clear",
