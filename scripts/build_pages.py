@@ -465,7 +465,7 @@ for key, b in bands.items():
     <pre class="snippet">&lt;a href="{SITE}bands/{esc(key)}.html"&gt;&lt;img src="{SITE}assets/badge.svg" alt="Played on HeavyMusix Radio" width="240" height="64"&gt;&lt;/a&gt;</pre>
   </details>
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
-  <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a><a class="btn ghost" href="submit.html">In a band?</a></div>
+  <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a><a class="btn btn-band" href="submit.html">In a band?</a></div>
   {official_html}
 </div></section>"""
     # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
@@ -578,7 +578,7 @@ body = f"""<section class="hero"><div class="wrap">
   {show_rows(later[:10])}
   {('<details class="morebox"><summary>Show ' + str(len(later) - 10) + ' more shows</summary>' + show_rows(later[10:]) + '</details>') if len(later) > 10 else ''}
   <p class="wupd">Playing a show in Arizona? Send the details to info@heavymusix.com.</p>
-  <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a><a class="btn ghost" href="arizona-metal-tours.html">Tours coming to Arizona</a><a class="btn ghost" href="submit.html">In a band?</a></div>
+  <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a><a class="btn ghost" href="arizona-metal-tours.html">Tours coming to Arizona</a><a class="btn btn-band" href="submit.html">In a band?</a></div>
 </div></section>"""
 events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["bands"],
            "startDate": s["date"], "endDate": s["date"],

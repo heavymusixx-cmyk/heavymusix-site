@@ -976,3 +976,11 @@ ul.morenews a,ul.wire li a,a.hl{color:var(--head-text);text-decoration:underline
 ul.morenews a:hover,ul.morenews a:focus-visible,ul.wire li a:hover,ul.wire li a:focus-visible,a.hl:hover,a.hl:focus-visible{color:var(--bone);text-decoration-thickness:2px}
 ul.morenews .wsrc{font-size:14px;color:var(--bone-dim)}
 h3.sub{margin:34px 0 10px}
+
+/* "In a band?" button (owner, Dec 2, 2026: make it an attention getter with the metal horns).
+   Solid skin color, horns icon, soft glow pulse (off for reduced motion). */
+a.btn.btn-band,body section:not(.hero) a.btn.btn-band,.hero a.btn.btn-band{display:inline-flex;align-items:center;gap:10px;background:var(--blood);color:#fff;border:2px solid var(--blood-text);box-shadow:0 0 0 0 rgba(var(--glow),.55),4px 4px 0 #000;animation:hmx-bandpulse 2.4s ease-in-out infinite}
+a.btn.btn-band::before{content:"";flex:none;width:1.25em;height:1.5em;background:currentColor;-webkit-mask:url("images/brand/horns.svg") no-repeat center/contain;mask:url("images/brand/horns.svg") no-repeat center/contain}
+a.btn.btn-band:hover,a.btn.btn-band:focus-visible{background:var(--blood-hot);color:#fff;animation:none;box-shadow:0 0 22px rgba(var(--glow),.8),2px 2px 0 #000}
+@keyframes hmx-bandpulse{0%,100%{box-shadow:0 0 0 0 rgba(var(--glow),.55),4px 4px 0 #000}50%{box-shadow:0 0 18px 4px rgba(var(--glow),.55),4px 4px 0 #000}}
+@media (prefers-reduced-motion:reduce){a.btn.btn-band{animation:none}}
