@@ -985,11 +985,6 @@ a.btn.btn-band:hover,a.btn.btn-band:focus-visible{background:var(--blood-hot);co
 @keyframes hmx-bandpulse{0%,100%{box-shadow:0 0 0 0 rgba(var(--glow),.55),4px 4px 0 #000}50%{box-shadow:0 0 18px 4px rgba(var(--glow),.55),4px 4px 0 #000}}
 @media (prefers-reduced-motion:reduce){a.btn.btn-band{animation:none}}
 
-/* "Why HeavyMusix?" strip at the top of every footer, with the In a band? button (owner, Dec 2, 2026). */
+/* "In a band?" button at the top of every footer (owner, Dec 2, 2026: button only, no pitch text). */
 .whyhmx{border-bottom:1px solid var(--edge,#2a262c);padding:22px 0;margin-bottom:18px}
-.whyhmx .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
-.whyhmx .why-txt{flex:1 1 420px;max-width:720px}
-.whyhmx .why-h{font:400 clamp(26px,4vw,34px)/1 var(--display);color:var(--bone);margin:0 0 8px}
-.whyhmx p{margin:0;color:var(--bone-dim);font-size:16px;line-height:1.55}
-.whyhmx p a{color:var(--head-text,var(--blood-text));font-weight:700}
-.whyhmx .btn-band{flex:none}
+.whyhmx .wrap{display:flex;justify-content:center}
