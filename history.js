@@ -134,5 +134,11 @@ var HISTORY = {
     {year: 1977, type: "Album", text: "Scorpions release their fifth album, \"Taken by Force\", on RCA, the first with drummer Herman Rarebell and the last with guitarist Uli Jon Roth.", band: "", source: "Scorpions official site, This Day in Metal"},
     {year: 1980, type: "Event", text: "Led Zeppelin announce they are breaking up after the death of drummer John Bonham, saying they could not continue as they were.", band: "", source: "Ultimate Classic Rock, Metal Odyssey"},
     {year: 1990, type: "Album", text: "Germany's Rage release their sixth album, \"Reflections of a Shadow\", on Noise Records.", band: "", source: "Wikipedia, Metal Music Archives"}
+  ],
+  "12-05": [
+    {year: 1960, type: "Born", text: "Jack Russell, the voice of Great White on \"Once Bitten\" and \"Twice Shy\", is born in Montebello, California.", band: "", source: "Songfacts, Wikipedia"},
+    {year: 1983, type: "Album", text: "Accept release \"Balls to the Wall\" on RCA, their first album to chart in the US and their only one to go gold there.", band: "accept", source: "This Day in Metal, Wikipedia"},
+    {year: 2025, type: "Album", text: "Norway's Blood Red Throne release their twelfth album, \"Siltskin\", on Soulseller Records.", band: "", source: "Chaoszine, Loudwire"},
+    {year: 2025, type: "Album", text: "TesseracT release \"Radar\", a concert film and live album of their sold-out Radar Festival 2024 set in Manchester, on Kscope.", band: "", source: "Everblack, Loudwire"}
   ]
 };

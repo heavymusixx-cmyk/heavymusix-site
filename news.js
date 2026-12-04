@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-04",
+    tag: "Arizona",
+    title: "Coming to Arizona: Dayseeker bring the \"Creature in the Black Night\" tour to Phoenix on April 2, with Fit For A King",
+    text: [
+      "Dayseeker are coming to Arizona Financial Theatre in downtown Phoenix on Friday, April 2, 2027, with Fit For A King, Rain City Drive and Colorblind on the same bill. Tickets go on general sale today, Friday, December 4, at 10 a.m. local time.",
+      "The 22-date \"Creature in the Black Night\" tour opens March 4 in Austin, Texas and wraps the night after Phoenix, April 3, at the Hollywood Palladium in Los Angeles. The band plan to play their album \"Creature in the Black Night\" in full every night.",
+      "Phoenix is the second-to-last stop of the run, so expect a band that is warmed up and tight. The show is on our Arizona calendar at heavymusix.com/az with the venue's address, phone and directions.",
+      "Source: Blabbermouth, Metal Injection"
+    ]
+  },
+  {
+    date: "2026-12-04",
+    tag: "Releases",
+    title: "Mastodon release their studio version of Black Sabbath's \"Supernaut\" on what would have been Ozzy's 78th birthday",
+    text: [
+      "Mastodon have put out a studio recording of Black Sabbath's \"Supernaut\", released on December 3, the day Ozzy Osbourne would have turned 78, and dedicated to his memory. It is on all streaming services now with an animated visualizer.",
+      "The band first played the song as the opening act of \"Back to the Beginning\", Black Sabbath and Ozzy's farewell concert at Villa Park in Birmingham in July 2025. That day Brann Dailor sang lead and shared the drums with Gojira's Mario Duplantier, Slipknot's Eloy Casagrande and Tool's Danny Carey. Dailor called the invitation the biggest honor of the band's lives, and Mastodon later recorded the song in their own studio.",
+      "A limited two-song 7-inch on embossed rainbow holographic vinyl is up for pre-order, with a B-side the band are keeping secret for now. It ships in late March 2027, the same month Mastodon take their \"Poisonous Weapons Tour\" across the UK and Europe.",
+      "Source: Consequence, The MetalList"
+    ]
+  },
+  {
+    date: "2026-12-04",
+    tag: "News",
+    title: "Bruce Dickinson: \"There's no new Iron Maiden album on the horizon\" as solo LP \"PsychoGod\" nears",
+    text: [
+      "Iron Maiden fans hoping for a new studio album will have to wait. Speaking on the Zach Sang Show, Bruce Dickinson said there's no new Iron Maiden album on the horizon at the moment.",
+      "Dickinson explained that he finds making new music more rewarding than playing the same live set night after night. He said bassist Steve Harris mainly wants to keep touring, while he would rather balance the road with writing, so for now his creative energy is going into his solo work.",
+      "That solo work is \"PsychoGod\", Dickinson's new album, due March 12, 2027, led by the single \"Speaking In Tongues\". Iron Maiden still have one more North American leg coming in spring 2027, including Phoenix on April 26.",
+      "Source: Lambgoat, Metal Anarchy"
+    ]
+  },
+  {
+    date: "2026-12-04",
+    tag: "Throwback",
+    title: "On this day in metal: Scorpions release \"Taken by Force\" (1977)",
+    text: [
+      "On December 4, 1977, Scorpions released their fifth album, \"Taken by Force\", on RCA Records. Dieter Dierks produced it, and it was the first Scorpions album with drummer Herman Rarebell.",
+      "It was also the end of an era: guitarist Uli Jon Roth left after the tour that followed, and Matthias Jabs would later take his place. Like the two albums before it, the original cover caused controversy and was swapped in most countries for one showing photos of the band.",
+      "The record left a long shadow in heavier metal. \"The Sails of Charon\" was later covered by Testament and Yngwie Malmsteen, and \"He's a Woman, She's a Man\" by Helloween and Exodus.",
+      "Source: Scorpions official site, This Day in Metal, Wikipedia"
+    ]
+  },
+  {
     date: "2026-12-03",
     tag: "Arizona",
     title: "Metal in Arizona this weekend: Dec 4 to Dec 6",
