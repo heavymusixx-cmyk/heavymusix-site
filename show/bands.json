@@ -4886,7 +4886,9 @@
    }
   ],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://www.metallica.com/",
+  "official_ok": true
  },
  "cradle-of-filth": {
   "name": "Cradle Of Filth",
@@ -10919,9 +10921,9 @@
  },
  "ladrones": {
   "name": "Ladrones",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Guadalajara",
+  "region": "Jalisco",
+  "country": "Mexico",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -10989,7 +10991,8 @@
     "venue": "Jannus Live"
    }
   ],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-04"
  },
  "bullet-for-my-valentine": {
   "name": "Bullet For My Valentine",
