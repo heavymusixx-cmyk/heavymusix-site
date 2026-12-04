@@ -158,7 +158,31 @@ var TIPS = [
   {id:"t10", cat:"tour", added:"2026-11-30", title:"Build tours around anchor dates",
    text:"Lock in the best-paying or biggest shows first. Those are your anchors. Then fill in the nights between them. A tour planned around anchors pays for itself more often than one booked in calendar order."},
   {id:"r10", cat:"run", added:"2026-11-30", title:"Agree on money splits before money shows up",
-   text:"Decide now how much of every payday goes into the band fund for gas, merch and recording, and how the rest gets split. Write it down and have everyone sign. Money fights start when the first real check arrives and nobody agreed on anything."}
+   text:"Decide now how much of every payday goes into the band fund for gas, merch and recording, and how the rest gets split. Write it down and have everyone sign. Money fights start when the first real check arrives and nobody agreed on anything."},
+
+  {id:"b11", cat:"shows", added:"2026-12-04", title:"Turn your setlist into songwriter royalties",
+   text:"If the band's songwriters belong to BMI or ASCAP, report the setlist after every show, even a small bar gig. BMI Live takes shows from the past six months, ASCAP OnStage takes claims each quarter, and both pay out quarterly. It's five minutes on your phone, and skipping it leaves money nobody else will claim for you.",
+   src:"BMI, ASCAP, Hypebot, MusicRow"},
+  {id:"s11", cat:"save", added:"2026-12-04", title:"Get your EIN free, straight from the IRS",
+   text:"An EIN is a federal tax ID number for a business. The IRS hands it out free online, usually right away when approved. Lookalike websites have charged people hundreds of dollars for the same number, so only apply at irs.gov. Ask a tax pro whether your band needs one.",
+   src:"IRS, Federal Trade Commission"},
+  {id:"p11", cat:"protect", added:"2026-12-04", title:"Plan a trademark filing to dodge surcharges",
+   text:"A US trademark application costs $350 for each class it covers, and bands often need several: recordings (class 9), shirts and hats (class 25) and live shows (class 41). Pick your wording from the USPTO's ID Manual, because typing your own description adds $200 per class and missing information adds $100. A trademark lawyer can tell you which classes fit.",
+   src:"USPTO, LegalZoom, Fish & Richardson"},
+  {id:"t11", cat:"tour", added:"2026-12-04", title:"Fly with your guitar in the cabin",
+   text:"On US airlines, a guitar-size instrument can ride as your carry-on if it fits in the overhead bin or under the seat and there's room when you board. Bin space is first come, first served, so board as early as you can. Print the DOT musical instrument rule and keep it in the case in case a gate agent pushes back.",
+   src:"US Department of Transportation, Recording Academy (Grammy.com)"},
+  {id:"m11", cat:"make", added:"2026-12-04", title:"Album or EP coming? Open a Countdown Page",
+   text:"Once your band has 3,000 monthly active listeners in Spotify for Artists, a new album or EP (not a single or reissue) can get a Spotify Countdown Page. Fans pre-save it, preview the tracklist, watch short trailers and see your merch, and it lands in their library on release day. Deliver the release to your distributor early so the page has weeks to work.",
+   src:"Spotify for Artists support, Syntax Creative"},
+  {id:"r11", cat:"run", added:"2026-12-04", title:"Paying a sound tech? The 1099 line is now $2,000",
+   text:"For payments made in 2026, a business that pays someone $2,000 or more for work, like a sound tech, fill-in player or designer, generally reports it on Form 1099-NEC by January 31. The old line was $600. Get a W-9 from anyone before you pay them, and ask a tax pro what applies to your band.",
+   src:"IRS (1099-NEC instructions), Patriot Software"},
+  {id:"s12", cat:"save", added:"2026-12-04", title:"Register up to 10 unreleased songs for one fee",
+   text:"The US Copyright Office's group option for unpublished works covers 2 to 10 unreleased songs by the same writer or co-writers for one $85 fee, instead of $45 to $65 per song. Every song must still be unreleased, and each needs its own title and file. File before release day, and check copyright.gov for current fees first.",
+   src:"US Copyright Office, Copyright Alliance, Artistrack"},
+  {id:"p12", cat:"protect", added:"2026-12-04", title:"Back up your masters and stems in two places",
+   text:"Keep final masters, stems, session files and artwork on at least two drives, with one copy off-site or in the cloud. Hard drives die and laptops get stolen, and re-recording an album costs far more than storage. Name files clearly by song, version and date so anyone in the band can find the right one."}
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
