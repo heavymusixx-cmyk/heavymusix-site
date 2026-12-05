@@ -1,0 +1,56 @@
+name: Send review songs now
+
+# Run by hand (Actions tab or Claude) when Heavy wants more songs in his "HeavyMusix New Songs" review
+# playlist right away (owner, Dec 5, 2026: "Send more songs for review ... Now"). Only sends queued songs
+# from rotator/add_queue.json (each song only once, ever); never touches HeavyMusix Radio and does no reshuffle.
+# Each song costs 50 of YouTube's 10,000 daily units; the morning reshuffle uses most of them, so a song that
+# hits the limit is marked "failed" and is sent again automatically by the next morning's run.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "How many songs to send (up to 40)"
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi
+      - name: Sign in as HeavyMusix (from the YT_TOKEN secret)
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
+          printf '%s' "$YT_TOKEN" > rotator/token.json
+      - name: Send queued songs to the review playlist
+        env:
+          MAX: ${{ github.event.inputs.max }}
+        run: |
+          N=$(( ${MAX:-20} > 40 ? 40 : ${MAX:-20} ))
+          python rotator/add_songs.py --apply --max $N
+      - name: Remove the sign-in file
+        if: always()
+        run: rm -f rotator/token.json rotator/client_secret.json
+      - name: Save which songs were sent
+        if: always()
+        run: |
+          git config user.name "HeavyMusix Playlist Bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add rotator/add_queue.json; [ -f rotator/review_playlist.txt ] && git add rotator/review_playlist.txt || true
+          if git diff --cached --quiet; then echo "Nothing to save."; else
+            git commit -m "Review songs sent $(date -u '+%F')"
+            git pull --rebase
+            git push
+          fi
