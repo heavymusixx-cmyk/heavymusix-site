@@ -184,13 +184,13 @@
   var hm=document.getElementById('hist-more'); if(hm){ hm.href='history/'+key+'.html'; hm.textContent='More from '+label; }   // the card's one button: the full day (Dec 2, 2026)
 })();
 </script>
-<script src="hmx.js?v=15"></script><script>HMX.renderMyBands(document.getElementById("mybands"));(function(){var s=document.getElementById("mybands-sec"),m=document.getElementById("mybands");if(s&&m)s.hidden=m.hidden})()</script>
+<script src="hmx.js?v=16"></script><script>HMX.renderMyBands(document.getElementById("mybands"));(function(){var s=document.getElementById("mybands-sec"),m=document.getElementById("mybands");if(s&&m)s.hidden=m.hidden})()</script>
 <script>
 (function(){
   var el=document.getElementById('botd'); if(!el) return;
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   Promise.all([fetch('show/bands.json').then(function(r){return r.json();}),fetch('show/catalog.json').then(function(r){return r.json();})]).then(function(d){
-    var B=d[0], C=d[1], picks=Object.keys(B).filter(function(k){return B[k].unsigned && B[k].songs>0;}).sort();
+    var B=d[0], C=d[1], picks=Object.keys(B).filter(function(k){return B[k].unsigned && B[k].signed_up && B[k].songs>0;}).sort();
     if(!picks.length){   // Band of the Day is only for unsigned bands Heavy has selected; until there are any, hide it (the Coming soon section already covers submissions)
       var sec=document.getElementById('t-botd'); if(sec) sec.hidden=true;
             return;
@@ -214,7 +214,7 @@
   var el=document.getElementById('unsigned'); if(!el) return;
   function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   Promise.all([fetch('show/bands.json').then(function(r){return r.json();}),fetch('show/catalog.json').then(function(r){return r.json();})]).then(function(d){
-    var B=d[0],C=d[1],keys=Object.keys(B).filter(function(k){return B[k].unsigned&&B[k].songs>0;});
+    var B=d[0],C=d[1],keys=Object.keys(B).filter(function(k){return B[k].unsigned&&B[k].signed_up&&B[k].songs>0;});
     if(!keys.length) return;   // no unsigned picks yet: only the "In a band?" line shows
     var day=Math.floor((Date.now()-7*3600e3)/864e5); keys.sort(); var botdKey=keys[day%keys.length]; var start=day%keys.length; keys=keys.slice(start).concat(keys.slice(0,start)).filter(function(k){return k!==botdKey;}).slice(0,8);   // today's Band of the Day shows right below, so leave it out here
     if(!keys.length) return;

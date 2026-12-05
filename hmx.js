@@ -70,6 +70,8 @@ var HMX = window.HMX || {};
         '<label class="chk"><input type="checkbox" id="fu"> Unsigned picks only</label></div></form>' +
         '<div id="results" aria-live="polite"></div>';
       var q = el.querySelector('#q'), fc = el.querySelector('#fc'), fu = el.querySelector('#fu'), out = el.querySelector('#results');
+      // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026); hide the filter until then.
+      if (!Object.keys(d.bands).some(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up; })) fu.closest('label').hidden = true;
       var epsBy = {};
       d.eps.filter(function(e){ return e.status === 'live'; }).forEach(function(e){ e.songs.forEach(function(s){ (epsBy[s.v] = epsBy[s.v] || []).push(e.n); }); });
       function draw(){
@@ -78,7 +80,7 @@ var HMX = window.HMX || {};
         Object.keys(d.bands).forEach(function(k){
           var b = d.bands[k];
           if (country && b.country !== country) return;
-          if (onlyU && !b.unsigned) return;
+          if (onlyU && !(b.unsigned && b.signed_up)) return;
           bandsOk[k] = b;
         });
         if (!term){
@@ -99,7 +101,7 @@ var HMX = window.HMX || {};
           out.innerHTML = oursHtml + '<h2 class="sub">' + keys.length + ' bands A&ndash;Z</h2>' + jump + order.map(function(L){
             return '<details class="azgroup" id="' + idOf(L) + '"' + (L === order[0] ? ' open' : '') + '><summary><span class="azl">' + L + '</span> ' + groups[L].length + ' band' + (groups[L].length === 1 ? '' : 's') + '</summary><ul class="az">' + groups[L].sort(function(a, b){ return bandsOk[a].name.replace(/^the\s+/i, '').localeCompare(bandsOk[b].name.replace(/^the\s+/i, '')); }).map(function(k){
               var b = bandsOk[k];
-              return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Bloodline</span>' : '') + (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
+              return '<li><a href="bands/' + esc(k) + '.html">' + esc(b.name) + '</a>' + (b.merch_deal ? ' <span class="badge">HeavyMusix Bloodline</span>' : '') + ((b.unsigned && b.signed_up) ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b) || '') + '</span></li>';
             }).join('') + '</ul></details>';
           }).join('') + '<p class="totop"><a href="#main">Back to the top</a></p>';
           // Letters (Dec 2, 2026): each letter opens in place, so the list is short; a letter tap opens its group.
@@ -114,7 +116,7 @@ var HMX = window.HMX || {};
         out.innerHTML = hits.length ? '<h2 class="sub">' + hits.length + (hits.length === 120 ? '+' : '') + ' songs</h2><ul class="songs">' + hits.map(function(s){
           var b = bandsOk[s.b], ep = epsBy[s.v];
           return '<li>' + playBtn(s.v, b.name + ' – ' + s.t) + '<span class="sinfo"><strong>' + esc(s.t) + '</strong><a href="bands/' + esc(s.b) + '.html">' + esc(b.name) + '</a>' +
-            (b.unsigned ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b)) + (ep ? ' &middot; Played on Show #' + ep.join(', #') : '') + '</span></span></li>';
+            ((b.unsigned && b.signed_up) ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b)) + (ep ? ' &middot; Played on Show #' + ep.join(', #') : '') + '</span></span></li>';
         }).join('') + '</ul>' : '<p class="lead">Nothing matches that yet. Try a band name, a song, a city or a country.</p>';
       }
       q.addEventListener('input', draw); fc.addEventListener('change', draw); fu.addEventListener('change', draw);
@@ -137,7 +139,7 @@ var HMX = window.HMX || {};
         return '<a class="btn ghost" href="' + esc(links[k]) + '">' + esc(k === 'merch' ? 'Band merch' : k.charAt(0).toUpperCase() + k.slice(1)) + '</a>';
       }).join('');
       el.innerHTML =
-        '<p class="kicker">' + (b.unsigned ? 'HeavyMusix unsigned pick' : 'On HeavyMusix Radio') + '</p>' +
+        '<p class="kicker">' + ((b.unsigned && b.signed_up) ? 'HeavyMusix unsigned pick' : 'On HeavyMusix Radio') + '</p>' +
         '<h1>' + esc(b.name) + '</h1>' +
         '<p class="lead">' + esc(where(b)) + '</p>' +
         (b.bio ? '<p>' + esc(b.bio) + '</p>' : '') +
