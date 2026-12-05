@@ -18,7 +18,13 @@ var QUOTES = [
   {who:"Bruce Dickinson", of:"Iron Maiden", band:"iron-maiden", q:"An Iron Maiden show is a magic ritual.",
    src:"The Quietus", y:2023, check:"The Quietus interview, 2023; Contactmusic report"},
   {who:"Bruce Dickinson", of:"Iron Maiden", band:"iron-maiden", q:"Fame is the excrement of creativity.",
-   src:"The Guardian", y:2014, check:"The Guardian (interview by Frank Turner, 2014); Music Feeds and Dallas Observer reports"}
+   src:"The Guardian", y:2014, check:"The Guardian (interview by Frank Turner, 2014); Music Feeds and Dallas Observer reports"},
+  {who:"Rob Halford", of:"Judas Priest", band:"judas-priest", q:"Metal will always be there.",
+   src:"Metal Hammer", y:2018, check:"Metal Hammer interview (Scott Munro, Mar 2018, on Louder); Wikimetal and Rock and Roll Garage reports"},
+  {who:"Randy Blythe", of:"Lamb of God", band:"lamb-of-god", q:"If it never gets any better than this, I'm okay.",
+   src:"Kerrang!", y:2020, check:"Kerrang! interview (Ian Winwood, Mar 2020); Metal Addicts report"},
+  {who:"Steve Harris", of:"Iron Maiden", band:"iron-maiden", q:"It's about that feeling of trying to be out there fighting for the band",
+   src:"Kerrang!", y:2025, check:"Kerrang! interview (Sam Law, Dec 2025); Blabbermouth report"}
 ];
 
 function quoteOfDay() {
