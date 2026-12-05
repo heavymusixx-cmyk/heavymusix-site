@@ -6,7 +6,7 @@ Runs on GitHub Actions (free). Each run it:
   3. Plans episodes ahead (5-episode buffer) with fair rotation:
        - no band repeats until every band has played, then a new random round
        - no song by a band repeats until all of that band's songs have played
-       - bands Heavy has selected as unsigned picks get guaranteed spots every episode
+       - unsigned bands Heavy has signed up ("signed_up": true) get guaranteed spots every episode
   4. Looks for Heavy's uploaded DJ clips (titles containing E001-01 style codes)
   5. Marks episodes ready when every clip is uploaded, and releases one a week
 Writes show/episodes.json for the website. Python standard library only.
@@ -195,7 +195,8 @@ def plan_episode(n, catalog, bands, state, rng):
     for s in catalog:
         if s["v"] not in bad:
             by_band.setdefault(s["b"], []).append(s["v"])
-    unsigned = sorted(b for b in by_band if bands.get(b, {}).get("unsigned"))
+    # Only unsigned bands Heavy has signed up get the guaranteed spots (owner, Dec 5, 2026); the rest play in the main rotation
+    unsigned = sorted(b for b in by_band if bands.get(b, {}).get("unsigned") and bands.get(b, {}).get("signed_up"))
     picks = []
 
     def next_song(b):
