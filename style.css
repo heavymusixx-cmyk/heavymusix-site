@@ -985,3 +985,12 @@ ul.morenews li .lineup{font-size:.92em;line-height:1.45;overflow-wrap:anywhere}
 .heroquote figcaption{font-size:1rem}
 .heroquote figcaption a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .heroquote .qsrc{white-space:nowrap}
+/* Link tiles (owner, Dec 4, 2026): section-level "go somewhere" choices use the home page tile look.
+   <a class="hm-tile hm-go"> with tile-ico / tile-txt (tile-name, tile-live) / tile-arrow inside. */
+a.hm-go{display:flex;align-items:center;gap:14px;min-height:76px;padding:14px 16px;text-decoration:none;color:inherit}
+a.hm-go:hover,a.hm-go:focus-visible{box-shadow:0 18px 40px -28px rgba(var(--glow),.9)}
+a.hm-go:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+a.hm-go .tile-txt{flex:1}
+a.hm-go:hover .tile-arrow{transform:rotate(-45deg) translate(3px,3px)}
+.gotband{padding:20px 0}
+.gotband .hm-go{max-width:680px}

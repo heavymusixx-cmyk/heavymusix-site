@@ -63,7 +63,10 @@ STYLE = re.search(r'<link rel="stylesheet" href="([^"]+)"', TEMPLATE).group(1)
 RADIO = re.search(r'<script src="(radio\.js[^"]*)"', TEMPLATE).group(1)
 
 
-def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/default.png"):
+GOTBAND = """<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>"""
+
+
+def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/default.png", gotband=True):
     head_nav = HEADER.replace(' class="on" aria-current="page"', "").replace(' class="on"', "")
     if nav:
         head_nav = head_nav.replace(f'<a href="{nav}">', f'<a href="{nav}" class="on" aria-current="page">', 1)
@@ -103,6 +106,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {head_nav}
 <main id="main">
 {body}
+{GOTBAND if gotband else ""}
 </main>
 {FOOTER}
 <script src="hmx.js?v=15"></script>
@@ -478,6 +482,9 @@ for key, b in bands.items():
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <details class="listenbox"{' open' if len(songs) <= 3 else ''}><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> Listen: {len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</summary>
   <ul class="songs">{song_list}</ul></details>
+  </div></section>
+{GOTBAND}
+<section><div class="wrap">
   {tour_html}
   {disc_html}
   {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:3]) + '</ul>' + (('<details class="morebox"><summary>More ' + esc(b['name']) + ' news</summary><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[3:8]) + '</ul></details>') if len(story_bands.get(key, [])) > 3 else '')) if story_bands.get(key) else ''}
@@ -519,7 +526,7 @@ for key, b in bands.items():
     if _tour_up:
         ld["event"] = [tour_event(b["name"], t) for t in _tour_up[:20]]
     page(f"bands/{key}.html", title,
-         cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))])
+         cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))], gotband=False)
     pages.append((f"bands/{key}.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- radio show episodes
@@ -622,7 +629,7 @@ events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["b
           for s in shows[:40]]
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",
-     body, nav="arizona-metal-shows.html", ld=events or None)
+     body.replace("</section>", "</section>\n" + GOTBAND, 1), nav="arizona-metal-shows.html", ld=events or None, gotband=False)
 pages.append(("arizona-metal-shows.html", TODAY.isoformat()))
 
 shutil.rmtree("genres", ignore_errors=True)   # genre pages retired Nov 21, 2026; old links land on 404.html, which sends them to Find a band
