@@ -1000,3 +1000,10 @@ a.hm-go:hover .tile-arrow{transform:rotate(-45deg) translate(3px,3px)}
 .go-tiles .tile-name{font-size:19px;line-height:1.1}
 .go-tiles .tile-arrow{width:9px;height:9px;margin-right:2px}
 @media (min-width:700px){.go-tiles{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
+/* "Why HeavyMusix?" for bands (owner, Dec 4, 2026: "make it eye pleasing") */
+nav.main a.navhot{display:flex;align-items:center;gap:10px;margin:6px 0;padding:10px 12px;color:var(--bone);font:400 21px/1.1 var(--display);font-stretch:normal;background:linear-gradient(100deg,rgba(var(--glow),.28),rgba(0,0,0,.25));border:1px solid var(--blood-text);border-left:4px solid var(--blood-text);border-radius:2px}
+nav.main a.navhot:hover,nav.main a.navhot.on{background:linear-gradient(100deg,rgba(var(--glow),.45),rgba(0,0,0,.2));border-bottom-color:var(--blood-text)}
+nav.main a.navhot .hot-ico{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--blood);color:#fff;font-size:17px}
+nav.main a.navhot .hot-sub{margin-left:auto;font:600 12px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;color:var(--blood-text)}
+a.foothot{display:inline-block;margin:4px 0 2px;color:var(--bone);font:400 19px/1.2 var(--display);text-decoration:none;border-bottom:2px solid var(--blood-text)}
+.btn.btn-why{font-family:var(--display);font-size:19px;box-shadow:0 10px 26px -14px rgba(var(--glow),.95)}
