@@ -978,3 +978,10 @@ ul.morenews .wsrc{font-size:14px;color:var(--bone-dim)}
 
 /* Album lineups on band pages (owner, Dec 4, 2026): who played on each album. Full text color for AA contrast. */
 ul.morenews li .lineup{font-size:.92em;line-height:1.45;overflow-wrap:anywhere}
+/* Metal hero quote card (owner, Dec 4, 2026) */
+.heroquote{margin:0 0 10px}
+.heroquote blockquote{margin:0;padding:0 0 0 14px;border-left:4px solid var(--blood-text)}
+.heroquote blockquote p{font-family:"Pirata One","Metal Mania",serif;font-size:clamp(1.4rem,5vw,2rem);line-height:1.25;margin:0 0 8px}
+.heroquote figcaption{font-size:1rem}
+.heroquote figcaption a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.heroquote .qsrc{white-space:nowrap}

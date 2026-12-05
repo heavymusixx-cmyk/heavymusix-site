@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=97">
+<link rel="stylesheet" href="style.css?v=98">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -102,6 +102,15 @@
     <p class="tile-foot"><a class="btn ghost" href="album-anniversaries.html" id="hist-more">Album anniversaries</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
+  <details class="hm-tile" name="hmtile" id="t-quote">
+   <summary><span class="tile-ico" aria-hidden="true">&#10077;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal hero quote</span><span class="tile-live" id="live-t-quote">Words from the legends</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <h3 class="sub">Today&rsquo;s metal hero quote</h3>
+    <div id="homequote"><p class="muted">Loading today&rsquo;s quote&hellip;</p></div>
+    <p class="wupd">Every quote is checked word for word against the original interview and a second source.</p>
+    <p class="tile-foot"><button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
   <details class="hm-tile" name="hmtile" id="t-tips">
    <summary><span class="tile-ico" aria-hidden="true">&#9874;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Tips for bands</span><span class="tile-live" id="live-t-tips">3 new tips every day</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
@@ -158,7 +167,7 @@
 })();
 </script>
 <script src="history.js?v=1"></script>
-<script src="tips.js?v=6"></script><script>renderTipOfDay(document.getElementById("hometip"),true);(function(){var c=document.querySelectorAll('#hometip .tipday');for(var i=1;i<c.length;i++){var t=c[i],h3=t.querySelector('h3'),d=document.createElement('details');d.className='tipmore';var s=document.createElement('summary');s.textContent=h3?h3.textContent:'More';d.appendChild(s);Array.prototype.slice.call(t.querySelectorAll('p')).forEach(function(p){if(!p.classList.contains('tipcat'))d.appendChild(p);});t.replaceWith(d);}})()</script>
+<script src="quotes.js?v=1"></script><script>renderQuoteOfDay(document.getElementById("homequote"),document.getElementById("live-t-quote"))</script><script src="tips.js?v=6"></script><script>renderTipOfDay(document.getElementById("hometip"),true);(function(){var c=document.querySelectorAll('#hometip .tipday');for(var i=1;i<c.length;i++){var t=c[i],h3=t.querySelector('h3'),d=document.createElement('details');d.className='tipmore';var s=document.createElement('summary');s.textContent=h3?h3.textContent:'More';d.appendChild(s);Array.prototype.slice.call(t.querySelectorAll('p')).forEach(function(p){if(!p.classList.contains('tipcat'))d.appendChild(p);});t.replaceWith(d);}})()</script>
 <script>
 (function(){
   var el=document.getElementById('tihist'); if(!el||!window.HISTORY) return;
