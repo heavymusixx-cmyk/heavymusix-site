@@ -98,7 +98,9 @@
   ],
   "country_checked": "2026-12-01",
   "tour": [],
-  "tour_checked": "2026-12-01"
+  "tour_checked": "2026-12-01",
+  "official": "https://www.facebook.com/jobforacowboy",
+  "official_ok": true
  },
  "aggression": {
   "name": "Aggression",
@@ -3978,7 +3980,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.facebook.com/thefaceless",
+  "official_ok": true
  },
  "power-trip": {
   "name": "Power Trip",
@@ -4109,7 +4113,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.facebook.com/lazarusad",
+  "official_ok": true
  },
  "vision-of-disorder": {
   "name": "Vision Of Disorder",
@@ -10992,7 +10998,9 @@
    }
   ],
   "tour_checked": "2026-11-29",
-  "country_checked": "2026-12-04"
+  "country_checked": "2026-12-04",
+  "official": "https://www.ladrones.mx",
+  "official_ok": true
  },
  "bullet-for-my-valentine": {
   "name": "Bullet For My Valentine",
@@ -11419,7 +11427,9 @@
    }
   ],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://www.mastodonrocks.com",
+  "official_ok": true
  },
  "no-cure": {
   "name": "NO CURE",
