@@ -308,6 +308,24 @@ with open("feed.xml", "w", encoding="utf-8") as f:
 </rss>
 """)
 
+# Metal hero quotes (owner, Dec 4, 2026): cross-checked quotes from quotes.js, also shown on that band's page.
+QUOTES = js_data("quotes.js", "QUOTES")
+band_quotes = {}
+for _q in QUOTES:
+    if _q.get("band"):
+        band_quotes.setdefault(_q["band"], []).append(_q)
+
+
+def quote_html(q, link_band=True):
+    _of = q.get("of") or ""
+    if _of and link_band and q.get("band"):
+        _of = f'<a href="bands/{esc(q["band"])}.html">{esc(_of)}</a>'
+    else:
+        _of = esc(_of)
+    return (f'<figure class="heroquote"><blockquote><p>&ldquo;{esc(q["q"])}&rdquo;</p></blockquote>'
+            f'<figcaption>&mdash; {esc(q["who"])}{", " + _of if _of else ""} <span class="qsrc">({esc(q["src"])}, {esc(str(q["y"]))})</span></figcaption></figure>')
+
+
 # ---------------------------------------------------------------- bands
 # No genre labels anywhere on the site (owner, Nov 21, 2026): it's metal, period.
 
@@ -464,6 +482,7 @@ for key, b in bands.items():
   {disc_html}
   {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:3]) + '</ul>' + (('<details class="morebox"><summary>More ' + esc(b['name']) + ' news</summary><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[3:8]) + '</ul></details>') if len(story_bands.get(key, [])) > 3 else '')) if story_bands.get(key) else ''}
   {hist_html}
+  {('<h2 class="sub">' + esc(b['name']) + ' in their own words</h2>' + ''.join(quote_html(q, False) for q in band_quotes.get(key, [])) + '<p class="wupd"><a href="quotes.html">More metal hero quotes</a></p>') if band_quotes.get(key) else ''}
   {more_place}
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this band</button></div>
   <details class="followbox"><summary>In {esc(b['name'])}? Add the HeavyMusix Radio badge to your site</summary>
@@ -736,6 +755,20 @@ if True:
          extra_head="" if az_tour else '<meta name="robots" content="noindex, follow">')
     if az_tour:
         pages.append(("arizona-metal-tours.html", TODAY.isoformat()))
+
+# ---------------------------------------------------------------- metal hero quotes page (owner, Dec 4, 2026)
+_qbody = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">In their own words</p>
+  <h1>Metal hero quotes</h1>
+  <p class="lead">Words from the legends of metal. A new one leads the home page every day.</p>
+  <p>The web is full of fake metal quotes. Every quote here is checked word for word against the original interview and a second source, with who said it, where and when.</p>
+  {''.join(quote_html(q) for q in QUOTES)}
+  <div class="btns"><a class="btn ghost" href="index.html#t-quote">Today&rsquo;s quote</a> <a class="btn ghost" href="bands.html">Find a band</a></div>
+</div></section>"""
+page("quotes.html", "Metal hero quotes: real words from metal legends | HeavyMusix",
+     cut("Real quotes from metal legends like Lemmy and Bruce Dickinson, each checked against the original interview and a second source.", 158),
+     _qbody, nav="news.html")
+pages.append(("quotes.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
