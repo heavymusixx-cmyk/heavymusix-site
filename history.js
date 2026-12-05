@@ -140,5 +140,11 @@ var HISTORY = {
     {year: 1983, type: "Album", text: "Accept release \"Balls to the Wall\" on RCA, their first album to chart in the US and their only one to go gold there.", band: "accept", source: "This Day in Metal, Wikipedia"},
     {year: 2025, type: "Album", text: "Norway's Blood Red Throne release their twelfth album, \"Siltskin\", on Soulseller Records.", band: "", source: "Chaoszine, Loudwire"},
     {year: 2025, type: "Album", text: "TesseracT release \"Radar\", a concert film and live album of their sold-out Radar Festival 2024 set in Manchester, on Kscope.", band: "", source: "Everblack, Loudwire"}
+  ],
+  "12-06": [
+    {year: 1956, type: "Born", text: "Randy Rhoads is born. The Quiet Riot co-founder went on to play guitar and co-write Ozzy Osbourne's first two solo albums, \"Blizzard of Ozz\" and \"Diary of a Madman\", before his death in 1982.", band: "ozzy-osbourne", source: "This Day in Metal, Top Tune Tales"},
+    {year: 1994, type: "Album", text: "Symphony X release their self-titled debut album on Zero Corporation in Japan.", band: "symphony-x", source: "This Day in Metal, Wikipedia"},
+    {year: 1997, type: "Event", text: "Metallica's \"Reload\" is the No. 1 album in the United States.", band: "metallica", source: "iHeartRadio, Top Tune Tales"},
+    {year: 2005, type: "Album", text: "Korn release \"See You on the Other Side\", their first album without founding guitarist Brian \"Head\" Welch. It debuts at No. 3 in the US.", band: "", source: "This Day in Metal, Wikipedia, iHeartRadio"}
   ]
 };

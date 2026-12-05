@@ -53,6 +53,7 @@ var SHOWS = [
   {date:"2027-03-23", bands:"The Plot In You, The Devil Wears Prada, 156/Silence", venue:"Arizona Financial Theatre", city:"Phoenix"},
   {date:"2027-03-30", bands:"Týr, Dynazty, Dominum, Edge of Paradise", venue:"Nile Theater", city:"Mesa"},
   {date:"2027-04-02", bands:"Dayseeker, Fit For A King, Rain City Drive, Colorblind", venue:"Arizona Financial Theatre", city:"Phoenix"},
+  {date:"2027-04-02", bands:"Extermination Dismemberment, Organectomy, Vomit Forth, NecroticGoreBeast", venue:"Nile Theater", city:"Mesa"},
   {date:"2027-04-13", bands:"Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand", venue:"Nile Theater", city:"Mesa"},
   {date:"2027-04-24", bands:"President, Holding Absence, SACE6, Ando San", venue:"Arizona Financial Theatre", city:"Phoenix"},
   {date:"2027-04-26", bands:"Iron Maiden", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},

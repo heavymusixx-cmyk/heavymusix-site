@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-05",
+    tag: "Arizona",
+    title: "Coming to Arizona: Extermination Dismemberment and Organectomy close the \"Slam Invasion Tour\" in Mesa on April 2",
+    text: [
+      "The brutal end of the underground has a date in the Valley. The \"Slam Invasion Tour\" wraps up on Friday, April 2, 2027 in Mesa, downstairs at the Nile Theater (the room called The Underground), with Belarus's Extermination Dismemberment and New Zealand's Organectomy sharing the top of the bill.",
+      "Vomit Forth from the US and Canada's NecroticGoreBeast open every night. The run is 25 dates long, starting March 4 at the Constellation Room in Santa Ana, California, then heading up the West Coast, across to Denver, Chicago, Cleveland, Brooklyn and Washington, D.C., down through Florida and Texas, and into Albuquerque the night before Mesa.",
+      "Tickets went on sale Friday, December 4. Some tour posters list the last stop as \"Phoenix\", but the show is at the Nile in Mesa. It is already on the HeavyMusix Arizona show calendar.",
+      "Source: ThePRP, Chaoszine, The Mosh, Songkick"
+    ]
+  },
+  {
+    date: "2026-12-05",
+    tag: "Releases",
+    title: "Breaking Benjamin announce \"Endless\", their first album in nine years, for March 19, and share \"Through The White\"",
+    text: [
+      "The wait is almost over. Breaking Benjamin will release \"Endless\" on March 19, 2027 through BMG, their first album of all-new songs since \"Ember\" in 2018. The band shared a new song, \"Through The White\", with the announcement.",
+      "The record has 12 songs, and it includes the two singles fans already know: \"Awaken\", the band's first new music in five years, and \"Something Wicked\", which went to No. 1 on Billboard's Mainstream Rock Airplay chart. Frontman Benjamin Burnley says the band are very proud of it.",
+      "Before the album lands, the band hit US arenas: a 16-date run from February 16 in Cedar Rapids, Iowa to March 12 in Atlantic City, with Starset, P.O.D. and Filter. There is no Arizona date on this leg.",
+      "Source: Consequence, SLR Magazine, Loudwire"
+    ]
+  },
+  {
+    date: "2026-12-05",
+    tag: "News",
+    title: "Raven have 30 to 35 songs written for their 16th album and aim to release it by the end of 2027",
+    text: [
+      "More than 50 years in, Raven are still writing like a hungry young band. Raven bassist and singer John Gallagher told TotalRock, backstage in Worthing on the band's UK tour with Girlschool, that the band have around 30 to 35 new songs and will cut them down to 11 or 12, plus a bonus track for Japan.",
+      "Drummer Mike Heller is finishing a big recording studio at his home in San Antonio, Texas. Drums are planned for January 2027, and Gallagher heads to Texas in February to help pick the songs. The target is a release by the end of 2027.",
+      "It would be the band's first full album since \"All Hell's Breaking Loose\" in 2023. Gallagher, 68, is back on the road after emergency brain surgery in August 2025 that forced Raven to postpone a European tour.",
+      "Source: Blabbermouth, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-05",
+    tag: "Throwback",
+    title: "On this day in metal: Accept release \"Balls to the Wall\" (1983)",
+    text: [
+      "On December 5, 1983, Germany's Accept released their fifth album, \"Balls to the Wall\", on RCA. Its title track became the band's signature song and one of the great fist-in-the-air anthems of the decade.",
+      "Udo Dirkschneider sang, Wolf Hoffmann and Herman Frank played guitar, Peter Baltes played bass and Stefan Kaufmann drummed. The record was made at Dierks Studios in Germany and mixed by Michael Wagener.",
+      "It gave Accept their first US chart entry, peaking at No. 74 on the Billboard 200, and it went on to become their only album certified gold in the United States.",
+      "Source: This Day in Metal, Wikipedia"
+    ]
+  },
+  {
     date: "2026-12-04",
     tag: "Arizona",
     title: "Coming to Arizona: Dayseeker bring the \"Creature in the Black Night\" tour to Phoenix on April 2, with Fit For A King",
