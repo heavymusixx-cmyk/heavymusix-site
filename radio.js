@@ -210,11 +210,17 @@
       '<button type="button" class="now-btn now-main" data-act="toggle" aria-label="Stop" title="Stop">&#9632;&#xFE0E;</button>' +
       '<button type="button" class="now-btn" data-act="next" aria-label="Forward" title="Forward">&#9197;&#xFE0E;</button>' +
       (POPOUT ? '' : '<button type="button" class="now-btn" data-act="size" aria-label="Full size video" title="Full">&#10530;&#xFE0E;</button>') +
-      '<a class="now-btn now-ytm" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener" aria-label="Open the HeavyMusix Radio playlist in the YouTube Music app (opens a new tab)" title="YouTube Music app">&#9835;&#8599;&#xFE0E;</a>' +
+      '<button type="button" class="now-btn now-more" data-act="more" aria-expanded="false" aria-controls="hmx-more" aria-label="More options" title="More">&#8943;&#xFE0E;</button>' +
       '<button type="button" class="now-btn now-off" data-act="off" aria-label="Turn the radio off" title="Off">&#10005;&#xFE0E;</button>' +
       '</div>' +
+      /* Owner, Dec 4, 2026 (question 3, option 1): the YouTube Music app link lives under "More", not as its own button. */
+      '<div class="dock-more" id="hmx-more" hidden><a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Keeps playing when your phone locks. Opens YouTube.</span></div>' +
       '<div class="dock-video"><div id="hmx-yt"></div></div>';
-    d.addEventListener('click', function(e){ var t = e.target.closest('.now-btn'); if (t) act(t.dataset.act); });
+    d.addEventListener('click', function(e){
+      var t = e.target.closest('.now-btn'); if (!t) return;
+      if (t.dataset.act === 'more'){ var m = d.querySelector('.dock-more'), open = m.hidden; m.hidden = !open; t.setAttribute('aria-expanded', open ? 'true' : 'false'); return; }
+      act(t.dataset.act);
+    });
     document.body.appendChild(d);
     if (!POPOUT){ makeDraggable(d); markHome(); }
     syncControls();
@@ -252,7 +258,7 @@
     var bar = d.querySelector('.dock-bar'), start = null;
     try { var saved = JSON.parse(localStorage.getItem('hmxDockPos') || 'null'); if (saved && saved[1] > 60) place(d, saved[0], saved[1]); } catch (x) {}   // phones and computers remember where the fan put it
     bar.addEventListener('pointerdown', function(e){
-      if (e.target.closest('.dock-btn, .now-btn')) return;
+      if (e.target.closest('.dock-btn, .now-btn, .dock-more')) return;
       var r = d.getBoundingClientRect();
       start = {dx: e.clientX - r.left, dy: e.clientY - r.top};
       d.classList.add('dragging');

@@ -1007,3 +1007,9 @@ nav.main a.navhot .hot-ico{display:grid;place-items:center;flex:none;width:32px;
 nav.main a.navhot .hot-sub{margin-left:auto;font:600 12px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;color:var(--blood-text)}
 a.foothot{display:inline-block;margin:4px 0 2px;color:var(--bone);font:400 19px/1.2 var(--display);text-decoration:none;border-bottom:2px solid var(--blood-text)}
 .btn.btn-why{font-family:var(--display);font-size:19px;box-shadow:0 10px 26px -14px rgba(var(--glow),.95)}
+/* Radio "More" menu (owner, Dec 4, 2026): YouTube Music app link tucked away here */
+#hmx-dock .dock-more{display:flex;flex-direction:column;gap:4px;padding:10px 12px;background:#0b0a0a;border-top:1px solid #2a2324;border-bottom:1px solid #2a2324}
+#hmx-dock .dock-more[hidden]{display:none}
+#hmx-dock .dock-more-link{color:var(--bone);font-size:15px;text-decoration:none;font-weight:700}
+#hmx-dock .dock-more-link:hover,#hmx-dock .dock-more-link:focus-visible{color:var(--blood-text);text-decoration:underline}
+#hmx-dock .dock-more-note{color:var(--steel);font-size:12px}
