@@ -1,5 +1,5 @@
 {
- "_about": "New songs for Heavy to review (Liquid Metal + Full Metal Jackie scout). Owner's rule, Nov 24, 2026: add_songs.py sends up to 5 a day to the private \"HeavyMusix New Songs\" review playlist, never into HeavyMusix Radio; Heavy adds keepers to HeavyMusix Radio and deletes the rest himself. Each song is sent only once, ever: this file is the history, so a song he deleted is never sent again. status: queued, sent (to review), added (older: went straight into Radio before Nov 24), already_there, duplicate, not_found, failed, held_roots. (One-time move of 59 robot-added songs from Radio to review finished Nov 26, 2026; that step was removed.)",
+ "_about": "New songs for Heavy to review (Liquid Metal + Full Metal Jackie scout). Owner's rule, Nov 24, 2026: add_songs.py sends up to 5 a day to the private \"HeavyMusix New Songs\" review playlist, never into HeavyMusix Radio; Heavy adds keepers to HeavyMusix Radio and deletes the rest himself. Each song is sent only once, ever: this file is the history, so a song he deleted is never sent again. status: queued, sent (to review), added (older: went straight into Radio before Nov 24), already_there, duplicate, not_found, failed, held_roots. (One-time move of 59 robot-added songs from Radio to review finished Nov 26, 2026; that step was removed.) Status \"cleared\" (owner, Dec 2, 2026): old backlog the owner cleared without review; never sent and never re-queued. Status \"waiting\": held back by the 2-songs-per-band-per-week limit; the scout moves it to \"queued\" in a later week. add_songs.py sends only \"queued\"/\"failed\".",
  "songs": [
   {
    "band": "Machine Head",
@@ -675,92 +675,197 @@
   {
    "band": "Praying Mantis",
    "song": "Children of Earth",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Prong",
    "song": "The Banner",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Slipknot",
    "song": "Arsenal",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Spiritual Chaos",
    "song": "Scorched Words",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Starkill",
    "song": "Hanging Up My Halo",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Suffer the Nine",
    "song": "Inferno of Deceit",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Terror",
    "song": "Still Suffer",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "The adamhar",
    "song": "Everything hurts",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Tony Iommi & Jorn",
    "song": "World Alone",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trauma",
    "song": "The Day All Hell Broke Loose",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "Devour Your Dreams",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "Paradise Of Sinners",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "The Haunting Never Ends",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "The Agony",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "Blackout The Dawn",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "Serpent In The Flame",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Trivium",
    "song": "Death Throes",
-   "status": "queued"
+   "status": "cleared"
   },
   {
    "band": "Turnstile",
    "song": "BIRDS",
-   "status": "queued"
+   "status": "cleared"
+  },
+  {
+   "band": "Comeback Kid",
+   "song": "Chosen Hell",
+   "status": "queued",
+   "src": "Full Metal Jackie",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Prong",
+   "song": "New Commission",
+   "status": "queued",
+   "src": "Full Metal Jackie",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Fear Factory",
+   "song": "Roboticist",
+   "status": "queued",
+   "src": "Full Metal Jackie",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Hatebreed",
+   "song": "Make the Demons Obey",
+   "status": "queued",
+   "src": "Full Metal Jackie",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Disfear",
+   "song": "A Circle of Disease",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Konvent",
+   "song": "Firesky",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "BESOTTEN",
+   "song": "Bloodcairn",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Wayfarer",
+   "song": "The Dusklands",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Mother of Graves",
+   "song": "Wingless Soul",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "New World Man",
+   "song": "Devil Time",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Enslaved",
+   "song": "I Am Ice",
+   "status": "queued",
+   "src": "Bandcamp Daily",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Avslut",
+   "song": "Death of Hope",
+   "status": "queued",
+   "src": "Label: Season of Mist",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Void Sector Zero",
+   "song": "Ammutseba",
+   "status": "queued",
+   "src": "Label: Season of Mist",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Extermination Dismemberment",
+   "song": "Death Itself",
+   "status": "queued",
+   "src": "Label: Unique Leader",
+   "week": "2026-12-05"
+  },
+  {
+   "band": "Vulvodynia",
+   "song": "Twin Tyrants",
+   "status": "queued",
+   "src": "Label: Unique Leader",
+   "week": "2026-12-05"
   }
  ]
 }
