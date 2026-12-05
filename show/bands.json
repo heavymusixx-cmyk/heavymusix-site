@@ -1344,7 +1344,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Sepultura came roaring out of Belo Horizonte, Minas Gerais, in 1984, with brothers Max and Igor Cavalera at the core of the early lineup alongside bassist Paulo Jr. Beneath the Remains in 1989 and Arise in 1991 put a Brazilian band at the front of the world's fastest, angriest metal. Chaos A.D. and Roots then slowed the tempo and dug in, mixing pounding Brazilian percussion into crushing riffs. With Derrick Green on the mic from Against onward and Andreas Kisser on lead guitar, they cut 15 studio albums through Quadra in 2020, then played their final show in Sao Paulo on November 7, 2026.",
-  "songs": 2,
+  "songs": 3,
   "albums": [
    {
     "t": "Morbid Visions",
@@ -8864,7 +8864,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Started in 2005 by guitarist Misha 'Bulb' Mansoor in Bethesda, Maryland, Periphery became one of modern metal's most influential guitar bands. Mansoor, Jake Bowen and Mark Holcomb stack extended-range guitars into lurching, polyrhythmic riffs, while drummer Matt Halpern locks it down and singer Spencer Sotelo swings from soaring clean hooks to raw screams. The self-titled 2010 debut built a huge online following, and Periphery II, the two-part Juggernaut and Periphery IV: Hail Stan pushed them to the front of the pack. Periphery V: Djent Is Not a Genre followed in 2023.",
-  "songs": 25,
+  "songs": 26,
   "albums": [
    {
     "t": "Periphery",
@@ -12167,5 +12167,93 @@
   ],
   "tour_checked": "2026-12-01",
   "country_checked": "2026-12-01"
+ },
+ "poison-the-well-official": {
+  "name": "POISON THE WELL (OFFICIAL)",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "uabb-tv": {
+  "name": "UABB TV",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "decessus": {
+  "name": "Decessus",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "architects": {
+  "name": "Architects",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "converge": {
+  "name": "Converge",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "corrosion-of-conformity": {
+  "name": "Corrosion of Conformity",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "cro-mags": {
+  "name": "Cro-Mags",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "flotsam-and-jetsam": {
+  "name": "Flotsam and Jetsam",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 2
  }
 }
