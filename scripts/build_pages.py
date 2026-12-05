@@ -411,7 +411,7 @@ for key, b in bands.items():
                   + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:4])
                   + "</ul>") if _same_place and _more_title else ""
     if b.get("region") == "Arizona":   # Arizona bands always point to the local scene (owner, Dec 1, 2026)
-        more_place += '<div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal scene</a><a class="btn ghost" href="arizona-metal-shows.html">Arizona shows this week</a></div>'
+        more_place += '<div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="arizona.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona metal scene</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="arizona-metal-shows.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows this week</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>'
     _hist = sorted(band_history.get(key, []), key=lambda t: (t[0] != TODAY.strftime("%m-%d"), t[1].get("year", 0)))   # today's moment first
     hist_html = ('<h2 class="sub">' + esc(b['name']) + ' in metal history</h2><ul class="morenews">'
                  + "".join(f'<li><a href="history/{esc(hk)}.html">{"On this day: " if hk == TODAY.strftime("%m-%d") else ""}{esc(datetime.date(2000, *map(int, hk.split("-"))).strftime("%B %-d"))}, {h.get("year", "")}</a>'
@@ -498,7 +498,7 @@ for key, b in bands.items():
     <pre class="snippet">&lt;a href="{SITE}bands/{esc(key)}.html"&gt;&lt;img src="{SITE}assets/badge.svg" alt="Played on HeavyMusix Radio" width="240" height="64"&gt;&lt;/a&gt;</pre>
   </details>
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
-  <div class="btns"><a class="btn ghost" href="bands.html">Find another band</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find another band</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
   {official_html}
 </div></section>"""
     # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
@@ -541,7 +541,7 @@ for e in live:
   <button type="button" class="btn playep" data-n="{e['n']}">&#9654;&#xFE0E; Play Show #{e['n']}</button>
   <h2 class="sub">Track list</h2>
   <ol class="tracks">{tracks}</ol>
-  <div class="btns"><a class="btn ghost" href="show.html">All episodes</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="show.html"><span class="tile-ico" aria-hidden="true">&#9835;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">All episodes</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
     names = ", ".join(dict.fromkeys(s["band"] for s in e.get("songs", [])))
     page(f"episodes/{e['n']}.html", f"{e['title']} | HeavyMusix Radio",
@@ -612,7 +612,7 @@ body = f"""<section class="hero"><div class="wrap">
   {show_rows(later[:10])}
   {('<details class="morebox"><summary>Show ' + str(len(later) - 10) + ' more shows</summary>' + show_rows(later[10:]) + '</details>') if len(later) > 10 else ''}
   <p class="wupd">Playing a show in Arizona? Send the details to info@heavymusix.com.</p>
-  <div class="btns"><a class="btn ghost" href="arizona.html">Arizona metal news</a><a class="btn ghost" href="arizona-metal-tours.html">Tours coming to Arizona</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="arizona.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona metal news</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="arizona-metal-tours.html"><span class="tile-ico" aria-hidden="true">&#9992;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Tours coming to Arizona</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
 events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["bands"],
            "startDate": s["date"], "endDate": s["date"],
@@ -733,7 +733,7 @@ if True:
   <p class="lead">Classic and modern metal records hitting big birthdays this year, from bands on HeavyMusix Radio. Every album and year is checked against multiple sources.</p>
   {wk_html}
   {yr_html or '<p>Album years are being added and double-checked band by band. Check back soon.</p>'}
-  <div class="btns"><a class="btn ghost" href="bands.html">Find a band</a><a class="btn ghost" href="index.html#t-hist">Today in metal history</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find a band</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="index.html#t-hist"><span class="tile-ico" aria-hidden="true">&#8987;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Today in metal history</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
     page("album-anniversaries.html", f"Metal album anniversaries {TODAY.year}" + (f": {ann_count} albums hitting big birthdays" if ann_count else "") + " | HeavyMusix",
          cut(f"Metal albums hitting big birthdays in {TODAY.year}, from bands on HeavyMusix Radio.", 158), body, nav="news.html",
@@ -754,7 +754,7 @@ if True:
   <h1>Metal tours coming to Arizona</h1>
   <p class="lead">Announced tour dates in Phoenix, Tempe, Tucson and the rest of Arizona from bands on HeavyMusix Radio, months ahead. Dates are checked against the band and the venue; always confirm with the venue before you go.</p>
   {('<ul class="morenews">' + rows + '</ul>') if rows else '<p>Tour dates are being added and checked band by band. Meanwhile, see this week&rsquo;s shows.</p>'}
-  <div class="btns"><a class="btn ghost" href="arizona-metal-shows.html">Metal shows this week</a><a class="btn ghost" href="arizona.html">Arizona metal scene</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="arizona-metal-shows.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal shows this week</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="arizona.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona metal scene</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
     page("arizona-metal-tours.html", "Metal tours coming to Phoenix and Arizona" + (f": {len(az_tour)} dates" if az_tour else "") + " | HeavyMusix",
          cut("Upcoming metal tour dates in Arizona" + (f": {', '.join(n for _, n, _, _ in az_tour[:4])} and more." if az_tour else " from bands on HeavyMusix Radio."), 158), body, nav="arizona-metal-shows.html",
@@ -770,7 +770,7 @@ _qbody = f"""<section class="hero"><div class="wrap">
   <p class="lead">Words from the legends of metal. A new one leads the home page every day.</p>
   <p>The web is full of fake metal quotes. Every quote here is checked word for word against the original interview and a second source, with who said it, where and when.</p>
   {''.join(quote_html(q) for q in QUOTES)}
-  <div class="btns"><a class="btn ghost" href="index.html#t-quote">Today&rsquo;s quote</a> <a class="btn ghost" href="bands.html">Find a band</a></div>
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="index.html#t-quote"><span class="tile-ico" aria-hidden="true">&#10077;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Today&rsquo;s quote</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find a band</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
 page("quotes.html", "Metal hero quotes: real words from metal legends | HeavyMusix",
      cut("Real quotes from metal legends like Lemmy and Bruce Dickinson, each checked against the original interview and a second source.", 158),

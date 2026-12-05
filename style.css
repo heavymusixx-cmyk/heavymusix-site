@@ -994,3 +994,9 @@ a.hm-go .tile-txt{flex:1}
 a.hm-go:hover .tile-arrow{transform:rotate(-45deg) translate(3px,3px)}
 .gotband{padding:20px 0}
 .gotband .hm-go{max-width:680px}
+.go-tiles{grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:10px;margin:18px 0}
+.go-tiles .hm-go{min-height:60px;padding:10px 12px;gap:10px}
+.go-tiles .tile-ico{width:34px;height:34px;font-size:17px}
+.go-tiles .tile-name{font-size:19px;line-height:1.1}
+.go-tiles .tile-arrow{width:9px;height:9px;margin-right:2px}
+@media (min-width:700px){.go-tiles{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
