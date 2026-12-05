@@ -723,10 +723,13 @@ if True:
     if this_week:
         wk_html = ('<h2 class="sub">Turning a big number this week</h2><ul class="morenews">'
                    + "".join(_alb_li(n, k, a, f' &middot; {age} years on {md.strftime("%B %-d")}') for md, age, n, k, a in sorted(this_week)) + '</ul>')
-    yr_html = "".join(
-        f'<h2 class="sub">{age} years old in {TODAY.year}</h2><ul class="morenews">'
-        + "".join(_alb_li(n, k, a) for n, k, a in sorted(this_year[age], key=lambda t: (not t[2].get("top"), t[0].lower())))
-        + '</ul>' for age in sorted(this_year, reverse=True))
+    ALB_SHOW = 5   # owner's standard: long lists show a sensible amount at a time, the rest behind "Show more"
+    def _alb_group(age):
+        rows = [_alb_li(n, k, a) for n, k, a in sorted(this_year[age], key=lambda t: (not t[2].get("top"), t[0].lower()))]
+        more = (f'<details class="morebox"><summary>Show {len(rows) - ALB_SHOW} more {age}-year-old albums</summary><ul class="morenews">'
+                + "".join(rows[ALB_SHOW:]) + '</ul></details>') if len(rows) > ALB_SHOW + 1 else ''
+        return f'<h2 class="sub">{age} years old in {TODAY.year}</h2><ul class="morenews">' + "".join(rows[:ALB_SHOW] if more else rows) + '</ul>' + more
+    yr_html = "".join(_alb_group(age) for age in sorted(this_year, reverse=True))
     body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Album anniversaries</p>
   <h1>{('Metal albums turning ' + ', '.join(str(x) for x in sorted(this_year)[:3]) + (' and more' if len(this_year) > 3 else '') + ' in ' + str(TODAY.year)) if this_year else 'Metal album anniversaries'}</h1>

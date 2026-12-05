@@ -164,6 +164,10 @@ try:
     inf = json.load(open("show/songinfo.json", encoding="utf-8"))
     noc = sorted({bnd[s["b"]]["name"] for s in cat if s["b"] in bnd and not bnd[s["b"]].get("country")})
     noy = sum(1 for s in cat if not inf.get(s["v"], {}).get("y"))
+    # YouTube channel names that slipped in as band names ("BAND (OFFICIAL)", "XYZ TV", "... - Topic", VEVO)
+    chan = sorted({v["name"] for v in bnd.values() if v.get("songs") and re.search(r"\bofficial\b|\bTV\b|- Topic$|VEVO|\brecords\b", v.get("name", ""), re.I)})
+    if chan:
+        problems.append("Band names that look like YouTube channel names (add the right band to ALIASES or UPLOADERS in scripts/show.py): " + "; ".join(chan[:10]))
     notes.append(f"Radio scroll: {noy} of {len(cat)} songs have no year yet; {len(noc)} bands have no country yet"
                  + (": " + ", ".join(noc[:15]) if noc else "") + ".")
 except Exception as e:

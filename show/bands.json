@@ -5120,7 +5120,7 @@
   "name": "Walls Of Blood",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Canada",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -5135,7 +5135,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-05"
  },
  "death": {
   "name": "Death",
@@ -8803,9 +8804,9 @@
  },
  "up-front": {
   "name": "Up Front",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "New York City",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -8823,13 +8824,14 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-05"
  },
  "unburier": {
   "name": "Unburier",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": true,
   "links": {},
@@ -8853,7 +8855,8 @@
   "tour": [],
   "tour_checked": "2026-11-29",
   "official": "https://unburier.bandcamp.com/",
-  "official_ok": true
+  "official_ok": true,
+  "country_checked": "2026-12-05"
  },
  "periphery": {
   "name": "Periphery",
@@ -9933,9 +9936,9 @@
  },
  "black-spikes": {
   "name": "Black Spikes",
-  "city": "",
+  "city": "Vilnius",
   "region": "",
-  "country": "",
+  "country": "Lithuania",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -9958,7 +9961,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-05"
  },
  "boundaries": {
   "name": "Boundaries",
@@ -11529,8 +11533,8 @@
  "no-cure": {
   "name": "NO CURE",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "Alabama",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -11590,7 +11594,8 @@
     "venue": "Troxy"
    }
   ],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-05"
  },
  "nathan-cejas": {
   "name": "Nathan Cejas",
@@ -11818,7 +11823,7 @@
   "name": "thrown",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -11883,7 +11888,8 @@
     "venue": "Troxy"
    }
   ],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-05"
  },
  "darkesthourdudes": {
   "name": "darkesthourdudes",
@@ -12168,16 +12174,17 @@
   "tour_checked": "2026-12-01",
   "country_checked": "2026-12-01"
  },
- "poison-the-well-official": {
-  "name": "POISON THE WELL (OFFICIAL)",
-  "city": "",
-  "region": "",
-  "country": "",
+ "poison-the-well": {
+  "name": "Poison the Well",
+  "city": "Miami",
+  "region": "Florida",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "country_checked": "2026-12-05"
  },
  "uabb-tv": {
   "name": "UABB TV",
@@ -12203,57 +12210,62 @@
  },
  "architects": {
   "name": "Architects",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Brighton",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "country_checked": "2026-12-05"
  },
  "converge": {
   "name": "Converge",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Salem",
+  "region": "Massachusetts",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "country_checked": "2026-12-05"
  },
  "corrosion-of-conformity": {
   "name": "Corrosion of Conformity",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Raleigh",
+  "region": "North Carolina",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "country_checked": "2026-12-05"
  },
  "cro-mags": {
   "name": "Cro-Mags",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "New York City",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "country_checked": "2026-12-05"
  },
  "flotsam-and-jetsam": {
   "name": "Flotsam and Jetsam",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Phoenix",
+  "region": "Arizona",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 2
+  "songs": 2,
+  "country_checked": "2026-12-05"
  }
 }

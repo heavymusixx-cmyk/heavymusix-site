@@ -39,6 +39,7 @@ ALIASES = {
     "BeyondCreation": "Beyond Creation", "destrage": "Destrage", "DECAPITATED": "Decapitated",
     "POWER TRIP": "Power Trip", "MELVINS": "Melvins", "BATTLECROSS": "Battlecross",
     "GOROD": "Gorod", "DOWN": "Down", "BAEST": "Baest", "SpiritWorldProphet": "SpiritWorld",
+    "POISON THE WELL (OFFICIAL)": "Poison the Well",
 }
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
@@ -72,7 +73,10 @@ def band_for(title, channel):
             name = m.group(1).strip()
             return TITLE_FIX.get(name, name.title() if name.isupper() else name)
         return ch
-    return ALIASES.get(ch, ch)
+    if ch in ALIASES:
+        return ALIASES[ch]
+    # "BAND (OFFICIAL)" / "Band Official" channel names: drop the tag, never show it as part of a band name
+    return re.sub(r"\s*[\(\[]?\bofficial\b[\)\]]?\s*$", "", ch, flags=re.I).strip() or ch
 
 
 # ---------- YouTube reading (public pages, no sign-in) ----------
