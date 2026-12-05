@@ -414,8 +414,15 @@ for key, b in bands.items():
     # Discography (owner, Nov 29, 2026): every album with its year, oldest first; the band's most popular
     # albums are marked "Fan favorite" in words (never color alone). Data: "albums": [{"t", "y", "top"}].
     _albs = sorted([a for a in (b.get("albums") or []) if a.get("t")], key=lambda a: (a.get("y") or 9999, a["t"].lower()))
+    # Who played on each album (owner, Dec 4, 2026): "m": [{"n": "Name", "r": "vocals"}], only names
+    # confirmed on two independent sources (majority wins if they disagree; otherwise leave "m" out).
+    def _lineup(a):
+        _m = [x for x in (a.get("m") or []) if x.get("n")]
+        if not _m:
+            return ''
+        return ('<span class="lineup">Lineup: ' + ', '.join(esc(x["n"]) + (f' ({esc(x["r"])})' if x.get("r") else '') for x in _m) + '</span>')
     _alb_li = [f'<li><strong>{esc(a["t"])}</strong><span>{esc(str(a.get("y") or ""))}'
-               + (' &middot; Fan favorite' if a.get("top") else '') + '</span></li>' for a in _albs]
+               + (' &middot; Fan favorite' if a.get("top") else '') + '</span>' + _lineup(a) + '</li>' for a in _albs]
     _tops = [a for a in _albs if a.get("top")]
     disc_html = ""
     if _albs:
@@ -487,7 +494,8 @@ for key, b in bands.items():
     if b.get("bio"): ld["description"] = b["bio"]
     if _official: ld["sameAs"] = [_official]
     if b.get("albums"):
-        ld["album"] = [{"@type": "MusicAlbum", "name": a["t"], "datePublished": a.get("rd") or str(a.get("y", ""))}
+        ld["album"] = [dict({"@type": "MusicAlbum", "name": a["t"], "datePublished": a.get("rd") or str(a.get("y", ""))},
+                            **({"contributor": [{"@type": "Person", "name": x["n"]} for x in a["m"] if x.get("n")]} if a.get("m") else {}))
                        for a in b["albums"] if a.get("t")]
     if _tour_up:
         ld["event"] = [tour_event(b["name"], t) for t in _tour_up[:20]]

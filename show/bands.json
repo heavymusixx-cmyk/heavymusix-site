@@ -518,36 +518,131 @@
   "albums": [
    {
     "t": "Cloud Factory",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "Tatiana Shmayluk",
+      "r": "vocals"
+     },
+     {
+      "n": "Roman Ibramkhalilov",
+      "r": "guitar"
+     },
+     {
+      "n": "Dmitriy Oksen",
+      "r": "guitar"
+     },
+     {
+      "n": "Eugene Abdukhanov",
+      "r": "bass"
+     },
+     {
+      "n": "Yevhen Mantulin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "King of Everything",
     "y": 2016,
     "rd": "2016-07-29",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tatiana Shmayluk",
+      "r": "vocals"
+     },
+     {
+      "n": "Roman Ibramkhalilov",
+      "r": "guitar"
+     },
+     {
+      "n": "Eugene Abdukhanov",
+      "r": "bass"
+     },
+     {
+      "n": "Dmitriy Kim",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Macro",
     "y": 2019,
     "rd": "2019-10-25",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tatiana Shmayluk",
+      "r": "vocals"
+     },
+     {
+      "n": "Roman Ibramkhalilov",
+      "r": "guitar"
+     },
+     {
+      "n": "Eugene Abdukhanov",
+      "r": "bass"
+     },
+     {
+      "n": "Vladislav Ulasevich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Wallflowers",
     "y": 2021,
-    "rd": "2021-08-27"
+    "rd": "2021-08-27",
+    "m": [
+     {
+      "n": "Tatiana Shmayluk",
+      "r": "vocals"
+     },
+     {
+      "n": "Roman Ibramkhalilov",
+      "r": "guitar"
+     },
+     {
+      "n": "Eugene Abdukhanov",
+      "r": "bass"
+     },
+     {
+      "n": "Vladislav Ulasevich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Duél",
     "y": 2025,
-    "rd": "2025-02-07"
+    "rd": "2025-02-07",
+    "m": [
+     {
+      "n": "Tatiana Shmayluk",
+      "r": "vocals"
+     },
+     {
+      "n": "Roman Ibramkhalilov",
+      "r": "guitar"
+     },
+     {
+      "n": "Eugene Abdukhanov",
+      "r": "bass"
+     },
+     {
+      "n": "Vladislav Ulasevich",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://jinjer-metal.com",
-  "official_ok": true
+  "official_ok": true,
+  "lineups_checked": "2026-12-04"
  },
  "the-zenith-passage": {
   "name": "The Zenith Passage",
