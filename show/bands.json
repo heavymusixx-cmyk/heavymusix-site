@@ -495,7 +495,9 @@
    }
   ],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://www.spiritbox.com/",
+  "official_ok": true
  },
  "revocation": {
   "name": "Revocation",
@@ -2635,7 +2637,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.annihilatormetal.com/",
+  "official_ok": true
  },
  "deftones": {
   "name": "Deftones",
@@ -3085,7 +3089,9 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.psycroptic.com/",
+  "official_ok": true
  },
  "armida-quartett": {
   "name": "Armida Quartett",
@@ -6853,7 +6859,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://www.fearfactory.com/",
+  "official_ok": true
  },
  "meshuggah": {
   "name": "Meshuggah",
@@ -8524,7 +8532,9 @@
    }
   ],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://kerrykingofficial.com/",
+  "official_ok": true
  },
  "opeth": {
   "name": "Opeth",
@@ -8698,7 +8708,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.realmofobscura.com/",
+  "official_ok": true
  },
  "every-time-i-die": {
   "name": "Every Time I Die",
@@ -8772,93 +8784,523 @@
    {
     "t": "Rocka Rolla",
     "y": 1974,
-    "rd": "1974-09-06"
+    "rd": "1974-09-06",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals, harmonica"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar, synthesizer, backing vocals"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "John Hinch",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Sad Wings of Destiny",
-    "y": 1976
+    "y": 1976,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Alan Moore",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Sin After Sin",
     "y": 1977,
-    "rd": "1977-04-08"
+    "rd": "1977-04-08",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Simon Phillips",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Stained Class",
     "y": 1978,
-    "rd": "1978-02-10"
+    "rd": "1978-02-10",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Les Binks",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Killing Machine",
-    "y": 1978
+    "y": 1978,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Les Binks",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "British Steel",
     "y": 1980,
     "rd": "1980-04-11",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Point of Entry",
     "y": 1981,
-    "rd": "1981-02-27"
+    "rd": "1981-02-27",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Screaming for Vengeance",
     "y": 1982,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Defenders of the Faith",
-    "y": 1984
+    "y": 1984,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Turbo",
-    "y": 1986
+    "y": 1986,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Ram It Down",
     "y": 1988,
-    "rd": "1988-05-13"
+    "rd": "1988-05-13",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Holland",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Painkiller",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     },
+     {
+      "n": "Don Airey",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Jugulator",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Tim \"Ripper\" Owens",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Demolition",
     "y": 2001,
-    "rd": "2001-07-31"
+    "rd": "2001-07-31",
+    "m": [
+     {
+      "n": "Tim \"Ripper\" Owens",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     },
+     {
+      "n": "Don Airey",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Angel of Retribution",
     "y": 2005,
-    "rd": "2005-02-28"
+    "rd": "2005-02-28",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Nostradamus",
     "y": 2008,
-    "rd": "2008-06-17"
+    "rd": "2008-06-17",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "K. K. Downing",
+      "r": "guitar, guitar synthesizer"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar, guitar synthesizer"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     },
+     {
+      "n": "Don Airey",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Redeemer of Souls",
     "y": 2014,
-    "rd": "2014-07-15"
+    "rd": "2014-07-15",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Richie Faulkner",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Firepower",
     "y": 2018,
-    "rd": "2018-03-09"
+    "rd": "2018-03-09",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Richie Faulkner",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Invincible Shield",
     "y": 2024,
-    "rd": "2024-03-08"
+    "rd": "2024-03-08",
+    "m": [
+     {
+      "n": "Rob Halford",
+      "r": "vocals"
+     },
+     {
+      "n": "Glenn Tipton",
+      "r": "guitar"
+     },
+     {
+      "n": "Richie Faulkner",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Hill",
+      "r": "bass"
+     },
+     {
+      "n": "Scott Travis",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -9036,7 +9478,9 @@
    }
   ],
   "tour_checked": "2026-12-02",
-  "country_checked": "2026-12-02"
+  "country_checked": "2026-12-02",
+  "official": "https://www.acceptworldwide.com/",
+  "official_ok": true
  },
  "death-angel": {
   "name": "Death Angel",
@@ -9571,54 +10015,274 @@
   "albums": [
    {
     "t": "Show No Mercy",
-    "y": 1983
+    "y": 1983,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Hell Awaits",
-    "y": 1985
+    "y": 1985,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Reign in Blood",
     "y": 1986,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "South of Heaven",
     "y": 1988,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Seasons in the Abyss",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Divine Intervention",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Undisputed Attitude",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Diabolus in Musica",
-    "y": 1998
+    "y": 1998,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "God Hates Us All",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Christ Illusion",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "World Painted Blood",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Jeff Hanneman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Repentless",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Tom Araya",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Gary Holt",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -13878,7 +14542,9 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.castlerat.com/",
+  "official_ok": true
  },
  "mastodon": {
   "name": "Mastodon",
@@ -16160,6 +16826,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-05"
+  "tour_checked": "2026-12-05",
+  "official": "https://www.flotstildeath.com/",
+  "official_ok": true
  }
 }
