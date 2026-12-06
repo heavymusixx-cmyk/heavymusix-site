@@ -243,6 +243,11 @@
 "ok": true,
 "y": 1982
 },
+"3iIQoPWm8ho": {
+"al": "Reroute to Remain",
+"ok": true,
+"y": 2002
+},
 "3qmefkPpwD0": {
 "al": "Onset of Putrefaction",
 "y": 1999
@@ -1669,7 +1674,9 @@
 "y": 2024
 },
 "T4Dyb7D2FFA": {
-"miss": "2026-12-06"
+"al": "Firesky",
+"ok": true,
+"y": 2026
 },
 "T5qsIPxLBgA": {
 "al": "The Violent Sleep of Reason",
@@ -1971,6 +1978,7 @@
 },
 "YQadwvJpnRs": {
 "al": "I Am the Machine",
+"ok": true,
 "y": 2026
 },
 "Ya_Gwy_w3-M": {
@@ -2485,6 +2493,7 @@
 },
 "fGKlihsdszA": {
 "al": "Grizzly",
+"ok": true,
 "y": 2025
 },
 "fLK0DgdZB5U": {
@@ -3265,6 +3274,7 @@
 },
 "s9vpYSdW7ZE": {
 "al": "Prong",
+"ok": true,
 "y": 2026
 },
 "sAvlB7eTXGA": {

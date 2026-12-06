@@ -4579,88 +4579,360 @@
     "t": "Black Sabbath",
     "y": 1970,
     "rd": "1970-02-13",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Paranoid",
     "y": 1970,
     "rd": "1970-09-18",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     },
+     {
+      "n": "Tom Allom",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Master of Reality",
     "y": 1971,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Vol. 4",
-    "y": 1972
+    "y": 1972,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Sabbath Bloody Sabbath",
-    "y": 1973
+    "y": 1973,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     },
+     {
+      "n": "Rick Wakeman",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Sabotage",
     "y": 1975,
-    "rd": "1975-07-28"
+    "rd": "1975-07-28",
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Technical Ecstasy",
-    "y": 1976
+    "y": 1976,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     },
+     {
+      "n": "Gerald \"Jezz\" Woodroffe",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Never Say Die!",
-    "y": 1978
+    "y": 1978,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     },
+     {
+      "n": "Don Airey",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Heaven and Hell",
     "y": 1980,
-    "rd": "1980-04-18"
+    "rd": "1980-04-18",
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Ward",
+      "r": "drums"
+     },
+     {
+      "n": "Geoff Nicholls",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Mob Rules",
     "y": 1981,
-    "rd": "1981-11-04"
+    "rd": "1981-11-04",
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Geoff Nicholls",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Born Again",
-    "y": 1983
+    "y": 1983,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Seventh Star",
-    "y": 1986
+    "y": 1986,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "The Eternal Idol",
-    "y": 1987
+    "y": 1987,
+    "m": [
+     {
+      "n": "Tony Martin",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Bob Daisley",
+      "r": "bass"
+     },
+     {
+      "n": "Eric Singer",
+      "r": "drums"
+     },
+     {
+      "n": "Geoff Nicholls",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Headless Cross",
     "y": 1989,
-    "rd": "1989-04-17"
+    "rd": "1989-04-17",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Tyr",
     "y": 1990,
-    "rd": "1990-08-20"
+    "rd": "1990-08-20",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Dehumanizer",
-    "y": 1992
+    "y": 1992,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Geoff Nicholls",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Cross Purposes",
     "y": 1994,
-    "rd": "1994-01-31"
+    "rd": "1994-01-31",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Forbidden",
-    "y": 1995
+    "y": 1995,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "13",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Ozzy Osbourne",
+      "r": "vocals"
+     },
+     {
+      "n": "Tony Iommi",
+      "r": "guitar"
+     },
+     {
+      "n": "Geezer Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Brad Wilk",
+      "r": "drums (guest)"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -7960,16 +8232,19 @@
    {
     "t": "Lineage",
     "y": 2021,
-    "rd": "2021-05-21"
+    "rd": "2021-05-21",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Descent",
-    "y": 2023
+    "y": 2023,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Origin",
     "y": 2025,
-    "rd": "2025-02-14"
+    "rd": "2025-02-14",
+    "m_tried": "2026-12-06"
    }
   ],
   "tour": [],
@@ -9445,18 +9720,42 @@
   "albums": [
    {
     "t": "Inception (EP)",
-    "y": 2018
+    "y": 2018,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Possession (EP)",
     "y": 2019,
-    "rd": "2019-08-09"
+    "rd": "2019-08-09",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Insurrection",
     "y": 2025,
     "rd": "2025-09-26",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Leo \"Lizard\" Ortiz",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Robert Hahn",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Laura \"Slayerella\" Ortiz",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Saul Castillo",
+      "r": "drums"
+     },
+     {
+      "n": "Marcos Leal",
+      "r": "vocals (guest)"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -9938,45 +10237,217 @@
   "albums": [
    {
     "t": "Last Night in Town",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Ratajczak",
+      "r": "bass"
+     },
+     {
+      "n": "Michael \"Ratboy\" Novak Jr.",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hot Damn!",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Stephen Micciche",
+      "r": "bass"
+     },
+     {
+      "n": "Michael \"Ratboy\" Novak Jr.",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gutter Phenomenon",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Kevin Falk",
+      "r": "bass"
+     },
+     {
+      "n": "Michael \"Ratboy\" Novak Jr.",
+      "r": "drums"
+     },
+     {
+      "n": "Gerard Way",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Daryl Palumbo",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "The Big Dirty",
     "y": 2007,
     "rd": "2007-09-04",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Andy Williams",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Mike \"Ratboy\" Novak",
+      "r": "drums"
+     },
+     {
+      "n": "Dallas Green",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "New Junk Aesthetic",
     "y": 2009,
-    "rd": "2009-09-15"
+    "rd": "2009-09-15",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Ex Lives",
-    "y": 2012
+    "y": 2012,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "From Parts Unknown",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Micciche",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Leger",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Low Teens",
     "y": 2016,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Stephen Micciche",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Davison",
+      "r": "drums"
+     },
+     {
+      "n": "Tim Singer",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Brendon Urie",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Radical",
     "y": 2021,
-    "rd": "2021-10-22"
+    "rd": "2021-10-22",
+    "m": [
+     {
+      "n": "Keith Buckley",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Buckley",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Williams",
+      "r": "guitar"
+     },
+     {
+      "n": "Stephen Micciche",
+      "r": "bass"
+     },
+     {
+      "n": "Clayton \"Goose\" Holyoak",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -12312,56 +12783,153 @@
    {
     "t": "The Ultimate Incantation",
     "y": 1992,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Piotr \"Peter\" Wiwczarek",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Jarosław \"China\" Łabieniec",
+      "r": "guitar"
+     },
+     {
+      "n": "Jacek \"Jackie\" Kalisz",
+      "r": "bass"
+     },
+     {
+      "n": "Krzysztof \"Doc\" Raczkowski",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "De Profundis",
     "y": 1995,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Black to the Blind",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Piotr \"Peter\" Wiwczarek",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Maurycy \"Mauser\" Stefanowicz",
+      "r": "guitar"
+     },
+     {
+      "n": "Leszek \"Shambo\" Rakowski",
+      "r": "bass"
+     },
+     {
+      "n": "Krzysztof \"Doc\" Raczkowski",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Litany",
     "y": 2000,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Piotr \"Peter\" Wiwczarek",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Maurycy \"Mauser\" Stefanowicz",
+      "r": "guitar"
+     },
+     {
+      "n": "Leszek \"Shambo\" Rakowski",
+      "r": "bass"
+     },
+     {
+      "n": "Krzysztof \"Doc\" Raczkowski",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Revelations",
-    "y": 2002
+    "y": 2002,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "The Beast",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Piotr \"Peter\" Wiwczarek",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Maurycy \"Mauser\" Stefanowicz",
+      "r": "guitar"
+     },
+     {
+      "n": "Marcin \"Novy\" Nowak",
+      "r": "bass"
+     },
+     {
+      "n": "Dariusz \"Daray\" Brzozowski",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Impressions in Blood",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Piotr \"Peter\" Wiwczarek",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Maurycy \"Mauser\" Stefanowicz",
+      "r": "guitar"
+     },
+     {
+      "n": "Marcin \"Novy\" Nowak",
+      "r": "bass"
+     },
+     {
+      "n": "Dariusz \"Daray\" Brzozowski",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Necropolis",
     "y": 2009,
-    "rd": "2009-08-21"
+    "rd": "2009-08-21",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Welcome to the Morbid Reich",
     "y": 2011,
-    "rd": "2011-08-12"
+    "rd": "2011-08-12",
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Tibi et Igni",
-    "y": 2014
+    "y": 2014,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "The Empire",
-    "y": 2016
+    "y": 2016,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Solitude in Madness",
     "y": 2020,
-    "rd": "2020-05-01"
+    "rd": "2020-05-01",
+    "m_tried": "2026-12-06"
    }
   ],
   "tour": [],
@@ -12789,16 +13357,36 @@
   "albums": [
    {
     "t": "Twisted Existence (EP)",
-    "y": 2022
+    "y": 2022,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Nebulous (EP)",
     "y": 2024,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "As Time Awaits (EP)",
-    "y": 2026
+    "y": 2026,
+    "m": [
+     {
+      "n": "Ben Champion",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Blake Hibberd",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Stan Mitchell",
+      "r": "bass"
+     },
+     {
+      "n": "Kim Hughes",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -18181,25 +18769,393 @@
  },
  "slaughter-to-prevail": {
   "name": "Slaughter To Prevail",
-  "city": "",
+  "city": "Yekaterinburg",
   "region": "",
-  "country": "",
+  "country": "Russia",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Slaughter To Prevail came roaring out of Yekaterinburg, Russia, in 2014, built around the bottomless growl of vocalist Alex Terrible and the riffs of British guitarist Jack Simmons. Signed to Sumerian Records, they unloaded their first full-length, Misery Sermon, in 2017 and came back even harder with Kostolom in 2021. Grizzly followed in July 2025, carrying the stomping single \"Russian Grizzly in America\" plus guest spots from Ronnie Radke and Babymetal. Expect drop-tuned riffs heavy enough to crack concrete, inhuman low vocals and breakdowns built for the biggest pits on earth.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Misery Sermon",
+    "y": 2017,
+    "rd": "2017-05-05",
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Kostolom",
+    "y": 2021,
+    "rd": "2021-08-13",
+    "top": true,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Grizzly",
+    "y": 2025,
+    "rd": "2025-07-18",
+    "m": [
+     {
+      "n": "Alex Terrible",
+      "r": "vocals"
+     },
+     {
+      "n": "Jack Simmons",
+      "r": "guitar"
+     },
+     {
+      "n": "Dmitry Mamedov",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikhail Petrov",
+      "r": "bass"
+     },
+     {
+      "n": "Evgeny Novikov",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-08",
+    "city": "Santiago, Chile",
+    "venue": "Teatro Coliseo"
+   },
+   {
+    "d": "2026-12-10",
+    "city": "Buenos Aires, Argentina",
+    "venue": "Groove"
+   },
+   {
+    "d": "2026-12-12",
+    "city": "São Paulo, Brazil",
+    "venue": "Vibra São Paulo (Liberation Festival)"
+   }
+  ],
+  "tour_checked": "2026-12-06",
+  "official": "https://www.slaughtertoprevail.com",
+  "official_ok": true
  },
  "in-flames": {
   "name": "In Flames",
-  "city": "",
+  "city": "Gothenburg",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "In Flames lit up Gothenburg, Sweden, in 1990, when guitarist Jesper Strömblad started the band as a side project. Singer Anders Fridén and guitarist Björn Gelotte have been its core since 1995, and records like The Jester Race, Colony and Clayman set sharp twin-guitar melody against raw aggression. Come Clarity took them to No. 1 in Sweden in 2006, and A Sense of Purpose topped the Swedish chart again in 2008. Fourteen studio albums deep, with Foregone arriving in 2023, they still hit with harmonized leads, huge choruses and riffs that refuse to quit.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Lunar Strain",
+    "y": 1994,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "The Jester Race",
+    "y": 1996,
+    "top": true,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Whoracle",
+    "y": 1997,
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Glenn Ljungström",
+      "r": "guitar"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Johan Larsson",
+      "r": "bass"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "drums, guitar"
+     }
+    ]
+   },
+   {
+    "t": "Colony",
+    "y": 1999,
+    "rd": "1999-05-21",
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Clayman",
+    "y": 2000,
+    "rd": "2000-07-03",
+    "top": true,
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Reroute to Remain",
+    "y": 2002,
+    "rd": "2002-09-02",
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Soundtrack to Your Escape",
+    "y": 2004,
+    "rd": "2004-03-29",
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Come Clarity",
+    "y": 2006,
+    "rd": "2006-02-03",
+    "top": true,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "A Sense of Purpose",
+    "y": 2008,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Sounds of a Playground Fading",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Niclas Engelin",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Siren Charms",
+    "y": 2014,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Battles",
+    "y": 2016,
+    "rd": "2016-11-11",
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Niclas Engelin",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Joe Rickard",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "I, the Mask",
+    "y": 2019,
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Niclas Engelin",
+      "r": "guitar"
+     },
+     {
+      "n": "Bryce Paul",
+      "r": "bass"
+     },
+     {
+      "n": "Joe Rickard",
+      "r": "drums"
+     },
+     {
+      "n": "Tanner Wayne",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Foregone",
+    "y": 2023,
+    "rd": "2023-02-10",
+    "m": [
+     {
+      "n": "Anders Fridén",
+      "r": "vocals"
+     },
+     {
+      "n": "Björn Gelotte",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Broderick",
+      "r": "guitar"
+     },
+     {
+      "n": "Bryce Paul",
+      "r": "bass"
+     },
+     {
+      "n": "Tanner Wayne",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-29",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Glasgow, UK",
+    "venue": "OVO Hydro"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Manchester, UK",
+    "venue": "Co-op Live"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "London, UK",
+    "venue": "Alexandra Palace"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Cardiff, UK",
+    "venue": "Utilita Arena Cardiff"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Paris, France",
+    "venue": "Zénith Paris"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Copenhagen, Denmark",
+    "venue": "K.B. Hallen"
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Oslo, Norway",
+    "venue": "Oslo Spektrum"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Stockholm, Sweden",
+    "venue": "Avicii Arena"
+   }
+  ],
+  "tour_checked": "2026-12-06",
+  "official": "https://www.inflames.com",
+  "official_ok": true
  },
  "overgrown": {
   "name": "Overgrown",
@@ -18214,47 +19170,332 @@
  },
  "comeback-kid": {
   "name": "Comeback Kid",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Winnipeg",
+  "region": "Manitoba",
+  "country": "Canada",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Comeback Kid came out of Winnipeg, Manitoba, started as a side project by Andrew Neufeld and Jeremy Hiebert of the band Figure Four. Scott Wade fronted the early records Turn It Around (2003) and Wake the Dead (2005); when he left, Neufeld stepped off guitar and took the mic. Broadcasting... (2007) and Die Knowing (2014) both made the Billboard charts, and Heavy Steps landed in 2022 on Nuclear Blast. Expect fast, furious hardcore with big shout-along choruses and riffs that keep a pit moving from the first note to the last.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Turn It Around",
+    "y": 2003,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Wake the Dead",
+    "y": 2005,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Broadcasting...",
+    "y": 2007,
+    "top": true,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Symptoms + Cures",
+    "y": 2010,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Die Knowing",
+    "y": 2014,
+    "top": true,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Outsider",
+    "y": 2017,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Heavy Steps",
+    "y": 2022,
+    "m_tried": "2026-12-06"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-06"
  },
  "prong": {
   "name": "Prong",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "New York",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Prong formed in New York City in 1986, when CBGB soundman Tommy Victor teamed up with bassist Mike Kirkland, with ex-Swans drummer Ted Parsons joining soon after. Beg to Differ (1990) brought a major-label deal with Epic and MTV airplay, and Cleansing (1994) pushed their grinding sound further. Victor is the one constant member: he carried the band through a split after Rude Awakening and a 2002 comeback. Their self-titled 14th album hit in November 2026 on Napalm Records. Expect tight, grinding riffs, machine-precise rhythms and Victor's barked, no-nonsense vocals.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Beg to Differ",
+    "y": 1990,
+    "top": true,
+    "m": [
+     {
+      "n": "Tommy Victor",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Mike Kirkland",
+      "r": "bass"
+     },
+     {
+      "n": "Ted Parsons",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Prove You Wrong",
+    "y": 1991,
+    "m": [
+     {
+      "n": "Tommy Victor",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Troy Gregory",
+      "r": "bass"
+     },
+     {
+      "n": "Ted Parsons",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Cleansing",
+    "y": 1994,
+    "top": true,
+    "m": [
+     {
+      "n": "Tommy Victor",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Paul Raven",
+      "r": "bass"
+     },
+     {
+      "n": "Ted Parsons",
+      "r": "drums"
+     },
+     {
+      "n": "John Bechdel",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Rude Awakening",
+    "y": 1996,
+    "m": [
+     {
+      "n": "Tommy Victor",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Paul Raven",
+      "r": "bass"
+     },
+     {
+      "n": "Ted Parsons",
+      "r": "drums"
+     },
+     {
+      "n": "Charlie Clouser",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Scorpio Rising",
+    "y": 2003,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Power of the Damager",
+    "y": 2007,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Carved into Stone",
+    "y": 2012,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Ruining Lives",
+    "y": 2014,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Songs from the Black Hole",
+    "y": 2015,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "X – No Absolutes",
+    "y": 2016,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Zero Days",
+    "y": 2017,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "State of Emergency",
+    "y": 2023,
+    "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Prong",
+    "y": 2026,
+    "rd": "2026-11-06",
+    "m_tried": "2026-12-06"
+   }
+  ]
  },
  "konvent": {
   "name": "Konvent",
-  "city": "",
+  "city": "Copenhagen",
   "region": "",
-  "country": "",
+  "country": "Denmark",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Konvent came out of Copenhagen in 2015 with crushing, slow-moving doom and deep growled vocals. Rikke Emilie List leads the band from the mic, with Heidi Withington Brink on bass and Julie Simonsen on drums. Napalm Records released their debut, Puritan Masochism, in January 2020, and Call Down the Sun followed in March 2022. Third album Firesky landed in November 2026 with new guitarist Amira Liv Hernan. Most of its songs run close to ten minutes, and colder, blacker shades creep into the gloom. This is heavy music that takes its time and leaves a bruise.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Puritan Masochism",
+    "y": 2020,
+    "rd": "2020-01-24",
+    "m": [
+     {
+      "n": "Rikke Emilie List",
+      "r": "vocals"
+     },
+     {
+      "n": "Sara Helena Nørregaard",
+      "r": "guitar"
+     },
+     {
+      "n": "Heidi Withington Brink",
+      "r": "bass"
+     },
+     {
+      "n": "Julie Simonsen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Call Down the Sun",
+    "y": 2022,
+    "rd": "2022-03-11",
+    "m": [
+     {
+      "n": "Rikke Emilie List",
+      "r": "vocals"
+     },
+     {
+      "n": "Sara Helena Nørregaard",
+      "r": "guitar"
+     },
+     {
+      "n": "Heidi Withington Brink",
+      "r": "bass"
+     },
+     {
+      "n": "Julie Simonsen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Firesky",
+    "y": 2026,
+    "rd": "2026-11-06",
+    "m": [
+     {
+      "n": "Rikke Emilie List",
+      "r": "vocals"
+     },
+     {
+      "n": "Amira Liv Hernan",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Heidi Withington Brink",
+      "r": "bass"
+     },
+     {
+      "n": "Julie Simonsen",
+      "r": "drums"
+     },
+     {
+      "n": "Mai Soon Young Øvlisen",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-05",
+    "city": "Munich, Germany",
+    "venue": "Backstage Club"
+   },
+   {
+    "d": "2027-04-08",
+    "city": "Frankfurt, Germany",
+    "venue": "Nachtleben"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Berlin, Germany",
+    "venue": "Urban Spree"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Hamburg, Germany",
+    "venue": "MS Stubnitz"
+   }
+  ],
+  "tour_checked": "2026-12-06",
+  "official": "https://www.facebook.com/konventband",
+  "official_ok": true
  },
  "new-world-man": {
   "name": "New World Man",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "New World Man is a hardcore and metal crew from New York. Their debut album, I Am the Machine, came out on October 23, 2026, through Closed Casket Activities, and it is a full concept record. On \"Devil Time\" they bring in Texas heavy hitters Eternal Champion and land somewhere between a circle pit and a sword-and-sorcery battle. Expect big riffs, heavy grooves and a band that is not afraid to swing for something bigger.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "I Am the Machine",
+    "y": 2026,
+    "rd": "2026-10-23",
+    "m_tried": "2026-12-06"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-06"
  },
  "savage-lands": {
   "name": "Savage Lands",
@@ -18269,13 +19510,206 @@
  },
  "the-halo-effect": {
   "name": "The Halo Effect",
-  "city": "",
+  "city": "Gothenburg",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Gothenburg built the melodic death metal sound, and The Halo Effect is five of the men who helped build it. Mikael Stanne sings, with Jesper Strömblad and Niclas Engelin on guitars, Peter Iwers on bass and Daniel Svensson on drums, all former In Flames members. They formed in 2019, and their 2022 debut Days of the Lost went straight in at No. 1 in Sweden, something few metal debuts ever do. March of the Unheard followed in January 2025 and reached the top 5 in Sweden, Germany and Austria. Expect twin-guitar melodies that cut like glass, rough vocals full of feeling and veterans doing what they do best.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Days of the Lost",
+    "y": 2022,
+    "rd": "2022-08-12",
+    "top": true,
+    "m": [
+     {
+      "n": "Mikael Stanne",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar"
+     },
+     {
+      "n": "Niclas Engelin",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "March of the Unheard",
+    "y": 2025,
+    "rd": "2025-01-10",
+    "m": [
+     {
+      "n": "Mikael Stanne",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesper Strömblad",
+      "r": "guitar"
+     },
+     {
+      "n": "Niclas Engelin",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Iwers",
+      "r": "bass"
+     },
+     {
+      "n": "Daniel Svensson",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-18",
+    "city": "Malmö, Sweden",
+    "venue": "Slagthuset"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Hamburg, Germany",
+    "venue": "Große Freiheit 36"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Oberhausen, Germany",
+    "venue": "Turbinenhalle"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Tilburg, Netherlands",
+    "venue": "013"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Saarbrücken, Germany",
+    "venue": "Garage"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Hannover, Germany",
+    "venue": "Capitol"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Utrecht, Netherlands",
+    "venue": "TivoliVredenburg"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Paris, France",
+    "venue": "Élysée Montmartre"
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Madrid, Spain",
+    "venue": "Wagon"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Barcelona, Spain",
+    "venue": "Razzmatazz 1"
+   },
+   {
+    "d": "2027-03-04",
+    "city": "Pratteln, Switzerland",
+    "venue": "Z7 Konzertfabrik"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Filderstadt, Germany",
+    "venue": "FILharmonie"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Nuremberg, Germany",
+    "venue": "Löwensaal"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Vienna, Austria",
+    "venue": "Arena"
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Prague, Czech Republic",
+    "venue": "Roxy"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Berlin, Germany",
+    "venue": "Kesselhaus in der Kulturbrauerei"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Munich, Germany",
+    "venue": "Backstage"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Leipzig, Germany",
+    "venue": "Felsenkeller"
+   },
+   {
+    "d": "2027-03-15",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Helsinki, Finland",
+    "venue": "Kulttuuritalo (House of Culture)"
+   },
+   {
+    "d": "2027-03-18",
+    "city": "Tampere, Finland",
+    "venue": "Tullikamari Pakkahuone"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Gothenburg, Sweden",
+    "venue": "Gothenburg Film Studios"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Stockholm, Sweden",
+    "venue": "Cirkus"
+   }
+  ],
+  "tour_checked": "2026-12-06",
+  "official": "https://www.thehaloeffect.band/",
+  "official_ok": true
  }
 }

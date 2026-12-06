@@ -30,7 +30,13 @@ var QUOTES = [
   {who:"Kirk Hammett", of:"Metallica", band:"metallica", q:"You have the ability to change the situation in the room by playing music.",
    src:"Rolling Stone", y:2025, check:"Rolling Stone interview (Brian Hiatt, Mar 2025); Blabbermouth report (Mar 24, 2025)"},
   {who:"Joe Duplantier", of:"Gojira", band:"gojira", q:"It's a challenge in 2024 to give hope to people, to show something original.",
-   src:"Rolling Stone", y:2024, check:"Rolling Stone interview (Kory Grow, Jul 2024); Metal Injection report"}
+   src:"Rolling Stone", y:2024, check:"Rolling Stone interview (Kory Grow, Jul 2024); Metal Injection report"},
+  {who:"Gary Holt", of:"Exodus", band:"exodus", q:"Don't sacrifice feeling for technical perfection all of the time.",
+   src:"MusicRadar", y:2017, check:"MusicRadar interview (Rich Chamberlain, Nov 2017); Metalwani report (Nov 27, 2017)"},
+  {who:"Mårten Hagström", of:"Meshuggah", band:"meshuggah", q:"We really love the fact that people cite us as inspiration.",
+   src:"Loudwire", y:2022, check:"Loudwire interview (Graham Hartmann, Mar 2022); Exclaim! report (Mar 31, 2022)"},
+  {who:"Tatiana Shmayluk", of:"Jinjer", band:"jinjer", q:"It's great that screaming women are a phenomenon.",
+   src:"Metal Hammer", y:2022, check:"Metal Hammer interview (Dannii Leivers, Sep 2022, on Louder); Blunt Magazine report (Ben Veress, Jan 2026)"}
 ];
 
 function quoteOfDay() {
