@@ -909,65 +909,73 @@
   {
    "band": "Calva Louise",
    "song": "Chains",
-   "status": "failed",
+   "status": "sent",
    "src": "Metal Injection",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "UPCX7pgPg7U"
   },
   {
    "band": "Currents",
    "song": "Lost",
-   "status": "queued",
+   "status": "sent",
    "src": "Metal Injection",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "ksnRU3_ee7M"
   },
   {
    "band": "Parkway Drive",
    "song": "Shadow Boxing",
-   "status": "queued",
+   "status": "sent",
    "src": "Metal Injection",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "2_W-yNJrS_A"
   },
   {
    "band": "Gudsforladt",
    "song": "The Truth Is Stone",
-   "status": "queued",
+   "status": "not_found",
    "src": "Bandcamp Daily",
    "week": "2026-12-05"
   },
   {
    "band": "Mother of Graves",
    "song": "The Light That Keeps Us",
-   "status": "queued",
+   "status": "sent",
    "src": "Bandcamp Daily",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "EkvPjKIGq9E"
   },
   {
    "band": "Enslaved",
    "song": "Spirit Helper",
-   "status": "queued",
+   "status": "sent",
    "src": "Bandcamp Daily",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "-6AnW0f3dFk"
   },
   {
    "band": "Wayfarer",
    "song": "Prairies of Babylon",
-   "status": "queued",
+   "status": "sent",
    "src": "Bandcamp Daily",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "2ATxDxF6CbI"
   },
   {
    "band": "Otras",
    "song": "Oči v tŕní / Spevy z Roklín",
-   "status": "queued",
+   "status": "sent",
    "src": "Bandcamp Daily",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "JsyxyGjtIEs"
   },
   {
    "band": "Extermination Dismemberment",
    "song": "Enslaver Of The Continents",
-   "status": "queued",
+   "status": "sent",
    "src": "Label: Unique Leader",
-   "week": "2026-12-05"
+   "week": "2026-12-05",
+   "videoId": "FAbRFfZicrw"
   }
  ]
 }
