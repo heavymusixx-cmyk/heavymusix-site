@@ -14,45 +14,253 @@
     "t": "Holy Diver",
     "y": 1983,
     "rd": "1983-05-25",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Vivian Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Last in Line",
     "y": 1984,
     "rd": "1984-07-02",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Vivian Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Claude Schnell",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Sacred Heart",
-    "y": 1985
+    "y": 1985,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Vivian Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Claude Schnell",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Dream Evil",
-    "y": 1987
+    "y": 1987,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Goldy",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Claude Schnell",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Lock Up the Wolves",
-    "y": 1990
+    "y": 1990,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Rowan Robertson",
+      "r": "guitar"
+     },
+     {
+      "n": "Teddy Cook",
+      "r": "bass"
+     },
+     {
+      "n": "Simon Wright",
+      "r": "drums"
+     },
+     {
+      "n": "Jens Johansson",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Strange Highways",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Tracy G",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Pilson",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Angry Machines",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Tracy G",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Pilson",
+      "r": "bass"
+     },
+     {
+      "n": "Vinny Appice",
+      "r": "drums"
+     },
+     {
+      "n": "Scott Warren",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Magica",
-    "y": 2000
+    "y": 2000,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Craig Goldy",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass"
+     },
+     {
+      "n": "Simon Wright",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Killing the Dragon",
-    "y": 2002
+    "y": 2002,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Doug Aldrich",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Bain",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Simon Wright",
+      "r": "drums"
+     },
+     {
+      "n": "Scott Warren",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Master of the Moon",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Ronnie James Dio",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Goldy",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Pilson",
+      "r": "bass"
+     },
+     {
+      "n": "Simon Wright",
+      "r": "drums"
+     },
+     {
+      "n": "Scott Warren",
+      "r": "keyboards"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -1567,57 +1775,309 @@
    {
     "t": "The Legacy",
     "y": 1987,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "The New Order",
     "y": 1988,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "Louie Clemente",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Practice What You Preach",
-    "y": 1989
+    "y": 1989,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "Souls of Black",
-    "y": 1990
+    "y": 1990,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "Louie Clemente",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Ritual",
-    "y": 1992
+    "y": 1992,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "Louie Clemente",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Low",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "James Murphy",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "John Tempesta",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Demonic",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Derrick Ramirez",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     },
+     {
+      "n": "Glen Alvelais",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "The Gathering",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "James Murphy",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Lombardo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Formation of Damnation",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Dark Roots of Earth",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Greg Christian",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Brotherhood of the Snake",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Titans of Creation",
-    "y": 2020
+    "y": 2020,
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Para Bellum",
     "y": 2025,
-    "rd": "2025-10-10"
+    "rd": "2025-10-10",
+    "m": [
+     {
+      "n": "Chuck Billy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Peterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Dovas",
+      "r": "drums"
+     },
+     {
+      "n": "Dave Eggar",
+      "r": "cello (guest)"
+     }
+    ]
    }
   ],
   "tour": [
@@ -3335,39 +3795,161 @@
   "albums": [
    {
     "t": "Evil Unleashed",
-    "y": 2006
+    "y": 2006,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "Give 'Em War",
-    "y": 2007
+    "y": 2007,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "Clockwork",
     "y": 2010,
-    "rd": "2010-06-21"
+    "rd": "2010-06-21",
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Call",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hidden Evolution",
     "y": 2015,
-    "rd": "2015-01-19"
+    "rd": "2015-01-19",
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cabaret de la Guillotine",
-    "y": 2018
+    "y": 2018,
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Angelus Apatrida",
     "y": 2021,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Aftermath",
     "y": 2023,
-    "rd": "2023-10-20"
+    "rd": "2023-10-20",
+    "m": [
+     {
+      "n": "Guillermo Izquierdo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "David G. Álvarez",
+      "r": "guitar"
+     },
+     {
+      "n": "José J. Izquierdo",
+      "r": "bass"
+     },
+     {
+      "n": "Víctor Valera",
+      "r": "drums"
+     },
+     {
+      "n": "Jamey Jasta",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Sho-Hai",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Todd La Torre",
+      "r": "vocals (guest)"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -7131,7 +7713,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.cattledecapitation.com",
+  "official_ok": true
  },
  "ophidian-i": {
   "name": "Ophidian I",
@@ -10095,36 +10679,246 @@
   "albums": [
    {
     "t": "Periphery",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Bois",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Murphy",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Periphery II: This Time It's Personal",
     "y": 2012,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar, synths"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar, synths"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass, guitar"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     },
+     {
+      "n": "Guthrie Govan",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "John Petrucci",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Wes Hauch",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Alice McIlrath",
+      "r": "violin (guest)"
+     },
+     {
+      "n": "Lezlie Smith",
+      "r": "cello (guest)"
+     }
+    ]
    },
    {
     "t": "Juggernaut: Alpha",
     "y": 2015,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Juggernaut: Omega",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Periphery III: Select Difficulty",
     "y": 2016,
-    "rd": "2016-07-22"
+    "rd": "2016-07-22",
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Periphery IV: Hail Stan",
     "y": 2019,
-    "rd": "2019-04-05"
+    "rd": "2019-04-05",
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "Mikee Goodman",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Periphery V: Djent Is Not a Genre",
     "y": 2023,
-    "rd": "2023-03-10"
+    "rd": "2023-03-10",
+    "m": [
+     {
+      "n": "Spencer Sotelo",
+      "r": "vocals"
+     },
+     {
+      "n": "Misha Mansoor",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Bowen",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Holcomb",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Halpern",
+      "r": "drums"
+     },
+     {
+      "n": "Adam \"Nolly\" Getgood",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "Jørgen Munkeby",
+      "r": "saxophone (guest)"
+     }
+    ]
    }
   ],
   "country_checked": "2026-12-02",
@@ -10821,53 +11615,313 @@
    {
     "t": "New American Gospel",
     "y": 2000,
-    "rd": "2000-09-26"
+    "rd": "2000-09-26",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     },
+     {
+      "n": "Steve Austin",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "As the Palaces Burn",
     "y": 2003,
-    "rd": "2003-05-06"
+    "rd": "2003-05-06",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     },
+     {
+      "n": "Chris Poland",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Devin Townsend",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Ashes of the Wake",
     "y": 2004,
     "rd": "2004-08-31",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     },
+     {
+      "n": "Alex Skolnick",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Chris Poland",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Sacrament",
     "y": 2006,
     "rd": "2006-08-22",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Wrath",
     "y": 2009,
-    "rd": "2009-02-24"
+    "rd": "2009-02-24",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Resolution",
     "y": 2012,
-    "rd": "2012-01-24"
+    "rd": "2012-01-24",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     },
+     {
+      "n": "Amanda Munton",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "VII: Sturm und Drang",
     "y": 2015,
-    "rd": "2015-07-24"
+    "rd": "2015-07-24",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     },
+     {
+      "n": "Chino Moreno",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Greg Puciato",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Lamb of God",
     "y": 2020,
-    "rd": "2020-06-19"
+    "rd": "2020-06-19",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Art Cruz",
+      "r": "drums"
+     },
+     {
+      "n": "Jamey Jasta",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Chuck Billy",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Omens",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Art Cruz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Into Oblivion",
     "y": 2026,
-    "rd": "2026-03-13"
+    "rd": "2026-03-13",
+    "m": [
+     {
+      "n": "Randy Blythe",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Morton",
+      "r": "guitar"
+     },
+     {
+      "n": "Willie Adler",
+      "r": "guitar"
+     },
+     {
+      "n": "John Campbell",
+      "r": "bass"
+     },
+     {
+      "n": "Art Cruz",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -13406,9 +14460,237 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
+  "bio": "Poison the Well rose out of South Florida's underground in 1997, started by high-school friends Ryan Primack on guitar and Chris Hornbrook on drums, with Jeffrey Moreira soon taking the mic and Miami as home base. Their 2002 album Tear from the Red set a new bar for raw, wounded heaviness, and You Come Before You carried that fury to a major label in 2003. Primack's riffs lurch from jagged and crushing to eerie and melodic while Moreira swings between throat-shredding screams and a cracked croon, so every song feels ready to fall apart. After going quiet following The Tropic Rot in 2009, they came roaring back with Peace in Place in 2026, their first album in 17 years.",
   "songs": 1,
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "albums": [
+   {
+    "t": "The Opposite of December... A Season of Separation",
+    "y": 1999,
+    "m": [
+     {
+      "n": "Jeffrey Moreira",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Primack",
+      "r": "guitar"
+     },
+     {
+      "n": "Derek Miller",
+      "r": "guitar"
+     },
+     {
+      "n": "Alan Landsman",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Hornbrook",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Tear from the Red",
+    "y": 2002,
+    "rd": "2002-02-19",
+    "top": true,
+    "m": [
+     {
+      "n": "Jeffrey Moreira",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Primack",
+      "r": "guitar"
+     },
+     {
+      "n": "Derek Miller",
+      "r": "guitar"
+     },
+     {
+      "n": "Iano Dovi",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Hornbrook",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "You Come Before You",
+    "y": 2003,
+    "rd": "2003-07-01",
+    "top": true,
+    "m": [
+     {
+      "n": "Jeffrey Moreira",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Primack",
+      "r": "guitar"
+     },
+     {
+      "n": "Derek Miller",
+      "r": "guitar"
+     },
+     {
+      "n": "Geoff Bergman",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Hornbrook",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Versions",
+    "y": 2007,
+    "rd": "2007-04-03",
+    "m": [
+     {
+      "n": "Jeffrey Moreira",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Primack",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Boyer",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Hornbrook",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Tropic Rot",
+    "y": 2009,
+    "rd": "2009-07-07",
+    "m": [
+     {
+      "n": "Jeffrey Moreira",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Primack",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Brad Clifford",
+      "r": "guitar"
+     },
+     {
+      "n": "Bradley Grace",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Hornbrook",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Peace in Place",
+    "y": 2026,
+    "rd": "2026-03-20",
+    "m_tried": "2026-12-05"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-25",
+    "city": "Dallas, TX",
+    "venue": "South Side Ballroom"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Houston, TX",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Austin, TX",
+    "venue": "Stubb's Waller Creek Amphitheater"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Phoenix, AZ",
+    "venue": "The Van Buren"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Las Vegas, NV",
+    "venue": "Brooklyn Bowl"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Sacramento, CA",
+    "venue": "Channel 24"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Oakland, CA",
+    "venue": "Fox Theater"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Salt Lake City, UT",
+    "venue": "The Union Event Center"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Denver, CO",
+    "venue": "Fillmore Auditorium"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Minneapolis, MN",
+    "venue": "Uptown Theater"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Chicago, IL",
+    "venue": "Aragon Ballroom"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Detroit, MI",
+    "venue": "The Fillmore Detroit"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Silver Spring, MD",
+    "venue": "The Fillmore Silver Spring"
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Brooklyn, NY",
+    "venue": "Brooklyn Paramount"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Philadelphia, PA",
+    "venue": "Franklin Music Hall"
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Boston, MA",
+    "venue": "Citizens House of Blues"
+   }
+  ],
+  "tour_checked": "2026-12-05"
  },
  "uabb-tv": {
   "name": "Upon A Burning Body",
@@ -13459,7 +14741,15 @@
     "y": 2025,
     "rd": "2025-12-05"
    }
-  ]
+  ],
+  "tour": [
+   {
+    "d": "2026-12-11",
+    "city": "Corpus Christi, TX",
+    "venue": "House of Rock"
+   }
+  ],
+  "tour_checked": "2026-12-05"
  },
  "decessus": {
   "name": "Decessus",
@@ -13471,7 +14761,9 @@
   "links": {},
   "bio": "Decessus come out of Santiago, Chile, a band vocalist Ignacia Fernández started in 2020. She growls up front, with Carlos Palma on guitar, Martín Fénix on drums and Jaime Pepe on bass. Early tracks like Deliverance and Dying Hope Blossoms set out their sound: crushing, technical riffs with melodic, progressive turns. In November 2025 Fernández performed a Decessus song on the Miss World Chile stage and went on to win the crown, and metal fans everywhere took notice. They have since played Download in the UK and Hellsinki in Finland, and in August 2026 they signed with BLKIIBLK to release their debut album.",
   "songs": 1,
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "tour": [],
+  "tour_checked": "2026-12-05"
  },
  "architects": {
   "name": "Architects",
@@ -13556,7 +14848,20 @@
     "y": 2025,
     "rd": "2025-02-28"
    }
-  ]
+  ],
+  "tour": [
+   {
+    "d": "2027-04-16",
+    "city": "Curitiba, Brazil",
+    "venue": "Tork n' Roll"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "São Paulo, Brazil",
+    "venue": "Vibra São Paulo"
+   }
+  ],
+  "tour_checked": "2026-12-05"
  },
  "converge": {
   "name": "Converge",
@@ -13566,9 +14871,119 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
+  "bio": "Converge tore out of Salem, Massachusetts, in 1990, with singer Jacob Bannon and guitarist Kurt Ballou there from the early days. Bassist Nate Newton and drummer Ben Koller joined by the end of the decade, and that four-piece has held firm ever since. Their 2001 album Jane Doe became a landmark of heavy music and still tops plenty of all-time lists. Axe to Fall, The Dusk in Us and 2026's Love Is Not Enough kept the blade sharp, with Ballou recording the band at his own GodCity studio. The sound is controlled chaos: knotted, jagged riffs, Koller's avalanche drumming and Bannon's throat-shredding howl.",
   "songs": 1,
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "albums": [
+   {
+    "t": "Halo in a Haystack",
+    "y": 1994,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "Petitioning the Empty Sky",
+    "y": 1996,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "When Forever Comes Crashing",
+    "y": 1998,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "Jane Doe",
+    "y": 2001,
+    "rd": "2001-09-04",
+    "top": true,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "You Fail Me",
+    "y": 2004,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "No Heroes",
+    "y": 2006,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "Axe to Fall",
+    "y": 2009,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "All We Love We Leave Behind",
+    "y": 2012,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "The Dusk in Us",
+    "y": 2017,
+    "rd": "2017-11-03",
+    "m": [
+     {
+      "n": "Jacob Bannon",
+      "r": "vocals"
+     },
+     {
+      "n": "Kurt Ballou",
+      "r": "guitar"
+     },
+     {
+      "n": "Nate Newton",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Koller",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Bloodmoon: I",
+    "y": 2021,
+    "m_tried": "2026-12-05"
+   },
+   {
+    "t": "Love Is Not Enough",
+    "y": 2026,
+    "rd": "2026-02-13",
+    "m": [
+     {
+      "n": "Jacob Bannon",
+      "r": "vocals"
+     },
+     {
+      "n": "Kurt Ballou",
+      "r": "guitar"
+     },
+     {
+      "n": "Nate Newton",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Ben Koller",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-12",
+    "city": "Boston, MA",
+    "venue": "Roadrunner (Saddest Day festival)"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Boston, MA",
+    "venue": "Roadrunner (Saddest Day festival)"
+   }
+  ],
+  "tour_checked": "2026-12-05",
+  "official": "https://convergecult.com",
+  "official_ok": true
  },
  "corrosion-of-conformity": {
   "name": "Corrosion of Conformity",
@@ -13753,7 +15168,155 @@
      }
     ]
    }
-  ]
+  ],
+  "tour": [
+   {
+    "d": "2027-01-23",
+    "city": "Fremantle, Australia",
+    "venue": "Metropolis Fremantle"
+   },
+   {
+    "d": "2027-01-25",
+    "city": "Brisbane, Australia",
+    "venue": "Eatons Hill Hotel"
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Sydney, Australia",
+    "venue": "Enmore Theatre"
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Melbourne, Australia",
+    "venue": "Forum Theatre"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Green Bay, WI",
+    "venue": "Epic"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Pittsburgh, PA",
+    "venue": "Stage AE"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Grand Rapids, MI",
+    "venue": "GLC Live at 20 Monroe"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Detroit, MI",
+    "venue": "The Fillmore Detroit"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Chicago, IL",
+    "venue": "Ramova Theatre"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "St. Paul, MN",
+    "venue": "Palace Theatre"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Denver, CO",
+    "venue": "Fillmore Auditorium"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Salt Lake City, UT",
+    "venue": "Rockwell at The Complex"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Portland, OR",
+    "venue": "Roseland Theater"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Seattle, WA",
+    "venue": "Showbox SoDo"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Vancouver, Canada",
+    "venue": "Queen Elizabeth Theatre"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Sacramento, CA",
+    "venue": "Channel 24"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Los Angeles, CA",
+    "venue": "The Wiltern"
+   },
+   {
+    "d": "2027-03-19",
+    "city": "Las Vegas, NV",
+    "venue": "Brooklyn Bowl"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Phoenix, AZ",
+    "venue": "The Van Buren"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Austin, TX",
+    "venue": "Stubb's Waller Creek Amphitheater"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Dallas, TX",
+    "venue": "House of Blues"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Lake Buena Vista, FL",
+    "venue": "House of Blues"
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Atlanta, GA",
+    "venue": "The Eastern"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Nashville, TN",
+    "venue": "Ryman Auditorium"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Raleigh, NC",
+    "venue": "The Ritz"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Richmond, VA",
+    "venue": "The National"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Philadelphia, PA",
+    "venue": "The Fillmore Philadelphia"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Uncasville, CT",
+    "venue": "Mohegan Sun Arena"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Brooklyn, NY",
+    "venue": "Brooklyn Steel"
+   }
+  ],
+  "tour_checked": "2026-12-05"
  },
  "cro-mags": {
   "name": "Cro-Mags",
@@ -13763,9 +15326,160 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
+  "bio": "Cro-Mags came roaring out of New York City's early-1980s underground, with bassist Harley Flanagan at the wheel from the start. Their 1986 debut, The Age of Quarrel, with John Joseph on vocals, welded street-level punk fury to heavy metal riffing and became a blueprint for a generation of heavy bands. Flanagan took over the mic for 1989's Best Wishes, pushing the attack into faster, more metallic territory. After years of lineup changes and a long fight over the name, a 2019 settlement left it with Flanagan, and his Cro-Mags came back with In the Beginning in 2020. Raw, fast and built for the pit, this band still hits like a brick.",
   "songs": 1,
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "albums": [
+   {
+    "t": "The Age of Quarrel",
+    "y": 1986,
+    "top": true,
+    "m": [
+     {
+      "n": "John Joseph",
+      "r": "vocals"
+     },
+     {
+      "n": "Parris Mitchell Mayhew",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Holland",
+      "r": "guitar"
+     },
+     {
+      "n": "Harley Flanagan",
+      "r": "bass"
+     },
+     {
+      "n": "Mackie Jayson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Best Wishes",
+    "y": 1989,
+    "top": true,
+    "m": [
+     {
+      "n": "Harley Flanagan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Doug Holland",
+      "r": "guitar"
+     },
+     {
+      "n": "Parris Mitchell Mayhew",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Hines",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Alpha Omega",
+    "y": 1992,
+    "m": [
+     {
+      "n": "John Joseph",
+      "r": "vocals"
+     },
+     {
+      "n": "Harley Flanagan",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Doug Holland",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabby Abularach",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave DiCenso",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Near Death Experience",
+    "y": 1993,
+    "m": [
+     {
+      "n": "John Joseph",
+      "r": "vocals"
+     },
+     {
+      "n": "Harley Flanagan",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Doug Holland",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabby Abularach",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave DiCenso",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Revenge",
+    "y": 2000,
+    "m": [
+     {
+      "n": "Harley Flanagan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Parris Mitchell Mayhew",
+      "r": "guitar"
+     },
+     {
+      "n": "Rocky George",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave DiCenso",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "In the Beginning",
+    "y": 2020,
+    "rd": "2020-06-19",
+    "m": [
+     {
+      "n": "Harley Flanagan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rocky George",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabby Abularach",
+      "r": "guitar"
+     },
+     {
+      "n": "Garry Sullivan",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-05"
  },
  "flotsam-and-jetsam": {
   "name": "Flotsam and Jetsam",

@@ -24,7 +24,13 @@ var QUOTES = [
   {who:"Randy Blythe", of:"Lamb of God", band:"lamb-of-god", q:"If it never gets any better than this, I'm okay.",
    src:"Kerrang!", y:2020, check:"Kerrang! interview (Ian Winwood, Mar 2020); Metal Addicts report"},
   {who:"Steve Harris", of:"Iron Maiden", band:"iron-maiden", q:"It's about that feeling of trying to be out there fighting for the band",
-   src:"Kerrang!", y:2025, check:"Kerrang! interview (Sam Law, Dec 2025); Blabbermouth report"}
+   src:"Kerrang!", y:2025, check:"Kerrang! interview (Sam Law, Dec 2025); Blabbermouth report"},
+  {who:"Kerry King", of:"Slayer", band:"slayer", q:"I still write riffs that make me lift my guitar over my head",
+   src:"Metal Hammer", y:2024, check:"Metal Hammer interview (Paul Brannigan, Jun 2024, on Louder); Sonic Perspectives and Metal Injection reports"},
+  {who:"Kirk Hammett", of:"Metallica", band:"metallica", q:"You have the ability to change the situation in the room by playing music.",
+   src:"Rolling Stone", y:2025, check:"Rolling Stone interview (Brian Hiatt, Mar 2025); Blabbermouth report (Mar 24, 2025)"},
+  {who:"Joe Duplantier", of:"Gojira", band:"gojira", q:"It's a challenge in 2024 to give hope to people, to show something original.",
+   src:"Rolling Stone", y:2024, check:"Rolling Stone interview (Kory Grow, Jul 2024); Metal Injection report"}
 ];
 
 function quoteOfDay() {
