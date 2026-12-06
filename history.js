@@ -146,5 +146,11 @@ var HISTORY = {
     {year: 1994, type: "Album", text: "Symphony X release their self-titled debut album on Zero Corporation in Japan.", band: "symphony-x", source: "This Day in Metal, Wikipedia"},
     {year: 1997, type: "Event", text: "Metallica's \"Reload\" is the No. 1 album in the United States.", band: "metallica", source: "iHeartRadio, Top Tune Tales"},
     {year: 2005, type: "Album", text: "Korn release \"See You on the Other Side\", their first album without founding guitarist Brian \"Head\" Welch. It debuts at No. 3 in the US.", band: "", source: "This Day in Metal, Wikipedia, iHeartRadio"}
+  ],
+  "12-07": [
+    {year: 1954, type: "Born", text: "Barry Purkis, the masked drummer known as Thunderstick, is born in England. He played a handful of shows with Iron Maiden in 1977 and 1978, then drummed on Samson's first three albums.", band: "", source: "Metal Shop Radio, Wikipedia"},
+    {year: 1986, type: "Born", text: "Guitarist Nita Strauss is born in Los Angeles. Her solo albums are \"Controlled Chaos\" (2018) and \"The Call of the Void\" (2023).", band: "", source: "Metal Shop Radio, Wikipedia"},
+    {year: 2010, type: "Event", text: "Judas Priest announce the \"Epitaph\" tour, billed as their final world tour, starting at Sweden Rock Festival in June 2011.", band: "judas-priest", source: "Metal Shop Radio, Hennemusic"},
+    {year: 2018, type: "Album", text: "Metal Church release their twelfth studio album, \"Damned If You Do\", on Rat Pak Records, with Mike Howe on vocals.", band: "metal-church", source: "Metal Shop Radio, Wikipedia"}
   ]
 };

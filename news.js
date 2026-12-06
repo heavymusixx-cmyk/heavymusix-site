@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-06",
+    tag: "Tours",
+    title: "Snot and Nonpoint team up for the \"Breaking Balls Tour\" in spring 2027, as Snot ready \"Head Trip\", their first song with singer Andy Knapp",
+    text: [
+      "Two bands from the late-'90s heavy wave are hitting the road together. Snot and Nonpoint co-headline the \"Breaking Balls Tour\" across the US from April 29 to June 4, 2027, starting at the Epic Event Center in Green Bay, Wisconsin and running through Minneapolis, Boston, Brooklyn, Detroit, Chicago, Denver, Salt Lake City and Las Vegas. Lions at the Gate and Magdalene Rose are the special guests, and Snot play Sonic Temple in Columbus on May 16 along the way.",
+      "The last stretch, in California and Reno, plus a few other nights, is Snot alone. There is no Arizona date; the closest stops are Albuquerque on May 24 and Las Vegas on May 29. Tickets went on sale December 4.",
+      "Snot also have new music coming. \"Head Trip\" arrives January 20 as the first song with singer Andy Knapp, and a finished album, produced by Chris Collier and mastered by Maor Appelbaum, is set for early summer 2027 on BLKIIBLK, the heavy imprint of Frontiers.",
+      "Source: The Metalverse, KarloBag, VICE"
+    ]
+  },
+  {
+    date: "2026-12-06",
+    tag: "Tours",
+    title: "Onslaught bring \"The Force From Hell\" to the US East Coast and Canada in February, with Sy Keeler back on vocals",
+    text: [
+      "Bristol thrash veterans Onslaught return to North America for the second leg of \"The Force From Hell\", a set built on their first two albums, 1985's \"Power From Hell\" and 1986's \"The Force\". The 19-date run starts February 4 at Ace of Cups in Columbus, Ohio and ends February 25 at the Conduit in Orlando.",
+      "In between come Detroit, Cleveland, Rochester, Ottawa, Quebec City, Montreal, Portland (Maine), Brooklyn, Providence, Philadelphia, Richmond, Baltimore, Raleigh, Tampa and Miami. US black metal pioneers Profanatica join as direct support on most dates (not Columbus or the three Canadian shows), with Void also on the bill for part of the run.",
+      "Classic-era singer Sy Keeler is now a full member again. Guitarist Nige Rockett said the band is excited to come back with him, after a first leg on the West Coast in March 2026.",
+      "Source: Blabbermouth, KarloBag"
+    ]
+  },
+  {
+    date: "2026-12-06",
+    tag: "World",
+    title: "Finland's Hellsinki Metal Festival books Edguy, Venom, Dark Funeral, Rotting Christ and Nile for August 2027",
+    text: [
+      "Hellsinki Metal Festival returns to Helsinki on August 6 and 7, 2027, and the first 13 names are strong. Edguy and Perturbator lead the list, and Venom (the lineup with Mantas and Abaddon) will play a \"45 Years of Black Metal\" set.",
+      "There are more special sets too: Ensiferum go back to their early years with former singer and guitarist Jari Mäenpää, and Norway's Arcturus play \"Aspera Hiems Symfonia\". Dark Funeral, Rotting Christ, Nile, Akercocke, Bloodred Hourglass, Norther, Havukruunu and Noiduin complete the first wave.",
+      "The organizers say this is only the first announcement, so more bands are on the way. Tickets are on sale now.",
+      "Source: Distorted Sound, GRIMM Gent"
+    ]
+  },
+  {
+    date: "2026-12-06",
+    tag: "Throwback",
+    title: "On this day in metal: Randy Rhoads is born in Santa Monica (1956)",
+    text: [
+      "Randy Rhoads was born on December 6, 1956, in Santa Monica, California. His mother ran a music school, Musonia, where he started guitar lessons at age 7 and later taught guitar himself.",
+      "As a teenager he co-founded the band that became Quiet Riot. He then auditioned for Ozzy Osbourne, was hired on the spot, and played lead guitar on \"Blizzard of Ozz\" (1980) and \"Diary of a Madman\" (1981).",
+      "He died in a small-plane crash in Leesburg, Florida on March 19, 1982, at just 25. Today he would have turned 70.",
+      "Source: iHeartRadio, Legacy.com, American Songwriter, Ultimate Classic Rock"
+    ]
+  },
+  {
     date: "2026-12-05",
     tag: "Arizona",
     title: "Coming to Arizona: Extermination Dismemberment and Organectomy close the \"Slam Invasion Tour\" in Mesa on April 2",
