@@ -512,46 +512,224 @@
   "albums": [
    {
     "t": "Empire of the Obscene",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Anthony Buda",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Phil Dubois-Coyne",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Existence Is Futile",
     "y": 2009,
     "rd": "2009-09-29",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Anthony Buda",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Phil Dubois-Coyne",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Chaos of Forms",
     "y": 2011,
-    "rd": "2011-08-16"
+    "rd": "2011-08-16",
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dan Gargiulo",
+      "r": "guitar"
+     },
+     {
+      "n": "Anthony Buda",
+      "r": "bass"
+     },
+     {
+      "n": "Phil Dubois-Coyne",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Revocation",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dan Gargiulo",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Brett Bamberger",
+      "r": "bass"
+     },
+     {
+      "n": "Phil Dubois-Coyne",
+      "r": "drums"
+     },
+     {
+      "n": "Pete Rutcho",
+      "r": "backing vocals (guest)"
+     },
+     {
+      "n": "Pat Faherty",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Deathless",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dan Gargiulo",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Brett Bamberger",
+      "r": "bass"
+     },
+     {
+      "n": "Phil Dubois-Coyne",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Great Is Our Sin",
     "y": 2016,
-    "rd": "2016-07-22"
+    "rd": "2016-07-22",
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dan Gargiulo",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Brett Bamberger",
+      "r": "bass"
+     },
+     {
+      "n": "Ash Pearson",
+      "r": "drums"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "The Outer Ones",
     "y": 2018,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dan Gargiulo",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Brett Bamberger",
+      "r": "bass"
+     },
+     {
+      "n": "Ash Pearson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Netherheaven",
     "y": 2022,
-    "rd": "2022-09-09"
+    "rd": "2022-09-09",
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Brett Bamberger",
+      "r": "bass"
+     },
+     {
+      "n": "Ash Pearson",
+      "r": "drums"
+     },
+     {
+      "n": "Trevor Strnad",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "New Gods, New Masters",
     "y": 2025,
-    "rd": "2025-09-26"
+    "rd": "2025-09-26",
+    "m": [
+     {
+      "n": "David Davidson",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Harry Lannon",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Weber",
+      "r": "bass"
+     },
+     {
+      "n": "Ash Pearson",
+      "r": "drums"
+     },
+     {
+      "n": "Travis Ryan",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Jonny Davy",
+      "r": "vocals (guest)"
+     }
+    ]
    }
   ],
   "tour": [
@@ -1535,13 +1713,37 @@
   "albums": [
    {
     "t": "Onset of Putrefaction",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Muhammed Suiçmez",
+      "r": "vocals, guitar, bass, drum programming"
+     }
+    ]
    },
    {
     "t": "Epitaph",
     "y": 2004,
     "rd": "2004-08-03",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Muhammed Suiçmez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Stephan Fimmers",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -2839,43 +3041,178 @@
     "t": "Sevas Tra",
     "y": 2002,
     "rd": "2002-06-18",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Patterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason \"eViL J\" McGuire",
+      "r": "bass"
+     },
+     {
+      "n": "Mark \"Moke\" Bistany",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "House of Secrets",
     "y": 2004,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Patterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason \"eViL J\" McGuire",
+      "r": "bass"
+     },
+     {
+      "n": "Joey Jordison",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "The Ascension",
     "y": 2007,
-    "rd": "2007-10-30"
+    "rd": "2007-10-30",
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Karma Singh Cheema",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason \"eViL J\" McGuire",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Brian Wolff",
+      "r": "drums"
+     },
+     {
+      "n": "Holly Knight",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Smash the Control Machine",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Patterson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason \"eViL J\" McGuire",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Mark \"Moke\" Bistany",
+      "r": "drums"
+     },
+     {
+      "n": "Emilie Autumn",
+      "r": "violin (guest)"
+     },
+     {
+      "n": "Koichi Fukuda",
+      "r": "piano (guest)"
+     }
+    ]
    },
    {
     "t": "Atavist",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Markus Estrada",
+      "r": "guitar"
+     },
+     {
+      "n": "Rani Sharone",
+      "r": "guitar"
+     },
+     {
+      "n": "Ulrich Wild",
+      "r": "keyboards, guitar"
+     },
+     {
+      "n": "Collyn McCoy",
+      "r": "bass"
+     },
+     {
+      "n": "Tony Campos",
+      "r": "bass"
+     },
+     {
+      "n": "Gil Sharone",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hydra",
     "y": 2013,
     "rd": "2013-01-22",
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "Generation Doom",
-    "y": 2016
+    "y": 2016,
+    "m_tried": "2026-12-05"
    },
    {
     "t": "Kult 45",
-    "y": 2018
+    "y": 2018,
+    "m": [
+     {
+      "n": "Otep Shamaya",
+      "r": "vocals"
+     },
+     {
+      "n": "Aristotle",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew \"Drewski\" Barnes",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Kier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The God Slayer",
-    "y": 2023
+    "y": 2023,
+    "m_tried": "2026-12-05"
    }
   ],
   "tour": [
@@ -2903,44 +3240,210 @@
   "albums": [
    {
     "t": "Metal Magic",
-    "y": 1983
+    "y": 1983,
+    "m": [
+     {
+      "n": "Terry Glaze",
+      "r": "vocals"
+     },
+     {
+      "n": "Darrell Abbott",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Rocker",
+      "r": "bass"
+     },
+     {
+      "n": "Vince Abbott",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Projects in the Jungle",
-    "y": 1984
+    "y": 1984,
+    "m": [
+     {
+      "n": "Terrence Lee",
+      "r": "vocals"
+     },
+     {
+      "n": "Diamond Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Rocker",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "I Am the Night",
-    "y": 1985
+    "y": 1985,
+    "m": [
+     {
+      "n": "Terrence Lee",
+      "r": "vocals"
+     },
+     {
+      "n": "Diamond Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Rocker",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Power Metal",
-    "y": 1988
+    "y": 1988,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Diamond Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Rocker",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     },
+     {
+      "n": "Marc Ferrari",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Cowboys from Hell",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Diamond Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Vulgar Display of Power",
     "y": 1992,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Philip Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Diamond Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Far Beyond Driven",
     "y": 1994,
     "rd": "1994-03-22",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Dimebag Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Brown",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Great Southern Trendkill",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Dimebag Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Brown",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Reinventing the Steel",
     "y": 2000,
-    "rd": "2000-03-21"
+    "rd": "2000-03-21",
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Dimebag Darrell",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Brown",
+      "r": "bass"
+     },
+     {
+      "n": "Vinnie Paul",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -3612,75 +4115,447 @@
   "albums": [
    {
     "t": "Eaten Back to Life",
-    "y": 1990
+    "y": 1990,
+    "m": [
+     {
+      "n": "Chris Barnes",
+      "r": "vocals"
+     },
+     {
+      "n": "Bob Rusay",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     },
+     {
+      "n": "Glen Benton",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Francis Howard",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Butchered at Birth",
-    "y": 1991
+    "y": 1991,
+    "m": [
+     {
+      "n": "Chris Barnes",
+      "r": "vocals"
+     },
+     {
+      "n": "Bob Rusay",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     },
+     {
+      "n": "Glen Benton",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Tomb of the Mutilated",
     "y": 1992,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chris Barnes",
+      "r": "vocals"
+     },
+     {
+      "n": "Bob Rusay",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Bleeding",
     "y": 1994,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chris Barnes",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Vile",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gallery of Suicide",
-    "y": 1998
+    "y": 1998,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Bloodthirst",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gore Obsessed",
-    "y": 2002
+    "y": 2002,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Wretched Spawn",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Jack Owen",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Kill",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     },
+     {
+      "n": "Erik Rutan",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Evisceration Plague",
     "y": 2009,
-    "rd": "2009-02-03"
+    "rd": "2009-02-03",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     },
+     {
+      "n": "Erik Rutan",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Torture",
     "y": 2012,
-    "rd": "2012-03-13"
+    "rd": "2012-03-13",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "A Skeletal Domain",
     "y": 2014,
-    "rd": "2014-09-16"
+    "rd": "2014-09-16",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Red Before Black",
     "y": 2017,
-    "rd": "2017-11-03"
+    "rd": "2017-11-03",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Violence Unimagined",
     "y": 2021,
-    "rd": "2021-04-16"
+    "rd": "2021-04-16",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Erik Rutan",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Chaos Horrific",
     "y": 2023,
-    "rd": "2023-09-22"
+    "rd": "2023-09-22",
+    "m": [
+     {
+      "n": "George \"Corpsegrinder\" Fisher",
+      "r": "vocals"
+     },
+     {
+      "n": "Erik Rutan",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Barrett",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Webster",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Mazurkiewicz",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -5556,7 +6431,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.facebook.com/ChronosphereGr",
+  "official_ok": true
  },
  "battlecross": {
   "name": "Battlecross",
@@ -8267,7 +9144,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.facebook.com/OphidianI",
+  "official_ok": true
  },
  "between-the-buried-and-me": {
   "name": "Between the Buried and Me",
@@ -9945,7 +10824,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://www.deathangel.us",
+  "official_ok": true
  },
  "hilary-hahn": {
   "name": "Hilary Hahn",
@@ -9984,7 +10865,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://beyondcreationofficial.com",
+  "official_ok": true
  },
  "whitechapel": {
   "name": "Whitechapel",
@@ -12633,29 +13516,161 @@
   "albums": [
    {
     "t": "Urban Being",
-    "y": 2007
+    "y": 2009,
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabriel Pignata",
+      "r": "bass"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The King Is Fat 'n' Old",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabriel Pignata",
+      "r": "bass"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Are You Kidding Me? No.",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabriel Pignata",
+      "r": "bass"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     },
+     {
+      "n": "Ron \"Bumblefoot\" Thal",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "A Means to No End",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabriel Pignata",
+      "r": "bass"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Chosen One",
     "y": 2019,
-    "rd": "2019-05-24"
+    "rd": "2019-05-24",
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Gabriel Pignata",
+      "r": "bass"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "SO MUCH. too much.",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Paolo Colavolpe",
+      "r": "vocals"
+     },
+     {
+      "n": "Matteo Di Gioia",
+      "r": "guitar"
+     },
+     {
+      "n": "Ralph Salati",
+      "r": "guitar"
+     },
+     {
+      "n": "Federico Paulovich",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
