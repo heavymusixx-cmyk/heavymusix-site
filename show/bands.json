@@ -824,7 +824,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://nile-official.com",
+  "official_ok": true
  },
  "jinjer": {
   "name": "Jinjer",
@@ -1371,7 +1373,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.carnifexmetal.com",
+  "official_ok": true
  },
  "veil-of-maya": {
   "name": "Veil of Maya",
@@ -2331,7 +2335,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.crisixband.com",
+  "official_ok": true
  },
  "iced-earth": {
   "name": "Iced Earth",
@@ -4315,7 +4321,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://www.bodycountband.com",
+  "official_ok": true
  },
  "megadeth": {
   "name": "Megadeth",
@@ -4331,89 +4339,415 @@
    {
     "t": "Killing Is My Business… and Business Is Good!",
     "y": 1985,
-    "rd": "1985-06-12"
+    "rd": "1985-06-12",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Poland",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Gar Samuelson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Peace Sells… but Who's Buying?",
     "y": 1986,
     "rd": "1986-09-19",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Poland",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Gar Samuelson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "So Far, So Good… So What!",
     "y": 1988,
-    "rd": "1988-01-19"
+    "rd": "1988-01-19",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Jeff Young",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Chuck Behler",
+      "r": "drums"
+     },
+     {
+      "n": "Steve Jones",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Rust in Peace",
     "y": 1990,
     "rd": "1990-09-24",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Nick Menza",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Countdown to Extinction",
     "y": 1992,
     "rd": "1992-07-14",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Nick Menza",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Youthanasia",
     "y": 1994,
-    "rd": "1994-11-01"
+    "rd": "1994-11-01",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Nick Menza",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cryptic Writings",
     "y": 1997,
-    "rd": "1997-06-17"
+    "rd": "1997-06-17",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Nick Menza",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Risk",
     "y": 1999,
-    "rd": "1999-08-31"
+    "rd": "1999-08-31",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marty Friedman",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Jimmy DeGrasso",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The World Needs a Hero",
     "y": 2001,
-    "rd": "2001-05-15"
+    "rd": "2001-05-15",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Al Pitrelli",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Jimmy DeGrasso",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The System Has Failed",
     "y": 2004,
-    "rd": "2004-09-14"
+    "rd": "2004-09-14",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Poland",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Jimmy Sloas",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "Vinnie Colaiuta",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "United Abominations",
     "y": 2007,
-    "rd": "2007-05-15"
+    "rd": "2007-05-15",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Glen Drover",
+      "r": "guitar"
+     },
+     {
+      "n": "James LoMenzo",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Drover",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Endgame",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Broderick",
+      "r": "guitar"
+     },
+     {
+      "n": "James LoMenzo",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Drover",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Th1rt3en",
     "y": 2011,
-    "rd": "2011-11-01"
+    "rd": "2011-11-01",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Broderick",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Drover",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Super Collider",
     "y": 2013,
-    "rd": "2013-06-04"
+    "rd": "2013-06-04",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Chris Broderick",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Drover",
+      "r": "drums"
+     },
+     {
+      "n": "David Draiman",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Dystopia",
     "y": 2016,
-    "rd": "2016-01-22"
+    "rd": "2016-01-22",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Kiko Loureiro",
+      "r": "guitar"
+     },
+     {
+      "n": "David Ellefson",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Sick, the Dying… and the Dead!",
     "y": 2022,
-    "rd": "2022-09-02"
+    "rd": "2022-09-02",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Kiko Loureiro",
+      "r": "guitar"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums"
+     },
+     {
+      "n": "Steve Di Giorgio",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "Eric Darken",
+      "r": "percussion (guest)"
+     },
+     {
+      "n": "Ice-T",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Sammy Hagar",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Megadeth",
     "y": 2026,
-    "rd": "2026-01-23"
+    "rd": "2026-01-23",
+    "m": [
+     {
+      "n": "Dave Mustaine",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Teemu Mäntysaari",
+      "r": "guitar"
+     },
+     {
+      "n": "James LoMenzo",
+      "r": "bass"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
