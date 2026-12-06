@@ -1013,3 +1013,5 @@ a.foothot{display:inline-block;margin:4px 0 2px;color:var(--bone);font:400 19px/
 #hmx-dock .dock-more-link{color:var(--bone);font-size:15px;text-decoration:none;font-weight:700}
 #hmx-dock .dock-more-link:hover,#hmx-dock .dock-more-link:focus-visible{color:var(--blood-text);text-decoration:underline}
 #hmx-dock .dock-more-note{color:var(--steel);font-size:12px}
+/* "Pop out" choice under More (owner, Dec 6, 2026): a button styled like the YouTube Music link */
+#hmx-dock button.dock-more-link{background:none;border:0;padding:6px 0;min-height:24px;cursor:pointer;text-align:left;font-family:inherit}

@@ -214,9 +214,10 @@
       '<button type="button" class="now-btn now-off" data-act="off" aria-label="Turn the radio off" title="Off">&#10005;&#xFE0E;</button>' +
       '</div>' +
       /* Owner, Dec 4, 2026 (question 3, option 1): the YouTube Music app link lives under "More", not as its own button. */
-      '<div class="dock-more" id="hmx-more" hidden><a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Keeps playing when your phone locks. Opens YouTube.</span></div>' +
+      '<div class="dock-more" id="hmx-more" hidden>' + (POPOUT ? '' : '<button type="button" class="dock-more-link dock-pop">&#10697;&#xFE0E; Pop out into its own window</button><span class="dock-more-note">Keeps playing after you leave HeavyMusix. Tap once in the new window for sound.</span>') + '<a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Keeps playing when your phone locks. Opens YouTube.</span></div>' +
       '<div class="dock-video"><div id="hmx-yt"></div></div>';
     d.addEventListener('click', function(e){
+      if (e.target.closest('.dock-pop')){ openPopout(); return; }
       var t = e.target.closest('.now-btn'); if (!t) return;
       if (t.dataset.act === 'more'){ var m = d.querySelector('.dock-more'), open = m.hidden; m.hidden = !open; t.setAttribute('aria-expanded', open ? 'true' : 'false'); return; }
       act(t.dataset.act);
@@ -347,7 +348,8 @@
 
   function withPlayer(fn){
     if (!dock()) buildDock();
-    if (ready) fn(); else pending = fn;
+    var run = function(){ fn(); checkStarted(); };   // owner, Dec 6, 2026: one click = music playing, no second Play press
+    if (ready) run(); else pending = run;
   }
 
   /* The 24/7 radio walks the WHOLE playlist (show/catalog.json, already in the rotator's
@@ -651,14 +653,32 @@
   function showResume(){
     var box = document.querySelector('#hmx-dock .dock-video'); if (!box || box.querySelector('.dock-resume')) return;
     var b = document.createElement('button');
-    b.type = 'button'; b.className = 'dock-resume'; b.innerHTML = '&#9654;&#xFE0E; Keep listening';
-    b.addEventListener('click', function(){ try { player.playVideo(); } catch (x) {} b.remove(); });
+    b.type = 'button'; b.className = 'dock-resume'; b.innerHTML = '&#128266;&#xFE0E; Tap for sound';
+    b.addEventListener('click', function(){ autoMuted = true; soundOn(); try { player.playVideo(); } catch (x) {} b.remove(); });
     box.appendChild(b);
   }
+  /* Browsers only allow sound to start on its own right after a click on the SAME page. When they block it
+     (a new pop-out window, some phones), start the music muted, which is always allowed, and turn the sound on
+     at the fan's very next tap or key press anywhere. */
+  var autoMuted = false;
+  function soundOn(){
+    if (!autoMuted || !player) return;
+    autoMuted = false;
+    try { player.unMute(); player.playVideo(); } catch (x) {}
+    var b = document.querySelector('#hmx-dock .dock-resume'); if (b) b.remove();
+  }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function(ev){ document.addEventListener(ev, soundOn, true); });
   function checkStarted(){
-    setTimeout(function(){
-      try { if (player.getPlayerState() !== 1 && player.getPlayerState() !== 3) showResume(); } catch (x) {}
-    }, 2500);
+    clearTimeout(checkStarted._t);
+    checkStarted._t = setTimeout(function(){
+      try {
+        var st = player.getPlayerState();
+        if (st === 1 || st === 3) return;
+        autoMuted = true;
+        player.mute(); player.playVideo();
+        showResume();
+      } catch (x) {}
+    }, 1800);
   }
   function resumeIfPlaying(){
     var st = null;
@@ -691,6 +711,7 @@
      (phone browsers pause background tabs anyway). */
   var START = 'hmxStartCmd';
   function wantsPopout(){
+    return false;   // owner, Dec 6, 2026: the click must start the music with sound; a new window can't, so play here and offer "Pop out" under More
     if (POPOUT || dock()) return false;
     try { return window.matchMedia('(pointer: fine) and (min-width: 900px)').matches; } catch (x) { return false; }
   }
