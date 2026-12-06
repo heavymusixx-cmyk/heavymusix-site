@@ -44,7 +44,7 @@ jobs:
       - name: Move classical/jazz songs into the private HeavyMusix Roots playlist (only when some are waiting)
         continue-on-error: true
         run: python rotator/roots_move.py --apply
-      - name: Send new songs to the HeavyMusix New Songs review playlist (up to 10 a day, each song only once; owner, Dec 5, 2026: "Release all")
+      - name: 'Send new songs to the HeavyMusix New Songs review playlist (up to 10 a day, each song only once; owner, Dec 5, 2026, "Release all")'
         continue-on-error: true
         run: python rotator/add_songs.py --apply --max 10
       - name: Remove duplicates once, then space bands 30+ songs apart (budget lowered by the changes above, to stay inside YouTube's daily limit)
