@@ -4008,36 +4008,166 @@
   "albums": [
    {
     "t": "Terra Incognita",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Link",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "From Mars to Sirius",
     "y": 2005,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Way of All Flesh",
     "y": 2008,
-    "rd": "2008-10-13"
+    "rd": "2008-10-13",
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     },
+     {
+      "n": "Randy Blythe",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "L'Enfant Sauvage",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Magma",
     "y": 2016,
     "rd": "2016-06-17",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Fortitude",
     "y": 2021,
-    "rd": "2021-04-30"
+    "rd": "2021-04-30",
+    "m": [
+     {
+      "n": "Joe Duplantier",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Andreu",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Michel Labadie",
+      "r": "bass"
+     },
+     {
+      "n": "Mario Duplantier",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -6320,7 +6450,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.moshoholics.com",
+  "official_ok": true
  },
  "riot": {
   "name": "Riot",
@@ -7223,12 +7355,64 @@
   "albums": [
    {
     "t": "Unhallowed",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Trevor Strnad",
+      "r": "vocals"
+     },
+     {
+      "n": "John Kempainen",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian Eschbach",
+      "r": "guitar"
+     },
+     {
+      "n": "David Lock",
+      "r": "bass"
+     },
+     {
+      "n": "Cory Grady",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Miasma",
     "y": 2005,
-    "rd": "2005-07-12"
+    "rd": "2005-07-12",
+    "m": [
+     {
+      "n": "Trevor Strnad",
+      "r": "vocals"
+     },
+     {
+      "n": "John Kempainen",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian Eschbach",
+      "r": "guitar"
+     },
+     {
+      "n": "David Lock",
+      "r": "bass"
+     },
+     {
+      "n": "Zach Gibson",
+      "r": "drums"
+     },
+     {
+      "n": "Amber Blankenship",
+      "r": "cello (guest)"
+     },
+     {
+      "n": "Randy Vanderbilt",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Nocturnal",
@@ -9509,7 +9693,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.municipalwaste.net",
+  "official_ok": true
  },
  "metal-church": {
   "name": "Metal Church",
@@ -9692,7 +9878,29 @@
    },
    {
     "t": "Killers",
-    "y": 1981
+    "y": 1981,
+    "m": [
+     {
+      "n": "Paul Di'Anno",
+      "r": "vocals"
+     },
+     {
+      "n": "Dave Murray",
+      "r": "guitar"
+     },
+     {
+      "n": "Adrian Smith",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Harris",
+      "r": "bass"
+     },
+     {
+      "n": "Clive Burr",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Number of the Beast",
@@ -10027,7 +10235,33 @@
    },
    {
     "t": "The Final Frontier",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Bruce Dickinson",
+      "r": "vocals"
+     },
+     {
+      "n": "Dave Murray",
+      "r": "guitar"
+     },
+     {
+      "n": "Adrian Smith",
+      "r": "guitar"
+     },
+     {
+      "n": "Janick Gers",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Harris",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Nicko McBrain",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Book of Souls",
@@ -10066,7 +10300,33 @@
    {
     "t": "Senjutsu",
     "y": 2021,
-    "rd": "2021-09-03"
+    "rd": "2021-09-03",
+    "m": [
+     {
+      "n": "Bruce Dickinson",
+      "r": "vocals"
+     },
+     {
+      "n": "Dave Murray",
+      "r": "guitar"
+     },
+     {
+      "n": "Adrian Smith",
+      "r": "guitar"
+     },
+     {
+      "n": "Janick Gers",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Harris",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Nicko McBrain",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -15316,7 +15576,9 @@
     "venue": "Brooklyn Steel"
    }
   ],
-  "tour_checked": "2026-12-05"
+  "tour_checked": "2026-12-05",
+  "official": "https://coc.com",
+  "official_ok": true
  },
  "cro-mags": {
   "name": "Cro-Mags",
