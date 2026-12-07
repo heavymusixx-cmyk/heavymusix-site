@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZMusix: Arizona live music, every genre</title>
+<meta name="description" content="AZMusix is coming in spring 2027: a free weekly email and calendar of Arizona live music, every genre, plus a venue guide and real help for local bands.">
+<meta property="og:title" content="AZMusix: Arizona live music, every genre">
+<meta property="og:description" content="A free weekly email and calendar of Arizona live music, every genre. Coming spring 2027.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0e1730">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100'%3E%3Crect width='120' height='100' rx='18' fill='%2314213d'/%3E%3Cg fill='%23e8b33a'%3E%3Crect x='14' y='44' width='9' height='30' rx='2'/%3E%3Crect x='27' y='28' width='9' height='46' rx='2'/%3E%3Crect x='84' y='28' width='9' height='46' rx='2'/%3E%3Crect x='97' y='44' width='9' height='30' rx='2'/%3E%3Crect x='42' y='12' width='9' height='32' rx='2'/%3E%3Crect x='55' y='6' width='10' height='30' rx='2'/%3E%3Crect x='69' y='12' width='9' height='32' rx='2'/%3E%3C/g%3E%3Cpath d='M38 76a22 22 0 0 1 44 0z' fill='%23c8743a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1730;--navy:#14213d;--line:#2c3a5e;--cream:#f4ead8;--sand:#d9cdb6;--gold:#e8b33a;--copper:#c8743a;--red:#b23a2b}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--cream);font:400 17px/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--gold);text-underline-offset:3px}
+a:hover{color:#fff}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--gold);color:var(--night);padding:10px 14px;font-weight:800;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
+.brand svg{width:56px;height:47px;flex:none}
+.word{font-family:"Metal Mania",serif;font-size:34px;line-height:1}
+.word .az{color:var(--gold)}
+.tm{font:600 12px "Archivo",sans-serif;vertical-align:super;color:var(--sand)}
+.sister{font-size:15px;color:var(--sand)}
+.hero{padding:48px 0 32px;background:radial-gradient(ellipse at 50% 100%,#4a2a26 0%,rgba(14,23,48,0) 70%)}
+.kicker{margin:0 0 10px;color:var(--copper);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:14px}
+h1{margin:0 0 14px;font-family:"Metal Mania",serif;font-weight:400;font-size:clamp(38px,7vw,64px);line-height:1.05}
+.lead{margin:0 0 24px;max-width:640px;font-size:19px;color:var(--sand)}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--gold);color:var(--night);font-weight:800;text-decoration:none}
+.cta:hover{background:#f5c95a;color:var(--night)}
+.soon{display:inline-block;padding:10px 0;color:var(--sand);font-weight:600}
+main section{padding:28px 0}
+h2{margin:0 0 16px;font-size:24px;line-height:1.25}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.grid li{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--navy)}
+.grid h3{margin:0 0 6px;font-size:18px;color:var(--gold)}
+.grid p{margin:0;color:var(--sand);font-size:16px}
+.genres{color:var(--sand)}
+footer.site{margin-top:24px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--sand);font-size:15px}
+footer.site p{margin:0 0 6px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./" aria-label="AZMusix home">
+    <svg viewBox="0 0 120 100" aria-hidden="true" focusable="false"><g fill="#e8b33a"><rect x="10" y="40" width="9" height="34" rx="2"/><rect x="23" y="22" width="9" height="52" rx="2"/><rect x="88" y="22" width="9" height="52" rx="2"/><rect x="101" y="40" width="9" height="34" rx="2"/><rect x="40" y="6" width="9" height="34" rx="2"/><rect x="55" y="0" width="10" height="30" rx="2"/><rect x="71" y="6" width="9" height="34" rx="2"/></g><path d="M36 74a24 24 0 0 1 48 0z" fill="#c8743a"/><path d="M4 80h112M18 90h84" stroke="#b23a2b" stroke-width="4" stroke-linecap="round"/></svg>
+    <span class="word"><span class="az">AZ</span>Musix<span class="tm">&trade;</span></span>
+  </a>
+  <span class="sister">A sister site of <a href="https://heavymusix.com/">HeavyMusix</a></span>
+</div></header>
+
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="kicker">Coming spring 2027</p>
+  <h1>Arizona&rsquo;s live music, every genre.</h1>
+  <p class="lead">One free weekly email and calendar of Arizona shows, from dive-bar punk to Friday-night country, plus a venue guide and real help for the bands who play them.</p>
+  <a class="cta" id="signup" href="#" hidden>Get the first issue free</a>
+  <span class="soon" id="signup-soon">Email sign-up opens very soon. Check back this month.</span>
+</div></section>
+
+<section aria-labelledby="h-what"><div class="wrap">
+  <h2 id="h-what">What&rsquo;s coming</h2>
+  <ul class="grid">
+    <li><h3>Arizona shows this week</h3><p>Every week: the best local shows across the Valley and beyond, in one free email.</p></li>
+    <li><h3>The show calendar</h3><p>Every genre, every town, sorted by date, with the venue and the address.</p></li>
+    <li><h3>A venue guide</h3><p>Where the stages are, who books them, and what each room is like.</p></li>
+    <li><h3>Help for local bands</h3><p>Press kits, band websites and show flyers, done for you, so Arizona bands look ready to book.</p></li>
+  </ul>
+</div></section>
+
+<section aria-labelledby="h-genres"><div class="wrap">
+  <h2 id="h-genres">Every genre, every town</h2>
+  <p class="genres">Rock, country, hip-hop, Latin, punk, metal, jazz, blues, folk, indie, electronic and everything between. Phoenix, Tempe, Mesa, Glendale, Scottsdale, Tucson, Flagstaff and the rest of Arizona.</p>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><strong>AZMusix</strong> &middot; Arizona&rsquo;s live music, every genre.</p>
+  <p>Questions? <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; A sister site of <a href="https://heavymusix.com/">HeavyMusix</a>, metal radio and news.</p>
+  <p>&copy; 2026 Biringer Communications LLC. AZMusix&trade; is a trademark of Biringer Communications LLC.</p>
+</div></footer>
+
+<script>
+/* Brevo sign-up form for the AZMusix list (double opt-in). Paste the form's share link here to show the button. */
+(function(){
+  var SIGNUP = "";
+  if (SIGNUP) {
+    var a = document.getElementById('signup'), s = document.getElementById('signup-soon');
+    a.href = SIGNUP; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; s.hidden = true;
+  }
+})();
+</script>
+<script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
