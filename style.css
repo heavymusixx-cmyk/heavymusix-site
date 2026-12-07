@@ -878,6 +878,10 @@ body:not(.az) section.hero.ab-hero{min-height:0;padding-bottom:130px}
 .hm-mini .playcover{width:56px;height:56px;border-width:2px}
 .hm-mini .playcover .pc-tri{margin-left:4px;border-width:11px 0 11px 18px}
 .hm-playlabel{font:800 17px/1.2 var(--text);font-stretch:80%;letter-spacing:.02em}
+/* Car tip under the home player (owner, Dec 7, 2026: "listen in their cars or wherever"). */
+.hm-cartip{margin:10px 0 0;font-size:15px;line-height:1.45;color:var(--bone-dim)}
+.hm-cartip a{color:var(--bone);text-underline-offset:3px}
+.hm-cartip a:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
 #az .hm-stub{margin:0 0 18px;max-width:560px;display:block}
 .hm-azmore{margin-top:16px}
 #unsigned-sec .hm-bandcta{margin:0 0 22px}

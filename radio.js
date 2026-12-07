@@ -214,7 +214,7 @@
       '<button type="button" class="now-btn now-off" data-act="off" aria-label="Turn the radio off" title="Off">&#10005;&#xFE0E;</button>' +
       '</div>' +
       /* Owner, Dec 4, 2026 (question 3, option 1): the YouTube Music app link lives under "More", not as its own button. */
-      '<div class="dock-more" id="hmx-more" hidden>' + (POPOUT ? '' : '<button type="button" class="dock-more-link dock-pop">&#10697;&#xFE0E; Pop out into its own window</button><span class="dock-more-note">Keeps playing after you leave HeavyMusix. Tap once in the new window for sound.</span>') + '<a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Keeps playing when your phone locks. Opens YouTube.</span></div>' +
+      '<div class="dock-more" id="hmx-more" hidden>' + (POPOUT ? '' : '<button type="button" class="dock-more-link dock-pop">&#10697;&#xFE0E; Pop out into its own window</button><span class="dock-more-note">Keeps playing after you leave HeavyMusix. Tap once in the new window for sound.</span>') + '<a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Best for the car: open it there and tap Shuffle. Playing with the screen off needs YouTube Premium.</span></div>' +
       '<div class="dock-video"><div id="hmx-yt"></div></div>';
     d.addEventListener('click', function(e){
       if (e.target.closest('.dock-pop')){ openPopout(); return; }

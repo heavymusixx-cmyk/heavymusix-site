@@ -16,6 +16,9 @@ Owner's rules (Nov 26-27, 2026):
     removed_duplicates.json, then switches itself off for good.
 
 Each run, inside YouTube's daily limit (about 180 changes):
+  0. top refresh (owner, Dec 7, 2026): the songs in the first 60 spots trade places with songs
+     from deeper in the list (longest wait first), only where both still keep the band rule, so
+     the playlist looks and sounds new every day; about 2 moves per trade;
   1. (only until it is done) the one-time duplicate cleanup, deletions first;
   2. checks the whole playlist and repairs it top first: songs that sit too close to the same
      band are moved down, the next song that fits moves up;
@@ -52,6 +55,7 @@ BLOCK = 150        # songs reshuffled among themselves per run once the rule hol
 FRESH_DAYS = 14    # how long a newly added song stays near the top
 FRESH_TOP = 50     # ...within this many top spots (as far as the spacing rule allows)
 FRESH_MAX = 25     # at most this many fresh songs pinned at once (newest first)
+TOP_REFRESH = 60   # every day songs trade into the first 60 spots (about 2 moves each, at most half the day)
 DUPE_MAX = 60      # safety: if the cleanup ever finds more than this, it deletes nothing and asks
 GONE = ("Deleted video", "Private video")
 
@@ -467,6 +471,44 @@ def count_moves(current_ids, target_ids):
     return moves
 
 
+def top_refresh(target, fresh, topped, rng, size=TOP_REFRESH):
+    """Daily top refresh (owner, Dec 7, 2026: the playlist 'looks the same for days').
+    The first `size` spots of the planned order get new songs: each non-fresh song there TRADES
+    places with a song from deeper in the list, so no other song moves and every gap stays the
+    same (two YouTube moves per trade). Songs that have waited longest since their last turn on
+    top go first (never-topped first, random among ties). A trade is made only if both songs
+    keep the 30-song band rule in their new spots (incl. the loop seam); bands with too many
+    songs for the rule keep their fixed, evenly spread spots and never trade.
+    Returns ([(top spot, deep spot, song brought up)], the refreshed order)."""
+    n = len(target)
+    if size <= 0 or n < size * 3:
+        return [], target
+    gaps, _ = band_gaps(target)
+    counts = {}
+    for s in target:
+        counts[s.key] = counts.get(s.key, 0) + 1
+    big = crowded(counts, n)
+    fresh_ids = {s.id for s in fresh}
+    order = list(target)
+    deep = [q for q in range(size * 2, n) if order[q].id not in fresh_ids and order[q].key not in big]
+    rng.shuffle(deep)
+    deep.sort(key=lambda q: topped.get(order[q].id, ""))
+    used, picks = set(), []
+    for p in range(size):
+        if order[p].id in fresh_ids or order[p].key in big:
+            continue
+        for q in deep:
+            if q in used:
+                continue
+            order[p], order[q] = order[q], order[p]
+            if _ok_at(order, p, gaps) and _ok_at(order, q, gaps):
+                used.add(q)
+                picks.append((p, q, order[p]))
+                break
+            order[p], order[q] = order[q], order[p]
+    return picks, order
+
+
 def plan(playable, fresh, block_start, budget, rng, offsets=None):
     """The order to aim for: the current order repaired for spacing (fresh songs pinned near the
     top). If that needs no moves, one block is reshuffled among themselves instead, kept only
@@ -754,6 +796,37 @@ def apply_moves(yt, playlist_id, current, target, raw_by_id, budget, apply):
     return moves, done, None, cur
 
 
+def make_trades(yt, playlist_id, ids, raw_by_id, trades, budget, apply):
+    """Does the top-refresh trades on YouTube. For each trade (top song a, deep song b): b moves
+    up to a's spot, then a moves down to the spot b left, so every other song ends where it was.
+    2 moves per trade; stops before the budget would be passed. `ids` is the whole playlist
+    order (item ids, deleted ones included) and is updated in place.
+    Returns (moves made, trades done, stop reason)."""
+    moves = done = 0
+    for a_id, b_id in trades:
+        if moves + 2 > budget:
+            return moves, done, "budget"
+        steps = [(b_id, ids.index(a_id)), (a_id, ids.index(b_id))]
+        for item, pos in steps:
+            if apply:
+                sn = raw_by_id[item]["snippet"]
+                try:
+                    _retry(lambda: yt.playlistItems().update(part="snippet", body={
+                        "id": item,
+                        "snippet": {"playlistId": playlist_id, "resourceId": sn["resourceId"],
+                                    "position": pos}}).execute())
+                    time.sleep(0.5)
+                except Exception as e:
+                    msg = str(e)
+                    print("   The top refresh stopped early; the repairs still run. Details: " + msg[:200])
+                    return moves, done, "quota" if "quota" in msg.lower() else "error"
+            ids.remove(item)
+            ids.insert(pos, item)
+            moves += 1
+        done += 1
+    return moves, done, None
+
+
 # ------------------------------------------------------------------------ main
 class Tee:
     """Prints to the screen and also adds the same text to rotator_log.txt."""
@@ -790,6 +863,7 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--budget", type=int, default=180)
     ap.add_argument("--reset", action="store_true")
+    ap.add_argument("--top", type=int, default=TOP_REFRESH, help="songs refreshed on top each day (0 = off)")
     ap.add_argument("--scheduled", action="store_true", help="used by the daily task: never open a browser")
     a = ap.parse_args()
     budget = max(0, a.budget)
@@ -860,8 +934,25 @@ def main():
     block_start = mem.get("block", 0) if mem and mem.get("version") == 4 else 0
     offsets = dict(mem.get("spots", {})) if mem and mem.get("version") == 4 else {}
 
-    # 3. the plan for the whole playlist, then the moves (top first)
-    target, block = plan(playable, fresh, block_start, budget, random.Random(), offsets)
+    # 3. today's top refresh (trades on the current order, done first), then the plan for the
+    #    whole playlist and its moves (top first) with what is left of today's limit
+    rng = random.Random()
+    topped = {i: d for i, d in (mem.get("topped", {}) if mem else {}).items() if i in now_ids}
+    top = []
+    if a.top > 0 and not first_run and budget >= 4:
+        picks, refreshed = top_refresh(playable, fresh, topped, rng, a.top)
+        if picks and rule_report(refreshed)["avoidable"] <= rule_report(playable)["avoidable"]:
+            trades = [(playable[p].id, song.id) for p, q, song in picks]
+            ids = [s.id for s in current]
+            tm, td, tstop = make_trades(yt, playlist_id, ids, raw_by_id, trades, budget // 2, a.apply)
+            top = [song for p, q, song in picks][:td]
+            budget -= tm
+            by_id0 = {s.id: s for s in current}
+            current = [by_id0[i] for i in ids]
+            playable = [s for s in current if s.playable]
+            print(f"Top refresh: {td} song(s) from deeper in the list traded into the top {a.top} spots "
+                  f"({tm} moves; longest wait first, band rule kept).")
+    target, block = plan(playable, fresh, block_start, budget, rng, offsets)
     if block:
         print(f"The spacing rule already holds everywhere, so today songs {block[0] + 1}-{block[0] + block[1]} "
               "are reshuffled among themselves.")
@@ -892,8 +983,10 @@ def main():
             block_start = block[0] + block[1]
             if block_start >= len(playable):
                 block_start = 0
+        for s in top:
+            topped[s.id] = today_s
         all_mem[playlist_id] = {"version": 4, "known": sorted(now_ids), "added": added, "block": block_start,
-                                "spots": offsets}
+                                "spots": offsets, "topped": topped}
         with open(MEMORY, "w", encoding="utf-8") as f:
             json.dump(all_mem, f)
         print(f"\nMoved {used} song(s)" + (f", deleted {deleted} duplicate(s)" if deleted else "") + ".")
