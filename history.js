@@ -152,5 +152,11 @@ var HISTORY = {
     {year: 1986, type: "Born", text: "Guitarist Nita Strauss is born in Los Angeles. Her solo albums are \"Controlled Chaos\" (2018) and \"The Call of the Void\" (2023).", band: "", source: "Metal Shop Radio, Wikipedia"},
     {year: 2010, type: "Event", text: "Judas Priest announce the \"Epitaph\" tour, billed as their final world tour, starting at Sweden Rock Festival in June 2011.", band: "judas-priest", source: "Metal Shop Radio, Hennemusic"},
     {year: 2018, type: "Album", text: "Metal Church release their twelfth studio album, \"Damned If You Do\", on Rat Pak Records, with Mike Howe on vocals.", band: "metal-church", source: "Metal Shop Radio, Wikipedia"}
+  ],
+  "12-08": [
+    {year: 1962, type: "Born", text: "Guitarist Marty Friedman is born in Washington, D.C. After Cacophony with Jason Becker, he played lead guitar in Megadeth from 1990 to 2000.", band: "megadeth", source: "Wikipedia, Last.fm"},
+    {year: 1973, type: "Born", text: "Corey Taylor is born in Des Moines, Iowa. He is the singer of Slipknot and a co-founder of Stone Sour.", band: "slipknot", source: "Wikipedia, National Today"},
+    {year: 2004, type: "Remembering", text: "Darrell \"Dimebag\" Abbott, Pantera's guitarist, is killed at 38 while playing with Damageplan at the Alrosa Villa in Columbus, Ohio. Crew member Jeffery Thompson, club worker Erin Halk and fan Nathan Bray also lose their lives.", band: "pantera", source: "Blabbermouth, Ultimate Classic Rock"},
+    {year: 2013, type: "Event", text: "Metallica play \"Freeze 'Em All\" in a dome at Argentina's Carlini Base in Antarctica, for about 120 people listening through headphones. It makes them the first band to play all seven continents, all in one year.", band: "metallica", source: "Wikipedia, Loudwire"}
   ]
 };

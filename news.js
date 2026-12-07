@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-07",
+    tag: "Releases",
+    title: "Big week ahead: Ozzy Osbourne and Black Sabbath's farewell show \"Back To The Beginning\" lands Friday, with Nightwish's 30th anniversary set",
+    text: [
+      "The biggest release of the week arrives on Friday, December 11. \"Back To The Beginning\", the July 5, 2025 farewell concert at Villa Park in Birmingham where Ozzy Osbourne and Black Sabbath said goodbye, comes out as a film and a live soundtrack through Mercury Studios, on Blu-ray, CD, vinyl and digital.",
+      "The release carries the full Black Sabbath and Ozzy solo sets, guest turns from Jack Black on \"Mr. Crowley\" and Fred Durst on \"Changes\", video tributes to Ozzy, a behind-the-scenes look and the \"Sounds Of Birmingham\" documentary. A bigger deluxe box set with three Blu-rays, two CDs, three LPs and a hardback book follows in April.",
+      "Also out Friday: Nightwish mark three decades with \"The Greatest 30 Years On Earth\" on Nuclear Blast, a limited earbook and vinyl box with live audio and video from Amsterdam and Kitee, live-in-the-studio recordings and a new documentary about Tuomas Holopainen. Heilung's \"Sagas\" (Season of Mist) lands the same day.",
+      "Source: Louder, Blabbermouth, Nuclear Blast, Loudwire"
+    ]
+  },
+  {
+    date: "2026-12-07",
+    tag: "Tours",
+    title: "Windhand book their first headlining tour since 2019, across the US, Europe and the UK in 2027",
+    text: [
+      "Windhand are back on the road as headliners for the first time since 2019. The run starts with two US shows in April, Durham on April 16 and Richmond's The Broadberry on April 17, with BAT.",
+      "In May the band crosses to Europe and the UK, from Gothenburg on May 7 through Desertfest stops in Oslo, Berlin and London, where the leg ends on May 22. Two US summer legs follow with Early Moods: the East and Midwest from June 9 to 19, ending at Saint Vitus in Brooklyn, and the West from September 9 to 18, from Solana Beach to Denver.",
+      "There is no Arizona date; the nearest stops are Solana Beach and Los Angeles on September 9 and 10. Windhand have also been writing their first new album in nearly a decade.",
+      "Source: Metal Injection, Loudwire"
+    ]
+  },
+  {
+    date: "2026-12-07",
+    tag: "Arizona",
+    title: "Arizona metal this week: Savage Master tonight in Phoenix, Whitechapel's 20th anniversary tour on Wednesday, Beartooth next week",
+    text: [
+      "Savage Master play Last Exit Live in Phoenix tonight, Monday, December 7, with Varkan. On Tuesday the Rebel Lounge hosts Foreign Hands, Enkased, Tomorrow, We Fly and Lies Upon Lies.",
+      "The big one is Wednesday, December 9, at The Van Buren in Phoenix: Whitechapel bring their 20th anniversary tour, with songs from every album in their catalog, plus Chelsea Grin, The Acacia Strain and Netherwalker.",
+      "Next Wednesday, December 16, Beartooth play the Arizona Financial Theatre with Don Broco, Magnolia Park and Windwaker. Every date, with venue address and directions, is on the HeavyMusix Arizona show calendar at heavymusix.com/az.",
+      "Source: Live Nation, Songkick, Blabbermouth, TicketSmarter"
+    ]
+  },
+  {
+    date: "2026-12-07",
+    tag: "Throwback",
+    title: "On this day in metal: Judas Priest announce the \"Epitaph\" farewell world tour (2010)",
+    text: [
+      "On December 7, 2010, Judas Priest told the world their next run would be their final world tour. The \"Epitaph\" tour was announced with a string of 2011 European festivals, opening at Sweden Rock Festival on June 9 and including Hellfest, Graspop and Wacken.",
+      "Before it began, guitarist K.K. Downing left the band, and Richie Faulkner stepped in. The tour grew to 120 shows across Europe, North America, Asia and South America, ending at London's Hammersmith Apollo in May 2012.",
+      "It turned out not to be goodbye at all. Two years later Priest were back on the road for the \"Redeemer of Souls\" tour, and they are still touring today.",
+      "Source: Hennemusic, Wikipedia"
+    ]
+  },
+  {
     date: "2026-12-06",
     tag: "Tours",
     title: "Snot and Nonpoint team up for the \"Breaking Balls Tour\" in spring 2027, as Snot ready \"Head Trip\", their first song with singer Andy Knapp",
