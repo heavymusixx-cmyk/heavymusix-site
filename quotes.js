@@ -36,7 +36,11 @@ var QUOTES = [
   {who:"Mårten Hagström", of:"Meshuggah", band:"meshuggah", q:"We really love the fact that people cite us as inspiration.",
    src:"Loudwire", y:2022, check:"Loudwire interview (Graham Hartmann, Mar 2022); Exclaim! report (Mar 31, 2022)"},
   {who:"Tatiana Shmayluk", of:"Jinjer", band:"jinjer", q:"It's great that screaming women are a phenomenon.",
-   src:"Metal Hammer", y:2022, check:"Metal Hammer interview (Dannii Leivers, Sep 2022, on Louder); Blunt Magazine report (Ben Veress, Jan 2026)"}
+   src:"Metal Hammer", y:2022, check:"Metal Hammer interview (Dannii Leivers, Sep 2022, on Louder); Blunt Magazine report (Ben Veress, Jan 2026)"},
+  {who:"Richie Faulkner", of:"Judas Priest", band:"judas-priest", q:"Playing these classic songs is just a dream come true.",
+   src:"Loudwire", y:2014, check:"Loudwire / Full Metal Jackie interview (Jul 2014); Blabbermouth report (Jul 2014)"},
+  {who:"Dave Murray", of:"Iron Maiden", band:"iron-maiden", q:"We still have that excitement and adrenaline when we go on stage.",
+   src:"MusicRadar", y:2025, check:"MusicRadar interview (Paul Elliott, Feb 2025); Blabbermouth report (Feb 21, 2025)"}
 ];
 
 function quoteOfDay() {

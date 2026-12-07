@@ -1967,7 +1967,9 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "official": "https://www.facebook.com/fusion.bomb.lux/",
+  "official_ok": true
  },
  "testament": {
   "name": "Testament",
@@ -5130,24 +5132,29 @@
   "albums": [
    {
     "t": "Distraction",
-    "y": 2016
+    "y": 2016,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Find You",
-    "y": 2017
+    "y": 2017,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Fade Away",
-    "y": 2021
+    "y": 2021,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Shrinking Violet",
-    "y": 2023
+    "y": 2023,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Repose of the Soul",
     "y": 2025,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-06"
    }
   ],
   "tour": [],
@@ -6181,45 +6188,197 @@
   "albums": [
    {
     "t": "Blasphemy Made Flesh",
-    "y": 1994
+    "y": 1994,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "None So Vile",
     "y": 1996,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Lord Worm",
+      "r": "vocals"
+     },
+     {
+      "n": "Jon Levasseur",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Langlois",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "Whisper Supremacy",
     "y": 1998,
     "rd": "1998-09-22",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mike DiSalvo",
+      "r": "vocals"
+     },
+     {
+      "n": "Jon Levasseur",
+      "r": "guitar"
+     },
+     {
+      "n": "Miguel Roy",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Langlois",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "...And Then You'll Beg",
-    "y": 2000
+    "y": 2000,
+    "m_tried": "2026-12-06"
    },
    {
     "t": "Once Was Not",
     "y": 2005,
-    "rd": "2005-10-18"
+    "rd": "2005-10-18",
+    "m": [
+     {
+      "n": "Lord Worm",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Auburn",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Eric Langlois",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "The Unspoken King",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Matt McGachy",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Auburn",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Christian Donaldson",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Langlois",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums"
+     },
+     {
+      "n": "Maggie Durand",
+      "r": "keyboards"
+     },
+     {
+      "n": "Gabriel McCaughry",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Youri Raymond",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Cryptopsy",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Matt McGachy",
+      "r": "vocals"
+     },
+     {
+      "n": "Jon Levasseur",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Donaldson",
+      "r": "guitar"
+     },
+     {
+      "n": "Olivier Pinard",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "As Gomorrah Burns",
     "y": 2023,
-    "rd": "2023-09-08"
+    "rd": "2023-09-08",
+    "m": [
+     {
+      "n": "Matt McGachy",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Donaldson",
+      "r": "guitar"
+     },
+     {
+      "n": "Olivier Pinard",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "An Insatiable Violence",
     "y": 2025,
-    "rd": "2025-06-20"
+    "rd": "2025-06-20",
+    "m": [
+     {
+      "n": "Matt McGachy",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Donaldson",
+      "r": "guitar"
+     },
+     {
+      "n": "Olivier Pinard",
+      "r": "bass"
+     },
+     {
+      "n": "Flo Mounier",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -6621,12 +6780,48 @@
    {
     "t": "The Onslaught",
     "y": 2007,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Jeff Paulick",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Dan Gapen",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Alex Lackner",
+      "r": "guitar"
+     },
+     {
+      "n": "Ryan Shutler",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Black Rivers Flow",
     "y": 2011,
-    "rd": "2011-02-01"
+    "rd": "2011-02-01",
+    "m": [
+     {
+      "n": "Jeff Paulick",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Dan Gapen",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Alex Lackner",
+      "r": "guitar"
+     },
+     {
+      "n": "Ryan Shutler",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -6740,7 +6935,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.battlecrossmetal.com",
+  "official_ok": true
  },
  "exodus": {
   "name": "Exodus",
@@ -7146,33 +7343,201 @@
     "t": "Kezia",
     "y": 2005,
     "rd": "2005-08-30",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Millar",
+      "r": "guitar"
+     },
+     {
+      "n": "Arif Mirabdolbaghi",
+      "r": "bass"
+     },
+     {
+      "n": "Moe Carlson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Fortress",
     "y": 2008,
     "rd": "2008-01-29",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Millar",
+      "r": "guitar"
+     },
+     {
+      "n": "Arif Mirabdolbaghi",
+      "r": "bass"
+     },
+     {
+      "n": "Moe Carlson",
+      "r": "drums"
+     },
+     {
+      "n": "Vadim Pruzhanov",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Scurrilous",
     "y": 2011,
-    "rd": "2011-03-22"
+    "rd": "2011-03-22",
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Millar",
+      "r": "guitar"
+     },
+     {
+      "n": "Arif Mirabdolbaghi",
+      "r": "bass"
+     },
+     {
+      "n": "Moe Carlson",
+      "r": "drums"
+     },
+     {
+      "n": "Julius Butty",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Chris Hannah",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Porter Hoskin",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Jadea Kelly",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Volition",
     "y": 2013,
-    "rd": "2013-10-29"
+    "rd": "2013-10-29",
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Millar",
+      "r": "guitar"
+     },
+     {
+      "n": "Arif Mirabdolbaghi",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Adler",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Ron Jarzombek",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Palimpsest",
     "y": 2020,
-    "rd": "2020-06-18"
+    "rd": "2020-06-18",
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Millar",
+      "r": "guitar"
+     },
+     {
+      "n": "Cam McLellan",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Ieradi",
+      "r": "drums"
+     },
+     {
+      "n": "Todd Kowalski",
+      "r": "bass (guest)"
+     }
+    ]
    },
    {
     "t": "Within",
     "y": 2026,
-    "rd": "2026-07-17"
+    "rd": "2026-07-17",
+    "m": [
+     {
+      "n": "Rody Walker",
+      "r": "vocals"
+     },
+     {
+      "n": "Luke Hoskin",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim MacMillar",
+      "r": "guitar"
+     },
+     {
+      "n": "Cam McLellan",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "Nathan Bulla",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Jadea Kelly",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Chris Cresswell",
+      "r": "vocals (guest)"
+     }
+    ]
    }
   ],
   "tour": [
@@ -7353,17 +7718,71 @@
    {
     "t": "Energetic Disassembly",
     "y": 1985,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Jason McMaster",
+      "r": "vocals"
+     },
+     {
+      "n": "Billy White",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Keyser",
+      "r": "bass"
+     },
+     {
+      "n": "Rick Colaluca",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Control and Resistance",
     "y": 1989,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Alan Tecchio",
+      "r": "vocals"
+     },
+     {
+      "n": "Ron Jarzombek",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Keyser",
+      "r": "bass"
+     },
+     {
+      "n": "Rick Colaluca",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Concepts of Math: Book One (EP)",
     "y": 2016,
-    "rd": "2016-10-07"
+    "rd": "2016-10-07",
+    "m": [
+     {
+      "n": "Alan Tecchio",
+      "r": "vocals"
+     },
+     {
+      "n": "Ron Jarzombek",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Keyser",
+      "r": "bass"
+     },
+     {
+      "n": "Rick Colaluca",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -7824,7 +8243,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://havokband.com",
+  "official_ok": true
  },
  "walls-of-blood": {
   "name": "Walls Of Blood",
@@ -7862,34 +8283,148 @@
    {
     "t": "Scream Bloody Gore",
     "y": 1987,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Chris Reifert",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Leprosy",
-    "y": 1988
+    "y": 1988,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Rick Rozz",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Andrews",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Spiritual Healing",
-    "y": 1990
+    "y": 1990,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "James Murphy",
+      "r": "guitar"
+     },
+     {
+      "n": "Terry Butler",
+      "r": "bass"
+     },
+     {
+      "n": "Bill Andrews",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Human",
     "y": 1991,
     "rd": "1991-10-22",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Paul Masvidal",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Sean Reinert",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Individual Thought Patterns",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve DiGiorgio",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Symbolic",
     "y": 1995,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Bobby Koelble",
+      "r": "guitar"
+     },
+     {
+      "n": "Kelly Conlon",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Sound of Perseverance",
-    "y": 1998
+    "y": 1998,
+    "m": [
+     {
+      "n": "Chuck Schuldiner",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Shannon Hamm",
+      "r": "guitar"
+     },
+     {
+      "n": "Scott Clendenin",
+      "r": "bass"
+     },
+     {
+      "n": "Richard Christy",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -8184,7 +8719,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://dyingfetusband.com",
+  "official_ok": true
  },
  "grip-inc": {
   "name": "Grip Inc.",
@@ -11551,7 +12088,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://whitechapelband.com",
+  "official_ok": true
  },
  "overkill": {
   "name": "Overkill",
@@ -13255,41 +13794,168 @@
   "albums": [
    {
     "t": "Winds of Creation",
-    "y": 2000
+    "y": 2000,
+    "m": [
+     {
+      "n": "Sauron",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin",
+      "r": "bass"
+     },
+     {
+      "n": "Vitek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Nihility",
     "y": 2002,
     "rd": "2002-02-19",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sauron",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin",
+      "r": "bass"
+     },
+     {
+      "n": "Vitek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Negation",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Sauron",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin",
+      "r": "bass"
+     },
+     {
+      "n": "Vitek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Organic Hallucinosis",
     "y": 2006,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Covan",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin",
+      "r": "bass"
+     },
+     {
+      "n": "Vitek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Carnival Is Forever",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Rafał \"Rasta\" Piotrowski",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Heinrich",
+      "r": "bass"
+     },
+     {
+      "n": "Krimh",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Blood Mantra",
     "y": 2014,
-    "rd": "2014-09-26"
+    "rd": "2014-09-26",
+    "m": [
+     {
+      "n": "Rafał \"Rasta\" Piotrowski",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Paweł Pasek",
+      "r": "bass"
+     },
+     {
+      "n": "Michał \"Młody\" Łysejko",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Anticult",
     "y": 2017,
-    "rd": "2017-07-07"
+    "rd": "2017-07-07",
+    "m": [
+     {
+      "n": "Rafał \"Rasta\" Piotrowski",
+      "r": "vocals"
+     },
+     {
+      "n": "Vogg",
+      "r": "guitar"
+     },
+     {
+      "n": "Hubert Więcek",
+      "r": "bass"
+     },
+     {
+      "n": "Michał \"Młody\" Łysejko",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cancer Culture",
     "y": 2022,
-    "rd": "2022-05-27"
+    "rd": "2022-05-27",
+    "m_tried": "2026-12-06"
    }
   ],
   "tour": [
@@ -13801,23 +14467,103 @@
    {
     "t": "Slaughter in the Vatican",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Kyle Thomas",
+      "r": "vocals"
+     },
+     {
+      "n": "Vinnie LaBella",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Jay Ceravolo",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Chris Nail",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Law",
     "y": 1992,
     "rd": "1992-03-15",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Kyle Thomas",
+      "r": "vocals"
+     },
+     {
+      "n": "Vinnie LaBella",
+      "r": "guitar"
+     },
+     {
+      "n": "Jay Ceravolo",
+      "r": "guitar"
+     },
+     {
+      "n": "Franky Sparcello",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Nail",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Mourn the Southern Skies",
     "y": 2019,
-    "rd": "2019-09-20"
+    "rd": "2019-09-20",
+    "m": [
+     {
+      "n": "Kyle Thomas",
+      "r": "vocals"
+     },
+     {
+      "n": "Vinnie LaBella",
+      "r": "guitar"
+     },
+     {
+      "n": "Marzi Montazeri",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason VieBrooks",
+      "r": "bass"
+     },
+     {
+      "n": "Sasha Horn",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Defectum Omnium",
     "y": 2024,
-    "rd": "2024-03-08"
+    "rd": "2024-03-08",
+    "m": [
+     {
+      "n": "Kyle Thomas",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Pat O'Brien",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason VieBrooks",
+      "r": "bass"
+     },
+     {
+      "n": "Sasha Horn",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -13966,7 +14712,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.cryptaofficial.com",
+  "official_ok": true
  },
  "first-fragment": {
   "name": "First Fragment",
@@ -14460,7 +15208,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.facebook.com/sikthofficial",
+  "official_ok": true
  },
  "lamb-of-god": {
   "name": "Lamb of God",
@@ -19161,12 +19911,57 @@
   "name": "Overgrown",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Overgrown rose out of the UK's England-Scotland border country in 2025 and caught fire fast. Singer and guitarist Callum Ter Morsche, guitarist Marc Mitchell, bassist Elliot Johnson and drummer Mike Essery pile thick, fuzzed-out guitars under soft, aching vocals that suddenly split open into crushing weight, a sound steeped in 2000s heaviness. Early singles Pieces and Breathe built a fast-growing following online, and the five-track Waiting Room EP landed in October 2026. A 2000trees festival slot and a run supporting Sevendust prove this young crew hits as hard on stage as on record.",
+  "songs": 1,
+  "country_checked": "2026-12-06",
+  "albums": [
+   {
+    "t": "Waiting Room (EP)",
+    "y": 2026,
+    "rd": "2026-10-02",
+    "top": true,
+    "m": [
+     {
+      "n": "Callum Ter Morsche",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marc Mitchell",
+      "r": "guitar"
+     },
+     {
+      "n": "Elliot Johnson",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Essery",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2026-12-12",
+    "city": "Southampton, UK",
+    "venue": "The 1865"
+   },
+   {
+    "d": "2027-05-29",
+    "city": "Leeds, UK",
+    "venue": "Slam Dunk Festival North (Temple Newsam)"
+   },
+   {
+    "d": "2027-05-30",
+    "city": "Hatfield, UK",
+    "venue": "Slam Dunk Festival South (Hatfield Park)"
+   }
+  ],
+  "tour_checked": "2026-12-06"
  },
  "comeback-kid": {
   "name": "Comeback Kid",
@@ -19361,7 +20156,165 @@
     "rd": "2026-11-06",
     "m_tried": "2026-12-06"
    }
-  ]
+  ],
+  "tour": [
+   {
+    "d": "2027-06-08",
+    "city": "Stuttgart, Germany",
+    "venue": "Im Wizemann"
+   },
+   {
+    "d": "2027-06-09",
+    "city": "Lindau, Germany",
+    "venue": "Club Vaudeville"
+   },
+   {
+    "d": "2027-06-10",
+    "city": "Munich, Germany",
+    "venue": "Backstage"
+   },
+   {
+    "d": "2027-06-11",
+    "city": "Siegburg, Germany",
+    "venue": "Kubana"
+   },
+   {
+    "d": "2027-06-13",
+    "city": "Leer, Germany",
+    "venue": "Zollhaus"
+   },
+   {
+    "d": "2027-06-14",
+    "city": "Aachen, Germany",
+    "venue": "Musikbunker"
+   },
+   {
+    "d": "2027-06-15",
+    "city": "Düsseldorf, Germany",
+    "venue": "Ratinger Hof"
+   },
+   {
+    "d": "2027-06-16",
+    "city": "Berlin, Germany",
+    "venue": "Frannz Club"
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Dresden, Germany",
+    "venue": "Beatpol"
+   },
+   {
+    "d": "2027-06-19",
+    "city": "Hamburg, Germany",
+    "venue": "Bahnhof Pauli"
+   },
+   {
+    "d": "2027-07-22",
+    "city": "Osnabrück, Germany",
+    "venue": "Bastard Club"
+   },
+   {
+    "d": "2027-07-25",
+    "city": "Aschaffenburg, Germany",
+    "venue": "Colos-Saal"
+   },
+   {
+    "d": "2027-07-26",
+    "city": "Nuremberg, Germany",
+    "venue": "Hirsch"
+   },
+   {
+    "d": "2027-07-27",
+    "city": "Salzburg, Austria",
+    "venue": "Rockhouse"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Tolmin, Slovenia",
+    "venue": "Tolminator"
+   },
+   {
+    "d": "2027-07-29",
+    "city": "Vienna, Austria",
+    "venue": "Szene"
+   },
+   {
+    "d": "2027-07-30",
+    "city": "Budapest, Hungary",
+    "venue": "A38 Ship"
+   },
+   {
+    "d": "2027-07-31",
+    "city": "Warsaw, Poland",
+    "venue": "Hydrozagadka"
+   },
+   {
+    "d": "2027-08-01",
+    "city": "Prague, Czech Republic",
+    "venue": "Modrá Vopice"
+   },
+   {
+    "d": "2027-08-20",
+    "city": "Cudrefin, Switzerland",
+    "venue": "Rock The Lakes"
+   },
+   {
+    "d": "2027-08-23",
+    "city": "Southampton, UK",
+    "venue": "The 1865"
+   },
+   {
+    "d": "2027-08-24",
+    "city": "Bristol, UK",
+    "venue": "The Fleece"
+   },
+   {
+    "d": "2027-08-25",
+    "city": "Manchester, UK",
+    "venue": "Rebellion"
+   },
+   {
+    "d": "2027-08-26",
+    "city": "Dublin, Ireland",
+    "venue": "Opium"
+   },
+   {
+    "d": "2027-08-27",
+    "city": "Belfast, UK",
+    "venue": "Limelight 2"
+   },
+   {
+    "d": "2027-08-28",
+    "city": "Glasgow, UK",
+    "venue": "Slay"
+   },
+   {
+    "d": "2027-08-29",
+    "city": "Leeds, UK",
+    "venue": "Brudenell Social Club"
+   },
+   {
+    "d": "2027-08-30",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms"
+   },
+   {
+    "d": "2027-08-31",
+    "city": "London, UK",
+    "venue": "Underworld"
+   },
+   {
+    "d": "2027-09-02",
+    "city": "Utrecht, Netherlands",
+    "venue": "TivoliVredenburg (Pandora)"
+   },
+   {
+    "d": "2027-09-04",
+    "city": "Saarbrücken, Germany",
+    "venue": "Garage"
+   }
+  ],
+  "tour_checked": "2026-12-06"
  },
  "konvent": {
   "name": "Konvent",
@@ -19505,8 +20458,42 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Savage Lands turn heavy riffs into saved rainforest. Megadeth drummer Dirk Verbeuren and guitarist Sylvain Demercastel, old bandmates from the French thrash outfit Artsonic, run the project as a nonprofit that pours its music royalties into protecting forest in Costa Rica. Their 2025 debut Army of the Trees, out on Season of Mist, put singer Poun and bassist Etienne Treton up front and pulled in a monster guest list, from Alissa White-Gluz to Andreas Kisser and John Tardy. In late 2026 they struck back with the single Blind Architects, trading screams with Lena Scissorhands and Fernanda Lira. Every riff here has a job: fight for the wild.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Army of the Trees",
+    "y": 2025,
+    "rd": "2025-02-14",
+    "top": true,
+    "m": [
+     {
+      "n": "Poun",
+      "r": "vocals"
+     },
+     {
+      "n": "Sylvain Demercastel",
+      "r": "guitar"
+     },
+     {
+      "n": "Etienne Treton",
+      "r": "bass"
+     },
+     {
+      "n": "Florian Pons",
+      "r": "drums"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-06",
+  "official": "https://savagelands.org",
+  "official_ok": true
  },
  "the-halo-effect": {
   "name": "The Halo Effect",
