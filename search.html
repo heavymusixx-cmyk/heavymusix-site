@@ -62,18 +62,65 @@
   function get(f){return fetch('show/'+f,{cache:'no-cache'}).then(function(r){return r.json();}).catch(function(){return null;});}
   function where(b){return [b.city,b.region,b.country].filter(Boolean).join(', ');}
   Promise.all([get('bands.json'),get('catalog.json')]).then(function(r){D={bands:r[0]||{},cat:r[1]||[]};draw(true);});
-  function draw(e){
+  var norm=function(s){return String(s||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9\u00c0-\u024f]+/g,'');};
+  /* Typos (owner asked, Dec 7, 2026): edit distance with swapped letters counted as one slip ("Metalica", "Slayr", "Fear of the Dakr"). */
+  function dist(a,b,max){
+    if(Math.abs(a.length-b.length)>max) return max+1;
+    var p2=[],p=[],c,i,j,best;
+    for(j=0;j<=b.length;j++) p[j]=j;
+    for(i=1;i<=a.length;i++){
+      c=[i];best=i;
+      for(j=1;j<=b.length;j++){
+        var v=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+        if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) v=Math.min(v,p2[j-2]+1);
+        c[j]=v; if(v<best) best=v;
+      }
+      if(best>max) return max+1;
+      p2=p;p=c;
+    }
+    return p[b.length];
+  }
+  var vocab=null;
+  function buildVocab(){
+    var seen={},list=[];
+    function add(label,rank){var k=norm(label);if(k.length<4||seen[k])return;seen[k]=1;list.push({k:k,label:label,r:rank});}
+    Object.keys(D.bands).forEach(function(k){var b=D.bands[k];if(b.songs)add(b.name,0);});
+    D.cat.forEach(function(s){add(s.t,1);});
+    Object.keys(D.bands).forEach(function(k){var b=D.bands[k];if(b.songs)String(b.name).split(/\s+/).forEach(function(w){add(w,2);});});
+    D.cat.forEach(function(s){String(s.t).split(/\s+/).forEach(function(w){add(w,3);});});
+    return list;
+  }
+  function didYouMean(term){
+    var t=norm(term); if(t.length<4) return null;
+    var max=t.length<=5?1:2, best=null;
+    vocab=vocab||buildVocab();
+    vocab.forEach(function(v){
+      var d=dist(t,v.k,max);
+      if(d<=max&&(!best||d<best.d||(d===best.d&&v.r<best.r))) best={d:d,r:v.r,label:v.label};
+    });
+    return best&&best.label;
+  }
+  function draw(e,typed){
     var term=q.value.trim().toLowerCase();
-    try{history.replaceState(null,'',term?'search.html?q='+encodeURIComponent(q.value.trim()):'search.html');}catch(x){}
+    if(typed) term=typed.toLowerCase();
+    if(!typed){try{history.replaceState(null,'',term?'search.html?q='+encodeURIComponent(q.value.trim()):'search.html');}catch(x){}}
     if(!term||!D){out.innerHTML='<p class="lead">Type a band, song, city, country or word like tour or album.</p>';return;}
     var has=function(s){return String(s||'').toLowerCase().indexOf(term)>-1;};
     /* Owner, Dec 1, 2026: a band name goes straight to that band's page; song results match song titles only
        (so a band search doesn't dump every song) and always show the band. */
-    var norm=function(s){return String(s||'').toLowerCase().replace(/^the\s+/,'').replace(/[^a-z0-9\u00c0-\u024f]+/g,'');};
     var exact=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&norm(b.name)===norm(term);});
     if(exact.length===1&&(e===true||(e&&e.type==='submit'))){var u='bands/'+exact[0]+'.html';if(window.hmxReplace)window.hmxReplace(u);else location.replace(u);return;}
     var bands=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&(has(b.name)||has(where(b)));}).slice(0,30);
     var songs=D.cat.filter(function(s){return has(s.t)&&!has(s.n);}).slice(0,40);
+    /* No band or song matches what was typed: try the closest spelling and say so. */
+    if(!typed&&!bands.length&&!songs.length){
+      var alt=didYouMean(term);
+      if(alt){
+        draw(e,alt);
+        out.insertAdjacentHTML('afterbegin','<p class="lead didmean">No exact match for &ldquo;'+esc(q.value.trim())+'&rdquo;. Showing results for <strong>'+esc(alt)+'</strong>.</p>');
+        return;
+      }
+    }
     /* Only one band matches and no song title does: open that band too (works for every band, partial names included). */
     if(bands.length===1&&!songs.length&&(e===true||(e&&e.type==='submit'))){var u1='bands/'+bands[0]+'.html';if(window.hmxReplace)window.hmxReplace(u1);else location.replace(u1);return;}
     var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
