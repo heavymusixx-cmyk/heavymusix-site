@@ -2027,76 +2027,352 @@
   "albums": [
    {
     "t": "Endless Pain",
-    "y": 1985
+    "y": 1985,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "Pleasure to Kill",
     "y": 1986,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "Terrible Certainty",
     "y": 1987,
-    "rd": "1987-09-22"
+    "rd": "1987-09-22",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Jörg \"Tritze\" Trzebiatowski",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Extreme Aggression",
     "y": 1989,
-    "rd": "1989-06-19"
+    "rd": "1989-06-19",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Coma of Souls",
     "y": 1990,
-    "rd": "1990-11-06"
+    "rd": "1990-11-06",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank \"Blackfire\" Gosdzik",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Renewal",
     "y": 1992,
-    "rd": "1992-10-26"
+    "rd": "1992-10-26",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank \"Blackfire\" Gosdzik",
+      "r": "guitar"
+     },
+     {
+      "n": "Rob Fioretti",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cause for Conflict",
-    "y": 1995
+    "y": 1995,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank \"Blackfire\" Gosdzik",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Joe Cangelosi",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Outcast",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tommy Vetterli",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Endorama",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tommy Vetterli",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Violent Revolution",
     "y": 2001,
-    "rd": "2001-09-25"
+    "rd": "2001-09-25",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Enemy of God",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hordes of Chaos",
     "y": 2009,
-    "rd": "2009-01-13"
+    "rd": "2009-01-13",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Phantom Antichrist",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gods of Violence",
     "y": 2017,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Giesler",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hate Über Alles",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Frédéric Leclercq",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Krushers of the World",
     "y": 2026,
-    "rd": "2026-01-16"
+    "rd": "2026-01-16",
+    "m": [
+     {
+      "n": "Mille Petrozza",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sami Yli-Sirniö",
+      "r": "guitar"
+     },
+     {
+      "n": "Frédéric Leclercq",
+      "r": "bass"
+     },
+     {
+      "n": "Ventor",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -3243,76 +3519,305 @@
     "t": "Alice in Hell",
     "y": 1989,
     "rd": "1989-04-17",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Randy Rampage",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Ray Hartmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Never, Neverland",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Coburn Pharr",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar"
+     },
+     {
+      "n": "Ray Hartmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Set the World on Fire",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Aaron Randall",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Neil Goldberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Mangini",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "King of the Kill",
     "y": 1994,
-    "rd": "1994-10-10"
+    "rd": "1994-10-10",
+    "m": [
+     {
+      "n": "Jeff Waters",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Refresh the Demon",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "Jeff Waters",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Dave Scott Davis",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Remains",
     "y": 1997,
-    "rd": "1997-07-21"
+    "rd": "1997-07-21",
+    "m": [
+     {
+      "n": "Jeff Waters",
+      "r": "vocals, guitar, bass, drum programming"
+     }
+    ]
    },
    {
     "t": "Criteria for a Black Widow",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Randy Rampage",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "David Scott Davis",
+      "r": "guitar"
+     },
+     {
+      "n": "Ray Hartmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Carnival Diablos",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Joe Comeau",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Scott Davis",
+      "r": "guitar"
+     },
+     {
+      "n": "Ray Hartmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Waking the Fury",
     "y": 2002,
-    "rd": "2002-03-18"
+    "rd": "2002-03-18",
+    "m": [
+     {
+      "n": "Joe Comeau",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar"
+     },
+     {
+      "n": "Curran Murphy",
+      "r": "guitar"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "All for You",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Dave Padden",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Mike Mangini",
+      "r": "drums"
+     },
+     {
+      "n": "Curran Murphy",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Joe Bongiorno",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Schizo Deluxe",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Dave Padden",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Tony Chappelle",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Metal",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Dave Padden",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Mike Mangini",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Annihilator",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Dave Padden",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Ryan Ahoff",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Feast",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Dave Padden",
+      "r": "vocals"
+     },
+     {
+      "n": "Jeff Waters",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Mike Harshaw",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Suicide Society",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Jeff Waters",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Mike Harshaw",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "For the Demented",
-    "y": 2017
+    "y": 2017,
+    "m_tried": "2026-12-07"
    },
    {
     "t": "Ballistic, Sadistic",
     "y": 2020,
-    "rd": "2020-01-24"
+    "rd": "2020-01-24",
+    "m": [
+     {
+      "n": "Jeff Waters",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Fabio Alessandrini",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -4947,20 +5452,104 @@
    {
     "t": "NOLA",
     "y": 1995,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Pepper Keenan",
+      "r": "guitar"
+     },
+     {
+      "n": "Kirk Windstein",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Jimmy Bower",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Down II: A Bustle in Your Hedgerow",
-    "y": 2002
+    "y": 2002,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Pepper Keenan",
+      "r": "guitar"
+     },
+     {
+      "n": "Kirk Windstein",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Brown",
+      "r": "bass"
+     },
+     {
+      "n": "Jimmy Bower",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Down III: Over the Under",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Pepper Keenan",
+      "r": "guitar"
+     },
+     {
+      "n": "Kirk Windstein",
+      "r": "guitar"
+     },
+     {
+      "n": "Rex Brown",
+      "r": "bass"
+     },
+     {
+      "n": "Jimmy Bower",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Volume V",
     "y": 2026,
-    "rd": "2026-11-20"
+    "rd": "2026-11-20",
+    "m": [
+     {
+      "n": "Phil Anselmo",
+      "r": "vocals"
+     },
+     {
+      "n": "Pepper Keenan",
+      "r": "guitar"
+     },
+     {
+      "n": "Kirk Windstein",
+      "r": "guitar"
+     },
+     {
+      "n": "Pat Bruders",
+      "r": "bass"
+     },
+     {
+      "n": "Jimmy Bower",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -8700,7 +9289,45 @@
     "t": "Iowa",
     "y": 2001,
     "rd": "2001-08-28",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Corey Taylor",
+      "r": "vocals"
+     },
+     {
+      "n": "Mick Thomson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Root",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Gray",
+      "r": "bass"
+     },
+     {
+      "n": "Joey Jordison",
+      "r": "drums"
+     },
+     {
+      "n": "Shawn Crahan",
+      "r": "percussion, backing vocals"
+     },
+     {
+      "n": "Chris Fehn",
+      "r": "percussion, backing vocals"
+     },
+     {
+      "n": "Craig Jones",
+      "r": "samples"
+     },
+     {
+      "n": "Sid Wilson",
+      "r": "turntables"
+     }
+    ]
    },
    {
     "t": "Vol. 3: (The Subliminal Verses)",
@@ -8790,11 +9417,76 @@
    },
    {
     "t": ".5: The Gray Chapter",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "Corey Taylor",
+      "r": "vocals"
+     },
+     {
+      "n": "Mick Thomson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Root",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Shawn Crahan",
+      "r": "percussion"
+     },
+     {
+      "n": "Chris Fehn",
+      "r": "percussion"
+     },
+     {
+      "n": "Craig Jones",
+      "r": "samples, keyboards"
+     },
+     {
+      "n": "Sid Wilson",
+      "r": "turntables"
+     }
+    ]
    },
    {
     "t": "We Are Not Your Kind",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Corey Taylor",
+      "r": "vocals"
+     },
+     {
+      "n": "Mick Thomson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Root",
+      "r": "guitar"
+     },
+     {
+      "n": "Alessandro Venturella",
+      "r": "bass"
+     },
+     {
+      "n": "Jay Weinberg",
+      "r": "drums"
+     },
+     {
+      "n": "Shawn Crahan",
+      "r": "percussion, backing vocals"
+     },
+     {
+      "n": "Craig Jones",
+      "r": "samples, keyboards"
+     },
+     {
+      "n": "Sid Wilson",
+      "r": "turntables, keyboards"
+     }
+    ],
+    "rd": "2019-08-09"
    },
    {
     "t": "The End, So Far",
@@ -9652,28 +10344,118 @@
    {
     "t": "Burn",
     "y": 2009,
-    "rd": "2009-06-02"
+    "rd": "2009-06-02",
+    "m": [
+     {
+      "n": "David Sanchez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Shawn Chavez",
+      "r": "guitar"
+     },
+     {
+      "n": "Jesse De Los Santos",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Bloom",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Time Is Up",
     "y": 2011,
     "rd": "2011-03-29",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "David Sanchez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Reece Scruggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Jesse De Los Santos",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Webber",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Unnatural Selection",
     "y": 2013,
-    "rd": "2013-06-25"
+    "rd": "2013-06-25",
+    "m": [
+     {
+      "n": "David Sanchez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Reece Scruggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Leon",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Webber",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Conformicide",
     "y": 2017,
-    "rd": "2017-03-10"
+    "rd": "2017-03-10",
+    "m": [
+     {
+      "n": "David Sanchez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Reece Scruggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Schendzielos",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Webber",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "V",
     "y": 2020,
-    "rd": "2020-05-01"
+    "rd": "2020-05-01",
+    "m": [
+     {
+      "n": "David Sanchez",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Reece Scruggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Brandon Bruce",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Webber",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -10218,22 +11000,79 @@
    },
    {
     "t": "Descend into Depravity",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "John Gallagher",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Sean Beasley",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Trey Williams",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Reign Supreme",
     "y": 2012,
     "rd": "2012-06-19",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "John Gallagher",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Sean Beasley",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Trey Williams",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Wrong One to Fuck With",
     "y": 2017,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "John Gallagher",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Sean Beasley",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Trey Williams",
+      "r": "drums"
+     }
+    ],
+    "rd": "2017-06-23"
    },
    {
     "t": "Make Them Beg for Death",
-    "y": 2023
+    "y": 2023,
+    "m": [
+     {
+      "n": "John Gallagher",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Sean Beasley",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Trey Williams",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -10448,45 +11287,203 @@
   "albums": [
    {
     "t": "Soul of a New Machine",
-    "y": 1992
+    "y": 1992,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar"
+     },
+     {
+      "n": "Andrew Shives",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Demanufacture",
     "y": 1995,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Christian Olde Wolbers",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     },
+     {
+      "n": "Rhys Fulber",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Reynor Diego",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Obsolete",
     "y": 1998,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Olde Wolbers",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     },
+     {
+      "n": "Rhys Fulber",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Digimortal",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Olde Wolbers",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Archetype",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Olde Wolbers",
+      "r": "guitar"
+     },
+     {
+      "n": "Byron Stroud",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Transgression",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Olde Wolbers",
+      "r": "guitar"
+     },
+     {
+      "n": "Byron Stroud",
+      "r": "bass"
+     },
+     {
+      "n": "Raymond Herrera",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Mechanize",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar"
+     },
+     {
+      "n": "Byron Stroud",
+      "r": "bass"
+     },
+     {
+      "n": "Gene Hoglan",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Industrialist",
-    "y": 2012
+    "y": 2012,
+    "m_tried": "2026-12-07"
    },
    {
     "t": "Genexus",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Burton C. Bell",
+      "r": "vocals"
+     },
+     {
+      "n": "Dino Cazares",
+      "r": "guitar"
+     },
+     {
+      "n": "Tony Campos",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Heller",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Aggression Continuum",
-    "y": 2021
+    "y": 2021,
+    "m_tried": "2026-12-07"
    }
   ],
   "tour": [],
@@ -10958,22 +11955,110 @@
    {
     "t": "Danse Macabre",
     "y": 2018,
-    "rd": "2018-08-17"
+    "rd": "2018-08-17",
+    "m": [
+     {
+      "n": "Simon Olsen",
+      "r": "vocals"
+     },
+     {
+      "n": "Lasse Revsbech",
+      "r": "guitar"
+     },
+     {
+      "n": "Svend Karlsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Mattias Melchiorsen",
+      "r": "bass"
+     },
+     {
+      "n": "Sebastian Abildsten",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Venenum",
     "y": 2019,
-    "rd": "2019-09-13"
+    "rd": "2019-09-13",
+    "m": [
+     {
+      "n": "Simon Olsen",
+      "r": "vocals"
+     },
+     {
+      "n": "Lasse Revsbech",
+      "r": "guitar"
+     },
+     {
+      "n": "Svend Karlsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Mattias Melchiorsen",
+      "r": "bass"
+     },
+     {
+      "n": "Sebastian Abildsten",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Necro Sapiens",
     "y": 2021,
-    "rd": "2021-03-05"
+    "rd": "2021-03-05",
+    "m": [
+     {
+      "n": "Simon Olsen",
+      "r": "vocals"
+     },
+     {
+      "n": "Lasse Revsbech",
+      "r": "guitar"
+     },
+     {
+      "n": "Svend Karlsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Mattias Melchiorsen",
+      "r": "bass"
+     },
+     {
+      "n": "Sebastian Abildsten",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Colossal",
     "y": 2025,
-    "rd": "2025-08-15"
+    "rd": "2025-08-15",
+    "m": [
+     {
+      "n": "Simon Olsen",
+      "r": "vocals"
+     },
+     {
+      "n": "Lasse Revsbech",
+      "r": "guitar"
+     },
+     {
+      "n": "Svend Karlsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Mattias Melchiorsen",
+      "r": "bass"
+     },
+     {
+      "n": "Sebastian Abildsten",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -12136,7 +13221,29 @@
     "t": "From Hell I Rise",
     "y": 2024,
     "rd": "2024-05-17",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Kerry King",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Demmel",
+      "r": "guitar"
+     },
+     {
+      "n": "Kyle Sanders",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -13310,75 +14417,437 @@
   "albums": [
    {
     "t": "Accept",
-    "y": 1979
+    "y": 1979,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörg Fischer",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Frank Friedrich",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "I'm a Rebel",
-    "y": 1980
+    "y": 1980,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörg Fischer",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Breaker",
-    "y": 1981
+    "y": 1981,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörg Fischer",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Restless and Wild",
     "y": 1982,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Balls to the Wall",
     "y": 1983,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Herman Frank",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Metal Heart",
     "y": 1985,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörg Fischer",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Russian Roulette",
-    "y": 1986
+    "y": 1986,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörg Fischer",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Eat the Heat",
-    "y": 1989
+    "y": 1989,
+    "m": [
+     {
+      "n": "David Reece",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Objection Overruled",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Death Row",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Kaufmann",
+      "r": "drums"
+     },
+     {
+      "n": "Stefan Schwarzmann",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Predator",
-    "y": 1996
+    "y": 1996,
+    "m": [
+     {
+      "n": "Udo Dirkschneider",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Michael Cartellone",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Blood of the Nations",
     "y": 2010,
-    "rd": "2010-08-20"
+    "rd": "2010-08-20",
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Herman Frank",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Schwarzmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Stalingrad",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Herman Frank",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Schwarzmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Blind Rage",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Herman Frank",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Stefan Schwarzmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Rise of Chaos",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Uwe Lulis",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Baltes",
+      "r": "bass"
+     },
+     {
+      "n": "Christopher Williams",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Too Mean to Die",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Uwe Lulis",
+      "r": "guitar"
+     },
+     {
+      "n": "Philip Shouse",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Motnik",
+      "r": "bass"
+     },
+     {
+      "n": "Christopher Williams",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Humanoid",
-    "y": 2024
+    "y": 2024,
+    "m": [
+     {
+      "n": "Mark Tornillo",
+      "r": "vocals"
+     },
+     {
+      "n": "Wolf Hoffmann",
+      "r": "guitar"
+     },
+     {
+      "n": "Uwe Lulis",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Motnik",
+      "r": "bass"
+     },
+     {
+      "n": "Christopher Williams",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -13961,7 +15430,8 @@
    {
     "t": "Unscrew My Head",
     "y": 2021,
-    "rd": "2021-06-11"
+    "rd": "2021-06-11",
+    "m_tried": "2026-12-07"
    }
   ],
   "tour": [],
@@ -14291,34 +15761,168 @@
   "albums": [
    {
     "t": "Waste 'Em All",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy Harris",
+      "r": "bass"
+     },
+     {
+      "n": "Brandon Ferrell",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hazardous Mutation",
     "y": 2005,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Art of Partying",
     "y": 2007,
     "rd": "2007-06-12",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Massive Aggressive",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Fatal Feast",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Slime and Punishment",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Poulos",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Electrified Brain",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Tony Foresta",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Waste",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Poulos",
+      "r": "guitar"
+     },
+     {
+      "n": "Land Phil",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Witte",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -15441,20 +17045,92 @@
   "albums": [
    {
     "t": "Dr. Living Dead!",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Dr. Ape",
+      "r": "vocals"
+     },
+     {
+      "n": "Dr. Toxic",
+      "r": "guitar"
+     },
+     {
+      "n": "Dr. Rad",
+      "r": "bass"
+     },
+     {
+      "n": "Dr. Dawn",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Radioactive Intervention",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Dr. Ape",
+      "r": "vocals"
+     },
+     {
+      "n": "Dr. Toxic",
+      "r": "guitar"
+     },
+     {
+      "n": "Dr. Rad",
+      "r": "bass"
+     },
+     {
+      "n": "Dr. Dawn",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Crush the Sublime Gods",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Dr. Mania",
+      "r": "vocals"
+     },
+     {
+      "n": "Dr. Toxic",
+      "r": "guitar"
+     },
+     {
+      "n": "Dr. Rad",
+      "r": "bass"
+     },
+     {
+      "n": "Dr. Slam",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cosmic Conqueror",
     "y": 2017,
-    "rd": "2017-10-27"
+    "rd": "2017-10-27",
+    "m": [
+     {
+      "n": "Dr. Mania",
+      "r": "vocals"
+     },
+     {
+      "n": "Dr. Toxic",
+      "r": "guitar"
+     },
+     {
+      "n": "Dr. Rad",
+      "r": "bass"
+     },
+     {
+      "n": "Dr. Slam",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -15716,11 +17392,13 @@
    {
     "t": "Spirit",
     "y": 1988,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-07"
    },
    {
     "t": "Movement",
-    "y": 1997
+    "y": 1997,
+    "m_tried": "2026-12-07"
    }
   ],
   "tour": [],
@@ -16997,7 +18675,33 @@
    },
    {
     "t": "The Future in Whose Eyes?",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Mikee W Goodman",
+      "r": "vocals"
+     },
+     {
+      "n": "Joe Rosser",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Weller",
+      "r": "guitar"
+     },
+     {
+      "n": "Graham Pinney",
+      "r": "guitar"
+     },
+     {
+      "n": "James Leach",
+      "r": "bass"
+     },
+     {
+      "n": "Dan Foord",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -17449,54 +19153,250 @@
   "albums": [
    {
     "t": "DevilDriver",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Evan Pitts",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Fury of Our Maker's Hand",
     "y": 2005,
-    "rd": "2005-06-28"
+    "rd": "2005-06-28",
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Last Kind Words",
     "y": 2007,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Pray for Villains",
     "y": 2009,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Beast",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Winter Kills",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Kendrick",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Towning",
+      "r": "bass"
+     },
+     {
+      "n": "John Boecklin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Trust No One",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Neal Tiemann",
+      "r": "guitar"
+     },
+     {
+      "n": "Austin D'Amond",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Outlaws 'Til the End, Vol. 1",
     "y": 2018,
-    "rd": "2018-07-06"
+    "rd": "2018-07-06",
+    "m_tried": "2026-12-07"
    },
    {
     "t": "Dealing with Demons, Vol. I",
     "y": 2020,
-    "rd": "2020-10-02"
+    "rd": "2020-10-02",
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Spreitzer",
+      "r": "guitar"
+     },
+     {
+      "n": "Neal Tiemann",
+      "r": "guitar"
+     },
+     {
+      "n": "Diego Ibarra",
+      "r": "bass"
+     },
+     {
+      "n": "Austin D'Amond",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Dealing with Demons, Vol. II",
     "y": 2023,
-    "rd": "2023-05-12"
+    "rd": "2023-05-12",
+    "m_tried": "2026-12-07"
    },
    {
     "t": "Strike and Kill",
     "y": 2026,
-    "rd": "2026-07-10"
+    "rd": "2026-07-10",
+    "m": [
+     {
+      "n": "Dez Fafara",
+      "r": "vocals"
+     },
+     {
+      "n": "Gabe Mangold",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Lee",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Miller",
+      "r": "bass"
+     },
+     {
+      "n": "Davier Pérez",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -17519,21 +19419,109 @@
    {
     "t": "Breaking the Silence",
     "y": 1987,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dave White",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Altus",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Piercy",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Jastremski",
+      "r": "bass"
+     },
+     {
+      "n": "Carl Sacco",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Victims of Deception",
     "y": 1991,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dave White",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Altus",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Piercy",
+      "r": "guitar"
+     },
+     {
+      "n": "Marc Biedermann",
+      "r": "bass"
+     },
+     {
+      "n": "Darren Minter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Evolution of Chaos",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "David White",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Altus",
+      "r": "guitar"
+     },
+     {
+      "n": "Kragen Lum",
+      "r": "guitar"
+     },
+     {
+      "n": "Jon Torres",
+      "r": "bass"
+     },
+     {
+      "n": "Darren Minter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Empire of the Blind",
     "y": 2020,
-    "rd": "2020-09-18"
+    "rd": "2020-09-18",
+    "m": [
+     {
+      "n": "David White",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Altus",
+      "r": "guitar"
+     },
+     {
+      "n": "Kragen Lum",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Mirza",
+      "r": "bass"
+     },
+     {
+      "n": "Jim DeMaria",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -17879,26 +19867,136 @@
    {
     "t": "Once Sent from the Golden Hall",
     "y": 1998,
-    "rd": "1998-02-16"
+    "rd": "1998-02-16",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Anders Hansson",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Martin Lopez",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Avenger",
     "y": 1999,
-    "rd": "1999-09-13"
+    "rd": "1999-09-13",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Crusher",
     "y": 2001,
-    "rd": "2001-05-08"
+    "rd": "2001-05-08",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Versus the World",
     "y": 2002,
-    "rd": "2002-11-18"
+    "rd": "2002-11-18",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Fate of Norns",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "With Oden on Our Side",
@@ -17908,7 +20006,29 @@
     "t": "Twilight of the Thunder God",
     "y": 2008,
     "rd": "2008-09-30",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Surtur Rising",
@@ -21416,7 +23536,29 @@
    },
    {
     "t": "My God",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Eric A.K.",
+      "r": "vocals"
+     },
+     {
+      "n": "Edward Carlson",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Simpson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Ward",
+      "r": "bass"
+     },
+     {
+      "n": "Craig Nielsen",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Dreams of Death",
