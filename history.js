@@ -158,5 +158,11 @@ var HISTORY = {
     {year: 1973, type: "Born", text: "Corey Taylor is born in Des Moines, Iowa. He is the singer of Slipknot and a co-founder of Stone Sour.", band: "slipknot", source: "Wikipedia, National Today"},
     {year: 2004, type: "Remembering", text: "Darrell \"Dimebag\" Abbott, Pantera's guitarist, is killed at 38 while playing with Damageplan at the Alrosa Villa in Columbus, Ohio. Crew member Jeffery Thompson, club worker Erin Halk and fan Nathan Bray also lose their lives.", band: "pantera", source: "Blabbermouth, Ultimate Classic Rock"},
     {year: 2013, type: "Event", text: "Metallica play \"Freeze 'Em All\" in a dome at Argentina's Carlini Base in Antarctica, for about 120 people listening through headphones. It makes them the first band to play all seven continents, all in one year.", band: "metallica", source: "Wikipedia, Loudwire"}
+  ],
+  "12-09": [
+    {year: 1946, type: "Born", text: "Dennis Dunaway is born in Cottage Grove, Oregon. As the original Alice Cooper bassist he co-wrote \"I'm Eighteen\" and \"School's Out\", and joined the Rock and Roll Hall of Fame with his bandmates in 2011.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1976, type: "Album", text: "Y&T, then called Yesterday and Today, release their self-titled debut album.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
+    {year: 2002, type: "Album", text: "Sacrificium release their debut album \"Cold Black Piece of Flesh\".", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
+    {year: 2021, type: "Event", text: "Arch Enemy release \"House of Mirrors\", another new single, a day after its radio premiere on SiriusXM's Liquid Metal.", band: "arch-enemy", source: "Blabbermouth, Dark Art Conspiracy"}
   ]
 };

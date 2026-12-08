@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-08",
+    tag: "Tours",
+    title: "Ozzfest returns to the UK: Limp Bizkit, Architects, Rob Zombie and Spiritbox lead July 10, 2027 at Milton Keynes",
+    text: [
+      "Ozzfest is coming home. The festival Ozzy and Sharon Osbourne started has revealed the bill for its first UK edition in 17 years: one day, Saturday, July 10, 2027, at the National Bowl in Milton Keynes, England.",
+      "Limp Bizkit headline, and it is their only show of 2027. Architects top the second stage with their only European show of the year, and Rob Zombie makes his first UK or European appearance since 2019. Spiritbox, The Pretty Reckless, Zakk Wylde's Black Sabbath tribute Zakk Sabbath, Avatar, Australia's Cenobia and Glasgow's Cowboy Hunters are also booked, plus an all-star tribute still to be announced. The two stages are named Blizzard and Madman, and set times are staggered so nobody has to choose.",
+      "General tickets go on sale Friday, December 11 at 10 AM UK time. Ozzfest also returns in the US on Saturday, September 11, 2027 at Glen Helen Amphitheater in San Bernardino, California, where it began in 1996, and plays Mexico for the first time on Friday, September 18 at Estadio GNP Seguros in Mexico City. Fred Durst summed it up: \"Ozzy lit a fire that will burn for generations.\"",
+      "Source: Blabbermouth, Louder"
+    ]
+  },
+  {
+    date: "2026-12-08",
+    tag: "Tours",
+    title: "Meshuggah add three Nordic summer shows with Cult Of Luna and Vildhjarta to their 40th anniversary run",
+    text: [
+      "Meshuggah keep adding to their 40th birthday year. The Swedish band will play three big Nordic shows in August 2027 with Cult Of Luna and Vildhjarta: Helsinki Ice Hall on August 25, Oslo Spektrum on August 27 and the Dalhalla open-air arena in Rättvik, Sweden on August 28.",
+      "The new dates sit between the two legs already booked. The North American run with Testament and Blood Incantation starts February 12 in Toronto and stops in Phoenix at Arizona Financial Theatre on April 27, before ending at Milwaukee Metal Fest on May 14. The European arena leg with Periphery and Vildhjarta runs from September 29 in Copenhagen to October 30 at London's OVO Arena Wembley.",
+      "Tickets for the Nordic shows went on sale December 4.",
+      "Source: Lambgoat, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-08",
+    tag: "News",
+    title: "KISS take their \"End Of The Road\" farewell tour documentary to cinemas in the US, Mexico and Australia",
+    text: [
+      "The KISS farewell is heading to the big screen. \"Kiss: End Of The Road\", the documentary that follows the band's last world tour, gets a few cinema nights this month: December 12, 13 and 15 in Australia, December 13 in Mexico and Wednesday, December 16 in the United States.",
+      "US screenings are set for Los Angeles, Chicago, Philadelphia, Denver, Minneapolis and Indianapolis. In Mexico it plays Mexico City, Guadalajara and Monterrey, and in Australia the Orpheum in Sydney's Cremorne.",
+      "Directed by DJ Viola, the film goes behind the scenes of the End Of The Road tour, which began in Vancouver in January 2019 and ended on December 2, 2023 at Madison Square Garden in New York. It first came out as a paid livestream in November. Showtimes are listed on the band's official site.",
+      "Source: Blabbermouth, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-08",
+    tag: "Throwback",
+    title: "On this day in metal: remembering Dimebag Darrell (2004)",
+    text: [
+      "On December 8, 2004, Darrell \"Dimebag\" Abbott was killed on stage while playing with Damageplan at the Alrosa Villa club in Columbus, Ohio. Damageplan crew member Jeffrey Thompson, club security worker Erin Halk and fan Nathan Bray also lost their lives that night.",
+      "Dimebag was a founding member of Pantera with his brother Vinnie Paul, and his riffs and solos on records like \"Cowboys From Hell\" changed what heavy guitar sounded like for a whole generation. After Pantera went on hold, the brothers started Damageplan, whose debut \"New Found Power\" came out in 2004.",
+      "Twenty-two years later, his playing is still everywhere in metal. Tonight, crank something with Dime on it.",
+      "Source: Blabbermouth, Loudwire"
+    ]
+  },
+  {
     date: "2026-12-07",
     tag: "Releases",
     title: "Big week ahead: Ozzy Osbourne and Black Sabbath's farewell show \"Back To The Beginning\" lands Friday, with Nightwish's 30th anniversary set",
