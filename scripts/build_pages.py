@@ -109,7 +109,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {GOTBAND if gotband else ""}
 </main>
 {FOOTER}
-<script src="hmx.js?v=17"></script>
+<script src="hmx.js?v=18"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -853,6 +853,33 @@ if True:
          extra_head="" if az_tour else '<meta name="robots" content="noindex, follow">')
     if az_tour:
         pages.append(("arizona-metal-tours.html", TODAY.isoformat()))
+
+# ---------------------------------------------------------------- unsigned picks page (owner, Dec 7, 2026)
+# Replaces the "Unsigned picks only" checkbox on Find a band. Lists ONLY unsigned bands Heavy has signed up
+# ("signed_up": true, set by the owner); noindex and off the sitemap until there is at least one.
+uns = sorted(((b["name"], key, b) for key, b in bands.items()
+              if b.get("unsigned") and b.get("signed_up") and os.path.exists(f"bands/{key}.html")), key=lambda x: x[0].lower())
+if True:
+    def _first_sentence(t):
+        m = re.match(r"(.+?[.!?])(\s|$)", t or "")
+        return m.group(1) if m else (t or "")
+    cards = "".join(
+        f'<a class="hm-tile hm-go" href="bands/{esc(k)}.html"><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span>'
+        f'<span class="tile-txt"><span class="tile-name">{esc(n)}</span><span class="tile-live">'
+        f'{esc(", ".join(x for x in (b.get("city"), b.get("country")) if x))}{(" &middot; " + esc(_first_sentence(b.get("bio")))) if b.get("bio") else ""}</span></span>'
+        f'<span class="tile-arrow" aria-hidden="true"></span></a>' for n, k, b in uns)
+    body = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">HeavyMusix unsigned picks</p>
+  <h1>Unsigned picks</h1>
+  <p class="lead">Unsigned bands Heavy picked for HeavyMusix Radio, playing right next to the heavy hitters. Picked for the music, nothing else, and never exclusive.</p>
+  {('<div class="hm-tiles">' + cards + '</div>') if cards else '<p>Our first unsigned picks are on the way. Got an unsigned band? Submissions open soon.</p>'}
+  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find a band</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
+</div></section>"""
+    page("unsigned-picks.html", "Unsigned metal bands picked by HeavyMusix" + (f": {len(uns)} bands" if uns else "") + " | HeavyMusix",
+         cut("Unsigned metal bands hand-picked for HeavyMusix Radio" + (f": {', '.join(n for n, _, _ in uns[:4])}." if uns else "."), 158), body, nav="bands.html",
+         extra_head="" if uns else '<meta name="robots" content="noindex, follow">')
+    if uns:
+        pages.append(("unsigned-picks.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- metal hero quotes page (owner, Dec 4, 2026)
 _qbody = f"""<section class="hero"><div class="wrap">

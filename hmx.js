@@ -66,16 +66,17 @@ var HMX = window.HMX || {};
         '<label for="q">Search bands, songs, cities or countries</label>' +
         '<input id="q" type="search" placeholder="Try Death Angel, Tornado of Souls, Sweden or Arizona" autocomplete="off">' +
         '<div class="filters"><select id="fc" aria-label="Country"><option value="">All countries</option>' +
-        Object.keys(countries).sort().map(function(c){ return '<option>' + esc(c) + '</option>'; }).join('') + '</select>' +
-        '<label class="chk"><input type="checkbox" id="fu"> Unsigned picks only</label></div></form>' +
+        Object.keys(countries).sort().map(function(c){ return '<option>' + esc(c) + '</option>'; }).join('') + '</select></div></form>' +
         '<div id="results" aria-live="polite"></div>';
-      var q = el.querySelector('#q'), fc = el.querySelector('#fc'), fu = el.querySelector('#fu'), out = el.querySelector('#results');
-      // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026); hide the filter until then.
-      if (!Object.keys(d.bands).some(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up; })) fu.closest('label').hidden = true;
+      var q = el.querySelector('#q'), fc = el.querySelector('#fc'), out = el.querySelector('#results');
+      // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026). They have their own page
+      // (unsigned-picks.html, owner Dec 7, 2026); its link shows here only once there is at least one.
+      var nU = Object.keys(d.bands).filter(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up && d.bands[k].songs; }).length;
+      if (nU) el.insertAdjacentHTML('afterbegin', '<div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="unsigned-picks.html"><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Unsigned picks (' + nU + ')</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>');
       var epsBy = {};
       d.eps.filter(function(e){ return e.status === 'live'; }).forEach(function(e){ e.songs.forEach(function(s){ (epsBy[s.v] = epsBy[s.v] || []).push(e.n); }); });
       function draw(){
-        var term = q.value.trim().toLowerCase(), country = fc.value, onlyU = fu.checked;
+        var term = q.value.trim().toLowerCase(), country = fc.value, onlyU = false;   // unsigned picks have their own page now (owner, Dec 7, 2026)
         var bandsOk = {};
         Object.keys(d.bands).forEach(function(k){
           var b = d.bands[k];
@@ -119,7 +120,7 @@ var HMX = window.HMX || {};
             ((b.unsigned && b.signed_up) ? ' <span class="badge">Unsigned</span>' : '') + '<span class="wsrc">' + esc(where(b)) + (ep ? ' &middot; Played on Show #' + ep.join(', #') : '') + '</span></span></li>';
         }).join('') + '</ul>' : '<p class="lead">Nothing matches that yet. Try a band name, a song, a city or a country.</p>';
       }
-      q.addEventListener('input', draw); fc.addEventListener('change', draw); fu.addEventListener('change', draw);
+      q.addEventListener('input', draw); fc.addEventListener('change', draw);
       var pre = new URLSearchParams(location.search).get('q'); if (pre) q.value = pre;
       draw();
     });
