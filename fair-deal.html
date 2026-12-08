@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/">
+<title>Fair Deal calculator for bands | HeavyMusix</title>
+<meta name="description" content="Free calculator for bands: see what you really keep from each shirt after a venue merch cut, and which show deal pays more.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://heavymusix.com/fair-deal.html">
+<meta property="og:title" content="Fair Deal calculator for bands | HeavyMusix">
+<meta property="og:description" content="What you really keep from each shirt, and which show deal pays more. Free, for bands.">
+<link rel="alternate" type="application/rss+xml" title="HeavyMusix metal news" href="https://heavymusix.com/feed.xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="images/app/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Metal+Mania&family=New+Rocker&family=Nosifer&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=105">
+<script src="skin.js?v=7"></script>
+<meta property="og:image" content="https://heavymusix.com/og/default.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.fd-card{border:1px solid var(--line,#333);border-radius:12px;padding:18px;margin:0 0 22px;background:rgba(255,255,255,.03)}
+.fd-card h2{margin:0 0 6px}
+.fd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.fd-grid label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+.fd-grid input{min-height:44px;font-size:18px;padding:6px 10px;border-radius:8px;border:1px solid #777;background:#111;color:#f4ecdc;max-width:100%}
+.fd-out{margin:10px 0 0;padding:14px;border-left:6px solid var(--blood-text,#ff5a5f);background:rgba(0,0,0,.35);font-size:18px;line-height:1.55}
+.fd-out strong{font-size:22px}
+.fd-out p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wip">&#9888; Work in progress: you&rsquo;re watching HeavyMusix being built from the ground up. The Radio Show, merch and band features are on the way.</div>
+<header class="site"><div class="wrap">
+  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every MetalHead and Band belongs.&trade;</span></div>
+  <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>Follow</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button></div>
+  <nav class="main" id="mainnav" aria-label="Main menu">
+    <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Find a band, song or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
+    <a class="navhome" href="index.html">&#8962;&#xFE0E; Home</a>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-listen"><p class="navh" id="nh-listen">Listen</p><a href="index.html">HeavyMusix Radio</a><a href="show.html">Radio Show</a></div><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona-metal-shows.html">Shows this week</a><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">Metal news</p><a href="news.html">Latest news</a><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a><a href="quotes.html">Metal hero quotes</a></div></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-bands"><p class="navh" id="nh-bands">Bands</p><a href="bands.html">Find a band</a><a href="series.html">Band Survival Kit</a><a href="submit.html" class="navhot"><span class="hot-ico" aria-hidden="true">&#129304;&#xFE0E;</span>Why HeavyMusix? <span class="hot-sub">for bands</span></a></div><div class="navgrp" role="group" aria-labelledby="nh-hmx"><p class="navh" id="nh-hmx">HeavyMusix</p><a href="about.html">About</a><a href="newsletter.html">The HeavyMusix email</a><a href="shop.html">Shop (coming soon)</a><a href="ideas.html" class="on" aria-current="page">Share an idea</a></div></div>
+  </nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+  <p class="kicker">Band Survival Kit</p>
+  <h1>Fair Deal calculator</h1>
+  <p class="lead">Know your numbers before you sign. See what you really keep from every shirt after a venue's merch cut, and which show deal pays you more. Free, and nothing you type leaves your phone.</p>
+</div></section>
+
+<section><div class="wrap">
+  <form class="fd-card" id="fd-merch" aria-labelledby="fd-merch-h" onsubmit="return false">
+    <h2 id="fd-merch-h">1. The merch cut</h2>
+    <p class="muted">Some venues take a percentage of every item sold in the building. Ask before you confirm the show.</p>
+    <div class="fd-grid">
+      <label>Shirt price ($) <input type="number" inputmode="decimal" min="0" step="0.01" name="price" value="25"></label>
+      <label>Your cost to make one ($) <input type="number" inputmode="decimal" min="0" step="0.01" name="cost" value="12"></label>
+      <label>Venue merch cut (%) <input type="number" inputmode="decimal" min="0" max="100" step="1" name="cut" value="20"></label>
+      <label>Shirts you expect to sell <input type="number" inputmode="numeric" min="0" step="1" name="qty" value="20"></label>
+    </div>
+    <div class="fd-out" id="fd-merch-out" aria-live="polite"></div>
+  </form>
+
+  <form class="fd-card" id="fd-show" aria-labelledby="fd-show-h" onsubmit="return false">
+    <h2 id="fd-show-h">2. Which show deal pays more?</h2>
+    <p class="muted">A guarantee is a set amount. A door deal is a share of the ticket money. A versus deal pays whichever is bigger. Get the deal in writing; an email counts.</p>
+    <div class="fd-grid">
+      <label>Guarantee offered ($) <input type="number" inputmode="decimal" min="0" step="1" name="guar" value="100"></label>
+      <label>Your share of the door (%) <input type="number" inputmode="decimal" min="0" max="100" step="1" name="pct" value="50"></label>
+      <label>Ticket price ($) <input type="number" inputmode="decimal" min="0" step="0.01" name="tix" value="15"></label>
+      <label>Paying fans you expect <input type="number" inputmode="numeric" min="0" step="1" name="fans" value="30"></label>
+    </div>
+    <div class="fd-out" id="fd-show-out" aria-live="polite"></div>
+  </form>
+
+  <p class="muted">General education, not legal or tax advice. Your real numbers decide: check every deal in writing, and ask a music lawyer about any contract.</p>
+</div></section>
+
+<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
+</main>
+<footer class="site"><div class="iconstrip" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="20" rx="17" ry="6"/><path d="M7 20v16c0 3.3 7.6 6 17 6s17-2.7 17-6V20c0 3.3-7.6 6-17 6S7 23.3 7 20z"/><rect x="10" y="2" width="3" height="18" rx="1.5" transform="rotate(-25 11 11)"/><rect x="35" y="2" width="3" height="18" rx="1.5" transform="rotate(25 36 11)"/></svg><svg viewBox="0 0 40 48" aria-hidden="true"><rect x="5" y="1" width="8" height="26" rx="4"/><rect x="27" y="3" width="8" height="24" rx="4"/><rect x="4" y="19" width="32" height="25" rx="7"/><rect x="7" y="25" width="20" height="8" rx="4" fill="#000" opacity=".35"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="2" width="14" height="22" rx="7"/><path d="M11 20a13 13 0 0 0 26 0h-3a10 10 0 0 1-20 0z"/><rect x="22.5" y="32" width="3" height="10"/><rect x="15" y="42" width="18" height="3" rx="1.5"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg></div><div class="wrap">
+  <div><a class="footlogo" href="index.html" aria-label="HeavyMusix home"><strong>HeavyMusix</strong></a> &middot; Where every MetalHead and Band belongs.<br>Phoenix, Arizona.<br>&copy; 2026 HeavyMusix. All rights reserved. HeavyMusix&trade; and &ldquo;Where every MetalHead and Band belongs.&rdquo;&trade; are trademarks of HeavyMusix.</div>
+  <div><a href="submit.html" class="foothot">&#129304;&#xFE0E; Why HeavyMusix? For bands</a><br>Everything else: <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
+  <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="index.html#radio">HeavyMusix Radio</a></div>
+</div></footer>
+<script>
+(function(){
+  function num(f,n){var v=parseFloat(f.elements[n].value);return isFinite(v)&&v>=0?v:0;}
+  function $(x){return '$'+(Math.round(x*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function merch(){
+    var f=document.getElementById('fd-merch'),p=num(f,'price'),c=num(f,'cost'),cut=Math.min(num(f,'cut'),100)/100,q=num(f,'qty');
+    var profit=p-c,venue=p*cut,keep=p-c-venue,out=document.getElementById('fd-merch-out'),h='';
+    h+='<p>Without a cut you make <strong>'+$(profit)+'</strong> a shirt.</p>';
+    h+='<p>The venue takes <strong>'+$(venue)+'</strong>, so you keep <strong>'+$(keep)+'</strong> a shirt'+(profit>0?' ('+Math.round(keep/profit*100)+'% of your profit).':'.')+'</p>';
+    if(q>0)h+='<p>On '+q+' shirts: you keep '+$(keep*q)+'; the venue gets '+$(venue*q)+'.</p>';
+    if(cut>0&&cut<1&&profit>0)h+='<p>To keep your full '+$(profit)+' after the cut, the price would need to be '+$((profit+c)/(1-cut))+'.</p>';
+    if(keep<0)h+='<p><strong>Warning:</strong> you lose money on every shirt at this price.</p>';
+    out.innerHTML=h;
+  }
+  function show(){
+    var f=document.getElementById('fd-show'),g=num(f,'guar'),pct=Math.min(num(f,'pct'),100)/100,t=num(f,'tix'),n=num(f,'fans');
+    var door=t*n*pct,vs=Math.max(g,door),out=document.getElementById('fd-show-out'),h='';
+    h+='<p>Guarantee only: <strong>'+$(g)+'</strong>. Door deal only: <strong>'+$(door)+'</strong>. Versus deal: <strong>'+$(vs)+'</strong>.</p>';
+    if(t*pct>0){var be=Math.ceil(g/(t*pct));h+='<p>The door share beats the guarantee once about <strong>'+be+'</strong> paying fans come in.</p>';}
+    h+='<p>'+(door>g?'At this crowd, the door pays more. A versus deal protects you if fewer come.':'At this crowd, the guarantee pays more. Ask for a versus deal so you win either way.')+'</p>';
+    out.innerHTML=h;
+  }
+  ['fd-merch','fd-show'].forEach(function(id){document.getElementById(id).addEventListener('input',id==='fd-merch'?merch:show);});
+  merch();show();
+})();
+</script>
+<script src="hmx.js?v=16"></script>
+<script src="radio.js?v=54"></script>
+<script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
