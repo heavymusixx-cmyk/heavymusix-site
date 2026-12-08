@@ -12,7 +12,7 @@ Usage:
 No music yet: the free human-made tracks are web pages, not stored files; a music bed comes once the
 approved tracks are saved in the repo with their credit lines. Never AI music."""
 import base64, datetime, json, os, subprocess, sys, tempfile, urllib.request
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "show", "series.json")
@@ -83,6 +83,25 @@ def seconds(path):
     return float(out.strip())
 
 
+def brand():
+    """The site's own logo (Metal Mania "HeavyMusix" + brand line) from images/brand/banner.png."""
+    ban = Image.open(os.path.join(ROOT, "images", "brand", "banner.png")).convert("RGB")
+    word = ban.crop((235, 115, 1265, 350))          # "HeavyMusix" wordmark
+    full = ban.crop((235, 115, 1265, 430))          # wordmark + brand line
+    hw = int(word.width * 112 / word.height)
+    head = word.resize((hw, 112), Image.LANCZOS)
+    fw = W - 100
+    end = full.resize((fw, int(full.height * fw / full.width)), Image.LANCZOS)
+    return head, end
+
+
+def blend(im, logo, xy):
+    """Lay the logo on the frame without its black box: keep the brighter pixel of each."""
+    x, y = xy
+    box = (x, y, x + logo.width, y + logo.height)
+    im.paste(ImageChops.lighter(im.crop(box), logo), box)
+
+
 def render(ep, talk, audio, out):
     secs = talk + END
     beats = ep["beats"]
@@ -92,13 +111,15 @@ def render(ep, talk, audio, out):
     gd = ImageDraw.Draw(bg)
     for y in range(H):
         gd.line([(0, y), (W, y)], fill=(int(8 + 110 * max(0, 1 - y / 900)), 8, 10))
+    head, endlogo = brand()
     tmp = tempfile.mkdtemp()
     for i in range(int(FPS * secs)):
         t = i / FPS
         im = bg.copy(); d = ImageDraw.Draw(im)
-        d.rectangle([0, 0, W, 150], fill=RED)
-        d.text((60, 42), "HEAVYMUSIX", font=font(64), fill=BONE)
-        d.text((W - 60, 62), f"EP {ep['n']}", font=font(44), fill=BONE, anchor="ra")
+        if t < talk:
+            blend(im, head, (40, 18))
+            d.text((W - 50, 70), f"EP {ep['n']}", font=font(44), fill=BONE, anchor="rm")
+            d.line([(0, 150), (W, 150)], fill=RED, width=6)
         if t < talk:
             d.text((60, 220), "BAND SURVIVAL KIT", font=font(40), fill=GOLD)
             d.text((60, 280), ep["stage"].upper(), font=font(40), fill=HOT)
@@ -127,12 +148,12 @@ def render(ep, talk, audio, out):
                 top += hgt + 24
         else:
             a = ease((t - talk) / 0.8)
-            d.text((W // 2, 560), "Band Survival Kit", font=font(64), fill=BONE, anchor="mm")
-            d.text((W // 2, 660), f"Episode {ep['n']}", font=font(52), fill=GOLD, anchor="mm")
-            d.text((W // 2, 820), "More free tips:", font=font(48), fill=BONE, anchor="mm")
-            d.text((W // 2, 900), "heavymusix.com/series", font=font(int(50 + 8 * a)), fill=HOT, anchor="mm")
-            d.text((W // 2, 1180), "Where every MetalHead", font=font(58), fill=HOT, anchor="mm")
-            d.text((W // 2, 1256), "and Band belongs.", font=font(58), fill=HOT, anchor="mm")
+            blend(im, endlogo, (50, 470))
+            d.text((W - 60, 470 + endlogo.height - 18), "\u2122", font=font(30), fill=BONE, anchor="rm")
+            d.text((W // 2, 1010), "Band Survival Kit", font=font(64), fill=BONE, anchor="mm")
+            d.text((W // 2, 1100), f"Episode {ep['n']}", font=font(52), fill=GOLD, anchor="mm")
+            d.text((W // 2, 1250), "More free tips:", font=font(48), fill=BONE, anchor="mm")
+            d.text((W // 2, 1330), "heavymusix.com/series", font=font(int(50 + 8 * a)), fill=HOT, anchor="mm")
             d.text((W // 2, 1560), "General education, not legal or tax advice.", font=font(30), fill=BONE, anchor="mm")
             d.text((W // 2, 1610), "Host voice: Heavy, with AI.", font=font(30), fill=BONE, anchor="mm")
         d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
