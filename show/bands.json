@@ -2038,7 +2038,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "evile": {
   "name": "Evile",
@@ -3576,37 +3577,213 @@
   "albums": [
    {
     "t": "Neurotripsicks",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Guillaume Martinot",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Arnaud Pontacq",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Sandrine Bourguignon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Leading Vision",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Guillaume Martinot",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Arnaud Pontacq",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Sandrine Bourguignon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Process of a New Decline",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Guillaume Martinot",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Arnaud Pontacq",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Samuel Santiago",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "A Perfect Absolution",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Julien \"Nutz\" Deyres",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicolas Alberny",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Samuel Santiago",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "A Maze of Recycled Creeds",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Julien \"Nutz\" Deyres",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicolas Alberny",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Karol Diers",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Æthra",
     "y": 2018,
-    "rd": "2018-10-19"
+    "rd": "2018-10-19",
+    "m": [
+     {
+      "n": "Julien \"Nutz\" Deyres",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicolas Alberny",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Karol Diers",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Orb",
-    "y": 2023
+    "y": 2023,
+    "m": [
+     {
+      "n": "Julien \"Nutz\" Deyres",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicolas Alberny",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Karol Diers",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Ember Gone",
     "y": 2026,
-    "rd": "2026-08-28"
+    "rd": "2026-08-28",
+    "m": [
+     {
+      "n": "Julien \"Nutz\" Deyres",
+      "r": "vocals"
+     },
+     {
+      "n": "Mathieu Pascal",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicolas Alberny",
+      "r": "guitar"
+     },
+     {
+      "n": "Benoit Claus",
+      "r": "bass"
+     },
+     {
+      "n": "Karol Diers",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -3677,7 +3854,8 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "annihilator": {
   "name": "Annihilator",
@@ -4795,7 +4973,8 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "psycroptic": {
   "name": "Psycroptic",
@@ -5420,7 +5599,8 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "trivium": {
   "name": "Trivium",
@@ -6120,7 +6300,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "cannibal-corpse": {
   "name": "Cannibal Corpse",
@@ -7177,7 +7358,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "gojira": {
   "name": "Gojira",
@@ -7437,7 +7619,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "body-count": {
   "name": "Body Count",
@@ -8884,7 +9067,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://powertripsl.bandcamp.com/",
+  "official_ok": true
  },
  "machine-head": {
   "name": "Machine Head",
@@ -9761,23 +9946,87 @@
    {
     "t": "The Malkuth Grimoire",
     "y": 2015,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Morean",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Danny Tunker",
+      "r": "guitar"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Liquid Anatomy",
     "y": 2018,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Morean",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Danny Tunker",
+      "r": "guitar"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Numen",
     "y": 2023,
     "rd": "2023-09-15",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Morean",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.alkaloid-band.com/",
+  "official_ok": true
  },
  "protest-the-hero": {
   "name": "Protest The Hero",
@@ -10489,7 +10738,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "nothingface": {
   "name": "Nothingface",
@@ -10632,7 +10882,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://www.melvins.com",
+  "official_ok": true
  },
  "metallica": {
   "name": "Metallica",
@@ -11573,73 +11825,451 @@
   "albums": [
    {
     "t": "Rock City",
-    "y": 1977
+    "y": 1977,
+    "m": [
+     {
+      "n": "Guy Speranza",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "L.A. Kouvaris",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Iommi",
+      "r": "bass"
+     },
+     {
+      "n": "Peter Bitelli",
+      "r": "drums"
+     },
+     {
+      "n": "Phil Feit",
+      "r": "bass (guest)"
+     }
+    ]
    },
    {
     "t": "Narita",
-    "y": 1979
+    "y": 1979,
+    "m": [
+     {
+      "n": "Guy Speranza",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Rick Ventura",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Iommi",
+      "r": "bass"
+     },
+     {
+      "n": "Peter Bitelli",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Fire Down Under",
     "y": 1981,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Guy Speranza",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Rick Ventura",
+      "r": "guitar"
+     },
+     {
+      "n": "Kip Leming",
+      "r": "bass"
+     },
+     {
+      "n": "Sandy Slavin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Restless Breed",
-    "y": 1982
+    "y": 1982,
+    "m": [
+     {
+      "n": "Rhett Forrester",
+      "r": "vocals, harmonica"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Rick Ventura",
+      "r": "guitar"
+     },
+     {
+      "n": "Kip Leming",
+      "r": "bass"
+     },
+     {
+      "n": "Sandy Slavin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Born in America",
-    "y": 1983
+    "y": 1983,
+    "m": [
+     {
+      "n": "Rhett Forrester",
+      "r": "vocals, harmonica"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Rick Ventura",
+      "r": "guitar"
+     },
+     {
+      "n": "Kip Leming",
+      "r": "bass"
+     },
+     {
+      "n": "Sandy Slavin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Thundersteel",
     "y": 1988,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Tony Moore",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     },
+     {
+      "n": "Mark Edwards",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "The Privilege of Power",
-    "y": 1990
+    "y": 1990,
+    "m": [
+     {
+      "n": "Tony Moore",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Nightbreaker",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Brethren of the Long House",
-    "y": 1995
+    "y": 1995,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "John Macaluso",
+      "r": "drums"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Inishmore",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Sons of Society",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Through the Storm",
-    "y": 2002
+    "y": 2002,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Rondinelli",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Army of One",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Mike DiMeo",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Perez",
+      "r": "bass"
+     },
+     {
+      "n": "Frank Gilchriest",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Immortal Soul",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Tony Moore",
+      "r": "vocals"
+     },
+     {
+      "n": "Mark Reale",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Bobby Jarzombek",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Unleash the Fire",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "Todd Michael Hall",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Lee",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Frank Gilchriest",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Armor of Light",
-    "y": 2018
+    "y": 2018,
+    "m": [
+     {
+      "n": "Todd Michael Hall",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Lee",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Frank Gilchriest",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Mean Streets",
-    "y": 2024
+    "y": 2024,
+    "m": [
+     {
+      "n": "Todd Michael Hall",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Flyntz",
+      "r": "guitar"
+     },
+     {
+      "n": "Nick Lee",
+      "r": "guitar"
+     },
+     {
+      "n": "Don Van Stavern",
+      "r": "bass"
+     },
+     {
+      "n": "Frank Gilchriest",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -12018,7 +12648,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "official_tried": "2026-12-08"
  },
  "terrifier": {
   "name": "Terrifier",
@@ -14476,40 +15107,142 @@
    {
     "t": "Left Hand Path",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Lars-Göran Petrov",
+      "r": "vocals"
+     },
+     {
+      "n": "Uffe Cederlund",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Alex Hellid",
+      "r": "guitar"
+     },
+     {
+      "n": "Nicke Andersson",
+      "r": "drums, bass"
+     }
+    ]
    },
    {
     "t": "Clandestine",
-    "y": 1991
+    "y": 1991,
+    "m": [
+     {
+      "n": "Nicke Andersson",
+      "r": "drums, vocals"
+     },
+     {
+      "n": "Uffe Cederlund",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Alex Hellid",
+      "r": "guitar"
+     },
+     {
+      "n": "Lars Rosenberg",
+      "r": "bass"
+     }
+    ]
    },
    {
     "t": "Wolverine Blues",
     "y": 1993,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Lars-Göran Petrov",
+      "r": "vocals"
+     },
+     {
+      "n": "Uffe Cederlund",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Hellid",
+      "r": "guitar"
+     },
+     {
+      "n": "Lars Rosenberg",
+      "r": "bass"
+     },
+     {
+      "n": "Nicke Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "DCLXVI: To Ride, Shoot Straight and Speak the Truth",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Lars-Göran Petrov",
+      "r": "vocals"
+     },
+     {
+      "n": "Uffe Cederlund",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Hellid",
+      "r": "guitar"
+     },
+     {
+      "n": "Jörgen Sandström",
+      "r": "bass"
+     },
+     {
+      "n": "Nicke Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Same Difference",
-    "y": 1998
+    "y": 1998,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Uprising",
-    "y": 2000
+    "y": 2000,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Morning Star",
-    "y": 2001
+    "y": 2001,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Inferno",
-    "y": 2003
+    "y": 2003,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Serpent Saints: The Ten Amendments",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Lars-Göran Petrov",
+      "r": "vocals"
+     },
+     {
+      "n": "Alex Hellid",
+      "r": "guitar"
+     },
+     {
+      "n": "Nico Elgstrand",
+      "r": "bass"
+     },
+     {
+      "n": "Olle Dahlstedt",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -15335,7 +16068,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "judas-priest": {
   "name": "Judas Priest",
@@ -17188,7 +17922,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://wreckingcrew.com/",
+  "official_ok": true
  },
  "ekulu": {
   "name": "Ekulu",
@@ -17210,7 +17946,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "slayer": {
   "name": "Slayer",
@@ -17845,7 +18582,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.metalchurchofficial.com/",
+  "official_ok": true
  },
  "iron-maiden": {
   "name": "Iron Maiden",
@@ -19181,7 +19920,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-29",
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "official_tried": "2026-12-08"
  },
  "unburier": {
   "name": "Unburier",
@@ -19820,35 +20560,152 @@
    {
     "t": "Embryonic Anomaly",
     "y": 2010,
-    "rd": "2010-05-25"
+    "rd": "2010-05-25",
+    "m": [
+     {
+      "n": "Peter Pawlak",
+      "r": "vocals"
+     },
+     {
+      "n": "Lucas Mann",
+      "r": "guitar, bass, keyboards"
+     },
+     {
+      "n": "Brent Silletto",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Dingir",
     "y": 2013,
     "rd": "2013-02-05",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ian Bearer",
+      "r": "vocals"
+     },
+     {
+      "n": "Lucas Mann",
+      "r": "guitar"
+     },
+     {
+      "n": "Joel Omans",
+      "r": "guitar"
+     },
+     {
+      "n": "Sean Martinez",
+      "r": "bass"
+     },
+     {
+      "n": "Ian Baker",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Lugal Ki En",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Ian Bearer",
+      "r": "vocals"
+     },
+     {
+      "n": "Lucas Mann",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Joel Omans",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Kitcher",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Rusty Cooley",
+      "r": "lead guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Ultu Ulla",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Ian Bearer",
+      "r": "vocals"
+     },
+     {
+      "n": "Lucas Mann",
+      "r": "guitar"
+     },
+     {
+      "n": "Miles Dimitri Baker",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Stechauner",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gidim",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Ian Bearer",
+      "r": "vocals"
+     },
+     {
+      "n": "Lucas Mann",
+      "r": "guitar, bass, keyboards"
+     },
+     {
+      "n": "Joel Omans",
+      "r": "guitar"
+     },
+     {
+      "n": "Marco Pitruzzella",
+      "r": "drums"
+     },
+     {
+      "n": "Charles Caswell",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Yo Onityan",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Dan Watson",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Rings of Saturn",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Lucas Mann",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Joel Omans",
+      "r": "guitar"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "crypta": {
   "name": "Crypta",
@@ -19957,42 +20814,240 @@
   "albums": [
    {
     "t": "Symphony X",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Rod Tyler",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Thomas Miller",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Damnation Game",
-    "y": 1995
+    "y": 1995,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Thomas Miller",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Divine Wings of Tragedy",
     "y": 1996,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Thomas Miller",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Twilight in Olympus",
-    "y": 1998
+    "y": 1998,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Thomas Miller",
+      "r": "bass"
+     },
+     {
+      "n": "Thomas Walling",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "V: The New Mythology Suite",
     "y": 2000,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Michael LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Odyssey",
-    "y": 2002
+    "y": 2002,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Michael LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Paradise Lost",
     "y": 2007,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Michael LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Iconoclast",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Michael LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Underworld",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Russell Allen",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Romeo",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Pinnella",
+      "r": "keyboards"
+     },
+     {
+      "n": "Michael LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Rullo",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -20035,7 +21090,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://spiritworldprophet.com/",
+  "official_ok": true
  },
  "destrage": {
   "name": "Destrage",
@@ -20486,7 +21543,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://archspire.net/",
+  "official_ok": true
  },
  "sikth": {
   "name": "SikTh",
@@ -21525,7 +22584,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-29",
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "official": "https://blackspikes.lt/",
+  "official_ok": true
  },
  "boundaries": {
   "name": "Boundaries",
@@ -21570,7 +22631,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.facebook.com/lefttosuffer",
+  "official_ok": true
  },
  "nails": {
   "name": "NAILS",
@@ -21605,7 +22668,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "godflesh": {
   "name": "Godflesh",
@@ -22175,7 +23239,9 @@
    }
   ],
   "tour_checked": "2026-11-29",
-  "albums_checked": "2026-12-07"
+  "albums_checked": "2026-12-07",
+  "official": "https://www.instagram.com/bluemedusamusic",
+  "official_ok": true
  },
  "200-stab-wounds": {
   "name": "200 STAB WOUNDS",
@@ -22925,7 +23991,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://iceninekills.com/",
+  "official_ok": true
  },
  "bring-me-the-horizon": {
   "name": "Bring Me The Horizon",
@@ -23166,31 +24234,98 @@
    {
     "t": "The Poison",
     "y": 2005,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Matthew Tuck",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Michael \"Padge\" Paget",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Jason \"Jay\" James",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Michael \"Moose\" Thomas",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Scream Aim Fire",
-    "y": 2008
+    "y": 2008,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Fever",
-    "y": 2010
+    "y": 2010,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Temper Temper",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Matt Tuck",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Michael \"Padge\" Paget",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael \"Moose\" Thomas",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Venom",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Matt Tuck",
+      "r": "vocals, guitar, bass"
+     },
+     {
+      "n": "Michael \"Padge\" Paget",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Michael \"Moose\" Thomas",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Gravity",
-    "y": 2018
+    "y": 2018,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Bullet for My Valentine",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Matthew Tuck",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Michael \"Padge\" Paget",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Jamie Mathias",
+      "r": "bass, backing vocals"
+     },
+     {
+      "n": "Jason Bowld",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -24766,7 +25901,8 @@
     "venue": "Citizens House of Blues"
    }
   ],
-  "tour_checked": "2026-12-05"
+  "tour_checked": "2026-12-05",
+  "official_tried": "2026-12-08"
  },
  "uabb-tv": {
   "name": "Upon A Burning Body",
@@ -27392,14 +28528,57 @@
  },
  "calva-louise": {
   "name": "Calva Louise",
-  "city": "",
+  "city": "London",
   "region": "",
-  "country": "",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Calva Louise came together in London in 2016 and built their own sci-fi universe around it. Singer and guitarist Jess Allanic hails from Venezuela, bassist Alizon Taho from France and drummer Ben Parker from New Zealand: three corners of the planet, one very loud trio now planted in the UK. The debut Rhinoceros dropped in 2019, Euphoric followed in 2021 and Over the Threshold in 2023, before Edge of the Abyss landed on Mascot Records in 2025. Heavy riffs slam into electronic pulses and Latin rhythms, and Jess flips between English and Spanish without ever easing off the gas.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Rhinoceros",
+    "y": 2019,
+    "m_tried": "2026-12-08"
+   },
+   {
+    "t": "Euphoric",
+    "y": 2021,
+    "m_tried": "2026-12-08"
+   },
+   {
+    "t": "Over the Threshold",
+    "y": 2023,
+    "m_tried": "2026-12-08"
+   },
+   {
+    "t": "Edge of the Abyss",
+    "y": 2025,
+    "rd": "2025-07-11",
+    "m_tried": "2026-12-08"
+   }
+  ],
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08",
+  "tour": [
+   {
+    "d": "2027-05-19",
+    "city": "Glasgow, UK",
+    "venue": "Slay"
+   },
+   {
+    "d": "2027-05-21",
+    "city": "London, UK",
+    "venue": "Scala"
+   },
+   {
+    "d": "2027-05-23",
+    "city": "Bristol, UK",
+    "venue": "The Fleece"
+   }
+  ],
+  "tour_checked": "2026-12-08"
  },
  "extol": {
   "name": "Extol",
@@ -27553,17 +28732,113 @@
    {
     "t": "Crypt of Ice",
     "y": 2021,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chad Green",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Munday",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Bonner",
+      "r": "guitar"
+     },
+     {
+      "n": "Samantha Mobley",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Dennard",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Glacial Domination",
     "y": 2023,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chad Green",
+      "r": "vocals"
+     },
+     {
+      "n": "Michael Munday",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Bonner",
+      "r": "guitar"
+     },
+     {
+      "n": "Samantha Mobley",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Dennard",
+      "r": "drums"
+     },
+     {
+      "n": "John Gallagher",
+      "r": "vocals (guest)"
+     }
+    ]
    }
   ],
   "country_checked": "2026-12-08",
   "official": "https://www.frozensoultx.com/",
-  "official_ok": true
+  "official_ok": true,
+  "tour": [
+   {
+    "d": "2026-12-09",
+    "city": "Seattle, WA",
+    "venue": "Paramount Theatre"
+   },
+   {
+    "d": "2026-12-11",
+    "city": "Reno, NV",
+    "venue": "Grand Sierra Resort (Grand Theatre)"
+   },
+   {
+    "d": "2026-12-13",
+    "city": "Denver, CO",
+    "venue": "Mission Ballroom"
+   },
+   {
+    "d": "2026-12-15",
+    "city": "Tulsa, OK",
+    "venue": "Tulsa Theater"
+   },
+   {
+    "d": "2026-12-16",
+    "city": "Omaha, NE",
+    "venue": "Steelhouse Omaha"
+   },
+   {
+    "d": "2026-12-18",
+    "city": "Pittsburgh, PA",
+    "venue": "Citizens Live at The Wylie"
+   },
+   {
+    "d": "2026-12-19",
+    "city": "Charlotte, NC",
+    "venue": "The Fillmore"
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Manchester, UK",
+    "venue": "Manchester Academy"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Oslo, Norway",
+    "venue": "John Dee"
+   }
+  ],
+  "tour_checked": "2026-12-08"
  },
  "monstrosity": {
   "name": "Monstrosity",
@@ -28207,28 +29482,60 @@
   ],
   "country_checked": "2026-12-08",
   "official": "https://necrot.bandcamp.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour": [],
+  "tour_checked": "2026-12-08"
  },
  "lowest-creature": {
   "name": "Lowest Creature",
-  "city": "",
+  "city": "Örebro",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Lowest Creature crawled out of Örebro, Sweden, in 2013 with a bleak worldview and a stack of razor-sharp riffs. Singer Tobias Mattsson and guitarist Douglas Wentzel lead the charge. Their debut full-length Sacrilegious Pain arrived on Isolation Records in 2019, and Witch Supreme followed as album number two in 2023. Both were recorded in Umeå with engineer Erik Lindberg and mastered by Joel Grind of Toxic Holocaust. The formula is pure devastation: old-school thrash riffing welded to hardcore's pounding weight, with lyrics as dark as a Swedish winter night.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Sacrilegious Pain",
+    "y": 2019,
+    "m_tried": "2026-12-08"
+   },
+   {
+    "t": "Witch Supreme",
+    "y": 2023,
+    "rd": "2023-10-27",
+    "m_tried": "2026-12-08"
+   }
+  ],
+  "country_checked": "2026-12-08",
+  "official": "https://www.facebook.com/lowestcreature",
+  "official_ok": true
  },
  "pest-control": {
   "name": "Pest Control",
-  "city": "",
+  "city": "Leeds",
   "region": "",
-  "country": "",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Pest Control started in Leeds in 2020, when a group of friends began trading riffs during lockdown, and a demo hit Bandcamp that same year. Fronted by singer Leah Massey with Ben Jones on drums, the band dropped their debut full-length Don't Test The Pest in 2023 and followed it with the Year of the Pest EP in 2024. They have since become one of the UK's most talked-about young thrash crews, playing Desertfest London along the way. Short, fast and fun, their songs fly by in a blur of whiplash riffs and hardcore stomp. Watch out for the circle pit.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Don't Test The Pest",
+    "y": 2023,
+    "m_tried": "2026-12-08"
+   },
+   {
+    "t": "Year of the Pest",
+    "y": 2024,
+    "m_tried": "2026-12-08"
+   }
+  ],
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  }
 }
