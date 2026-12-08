@@ -1,0 +1,50 @@
+name: Band Survival Kit episode
+
+# Weekly: voices and builds the next Band Survival Kit video (clips/series/epNN.mp4) from show/series.json.
+# Voice: Google Cloud Text-to-Speech, key in the TTS_API_KEY secret (free tier). Without the key it does nothing.
+on:
+  schedule:
+    - cron: "17 22 * * 5"    # Fridays 3:17 PM Arizona, after the weekly tips task
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          pip install --quiet pillow
+          for i in 1 2 3; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null && break
+            echo "ffmpeg install failed, retry $i"; sleep 20
+          done
+          command -v ffmpeg
+      - name: Make the next episode
+        env:
+          TTS_API_KEY: ${{ secrets.TTS_API_KEY }}
+        run: python scripts/series_episode.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "HeavyMusix Clip Bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add clips/series show/series.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Band Survival Kit episode: $(date -u '+%F')"
+            git pull --rebase
+            git push
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          fi

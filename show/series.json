@@ -1,0 +1,33 @@
+{
+ "_rules": "Band Survival Kit video series (owner, Dec 7, 2026): one band from the first idea to success, one topic per 60-90 second episode, factual and entertaining. Every fact passes the tips.js QUALITY GATE (two independent sources, general education only, no legal or tax advice for a specific case). Numbers in a 'say' example are made-up examples and must be labeled as examples. Music is never AI: free human-made tracks from social/free_music.json with credit, or none. The narration is an AI voice and every episode says so. New episodes go at the END; numbers are never reused. Built weekly by scripts/series_episode.py; 'made' is filled in by the robot.",
+ "voice": "en-US-Chirp3-HD-Charon",
+ "episodes": [
+  {
+   "n": 1,
+   "stage": "Shows and merch",
+   "title": "Ask about the merch cut before you sign",
+   "tip": "b3",
+   "script": "Your band just landed a real show. Before you sign, ask one question most bands forget: what's the merch cut? Some venues take a percentage of every shirt sold in the building, and some have their own staff sell it for you. Here's why it matters. Say a shirt costs you twelve dollars to make and sells for twenty-five. That's thirteen dollars profit. If the venue takes twenty percent of the sale, five dollars goes to them, and you keep eight. So ask before you confirm the show, not at the merch table. Get the answer in writing. An email counts. Then price your merch so you still make money after the cut. Next time: how to read a show deal. This is the Band Survival Kit from HeavyMusix, narrated with an AI voice.",
+   "beats": ["Ask first: what's the merch cut?", "Example: $25 shirt, $12 cost = $13 profit", "A 20% cut takes $5. You keep $8.", "Get it in writing. An email counts."],
+   "made": ""
+  },
+  {
+   "n": 2,
+   "stage": "Shows and merch",
+   "title": "Know your show deal before you load in",
+   "tip": "b1",
+   "script": "The promoter says, don't worry, we'll take care of you. That's not a deal. Shows usually pay one of three ways. A guarantee is a set amount, no matter how many people come. A door deal is a share of the ticket money. A versus deal pays the guarantee or a share of the door, whichever is bigger. Say the guarantee is a hundred dollars versus half the door. If the door brings in three hundred, you get a hundred fifty. If it brings in a hundred, you still get the hundred. Before load-in, get the deal, your set time and your set length in writing. An email counts. Next time: advancing your show, so nothing surprises you. This is the Band Survival Kit from HeavyMusix, narrated with an AI voice.",
+   "beats": ["Guarantee: a set amount", "Door deal: a share of ticket money", "Versus: whichever is bigger", "Example: $100 vs 50% of a $300 door = $150"],
+   "made": ""
+  },
+  {
+   "n": 3,
+   "stage": "Shows and merch",
+   "title": "Advance every show",
+   "tip": "b2",
+   "script": "Three days before the show, the smartest bands send one email. It's called advancing the show. Confirm your load-in time, your set time and how long you play. Ask what gear is shared, like the drum kit or the bass amp, so nobody hauls the wrong thing. Ask about the merch split, parking and how many names you get on the guest list. It takes ten minutes. You get fewer surprises at the door, and promoters remember the bands that made their night easy. Those are the bands that get asked back. Next time: why every band needs its own bank account. This is the Band Survival Kit from HeavyMusix, narrated with an AI voice.",
+   "beats": ["Load-in, set time, set length", "Shared gear: drums, bass amp", "Merch split, parking, guest list", "10 minutes. Fewer surprises."],
+   "made": ""
+  }
+ ]
+}

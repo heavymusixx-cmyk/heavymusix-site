@@ -1,0 +1,156 @@
+"""Band Survival Kit video series: builds the next episode from show/series.json.
+Narration: Google Cloud Text-to-Speech (Chirp 3 HD voice; free up to 1 million characters a month)
+with the API key in the TTS_API_KEY secret. Visuals: drawn here with Pillow, joined by ffmpeg.
+Output: clips/series/epNN.mp4 (vertical 1080x1920, for Shorts, Reels, TikTok and the weekly emails)
+and the episode's "made" date in show/series.json.
+
+Usage:
+  python3 scripts/series_episode.py            # next episode not made yet (needs TTS_API_KEY)
+  python3 scripts/series_episode.py --n 1      # a given episode
+  python3 scripts/series_episode.py --preview  # no voice: silent draft at reading speed, for checking the look
+No music yet: the free human-made tracks are web pages, not stored files; a music bed comes once the
+approved tracks are saved in the repo with their credit lines. Never AI music."""
+import base64, datetime, json, os, subprocess, sys, tempfile, urllib.request
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "show", "series.json")
+BOLD = os.path.join(ROOT, "assets", "fonts", "Poppins-Bold.ttf")
+W, H, FPS = 1080, 1920, 30
+BONE, RED, HOT, INK, GOLD = (244, 236, 220), (163, 18, 27), (209, 22, 31), (8, 8, 8), (232, 179, 58)
+font = lambda s: ImageFont.truetype(BOLD, s)
+END = 4.0  # seconds of end card after the voice
+
+
+def wrap(d, text, f, width):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=f) <= width:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    return [l for l in lines + [cur] if l]
+
+
+def ease(x):
+    x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
+
+
+def speak(text, voice, out):
+    key = os.environ.get("TTS_API_KEY", "").strip()
+    if not key:
+        return False
+    body = json.dumps({"input": {"text": text},
+                       "voice": {"languageCode": voice[:5], "name": voice},
+                       "audioConfig": {"audioEncoding": "MP3", "speakingRate": 1.0}}).encode()
+    req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
+                                 data=body, headers={"Content-Type": "application/json", "X-Goog-Api-Key": key})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        audio = json.loads(r.read())["audioContent"]
+    open(out, "wb").write(base64.b64decode(audio))
+    return True
+
+
+def seconds(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                   "-of", "default=nw=1:nk=1", path], text=True)
+    return float(out.strip())
+
+
+def render(ep, talk, audio, out):
+    secs = talk + END
+    beats = ep["beats"]
+    # beats appear evenly through the talk, after the title has had 3 seconds
+    starts = [3.0 + i * max(2.5, (talk - 4.0) / max(1, len(beats))) for i in range(len(beats))]
+    bg = Image.new("RGB", (W, H), INK)
+    gd = ImageDraw.Draw(bg)
+    for y in range(H):
+        gd.line([(0, y), (W, y)], fill=(int(8 + 110 * max(0, 1 - y / 900)), 8, 10))
+    tmp = tempfile.mkdtemp()
+    for i in range(int(FPS * secs)):
+        t = i / FPS
+        im = bg.copy(); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, W, 150], fill=RED)
+        d.text((60, 42), "HEAVYMUSIX", font=font(64), fill=BONE)
+        d.text((W - 60, 62), f"EP {ep['n']}", font=font(44), fill=BONE, anchor="ra")
+        if t < talk:
+            d.text((60, 220), "BAND SURVIVAL KIT", font=font(40), fill=GOLD)
+            d.text((60, 280), ep["stage"].upper(), font=font(40), fill=HOT)
+            size = 84
+            while size > 54:
+                lines = wrap(d, ep["title"], font(size), W - 120)
+                if len(lines) * size * 1.15 < 520: break
+                size -= 6
+            shown_words = int(ease(t / 1.8) * len(ep["title"].split()) + 0.999)
+            shown, y = 0, 370
+            for ln in lines:
+                ws = ln.split(); part = " ".join(ws[:max(0, shown_words - shown)]); shown += len(ws)
+                d.text((60, y), part, font=font(size), fill=BONE); y += size * 1.15
+            top = 960
+            for k, (beat, start) in enumerate(zip(beats, starts)):
+                a = ease((t - start) / 0.6)
+                if a <= 0: continue
+                x = int(60 - (1 - a) * 900)
+                bl = wrap(d, beat, font(42), W - 230)[:2]
+                hgt = 40 + 56 * len(bl)
+                d.rectangle([x, top, x + W - 120, top + hgt], fill=(20, 18, 18), outline=BONE, width=3)
+                d.rectangle([x, top, x + 16, top + hgt], fill=HOT)
+                yy = top + 22
+                for ln in bl:
+                    d.text((x + 46, yy), ln, font=font(42), fill=BONE); yy += 56
+                top += hgt + 24
+        else:
+            a = ease((t - talk) / 0.8)
+            d.text((W // 2, 560), "Band Survival Kit", font=font(64), fill=BONE, anchor="mm")
+            d.text((W // 2, 660), f"Episode {ep['n']}", font=font(52), fill=GOLD, anchor="mm")
+            d.text((W // 2, 820), "More free tips:", font=font(48), fill=BONE, anchor="mm")
+            d.text((W // 2, 900), "heavymusix.com/series", font=font(int(50 + 8 * a)), fill=HOT, anchor="mm")
+            d.text((W // 2, 1180), "Where every MetalHead", font=font(58), fill=HOT, anchor="mm")
+            d.text((W // 2, 1256), "and Band belongs.", font=font(58), fill=HOT, anchor="mm")
+            d.text((W // 2, 1560), "General education, not legal or tax advice.", font=font(30), fill=BONE, anchor="mm")
+            d.text((W // 2, 1610), "Narrated with an AI voice.", font=font(30), fill=BONE, anchor="mm")
+        d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
+        im.save(f"{tmp}/f{i:05d}.png")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.png"]
+    if audio:
+        cmd += ["-i", audio, "-filter_complex", f"[1:a]apad=pad_dur={END}[a]", "-map", "0:v", "-map", "[a]"]
+    else:
+        cmd += ["-f", "lavfi", "-t", str(secs), "-i", "anullsrc=r=44100:cl=stereo"]
+    cmd += ["-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]
+    subprocess.run(cmd, check=True)
+
+
+def main():
+    args = sys.argv[1:]
+    preview = "--preview" in args
+    data = json.load(open(DATA))
+    eps = data["episodes"]
+    if "--n" in args:
+        ep = next(e for e in eps if e["n"] == int(args[args.index("--n") + 1]))
+    else:
+        ep = next((e for e in eps if not e.get("made")), None)
+        if not ep:
+            print("No new episode scripts waiting. Add the next one to show/series.json."); return
+    os.makedirs(os.path.join(ROOT, "clips", "series"), exist_ok=True)
+    out = os.path.join(ROOT, "clips", "series", ("preview-" if preview else "") + f"ep{ep['n']:02d}.mp4")
+    audio = None
+    if not preview:
+        audio = os.path.join(tempfile.mkdtemp(), "voice.mp3")
+        if not speak(ep["script"], data.get("voice", "en-US-Chirp3-HD-Charon"), audio):
+            print("TTS_API_KEY is not set yet: no episode made (the owner adds the key once in GitHub secrets).")
+            return
+        talk = seconds(audio) + 0.5
+    else:
+        talk = max(20.0, len(ep["script"].split()) / 2.6)  # about the speed of a calm narrator
+    render(ep, talk, audio, out)
+    if not preview:
+        ep["made"] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7))).date().isoformat()
+        json.dump(data, open(DATA, "w"), indent=1, ensure_ascii=False)
+        open(DATA, "a").write("\n")
+    print("made", os.path.relpath(out, ROOT), f"{talk + END:.0f}s")
+
+
+if __name__ == "__main__":
+    main()
