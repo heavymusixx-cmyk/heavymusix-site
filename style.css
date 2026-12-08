@@ -1055,18 +1055,9 @@ body.home section.hero.hm-hero{padding-bottom:110px}
 @keyframes hmBang{from{transform:rotate(-6deg) translateY(0)}to{transform:rotate(8deg) translateY(6px)}}
 #hm-pop p{margin:0 0 70px;max-width:210px;padding:10px 14px;border:2px solid var(--blood-text);border-radius:14px 14px 14px 2px;background:#0b0809;color:var(--bone);font:400 19px/1.15 var(--display);box-shadow:0 10px 30px -10px rgba(var(--glow),.8)}
 @media (prefers-reduced-motion:reduce){#hm-pop{transition:none}}
-/* Metal hamburger (owner, Dec 7, 2026: "Hamburger too"): three slashed blades like claw marks, glowing in the
-   skin's color; they twist into a bone X when the menu opens. The open menu gets a stage-light glow on top. */
-.navtoggle{gap:5px;border-color:rgba(var(--glow),.6);background:radial-gradient(circle at 50% 120%,rgba(var(--glow),.35),transparent 70%),#000;box-shadow:0 0 14px -4px rgba(var(--glow),.8)}
-.navtoggle span{height:4px;border-radius:0;background:linear-gradient(90deg,var(--bone),#fff);clip-path:polygon(0 100%,8% 0,100% 0,92% 100%);box-shadow:0 0 8px rgba(var(--glow),.9)}
-.navtoggle span:nth-child(1){width:100%;transform:skewY(-6deg)}
-.navtoggle span:nth-child(2){width:78%;margin-left:12%;transform:skewY(-6deg)}
-.navtoggle span:nth-child(3){width:90%;transform:skewY(-6deg)}
-.navtoggle:hover span,.navtoggle:focus-visible span{background:var(--blood-text)}
-@media (hover:hover){header.site:not(.open) .navtoggle:hover{animation:hmRiff .35s ease-in-out 2}}
-@keyframes hmRiff{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
-header.site.open .navtoggle span{width:100%;margin-left:0;clip-path:none}
-header.site.open .navtoggle span:nth-child(1){transform:translateY(9px) rotate(45deg)}
-header.site.open .navtoggle span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+/* Hamburger (owner, Dec 7, 2026: "too hard, make it simple ... very cool"): three clean bone bars with a soft
+   glow in the skin's color; they turn into an X when the menu opens. The open menu gets a stage-light glow on top. */
+.navtoggle{gap:6px;border-color:rgba(var(--glow),.6);background:#000;box-shadow:0 0 12px -4px rgba(var(--glow),.8)}
+.navtoggle span{height:3px;border-radius:2px;background:var(--bone);box-shadow:0 0 6px rgba(var(--glow),.7)}
+.navtoggle:hover,.navtoggle:focus-visible{border-color:var(--blood-text);box-shadow:0 0 16px -2px rgba(var(--glow),.9)}
 header.site.open nav.main{background:radial-gradient(ellipse 80% 120px at 50% 0,rgba(var(--glow),.28),transparent 100%),#070607}
-@media (prefers-reduced-motion:reduce){.navtoggle:hover{animation:none}}
