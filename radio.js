@@ -958,6 +958,43 @@
 
   /* Search as you type (owner, Dec 7, 2026): bands and songs show up under the menu's search box while the fan
      types; tapping one goes straight to the band's page. Enter still runs the full search page. */
+  /* Forgiving match (owner, Dec 7, 2026: "booty count" should find Body Count): accents folded, spaces and
+     punctuation ignored, and small typos allowed, scaled to the length of what was typed. Lower score = better. */
+  function sFold(x){ return String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u00f8/g, 'o').replace(/\u00e6/g, 'ae'); }
+  function sNorm(x){ return sFold(x).replace(/^the\s+/, '').replace(/[^a-z0-9]+/g, ''); }
+  function sDist(a, b, max){
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var p2 = [], p = [], c, i, j, best;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++){
+      c = [i]; best = i;
+      for (j = 1; j <= b.length; j++){
+        var v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+        c[j] = v; if (v < best) best = v;
+      }
+      if (best > max) return max + 1;
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  function sScore(q, name){
+    var n = sNorm(name); if (!n) return 9;
+    if (n === q) return 0;
+    if (n.indexOf(q) === 0) return 1;
+    if (n.indexOf(q) > -1) return 2;
+    var max = q.length <= 3 ? 0 : q.length <= 5 ? 1 : q.length <= 9 ? 2 : 3;
+    if (!max) return 9;
+    var d = sDist(q, n, max);                                     // whole name with a typo or two
+    if (d <= max) return 3 + d;
+    if (q.length >= 4 && n.length > q.length){                    // still typing: compare with the start of the name
+      d = sDist(q, n.slice(0, q.length), max);
+      if (d <= max) return 4 + d;
+    }
+    var words = sFold(name).split(/[^a-z0-9]+/).filter(function(w){ return w.length >= 4; });   // one word of the name
+    for (var i = 0; i < words.length; i++){ if (q.length >= 4 && sDist(q, words[i], q.length <= 5 ? 1 : 2) <= (q.length <= 5 ? 1 : 2)) return 6; }
+    return 9;
+  }
   document.addEventListener('input', function(e){
     var inp = e.target.closest && e.target.closest('form.navfind input[type=search], form.hsearch input[type=search]');
     if (!inp) return;
@@ -967,23 +1004,25 @@
       form.parentNode.insertBefore(box, form.nextSibling);
       inp.setAttribute('aria-controls', box.id); inp.setAttribute('autocomplete', 'off');
     }
-    var q = inp.value.trim().toLowerCase();
+    var raw = inp.value.trim(), q = sNorm(raw);
     if (q.length < 2){ box.innerHTML = ''; return; }
     var bands = [], songs = [];
     Object.keys(BANDS).forEach(function(k){
       var b = BANDS[k]; if (!b || !b.songs || !b.name) return;
-      var n = b.name.toLowerCase(), at = n.indexOf(q);
-      if (at > -1) bands.push({k: k, n: b.name, w: at === 0 ? 0 : 1, c: [b.city, b.country].filter(Boolean).join(', ')});
+      var sc = sScore(q, b.name);
+      if (sc < 9) bands.push({k: k, n: b.name, w: sc, c: [b.city, b.country].filter(Boolean).join(', ')});
     });
     bands.sort(function(a, b){ return a.w - b.w || a.n.localeCompare(b.n); });
     (CAT || []).forEach(function(x){
-      if (songs.length >= 4 || !x.t || !x.b || !BANDS[x.b] || !BANDS[x.b].songs) return;
-      if (x.t.toLowerCase().indexOf(q) > -1) songs.push({k: x.b, t: x.t.replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim(), n: x.n});
+      if (!x.t || !x.b || !BANDS[x.b] || !BANDS[x.b].songs) return;
+      var t = x.t.replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim(), sc = sScore(q, t);
+      if (sc < 9) songs.push({k: x.b, t: t, n: x.n, w: sc});
     });
+    songs.sort(function(a, b){ return a.w - b.w; }); songs = songs.slice(0, 3);
     var html = bands.slice(0, 5).map(function(b){ return '<a href="bands/' + esc(b.k) + '.html"><strong>' + esc(b.n) + '</strong>' + (b.c ? '<span>' + esc(b.c) + '</span>' : '') + '</a>'; }).join('') +
       songs.map(function(x){ return '<a href="bands/' + esc(x.k) + '.html"><strong>' + esc(x.t) + '</strong><span>Song by ' + esc(x.n) + '</span></a>'; }).join('');
-    box.innerHTML = (html || '<p>No band or song with that name yet.</p>') +
-      '<a class="navsugg-all" href="search.html?q=' + encodeURIComponent(inp.value.trim()) + '">Search everything for &ldquo;' + esc(inp.value.trim()) + '&rdquo; &rsaquo;</a>';
+    box.innerHTML = (html || '<p>Not on HeavyMusix Radio yet. Tap below to search the news and shows.</p>') +
+      '<a class="navsugg-all" href="search.html?q=' + encodeURIComponent(raw) + '">Search everything for &ldquo;' + esc(raw) + '&rdquo; &rsaquo;</a>';
   });
   document.addEventListener('click', function(e){
     if (e.target.closest && e.target.closest('.navsugg a')){ var b = e.target.closest('.navsugg'); setTimeout(function(){ b.innerHTML = ''; var f = b.previousElementSibling; if (f && f.reset) f.reset(); }, 0); }
