@@ -15,6 +15,7 @@ import base64, datetime, json, os, subprocess, sys, tempfile, urllib.request
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cartoon
+import pro_look
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "show", "series.json")
@@ -107,6 +108,9 @@ def blend(im, logo, xy):
     im.paste(ImageChops.lighter(im.crop(box), logo), box)
 
 
+STYLE = "pro"
+
+
 def render(ep, talk, audio, out):
     secs = talk + END
     beats = ep["beats"]
@@ -117,10 +121,12 @@ def render(ep, talk, audio, out):
     for y in range(H):
         gd.line([(0, y), (W, y)], fill=(int(8 + 110 * max(0, 1 - y / 900)), 8, 10))
     head, tag, endlogo = brand()
+    cartoon_on = STYLE == "cartoon" and ep.get("cast")
     tmp = tempfile.mkdtemp()
     for i in range(int(FPS * secs)):
         t = i / FPS
-        im = bg.copy(); d = ImageDraw.Draw(im)
+        im = pro_look.background(t) if not cartoon_on else bg.copy()
+        d = ImageDraw.Draw(im)
         if t < talk:
             blend(im, head, (40, 14))
             blend(im, tag, (40, 146))
@@ -140,20 +146,27 @@ def render(ep, talk, audio, out):
             for ln in lines:
                 ws = ln.split(); part = " ".join(ws[:max(0, shown_words - shown)]); shown += len(ws)
                 d.text((60, y), part, font=font(size), fill=BONE); y += size * 1.15
-            top = 740 if ep.get("cast") else 960
+            top = 740 if cartoon_on else 820
+            last = max([k for k, st in enumerate(starts) if t >= st], default=-1)
             for k, (beat, start) in enumerate(zip(beats, starts)):
                 a = ease((t - start) / 0.6)
                 if a <= 0: continue
                 x = int(60 - (1 - a) * 900)
-                bl = wrap(d, beat, font(42), W - 230)[:2]
-                hgt = 40 + 56 * len(bl)
-                d.rectangle([x, top, x + W - 120, top + hgt], fill=(20, 18, 18), outline=BONE, width=3)
-                d.rectangle([x, top, x + 16, top + hgt], fill=HOT)
-                yy = top + 22
+                newest = k == last
+                fs = 46 if newest else 40
+                bl = wrap(d, pro_look.counting(beat, ease((t - start) / 1.1)), font(fs), W - 230)[:2]
+                hgt = 40 + int(fs * 1.3) * len(bl)
+                if cartoon_on:
+                    d.rectangle([x, top, x + W - 120, top + hgt], fill=(20, 18, 18), outline=BONE, width=3)
+                    d.rectangle([x, top, x + 16, top + hgt], fill=HOT)
+                else:
+                    pro_look.glass(im, (x, top, x + W - 120, top + hgt), GOLD if newest else HOT)
+                    d = ImageDraw.Draw(im)
+                yy = top + 20
                 for ln in bl:
-                    d.text((x + 46, yy), ln, font=font(42), fill=BONE); yy += 56
-                top += hgt + 24
-            if ep.get("cast"):
+                    d.text((x + 46, yy), ln, font=font(fs), fill=BONE if newest or cartoon_on else (205, 198, 186)); yy += int(fs * 1.3)
+                top += hgt + 22
+            if cartoon_on:
                 cartoon.scene(im, BOLD, ep["cast"], ep.get("scene", []), t, talk, 1300, H - 20)
         else:
             a = ease((t - talk) / 0.8)
@@ -181,6 +194,8 @@ def main():
     args = sys.argv[1:]
     preview = "--preview" in args
     data = json.load(open(DATA))
+    global STYLE
+    STYLE = data.get("style", "pro")
     eps = data["episodes"]
     if "--n" in args:
         ep = next(e for e in eps if e["n"] == int(args[args.index("--n") + 1]))
