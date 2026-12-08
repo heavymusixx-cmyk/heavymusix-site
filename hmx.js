@@ -189,7 +189,7 @@ var HMX = window.HMX || {};
         '<button type="button" class="linkbtn" data-myband-remove="' + esc(b.k) + '" aria-label="Remove ' + esc(b.n) + ' from My bands">Remove</button></li>';
     }).join('') + '</ul><p class="muted small">Saved only on this device. Nothing is sent to HeavyMusix.</p>';
   };
-  function refreshAll(){ syncStars(); document.querySelectorAll('#mybands').forEach(HMX.renderMyBands); }
+  function refreshAll(){ syncStars(); document.querySelectorAll('#mybands, #mybands-top').forEach(HMX.renderMyBands); }
   if (!window.__hmxMyClicks){ window.__hmxMyClicks = true; document.addEventListener('click', function(e){
     var star = e.target.closest && e.target.closest('[data-myband]');
     var rm = e.target.closest && e.target.closest('[data-myband-remove]');

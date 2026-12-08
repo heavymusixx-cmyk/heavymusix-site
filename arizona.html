@@ -94,7 +94,7 @@
 
 <section id="az-news"><div class="wrap">
   <h2>Arizona news</h2>
-  <div class="grid" id="aznews"></div>
+  <div id="aznews"></div>
 </div></section>
 
 <section id="az-bands"><div class="wrap">
@@ -110,12 +110,13 @@
   <div><a href="submit.html" class="foothot">&#129304;&#xFE0E; Got a band? Start here</a><br><a href="about.html">About</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="mailto:info@heavymusix.com">info@heavymusix.com</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
   <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="index.html#radio">HeavyMusix Radio</a></div>
 </div></footer>
-<script src="news.js?v=17"></script><script src="venues.js?v=4"></script><script src="shows.js?v=7"></script><script>
+<script src="news.js?v=18"></script><script src="venues.js?v=4"></script><script src="shows.js?v=7"></script><script>
 renderShows(document.getElementById("azshows"), 0, 8);
 (function(){
   var re=/arizona|phoenix|tempe|tucson|mesa|glendale|scottsdale|chandler|flagstaff/i;
-  var list=NEWS.filter(function(n){return n.tag==="Arizona"||n.tag==="Shows"||re.test(n.title+" "+n.text.join(" "));}).slice(0,6);
-  document.getElementById("aznews").innerHTML=list.length?list.map(function(n){return '<div class="card"><span class="tag">'+esc(n.tag)+'</span><div class="date">'+fmtDate(n.date)+'</div><h3><a class="hl" href="'+storyUrl(n)+'">'+esc(n.title)+'</a></h3><p class="muted">'+esc(n.text[0])+'</p></div>';}).join(""):'<p class="lead">Arizona stories land here as they happen.</p>';
+  var list=NEWS.filter(function(n){return n.tag==="Arizona"||n.tag==="Shows"||re.test(n.title+" "+n.text.join(" "));}).slice(0,5);
+  /* Headlines only, newest first (owner, Dec 7, 2026: easy, not cluttered); the full stories are one tap away. */
+  document.getElementById("aznews").innerHTML=list.length?'<ul class="morenews">'+list.map(function(n){return '<li><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a><span class="muted">'+fmtDate(n.date)+'</span></li>';}).join("")+'</ul><p><a class="btn ghost" href="news.html">All metal news</a></p>':'<p class="lead">Arizona stories land here as they happen.</p>';
   fetch("show/bands.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(b){
     var keys=Object.keys(b).filter(function(k){return /arizona/i.test(b[k].region||"")&&b[k].songs;});
     document.getElementById("azbands").innerHTML=keys.length?'<ul class="az-list">'+keys.map(function(k){return '<li><a href="band.html?b='+k+'">'+esc(b[k].name)+'</a><span class="wsrc">'+esc(b[k].city||"")+'</span></li>';}).join("")+'</ul>':'<p class="muted">Arizona bands on the radio show up here.</p>';

@@ -1510,7 +1510,7 @@ var NEWS = [
     title: "Welcome to heavymusix.com (work in progress)",
     text: [
       "HeavyMusix is being built in public, and this site is the new home base.",
-      "HeavyMusix Radio is live right now on the home page. Coming soon: the Band Survival Kit animated comedy, HeavyMusix shirts and stickers, and features on hand-picked unsigned bands.",
+      "HeavyMusix Radio is live right now on the home page. Coming soon: Band Survival Kit videos for bands, HeavyMusix shirts and stickers, and features on hand-picked unsigned bands.",
       "Follow @heavymusix on Instagram and Threads to see each piece as it lands."
     ]
   },
@@ -1519,9 +1519,10 @@ var NEWS = [
     tag: "Coming soon",
     title: "Band Survival Kit: an animated series for unsigned bands",
     text: [
-      "Band Survival Kit is an animated comedy for metal bands, packed with truth nuggets about the music business.",
+      "Update, December 7, 2026: plans changed for the better. The cartoon is parked, and Band Survival Kit is now short, fun videos hosted by Heavy, about a minute each.",
+      "Band Survival Kit is made for metal bands, packed with truth nuggets about the music business.",
       "Each episode takes on one real problem bands run into, from money and contracts to booking and not getting ripped off, and comes with a free checklist right here on the site.",
-      "The first episode is in production."
+      "The first episodes are almost ready."
     ]
   },
   {
