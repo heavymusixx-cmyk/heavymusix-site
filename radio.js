@@ -184,7 +184,17 @@
     if (el) el.textContent = t;
   }
 
+  /* Stage on every page (owner, Dec 7, 2026: "the whole site feels like one show"): light beams and the crowd
+     throwing horns behind the top section of each page. Decorative only; the home page and Arizona pages have their own. */
+  function addStage(){
+    var h = document.querySelector('main section.hero:not(.hm-hero):not(.az-hero)');
+    if (!h || POPOUT || h.querySelector('.hm-stage')) return;
+    var st = document.createElement('div'); st.className = 'hm-stage lite'; st.setAttribute('aria-hidden', 'true');
+    st.innerHTML = '<i></i><i></i><i></i><b></b>';
+    h.insertBefore(st, h.firstChild); h.classList.add('staged');
+  }
   function markHome(){
+    addStage();
     var r = document.getElementById('radio');
     if (!r || POPOUT) return;
     if (!liveDock()){
@@ -412,9 +422,9 @@
     var id = vd && vd.video_id; if (!id) return;
     var text = songLine(id, vd.title);
     if (!text) return;
-    var next = bandOf(nextId());
-    setTicker(text, next, true);
-    if (POPOUT){ try { localStorage.setItem(NOWKEY, JSON.stringify({text: text, next: next, ts: Date.now()})); } catch (x) {} }
+    var next = bandOf(nextId()), bk = SONGS[id] && SONGS[id].b;
+    setTicker(text, next, true, bk);
+    if (POPOUT){ try { localStorage.setItem(NOWKEY, JSON.stringify({text: text, next: next, b: bk || '', ts: Date.now()})); } catch (x) {} }
   }
 
   function refreshNow(){
@@ -422,17 +432,27 @@
     if (player && mode && playingHere()){ nowPlaying(); return; }
     if (!POPOUT && popoutAlive()){
       var n = null; try { n = JSON.parse(localStorage.getItem(NOWKEY) || 'null'); } catch (x) {}
-      if (n && n.text){ setTicker(n.text, n.next || '', true); return; }
+      if (n && n.text){ setTicker(n.text, n.next || '', true, n.b); return; }
     }
     if (POPOUT) return;
     var list = goodSongs(); if (!list.length) return;
     var p = savedPos();
     if (p === null){ p = Math.floor(Math.random() * list.length) - 1; savePos(p); }   // new listener: pick their starting song now, so tapping plays exactly this one
     var L = list.length, id = list[((p + 1) % L + L) % L], nx = list[((p + 2) % L + L) % L];
-    setTicker(songLine(id), bandOf(nx), false);
+    setTicker(songLine(id), bandOf(nx), false, SONGS[id] && SONGS[id].b);
   }
 
-  function setTicker(text, next, live){
+  /* "Who's this?" (owner, Dec 7, 2026): one tap from the song in the scroll to that band's page; the music keeps playing. */
+  function setWho(bk){
+    var bar = document.getElementById('hmx-now'); if (!bar || POPOUT) return;
+    var a = bar.querySelector('.hmx-who'), ok = bk && BANDS[bk] && BANDS[bk].songs;
+    if (!ok){ if (a) a.hidden = true; return; }
+    if (!a){ a = document.createElement('a'); a.className = 'hmx-who'; bar.insertBefore(a, bar.querySelector('.hmx-live')); }
+    a.href = 'bands/' + bk + '.html'; a.hidden = false;
+    a.textContent = 'Who\u2019s this?'; a.setAttribute('aria-label', 'Who\u2019s this? Open the page for ' + (BANDS[bk].name || 'this band'));
+  }
+  function setTicker(text, next, live, bk){
+    setWho(bk);
     var on = document.getElementById('onair-now'), onx = document.getElementById('onair-next');   // home page on-air box (Dec 2, 2026)
     if (on && text) on.textContent = text;
     if (onx && text) onx.textContent = next ? 'Up next: ' + next : '';
@@ -934,6 +954,39 @@
 
   window.addEventListener('popstate', function(){
     if (liveDock()) load(location.href, false);
+  });
+
+  /* Search as you type (owner, Dec 7, 2026): bands and songs show up under the menu's search box while the fan
+     types; tapping one goes straight to the band's page. Enter still runs the full search page. */
+  document.addEventListener('input', function(e){
+    var inp = e.target.closest && e.target.closest('form.navfind input[type=search], form.hsearch input[type=search]');
+    if (!inp) return;
+    var form = inp.form, box = form.nextElementSibling;
+    if (!box || !box.classList.contains('navsugg')){
+      box = document.createElement('div'); box.className = 'navsugg'; box.id = 'navsugg-' + Math.random().toString(36).slice(2, 7);
+      form.parentNode.insertBefore(box, form.nextSibling);
+      inp.setAttribute('aria-controls', box.id); inp.setAttribute('autocomplete', 'off');
+    }
+    var q = inp.value.trim().toLowerCase();
+    if (q.length < 2){ box.innerHTML = ''; return; }
+    var bands = [], songs = [];
+    Object.keys(BANDS).forEach(function(k){
+      var b = BANDS[k]; if (!b || !b.songs || !b.name) return;
+      var n = b.name.toLowerCase(), at = n.indexOf(q);
+      if (at > -1) bands.push({k: k, n: b.name, w: at === 0 ? 0 : 1, c: [b.city, b.country].filter(Boolean).join(', ')});
+    });
+    bands.sort(function(a, b){ return a.w - b.w || a.n.localeCompare(b.n); });
+    (CAT || []).forEach(function(x){
+      if (songs.length >= 4 || !x.t || !x.b || !BANDS[x.b] || !BANDS[x.b].songs) return;
+      if (x.t.toLowerCase().indexOf(q) > -1) songs.push({k: x.b, t: x.t.replace(/\s*[\(\[][^\)\]]*[\)\]]/g, '').trim(), n: x.n});
+    });
+    var html = bands.slice(0, 5).map(function(b){ return '<a href="bands/' + esc(b.k) + '.html"><strong>' + esc(b.n) + '</strong>' + (b.c ? '<span>' + esc(b.c) + '</span>' : '') + '</a>'; }).join('') +
+      songs.map(function(x){ return '<a href="bands/' + esc(x.k) + '.html"><strong>' + esc(x.t) + '</strong><span>Song by ' + esc(x.n) + '</span></a>'; }).join('');
+    box.innerHTML = (html || '<p>No band or song with that name yet.</p>') +
+      '<a class="navsugg-all" href="search.html?q=' + encodeURIComponent(inp.value.trim()) + '">Search everything for &ldquo;' + esc(inp.value.trim()) + '&rdquo; &rsaquo;</a>';
+  });
+  document.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.navsugg a')){ var b = e.target.closest('.navsugg'); setTimeout(function(){ b.innerHTML = ''; var f = b.previousElementSibling; if (f && f.reset) f.reset(); }, 0); }
   });
 
   function boot(){

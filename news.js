@@ -1595,7 +1595,8 @@ function renderAll(el){
     count.textContent = list.length ? "Showing " + Math.min(shown, list.length) + " of " + list.length + " stories" : "";
     more.hidden = list.length <= shown;
     out.innerHTML = list.length ? list.slice(0, shown).map(function(n){return `
-    <article class="post">
+    <article class="post has-art">
+      <img class="post-art" src="${storyArt(n)}" alt="" width="120" height="60" loading="lazy">
       <span class="tag">${esc(n.tag)}</span>
       <div class="date muted">${fmtDate(n.date)}</div>
       <h2><a class="hl" href="${storyUrl(n)}">${esc(n.title)}</a></h2>

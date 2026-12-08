@@ -243,6 +243,13 @@ for _x in load_json("show/catalog.json", []):
 # ---------------------------------------------------------------- news stories
 STORY_ART = {"News": "news", "Tours": "tours", "Shows": "tours", "Releases": "releases", "Arizona": "arizona", "Throwback": "throwback"}   # original HeavyMusix story pictures (owner approved, Dec 1, 2026)
 news = js_data("news.js", "NEWS")
+# Faster home page (owner, Dec 7, 2026): news-latest.js carries only the newest 40 stories plus the same helper
+# functions, for pages that just show recent headlines (home, Arizona). The full news.js stays for the news page.
+_nsrc = open("news.js", encoding="utf-8").read()
+_tail = _nsrc[re.search(r"^\];[ \t]*$", _nsrc, re.M).end():]
+with open("news-latest.js", "w", encoding="utf-8") as _f:
+    _f.write("/* Built by scripts/build_pages.py from news.js: the newest 40 stories. Do not edit by hand. */\nvar NEWS = "
+             + json.dumps(news[:40], ensure_ascii=False) + ";" + _tail)
 fresh_dir("news")
 for i, n in enumerate(news):
     slug = slug_of(n)
@@ -442,7 +449,8 @@ for key, b in bands.items():
         _m = [x for x in (a.get("m") or []) if x.get("n")]
         if not _m:
             return ''
-        return ('<span class="lineup">Lineup: ' + ', '.join(esc(x["n"]) + (f' ({esc(x["r"])})' if x.get("r") else '') for x in _m) + '</span>')
+        # folded so long album lists stay short (owner, Dec 7, 2026); one tap shows who played
+        return ('<details class="lineup"><summary>Lineup</summary>' + ', '.join(esc(x["n"]) + (f' ({esc(x["r"])})' if x.get("r") else '') for x in _m) + '</details>')
     _alb_li = [f'<li><strong>{esc(a["t"])}</strong><span>{esc(str(a.get("y") or ""))}'
                + (' &middot; Fan favorite' if a.get("top") else '') + '</span>' + _lineup(a) + '</li>' for a in _albs]
     _tops = [a for a in _albs if a.get("top")]
@@ -473,11 +481,11 @@ for key, b in bands.items():
         f'<span class="sinfo"><strong>{esc(s["t"])}</strong>'
         + (f' <span class="muted">from {esc(song_meta(s["v"]))}</span>' if song_meta(s["v"]) else '')
         + '</span></li>' for s in songs)
-    body = f"""<section class="hero"><div class="wrap">
+    body = f"""<section class="hero bandhero"><div class="wrap"><div class="bandposter">
   <p class="kicker">{'HeavyMusix Bloodline' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') and b.get('signed_up') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>
-  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}">&#9654;&#xFE0E; Play {esc(b["name"])}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div>
+  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}">&#9654;&#xFE0E; Play {esc(b["name"])}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
   <p>{esc(intro)}</p>
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <details class="listenbox"{' open' if len(songs) <= 3 else ''}><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> Listen: {len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</summary>
@@ -561,7 +569,7 @@ def show_rows(lst):
     if not lst:
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
-        f'<li>{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
+        f'<li data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
         f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}</span>{venue_html(s["venue"], s)}</li>'
         for s in lst) + "</ul>"
 
@@ -602,13 +610,51 @@ def venue_html(name, show=None):
 
 
 cities = sorted({s["city"] for s in shows})
+# Show of the week (owner, Dec 7, 2026): the biggest bill in the next 7 days (most bands; earliest wins a tie). Picked by
+# the size of the bill only, never by any deal.
+_wk = sorted(this_week, key=lambda x: (-len([b for b in x["bands"].split(",") if b.strip()]), x["date"]))
+show_week = ""
+if _wk:
+    _s = _wk[0]
+    _d = datetime.date.fromisoformat(_s["date"])
+    show_week = (f'<div class="showweek"><p class="kicker">Show of the week</p><p class="sw-bands">{esc(_s["bands"])}</p>'
+                 f'<p class="sw-when">{_d.strftime("%A, %B %-d")} &middot; {esc(_s["venue"])}, {esc(_s["city"])}</p>{venue_html(_s["venue"], _s)}</div>')
+# Show filters (owner, Dec 7, 2026: "find something to do in two taps"): Tonight, This weekend, and the cities that have shows.
+_city_count = {}
+for _s in shows:
+    _city_count[_s["city"]] = _city_count.get(_s["city"], 0) + 1
+_top_cities = [c for c, _ in sorted(_city_count.items(), key=lambda x: (-x[1], x[0]))][:4]
+show_filters = ('<div class="showfilt" role="group" aria-label="Filter shows">'
+                '<button type="button" aria-pressed="true" data-f="all">All</button>'
+                '<button type="button" aria-pressed="false" data-f="tonight">Tonight</button>'
+                '<button type="button" aria-pressed="false" data-f="weekend">This weekend</button>'
+                + "".join(f'<button type="button" aria-pressed="false" data-f="city:{esc(c)}">{esc(c)}</button>' for c in _top_cities)
+                + '</div><p class="showfilt-none muted" hidden>No shows match that yet. Try All.</p>')
+SHOW_FILTER_JS = """<script>(function(){
+  var bar=document.querySelector('.showfilt'); if(!bar) return;
+  var az=new Date(Date.now()-7*3600e3), today=az.toISOString().slice(0,10);
+  function inWeekend(d){var t=new Date(d+'T12:00:00Z'),n=new Date(today+'T12:00:00Z'),days=Math.round((t-n)/864e5),w=t.getUTCDay();return days>=0&&days<=6&&(w===5||w===6||w===0);}
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return; var f=b.getAttribute('data-f'), shown=0;
+    bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    var more=document.querySelector('details.morebox'); if(more&&f!=='all') more.open=true;
+    document.querySelectorAll('li[data-date]').forEach(function(li){
+      var d=li.getAttribute('data-date'), ok=f==='all'||(f==='tonight'&&d===today)||(f==='weekend'&&inWeekend(d))||(f.indexOf('city:')===0&&li.getAttribute('data-city')===f.slice(5));
+      li.hidden=!ok; if(ok) shown++;
+    });
+    document.querySelectorAll('.showlist-h').forEach(function(h){var ul=h.nextElementSibling;h.hidden=!!(ul&&ul.querySelectorAll&&ul.querySelectorAll('li[data-date]:not([hidden])').length===0&&f!=='all');if(ul&&ul.tagName==='UL')ul.hidden=h.hidden;});
+    document.querySelector('.showfilt-none').hidden=shown>0;
+  });
+})();</script>"""
 body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Arizona metal</p>
   <h1 class="compact">Metal shows in Phoenix and Arizona this week</h1>
   <p class="lead">Every heavy show we know about in Phoenix, Tempe, Mesa, Tucson and around Arizona. Updated every day. Week of {TODAY.strftime('%B %-d, %Y')}.</p>
-  <h2 class="sub">This week: {TODAY.strftime('%a, %b %-d')} to {(TODAY + datetime.timedelta(days=6)).strftime('%a, %b %-d')}</h2>
+  {show_week}
+  {show_filters}
+  <h2 class="sub showlist-h">This week: {TODAY.strftime('%a, %b %-d')} to {(TODAY + datetime.timedelta(days=6)).strftime('%a, %b %-d')}</h2>
   {show_rows(this_week)}
-  <h2 class="sub">Coming up</h2>
+  <h2 class="sub showlist-h">Coming up</h2>
   {show_rows(later[:10])}
   {('<details class="morebox"><summary>Show ' + str(len(later) - 10) + ' more shows</summary>' + show_rows(later[10:]) + '</details>') if len(later) > 10 else ''}
   <p class="wupd">Playing a show in Arizona? Send the details to info@heavymusix.com.</p>
@@ -629,7 +675,7 @@ events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["b
           for s in shows[:40]]
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",
-     body.replace("</section>", "</section>\n" + GOTBAND, 1), nav="arizona-metal-shows.html", ld=events or None, gotband=False)
+     body.replace("</section>", "</section>\n" + GOTBAND, 1) + SHOW_FILTER_JS, nav="arizona-metal-shows.html", ld=events or None, gotband=False)
 pages.append(("arizona-metal-shows.html", TODAY.isoformat()))
 
 shutil.rmtree("genres", ignore_errors=True)   # genre pages retired Nov 21, 2026; old links land on 404.html, which sends them to Find a band
