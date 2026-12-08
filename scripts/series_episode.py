@@ -13,6 +13,8 @@ No music yet: the free human-made tracks are web pages, not stored files; a musi
 approved tracks are saved in the repo with their credit lines. Never AI music."""
 import base64, datetime, json, os, subprocess, sys, tempfile, urllib.request
 from PIL import Image, ImageChops, ImageDraw, ImageFont
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cartoon
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "show", "series.json")
@@ -133,7 +135,7 @@ def render(ep, talk, audio, out):
             for ln in lines:
                 ws = ln.split(); part = " ".join(ws[:max(0, shown_words - shown)]); shown += len(ws)
                 d.text((60, y), part, font=font(size), fill=BONE); y += size * 1.15
-            top = 960
+            top = 720 if ep.get("cast") else 960
             for k, (beat, start) in enumerate(zip(beats, starts)):
                 a = ease((t - start) / 0.6)
                 if a <= 0: continue
@@ -146,6 +148,8 @@ def render(ep, talk, audio, out):
                 for ln in bl:
                     d.text((x + 46, yy), ln, font=font(42), fill=BONE); yy += 56
                 top += hgt + 24
+            if ep.get("cast"):
+                cartoon.scene(im, BOLD, ep["cast"], ep.get("scene", []), t, talk, 1300, H - 20)
         else:
             a = ease((t - talk) / 0.8)
             blend(im, endlogo, (50, 470))

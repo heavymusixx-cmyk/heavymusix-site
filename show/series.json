@@ -1,5 +1,5 @@
 {
- "_rules": "Band Survival Kit video series (owner, Dec 7, 2026): one band from the first idea to success, one topic per 60-90 second episode, factual and entertaining. Every fact passes the tips.js QUALITY GATE (two independent sources, general education only, no legal or tax advice for a specific case). Numbers in a 'say' example are made-up examples and must be labeled as examples. Music is never AI: free human-made tracks from social/free_music.json with credit, or none. The narration is Heavy's own voice cloned with AI (owner, Dec 7, 2026). Label (owner's choice 2, Dec 7): a quiet line on the end card and in each video description, 'Host voice: Heavy, with AI'; not spoken in the episode. New episodes go at the END; numbers are never reused. Built weekly by scripts/series_episode.py; 'made' is filled in by the robot. APPROVAL (owner, Dec 7, 2026): Heavy watches every episode and approves it before release. The robot only makes the video; nothing goes into emails, the site, social posts or YouTube until 'approved' holds the date Heavy said yes (set only on Heavy's word, never by a robot).",
+ "_rules": "Band Survival Kit video series (owner, Dec 7, 2026): one band from the first idea to success, one topic per 60-90 second episode, factual and entertaining. Every fact passes the tips.js QUALITY GATE (two independent sources, general education only, no legal or tax advice for a specific case). Numbers in a 'say' example are made-up examples and must be labeled as examples. Music is never AI: free human-made tracks from social/free_music.json with credit, or none. The narration is Heavy's own voice cloned with AI (owner, Dec 7, 2026). Label (owner's choice 2, Dec 7): a quiet line on the end card and in each video description, 'Host voice: Heavy, with AI'; not spoken in the episode. New episodes go at the END; numbers are never reused. Built weekly by scripts/series_episode.py; 'made' is filled in by the robot. APPROVAL (owner, Dec 7, 2026): Heavy watches every episode and approves it before release. The robot only makes the video; nothing goes into emails, the site, social posts or YouTube until 'approved' holds the date Heavy said yes (set only on Heavy's word, never by a robot). CARTOON (owner, Dec 7, 2026, option 2): each episode can carry 'cast' (character keys from scripts/cartoon.py: vic, stax, ledger, bash, spare, manager, promoter) and 'scene' (short speech-bubble lines that act out the lesson, clean dark humor, never contradicting the facts). Drawn in code, free; never on merch.",
  "voice": "en-US-Chirp3-HD-Charon",
  "episodes": [
   {
@@ -15,7 +15,34 @@
     "Get it in writing. An email counts."
    ],
    "made": "",
-   "approved": ""
+   "approved": "",
+   "cast": [
+    "bash",
+    "manager",
+    "ledger"
+   ],
+   "scene": [
+    {
+     "who": "bash",
+     "say": "We got the show! And they're feeding us! Best night EVER!"
+    },
+    {
+     "who": "manager",
+     "say": "Oh, and we take 20% of all merch sold in the building."
+    },
+    {
+     "who": "bash",
+     "say": "Twenty percent? That sounds tiny. Like a little nibble."
+    },
+    {
+     "who": "ledger",
+     "say": "That's five bucks off every shirt, Bash. Ask BEFORE you sign."
+    },
+    {
+     "who": "bash",
+     "say": "...I'm gonna need a bigger calculator."
+    }
+   ]
   },
   {
    "n": 2,
@@ -30,7 +57,34 @@
     "Example: $100 vs 50% of a $300 door = $150"
    ],
    "made": "",
-   "approved": ""
+   "approved": "",
+   "cast": [
+    "vic",
+    "promoter",
+    "ledger"
+   ],
+   "scene": [
+    {
+     "who": "promoter",
+     "say": "Don't worry, we'll take care of you guys."
+    },
+    {
+     "who": "vic",
+     "say": "Sweet! He'll take care of us! We're basically famous!"
+    },
+    {
+     "who": "ledger",
+     "say": "Take care of us HOW? Guarantee, door or versus?"
+    },
+    {
+     "who": "promoter",
+     "say": "...Hundred bucks versus half the door. In writing."
+    },
+    {
+     "who": "ledger",
+     "say": "Now THAT'S a deal. An email counts!"
+    }
+   ]
   },
   {
    "n": 3,
@@ -45,7 +99,34 @@
     "10 minutes. Fewer surprises."
    ],
    "made": "",
-   "approved": ""
+   "approved": "",
+   "cast": [
+    "ledger",
+    "stax",
+    "spare"
+   ],
+   "scene": [
+    {
+     "who": "ledger",
+     "say": "Three days out. Time to advance the show."
+    },
+    {
+     "who": "stax",
+     "say": "Advance? I already hauled my 8x12 cab here. Twice."
+    },
+    {
+     "who": "ledger",
+     "say": "The venue has a bass amp. And a drum kit. One email."
+    },
+    {
+     "who": "spare",
+     "say": "So... I didn't need to carry this drum throne up the stairs?"
+    },
+    {
+     "who": "ledger",
+     "say": "Ten minutes of email. Zero broken backs."
+    }
+   ]
   }
  ]
 }
