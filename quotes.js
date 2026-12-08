@@ -40,7 +40,9 @@ var QUOTES = [
   {who:"Richie Faulkner", of:"Judas Priest", band:"judas-priest", q:"Playing these classic songs is just a dream come true.",
    src:"Loudwire", y:2014, check:"Loudwire / Full Metal Jackie interview (Jul 2014); Blabbermouth report (Jul 2014)"},
   {who:"Dave Murray", of:"Iron Maiden", band:"iron-maiden", q:"We still have that excitement and adrenaline when we go on stage.",
-   src:"MusicRadar", y:2025, check:"MusicRadar interview (Paul Elliott, Feb 2025); Blabbermouth report (Feb 21, 2025)"}
+   src:"MusicRadar", y:2025, check:"MusicRadar interview (Paul Elliott, Feb 2025); Blabbermouth report (Feb 21, 2025)"},
+  {who:"Gary Holt", of:"Slayer", band:"slayer", q:"The experience was magical. It was awesome.",
+   src:"Loudwire", y:2024, check:"Loudwire / Full Metal Jackie interview (Nov 18, 2024); Blabbermouth report (Dec 17, 2024)"}
 ];
 
 function quoteOfDay() {

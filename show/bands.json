@@ -2012,7 +2012,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official_tried": "2026-12-08"
  },
  "kreator": {
   "name": "Kreator",
@@ -2700,12 +2701,14 @@
   "albums": [
    {
     "t": "Pravda (EP)",
-    "y": 2016
+    "y": 2016,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Concrete Jungle",
     "y": 2019,
-    "rd": "2019-01-25"
+    "rd": "2019-01-25",
+    "m_tried": "2026-12-08"
    }
   ],
   "tour": [],
@@ -9750,7 +9753,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "melvins": {
   "name": "Melvins",
@@ -12861,7 +12865,41 @@
    },
    {
     "t": "Colors II",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Tommy Giles Rogers Jr.",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Paul Waggoner",
+      "r": "guitar"
+     },
+     {
+      "n": "Dustie Waring",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Briggs",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Blake Richardson",
+      "r": "drums"
+     },
+     {
+      "n": "Mike Portnoy",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Navene Koperweis",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Ken Schalk",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "The Blue Nowhere",
@@ -13543,23 +13581,127 @@
   "albums": [
    {
     "t": "Retribution",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Steffen Kummerer",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Markus Lempsch",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Jonas Fischer",
+      "r": "bass"
+     },
+     {
+      "n": "Jonas Baumgartl",
+      "r": "drums, cello"
+     },
+     {
+      "n": "V. Santura",
+      "r": "vocals, guitar (guest)"
+     },
+     {
+      "n": "Stephan Bergbauer",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Cosmogenesis",
     "y": 2009,
     "rd": "2009-02-17",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Steffen Kummerer",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeroen Paul Thesseling",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Omnivium",
     "y": 2011,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Steffen Kummerer",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Christian Münzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeroen Paul Thesseling",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     },
+     {
+      "n": "Tommy Talamanca",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Florian Magnus Maier",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Akróasis",
     "y": 2016,
-    "rd": "2016-02-05"
+    "rd": "2016-02-05",
+    "m": [
+     {
+      "n": "Steffen Kummerer",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tom Geldschläger",
+      "r": "guitar"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Sebastian Lanser",
+      "r": "drums"
+     },
+     {
+      "n": "Maria Bullok",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Monika Bullok",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Matthias Preisinger",
+      "r": "violin, viola (guest)"
+     },
+     {
+      "n": "Jupp Wegener",
+      "r": "cello (guest)"
+     }
+    ]
    },
    {
     "t": "Diluvium",
@@ -16816,7 +16958,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.vader.pl/",
+  "official_ok": true
  },
  "the-haunted": {
   "name": "The Haunted",
@@ -17135,7 +17279,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.facebook.com/drlivingdeadofficial",
+  "official_ok": true
  },
  "angel-witch": {
   "name": "Angel Witch",
@@ -19582,7 +19728,9 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-01",
+  "official": "https://www.facebook.com/heathen.official",
+  "official_ok": true
  },
  "tornadic": {
   "name": "TORNADIC",
@@ -19603,7 +19751,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "black-spikes": {
   "name": "Black Spikes",
@@ -19746,7 +19895,8 @@
   ],
   "tour_checked": "2026-11-30",
   "country_checked": "2026-11-30",
-  "albums_checked": "2026-12-07"
+  "albums_checked": "2026-12-07",
+  "official_tried": "2026-12-08"
  },
  "burn-eternal": {
   "name": "Burn Eternal",
@@ -19766,7 +19916,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-12-08"
  },
  "distant": {
   "name": "DISTANT",
@@ -19794,7 +19944,8 @@
     "t": "The Drug in Me Is You",
     "y": 2011,
     "rd": "2011-07-26",
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Fashionably Late",
@@ -19807,7 +19958,29 @@
    },
    {
     "t": "Coming Home",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Ronnie Radke",
+      "r": "vocals"
+     },
+     {
+      "n": "Derek Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Christian Thompson",
+      "r": "guitar"
+     },
+     {
+      "n": "Zakk Sandler",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Seaman",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Popular Monster",
@@ -20000,7 +20173,29 @@
    },
    {
     "t": "With Oden on Our Side",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Twilight of the Thunder God",
@@ -20033,32 +20228,172 @@
    {
     "t": "Surtur Rising",
     "y": 2011,
-    "rd": "2011-03-29"
+    "rd": "2011-03-29",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Deceiver of the Gods",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Andersson",
+      "r": "drums"
+     },
+     {
+      "n": "Messiah Marcolin",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Jomsviking",
     "y": 2016,
     "rd": "2016-03-25",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Tobias Gustafsson",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Doro Pesch",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Berserker",
     "y": 2019,
-    "rd": "2019-05-03"
+    "rd": "2019-05-03",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Jocke Wallgren",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Great Heathen Army",
     "y": 2022,
-    "rd": "2022-08-05"
+    "rd": "2022-08-05",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Jocke Wallgren",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Allfather Awakens",
     "y": 2026,
-    "rd": "2026-10-02"
+    "rd": "2026-10-02",
+    "m": [
+     {
+      "n": "Johan Hegg",
+      "r": "vocals"
+     },
+     {
+      "n": "Olavi Mikkonen",
+      "r": "guitar"
+     },
+     {
+      "n": "Johan Söderberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Lundström",
+      "r": "bass"
+     },
+     {
+      "n": "Jocke Wallgren",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -20415,7 +20750,29 @@
    {
     "t": "Calloused",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Daniel McWhorter",
+      "r": "vocals"
+     },
+     {
+      "n": "Daniel McCartney",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Tyler Riley",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Timothy Naugher",
+      "r": "bass"
+     },
+     {
+      "n": "Jake Smelley",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Cold",
@@ -20540,7 +20897,10 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29"
+  "tour_checked": "2026-11-29",
+  "country_checked": "2026-12-08",
+  "official": "https://www.chainedsaint.com/",
+  "official_ok": true
  },
  "forbidden": {
   "name": "Forbidden",
@@ -21223,7 +21583,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://www.bulletformyvalentine.com/",
+  "official_ok": true
  },
  "empty-shell-casing": {
   "name": "Empty Shell Casing",
@@ -21706,34 +22068,14 @@
   ],
   "tour": [
    {
-    "d": "2026-11-30",
-    "city": "Berlin, Germany",
-    "venue": "Huxleys Neue Welt"
+    "d": "2026-12-09",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix"
    },
    {
-    "d": "2026-12-01",
-    "city": "Vienna, Austria",
-    "venue": "Gasometer"
-   },
-   {
-    "d": "2026-12-03",
-    "city": "Munich, Germany",
-    "venue": "Tonhalle"
-   },
-   {
-    "d": "2026-12-04",
-    "city": "Wiesbaden, Germany",
-    "venue": "Schlachthof"
-   },
-   {
-    "d": "2026-12-05",
-    "city": "Cologne, Germany",
-    "venue": "Palladium"
-   },
-   {
-    "d": "2026-12-06",
-    "city": "Paris, France",
-    "venue": "Elysée Montmartre"
+    "d": "2026-12-11",
+    "city": "Manchester, UK",
+    "venue": "Manchester Academy"
    },
    {
     "d": "2026-12-12",
@@ -21746,7 +22088,7 @@
     "venue": "Troxy"
    }
   ],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-08",
   "country_checked": "2026-12-05"
  },
  "clutch": {
@@ -21958,7 +22300,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official": "https://www.pro-rock.com/",
+  "official_ok": true
  },
  "thrown": {
   "name": "thrown",
@@ -21989,34 +22333,14 @@
   ],
   "tour": [
    {
-    "d": "2026-11-30",
-    "city": "Berlin, Germany",
-    "venue": "Huxleys Neue Welt"
+    "d": "2026-12-09",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix"
    },
    {
-    "d": "2026-12-01",
-    "city": "Vienna, Austria",
-    "venue": "Gasometer"
-   },
-   {
-    "d": "2026-12-03",
-    "city": "Munich, Germany",
-    "venue": "Tonhalle"
-   },
-   {
-    "d": "2026-12-04",
-    "city": "Wiesbaden, Germany",
-    "venue": "Schlachthof"
-   },
-   {
-    "d": "2026-12-05",
-    "city": "Cologne, Germany",
-    "venue": "Palladium"
-   },
-   {
-    "d": "2026-12-06",
-    "city": "Paris, France",
-    "venue": "Elysée Montmartre"
+    "d": "2026-12-11",
+    "city": "Manchester, UK",
+    "venue": "Manchester Academy"
    },
    {
     "d": "2026-12-12",
@@ -22027,10 +22351,167 @@
     "d": "2026-12-13",
     "city": "London, UK",
     "venue": "Troxy"
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Fremantle, Australia",
+    "venue": "Freo.Social"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Adelaide, Australia",
+    "venue": "Hindley Street Music Hall"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Melbourne, Australia",
+    "venue": "170 Russell"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Melbourne, Australia",
+    "venue": "Forum Melbourne"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Canberra, Australia",
+    "venue": "UC Hub"
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Sydney, Australia",
+    "venue": "Liberty Hall"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Newcastle, Australia",
+    "venue": "King Street Bandroom"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Brisbane, Australia",
+    "venue": "The Tivoli"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Brisbane, Australia",
+    "venue": "The Tivoli"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Philadelphia, PA",
+    "venue": "Brooklyn Bowl Philadelphia"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "New York, NY",
+    "venue": "Irving Plaza"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Boston, MA",
+    "venue": "Paradise Rock Club"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Montreal, Canada",
+    "venue": "Beanfield Theatre"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Toronto, Canada",
+    "venue": "The Opera House"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Detroit, MI",
+    "venue": "Saint Andrew's Hall"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Chicago, IL",
+    "venue": "Concord Music Hall"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Denver, CO",
+    "venue": "Summit Music Hall"
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Las Vegas, NV",
+    "venue": "The Portal at AREA15"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Sacramento, CA",
+    "venue": "Ace of Spades"
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Santa Ana, CA",
+    "venue": "Observatory OC"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Dallas, TX",
+    "venue": "The Echo Lounge & Music Hall"
+   },
+   {
+    "d": "2027-03-31",
+    "city": "San Antonio, TX",
+    "venue": "The Rock Box"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Orlando, FL",
+    "venue": "The Beacham"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven)"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Charlotte, NC",
+    "venue": "The Underground"
+   },
+   {
+    "d": "2027-04-05",
+    "city": "Nashville, TN",
+    "venue": "Eastside Bowl"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Cleveland, OH",
+    "venue": "Globe Iron"
+   },
+   {
+    "d": "2027-04-08",
+    "city": "Buffalo, NY",
+    "venue": "Electric City"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Baltimore, MD",
+    "venue": "Baltimore Soundstage"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Albany, NY",
+    "venue": "Empire Live"
    }
   ],
-  "tour_checked": "2026-11-29",
-  "country_checked": "2026-12-05"
+  "tour_checked": "2026-12-08",
+  "country_checked": "2026-12-05",
+  "official": "https://www.instagram.com/thrownband",
+  "official_ok": true
  },
  "paleface-swiss": {
   "name": "PALEFACE SWISS",
@@ -22851,7 +23332,25 @@
   "albums": [
    {
     "t": "Eye for an Eye",
-    "y": 1984
+    "y": 1984,
+    "m": [
+     {
+      "n": "Eric Eycke",
+      "r": "vocals"
+     },
+     {
+      "n": "Woody Weatherman",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Dean",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Reed Mullin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Animosity",
@@ -22874,17 +23373,75 @@
    },
    {
     "t": "Blind",
-    "y": 1991
+    "y": 1991,
+    "m": [
+     {
+      "n": "Karl Agell",
+      "r": "vocals"
+     },
+     {
+      "n": "Woody Weatherman",
+      "r": "guitar"
+     },
+     {
+      "n": "Pepper Keenan",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Phil Swisher",
+      "r": "bass"
+     },
+     {
+      "n": "Reed Mullin",
+      "r": "drums, vocals"
+     }
+    ]
    },
    {
     "t": "Deliverance",
     "y": 1994,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Pepper Keenan",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Woody Weatherman",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Reed Mullin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Wiseblood",
     "y": 1996,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Pepper Keenan",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Woody Weatherman",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Reed Mullin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "America's Volume Dealer",
