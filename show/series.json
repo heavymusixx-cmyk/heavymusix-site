@@ -1,5 +1,5 @@
 {
- "_rules": "Band Survival Kit video series (owner, Dec 7, 2026): one band from the first idea to success, one topic per 60-90 second episode, factual and entertaining. Every fact passes the tips.js QUALITY GATE (two independent sources, general education only, no legal or tax advice for a specific case). Numbers in a 'say' example are made-up examples and must be labeled as examples. Music is never AI: free human-made tracks from social/free_music.json with credit, or none. The narration is Heavy's own voice cloned with AI (owner, Dec 7, 2026). Label (owner's choice 2, Dec 7): a quiet line on the end card and in each video description, 'Host voice: Heavy, with AI'; not spoken in the episode. New episodes go at the END; numbers are never reused. Built weekly by scripts/series_episode.py; 'made' is filled in by the robot.",
+ "_rules": "Band Survival Kit video series (owner, Dec 7, 2026): one band from the first idea to success, one topic per 60-90 second episode, factual and entertaining. Every fact passes the tips.js QUALITY GATE (two independent sources, general education only, no legal or tax advice for a specific case). Numbers in a 'say' example are made-up examples and must be labeled as examples. Music is never AI: free human-made tracks from social/free_music.json with credit, or none. The narration is Heavy's own voice cloned with AI (owner, Dec 7, 2026). Label (owner's choice 2, Dec 7): a quiet line on the end card and in each video description, 'Host voice: Heavy, with AI'; not spoken in the episode. New episodes go at the END; numbers are never reused. Built weekly by scripts/series_episode.py; 'made' is filled in by the robot. APPROVAL (owner, Dec 7, 2026): Heavy watches every episode and approves it before release. The robot only makes the video; nothing goes into emails, the site, social posts or YouTube until 'approved' holds the date Heavy said yes (set only on Heavy's word, never by a robot).",
  "voice": "en-US-Chirp3-HD-Charon",
  "episodes": [
   {
@@ -14,7 +14,8 @@
     "A 20% cut takes $5. You keep $8.",
     "Get it in writing. An email counts."
    ],
-   "made": ""
+   "made": "",
+   "approved": ""
   },
   {
    "n": 2,
@@ -28,7 +29,8 @@
     "Versus: whichever is bigger",
     "Example: $100 vs 50% of a $300 door = $150"
    ],
-   "made": ""
+   "made": "",
+   "approved": ""
   },
   {
    "n": 3,
@@ -42,7 +44,8 @@
     "Merch split, parking, guest list",
     "10 minutes. Fewer surprises."
    ],
-   "made": ""
+   "made": "",
+   "approved": ""
   }
  ]
 }
