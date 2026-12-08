@@ -23,7 +23,7 @@ BOLD = os.path.join(ROOT, "assets", "fonts", "Poppins-Bold.ttf")
 W, H, FPS = 1080, 1920, 30
 BONE, RED, HOT, INK, GOLD = (244, 236, 220), (163, 18, 27), (209, 22, 31), (8, 8, 8), (232, 179, 58)
 font = lambda s: ImageFont.truetype(BOLD, s)
-END = 4.0  # seconds of end card after the voice
+END = 8.0  # seconds of end card after the voice (owner, Dec 7, 2026: long enough to read)
 
 
 def wrap(d, text, f, width):
