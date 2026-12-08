@@ -170,19 +170,55 @@ except ImportError:
 FONT = os.path.join("assets", "fonts", "DejaVuSans-Bold.ttf")
 
 
+OG_STYLE = 2   # share pictures, version 2 (owner, Dec 7, 2026: "improve art"): stage lights, crowd throwing horns, real logo
+_og_parts = {}
+
+
+def _og_art():
+    """Stage beams, the crowd and the site logo, made once per run (same look as the site and the Kit videos)."""
+    if _og_parts:
+        return _og_parts
+    from PIL import ImageFilter, ImageChops
+    import sys
+    sys.path.insert(0, "scripts")
+    import pro_look
+    W, H = 1200, 630
+    bg = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(bg)
+    for y in range(H):   # deep red at the top fading to black, like a stage at night
+        k = max(0.0, 1 - y / 520)
+        d.line([(0, y), (W, y)], fill=(int(8 + 80 * k), int(4 + 4 * k), int(8 + 6 * k)))
+    beams = Image.new("RGBA", (300, 158), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(beams)
+    for ox, ang, col in ((40, .35, (255, 40, 40)), (150, -.1, (255, 170, 60)), (250, -.4, (255, 40, 40)), (205, .2, (200, 200, 255))):
+        import math
+        L, sp = 190, .09
+        bd.polygon([(ox, 0), (ox + math.sin(ang - sp) * L, math.cos(ang - sp) * L), (ox + math.sin(ang + sp) * L, math.cos(ang + sp) * L)], fill=col + (70,))
+    beams = beams.filter(ImageFilter.GaussianBlur(4)).resize((W, H))
+    bg.paste(beams, (0, 0), beams)
+    crowd = pro_look.CROWD
+    ch = 230                                                     # the whole crowd, small, tiled across the bottom
+    crowd = crowd.resize((int(crowd.width * ch / crowd.height), ch), Image.LANCZOS)
+    for x in range(-40, W, crowd.width - 40):
+        bg.paste(crowd, (x, H - ch + 40), crowd)
+    ban = Image.open(os.path.join("images", "brand", "banner.png")).convert("RGB")
+    full = ban.crop((235, 115, 1265, 430))            # "HeavyMusix" + brand line, as on the site
+    logo = full.resize((int(full.width * 118 / full.height), 118), Image.LANCZOS)
+    _og_parts.update(bg=bg, logo=logo, lighter=ImageChops.lighter)
+    return _og_parts
+
+
 def share_picture(path, headline, footer, force=False):
     if Image is None or (os.path.exists(path) and not force):
         return
     W, H = 1200, 630
-    im = Image.new("RGB", (W, H), (8, 8, 8))
+    art = _og_art()
+    im = art["bg"].copy()
+    box = (44, 26, 44 + art["logo"].width, 26 + art["logo"].height)
+    im.paste(art["lighter"](im.crop(box), art["logo"]), box)
     d = ImageDraw.Draw(im)
-    for i in range(H):  # red glow from the top right
-        d.line([(0, i), (W, i)], fill=(int(8 + 90 * max(0, 1 - i / 420)), 8, 10))
-    d.rectangle([0, 0, W, 86], fill=(163, 18, 27))
-    d.text((48, 18), "HEAVYMUSIX", font=ImageFont.truetype(FONT, 46), fill=(244, 236, 220))
-    d.text((W - 48, 30), "Where every MetalHead and Band belongs.", font=ImageFont.truetype(FONT, 26), fill=(244, 236, 220), anchor="ra")
-    size = 64
-    while size > 34:
+    size = 60
+    while size > 32:
         f = ImageFont.truetype(FONT, size)
         words, lines, cur = headline.split(), [], ""
         for w in words:
@@ -192,21 +228,27 @@ def share_picture(path, headline, footer, force=False):
             else:
                 lines.append(cur); cur = w
         lines.append(cur)
-        if len(lines) * size * 1.18 <= 400:
+        if len(lines) * size * 1.16 <= 300:
             break
         size -= 4
-    y = 120 + (400 - len(lines) * size * 1.18) / 2
+    y = 168 + (300 - len(lines) * size * 1.16) / 2
     for ln in lines:
+        d.text((50, y + 3), ln, font=f, fill=(0, 0, 0))            # shadow so it reads over the lights
         d.text((48, y), ln, font=f, fill=(244, 236, 220))
-        y += size * 1.18
-    d.rectangle([48, H - 78, 160, H - 72], fill=(209, 22, 31))
-    d.text((48, H - 60), footer, font=ImageFont.truetype(FONT, 26), fill=(190, 180, 170))
+        y += size * 1.16
+    d.rectangle([48, H - 66, 150, H - 61], fill=(209, 22, 31))
+    d.text((48, H - 52), footer, font=ImageFont.truetype(FONT, 24), fill=(214, 204, 192))
     os.makedirs(os.path.dirname(path), exist_ok=True)
     im.save(path, optimize=True)
 
 
+# Redraw every share picture once when the style changes.
+_og_mark = os.path.join("og", f".style-{OG_STYLE}")
+OG_FORCE = Image is not None and not os.path.exists(_og_mark)
+
+
 share_picture("og/default.png", "Unsigned metal from around the world + the heavy hitters you love",
-              "heavymusix.com  ·  HeavyMusix Radio, news, bands", force=not os.path.exists("og/default.png"))
+              "heavymusix.com  ·  HeavyMusix Radio, news, bands", force=OG_FORCE or not os.path.exists("og/default.png"))
 
 # ---------------------------------------------------------------- which bands a story mentions
 bands = load_json("show/bands.json", {})
@@ -262,7 +304,7 @@ for i, n in enumerate(news):
     chips = ("<h2 class=\"sub\">Bands in this story</h2><ul class=\"bandchips\">" +
              "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])} on HeavyMusix Radio</a></li>' for k in in_story) +
              "</ul>") if in_story else ""
-    share_picture(f"og/{slug}.png", n["title"], f"heavymusix.com  ·  {n['tag']}  ·  {fmt_date(n['date'])}")
+    share_picture(f"og/{slug}.png", n["title"], f"heavymusix.com  ·  {n['tag']}  ·  {fmt_date(n['date'])}", force=OG_FORCE)
     body = f"""<section><div class="wrap">
     <article class="post story">
       <span class="tag">{esc(n['tag'])}</span>
@@ -731,7 +773,7 @@ for key, items in sorted(HIST.items()):
   <div class="btns">{nav}<a class="btn ghost" href="index.html">Today on HeavyMusix</a></div>
 </div></section>"""
     first = sorted(items, key=lambda h: h["year"])[0]
-    share_picture(f"og/history-{key}.png", f"{label} in metal history", f"heavymusix.com  ·  {len(items)} moment{'s' if len(items) != 1 else ''} from {first['year']} on")
+    share_picture(f"og/history-{key}.png", f"{label} in metal history", f"heavymusix.com  ·  {len(items)} moment{'s' if len(items) != 1 else ''} from {first['year']} on", force=OG_FORCE)
     page(f"history/{key}.html", f"{label} in metal history: albums, birthdays and more | HeavyMusix",
          cut(f"What happened in metal on {label}: " + "; ".join(h["text"].rstrip(".") for h in items[:2]) + ".", 155), body, nav="index.html#t-hist", image=f"og/history-{key}.png")
     pages.append((f"history/{key}.html", TODAY.isoformat()))
@@ -849,3 +891,6 @@ with open("news-sitemap.xml", "w", encoding="utf-8") as f:
 
 print(f"Built {len(news)} stories, {sum(1 for p, _ in pages if p.startswith('bands/'))} band pages, "
       f"{len(live)} episodes, {len(shows)} Arizona shows; feed.xml and sitemap.xml ({len(urls)} pages).")
+
+if OG_FORCE:   # every share picture is now in the current style
+    open(_og_mark, "w").close()
