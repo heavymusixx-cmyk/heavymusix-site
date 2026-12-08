@@ -1061,3 +1061,7 @@ body.home section.hero.hm-hero{padding-bottom:110px}
 .navtoggle span{height:3px;border-radius:2px;background:var(--bone);box-shadow:0 0 6px rgba(var(--glow),.7)}
 .navtoggle:hover,.navtoggle:focus-visible{border-color:var(--blood-text);box-shadow:0 0 16px -2px rgba(var(--glow),.9)}
 header.site.open nav.main{background:radial-gradient(ellipse 80% 120px at 50% 0,rgba(var(--glow),.28),transparent 100%),#070607}
+nav.main .navquick a.on{border-color:var(--blood-text);background:rgba(var(--glow),.22);color:var(--bone)}
+nav.main .navquick{grid-column:1 / -1}
+nav.main .navquick a{padding:10px 8px !important;border-bottom:2px solid rgba(var(--glow),.55) !important;font-size:18px !important;white-space:nowrap}
+nav.main .navquick a.on,nav.main .navquick a:hover,nav.main .navquick a:focus-visible{border-bottom-color:var(--bone) !important}
