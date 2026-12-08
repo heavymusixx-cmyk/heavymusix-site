@@ -109,7 +109,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {GOTBAND if gotband else ""}
 </main>
 {FOOTER}
-<script src="hmx.js?v=18"></script>
+<script src="hmx.js?v=19"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -858,7 +858,11 @@ if True:
 # Replaces the "Unsigned picks only" checkbox on Find a band. Lists ONLY unsigned bands Heavy has signed up
 # ("signed_up": true, set by the owner); noindex and off the sitemap until there is at least one.
 uns = sorted(((b["name"], key, b) for key, b in bands.items()
-              if b.get("unsigned") and b.get("signed_up") and os.path.exists(f"bands/{key}.html")), key=lambda x: x[0].lower())
+              if b.get("unsigned") and b.get("signed_up") and not b.get("scout") and os.path.exists(f"bands/{key}.html")),
+             key=lambda x: x[0].lower())
+# Owner, Dec 7, 2026 ("both"): the public page shows only a few picks; Heavy's best finds ("scout": true, set only by the
+# owner) stay off it so he can bring them to labels himself first. They still play on the radio like any band.
+uns = uns[:6]
 if True:
     def _first_sentence(t):
         m = re.match(r"(.+?[.!?])(\s|$)", t or "")
