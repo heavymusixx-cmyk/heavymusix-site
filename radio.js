@@ -146,6 +146,8 @@
   }
 
   function dock(){ return document.getElementById('hmx-dock'); }
+  /* The player box counts as "on" only once the fan has pressed play (a warmed-up box waits off screen). */
+  function liveDock(){ var d = dock(); return d && !d.classList.contains('warm') ? d : null; }
 
   /* Songs whose owners turned off playing on other sites, or that were removed (found weekly by the song check robot). */
   var BAD = {};
@@ -185,7 +187,7 @@
   function markHome(){
     var r = document.getElementById('radio');
     if (!r || POPOUT) return;
-    if (!dock()){
+    if (!liveDock()){
       if (popoutAlive()) r.innerHTML = '<button class="playcover" type="button" onclick="startRadio()">' +
         '<span class="pc-kicker">Popped out</span>' +
         '<span class="pc-title">HeavyMusix <em>Radio</em></span>' +
@@ -199,7 +201,7 @@
       '<span class="pc-cta">The player is pinned to the corner of your screen. Keep browsing and the music keeps going.</span></button>';
   }
 
-  function buildDock(){
+  function buildDock(warm){
     var d = document.createElement('aside');
     d.id = 'hmx-dock';
     d.setAttribute('aria-label', 'HeavyMusix Radio video');
@@ -222,8 +224,13 @@
       if (t.dataset.act === 'more'){ var m = d.querySelector('.dock-more'), open = m.hidden; m.hidden = !open; t.setAttribute('aria-expanded', open ? 'true' : 'false'); return; }
       act(t.dataset.act);
     });
+    if (warm){   // ready and waiting off screen, so the first tap plays at once (browsers only allow sound right after a tap)
+      d.classList.add('warm');
+      d.style.cssText = 'position:fixed;left:-9999px;top:0;width:360px;opacity:0;pointer-events:none';
+      d.setAttribute('aria-hidden', 'true');
+    }
     document.body.appendChild(d);
-    if (!POPOUT){ makeDraggable(d); markHome(); }
+    if (!POPOUT && !warm){ makeDraggable(d); markHome(); }
     syncControls();
     var go = function(){
       player = new YT.Player('hmx-yt', {
@@ -347,7 +354,13 @@
 
 
   function withPlayer(fn){
-    if (!dock()) buildDock();
+    var w = dock();
+    if (!w) buildDock();
+    else if (w.classList.contains('warm')){
+      w.classList.remove('warm'); w.style.cssText = ''; w.removeAttribute('aria-hidden');
+      if (!POPOUT){ makeDraggable(w); markHome(); }
+      syncControls();
+    }
     var run = function(){ fn(); checkStarted(); };   // owner, Dec 6, 2026: one click = music playing, no second Play press
     if (ready) run(); else pending = run;
   }
@@ -738,7 +751,7 @@
 
   window.startRadio = function(){
     if (tellPopout({cmd: 'show'}, window.startRadio)) return;
-    if (dock() && mode){ dock().classList.remove('min'); return; }
+    if (liveDock() && mode){ dock().classList.remove('min'); return; }
     if (wantsPopout() && launchPopout({cmd: 'show'})) return;
     startDefault();
   };
@@ -900,7 +913,7 @@
       window.open(a.href, '_blank', 'noopener');
       return;
     }
-    if (!dock()) return;
+    if (!liveDock()) return;
     if (!sameSite(a)) return;
     e.preventDefault();
     load(a.href, true);
@@ -909,7 +922,7 @@
   /* Search boxes: open the results in place too, so the music never stops. */
   document.addEventListener('submit', function(e){
     var f = e.target;
-    if (e.defaultPrevented || !dock() || (f.method || 'get').toLowerCase() !== 'get') return;
+    if (e.defaultPrevented || !liveDock() || (f.method || 'get').toLowerCase() !== 'get') return;
     var u = new URL(f.getAttribute('action') || location.href, location.href);
     if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return;
     e.preventDefault();
@@ -918,11 +931,20 @@
   });
 
   window.addEventListener('popstate', function(){
-    if (dock()) load(location.href, false);
+    if (liveDock()) load(location.href, false);
   });
 
   function boot(){
-    if (!POPOUT){ buildNowBar(); resumeIfPlaying(); markHome(); return; }
+    if (!POPOUT){
+      buildNowBar(); var resumed = resumeIfPlaying(); markHome();
+      if (!resumed){   // warm the player up quietly so the fan's first tap starts the music right away
+        var warm = function(){ if (!dock() && !popoutAlive()) buildDock(true); };
+        var idle = window.requestIdleCallback || function(f){ return setTimeout(f, 1); };
+        setTimeout(function(){ idle(warm); }, 2500);
+        ['pointerdown', 'touchstart', 'keydown'].forEach(function(ev){ document.addEventListener(ev, warm, {once: true, passive: true}); });
+      }
+      return;
+    }
     /* Pop-out window: say it is alive, take requests from the site's pages, start the music. */
     buildNowBar();
     /* Shrink the window to fit: the 200x200 video (YouTube's smallest allowed) plus the two button rows. */
