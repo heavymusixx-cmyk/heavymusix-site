@@ -1,7 +1,7 @@
 """Band Survival Kit video series: builds the next episode from show/series.json.
 Narration (owner, Dec 7, 2026: "Clone"): Heavy's own cloned voice on ElevenLabs (Starter plan, Instant Voice
 Clone), API key in the ELEVENLABS_API_KEY secret; the robot finds the cloned voice by itself. Fallback: Google Cloud
-Text-to-Speech stock voice with the TTS_API_KEY secret. Every episode says the host voice is AI-generated. Visuals: drawn here with Pillow, joined by ffmpeg.
+Text-to-Speech stock voice with the TTS_API_KEY secret. A quiet label on the end card and in the description: 'Host voice: Heavy, with AI' (owner, Dec 7, 2026). Visuals: drawn here with Pillow, joined by ffmpeg.
 Output: clips/series/epNN.mp4 (vertical 1080x1920, for Shorts, Reels, TikTok and the weekly emails)
 and the episode's "made" date in show/series.json.
 
@@ -134,7 +134,7 @@ def render(ep, talk, audio, out):
             d.text((W // 2, 1180), "Where every MetalHead", font=font(58), fill=HOT, anchor="mm")
             d.text((W // 2, 1256), "and Band belongs.", font=font(58), fill=HOT, anchor="mm")
             d.text((W // 2, 1560), "General education, not legal or tax advice.", font=font(30), fill=BONE, anchor="mm")
-            d.text((W // 2, 1610), "Host voice: AI-generated from Heavy's own voice.", font=font(30), fill=BONE, anchor="mm")
+            d.text((W // 2, 1610), "Host voice: Heavy, with AI.", font=font(30), fill=BONE, anchor="mm")
         d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
         im.save(f"{tmp}/f{i:05d}.png")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.png"]
