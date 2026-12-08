@@ -751,6 +751,7 @@
 
   window.startRadio = function(){
     if (window.hmPop) window.hmPop('CRANK IT! The neighbors can take it.', true);
+    if (window.hmHorns) window.hmHorns();
     if (tellPopout({cmd: 'show'}, window.startRadio)) return;
     if (liveDock() && mode){ dock().classList.remove('min'); return; }
     if (wantsPopout() && launchPopout({cmd: 'show'})) return;
@@ -1062,10 +1063,38 @@
       clearTimeout(hideT); hideT = setTimeout(down, 6500);
     }, soon ? 900 : 0);
   };
+  var PAGE = [
+    [/news|this-week-in-metal/, 'Fresh metal news, still smoking from the pyro!'],
+    [/arizona-metal-shows|arizona-metal-tours/, 'Grab a friend and hit a show this week. Bands eat!'],
+    [/arizona/, 'Arizona metal: hotter than the desert, heavier than a coffin lid.'],
+    [/submit|fair-deal|series|band-kit/, 'Got a band? We want to hear it. And we\u2019ve got your back.'],
+    [/bands\//, 'Like what you hear? Star this band so you never lose \u2019em.'],
+    [/quotes/, 'Words from the legends. Read \u2019em loud.'],
+    [/history/, 'On this day the metal gods were busy. Take a look!']
+  ];
+  function pick(){
+    var path = location.pathname;
+    for (var i = 0; i < PAGE.length; i++) if (PAGE[i][0].test(path) && Math.random() < 0.7) return PAGE[i][1];
+    return LINES[Math.floor(Math.random() * LINES.length)];
+  }
+  /* A burst of horns from the Play button when the radio starts. */
+  window.hmHorns = function(){
+    try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (x) {}
+    var src = document.activeElement && document.activeElement.getBoundingClientRect ? document.activeElement.getBoundingClientRect() : null;
+    var x0 = src && src.width ? src.left + src.width / 2 : innerWidth / 2, y0 = src && src.height ? src.top + src.height / 2 : innerHeight / 2;
+    for (var i = 0; i < 9; i++){
+      var h = document.createElement('span'); h.className = 'hm-horn'; h.setAttribute('aria-hidden', 'true'); h.textContent = '\uD83E\uDD18';
+      var a = -Math.PI / 2 + (Math.random() - .5) * 2.2, d = 90 + Math.random() * 110;
+      h.style.left = (x0 - 13) + 'px'; h.style.top = (y0 - 13) + 'px';
+      h.style.setProperty('--dx', Math.round(Math.cos(a) * d) + 'px'); h.style.setProperty('--dy', Math.round(Math.sin(a) * d) + 'px');
+      h.style.setProperty('--rot', Math.round((Math.random() - .5) * 120) + 'deg'); h.style.animationDelay = (i * 35) + 'ms';
+      document.body.appendChild(h); setTimeout(function(n){ return function(){ n.remove(); }; }(h), 1400);
+    }
+  };
   function greet(){
     var seen = false; try { seen = sessionStorage.getItem('hm-pop') === '1'; sessionStorage.setItem('hm-pop', '1'); } catch (x) {}
     if (seen) return;
-    setTimeout(function(){ window.hmPop(LINES[Math.floor(Math.random() * LINES.length)]); }, 9000);
+    setTimeout(function(){ window.hmPop(pick()); }, 9000);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', greet); else greet();
 })();

@@ -1065,3 +1065,18 @@ nav.main .navquick a.on{border-color:var(--blood-text);background:rgba(var(--glo
 nav.main .navquick{grid-column:1 / -1}
 nav.main .navquick a{padding:10px 8px !important;border-bottom:2px solid rgba(var(--glow),.55) !important;font-size:18px !important;white-space:nowrap}
 nav.main .navquick a.on,nav.main .navquick a:hover,nav.main .navquick a:focus-visible{border-bottom-color:var(--bone) !important}
+/* Fun touches (owner, Dec 7, 2026: "fun, entertaining, catchy, easy, friendly ... change it up"). Small moves that
+   reward a tap or hover; all of them stop for prefers-reduced-motion (global rule). */
+.hm-tile{transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+@media (hover:hover){
+  .hm-tile:not([open]):hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(var(--glow),.9);border-color:rgba(var(--glow),.7)}
+  .hm-tile:not([open]):hover .tile-ico{animation:hmNod .45s ease-in-out 2}
+  .btn:hover{transform:translateY(-2px)}
+}
+@keyframes hmNod{30%{transform:rotate(-12deg) translateY(2px)}70%{transform:rotate(10deg)}}
+.hm-tile[open] .tile-body{animation:hmDrop .28s ease-out}
+@keyframes hmDrop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+/* Horns burst when the radio starts */
+.hm-horn{position:fixed;z-index:1100;pointer-events:none;font-size:26px;line-height:1;animation:hmHorn 1.1s ease-out forwards}
+@keyframes hmHorn{from{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3) rotate(var(--rot))}}
+@media (prefers-reduced-motion:reduce){.hm-horn{display:none}}
