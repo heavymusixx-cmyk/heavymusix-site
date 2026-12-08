@@ -1019,8 +1019,14 @@
       if (sc < 9) songs.push({k: x.b, t: t, n: x.n, w: sc});
     });
     songs.sort(function(a, b){ return a.w - b.w; }); songs = songs.slice(0, 3);
-    var html = bands.slice(0, 5).map(function(b){ return '<a href="bands/' + esc(b.k) + '.html"><strong>' + esc(b.n) + '</strong>' + (b.c ? '<span>' + esc(b.c) + '</span>' : '') + '</a>'; }).join('') +
-      songs.map(function(x){ return '<a href="bands/' + esc(x.k) + '.html"><strong>' + esc(x.t) + '</strong><span>Song by ' + esc(x.n) + '</span></a>'; }).join('');
+    var stories = [];   // headlines too, on pages that have the news loaded
+    if (q.length >= 3 && window.NEWS && window.storyUrl){
+      var fq = sFold(raw);
+      window.NEWS.some(function(n){ if (sFold(n.title).indexOf(fq) > -1) stories.push(n); return stories.length >= 2; });
+    }
+    var html = bands.slice(0, stories.length ? 4 : 5).map(function(b){ return '<a href="bands/' + esc(b.k) + '.html"><strong>' + esc(b.n) + '</strong>' + (b.c ? '<span>' + esc(b.c) + '</span>' : '') + '</a>'; }).join('') +
+      songs.map(function(x){ return '<a href="bands/' + esc(x.k) + '.html"><strong>' + esc(x.t) + '</strong><span>Song by ' + esc(x.n) + '</span></a>'; }).join('') +
+      stories.map(function(n){ return '<a href="' + esc(window.storyUrl(n)) + '"><strong>' + esc(n.title) + '</strong><span>News</span></a>'; }).join('');
     box.innerHTML = (html || '<p>Not on HeavyMusix Radio yet. Tap below to search the news and shows.</p>') +
       '<a class="navsugg-all" href="search.html?q=' + encodeURIComponent(raw) + '">Search everything for &ldquo;' + esc(raw) + '&rdquo; &rsaquo;</a>';
   });
