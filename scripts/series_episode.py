@@ -51,7 +51,7 @@ def eleven(text, out):
         return False
     vid = (next((v for v in mine if "heavy" in v.get("name", "").lower()), None) or mine[0])["voice_id"]
     body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2",
-                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}).encode()
+                       "voice_settings": {"stability": 0.35, "similarity_boost": 0.8, "style": 0.45, "use_speaker_boost": True}}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128",
                                  data=body, headers={"xi-api-key": key, "Content-Type": "application/json",
                                                      "Accept": "audio/mpeg"})
