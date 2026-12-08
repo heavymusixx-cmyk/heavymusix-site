@@ -90,10 +90,10 @@ def brand():
     ban = Image.open(os.path.join(ROOT, "images", "brand", "banner.png")).convert("RGB")
     word = ban.crop((235, 115, 1265, 350))          # "HeavyMusix" wordmark
     full = ban.crop((235, 115, 1265, 430))          # wordmark + brand line
-    hw = int(word.width * 112 / word.height)
-    head = word.resize((hw, 112), Image.LANCZOS)
+    hw = int(word.width * 124 / word.height)
+    head = word.resize((hw, 124), Image.LANCZOS)
     line = ban.crop((280, 372, 1225, 425))         # brand line under the logo, like the site header
-    lw = hw + 40
+    lw = 900
     tag = line.resize((lw, int(line.height * lw / line.width)), Image.LANCZOS)
     fw = W - 100
     end = full.resize((fw, int(full.height * fw / full.width)), Image.LANCZOS)
@@ -123,20 +123,20 @@ def render(ep, talk, audio, out):
         im = bg.copy(); d = ImageDraw.Draw(im)
         if t < talk:
             blend(im, head, (40, 14))
-            blend(im, tag, (40, 130))
-            d.text((40 + tag.width + 4, 130 + tag.height // 2), "\u2122", font=font(20), fill=BONE, anchor="lm")
+            blend(im, tag, (40, 146))
+            d.text((40 + tag.width + 4, 146 + tag.height // 2), "\u2122", font=font(28), fill=BONE, anchor="lm")
             d.text((W - 50, 80), f"EP {ep['n']}", font=font(44), fill=BONE, anchor="rm")
-            d.line([(0, 190), (W, 190)], fill=RED, width=6)
+            d.line([(0, 214), (W, 214)], fill=RED, width=6)
         if t < talk:
-            d.text((60, 240), "BAND SURVIVAL KIT", font=font(40), fill=GOLD)
-            d.text((60, 300), ep["stage"].upper(), font=font(40), fill=HOT)
+            d.text((60, 250), "BAND SURVIVAL KIT", font=font(40), fill=GOLD)
+            d.text((60, 306), ep["stage"].upper(), font=font(40), fill=HOT)
             size = 84
             while size > 54:
                 lines = wrap(d, ep["title"], font(size), W - 120)
                 if len(lines) * size * 1.15 < 520: break
                 size -= 6
             shown_words = int(ease(t / 1.8) * len(ep["title"].split()) + 0.999)
-            shown, y = 0, 390
+            shown, y = 0, 392
             for ln in lines:
                 ws = ln.split(); part = " ".join(ws[:max(0, shown_words - shown)]); shown += len(ws)
                 d.text((60, y), part, font=font(size), fill=BONE); y += size * 1.15
