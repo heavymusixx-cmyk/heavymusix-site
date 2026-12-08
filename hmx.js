@@ -71,8 +71,7 @@ var HMX = window.HMX || {};
       var q = el.querySelector('#q'), fc = el.querySelector('#fc'), out = el.querySelector('#results');
       // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026). They have their own page
       // (unsigned-picks.html, owner Dec 7, 2026); its link shows here only once there is at least one.
-      var nU = Object.keys(d.bands).filter(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up && !d.bands[k].scout && d.bands[k].songs; }).length;
-      nU = Math.min(nU, 6);
+      var nU = Object.keys(d.bands).filter(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up && d.bands[k].songs; }).length;
       if (nU) el.insertAdjacentHTML('afterbegin', '<div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="unsigned-picks.html"><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Unsigned picks (' + nU + ')</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>');
       var epsBy = {};
       d.eps.filter(function(e){ return e.status === 'live'; }).forEach(function(e){ e.songs.forEach(function(s){ (epsBy[s.v] = epsBy[s.v] || []).push(e.n); }); });
