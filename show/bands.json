@@ -6446,7 +6446,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Angelus Apatrida are Albacete, Spain's thrash battering ram. The band took shape in 2000, and the core of Guillermo Izquierdo on lead vocals and guitar, David G. Álvarez on guitar, José Izquierdo on bass and Víctor Valera on drums has driven them ever since. Clockwork in 2010 put them on Century Media and on the world map, and The Call and Hidden Evolution kept the pace savage. Their 2021 self-titled album went to number one on Spain's official album chart, a rare feat for a band this fast and this heavy. In 2026 they signed with Napalm Records and fired off The Reckoning EP. Tight, furious, built for the pit.",
-  "songs": 32,
+  "songs": 34,
   "albums": [
    {
     "t": "Evil Unleashed",
@@ -8456,7 +8456,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Lazarus A.D. rose out of Kenosha, Wisconsin, in spring 2005: Jeff Paulick on bass and lead vocals, Dan Gapen and Alex Lackner on guitars, and Ryan Shutler on drums. They opened for Anthrax in 2006 and put out their debut The Onslaught themselves in 2007, a whiplash-fast, riff-first blast that got them signed to Metal Blade, which reissued it in 2009. Black Rivers Flow followed in 2011, heavier on groove without losing the speed. Shutler died suddenly in May 2015 and the band has been silent since, but those two records still tear.",
-  "songs": 9,
+  "songs": 10,
   "albums": [
    {
     "t": "The Onslaught",
@@ -13253,7 +13253,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Slayer guitarist Kerry King built a band of his own, and it is a wrecking crew. Mark Osegueda of Death Angel handles vocals, ex-Machine Head guitarist Phil Demmel trades riffs with King, Kyle Sanders of Hellyeah is on bass and Slayer's own Paul Bostaph is behind the kit. The debut, From Hell I Rise, landed on May 17, 2024 through Reigning Phoenix Music with Josh Wilbur producing: fast, nasty, no-frills thrash fury straight from one of the riff-writers who built it. Second album The End of All Gods is due February 12, 2027, and the band hits North America in 2027 as guests on Megadeth's tour with Anthrax.",
-  "songs": 2,
+  "songs": 4,
   "albums": [
    {
     "t": "From Hell I Rise",
@@ -16802,7 +16802,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Vader are the old guard of Polish death metal. Piotr \"Peter\" Wiwczarek co-founded the band in Olsztyn in 1983 and is the one member who has been there through it all. The 1990 demo Morbid Reich spread far beyond Poland and led to a deal with Earache, which put out the 1992 debut The Ultimate Incantation. De Profundis, Black to the Blind and Litany followed, fast, tight and militant, and the war machine never stopped, from Necropolis and Welcome to the Morbid Reich to 2020's Solitude in Madness. More than four decades in, Vader still hit like a tank at full throttle.",
-  "songs": 26,
+  "songs": 27,
   "albums": [
    {
     "t": "The Ultimate Incantation",
@@ -25516,5 +25516,115 @@
   "tour_checked": "2026-12-06",
   "official": "https://www.thehaloeffect.band/",
   "official_ok": true
+ },
+ "calva-louise": {
+  "name": "Calva Louise",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "extol": {
+  "name": "Extol",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "frozen-soul": {
+  "name": "Frozen Soul",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "monstrosity": {
+  "name": "Monstrosity",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "coroner": {
+  "name": "Coroner",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "shadowsfallvideos": {
+  "name": "shadowsfallvideos",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "vomitory": {
+  "name": "Vomitory",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 4
+ },
+ "necrot": {
+  "name": "Necrot",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "lowest-creature": {
+  "name": "Lowest Creature",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "pest-control": {
+  "name": "Pest Control",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
  }
 }
