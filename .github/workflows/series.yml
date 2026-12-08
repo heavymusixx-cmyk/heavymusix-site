@@ -1,7 +1,7 @@
 name: Band Survival Kit episode
 
 # Weekly: voices and builds the next Band Survival Kit video (clips/series/epNN.mp4) from show/series.json.
-# Voice: Google Cloud Text-to-Speech, key in the TTS_API_KEY secret (free tier). Without the key it does nothing.
+# Voice: Heavy's cloned voice on ElevenLabs (ELEVENLABS_API_KEY secret); Google stock voice (TTS_API_KEY) as fallback. Without a key it does nothing.
 on:
   schedule:
     - cron: "17 22 * * 5"    # Fridays 3:17 PM Arizona, after the weekly tips task
@@ -33,6 +33,7 @@ jobs:
           command -v ffmpeg
       - name: Make the next episode
         env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           TTS_API_KEY: ${{ secrets.TTS_API_KEY }}
         run: python scripts/series_episode.py
       - name: Publish

@@ -1,6 +1,7 @@
 """Band Survival Kit video series: builds the next episode from show/series.json.
-Narration: Google Cloud Text-to-Speech (Chirp 3 HD voice; free up to 1 million characters a month)
-with the API key in the TTS_API_KEY secret. Visuals: drawn here with Pillow, joined by ffmpeg.
+Narration (owner, Dec 7, 2026: "Clone"): Heavy's own cloned voice on ElevenLabs (Starter plan, Instant Voice
+Clone), API key in the ELEVENLABS_API_KEY secret; the robot finds the cloned voice by itself. Fallback: Google Cloud
+Text-to-Speech stock voice with the TTS_API_KEY secret. Every episode says the host voice is AI-generated. Visuals: drawn here with Pillow, joined by ffmpeg.
 Output: clips/series/epNN.mp4 (vertical 1080x1920, for Shorts, Reels, TikTok and the weekly emails)
 and the episode's "made" date in show/series.json.
 
@@ -37,7 +38,31 @@ def ease(x):
     x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 
 
+def eleven(text, out):
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        return False
+    h = {"xi-api-key": key, "Accept": "application/json"}
+    req = urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers=h)
+    voices = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("voices", [])
+    mine = [v for v in voices if v.get("category") in ("cloned", "professional")]
+    if not mine:
+        print("ElevenLabs key found, but no cloned voice yet (Heavy uploads his recording once).")
+        return False
+    vid = (next((v for v in mine if "heavy" in v.get("name", "").lower()), None) or mine[0])["voice_id"]
+    body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2",
+                       "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128",
+                                 data=body, headers={"xi-api-key": key, "Content-Type": "application/json",
+                                                     "Accept": "audio/mpeg"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        open(out, "wb").write(r.read())
+    return True
+
+
 def speak(text, voice, out):
+    if eleven(text, out):
+        return True
     key = os.environ.get("TTS_API_KEY", "").strip()
     if not key:
         return False
@@ -109,7 +134,7 @@ def render(ep, talk, audio, out):
             d.text((W // 2, 1180), "Where every MetalHead", font=font(58), fill=HOT, anchor="mm")
             d.text((W // 2, 1256), "and Band belongs.", font=font(58), fill=HOT, anchor="mm")
             d.text((W // 2, 1560), "General education, not legal or tax advice.", font=font(30), fill=BONE, anchor="mm")
-            d.text((W // 2, 1610), "Narrated with an AI voice.", font=font(30), fill=BONE, anchor="mm")
+            d.text((W // 2, 1610), "Host voice: AI-generated from Heavy's own voice.", font=font(30), fill=BONE, anchor="mm")
         d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
         im.save(f"{tmp}/f{i:05d}.png")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.png"]
@@ -139,7 +164,7 @@ def main():
     if not preview:
         audio = os.path.join(tempfile.mkdtemp(), "voice.mp3")
         if not speak(ep["script"], data.get("voice", "en-US-Chirp3-HD-Charon"), audio):
-            print("TTS_API_KEY is not set yet: no episode made (the owner adds the key once in GitHub secrets).")
+            print("No voice key yet (ELEVENLABS_API_KEY, or TTS_API_KEY as a fallback): no episode made.")
             return
         talk = seconds(audio) + 0.5
     else:
