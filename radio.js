@@ -750,6 +750,7 @@
   }
 
   window.startRadio = function(){
+    if (window.hmPop) window.hmPop('CRANK IT! The neighbors can take it.', true);
     if (tellPopout({cmd: 'show'}, window.startRadio)) return;
     if (liveDock() && mode){ dock().classList.remove('min'); return; }
     if (wantsPopout() && launchPopout({cmd: 'show'})) return;
@@ -1014,4 +1015,57 @@
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', hideButtons); else hideButtons();
   if (standalone()) new MutationObserver(hideButtons).observe(document.body, {childList: true});   // pages load in place: keep the buttons hidden inside the app
+})();
+
+/* Pop-up headbanger (owner, Dec 7, 2026: "pop up characters appearing", "fun metal"). The HeavyMusix skull
+   pops up in the bottom-left corner once per visit with one line in Heavy's voice (clean, friendly, a little
+   spooky), bangs its head and ducks back down. Tap it to send it away. Decorative only (aria-hidden), never
+   covers the player on phones, and holds still for prefers-reduced-motion. window.hmPop(text) shows a line. */
+(function(){
+  if (window.hmPop || /[?&]popout=/.test(location.search)) return;
+  var LINES = [
+    'Welcome to the pit, MetalHead! Pull up a coffin.',
+    'New here? Hit play. We saved you a spot up front.',
+    'Got a band? We want to hear it. Tap "For bands".',
+    'Go to a local show this week. Buy a shirt. Bands eat!',
+    'Volume check: if the ghosts aren’t moshing, turn it up.',
+    'Stay heavy, family! 🤘'
+  ];
+  var SKULL = '<svg viewBox="0 0 120 130" aria-hidden="true" focusable="false">' +
+    '<path d="M60 8C30 8 14 30 14 54c0 18 4 44 0 70h22c2-14 4-22 6-26h36c2 4 4 12 6 26h22c-4-26 0-52 0-70C106 30 90 8 60 8z" fill="#0b0809"/>' +
+    '<path d="M60 22c-22 0-34 16-34 34 0 11 5 19 12 24v10c0 4 3 6 6 6h32c3 0 6-2 6-6V80c7-5 12-13 12-24 0-18-12-34-34-34z" fill="#efe6d2" stroke="#120604" stroke-width="3"/>' +
+    '<path d="M38 52c6-4 14-3 18 4l-3 10c-6 1-13-2-15-8z M82 52c-6-4-14-3-18 4l3 10c6 1 13-2 15-8z" fill="#120604"/>' +
+    '<circle cx="46" cy="58" r="3.4" fill="var(--blood-text,#ff5a4f)"/><circle cx="74" cy="58" r="3.4" fill="var(--blood-text,#ff5a4f)"/>' +
+    '<path d="M60 70l-5 9h10z" fill="#120604"/>' +
+    '<g stroke="#120604" stroke-width="2.4"><path d="M48 86v10M54 86v10M60 86v10M66 86v10M72 86v10"/></g>' +
+    '<path d="M18 40c4-18 20-30 42-30s38 12 42 30c-10-10-24-14-42-14S28 30 18 40z" fill="#0b0809"/>' +
+    '<g fill="#efe6d2" stroke="#120604" stroke-width="2.5"><rect x="88" y="96" width="24" height="22" rx="7"/><rect x="89" y="70" width="7" height="30" rx="3.5"/><rect x="104" y="70" width="7" height="30" rx="3.5"/></g>' +
+    '</svg>';
+  var el = null, hideT = 0;
+  function make(){
+    if (el && document.body.contains(el)) return el;
+    el = document.createElement('div'); el.id = 'hm-pop'; el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = SKULL + '<p></p>';
+    el.addEventListener('click', down);
+    document.body.appendChild(el); return el;
+  }
+  function down(){ if (el) el.classList.remove('up'); clearTimeout(hideT); }
+  function dockCovers(){
+    var d = document.getElementById('hmx-dock'); if (!d) return false;
+    var r = d.getBoundingClientRect(); return r.left >= 0 && r.width > 0 && r.left < 160;   // only when the player sits over the corner (phones)
+  }
+  window.hmPop = function(text, soon){
+    setTimeout(function(){
+      if (dockCovers()) return;
+      var e = make(); e.querySelector('p').textContent = text;
+      void e.offsetWidth; e.classList.add('up');
+      clearTimeout(hideT); hideT = setTimeout(down, 6500);
+    }, soon ? 900 : 0);
+  };
+  function greet(){
+    var seen = false; try { seen = sessionStorage.getItem('hm-pop') === '1'; sessionStorage.setItem('hm-pop', '1'); } catch (x) {}
+    if (seen) return;
+    setTimeout(function(){ window.hmPop(LINES[Math.floor(Math.random() * LINES.length)]); }, 9000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', greet); else greet();
 })();

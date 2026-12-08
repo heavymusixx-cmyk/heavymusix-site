@@ -1025,3 +1025,48 @@ nav.main .navquick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));ga
 nav.main .navquick a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:10px 8px;border:2px solid rgba(var(--glow),.55);border-radius:10px;background:rgba(0,0,0,.35);color:var(--bone);text-align:center;font-size:15px}
 nav.main .navquick a:hover,nav.main .navquick a:focus-visible{background:rgba(var(--glow),.25);border-color:var(--bone)}
 @media (min-width:900px){nav.main .navquick{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Stage look (owner, Dec 7, 2026: "I like the stage video ... make it real cool"): sweeping stage lights,
+   drifting haze and a crowd throwing horns behind the home hero. Decorative only; motion stops for
+   prefers-reduced-motion (global rule). Colors follow the skin through --glow. */
+body.home section.hero.hm-hero{position:relative;isolation:isolate}
+.hm-hero>.wrap{position:relative;z-index:1}
+.hm-stage{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hm-stage i{position:absolute;top:-8%;width:34%;height:120%;transform-origin:50% 0;background:linear-gradient(rgba(var(--glow),.42),rgba(var(--glow),.1) 55%,transparent 85%);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);filter:blur(16px);mix-blend-mode:screen;animation:hmBeam 7s ease-in-out infinite alternate}
+.hm-stage i:nth-child(1){left:2%;animation-duration:8s}
+.hm-stage i:nth-child(2){left:33%;background:linear-gradient(rgba(255,190,90,.28),rgba(255,190,90,.06) 55%,transparent 85%);animation-duration:6.2s;animation-delay:-3s}
+.hm-stage i:nth-child(3){left:64%;animation-duration:7.4s;animation-delay:-5s}
+@keyframes hmBeam{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+.hm-stage s{position:absolute;left:-50%;right:-50%;bottom:0;height:70%;background:radial-gradient(ellipse 22% 40% at 20% 70%,rgba(160,60,60,.22),transparent 70%),radial-gradient(ellipse 26% 45% at 55% 80%,rgba(160,60,60,.18),transparent 70%),radial-gradient(ellipse 20% 35% at 85% 65%,rgba(160,60,60,.2),transparent 70%);animation:hmHaze 26s linear infinite alternate}
+@keyframes hmHaze{from{transform:translateX(-12%)}to{transform:translateX(12%)}}
+.hm-stage b{position:absolute;left:-2%;right:-2%;bottom:-4px;height:96px;background:url("images/crowd.svg") 50% 100%/auto 100% repeat-x;animation:hmPit .48s ease-in-out infinite alternate}
+@keyframes hmPit{from{transform:translateY(0)}to{transform:translateY(5px)}}
+body.home section.hero.hm-hero{padding-bottom:110px}
+@media (max-width:640px){
+  body.home section.hero.hm-hero{padding-bottom:50px}
+  .hm-stage b{height:48px}
+  .hm-stage i{width:60%}.hm-stage i:nth-child(1){left:-14%}.hm-stage i:nth-child(2){left:20%}.hm-stage i:nth-child(3){left:54%}
+}
+/* Pop-up headbanger (owner, Dec 7, 2026: "pop up characters appearing"): the HeavyMusix skull pops up
+   in a corner now and then with one line, then ducks back down. Tap to send it away. */
+#hm-pop{position:fixed;left:10px;bottom:0;z-index:60;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transform:translateY(110%);transition:transform .45s cubic-bezier(.2,1.5,.4,1)}
+#hm-pop.up{transform:translateY(0);pointer-events:auto}
+#hm-pop svg{width:92px;height:auto;flex:none;filter:drop-shadow(0 0 14px rgba(var(--glow),.7));cursor:pointer}
+#hm-pop.up svg{animation:hmBang .5s ease-in-out 4 alternate .4s}
+@keyframes hmBang{from{transform:rotate(-6deg) translateY(0)}to{transform:rotate(8deg) translateY(6px)}}
+#hm-pop p{margin:0 0 70px;max-width:210px;padding:10px 14px;border:2px solid var(--blood-text);border-radius:14px 14px 14px 2px;background:#0b0809;color:var(--bone);font:400 19px/1.15 var(--display);box-shadow:0 10px 30px -10px rgba(var(--glow),.8)}
+@media (prefers-reduced-motion:reduce){#hm-pop{transition:none}}
+/* Metal hamburger (owner, Dec 7, 2026: "Hamburger too"): three slashed blades like claw marks, glowing in the
+   skin's color; they twist into a bone X when the menu opens. The open menu gets a stage-light glow on top. */
+.navtoggle{gap:5px;border-color:rgba(var(--glow),.6);background:radial-gradient(circle at 50% 120%,rgba(var(--glow),.35),transparent 70%),#000;box-shadow:0 0 14px -4px rgba(var(--glow),.8)}
+.navtoggle span{height:4px;border-radius:0;background:linear-gradient(90deg,var(--bone),#fff);clip-path:polygon(0 100%,8% 0,100% 0,92% 100%);box-shadow:0 0 8px rgba(var(--glow),.9)}
+.navtoggle span:nth-child(1){width:100%;transform:skewY(-6deg)}
+.navtoggle span:nth-child(2){width:78%;margin-left:12%;transform:skewY(-6deg)}
+.navtoggle span:nth-child(3){width:90%;transform:skewY(-6deg)}
+.navtoggle:hover span,.navtoggle:focus-visible span{background:var(--blood-text)}
+@media (hover:hover){header.site:not(.open) .navtoggle:hover{animation:hmRiff .35s ease-in-out 2}}
+@keyframes hmRiff{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+header.site.open .navtoggle span{width:100%;margin-left:0;clip-path:none}
+header.site.open .navtoggle span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+header.site.open .navtoggle span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+header.site.open nav.main{background:radial-gradient(ellipse 80% 120px at 50% 0,rgba(var(--glow),.28),transparent 100%),#070607}
+@media (prefers-reduced-motion:reduce){.navtoggle:hover{animation:none}}
