@@ -202,7 +202,7 @@ ul.az-list a{color:inherit;font-weight:800;font-size:20px}
 @media (max-width:600px){.az-panel{padding:16px 18px}}
 
 /* Resume after refresh */
-#hmx-dock .dock-resume{position:absolute;inset:0;z-index:2;border:0;background:rgba(0,0,0,.78);color:#fff;font:700 22px var(--text);cursor:pointer}
+#hmx-dock .dock-resume{position:absolute;inset:0;z-index:2;border:0;padding:12px;background:rgba(0,0,0,.82);color:#fff;font:800 24px/1.2 var(--text);cursor:pointer;text-wrap:balance}
 #hmx-dock .dock-resume:hover,#hmx-dock .dock-resume:focus-visible{background:rgba(var(--glow-deep),.9)}
 
 /* Pop-out player window (player.html) */
