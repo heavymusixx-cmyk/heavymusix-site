@@ -63,6 +63,16 @@ STYLE = re.search(r'<link rel="stylesheet" href="([^"]+)"', TEMPLATE).group(1)
 RADIO = re.search(r'<script src="(radio\.js[^"]*)"', TEMPLATE).group(1)
 
 
+def go_tiles(items, label=""):
+    """Compact link tiles (owner, Dec 4, 2026: one look for section-level choices). items: (href, name, icon[, extra attrs])."""
+    nav = f'<div class="hm-tiles go-tiles go-wide" role="group" aria-label="{esc(label)}">' if label else '<div class="hm-tiles go-tiles go-wide">'
+    out = []
+    for it in items:
+        extra = (" " + it[3]) if len(it) > 3 and it[3] else ""
+        out.append(f'<a class="hm-tile hm-go" href="{esc(it[0])}"{extra}><span class="tile-ico" aria-hidden="true">{it[2]}</span>'
+                   f'<span class="tile-txt"><span class="tile-name">{esc(it[1])}</span></span><span class="tile-arrow" aria-hidden="true"></span></a>')
+    return nav + "".join(out) + "</div>"
+
 GOTBAND = """<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>"""
 
 
@@ -301,9 +311,9 @@ for i, n in enumerate(news):
     in_story = bands_in(n["title"] + " " + " ".join(n["text"]), n["title"])
     for k in in_story:
         story_bands.setdefault(k, []).append(n)
-    chips = ("<h2 class=\"sub\">Bands in this story</h2><ul class=\"bandchips\">" +
-             "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])} on HeavyMusix Radio</a></li>' for k in in_story) +
-             "</ul>") if in_story else ""
+    chips = ("<h2 class=\"sub\">Bands in this story</h2>" +
+             go_tiles([(f"bands/{k}.html", bands[k]["name"], "&#9654;&#xFE0E;") for k in in_story], "Bands in this story")
+             ) if in_story else ""
     share_picture(f"og/{slug}.png", n["title"], f"heavymusix.com  ·  {n['tag']}  ·  {fmt_date(n['date'])}", force=OG_FORCE)
     body = f"""<section><div class="wrap">
     <article class="post story">
@@ -318,7 +328,7 @@ for i, n in enumerate(news):
     </article>
     <h2 class="sub">More metal news</h2>
     <ul class="morenews">{''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in more)}</ul>
-    <div class="btns"><a class="btn ghost" href="news.html">All news</a> <a class="btn ghost" href="feed.xml" target="_blank" rel="noopener">News feed (RSS)</a></div>
+    {go_tiles([("news.html", "All metal news", "&#9733;&#xFE0E;"), ("feed.xml", "News feed (RSS)", "&#8767;&#xFE0E;", 'target="_blank" rel="noopener"')])}
 </div></section>"""
     desc = cut(n["text"][0], 155)
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": cut(n["title"], 110),
@@ -456,9 +466,9 @@ for key, b in bands.items():
     # Country-only matches are dropped (owner, Dec 1, 2026, decision #14): a country list is random, a local scene isn't.
     else:
         _more_title = ""
-    more_place = (f'<h2 class="sub">{esc(_more_title)} on HeavyMusix Radio</h2><ul class="bandchips">'
-                  + "".join(f'<li><a href="bands/{esc(k)}.html">&#9654;&#xFE0E; {esc(bands[k]["name"])}</a></li>' for k in _same_place[:4])
-                  + "</ul>") if _same_place and _more_title else ""
+    more_place = (f'<h2 class="sub">{esc(_more_title)} on HeavyMusix Radio</h2>'
+                  + go_tiles([(f"bands/{k}.html", bands[k]["name"], "&#9654;&#xFE0E;") for k in _same_place[:4]], _more_title)
+                  ) if _same_place and _more_title else ""
     if b.get("region") == "Arizona":   # Arizona bands always point to the local scene (owner, Dec 1, 2026)
         more_place += '<div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="arizona.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona metal scene</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="arizona-metal-shows.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows this week</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>'
     _hist = sorted(band_history.get(key, []), key=lambda t: (t[0] != TODAY.strftime("%m-%d"), t[1].get("year", 0)))   # today's moment first
@@ -762,15 +772,15 @@ for key, items in sorted(HIST.items()):
         for h in sorted(items, key=lambda h: h["year"]))
     prev_d = datetime.date(2000, m, d) - datetime.timedelta(days=1)
     next_d = datetime.date(2000, m, d) + datetime.timedelta(days=1)
-    nav = "".join(f'<a class="btn ghost" href="history/{x.strftime("%m-%d")}.html">{x.strftime("%B %-d")}</a>'
-                  for x in (prev_d, next_d) if x.strftime("%m-%d") in HIST)
+    nav = [(f"history/{x.strftime('%m-%d')}.html", x.strftime("%B %-d"), ico)
+           for x, ico in ((prev_d, "&#9664;&#xFE0E;"), (next_d, "&#9654;&#xFE0E;")) if x.strftime("%m-%d") in HIST]
     body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Today in metal history</p>
   <h1>{esc(label)} in metal history</h1>
   <p class="lead">Albums, birthdays, band beginnings and big moments in metal on {esc(label)}, checked against two sources each.</p>
   <ul class="morenews">{rows}</ul>
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Share {esc(label)} in metal</button></div>
-  <div class="btns">{nav}<a class="btn ghost" href="index.html">Today on HeavyMusix</a></div>
+  {go_tiles(nav + [("index.html", "Today on HeavyMusix", "&#9733;&#xFE0E;")])}
 </div></section>"""
     first = sorted(items, key=lambda h: h["year"])[0]
     share_picture(f"og/history-{key}.png", f"{label} in metal history", f"heavymusix.com  ·  {len(items)} moment{'s' if len(items) != 1 else ''} from {first['year']} on", force=OG_FORCE)
