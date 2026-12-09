@@ -379,7 +379,8 @@ footer.site a{display:inline-block;padding-block:4px;line-height:1.25}
 .playbtn.yt{background:transparent;color:var(--bone);text-decoration:none;display:inline-block}
 
 /* Footer logo goes home */
-footer.site a.footlogo{display:inline-block;margin:0 0 6px;font-size:40px !important;white-space:nowrap}
+footer.site a.footlogo{display:inline-block;margin:0 0 6px;padding:0;font-family:var(--display);letter-spacing:-.01em;font-size:40px !important;line-height:1;white-space:nowrap;color:var(--bone);text-decoration:none}
+footer.site a.footlogo span{color:var(--blood-text)}
 footer.site a.footlogo:hover,footer.site a.footlogo:focus-visible{text-decoration:none;filter:brightness(1.15)}
 
 /* Scrolling now-playing line in the radio player (song, band, album, year). Click or press to pause; still for reduced motion. */

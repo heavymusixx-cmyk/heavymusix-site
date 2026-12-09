@@ -850,6 +850,13 @@
       var d = dock();
       document.title = doc.title;
       document.body.className = doc.body.className;
+      /* The site's look was updated since this visit started: swap in the new style.css without a reload,
+         so the music keeps playing (owner saw the old look after a footer change, Dec 9, 2026). */
+      var nl = doc.querySelector('link[rel="stylesheet"][href*="style.css"]'), ol = document.querySelector('link[rel="stylesheet"][href*="style.css"]');
+      if (nl && ol && nl.getAttribute('href') !== ol.getAttribute('href')){
+        var sl = document.createElement('link'); sl.rel = 'stylesheet'; sl.href = nl.getAttribute('href');
+        sl.onload = function(){ ol.remove(); }; ol.parentNode.insertBefore(sl, ol.nextSibling);
+      }
       var nb = document.getElementById('hmx-now'); if (nb) nb.remove();
       Array.prototype.slice.call(document.body.childNodes).forEach(function(n){ if (n !== d && n !== nb) n.remove(); });
       var scripts = [];
