@@ -170,7 +170,7 @@ except ImportError:
 FONT = os.path.join("assets", "fonts", "DejaVuSans-Bold.ttf")
 
 
-OG_STYLE = 2   # share pictures, version 2 (owner, Dec 7, 2026: "improve art"): stage lights, crowd throwing horns, real logo
+OG_STYLE = 3   # share pictures, version 2 (owner, Dec 7, 2026: "improve art"): stage lights, crowd throwing horns, real logo
 _og_parts = {}
 
 
