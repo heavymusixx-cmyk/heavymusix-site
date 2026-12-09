@@ -1,10 +1,12 @@
 {
 "-0Z26EtKqTY": {
 "al": "Black Rivers Flow",
+"ok": true,
 "y": 2011
 },
 "-ABqhtOH7TM": {
 "al": "Magma",
+"ok": true,
 "y": 2016
 },
 "-JjUyiWxpXo": {
@@ -58,6 +60,7 @@
 },
 "0VN0TAynWQQ": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "0XD6LNRXKco": {
@@ -130,10 +133,12 @@
 },
 "1Lvc60X3hvA": {
 "al": "Juggernaut: Alpha",
+"ok": true,
 "y": 2015
 },
 "1SEdCT_-JXg": {
 "al": "Omens",
+"chk": "2026-12-09",
 "y": 2022
 },
 "1WOW_J0wUk0": {
@@ -158,6 +163,7 @@
 },
 "1qpJ-QxUFHs": {
 "al": "Once Was Not",
+"ok": true,
 "y": 2005
 },
 "1rE9ffxBYno": {
@@ -200,6 +206,7 @@
 },
 "2HROtSDJ4F4": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "2Liow0w39Ug": {
@@ -287,6 +294,7 @@
 },
 "426AMkZGfP4": {
 "al": "Dark Flames",
+"ok": true,
 "y": 2025
 },
 "4IgoitlgZOI": {
@@ -349,6 +357,7 @@
 },
 "4rqpHLtNLjQ": {
 "al": "From Hell I Rise",
+"chk": "2026-12-09",
 "y": 2024
 },
 "4s1gBIVOTtk": {
@@ -376,6 +385,7 @@
 },
 "5Masd5QqItM": {
 "al": "Exhibit B: The Human Condition",
+"ok": true,
 "y": 2010
 },
 "5S1_Es2EaN8": {
@@ -424,6 +434,7 @@
 },
 "6MXk8IsE7eY": {
 "al": "Juggernaut: Omega",
+"ok": true,
 "y": 2015
 },
 "6U3RMcSfLcQ": {
@@ -463,6 +474,7 @@
 },
 "75rhSf6ORGg": {
 "al": "Arise",
+"ok": true,
 "y": 1991
 },
 "7A_Bd3CXlVw": {
@@ -482,6 +494,7 @@
 },
 "7E7xBMebANM": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "7GDGDHhn0oE": {
@@ -491,6 +504,7 @@
 },
 "7JVVJ13o_rs": {
 "al": "Netherheaven",
+"ok": true,
 "y": 2022
 },
 "7NtJKotSmMA": {
@@ -515,10 +529,12 @@
 },
 "7b-1RhR4b4A": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "7b1J7_cOwOI": {
 "al": "As Gomorrah Burns",
+"ok": true,
 "y": 2023
 },
 "7cVI37bf1V4": {
@@ -558,6 +574,7 @@
 },
 "8JZonhoy7z4": {
 "al": "Moon Healer",
+"chk": "2026-12-09",
 "y": 2023
 },
 "8PF3rcDeMB0": {
@@ -572,6 +589,7 @@
 },
 "8se8bNe3FeU": {
 "al": "Periphery II: This Time It’s Personal",
+"ok": true,
 "y": 2012
 },
 "8u_oAhW6lN8": {
@@ -650,6 +668,7 @@
 },
 "AIOdIj3eo2E": {
 "al": "The End of All Gods",
+"chk": "2026-12-09",
 "y": 2026
 },
 "ALkpjGInZTA": {
@@ -674,6 +693,7 @@
 },
 "AXF3kaBcdag": {
 "al": "Dark Roots of Earth",
+"ok": true,
 "y": 2012
 },
 "AgaeUV1Zj0k": {
@@ -788,6 +808,7 @@
 },
 "CLtP8GYdpoY": {
 "al": "The Formation of Damnation",
+"ok": true,
 "y": 2008
 },
 "CMmNTexVYfk": {
@@ -865,10 +886,12 @@
 },
 "DIKHUSocg1Y": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "DL1qdVDMJek": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "Djr7TmeLP6A": {
@@ -928,6 +951,7 @@
 },
 "Eev__a7UpUU": {
 "al": "Never a God",
+"ok": true,
 "y": 2026
 },
 "EjuMLcjMuvU": {
@@ -971,6 +995,7 @@
 },
 "F0bwi_jSxgY": {
 "al": "Humanihility",
+"ok": true,
 "y": 2025
 },
 "F6t-hWJpnnQ": {
@@ -999,6 +1024,7 @@
 },
 "FT_OxRUKUjI": {
 "al": "Into Oblivion",
+"ok": true,
 "y": 2025
 },
 "FWa4XTiSGUs": {
@@ -1041,6 +1067,7 @@
 },
 "G0Btu9M8vtI": {
 "al": "Periphery IV: HAIL STAN",
+"ok": true,
 "y": 2019
 },
 "GCageMb_ZcU": {
@@ -1075,6 +1102,7 @@
 },
 "GrnRheIqUqc": {
 "al": "Periphery IV: HAIL STAN",
+"ok": true,
 "y": 2019
 },
 "Gy3BOmvLf2w": {
@@ -1107,6 +1135,7 @@
 },
 "HRGk4bNosbU": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2023
 },
 "Hbch1qw6B2Y": {
@@ -1168,6 +1197,7 @@
 },
 "IWlQi-R10To": {
 "al": "Exhibit B: The Human Condition",
+"ok": true,
 "y": 2010
 },
 "IYIKxMJH8d0": {
@@ -1214,6 +1244,7 @@
 },
 "J9cImCZK7t0": {
 "al": "Periphery V: Djent Is Not a Genre",
+"ok": true,
 "y": 2023
 },
 "JHZO0TdutT0": {
@@ -1293,6 +1324,7 @@
 },
 "KwCvQhMQEoM": {
 "al": "Terra incognita",
+"ok": true,
 "y": 2001
 },
 "KywbIYMeE-w": {
@@ -1307,6 +1339,7 @@
 },
 "L4uuOeut4CU": {
 "al": "Juggernaut: Omega",
+"chk": "2026-12-09",
 "y": 2015
 },
 "L6I5JhdJUxk": {
@@ -1344,6 +1377,7 @@
 },
 "LY1opvOcS9Q": {
 "al": "Bonded by Blood",
+"ok": true,
 "y": 1985
 },
 "Ly4OpyV-0r0": {
@@ -1352,6 +1386,7 @@
 },
 "M68d6Y7_zAk": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "MOc__NwWZFg": {
@@ -1376,6 +1411,7 @@
 },
 "M_HaS0ZnC0I": {
 "al": "The Atrocity Exhibition: Exhibit A",
+"ok": true,
 "y": 2007
 },
 "MbaC1fkJRTg": {
@@ -1385,6 +1421,7 @@
 },
 "MeoVwfeR5lk": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "Mjgr7lBkKmQ": {
@@ -1463,10 +1500,12 @@
 },
 "NzyNgoFC4kM": {
 "al": "And Then You’ll Beg",
+"ok": true,
 "y": 2000
 },
 "O5PNMMs_Dl4": {
 "al": "Dark Roots of Earth",
+"ok": true,
 "y": 2012
 },
 "O5lkqSb-V48": {
@@ -1496,6 +1535,7 @@
 },
 "OD2OL9lknW4": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "OFAdLIYk5ws": {
@@ -1515,6 +1555,7 @@
 },
 "OfXEG0Y4jlc": {
 "al": "Unhallowed",
+"chk": "2026-12-09",
 "y": 2003
 },
 "OpNUfqaGkSg": {
@@ -1570,6 +1611,7 @@
 },
 "PXCQkj_Xodg": {
 "al": "Cryptopsy",
+"ok": true,
 "y": 2012
 },
 "PcxBP9IdFfM": {
@@ -1638,14 +1680,17 @@
 },
 "R18pqnsUG1I": {
 "al": "Phantom Antichrist",
+"ok": true,
 "y": 2012
 },
 "R2dPFBRSLOU": {
 "al": "Dark Roots of Earth",
+"ok": true,
 "y": 2012
 },
 "R3IbiD7tGAA": {
 "al": "UNLIMITED",
+"ok": true,
 "y": 2026
 },
 "RBtHRHDfSUg": {
@@ -1679,6 +1724,7 @@
 },
 "RV2uFK5piII": {
 "al": "Periphery V: Djent Is Not a Genre",
+"chk": "2026-12-09",
 "y": 2023
 },
 "RXOLimWeJ4k": {
@@ -1693,10 +1739,12 @@
 },
 "RYa1PpYM91Y": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "RjOo4uO74jA": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "RpVkaTXxEzs": {
@@ -1706,6 +1754,7 @@
 },
 "RtynUskruts": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "S6HfZ4PJlwY": {
@@ -1735,10 +1784,12 @@
 },
 "SlhazpAyKYE": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "SmxC-yWIodk": {
 "al": "No Place of Warmth",
+"ok": true,
 "y": 2026
 },
 "SprY9eL8ZPg": {
@@ -1763,6 +1814,7 @@
 },
 "T422RlRw7yI": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "T4Dyb7D2FFA": {
@@ -1796,10 +1848,12 @@
 },
 "TEjkx6jLfY4": {
 "al": "Angelus Apatrida",
+"ok": true,
 "y": 2021
 },
 "TFaUrogeR24": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "TIZxnEY-iB4": {
@@ -1899,6 +1953,7 @@
 },
 "VLCMK01pzr8": {
 "al": "Genesis",
+"chk": "2026-12-09",
 "y": 2007
 },
 "VOOggxssIuI": {
@@ -1907,7 +1962,13 @@
 },
 "VQSYEssU_7k": {
 "al": "Roboticist",
+"chk": "2026-12-09",
 "y": 2027
+},
+"VWio6C64vnY": {
+"al": "Netherheaven",
+"ok": true,
+"y": 2022
 },
 "Ve_lslfE5to": {
 "al": "Mob Rules",
@@ -1950,6 +2011,7 @@
 },
 "W1atrZ1WZ7g": {
 "al": "Necropolis",
+"chk": "2026-12-09",
 "y": 2009
 },
 "W5tEiM3XgzY": {
@@ -1969,10 +2031,12 @@
 },
 "WQZxPPzZe_8": {
 "al": "Periphery",
+"ok": true,
 "y": 2010
 },
 "WUs8hJzKcas": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "WVCsRxwBkDE": {
@@ -2022,6 +2086,7 @@
 },
 "WzRhYXDSJn4": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "X6mJMsO_TXg": {
@@ -2036,10 +2101,12 @@
 },
 "X9BWYpN_Rqc": {
 "al": "No Place for Disgrace",
+"ok": true,
 "y": 1988
 },
 "XArNmpxyK6M": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "XCJjn7yohoM": {
@@ -2088,12 +2155,18 @@
 },
 "Ya_Gwy_w3-M": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "YdgHleDy-ik": {
 "al": "Sacred Heart",
 "ok": true,
 "y": 1985
+},
+"YeMLuPnh8Ow": {
+"al": "The Empire",
+"ok": true,
+"y": 2016
 },
 "YkJ2fttcA54": {
 "al": "Countdown to Extinction",
@@ -2117,6 +2190,7 @@
 },
 "Ysi445ws1t4": {
 "al": "Periphery III: Select Difficulty",
+"chk": "2026-12-09",
 "y": 2016
 },
 "Z-pFNdFtORA": {
@@ -2136,6 +2210,7 @@
 },
 "Z5XW7-CZAB4": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "Z72riwP4930": {
@@ -2145,6 +2220,7 @@
 },
 "ZLZiTruA7TA": {
 "al": "Shovel Headed Kill Machine",
+"ok": true,
 "y": 2005
 },
 "ZVtpax8gJGU": {
@@ -2164,6 +2240,7 @@
 },
 "Zi85k7_HfY8": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "Zmu6_1HCalQ": {
@@ -2173,6 +2250,7 @@
 },
 "ZwB8pkzGSoQ": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "_42L6KLFXhI": {
@@ -2223,6 +2301,7 @@
 },
 "_NYabS_axpI": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "_Ppulg2LEO4": {
@@ -2278,6 +2357,7 @@
 },
 "aAydVbloBLc": {
 "al": "Titans of Creation",
+"chk": "2026-12-09",
 "y": 2020
 },
 "aJvR8jZ3htA": {
@@ -2307,6 +2387,7 @@
 },
 "awy9_08Pj_8": {
 "al": "No Place for Disgrace",
+"ok": true,
 "y": 1988
 },
 "b0Qn3xsiML0": {
@@ -2356,6 +2437,7 @@
 },
 "ba7Hcl_X5i8": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "bexwj3gTiBg": {
@@ -2394,6 +2476,7 @@
 },
 "cA7tB7TdJK8": {
 "al": "Clear",
+"chk": "2026-12-09",
 "y": 2014
 },
 "cFTBxpiEohk": {
@@ -2427,10 +2510,12 @@
 },
 "cXa7PR--E_8": {
 "al": "Titans of Creation",
+"chk": "2026-12-09",
 "y": 2020
 },
 "cZx2VXlkkTk": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "cnA5LJlYXvQ": {
@@ -2449,6 +2534,7 @@
 },
 "czwQINbLsrM": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "dBn56hvuvTQ": {
@@ -2463,6 +2549,7 @@
 },
 "dLA4KLhe-e0": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "dPRrnFLM40g": {
@@ -2487,6 +2574,7 @@
 },
 "dTGNcBO9WXM": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "dV1xF_It1qc": {
@@ -2526,6 +2614,7 @@
 },
 "dxUZufXX4kw": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "e9aC-_ik670": {
@@ -2614,6 +2703,7 @@
 },
 "f9Q8RI6xycY": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "fGKlihsdszA": {
@@ -2648,6 +2738,7 @@
 },
 "fllQOlLgNMw": {
 "al": "Force of Habit",
+"ok": true,
 "y": 1992
 },
 "fo8UR-04WnA": {
@@ -2667,10 +2758,12 @@
 },
 "g0d0f9LN9Vg": {
 "al": "Tibi Et Igni",
+"ok": true,
 "y": 2014
 },
 "g0e3YXE4LhE": {
 "al": "A Pale White Dot",
+"ok": true,
 "y": 2026
 },
 "g1TM_o5lslY": {
@@ -2685,6 +2778,7 @@
 },
 "g96NLNM-jAs": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "g9QqN74MZRE": {
@@ -2694,6 +2788,7 @@
 },
 "gBB1OJL-4Ew": {
 "al": "Roboticist",
+"chk": "2026-12-09",
 "y": 2027
 },
 "gCGYfG-Zggg": {
@@ -2722,10 +2817,12 @@
 },
 "gS_EjIhn3kI": {
 "al": "The Book of Suffering: Tome I",
+"ok": true,
 "y": 2015
 },
 "gZkYB81FeDc": {
 "al": "The Legacy",
+"ok": true,
 "y": 1987
 },
 "gkjn2MUMFuI": {
@@ -2757,6 +2854,7 @@
 },
 "h8YN7WVPiIQ": {
 "al": "Juggernaut: Omega",
+"chk": "2026-12-09",
 "y": 2015
 },
 "hAMQIvEtcJM": {
@@ -2779,6 +2877,7 @@
 },
 "hNaUw1huZeA": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "hVJ4rYjUgX4": {
@@ -2887,6 +2986,7 @@
 },
 "jFK-eE9eq88": {
 "al": "Angelus Apatrida",
+"chk": "2026-12-09",
 "y": 2021
 },
 "jIuhjVPPxeg": {
@@ -2961,6 +3061,7 @@
 },
 "k3Ziiq5-WoA": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "k7tZ8gcrJ3I": {
@@ -3019,6 +3120,7 @@
 },
 "kqycVKMyscw": {
 "al": "Into Oblivion",
+"ok": true,
 "y": 2026
 },
 "ksbX6a0hbmU": {
@@ -3043,6 +3145,7 @@
 },
 "l-0qJuuwBnk": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "l-d96an1-Ek": {
@@ -3135,6 +3238,7 @@
 },
 "mFm1xMoqk3s": {
 "al": "Periphery",
+"chk": "2026-12-09",
 "y": 2010
 },
 "mP0-1urIlb8": {
@@ -3149,6 +3253,7 @@
 },
 "mVnvgCw1ELQ": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2023
 },
 "mW7XuIpYTtc": {
@@ -3168,6 +3273,7 @@
 },
 "mltCRJBHgRA": {
 "al": "Ruination",
+"ok": true,
 "y": 2009
 },
 "muoHUavIyMU": {
@@ -3187,6 +3293,7 @@
 },
 "n4GdaMWCF8A": {
 "al": "Genesis",
+"ok": true,
 "y": 2007
 },
 "nOJHbpijw3o": {
@@ -3225,6 +3332,7 @@
 },
 "o5tpRVh-7mY": {
 "al": "From Hell I Rise",
+"chk": "2026-12-09",
 "y": 2024
 },
 "oFryS0Z6HBk": {
@@ -3234,6 +3342,7 @@
 },
 "oIvj-uYq9So": {
 "al": "Brotherhood of the Snake",
+"ok": true,
 "y": 2016
 },
 "oKdRLlOq9nU": {
@@ -3253,6 +3362,7 @@
 },
 "okjbuPE7OX8": {
 "al": "Periphery",
+"ok": true,
 "y": 2010
 },
 "olhYrs_ym2Q": {
@@ -3317,6 +3427,7 @@
 },
 "q6OlMWtZj88": {
 "al": "Doomsday for the Deceiver",
+"ok": true,
 "y": 1986
 },
 "q7baXE1MsC0": {
@@ -3361,6 +3472,7 @@
 },
 "qV9lk0XG_jc": {
 "al": "Wiseblood",
+"ok": true,
 "y": 1996
 },
 "qfbcI5UMGAs": {
@@ -3375,6 +3487,7 @@
 },
 "qqX-k2aFma0": {
 "al": "Periphery",
+"ok": true,
 "y": 2010
 },
 "r-2473dJONg": {
@@ -3419,6 +3532,7 @@
 },
 "rYYFEYtXiz8": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "raSPfWK_Hu8": {
@@ -3467,6 +3581,7 @@
 },
 "sI_PQZvz5js": {
 "al": "Fabulous Disaster",
+"ok": true,
 "y": 1989
 },
 "sONL6QUMR9E": {
@@ -3474,6 +3589,7 @@
 },
 "sRol89KtQ4s": {
 "al": "Escapegoat",
+"ok": true,
 "y": 2026
 },
 "sSjpH5aVQUk": {
@@ -3498,6 +3614,7 @@
 },
 "sf4oYHSBD4M": {
 "al": "Periphery IV: HAIL STAN",
+"ok": true,
 "y": 2019
 },
 "skVaKPQ72tA": {
@@ -3537,6 +3654,7 @@
 },
 "t04LQ1wl6hk": {
 "al": "Moon Healer",
+"ok": true,
 "y": 2024
 },
 "t0KUzIZggIs": {
@@ -3561,6 +3679,7 @@
 },
 "tEjAqCAJYpY": {
 "al": "Dark Roots of Earth",
+"ok": true,
 "y": 2012
 },
 "tJ8Mq65qzhQ": {
@@ -3584,6 +3703,7 @@
 },
 "te-G45J_t1o": {
 "al": "Enemy of God",
+"ok": true,
 "y": 2005
 },
 "tgptnrEOqt0": {
@@ -3622,6 +3742,7 @@
 },
 "u9NPfACzahM": {
 "al": "Sun Eater",
+"ok": true,
 "y": 2014
 },
 "u9dy4a4Xs5Y": {
@@ -3661,6 +3782,7 @@
 },
 "un0NJah2AzY": {
 "al": "An Insatiable Violence",
+"ok": true,
 "y": 2025
 },
 "up8taupsRwY": {
@@ -3767,6 +3889,7 @@
 },
 "wAsfTq7AMeY": {
 "al": "Demonocracy",
+"ok": true,
 "y": 2012
 },
 "wBzFgGn8g2Y": {
@@ -3884,6 +4007,7 @@
 },
 "y3QsTGT7ryo": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "y5L7dbYZ1gk": {
@@ -3913,6 +4037,7 @@
 },
 "yUg99Ryrk00": {
 "al": "Exhibit B: The Human Condition",
+"ok": true,
 "y": 2010
 },
 "yWmPpa5pjMk": {
@@ -3927,6 +4052,7 @@
 },
 "zD1jK3n7XI4": {
 "al": "The Book of Suffering: Tome II",
+"ok": true,
 "y": 2018
 },
 "zEpPPUh-nLE": {
@@ -3935,6 +4061,7 @@
 },
 "zGT1VuHt5ck": {
 "al": "Periphery II: This Time It’s Personal",
+"chk": "2026-12-09",
 "y": 2012
 },
 "zMAYyimekGk": {
@@ -3954,6 +4081,7 @@
 },
 "zgychWIo6UA": {
 "al": "Magma",
+"ok": true,
 "y": 2016
 },
 "zhasTtlEoLs": {
