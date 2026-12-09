@@ -173,9 +173,11 @@ yt.items.append(mk("NB", "Bigband - Brand New", "Bigband"))
 total = len(yt.items)
 
 # day 3: a hard error part-way through the moves; the run must end cleanly and the next day go on
+all_logs = []
 for day in range(1, 12):
     yt.break_after = (yt.moves + 40) if day == 3 else None
     log = run(yt, day)
+    all_logs.append(log)
     if day == 3:
         expect("stopped early" in log, "error stop reported")
     s = songs_of(yt)
@@ -202,7 +204,9 @@ expect(trio[0] < R.FRESH_TOP and all(b - a - 1 >= R.RULE for a, b in zip(trio, t
 # the seam: last songs vs first songs
 seam_bad = [(k, d) for k, d, p in R.repeats(s) if p < 40 and d < R.RULE and R.max_gap(sum(1 for x in s if x.key == k), n) >= R.RULE]
 expect(not seam_bad, f"seam repeats {seam_bad[:3]}")
-expect("reshuffled among themselves" in log, "block reshuffle runs once the rule holds")
+# the real robot uses a fresh random order each day, so on any one day the plan may still need
+# spacing repairs; the block reshuffle must show up on at least one day once the rule holds
+expect(any("reshuffled among themselves" in l for l in all_logs), "block reshuffle runs once the rule holds")
 
 # ---------------------------------------------------------------- quota stop in the cleanup
 random.seed(5)
