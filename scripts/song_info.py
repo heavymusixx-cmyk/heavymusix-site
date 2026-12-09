@@ -22,6 +22,7 @@ OUT = "show/songinfo.json"
 UA = "HeavyMusix/1.0 ( info@heavymusix.com )"
 MAX_LOOKUPS = 350   # about 9 minutes; the next daily runs finish the rest
 RETRY_DAYS = 30
+MAX_CONFIRMS = 120  # second-source checks per run (Apple asks for about 20 a minute)
 
 
 def norm(s):
@@ -81,6 +82,36 @@ def pick(recs, title, band):
     return {"al": best[1], "y": best[2]} if best[2] else {"al": best[1]}
 
 
+def norm_album(s):
+    s = re.sub(r"\s*[-(\[].*?(edition|remaster|deluxe|version|anniversary|expanded|bonus|single|ep)\b.*$", "", s or "", flags=re.I)
+    return norm(s)
+
+
+def confirm(s, have):
+    """Second source (owner's rule: album and year shown only once checked on a second source).
+    Apple's free iTunes Search API, independent of MusicBrainz: "ok" only when the same band and song
+    sit on the same album with the same year. Added Dec 9, 2026: 172 songs had a year that nothing
+    ever confirmed, so the scroll showed no year for them."""
+    url = "https://itunes.apple.com/search?" + urllib.parse.urlencode(
+        {"term": f"{s['n']} {s['t']}", "entity": "song", "limit": 25})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = json.load(r).get("results", [])
+    nt, nb, na = norm(s["t"]), norm(s["n"]), norm_album(have["al"])
+    for x in res:
+        if norm(x.get("trackName")) != nt:
+            continue
+        a = norm(x.get("artistName"))
+        if not a or (nb not in a and a not in nb):
+            continue
+        al = norm_album(x.get("collectionName"))
+        if not al or not na or (al != na and na not in al and al not in na):
+            continue
+        if year_of(x.get("releaseDate")) == have["y"]:
+            return True
+    return False
+
+
 def main():
     catalog = json.load(open(CATALOG, encoding="utf-8"))
     try:
@@ -118,6 +149,30 @@ def main():
         else:
             info[s["v"]] = {"miss": today.isoformat()}
         time.sleep(1.1)
+    # Second source for albums and years that are not confirmed yet.
+    checks = ok = 0
+    for s in catalog:
+        have = info.get(s.get("v") or "")
+        if checks >= MAX_CONFIRMS or not have or have.get("ok") or not have.get("al") or not have.get("y"):
+            continue
+        if have.get("chk"):
+            try:
+                if (today - dt.date.fromisoformat(have["chk"])).days < RETRY_DAYS:
+                    continue
+            except ValueError:
+                pass
+        checks += 1
+        try:
+            if confirm(s, have):
+                have["ok"] = True
+                have.pop("chk", None)
+                ok += 1
+            else:
+                have["chk"] = today.isoformat()   # no match on the second source: try again in 30 days
+        except Exception as e:
+            print(f"  second-source check failed for {s['n']} - {s['t']}: {e}")
+        time.sleep(3.2)
+    print(f"Second source: checked {checks}, confirmed {ok}")
     keep = {s["v"] for s in catalog}
     info = {k: v for k, v in info.items() if k in keep}
     with open(OUT, "w", encoding="utf-8") as f:
