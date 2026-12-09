@@ -847,6 +847,16 @@
       return r.text();
     }).then(function(html){
       var doc = new DOMParser().parseFromString(html, 'text/html');
+      /* Shortcut addresses (radio/, az/, join/, week/ ...) are tiny forwarding pages. Loaded in place their
+         forward never ran, so the menu's Radio button showed a blank "Continue" page while music played
+         (found Dec 9, 2026). Follow the forward in place instead, keeping any ?query and #hash. */
+      var rf = doc.querySelector('meta[http-equiv="refresh" i]'), rm = rf && /url=\s*([^;]+)/i.exec(rf.getAttribute('content') || '');
+      if (rm && (load.hops = (load.hops || 0) + 1) < 4){
+        var from = new URL(url, location.href), to = new URL(rm[1].trim(), from);
+        if (!to.search) to.search = from.search; if (!to.hash) to.hash = from.hash;
+        return load(to.href, push);
+      }
+      load.hops = 0;
       var d = dock();
       document.title = doc.title;
       document.body.className = doc.body.className;
@@ -857,6 +867,11 @@
         var sl = document.createElement('link'); sl.rel = 'stylesheet'; sl.href = nl.getAttribute('href');
         sl.onload = function(){ ol.remove(); }; ol.parentNode.insertBefore(sl, ol.nextSibling);
       }
+      /* Page-only styles (the <style> in a page's head, e.g. the Fair Deal calculator's boxes) come along too,
+         and the last page's are dropped. Without this the calculator opened unstyled from the menu while the
+         radio played (owner reported, Dec 9, 2026). */
+      Array.prototype.slice.call(document.head.querySelectorAll('style')).forEach(function(s){ s.remove(); });
+      Array.prototype.slice.call(doc.head.querySelectorAll('style')).forEach(function(s){ document.head.appendChild(document.importNode(s, true)); });
       var nb = document.getElementById('hmx-now'); if (nb) nb.remove();
       Array.prototype.slice.call(document.body.childNodes).forEach(function(n){ if (n !== d && n !== nb) n.remove(); });
       var scripts = [];
