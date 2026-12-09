@@ -28,8 +28,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/health_check.py
+      # A real browser taps every menu link, the shortcut addresses and the Fair Deal calculator,
+      # with the radio off and playing, on phone and computer sizes (added Dec 9, 2026).
+      - name: Click test
+        id: click
+        continue-on-error: true
+        run: |
+          pip install --quiet playwright
+          python scripts/click_test.py https://heavymusix.com
       - name: Open or update the alert
-        if: steps.check.outcome == 'failure'
+        if: steps.check.outcome == 'failure' || steps.click.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -37,7 +45,7 @@ jobs:
           if [ -n "$n" ]; then gh issue comment "$n" --body-file health_report.md
           else gh issue create --title "Site health problem" --body-file health_report.md; fi
       - name: Close the alert when healthy
-        if: steps.check.outcome == 'success'
+        if: steps.check.outcome == 'success' && steps.click.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
