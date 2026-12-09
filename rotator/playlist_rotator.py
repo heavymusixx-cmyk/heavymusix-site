@@ -538,6 +538,112 @@ def plan(playable, fresh, block_start, budget, rng, offsets=None):
     return target, None
 
 
+
+# ------------------------------------------------------------ quick repair (owner, Dec 9, 2026)
+REPAIR_REACH = 900   # how far (songs) a song may be moved to find it a better spot (whole playlist)
+REPAIR_SECONDS = 20  # time limit per run for the search (the YouTube moves come after)
+
+def repair_moves(order, gaps, budget, reach=REPAIR_REACH):
+    """Fixes the spacing rule with as FEW YouTube moves as possible: each move picks up ONE song
+    that sits too close to its band and drops it in the nearest spot where it fits, and is kept
+    only if the playlist ends up with fewer rule breaks than before. Unlike the full plan (which
+    can need 500+ moves and changes every day, so it never finished inside YouTube's daily
+    limit), every single move here is a finished improvement.
+    Returns ([(song, new position)], the order after those moves)."""
+    order, n, moves = list(order), len(order), []
+    if n < 3:
+        return moves, order
+    span = min(max(list(gaps.values()) + [0]), n - 1) + 1
+
+    def short(key_at, i):
+        """How many songs too close the song at i is to its band (0 = fine). Breaks by bands that
+        have room for the full 30-song gap weigh 10x, so they get fixed first; bands with too many
+        songs for it may end up one song short of their widest spacing to make room."""
+        k = key_at(i)
+        g = min(gaps.get(k, 0), n - 1)
+        for d in range(1, g + 1):
+            if key_at((i + d) % n) == k or key_at((i - d) % n) == k:
+                return (g - d + 1) * (10 if g >= RULE else 1)
+        return 0
+
+    tried, t0 = set(), time.time()
+    while len(moves) < budget and time.time() - t0 < REPAIR_SECONDS:
+        old_key = lambda x: order[x].key
+        offenders = sorted((i for i in range(n) if order[i].id not in tried and short(old_key, i)),
+                           key=lambda i: -short(old_key, i))          # worst first
+        if not offenders:
+            break
+        i = offenders[0]
+        s = order[i]
+        base = order[:i] + order[i + 1:]
+        g = min(gaps.get(s.key, 0), n - 1)
+        done = False
+        for d in range(1, reach + 1):
+            for j in (i - d, i + d):
+                if not 0 <= j < n:
+                    continue
+                # would s fit at j? (base[j-g..j-1] are the songs before it, base[j..j+g-1] after)
+                if any(base[(j + e) % (n - 1)].key == s.key for e in range(-g, g)):
+                    continue
+
+                def to_new(k, i=i, j=j):            # old position -> position after the move
+                    if k == i:
+                        return j
+                    if i < k <= j:
+                        return k - 1
+                    if j <= k < i:
+                        return k + 1
+                    return k
+
+                def to_old(k, i=i, j=j):            # position after the move -> old position
+                    if k == j:
+                        return i
+                    if i <= k < j:
+                        return k + 1
+                    if j < k <= i:
+                        return k - 1
+                    return k
+
+                new_key = lambda x: order[to_old(x)].key
+                olds = {(c + e) % n for c in (i, j) for e in range(-span, span + 1)}
+                olds |= {to_old((c + e) % n) for c in (i, j) for e in range(-span, span + 1)}
+                before = sum(short(old_key, k) for k in olds)
+                after = sum(short(new_key, to_new(k)) for k in olds)
+                if after < before:
+                    order, done = base[:j] + [s] + base[j:], True
+                    moves.append((s, j))
+                    break
+            if done:
+                break
+        if not done:
+            tried.add(s.id)          # no better spot anywhere: leave this one for another day
+    return moves, order
+
+
+def do_single_moves(yt, playlist_id, raw_by_id, moves, apply):
+    """Makes the repair moves on YouTube, one at a time. Returns (moves made, stop reason)."""
+    made = 0
+    for s, pos in moves:
+        if apply:
+            sn = raw_by_id[s.id]["snippet"]
+            try:
+                _retry(lambda: yt.playlistItems().update(part="snippet", body={
+                    "id": s.id,
+                    "snippet": {"playlistId": playlist_id,
+                                "resourceId": sn["resourceId"],
+                                "position": pos}}).execute())
+                time.sleep(0.5)
+            except Exception as e:
+                msg = str(e)
+                if "quota" in msg.lower():
+                    print("YouTube's daily limit was reached. It resets overnight; the next run continues.")
+                    return made, "quota"
+                print("YouTube refused a repair move, so the repair stopped here for today. Details: " + msg[:300])
+                return made, "error"
+        made += 1
+    return made, None
+
+
 # ------------------------------------------------------------ duplicate songs
 def find_duplicates(songs):
     """Groups copies of the same song: the same video twice, or the same band + the same song
@@ -937,9 +1043,31 @@ def main():
     # 3. today's top refresh (trades on the current order, done first), then the plan for the
     #    whole playlist and its moves (top first) with what is left of today's limit
     rng = random.Random()
+
+    # 3a. quick repair first (owner, Dec 9, 2026: same band "short spaced" in YouTube Music):
+    #     fix songs that sit too close to their band with one move each, before anything else
+    rgaps, _ = band_gaps(playable)
+    broken = rule_report(playable)["close"] > 0
+    fixes, fixed_order = repair_moves(playable, rgaps, budget // 3) if broken else ([], playable)
+    if fixes:
+        made, why = do_single_moves(yt, playlist_id, raw_by_id, fixes, a.apply)
+        budget -= made
+        print(f"Quick repair: {made} song(s) moved to a spot that keeps the band rule "
+              f"(one move each{'; stopped: ' + why if why else ''}).")
+        if a.apply:
+            current, raw_by_id = to_songs(fetch_items(yt, playlist_id))
+        else:                                   # preview: every move counts as made
+            current = fixed_order + [x for x in current if not x.playable]
+        playable = [x for x in current if x.playable]
+        print_report("AFTER the quick repair", rule_report(playable))
     topped = {i: d for i, d in (mem.get("topped", {}) if mem else {}).items() if i in now_ids}
     top = []
-    if a.top > 0 and not first_run and budget >= 4:
+    behind = count_moves([x.id for x in playable],
+                         [x.id for x in space_out(pin_fresh(playable, fresh), band_gaps(playable)[0],
+                                                  offsets=dict(offsets))]) > budget
+    if behind and a.top > 0:
+        print("Top refresh skipped today: the re-spacing plan is still catching up, so it gets the moves.")
+    if a.top > 0 and not first_run and budget >= 4 and not behind:
         picks, refreshed = top_refresh(playable, fresh, topped, rng, a.top)
         if picks and rule_report(refreshed)["avoidable"] <= rule_report(playable)["avoidable"]:
             trades = [(playable[p].id, song.id) for p, q, song in picks]
