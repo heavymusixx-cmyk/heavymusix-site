@@ -49,6 +49,7 @@ var SHOWS = [
   {date:"2027-03-07", bands:"Haken, Thank You Scientist, Einar Solberg", venue:"Nile Theater", city:"Mesa"},
   {date:"2027-03-09", bands:"Currents, Vana, Novelists, Dreamwake", venue:"Marquee Theatre", city:"Tempe"},
   {date:"2027-03-10", bands:"Nile, Coroner, Syn Absence", venue:"Nile Theater", city:"Mesa"},
+  {date:"2027-03-15", bands:"Starset, Anberlin, Set It Off, Zero 9:36", venue:"The Van Buren", city:"Phoenix"},
   {date:"2027-03-21", bands:"Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan", venue:"The Van Buren", city:"Phoenix"},
   {date:"2027-03-23", bands:"The Plot In You, The Devil Wears Prada, 156/Silence", venue:"Arizona Financial Theatre", city:"Phoenix"},
   {date:"2027-03-30", bands:"Týr, Dynazty, Dominum, Edge of Paradise", venue:"Nile Theater", city:"Mesa"},

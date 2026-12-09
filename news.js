@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-09",
+    tag: "Tours",
+    title: "Milwaukee Metal Fest 2027 reveals its first wave: Meshuggah, Dying Fetus and Dethklok headline, with Testament, Soulfly and a two-set Bloodbath",
+    text: [
+      "Milwaukee Metal Fest has named the first big wave of its 2027 bill. Meshuggah headline Friday, May 14, Dying Fetus top Saturday, May 15, and Dethklok close the weekend on Sunday, May 16, at The Rave/Eagles Club in Milwaukee, with a pre-party at the X-Ray Arcade on Thursday, May 13.",
+      "Testament join Meshuggah on Friday. Saturday brings Overkill, Soulfly and Helmet, and Sunday has Fear Factory, YOB and Blood Incantation as direct support to Dethklok. Bloodbath's exclusive U.S. appearance comes with two sets, one on Saturday and one on Sunday.",
+      "Close to 40 acts are on the poster so far, with more to be added to every day. Weekend passes are on sale now, and single-day tickets are coming soon.",
+      "Source: Milwaukee Metal Fest, KNAC"
+    ]
+  },
+  {
+    date: "2026-12-09",
+    tag: "Arizona",
+    title: "Coming to Arizona: Starset open their 2027 \"Revelations\" tour at Phoenix's Van Buren on March 15, with Anberlin, Set It Off and Zero 9:36",
+    text: [
+      "Starset start their spring 2027 U.S. headline tour in Arizona: Monday, March 15 at The Van Buren in Phoenix. Anberlin, Set It Off and Zero 9:36 are on every date.",
+      "The tour backs \"Revelations\", the album Starset released last week, and the band are known for big, cinematic, space-themed heavy rock shows. From Phoenix the run heads to Los Angeles, Portland, Seattle, Denver, Chicago, Brooklyn, Atlanta and Texas, with 24 dates announced so far, ending in Detroit on April 24.",
+      "The artist presale starts today, December 9, at 10 a.m. local time, and general tickets go on sale Friday, December 11, at 10 a.m. local time.",
+      "Source: Metal Injection, Theprp.com, Live Nation"
+    ]
+  },
+  {
+    date: "2026-12-09",
+    tag: "World",
+    title: "Norway's Old Man's Child sign with Napalm Records for their first album since 2009, and book a fall 2027 European tour with Septicflesh",
+    text: [
+      "Old Man's Child, the Norwegian black metal band led by Galder, have signed with Napalm Records. Their eighth album will be the first since \"Slaves of the World\" in 2009, and Galder plans to record it this winter for a 2027 release.",
+      "Galder left Dimmu Borgir in 2024 and made Old Man's Child his main focus again. Napalm say the band have seven albums behind them and point to \"The Pagan Prosperity\" as a classic.",
+      "On the road, Old Man's Child co-headline 25 European and UK shows with Septicflesh from October 20 in Hamburg to November 20 in Bremen, with Hellripper opening, including London, Berlin, Barcelona, Stockholm and Oslo. Summer 2027 festival stops include Sátan in Iceland, Baden in Blut in Germany, Beyond the Gates in Bergen and Kaaosfestival in Finland.",
+      "Source: Knotfest, Theprp.com, The MetalList"
+    ]
+  },
+  {
+    date: "2026-12-09",
+    tag: "Throwback",
+    title: "On this day in metal: Dennis Dunaway, bassist of the original Alice Cooper band, is born (1946)",
+    text: [
+      "Dennis Dunaway was born on December 9, 1946, in Cottage Grove, Oregon, and his family moved to Phoenix when he was a small boy. At Phoenix's Cortez High School he teamed up with Vince Furnier and Glen Buxton, and the group they started there became the Alice Cooper band.",
+      "Dunaway played bass on the band's classic records and co-wrote songs like \"I'm Eighteen\" and \"School's Out\". In 2011 he went into the Rock and Roll Hall of Fame with his old bandmates.",
+      "It is one of Arizona's proudest metal roots: one of the genre's great shock-rock bands began with a few kids at a Phoenix high school.",
+      "Source: Wikipedia, I Love Heavy Metal Radio, Phoenix New Times"
+    ]
+  },
+  {
     date: "2026-12-08",
     tag: "Tours",
     title: "Ozzfest returns to the UK: Limp Bizkit, Architects, Rob Zombie and Spiritbox lead July 10, 2027 at Milton Keynes",

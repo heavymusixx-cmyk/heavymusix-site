@@ -160,9 +160,15 @@ var HISTORY = {
     {year: 2013, type: "Event", text: "Metallica play \"Freeze 'Em All\" in a dome at Argentina's Carlini Base in Antarctica, for about 120 people listening through headphones. It makes them the first band to play all seven continents, all in one year.", band: "metallica", source: "Wikipedia, Loudwire"}
   ],
   "12-09": [
-    {year: 1946, type: "Born", text: "Dennis Dunaway is born in Cottage Grove, Oregon. As the original Alice Cooper bassist he co-wrote \"I'm Eighteen\" and \"School's Out\", and joined the Rock and Roll Hall of Fame with his bandmates in 2011.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1946, type: "Born", text: "Dennis Dunaway is born in Cottage Grove, Oregon. As the original Alice Cooper bassist he co-wrote \"I'm Eighteen\" and \"School's Out\", and joined the Rock and Roll Hall of Fame with his bandmates in 2011. He grew up in Phoenix, Arizona, where he started the band with Vince Furnier and Glen Buxton at Cortez High School.", band: "", source: "Wikipedia, I Love Heavy Metal Radio, Phoenix New Times, Sick Things UK"},
     {year: 1976, type: "Album", text: "Y&T, then called Yesterday and Today, release their self-titled debut album.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 2002, type: "Album", text: "Sacrificium release their debut album \"Cold Black Piece of Flesh\".", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 2021, type: "Event", text: "Arch Enemy release \"House of Mirrors\", another new single, a day after its radio premiere on SiriusXM's Liquid Metal.", band: "arch-enemy", source: "Blabbermouth, Dark Art Conspiracy"}
+  ],
+  "12-10": [
+    {year: 1959, type: "Born", text: "Wolf Hoffmann is born in Mainz, West Germany. Accept's guitarist since 1976, he has played in every lineup of the band and co-wrote most of its songs.", band: "accept", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1967, type: "Born", text: "Messiah Marcolin is born in Ronneby, Sweden. The robed singer fronted Candlemass on \"Nightfall\", \"Ancient Dreams\" and \"Tales of Creation\".", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1967, type: "Born", text: "Guitarist Shannon Hamm is born. He played on Death's final album \"The Sound of Perseverance\" (1998) and on Control Denied's \"The Fragile Art of Existence\" (1999).", band: "death", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2007, type: "Event", text: "Led Zeppelin play their first full concert in 19 years at London's O2 Arena, a tribute to Atlantic Records founder Ahmet Ertegun, with Jason Bonham on drums in place of his late father John.", band: "", source: "Wikipedia, Metal Odyssey"}
   ]
 };
