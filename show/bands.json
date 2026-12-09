@@ -2257,31 +2257,139 @@
    {
     "t": "Enter the Grave",
     "y": 2007,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Matt Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Ol Drake",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Alexander",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Infected Nations",
     "y": 2009,
-    "rd": "2009-09-21"
+    "rd": "2009-09-21",
+    "m": [
+     {
+      "n": "Matt Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Ol Drake",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Alexander",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Five Serpent's Teeth",
     "y": 2011,
-    "rd": "2011-09-26"
+    "rd": "2011-09-26",
+    "m": [
+     {
+      "n": "Matt Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Ol Drake",
+      "r": "guitar"
+     },
+     {
+      "n": "Joel Graham",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Skull",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Matt Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Ol Drake",
+      "r": "guitar"
+     },
+     {
+      "n": "Joel Graham",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hell Unleashed",
     "y": 2021,
-    "rd": "2021-04-30"
+    "rd": "2021-04-30",
+    "m": [
+     {
+      "n": "Ol Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Adam Smith",
+      "r": "guitar"
+     },
+     {
+      "n": "Joel Graham",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Unknown",
     "y": 2023,
-    "rd": "2023-07-14"
+    "rd": "2023-07-14",
+    "m": [
+     {
+      "n": "Ol Drake",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Adam Smith",
+      "r": "guitar"
+     },
+     {
+      "n": "Joel Graham",
+      "r": "bass"
+     },
+     {
+      "n": "Ben Carter",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -2302,37 +2410,213 @@
    {
     "t": "Lightning to the Nations",
     "y": 1980,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sean Harris",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Colin Kimberley",
+      "r": "bass"
+     },
+     {
+      "n": "Duncan Scott",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Borrowed Time",
     "y": 1982,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sean Harris",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Colin Kimberley",
+      "r": "bass"
+     },
+     {
+      "n": "Duncan Scott",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Canterbury",
     "y": 1983,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sean Harris",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Colin Kimberley",
+      "r": "bass"
+     },
+     {
+      "n": "Mervyn Goldsworthy",
+      "r": "bass"
+     },
+     {
+      "n": "Duncan Scott",
+      "r": "drums"
+     },
+     {
+      "n": "Robbie France",
+      "r": "drums"
+     },
+     {
+      "n": "Jamie Lane",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Death and Progress",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Sean Harris",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Vuckovic",
+      "r": "bass"
+     },
+     {
+      "n": "Karl Wilcox",
+      "r": "drums"
+     },
+     {
+      "n": "Eddie Moohan",
+      "r": "bass (guest)"
+     }
+    ]
    },
    {
     "t": "All Will Be Revealed",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Nick Tart",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Adrian Mills",
+      "r": "guitar"
+     },
+     {
+      "n": "Eddie Moohan",
+      "r": "bass"
+     },
+     {
+      "n": "Karl Wilcox",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "What's in Your Head?",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Nick Tart",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy Abberley",
+      "r": "guitar"
+     },
+     {
+      "n": "Eddie \"Chaos\" Moohan",
+      "r": "bass"
+     },
+     {
+      "n": "Karl Wilcox",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Diamond Head",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Rasmus Bom Andersen",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy \"Abbz\" Abberley",
+      "r": "guitar"
+     },
+     {
+      "n": "Eddie \"Chaos\" Moohan",
+      "r": "bass"
+     },
+     {
+      "n": "Karl Wilcox",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Coffin Train",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Rasmus Bom Andersen",
+      "r": "vocals"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy \"Abbz\" Abberley",
+      "r": "guitar"
+     },
+     {
+      "n": "Dean Ashton",
+      "r": "bass"
+     },
+     {
+      "n": "Karl Wilcox",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -3631,30 +3915,78 @@
    {
     "t": "The Menace",
     "y": 2011,
-    "rd": "2011-09-26"
+    "rd": "2011-09-26",
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Rise... Then Rest",
-    "y": 2013
+    "y": 2013,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "From Blue to Black",
     "y": 2016,
-    "rd": "2016-03-18"
+    "rd": "2016-03-18",
+    "m": [
+     {
+      "n": "Julián Baz",
+      "r": "vocals"
+     },
+     {
+      "n": "Albert Requena",
+      "r": "guitar"
+     },
+     {
+      "n": "Marc Busqué",
+      "r": "guitar"
+     },
+     {
+      "n": "Dani Ramis",
+      "r": "bass"
+     },
+     {
+      "n": "Javi Carrión",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Against the Odds",
-    "y": 2018
+    "y": 2018,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Sessions #1: American Thrash",
     "y": 2019,
-    "rd": "2019-11-08"
+    "rd": "2019-11-08",
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Full HD",
     "y": 2022,
-    "rd": "2022-04-15"
+    "rd": "2022-04-15",
+    "m": [
+     {
+      "n": "Julián Baz",
+      "r": "vocals"
+     },
+     {
+      "n": "Albert Requena",
+      "r": "guitar"
+     },
+     {
+      "n": "Marc Busqué",
+      "r": "guitar"
+     },
+     {
+      "n": "Pla Vinseiro",
+      "r": "bass"
+     },
+     {
+      "n": "Javi Carrión",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -6485,16 +6817,58 @@
     "t": "Bionic Swarm",
     "y": 2021,
     "rd": "2021-03-26",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Laurens Houvast",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank te Riet",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Marco Prij",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Silent Call (EP)",
-    "y": 2023
+    "y": 2023,
+    "m": [
+     {
+      "n": "Laurens Houvast",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank te Riet",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Marco Prij",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Celestial Death",
     "y": 2025,
-    "rd": "2025-03-07"
+    "rd": "2025-03-07",
+    "m": [
+     {
+      "n": "Laurens Houvast",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Frank te Riet",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Marco Prij",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -9120,19 +9494,89 @@
   "albums": [
    {
     "t": "At The Walls",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Knox Colby",
+      "r": "vocals"
+     },
+     {
+      "n": "Zach Monahan",
+      "r": "guitar"
+     },
+     {
+      "n": "Will Wagstaff",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Ethan Gensurowsky",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Bishop",
+      "r": "drums"
+     },
+     {
+      "n": "Isaac Hullinger",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Kill Grid",
     "y": 2021,
     "rd": "2021-03-12",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Knox Colby",
+      "r": "vocals"
+     },
+     {
+      "n": "Zach Monahan",
+      "r": "guitar"
+     },
+     {
+      "n": "Will Wagstaff",
+      "r": "guitar"
+     },
+     {
+      "n": "Ethan Gensurowsky",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Bishop",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "War Remains",
     "y": 2023,
     "rd": "2023-04-28",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Knox Colby",
+      "r": "vocals"
+     },
+     {
+      "n": "Zach Monahan",
+      "r": "guitar"
+     },
+     {
+      "n": "Will Wagstaff",
+      "r": "guitar"
+     },
+     {
+      "n": "Ethan Gensurowsky",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Bishop",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -9159,7 +9603,25 @@
     "t": "Atrocities from Beyond",
     "y": 2017,
     "rd": "2017-01-27",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Diogo Santana",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Marco Martins",
+      "r": "guitar"
+     },
+     {
+      "n": "Flávio Pereira",
+      "r": "bass"
+     },
+     {
+      "n": "Tiago Correia",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Quiescence",
@@ -9171,7 +9633,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official": "https://www.analepsy.pt/",
+  "official_ok": true
  },
  "cryptopsy": {
   "name": "Cryptopsy",
@@ -11925,62 +12389,458 @@
   "albums": [
    {
     "t": "The Principle of Evil Made Flesh",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Ryan",
+      "r": "guitar"
+     },
+     {
+      "n": "Robin Graves",
+      "r": "bass"
+     },
+     {
+      "n": "Benjamin Ryan",
+      "r": "keyboards"
+     },
+     {
+      "n": "Nicholas Barker",
+      "r": "drums"
+     },
+     {
+      "n": "Soror Proselenos",
+      "r": "cello (guest)"
+     }
+    ]
    },
    {
     "t": "Dusk... and Her Embrace",
     "y": 1996,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Stuart Anstis",
+      "r": "guitar"
+     },
+     {
+      "n": "Gian Pyres",
+      "r": "guitar"
+     },
+     {
+      "n": "Robin Graves",
+      "r": "bass"
+     },
+     {
+      "n": "Damien Gregori",
+      "r": "keyboards"
+     },
+     {
+      "n": "Nicholas Barker",
+      "r": "drums"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Cruelty and the Beast",
     "y": 1998,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Stuart Anstis",
+      "r": "guitar"
+     },
+     {
+      "n": "Gian Pyres",
+      "r": "guitar"
+     },
+     {
+      "n": "Robin Graves",
+      "r": "bass"
+     },
+     {
+      "n": "Lecter",
+      "r": "keyboards"
+     },
+     {
+      "n": "Nicholas Barker",
+      "r": "drums"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Midian",
-    "y": 2000
+    "y": 2000,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Gian Pyres",
+      "r": "guitar"
+     },
+     {
+      "n": "Robin Graves",
+      "r": "bass"
+     },
+     {
+      "n": "Martin Powell",
+      "r": "keyboards"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     },
+     {
+      "n": "Andy Nice",
+      "r": "cello (guest)"
+     }
+    ]
    },
    {
     "t": "Damnation and a Day",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Powell",
+      "r": "keyboards, guitar"
+     },
+     {
+      "n": "Dave Pybus",
+      "r": "bass"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Nymphetamine",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "James McIlroy",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Powell",
+      "r": "keyboards, guitar"
+     },
+     {
+      "n": "Dave Pybus",
+      "r": "bass"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Thornography",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Charles Hedger",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Pybus",
+      "r": "bass"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     },
+     {
+      "n": "Mark Newby-Robson",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Christopher Jon",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Laura Reid",
+      "r": "cello (guest)"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "backing vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Godspeed on the Devil's Thunder",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Pybus",
+      "r": "bass"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums"
+     },
+     {
+      "n": "Mark Newby-Robson",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Sarah Jezebel Deva",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Darkly, Darkly, Venus Aversa",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "James McIlroy",
+      "r": "guitar"
+     },
+     {
+      "n": "Dave Pybus",
+      "r": "bass"
+     },
+     {
+      "n": "Ashley Ellyllon",
+      "r": "keyboards"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums"
+     },
+     {
+      "n": "Andy James",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "The Manticore and Other Horrors",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Allender",
+      "r": "guitar"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums"
+     },
+     {
+      "n": "Daniel Firth",
+      "r": "bass (guest)"
+     }
+    ]
    },
    {
     "t": "Hammer of the Witches",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Shaw",
+      "r": "guitar"
+     },
+     {
+      "n": "Ashok",
+      "r": "guitar"
+     },
+     {
+      "n": "Daniel Firth",
+      "r": "bass"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums"
+     },
+     {
+      "n": "Lindsay Schoolcraft",
+      "r": "vocals"
+     }
+    ]
    },
    {
     "t": "Cryptoriana – The Seductiveness of Decay",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Shaw",
+      "r": "guitar"
+     },
+     {
+      "n": "Ashok",
+      "r": "guitar"
+     },
+     {
+      "n": "Daniel Firth",
+      "r": "bass"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums, keyboards"
+     },
+     {
+      "n": "Lindsay Schoolcraft",
+      "r": "vocals"
+     }
+    ]
    },
    {
     "t": "Existence Is Futile",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Shaw",
+      "r": "guitar"
+     },
+     {
+      "n": "Ashok",
+      "r": "guitar"
+     },
+     {
+      "n": "Daniel Firth",
+      "r": "bass"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums, keyboards"
+     },
+     {
+      "n": "Anabelle Iratni",
+      "r": "keyboards, vocals"
+     }
+    ]
    },
    {
     "t": "The Screaming of the Valkyries",
     "y": 2025,
-    "rd": "2025-03-21"
+    "rd": "2025-03-21",
+    "m": [
+     {
+      "n": "Dani Filth",
+      "r": "vocals"
+     },
+     {
+      "n": "Ashok",
+      "r": "guitar"
+     },
+     {
+      "n": "Donny Burbage",
+      "r": "guitar"
+     },
+     {
+      "n": "Daniel Firth",
+      "r": "bass"
+     },
+     {
+      "n": "Zoe Marie Federoff",
+      "r": "keyboards, vocals"
+     },
+     {
+      "n": "Marthus",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -12149,7 +13009,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-29",
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-05",
+  "official_tried": "2026-12-09"
  },
  "death": {
   "name": "Death",
@@ -13256,7 +14117,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-09"
  },
  "designing-creation": {
   "name": "Designing Creation",
@@ -13317,7 +14179,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-09"
  },
  "fear-factory": {
   "name": "Fear Factory",
@@ -14587,28 +15450,152 @@
     "t": "Calculating Infinity",
     "y": 1999,
     "rd": "1999-09-28",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Dimitri Minakakis",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar, bass, keyboards"
+     },
+     {
+      "n": "Brian Benoit",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Pennie",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Miss Machine",
     "y": 2004,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Greg Puciato",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian Benoit",
+      "r": "guitar"
+     },
+     {
+      "n": "Liam Wilson",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Pennie",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Ire Works",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Greg Puciato",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Liam Wilson",
+      "r": "bass"
+     },
+     {
+      "n": "Gil Sharone",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Option Paralysis",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Greg Puciato",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeff Tuttle",
+      "r": "guitar"
+     },
+     {
+      "n": "Liam Wilson",
+      "r": "bass"
+     },
+     {
+      "n": "Billy Rymer",
+      "r": "drums"
+     },
+     {
+      "n": "Mike Garson",
+      "r": "piano (guest)"
+     }
+    ]
    },
    {
     "t": "One of Us Is the Killer",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Greg Puciato",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar"
+     },
+     {
+      "n": "Liam Wilson",
+      "r": "bass"
+     },
+     {
+      "n": "Billy Rymer",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Dissociation",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Greg Puciato",
+      "r": "vocals"
+     },
+     {
+      "n": "Ben Weinman",
+      "r": "guitar"
+     },
+     {
+      "n": "Kevin Antreassian",
+      "r": "guitar"
+     },
+     {
+      "n": "Liam Wilson",
+      "r": "bass"
+     },
+     {
+      "n": "Billy Rymer",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -20351,41 +21338,101 @@
   "albums": [
    {
     "t": "Feared",
-    "y": 2010
+    "y": 2010,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Rejects",
-    "y": 2011
+    "y": 2011,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Refeared",
-    "y": 2012
+    "y": 2012,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Furor Incarnatus",
-    "y": 2013
+    "y": 2013,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Vinter",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Mario Ramos",
+      "r": "vocals"
+     },
+     {
+      "n": "Ola Englund",
+      "r": "guitar"
+     },
+     {
+      "n": "Jocke Skog",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Talley",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Synder",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Mario Ramos",
+      "r": "vocals"
+     },
+     {
+      "n": "Ola Englund",
+      "r": "guitar"
+     },
+     {
+      "n": "Jocke Skog",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Talley",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Reborn",
-    "y": 2016
+    "y": 2016,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Svart",
     "y": 2017,
-    "rd": "2017-12-08"
+    "rd": "2017-12-08",
+    "m": [
+     {
+      "n": "Mario Ramos",
+      "r": "vocals"
+     },
+     {
+      "n": "Ola Englund",
+      "r": "guitar"
+     },
+     {
+      "n": "Jocke Skog",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Talley",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-09"
  },
  "dr-living-dead": {
   "name": "Dr. Living Dead",
@@ -20508,23 +21555,105 @@
    {
     "t": "Angel Witch",
     "y": 1980,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Kevin Heybourne",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Kevin Riddles",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Hogg",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Screamin' n' Bleedin'",
-    "y": 1985
+    "y": 1985,
+    "m": [
+     {
+      "n": "Dave Tattum",
+      "r": "vocals"
+     },
+     {
+      "n": "Kevin Heybourne",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Gordelier",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Hogg",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Frontal Assault",
-    "y": 1986
+    "y": 1986,
+    "m": [
+     {
+      "n": "Dave Tattum",
+      "r": "vocals"
+     },
+     {
+      "n": "Kevin Heybourne",
+      "r": "guitar"
+     },
+     {
+      "n": "Peter Gordelier",
+      "r": "bass"
+     },
+     {
+      "n": "Spencer Hollman",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "As Above, So Below",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Kevin Heybourne",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Will Palmer",
+      "r": "bass"
+     },
+     {
+      "n": "Andrew Prestidge",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Angel of Light",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Kevin Heybourne",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Jimmy Martin",
+      "r": "guitar"
+     },
+     {
+      "n": "Will Palmer",
+      "r": "bass"
+     },
+     {
+      "n": "Fredrik Jansson Punkka",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -21625,22 +22754,82 @@
   "albums": [
    {
     "t": "The Afterthought Ecstasy (EP)",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Phil Tougas",
+      "r": "guitar, bass, drum programming"
+     },
+     {
+      "n": "Gabriel Brault-Pilon",
+      "r": "guitar, bass, drum programming"
+     },
+     {
+      "n": "David Alexandre Brault-Pilon",
+      "r": "vocals"
+     }
+    ]
    },
    {
     "t": "Dasein",
     "y": 2016,
-    "rd": "2016-05-20"
+    "rd": "2016-05-20",
+    "m": [
+     {
+      "n": "David Alexandre Brault-Pilon",
+      "r": "vocals"
+     },
+     {
+      "n": "Phil Tougas",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Gabriel Brault-Pilon",
+      "r": "guitar"
+     },
+     {
+      "n": "Vincent Savary",
+      "r": "bass"
+     },
+     {
+      "n": "Troy Fullerton",
+      "r": "drums (guest)"
+     }
+    ]
    },
    {
     "t": "Gloire Éternelle",
     "y": 2021,
-    "rd": "2021-10-29"
+    "rd": "2021-10-29",
+    "m": [
+     {
+      "n": "David AB",
+      "r": "vocals"
+     },
+     {
+      "n": "Phil Tougas",
+      "r": "guitar, vocals, keyboards"
+     },
+     {
+      "n": "Nick \"Thriller\" Miller",
+      "r": "guitar"
+     },
+     {
+      "n": "Dominic \"Forest\" Lapointe",
+      "r": "bass"
+     },
+     {
+      "n": "Nicholas \"Le Fou\" Wells",
+      "r": "drums, vocals"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-12-08"
+  "country_checked": "2026-12-08",
+  "official": "https://firstfragmentqc.bandcamp.com",
+  "official_ok": true
  },
  "symphony-x": {
   "name": "Symphony X",
@@ -22233,7 +23422,9 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-12-08"
+  "country_checked": "2026-12-08",
+  "official": "https://www.mentalcrueltyofficial.com/",
+  "official_ok": true
  },
  "archspire": {
   "name": "Archspire",
@@ -23409,7 +24600,8 @@
   "albums": [
    {
     "t": "Šesėlių Vedami",
-    "y": 2020
+    "y": 2020,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "NIL",
@@ -23420,7 +24612,29 @@
     "t": "Ydos",
     "y": 2026,
     "rd": "2026-08-28",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Agni",
+      "r": "vocals"
+     },
+     {
+      "n": "Yaga",
+      "r": "guitar, electronics"
+     },
+     {
+      "n": "Mazvis",
+      "r": "guitar"
+     },
+     {
+      "n": "Sime",
+      "r": "bass"
+     },
+     {
+      "n": "Titas",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -23560,11 +24774,13 @@
    {
     "t": "Burn Eternal",
     "y": 2027,
-    "rd": "2027-02-26"
+    "rd": "2027-02-26",
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-08"
+  "tour_checked": "2026-12-08",
+  "official_tried": "2026-12-09"
  },
  "distant": {
   "name": "DISTANT",
@@ -23597,12 +24813,14 @@
    },
    {
     "t": "Fashionably Late",
-    "y": 2013
+    "y": 2013,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Just Like You",
     "y": 2015,
-    "rd": "2015-02-24"
+    "rd": "2015-02-24",
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Coming Home",
@@ -23634,7 +24852,8 @@
     "t": "Popular Monster",
     "y": 2024,
     "rd": "2024-08-16",
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [],
@@ -24542,11 +25761,30 @@
    {
     "t": "Blindside",
     "y": 2024,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sean Sterling",
+      "r": "vocals"
+     },
+     {
+      "n": "Ethan Kahn",
+      "r": "guitar"
+     },
+     {
+      "n": "Sebastian De Avila",
+      "r": "bass"
+     },
+     {
+      "n": "Cameron Cottrell",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Rise to Fall (EP)",
-    "y": 2026
+    "y": 2026,
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [],
@@ -24569,29 +25807,161 @@
    {
     "t": "Forbidden Evil",
     "y": 1988,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Russ Anderson",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Glen Alvelais",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Twisted into Form",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Russ Anderson",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Calvert",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Paul Bostaph",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Distortion",
-    "y": 1994
+    "y": 1994,
+    "m": [
+     {
+      "n": "Russ Anderson",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Calvert",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Steve Jacobs",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Green",
-    "y": 1997
+    "y": 1997,
+    "m": [
+     {
+      "n": "Russ Anderson",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Calvert",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Steve Jacobs",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Omega Wave",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Russ Anderson",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Smyth",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Mark Hernandez",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Forbidden",
     "y": 2026,
-    "rd": "2026-10-23"
+    "rd": "2026-10-23",
+    "m": [
+     {
+      "n": "Norman Skinner",
+      "r": "vocals"
+     },
+     {
+      "n": "Craig Locicero",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeremy Von Epp",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Camacho",
+      "r": "bass"
+     },
+     {
+      "n": "Chris Kontos",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -24892,30 +26262,99 @@
    },
    {
     "t": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
-    "y": 2010
+    "y": 2010,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Sempiternal",
     "y": 2013,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Oliver Sykes",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Malia",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Kean",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Nicholls",
+      "r": "drums"
+     },
+     {
+      "n": "Jordan Fish",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "That's the Spirit",
     "y": 2015,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Oliver Sykes",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Malia",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Kean",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Nicholls",
+      "r": "drums"
+     },
+     {
+      "n": "Jordan Fish",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Amo",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Oliver Sykes",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Malia",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Kean",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Nicholls",
+      "r": "drums"
+     },
+     {
+      "n": "Jordan Fish",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Post Human: Nex Gen",
-    "y": 2024
+    "y": 2024,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Count Your Blessings | Repented",
     "y": 2026,
-    "rd": "2026-07-10"
+    "rd": "2026-07-10",
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [
@@ -25355,7 +26794,8 @@
    {
     "t": "UNLIMITED (EP)",
     "y": 2026,
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [
@@ -27391,7 +28831,29 @@
    },
    {
     "t": "Ruin",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Sam Carter",
+      "r": "vocals"
+     },
+     {
+      "n": "Tom Searle",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Hillier-Brook",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Dan Searle",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hollow Crown",
@@ -27447,7 +28909,29 @@
    },
    {
     "t": "Daybreaker",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Sam Carter",
+      "r": "vocals"
+     },
+     {
+      "n": "Tom Searle",
+      "r": "guitar"
+     },
+     {
+      "n": "Tim Hillier-Brook",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Dan Searle",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Lost Forever // Lost Together",
@@ -27527,7 +29011,29 @@
    },
    {
     "t": "For Those That Wish to Exist",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Sam Carter",
+      "r": "vocals"
+     },
+     {
+      "n": "Josh Middleton",
+      "r": "guitar"
+     },
+     {
+      "n": "Adam Christianson",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Dan Searle",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Classic Symptoms of a Broken Spirit",
@@ -27559,7 +29065,25 @@
    {
     "t": "The Sky, the Earth & All Between",
     "y": 2025,
-    "rd": "2025-02-28"
+    "rd": "2025-02-28",
+    "m": [
+     {
+      "n": "Sam Carter",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Christianson",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Dean",
+      "r": "bass"
+     },
+     {
+      "n": "Dan Searle",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -29160,7 +30684,8 @@
     "venue": "Slam Dunk Festival South (Hatfield Park)"
    }
   ],
-  "tour_checked": "2026-12-06"
+  "tour_checked": "2026-12-06",
+  "official_tried": "2026-12-09"
  },
  "comeback-kid": {
   "name": "Comeback Kid",
@@ -30059,7 +31584,21 @@
    },
    {
     "t": "Extol",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Peter Espevoll",
+      "r": "vocals"
+     },
+     {
+      "n": "Ole Børud",
+      "r": "guitar, bass, vocals"
+     },
+     {
+      "n": "David Husvik",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Aura of Decay",
@@ -30883,7 +32422,9 @@
   ],
   "country_checked": "2026-12-08",
   "official": "https://www.facebook.com/lowestcreature",
-  "official_ok": true
+  "official_ok": true,
+  "tour": [],
+  "tour_checked": "2026-12-09"
  },
  "pest-control": {
   "name": "Pest Control",
@@ -30908,6 +32449,14 @@
    }
   ],
   "country_checked": "2026-12-08",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "tour": [
+   {
+    "d": "2027-08-08",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Bloodstock Open Air"
+   }
+  ],
+  "tour_checked": "2026-12-09"
  }
 }
