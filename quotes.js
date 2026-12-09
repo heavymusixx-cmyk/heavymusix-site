@@ -42,7 +42,11 @@ var QUOTES = [
   {who:"Dave Murray", of:"Iron Maiden", band:"iron-maiden", q:"We still have that excitement and adrenaline when we go on stage.",
    src:"MusicRadar", y:2025, check:"MusicRadar interview (Paul Elliott, Feb 2025); Blabbermouth report (Feb 21, 2025)"},
   {who:"Gary Holt", of:"Slayer", band:"slayer", q:"The experience was magical. It was awesome.",
-   src:"Loudwire", y:2024, check:"Loudwire / Full Metal Jackie interview (Nov 18, 2024); Blabbermouth report (Dec 17, 2024)"}
+   src:"Loudwire", y:2024, check:"Loudwire / Full Metal Jackie interview (Nov 18, 2024); Blabbermouth report (Dec 17, 2024)"},
+  {who:"Brian Eschbach", of:"The Black Dahlia Murder", band:"the-black-dahlia-murder", q:"We were friends out there, just doing it, living a dream.",
+   src:"Loudwire", y:2025, check:"Loudwire / Full Metal Jackie interview (Mar 3, 2025); Metal Injection report"},
+  {who:"Mario Duplantier", of:"Gojira", band:"gojira", q:"That was when I decided I wanted to play drums.",
+   src:"Metal Hammer", y:2021, check:"Metal Hammer feature (Rich Hobson, Jun 2021, on Louder); Blabbermouth report (Jun 14, 2021)"}
 ];
 
 function quoteOfDay() {

@@ -434,20 +434,41 @@
   "albums": [
    {
     "t": "Thrashing Your Brain (EP)",
-    "y": 2008
+    "y": 2008,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "MoshPirit",
-    "y": 2009
+    "y": 2009,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Viocracy",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Pol Luengo",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Oscar Reka",
+      "r": "guitar"
+     },
+     {
+      "n": "Carlos Leonardo",
+      "r": "bass"
+     },
+     {
+      "n": "Jose Rosendo",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-11-30",
+  "official_tried": "2026-12-08"
  },
  "spiritbox": {
   "name": "Spiritbox",
@@ -843,7 +864,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "nile": {
   "name": "Nile",
@@ -1221,7 +1243,9 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08",
+  "official": "https://www.facebook.com/TheZenithPassage",
+  "official_ok": true
  },
  "hannes-grossmann": {
   "name": "Hannes Grossmann",
@@ -1258,7 +1282,7 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08"
  },
  "anthrax": {
   "name": "Anthrax",
@@ -1811,46 +1835,224 @@
    {
     "t": "Dead in My Arms",
     "y": 2007,
-    "rd": "2007-07-12"
+    "rd": "2007-07-12",
+    "m_tried": "2026-12-08"
    },
    {
     "t": "The Diseased and the Poisoned",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Gudmunds",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums, keyboards"
+     }
+    ]
    },
    {
     "t": "Hell Chose Me",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Gudmunds",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Until I Feel Nothing",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Ryan Gudmunds",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Die Without Hope",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Lockrey",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Slow Death",
     "y": 2016,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Lockrey",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "World War X",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Jordan Lockrey",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums, keyboards"
+     }
+    ]
    },
    {
     "t": "Graveside Confessions",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Necromanteum",
-    "y": 2023
+    "y": 2023,
+    "m": [
+     {
+      "n": "Scott Lewis",
+      "r": "vocals"
+     },
+     {
+      "n": "Neal Tiemann",
+      "r": "guitar"
+     },
+     {
+      "n": "Cory Arford",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Calderon",
+      "r": "bass"
+     },
+     {
+      "n": "Shawn Cameron",
+      "r": "drums"
+     },
+     {
+      "n": "Tom Barber",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "More Than Misery",
     "y": 2026,
-    "rd": "2026-11-06"
+    "rd": "2026-11-06",
+    "m_tried": "2026-12-08"
    }
   ],
   "tour": [
@@ -4192,46 +4394,262 @@
   "albums": [
    {
     "t": "Adrenaline",
-    "y": 1995
+    "y": 1995,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Chi Cheng",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Around the Fur",
     "y": 1997,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Chi Cheng",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "audio effects (guest)"
+     }
+    ]
    },
    {
     "t": "White Pony",
     "y": 2000,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Chi Cheng",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, turntables"
+     }
+    ]
    },
    {
     "t": "Deftones",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Chi Cheng",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Saturday Night Wrist",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Chi Cheng",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Diamond Eyes",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Sergio Vega",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Koi No Yokan",
-    "y": 2012
+    "y": 2012,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Sergio Vega",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Gore",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Sergio Vega",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Ohms",
-    "y": 2020
+    "y": 2020,
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Sergio Vega",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    },
    {
     "t": "Private Music",
     "y": 2025,
-    "rd": "2025-08-22"
+    "rd": "2025-08-22",
+    "m": [
+     {
+      "n": "Chino Moreno",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Stephen Carpenter",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Sablan",
+      "r": "bass"
+     },
+     {
+      "n": "Abe Cunningham",
+      "r": "drums"
+     },
+     {
+      "n": "Frank Delgado",
+      "r": "keyboards, samples"
+     }
+    ]
    }
   ],
   "tour": [
@@ -6081,7 +6499,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "down": {
   "name": "Down",
@@ -7566,55 +7985,252 @@
   "albums": [
    {
     "t": "The Purity of Perversion",
-    "y": 1999
+    "y": 1999,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Engineering the Dead",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Niek Verstraete",
+      "r": "guitar"
+     },
+     {
+      "n": "Thijs de Cloedt",
+      "r": "guitar"
+     },
+     {
+      "n": "Koen Verstraete",
+      "r": "bass"
+     },
+     {
+      "n": "Frank Rosseau",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Goremageddon: The Saw and the Carnage Done",
     "y": 2003,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Thijs de Cloedt",
+      "r": "guitar"
+     },
+     {
+      "n": "Bart Vergaert",
+      "r": "guitar"
+     },
+     {
+      "n": "Frederic Vanmassenhove",
+      "r": "bass"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Archaic Abattoir",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Thijs de Cloedt",
+      "r": "guitar"
+     },
+     {
+      "n": "Bart Vergaert",
+      "r": "guitar"
+     },
+     {
+      "n": "Frederic Vanmassenhove",
+      "r": "bass"
+     },
+     {
+      "n": "Gilles Delecroix",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Slaughter & Apparatus: A Methodical Overture",
-    "y": 2007
+    "y": 2007,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Strychnine.213",
-    "y": 2008
+    "y": 2008,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Global Flatline",
     "y": 2012,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Eran Segal",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Wilson",
+      "r": "guitar"
+     },
+     {
+      "n": "J. B. van der Wal",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Necrotic Manifesto",
     "y": 2014,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Mendel bij de Leij",
+      "r": "guitar"
+     },
+     {
+      "n": "Danny Tunker",
+      "r": "guitar"
+     },
+     {
+      "n": "J. B. van der Wal",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Retrogore",
-    "y": 2016
+    "y": 2016,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Mendel bij de Leij",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Jekelis",
+      "r": "guitar"
+     },
+     {
+      "n": "J. B. van der Wal",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "TerrorVision",
-    "y": 2018
+    "y": 2018,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Mendel bij de Leij",
+      "r": "guitar"
+     },
+     {
+      "n": "Ian Jekelis",
+      "r": "guitar"
+     },
+     {
+      "n": "Stefano Franceschini",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "ManiaCult",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Ian Jekelis",
+      "r": "guitar"
+     },
+     {
+      "n": "Stefano Franceschini",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Vault of Horrors",
     "y": 2024,
-    "rd": "2024-03-15"
+    "rd": "2024-03-15",
+    "m": [
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals"
+     },
+     {
+      "n": "Ian Jekelis",
+      "r": "guitar"
+     },
+     {
+      "n": "Daníel Máni Konráðsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Stefano Franceschini",
+      "r": "bass"
+     },
+     {
+      "n": "Ken Bedene",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -8521,7 +9137,7 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08"
  },
  "analepsy": {
   "name": "Analepsy",
@@ -8536,7 +9152,8 @@
   "albums": [
    {
     "t": "Dehumanization by Supremacy (EP)",
-    "y": 2015
+    "y": 2015,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Atrocities from Beyond",
@@ -8548,7 +9165,8 @@
     "t": "Quiescence",
     "y": 2022,
     "rd": "2022-04-15",
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-08"
    }
   ],
   "tour": [],
@@ -9437,7 +10055,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "chronosphere": {
   "name": "Chronosphere",
@@ -9452,17 +10071,37 @@
   "albums": [
    {
     "t": "Envirusment",
-    "y": 2012
+    "y": 2012,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Embracing Oblivion",
     "y": 2014,
     "rd": "2014-06-16",
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Spyros Lafias",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Panos Tsampras",
+      "r": "guitar"
+     },
+     {
+      "n": "Kostas Spades",
+      "r": "bass"
+     },
+     {
+      "n": "Thanos Krommidas",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Red n' Roll",
-    "y": 2017
+    "y": 2017,
+    "m_tried": "2026-12-08"
    }
   ],
   "tour": [],
@@ -12274,7 +12913,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "dying-fetus": {
   "name": "Dying Fetus",
@@ -15253,7 +15893,9 @@
    }
   ],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-08",
+  "official": "https://www.facebook.com/entombedclandestine",
+  "official_ok": true
  },
  "kerry-king": {
   "name": "Kerry King",
@@ -17148,41 +17790,239 @@
    {
     "t": "The Ultra-Violence",
     "y": 1987,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Gus Pepa",
+      "r": "guitar"
+     },
+     {
+      "n": "Dennis Pepa",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Galeon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Frolic Through the Park",
-    "y": 1988
+    "y": 1988,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Gus Pepa",
+      "r": "guitar"
+     },
+     {
+      "n": "Dennis Pepa",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Galeon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Act III",
     "y": 1990,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Gus Pepa",
+      "r": "guitar"
+     },
+     {
+      "n": "Dennis Pepa",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Galeon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Art of Dying",
-    "y": 2004
+    "y": 2004,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Dennis Pepa",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Galeon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Killing Season",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Dennis Pepa",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Galeon",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Relentless Retribution",
-    "y": 2010
+    "y": 2010,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Damien Sisson",
+      "r": "bass"
+     },
+     {
+      "n": "Will Carroll",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Dream Calls for Blood",
-    "y": 2013
+    "y": 2013,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Damien Sisson",
+      "r": "bass"
+     },
+     {
+      "n": "Will Carroll",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Evil Divide",
     "y": 2016,
-    "rd": "2016-05-27"
+    "rd": "2016-05-27",
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Damien Sisson",
+      "r": "bass"
+     },
+     {
+      "n": "Will Carroll",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Humanicide",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Mark Osegueda",
+      "r": "vocals"
+     },
+     {
+      "n": "Rob Cavestany",
+      "r": "guitar"
+     },
+     {
+      "n": "Ted Aguilar",
+      "r": "guitar"
+     },
+     {
+      "n": "Damien Sisson",
+      "r": "bass"
+     },
+     {
+      "n": "Will Carroll",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -19454,7 +20294,7 @@
    }
   ],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-08"
  },
  "make-them-suffer": {
   "name": "Make Them Suffer",
@@ -19689,7 +20529,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "decapitated": {
   "name": "Decapitated",
@@ -20799,7 +21640,7 @@
   ],
   "tour": [],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08"
  },
  "symphony-x": {
   "name": "Symphony X",
@@ -21392,7 +22233,7 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08"
  },
  "archspire": {
   "name": "Archspire",
@@ -22798,7 +23639,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-03",
-  "country_checked": "2026-12-03"
+  "country_checked": "2026-12-03",
+  "official_tried": "2026-12-08"
  },
  "dragonforce": {
   "name": "DragonForce",
@@ -23660,7 +24502,9 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08",
+  "official": "https://www.gideonal.com/",
+  "official_ok": true
  },
  "suicide-silence": {
   "name": "Suicide Silence",
@@ -23752,7 +24596,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-01",
-  "country_checked": "2026-12-01"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "crown-magnetar": {
   "name": "Crown Magnetar",
@@ -24008,11 +24853,42 @@
   "albums": [
    {
     "t": "Count Your Blessings",
-    "y": 2006
+    "y": 2006,
+    "m_tried": "2026-12-08"
    },
    {
     "t": "Suicide Season",
-    "y": 2008
+    "y": 2008,
+    "m": [
+     {
+      "n": "Oliver Sykes",
+      "r": "vocals"
+     },
+     {
+      "n": "Lee Malia",
+      "r": "guitar"
+     },
+     {
+      "n": "Curtis Ward",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Kean",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Nicholls",
+      "r": "drums"
+     },
+     {
+      "n": "JJ Peters",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Sam Carter",
+      "r": "vocals (guest)"
+     }
+    ]
    },
    {
     "t": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
@@ -24967,7 +25843,8 @@
    }
   ],
   "tour_checked": "2026-12-08",
-  "country_checked": "2026-12-05"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "clutch": {
   "name": "Clutch",
@@ -24982,57 +25859,311 @@
   "albums": [
    {
     "t": "Transnational Speedway League",
-    "y": 1993
+    "y": 1993,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Clutch",
-    "y": 1995
+    "y": 1995,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Elephant Riders",
-    "y": 1998
+    "y": 1998,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     },
+     {
+      "n": "Delfeayo Marsalis",
+      "r": "trombone (guest)"
+     }
+    ]
    },
    {
     "t": "Jam Room",
-    "y": 1999
+    "y": 1999,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Pure Rock Fury",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     },
+     {
+      "n": "Scott \"Wino\" Weinrich",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Leslie West",
+      "r": "guitar, vocals (guest)"
+     }
+    ]
    },
    {
     "t": "Blast Tyrant",
     "y": 2004,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Robot Hive/Exodus",
-    "y": 2005
+    "y": 2005,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     },
+     {
+      "n": "Mick Schauer",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "From Beale Street to Oblivion",
-    "y": 2007
+    "y": 2007,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     },
+     {
+      "n": "Mick Schauer",
+      "r": "keyboards"
+     }
+    ]
    },
    {
     "t": "Strange Cousins from the West",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     }
+    ]
    },
    {
     "t": "Earth Rocker",
     "y": 2013,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     }
+    ]
    },
    {
     "t": "Psychic Warfare",
-    "y": 2015
+    "y": 2015,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     }
+    ]
    },
    {
     "t": "Book of Bad Decisions",
-    "y": 2018
+    "y": 2018,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums, percussion"
+     }
+    ]
    },
    {
     "t": "Sunrise on Slaughter Beach",
-    "y": 2022
+    "y": 2022,
+    "m": [
+     {
+      "n": "Neil Fallon",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tim Sult",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Maines",
+      "r": "bass"
+     },
+     {
+      "n": "Jean-Paul Gaster",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -25571,7 +26702,8 @@
    }
   ],
   "tour_checked": "2026-11-30",
-  "country_checked": "2026-11-30"
+  "country_checked": "2026-12-08",
+  "official_tried": "2026-12-08"
  },
  "darkest-hour": {
   "name": "Darkest Hour",
@@ -25586,51 +26718,288 @@
   "albums": [
    {
     "t": "The Mark of the Judas",
-    "y": 2000
+    "y": 2000,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Ziomek",
+      "r": "guitar"
+     },
+     {
+      "n": "Billups Allen",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "So Sedated, So Secure",
-    "y": 2001
+    "y": 2001,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Fred Ziomek",
+      "r": "guitar"
+     },
+     {
+      "n": "Billups Allen",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Hidden Hands of a Sadist Nation",
-    "y": 2003
+    "y": 2003,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Kris Norris",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Burnette",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Undoing Ruin",
     "y": 2005,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Kris Norris",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Burnette",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     },
+     {
+      "n": "David Young",
+      "r": "keyboards (guest)"
+     }
+    ]
    },
    {
     "t": "Deliver Us",
     "y": 2007,
-    "top": true
+    "top": true,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Kris Norris",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Burnette",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     },
+     {
+      "n": "Devin Townsend",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "The Eternal Return",
-    "y": 2009
+    "y": 2009,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike \"Lonestar\" Carrigan",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Burnette",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "The Human Romance",
-    "y": 2011
+    "y": 2011,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike \"Lonestar\" Carrigan",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Burnette",
+      "r": "bass"
+     },
+     {
+      "n": "Ryan Parrish",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Darkest Hour",
-    "y": 2014
+    "y": 2014,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike \"Lonestar\" Carrigan",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Deal",
+      "r": "bass"
+     },
+     {
+      "n": "Travis Orbin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Godless Prophets & the Migrant Flora",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike \"Lonestar\" Carrigan",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Deal",
+      "r": "bass"
+     },
+     {
+      "n": "Travis Orbin",
+      "r": "drums"
+     },
+     {
+      "n": "Kris Norris",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "John Connolly",
+      "r": "guitar (guest)"
+     }
+    ]
    },
    {
     "t": "Perpetual | Terminal",
     "y": 2024,
-    "rd": "2024-02-23"
+    "rd": "2024-02-23",
+    "m": [
+     {
+      "n": "John Henry",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Schleibaum",
+      "r": "guitar"
+     },
+     {
+      "n": "Nico Santora",
+      "r": "guitar"
+     },
+     {
+      "n": "Aaron Deal",
+      "r": "bass"
+     },
+     {
+      "n": "Travis Orbin",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Suffer Divine",
     "y": 2026,
-    "rd": "2026-10-30"
+    "rd": "2026-10-30",
+    "m_tried": "2026-12-08"
    }
   ],
   "tour": [
@@ -25973,11 +27342,13 @@
   "links": {},
   "bio": "Decessus come out of Santiago, Chile, a band vocalist Ignacia Fernández started in 2020. She growls up front, with Carlos Palma on guitar, Martín Fénix on drums and Jaime Pepe on bass. Early tracks like Deliverance and Dying Hope Blossoms set out their sound: crushing, technical riffs with melodic, progressive turns. In November 2025 Fernández performed a Decessus song on the Miss World Chile stage and went on to win the crown, and metal fans everywhere took notice. They have since played Download in the UK and Hellsinki in Finland, and in August 2026 they signed with BLKIIBLK to release their debut album.",
   "songs": 1,
-  "country_checked": "2026-12-05",
+  "country_checked": "2026-12-08",
   "tour": [],
   "tour_checked": "2026-12-05",
   "albums": [],
-  "albums_checked": "2026-12-08"
+  "albums_checked": "2026-12-08",
+  "official": "https://www.instagram.com/decessus_official/",
+  "official_ok": true
  },
  "architects": {
   "name": "Architects",
@@ -26748,7 +28119,7 @@
   "links": {},
   "bio": "Cro-Mags came roaring out of New York City's early-1980s underground, with bassist Harley Flanagan at the wheel from the start. Their 1986 debut, The Age of Quarrel, with John Joseph on vocals, welded street-level punk fury to heavy metal riffing and became a blueprint for a generation of heavy bands. Flanagan took over the mic for 1989's Best Wishes, pushing the attack into faster, more metallic territory. After years of lineup changes and a long fight over the name, a 2019 settlement left it with Flanagan, and his Cro-Mags came back with In the Beginning in 2020. Raw, fast and built for the pit, this band still hits like a brick.",
   "songs": 1,
-  "country_checked": "2026-12-05",
+  "country_checked": "2026-12-08",
   "albums": [
    {
     "t": "The Age of Quarrel",
@@ -26899,7 +28270,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-05"
+  "tour_checked": "2026-12-05",
+  "official_tried": "2026-12-08"
  },
  "flotsam-and-jetsam": {
   "name": "Flotsam and Jetsam",
