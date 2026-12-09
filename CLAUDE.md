@@ -28,7 +28,7 @@ No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio
 
 ## Brand lines (owner, Nov 26, 2026)
 
-- The one brand line is **"Where every MetalHead and Band belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
+- The one brand line is **"Where every Band and MetalHead belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
 - **Do not use "Every band gets a turn" anywhere** (owner dropped it). The small brand line under the logo shows on every page, home included (owner, Nov 29, 2026). Home page headline (owner, Dec 1, 2026, replacing the brand line there so it isn't shown twice in a row): "Metal radio, news and Arizona shows. Free, 24/7."; "Arizona's home for metal." is the headline of the Arizona page (arizona.html).
 - Use ™ (never ®) on HeavyMusix and the brand line until the USPTO registers them.
 
