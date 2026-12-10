@@ -170,5 +170,11 @@ var HISTORY = {
     {year: 1967, type: "Born", text: "Messiah Marcolin is born in Ronneby, Sweden. The robed singer fronted Candlemass on \"Nightfall\", \"Ancient Dreams\" and \"Tales of Creation\".", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1967, type: "Born", text: "Guitarist Shannon Hamm is born. He played on Death's final album \"The Sound of Perseverance\" (1998) and on Control Denied's \"The Fragile Art of Existence\" (1999).", band: "death", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2007, type: "Event", text: "Led Zeppelin play their first full concert in 19 years at London's O2 Arena, a tribute to Atlantic Records founder Ahmet Ertegun, with Jason Bonham on drums in place of his late father John.", band: "", source: "Wikipedia, Metal Odyssey"}
+  ],
+  "12-11": [
+    {year: 1956, type: "Born", text: "Stevie Young is born in Glasgow, Scotland. The nephew of Angus and Malcolm Young filled in for Malcolm on AC/DC's 1988 US tour, then joined the band for good in 2014, starting with \"Rock or Bust\".", band: "", source: "Wikipedia, Brave Words"},
+    {year: 1958, type: "Born", text: "Nikki Sixx is born Frank Carlton Serafino Feranna Jr. in San Jose, California. He co-founded Mötley Crüe and wrote many of their biggest songs on bass.", band: "", source: "Wikiwand, Brave Words"},
+    {year: 1981, type: "Born", text: "Zacky Vengeance is born in Olympia, Washington. He started Avenged Sevenfold with M. Shadows and The Rev at Huntington Beach High School and has played rhythm guitar in the band ever since.", band: "", source: "Wikipedia, Brave Words"},
+    {year: 2015, type: "Event", text: "Motörhead play their final concert, at Berlin's Max-Schmeling-Halle. Lemmy Kilmister died 17 days later, on December 28, 2015.", band: "", source: "Brave Words, Vanyaland"}
   ]
 };

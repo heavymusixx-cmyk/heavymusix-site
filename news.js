@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-10",
+    tag: "World",
+    title: "Mongolia's The HU and Finland's Apocalyptica reunite for a 27-date North American tour in spring 2027",
+    text: [
+      "Two of metal's most unusual exports are hitting the road together again. Mongolia's The HU, who mix throat singing and traditional instruments with heavy riffs, and Finland's cello-driven Apocalyptica have booked a 27-date co-headlining tour of North America for spring 2027.",
+      "The run starts April 10 at Hard Rock Live Sacramento in Wheatland, California, heads up the West Coast into Canada, crosses the Midwest and the Northeast, and ends May 16 at the Boardwalk Rock festival in Ocean City, Maryland. Stops include Seattle, Denver, Detroit, Boston, Montreal and Toronto. There is no Arizona date on this leg.",
+      "French Nordic folk group SKÁLD open every night. It is the second time The HU and Apocalyptica have toured North America together, after their 2026 run. General tickets go on sale Friday, December 11, at 10 a.m. local time.",
+      "Source: Metal Injection, Blabbermouth"
+    ]
+  },
+  {
+    date: "2026-12-10",
+    tag: "Tours",
+    title: "Neurosis book Red Rocks for October 24, 2027, with Godspeed You! Black Emperor and Lankum",
+    text: [
+      "Neurosis are heading for one of the most famous stages in America. The band will play Red Rocks Amphitheatre near Denver on October 24, 2027, on a bill with Montreal's Godspeed You! Black Emperor and Dublin folk group Lankum.",
+      "It caps a huge 2027 for the band: two sets at Roadburn in the Netherlands in April, then a European summer run from Paris to Oslo, Roskilde Festival in Denmark, and UK shows in August including ArcTanGent. Before that, Neurosis play Converge's \"Saddest Day\" show in Boston this Saturday and The Wiltern in Los Angeles on January 2.",
+      "A presale for the band's newsletter list started December 9. General tickets for Red Rocks go on sale Friday, December 11, at 10 a.m. Mountain time.",
+      "Source: Neurosis, Lambgoat"
+    ]
+  },
+  {
+    date: "2026-12-10",
+    tag: "Tours",
+    title: "Of Mice & Men book a spring 2027 US tour with Kingdom of Giants and bødyWash, plus Welcome to Rockville and Sonic Temple",
+    text: [
+      "Of Mice & Men are back on the road in the spring. The California band have announced an 11-date US run from April 29 in Boston to May 15 in Columbus, Ohio, with Kingdom of Giants and bødyWash as support.",
+      "The tour is built around two big festival slots: Welcome to Rockville in Daytona Beach, Florida, on May 6 and Sonic Temple in Columbus on May 15. Club stops include Philadelphia's Union Transfer, The NorVa in Norfolk, Baltimore Soundstage, Music Farm in Charleston and The Mill & Mine in Knoxville. There is no Arizona date.",
+      "A presale for the band's mailing list runs from December 10, and general tickets go on sale Friday, December 11.",
+      "Source: Metal Injection, Lambgoat"
+    ]
+  },
+  {
+    date: "2026-12-10",
+    tag: "Throwback",
+    title: "On this day in metal: Accept guitarist Wolf Hoffmann is born (1959)",
+    text: [
+      "Wolf Hoffmann was born on December 10, 1959, in Mainz, West Germany. He joined Accept as a teenager in 1976 and has played in every lineup of the band since, the one constant through its breakups and comebacks.",
+      "His riffs and solos drive the classics, from \"Restless and Wild\" (1982) and \"Balls to the Wall\" (1983) to \"Metal Heart\" (1985), and he is all over the band's 2010 comeback album \"Blood of the Nations\". He also made two solo albums that turn classical pieces into metal: \"Classical\" (1997) and \"Headbangers Symphony\" (2016).",
+      "Happy birthday, Wolf. Turn up \"Fast as a Shark\" today.",
+      "Source: Wikipedia, I Love Heavy Metal Radio"
+    ]
+  },
+  {
     date: "2026-12-09",
     tag: "Tours",
     title: "Milwaukee Metal Fest 2027 reveals its first wave: Meshuggah, Dying Fetus and Dethklok headline, with Testament, Soulfly and a two-set Bloodbath",
