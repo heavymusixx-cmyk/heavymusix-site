@@ -3724,9 +3724,10 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-10",
   "official": "https://www.facebook.com/fusion.bomb.lux/",
-  "official_ok": true
+  "official_ok": true,
+  "country_checked": "2026-12-10"
  },
  "testament": {
   "name": "Testament",
@@ -4685,7 +4686,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-10",
   "official": "https://funeraldancer.bandcamp.com/",
   "official_ok": true,
   "country_checked": "2026-12-07"
@@ -15504,8 +15505,9 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29",
-  "official_tried": "2026-12-08"
+  "tour_checked": "2026-12-10",
+  "official_tried": "2026-12-08",
+  "country_checked": "2026-12-10"
  },
  "terrifier": {
   "name": "Terrifier",
@@ -18147,9 +18149,10 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-10",
   "official": "https://overtenemy.com/",
-  "official_ok": true
+  "official_ok": true,
+  "country_checked": "2026-12-10"
  },
  "entombed": {
   "name": "Entombed",
@@ -27658,8 +27661,19 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-29",
+  "tour": [
+   {
+    "d": "2027-03-27",
+    "city": "Oslo, Norway",
+    "venue": "Rockefeller Music Hall (Inferno Metal Festival)"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Wolverhampton, United Kingdom",
+    "venue": "KK's Steel Mill (Uprising Festival)"
+   }
+  ],
+  "tour_checked": "2026-12-10",
   "country_checked": "2026-12-05",
   "official": "https://blackspikes.lt/",
   "official_ok": true
@@ -28388,7 +28402,7 @@
     "venue": "Summer Breeze Open Air (festival Aug 18-21)"
    }
   ],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-10",
   "albums_checked": "2026-12-07",
   "official": "https://www.instagram.com/bluemedusamusic",
   "official_ok": true
@@ -28881,8 +28895,14 @@
     "m_tried": "2026-12-09"
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-29",
+  "tour": [
+   {
+    "d": "2027-05-09",
+    "city": "Daytona Beach, FL",
+    "venue": "Daytona International Speedway (Welcome to Rockville)"
+   }
+  ],
+  "tour_checked": "2026-12-10",
   "country_checked": "2026-12-08",
   "official": "https://www.chainedsaint.com/",
   "official_ok": true
@@ -29683,6 +29703,31 @@
     "venue": "Arizona Financial Theatre"
    },
    {
+    "d": "2027-02-06",
+    "city": "Las Vegas, NV",
+    "venue": "House of Blues"
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium"
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Anaheim, CA",
+    "venue": "House of Blues Anaheim"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "San Francisco, CA",
+    "venue": "The Masonic"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Seattle, WA",
+    "venue": "Paramount Theatre"
+   },
+   {
     "d": "2027-02-19",
     "city": "Salt Lake City, UT",
     "venue": "The Depot"
@@ -29698,14 +29743,49 @@
     "venue": "Uptown Theater"
    },
    {
+    "d": "2027-02-24",
+    "city": "Milwaukee, WI",
+    "venue": "Landmark Credit Union Live"
+   },
+   {
     "d": "2027-02-25",
     "city": "Chicago, IL",
     "venue": "Aragon Ballroom"
    },
    {
+    "d": "2027-02-26",
+    "city": "Indianapolis, IN",
+    "venue": "Old National Centre"
+   },
+   {
     "d": "2027-02-27",
     "city": "Detroit, MI",
     "venue": "The Fillmore Detroit"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Toronto, Canada",
+    "venue": "The Theatre at Great Canadian Toronto"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Montreal, Canada",
+    "venue": "L'Olympia"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Philadelphia, PA",
+    "venue": "The Fillmore Philadelphia"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Brooklyn, NY",
+    "venue": "Brooklyn Paramount"
+   },
+   {
+    "d": "2027-03-07",
+    "city": "Boston, MA",
+    "venue": "MGM Music Hall at Fenway"
    },
    {
     "d": "2027-03-09",
@@ -29718,12 +29798,47 @@
     "venue": "The Ritz"
    },
    {
+    "d": "2027-03-12",
+    "city": "Charlotte, NC",
+    "venue": "The Fillmore Charlotte"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Orlando, FL",
+    "venue": "Hard Rock Live"
+   },
+   {
     "d": "2027-03-14",
     "city": "St. Petersburg, FL",
     "venue": "Jannus Live"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Atlanta, GA",
+    "venue": "Coca-Cola Roxy"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Birmingham, AL",
+    "venue": "Avondale Brewing Company"
+   },
+   {
+    "d": "2027-03-18",
+    "city": "Nashville, TN",
+    "venue": "The Truth"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Dallas, TX",
+    "venue": "South Side Ballroom"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Monterrey, Mexico",
+    "venue": "Parque Fundidora (Tecate Pa'l Norte)"
    }
   ],
-  "tour_checked": "2026-11-29",
+  "tour_checked": "2026-12-10",
   "country_checked": "2026-12-04",
   "official": "https://www.ladrones.mx",
   "official_ok": true
