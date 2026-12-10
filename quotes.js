@@ -50,7 +50,9 @@ var QUOTES = [
   {who:"Chuck Billy", of:"Testament", band:"testament", q:"We've never had a bad break-up.",
    src:"Metal Hammer", y:2026, check:"Metal Hammer / Classic Rock interview (Alex Deller, Apr 3, 2026, on Louder); Rock Celebrities report (Apr 6, 2026)"},
   {who:"Ronnie James Dio", of:"Dio", band:"dio", q:"I'm proud of starting a trend that will last and has become a symbol.",
-   src:"The Jerusalem Post", y:2005, check:"Jerusalem Post interview on the devil horns (David Brinn, Sep 2005); Blabbermouth report (Sep 29, 2005)"}
+   src:"The Jerusalem Post", y:2005, check:"Jerusalem Post interview on the devil horns (David Brinn, Sep 2005); Blabbermouth report (Sep 29, 2005)"},
+  {who:"Spencer Sotelo", of:"Periphery", band:"periphery", q:"It felt like just a bunch of brothers writing.",
+   src:"Loudwire", y:2016, check:"Loudwire / Full Metal Jackie interview (Aug 22, 2016); Metal Hammer report (Aug 23, 2016, on Louder); antiMusic report (Aug 25, 2016)"}
 ];
 
 function quoteOfDay() {
