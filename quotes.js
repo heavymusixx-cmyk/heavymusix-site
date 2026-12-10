@@ -46,7 +46,9 @@ var QUOTES = [
   {who:"Brian Eschbach", of:"The Black Dahlia Murder", band:"the-black-dahlia-murder", q:"We were friends out there, just doing it, living a dream.",
    src:"Loudwire", y:2025, check:"Loudwire / Full Metal Jackie interview (Mar 3, 2025); Metal Injection report"},
   {who:"Mario Duplantier", of:"Gojira", band:"gojira", q:"That was when I decided I wanted to play drums.",
-   src:"Metal Hammer", y:2021, check:"Metal Hammer feature (Rich Hobson, Jun 2021, on Louder); Blabbermouth report (Jun 14, 2021)"}
+   src:"Metal Hammer", y:2021, check:"Metal Hammer feature (Rich Hobson, Jun 2021, on Louder); Blabbermouth report (Jun 14, 2021)"},
+  {who:"Chuck Billy", of:"Testament", band:"testament", q:"We've never had a bad break-up.",
+   src:"Metal Hammer", y:2026, check:"Metal Hammer / Classic Rock interview (Alex Deller, Apr 3, 2026, on Louder); Rock Celebrities report (Apr 6, 2026)"}
 ];
 
 function quoteOfDay() {
