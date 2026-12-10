@@ -13188,12 +13188,48 @@
    },
    {
     "t": "Working with God",
-    "y": 2021
+    "y": 2021,
+    "m": [
+     {
+      "n": "Buzz Osborne",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Dale Crover",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Dillard",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Tarantula Heart",
     "y": 2024,
-    "rd": "2024-04-19"
+    "rd": "2024-04-19",
+    "m": [
+     {
+      "n": "Buzz Osborne",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Gary Chester",
+      "r": "guitar"
+     },
+     {
+      "n": "Steven McDonald",
+      "r": "bass"
+     },
+     {
+      "n": "Dale Crover",
+      "r": "drums"
+     },
+     {
+      "n": "Roy Mayorga",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [],
@@ -15506,7 +15542,29 @@
    },
    {
     "t": "Weapons of Thrash Destruction",
-    "y": 2017
+    "y": 2017,
+    "m": [
+     {
+      "n": "Chase Thibodeau",
+      "r": "vocals"
+     },
+     {
+      "n": "Rene Wilkinson",
+      "r": "guitar"
+     },
+     {
+      "n": "Brent Gallant",
+      "r": "guitar"
+     },
+     {
+      "n": "Alexander Giles",
+      "r": "bass"
+     },
+     {
+      "n": "Kyle Sheppard",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Trample the Weak, Devour the Dead",
@@ -21777,11 +21835,55 @@
    },
    {
     "t": "The Wings of War",
-    "y": 2019
+    "y": 2019,
+    "m": [
+     {
+      "n": "Bobby \"Blitz\" Ellsworth",
+      "r": "vocals"
+     },
+     {
+      "n": "Dave Linsk",
+      "r": "guitar"
+     },
+     {
+      "n": "Derek Tailer",
+      "r": "guitar"
+     },
+     {
+      "n": "D.D. Verni",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Bittner",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Scorched",
-    "y": 2023
+    "y": 2023,
+    "m": [
+     {
+      "n": "Bobby \"Blitz\" Ellsworth",
+      "r": "vocals"
+     },
+     {
+      "n": "Dave Linsk",
+      "r": "guitar"
+     },
+     {
+      "n": "Derek Tailer",
+      "r": "guitar"
+     },
+     {
+      "n": "D.D. Verni",
+      "r": "bass"
+     },
+     {
+      "n": "Jason Bittner",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
@@ -23628,7 +23730,29 @@
    },
    {
     "t": "The Dead Eye",
-    "y": 2006
+    "y": 2006,
+    "m": [
+     {
+      "n": "Peter Dolving",
+      "r": "vocals"
+     },
+     {
+      "n": "Anders Björler",
+      "r": "guitar"
+     },
+     {
+      "n": "Patrik Jensen",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonas Björler",
+      "r": "bass"
+     },
+     {
+      "n": "Per Möller Jensen",
+      "r": "drums"
+     }
+    ]
    },
    {
     "t": "Versus",
@@ -26226,7 +26350,8 @@
    {
     "t": "Echoes of a Forlorn Land",
     "y": 2026,
-    "rd": "2026-10-23"
+    "rd": "2026-10-23",
+    "m_tried": "2026-12-09"
    }
   ],
   "tour": [
@@ -31049,7 +31174,8 @@
   "albums": [
    {
     "t": "Chapter 3: The Last Selection",
-    "y": 2020
+    "y": 2020,
+    "m_tried": "2026-12-09"
    },
    {
     "t": "Fear & Dagger",
