@@ -13,7 +13,7 @@ Writes show/videos.json: {song id: {"mv": video id or null, "c": "YYYY-MM-DD"}}.
 radio.js reads it; a song with "mv" plays its video, and falls back to the audio if the video fails.
 Checks up to --max songs a run: new songs first, then songs not checked for 30 days.
 """
-import argparse, datetime as dt, json, os, sys, time, urllib.error, urllib.request
+import argparse, datetime as dt, json, os, re, sys, time, unicodedata, urllib.error, urllib.request
 
 OUT = "show/videos.json"
 RECHECK_DAYS = 30
@@ -36,20 +36,44 @@ def embeddable(v):
     return None   # unknown: try again next run
 
 
-def official_video(yt, v):
-    """The official music video paired with song v, or None. Raises on a lookup failure."""
+def _norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\(.*?\)|\[.*?\]", " ", s)
+    s = re.sub(r"\b(the|official|music|video|audio|lyric|lyrics|hd|4k|remaster(ed)?|explicit)\b", " ", s)
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def official_video(yt, v, song=None):
+    """The official music video for song v, or None. Raises on a lookup failure.
+    1) YouTube Music's own song/video pairing ("counterpart"), when it gives one.
+    2) Otherwise (Dec 10, 2026: signed-out lookups never return the pairing) search YouTube Music's videos
+       for "band song" and keep only an official music video (OMV) whose artist and title match exactly."""
     wp = yt.get_watch_playlist(videoId=v, limit=1)
     tracks = (wp or {}).get("tracks") or []
-    if not tracks:
+    if tracks:
+        t = tracks[0]
+        if t.get("videoId") == v and t.get("videoType") == "MUSIC_VIDEO_TYPE_OMV":
+            return None   # the playlist entry is already the official video
+        cp = t.get("counterpart") or {}
+        if cp.get("videoType") == "MUSIC_VIDEO_TYPE_OMV" and cp.get("videoId") and cp["videoId"] != v:
+            return cp["videoId"]
+    if not song or not song.get("n") or not song.get("t"):
         return None
-    t = tracks[0]
-    if t.get("videoId") and t.get("videoId") != v:
-        return None   # YouTube Music answered about a different song: don't guess
-    if t.get("videoType") == "MUSIC_VIDEO_TYPE_OMV":
-        return None   # the playlist entry is already the official video
-    cp = t.get("counterpart") or {}
-    if cp.get("videoType") == "MUSIC_VIDEO_TYPE_OMV" and cp.get("videoId") and cp["videoId"] != v:
-        return cp["videoId"]
+    nb, nt = _norm(song["n"]), _norm(song["t"])
+    for r in yt.search(f'{song["n"]} {song["t"]}', filter="videos", limit=10) or []:
+        if r.get("videoType") != "MUSIC_VIDEO_TYPE_OMV" or not r.get("videoId") or r["videoId"] == v:
+            continue
+        artists = "".join(_norm(a.get("name")) for a in (r.get("artists") or []))
+        if not nb or nb not in artists:
+            continue
+        tn = _norm(r.get("title"))
+        if tn.startswith(nb):
+            tn = tn[len(nb):]   # "Band - Song (Official Video)"
+        elif tn.endswith(nb):
+            tn = tn[:-len(nb)]
+        if tn != nt:
+            continue   # a different song, a live version or an edit: never guess
+        return r["videoId"]
     return None
 
 
@@ -68,7 +92,7 @@ def main():
                 t0 = ((wp or {}).get("tracks") or [{}])[0]
                 print(s["v"], s.get("n"), "|", s.get("t"), "| first:", t0.get("videoId"), t0.get("videoType"),
                       "| counterpart:", (t0.get("counterpart") or {}).get("videoId"), (t0.get("counterpart") or {}).get("videoType"),
-                      "| keys:", sorted(t0.keys()))
+                      "| search finds:", official_video(yt, s["v"], s))
             except Exception as e:
                 print(s["v"], "lookup failed:", e)
         return
@@ -78,15 +102,20 @@ def main():
     keep = set(ids)
     data = {k: x for k, x in data.items() if k in keep}   # songs taken off the playlist drop out
 
+    songs = {s["v"]: s for s in catalog if s.get("v")}
+
     def age(v):
-        c = (data.get(v) or {}).get("c")
+        x = data.get(v) or {}
+        if x and not x.get("mv") and x.get("m") != 2:
+            return 10**6   # checked before the search method (Dec 10, 2026): check again now
+        c = x.get("c")
         return 10**6 if not c else (today - dt.date.fromisoformat(c)).days
     todo = sorted([v for v in ids if age(v) >= RECHECK_DAYS], key=age, reverse=True)[: a.max]
 
     found = fails = 0
     for v in todo:
         try:
-            mv = official_video(yt, v)
+            mv = official_video(yt, v, songs.get(v))
         except Exception as e:
             fails += 1
             print(f"{v}: lookup failed ({e})")
@@ -100,7 +129,7 @@ def main():
                 continue   # unknown, try next run
             if not ok:
                 mv = None   # the video's owner blocks other websites: keep the audio
-        data[v] = {"mv": mv, "c": today.isoformat()}
+        data[v] = {"mv": mv, "c": today.isoformat(), "m": 2}
         if mv:
             found += 1
         time.sleep(0.5)
