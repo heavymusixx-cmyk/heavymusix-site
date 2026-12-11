@@ -24,7 +24,7 @@ Fixes and improvements toward this standard never need approval.
 
 ## Feature hold until launch (owner, Dec 10, 2026: "We are adding too much now")
 
-Until HeavyMusix launches, **no new pages, tools or features** on the site. Still allowed: fixes, polish, accessibility, speed, and the robots' normal daily content (news, shows, band pages, videos, song years, tips, health checks). Every new idea (yours or the owner's) is captured, dated, on the "After launch" list in Road to Launch instead of being built; at launch the owner and Claude pick from it and roll them out a few at a time. Parked so far: the new home page look (previews at preview/home-a.html, -b, -c; Claude's pick: look 1 plus the small-button row from look 3), the Song of the Week fan vote, and licensed band photos. This hold overrides the "Standing permission" for new features, not for fixes.
+Until HeavyMusix launches, **no new pages, tools or features** on the site. Still allowed: fixes, polish, accessibility, speed, and the robots' normal daily content (news, shows, band pages, videos, song years, tips, health checks). Every new idea (yours or the owner's) is captured, dated, on the "After launch" list in Road to Launch instead of being built; at launch the owner and Claude pick from it and roll them out a few at a time. Parked so far: the new home page look (owner locked in look 1, "Stage first", as is, for launch day: preview/home-a.html; looks 2 and 3 were not picked), the Song of the Week fan vote, and licensed band photos. This hold overrides the "Standing permission" for new features, not for fixes.
 
 ## Real music only (owner, Nov 29, 2026: "a hard rule forever")
 
