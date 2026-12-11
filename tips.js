@@ -182,7 +182,32 @@ var TIPS = [
    text:"The US Copyright Office's group option for unpublished works covers 2 to 10 unreleased songs by the same writer or co-writers for one $85 fee, instead of $45 to $65 per song. Every song must still be unreleased, and each needs its own title and file. File before release day, and check copyright.gov for current fees first.",
    src:"US Copyright Office, Copyright Alliance, Artistrack"},
   {id:"p12", cat:"protect", added:"2026-12-04", title:"Back up your masters and stems in two places",
-   text:"Keep final masters, stems, session files and artwork on at least two drives, with one copy off-site or in the cloud. Hard drives die and laptops get stolen, and re-recording an album costs far more than storage. Name files clearly by song, version and date so anyone in the band can find the right one."}
+   text:"Keep final masters, stems, session files and artwork on at least two drives, with one copy off-site or in the cloud. Hard drives die and laptops get stolen, and re-recording an album costs far more than storage. Name files clearly by song, version and date so anyone in the band can find the right one."},
+
+  {id:"m12", cat:"make", added:"2026-12-11", title:"YouTube fan money starts at 500 subscribers",
+   text:"You don't need 1,000 subscribers to earn from fans on YouTube. With 500 subscribers, 3 public uploads in the last 90 days, and either 3,000 watch hours in a year or 3 million Shorts views in 90 days, a channel can join the Partner Program's fan tools: channel memberships, Super Thanks, Super Chat and YouTube Shopping for your own merch. Steady live clips get you there.",
+   src:"YouTube Help (expanded YouTube Partner Program), YouTube Creators, TechCrunch"},
+  {id:"b12", cat:"shows", added:"2026-12-11", title:"Get your shows on Spotify for free",
+   text:"Spotify lists concerts on artist profiles and suggests them to nearby fans, but it pulls dates from ticketing partners, not from bands. Bandsintown is one: claim your free Bandsintown for Artists page, link your Spotify profile, and enter every date with the venue and start time. Ticket sites like Eventbrite and DICE count too. Dates listed only on Songkick don't show up.",
+   src:"Spotify for Artists support (Adding concerts to Spotify), Bandsintown for Artists help"},
+  {id:"t12", cat:"tour", added:"2026-12-11", title:"Spare batteries fly in your carry-on",
+   text:"Flying to a show? Spare lithium batteries and power banks for pedals, wireless packs and phones must ride in your carry-on, never in checked bags or a road case in the hold. Up to 100 watt-hours each needs no airline approval. Tape the terminals or bag each one, and pull them out if your bag gets gate-checked. Getting stuck at security can cost you soundcheck.",
+   src:"FAA PackSafe, TSA"},
+  {id:"r12", cat:"run", added:"2026-12-11", title:"Log every mile you drive for the band",
+   text:"Keep a mileage log for every band drive: date, from and to, miles and the reason (show, rehearsal, gear run). The IRS standard business rate for 2026 is 72.5 cents a mile, so in this example a 300-mile round trip to a show adds up to about $217. A log written at the time is far easier to prove later. Ask a tax pro how it applies to your band.",
+   src:"IRS (Notice 2026-10), Journal of Accountancy"},
+  {id:"m13", cat:"make", added:"2026-12-11", title:"Let Content ID collect when others use your songs",
+   text:"When channels put your song in their YouTube videos, Content ID can claim those videos and pay your band from the ads. Most distributors offer it, but turn it on only for songs the band fully owns. Covers, library loops and samples, and anything licensed non-exclusively don't qualify, and each song can be registered through only one distributor. Breaking the rules can get you banned from the service.",
+   src:"YouTube Help (Content ID eligibility), TuneCore support, Ditto Music support"},
+  {id:"b13", cat:"shows", added:"2026-12-11", title:"Ask about radius clauses before booking nearby",
+   text:"Some venues and promoters ask bands not to play other shows within a set distance for a set number of days around their date. Ask before you confirm, get the miles and days in writing, and check them against the band calendar. Breaking one by accident can cost you the show and the promoter's trust."},
+  {id:"t13", cat:"tour", added:"2026-12-11", title:"Wear earplugs at every rehearsal and show",
+   text:"Hearing damage doesn't heal, and your ears are the one piece of gear you can't replace. Hearing safety guidelines put the limit at 85 decibels averaged over 8 hours, and at 100 decibels damage can start in about 15 minutes. Rock shows run far louder. Keep musician's earplugs in your pocket and wear them at every rehearsal, soundcheck and show.",
+   src:"CDC (NIOSH), NIH (NIDCD), ASHA"},
+  {id:"r13", cat:"run", added:"2026-12-11", title:"Give everyone their own login",
+   text:"One shared password for the band's socials, distributor and email means one phishing text can lock everyone out, and an ex-member keeps the keys. Where a service offers team access, invite each member with their own login and only the access they need. Turn on two-step verification everywhere, and remove people the day they leave the band."},
+  {id:"t14", cat:"tour", added:"2026-12-11", title:"Send a day sheet the night before",
+   text:"The night before each show, send the band one message with everything: leave time, drive time, load-in, soundcheck, doors, set time, the venue address and day-of contact, parking, where you're sleeping and the pay deal. Pin it in the band chat. Nobody asks the same question ten times, and nobody shows up late with the wrong time."}
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
