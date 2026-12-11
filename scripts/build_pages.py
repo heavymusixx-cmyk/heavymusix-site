@@ -727,9 +727,71 @@ events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["b
           # No "organizer" (we don't know who promotes each show, and Search Console wanted a url we don't have)
           # and no "offers" (no ticket links or prices we can stand behind). Caretaker, Nov 28, 2026.
           for s in shows[:40]]
+# My shows (owner approved, Dec 10, 2026): fans star the shows they're going to; a countdown list at the top,
+# saved on their own phone only (localStorage "hmxMyShows"), with Play for those bands on HeavyMusix Radio.
+MYSHOWS_HTML = """<section id="my-shows" class="myshows" aria-labelledby="my-shows-h"><div class="wrap">
+  <h2 id="my-shows-h">&#9733;&#xFE0E; My shows</h2>
+  <div id="my-shows-list"><p class="muted">Going to a show? Tap the &#9734;&#xFE0E; on it below and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
+</div></section>
+"""
+MYSHOWS_JS = """<script>(function(){
+  var KEY = "hmxMyShows", box = document.getElementById("my-shows-list"); if (!box) return;
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]; }); };
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (x) { return []; } }
+  function save(a){ try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (x) {} }
+  function gc(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
+  var now = new Date(), today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+  var mine = load().filter(function(s){ return s.date >= today; }); save(mine);
+  function keyOf(li){ var b = li.querySelector("strong"); return li.getAttribute("data-date") + "|" + (b ? b.textContent : ""); }
+  function has(k){ return mine.some(function(s){ return s.k === k; }); }
+  var cat = null;
+  function ids(bands){
+    if (!cat) return [];
+    var want = bands.toLowerCase().split(/,\\s*/), out = [];
+    cat.forEach(function(x){ if (x.v && x.n && want.indexOf(x.n.toLowerCase()) >= 0) out.push(x.v); });
+    return out;
+  }
+  function days(d){ var a = new Date(d + "T12:00:00"), b = new Date(today + "T12:00:00"); return Math.round((a - b) / 864e5); }
+  function draw(){
+    mine.sort(function(a, b){ return a.date < b.date ? -1 : 1; });
+    if (!mine.length){ box.innerHTML = '<p class="muted">Going to a show? Tap the &#9734;&#xFE0E; on it below and it lands here with a countdown. Saved on this phone only, no sign-up.</p>'; return; }
+    box.innerHTML = '<ul class="myshow-list">' + mine.map(function(s){
+      var n = days(s.date), when = n === 0 ? "TONIGHT!" : n === 1 ? "Tomorrow!" : "in " + n + " days";
+      var p = ids(s.bands);
+      return '<li><span class="ms-count">' + when + '</span><strong>' + esc(s.bands) + '</strong><span class="muted">' + esc(s.where) + '</span>' +
+        '<span class="ms-btns">' + (p.length ? '<button type="button" data-msplay="' + esc(s.k) + '">&#9654;&#xFE0E; Warm up: play these bands</button>' : '') +
+        '<button type="button" class="alt" data-msdel="' + esc(s.k) + '" aria-label="Remove ' + esc(s.bands) + ' from My shows">Remove</button></span></li>';
+    }).join("") + '</ul>';
+  }
+  function stars(){
+    document.querySelectorAll(".morenews li[data-date]").forEach(function(li){
+      if (li.querySelector(".ms-star")) return;
+      var k = keyOf(li), b = document.createElement("button"), name = (li.querySelector("strong") || {}).textContent || "this show";
+      b.type = "button"; b.className = "ms-star"; b.setAttribute("data-mskey", k);
+      var set = function(on){ b.innerHTML = on ? "&#9733;&#xFE0E;" : "&#9734;&#xFE0E;"; b.setAttribute("aria-pressed", on ? "true" : "false"); b.setAttribute("aria-label", (on ? "Saved to My shows: " : "Save to My shows: ") + name); };
+      set(has(k)); b._set = set;
+      li.classList.add("ms-row"); li.insertBefore(b, li.firstChild);
+    });
+  }
+  document.addEventListener("click", function(e){
+    var st = e.target.closest(".ms-star");
+    if (st){
+      var k = st.getAttribute("data-mskey"), li = st.closest("li");
+      if (has(k)) mine = mine.filter(function(s){ return s.k !== k; });
+      else { var w = li.querySelector(".wsrc"); mine.push({k: k, date: li.getAttribute("data-date"), bands: (li.querySelector("strong") || {}).textContent || "", where: w ? w.textContent : ""}); gc("myshows-save"); }
+      save(mine); document.querySelectorAll('.ms-star').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return;
+    }
+    var d = e.target.closest("[data-msdel]");
+    if (d){ var dk = d.getAttribute("data-msdel"); mine = mine.filter(function(s){ return s.k !== dk; }); save(mine); document.querySelectorAll('.ms-star').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return; }
+    var pl = e.target.closest("[data-msplay]");
+    if (pl){ var s = mine.filter(function(x){ return x.k === pl.getAttribute("data-msplay"); })[0]; var p = s ? ids(s.bands) : []; if (p.length && window.hmxPlayBand){ gc("myshows-play"); window.hmxPlayBand(p, s.bands); } }
+  });
+  stars(); draw();
+  fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ cat = c || []; draw(); }).catch(function(){});
+})();</script>"""
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",
-     body.replace("</section>", "</section>\n" + GOTBAND, 1) + SHOW_FILTER_JS, nav="arizona-metal-shows.html", ld=events or None, gotband=False)
+     body.replace("</section>", "</section>\n" + MYSHOWS_HTML + GOTBAND, 1) + SHOW_FILTER_JS + MYSHOWS_JS, nav="arizona-metal-shows.html", ld=events or None, gotband=False)
 pages.append(("arizona-metal-shows.html", TODAY.isoformat()))
 
 shutil.rmtree("genres", ignore_errors=True)   # genre pages retired Nov 21, 2026; old links land on 404.html, which sends them to Find a band
