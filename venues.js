@@ -3,6 +3,8 @@
   Street address, city and phone for every venue in shows.js, so each show can offer
   tap-to-call and a Directions button (owner's request; no email).
   Key = the venue name exactly as written in shows.js. Phone "" = the venue publishes none we could confirm.
+  community = the tribal nation whose land the venue is on (owner, Dec 9, 2026): shows stay under the nearest city
+  fans know, with the community's official name shown beside it. Casino and resort venues on tribal land added Dec 10, 2026.
   Details come from the venue's own site or its official ticket seller, checked Nov 21, 2026 (Last Exit Live and Yucca Tap Room added Nov 24, 2026 from their own sites). Never guess one.
 */
 var VENUES = {
@@ -21,7 +23,10 @@ var VENUES = {
   "Talking Stick Resort Amphitheatre": {address: "2121 N 83rd Ave", city: "Phoenix", zip: "85035", phone: "602-254-7200"},
   "The 44": {address: "4494 W Peoria Ave", city: "Glendale", zip: "85302", phone: "623-842-1053"},
   "The Bisbee Grand": {address: "61 Main St", city: "Bisbee", zip: "85603", phone: "520-432-5900"},
-  "The Events Center at Harrah's Ak-Chin": {address: "15406 N Maricopa Rd", city: "Maricopa", zip: "85139", phone: "480-802-3353"},
+  "The Events Center at Harrah's Ak-Chin": {address: "15406 N Maricopa Rd", city: "Maricopa", zip: "85139", phone: "480-802-3353", community: "Ak-Chin Indian Community"},
+  "The Showroom at Talking Stick Resort": {address: "9800 E Indian Bend Rd", city: "Scottsdale", zip: "85256", phone: "480-850-7777", community: "Salt River Pima-Maricopa Indian Community"},
+  "The Showroom at Wild Horse Pass": {address: "5040 Wild Horse Pass Blvd", city: "Chandler", zip: "85226", phone: "800-946-4452", community: "Gila River Indian Community"},
+  "AVA Amphitheater at Casino Del Sol": {address: "5655 W Valencia Rd", city: "Tucson", zip: "85757", phone: "", community: "Pascua Yaqui Tribe"},
   "The Rock": {address: "136 N Park Ave", city: "Tucson", zip: "85719", phone: "520-629-9211"},
   "The Van Buren": {address: "401 W Van Buren St", city: "Phoenix", zip: "85003", phone: "480-659-1641"},
   "Yucca Tap Room": {address: "29 W Southern Ave", city: "Tempe", zip: "85282", phone: "480-967-4777"}
@@ -36,7 +41,8 @@ function venueDetails(name, show){
   var full = v.address + ", " + v.city + ", AZ " + (v.zip || "");
   var maps = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(name + ", " + full);
   // Address, phone and Directions sit behind one tap (owner, Dec 1, 2026: shorter pages)
-  return '<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">' + e(full.trim()) + '</span><span class="vlinks">' +
+  return '<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">' + e(full.trim()) + '</span>' +
+    (v.community ? '<span class="vaddr vcomm">On ' + e(v.community) + ' land</span>' : '') + '<span class="vlinks">' +
     (v.phone ? '<a class="vcall" href="tel:+1' + v.phone.replace(/\D/g, "") + '" aria-label="Call ' + e(name) + ' at ' + e(v.phone) + '">&#9742;&#xFE0E; ' + e(v.phone) + '</a>' : '') +
     '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' + cal +
     '</span></details>';

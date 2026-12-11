@@ -622,7 +622,7 @@ def show_rows(lst):
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
         f'<li data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
-        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}</span>{venue_html(s["venue"], s)}</li>'
+        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{venue_html(s["venue"], s)}</li>'
         for s in lst) + "</ul>"
 
 
@@ -657,7 +657,8 @@ def venue_html(name, show=None):
     maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{name}, {full}", safe="")
     call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
             if v.get("phone") else "")
-    return (f'<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">{esc(full)}</span><span class="vlinks">{call}'
+    comm = f'<span class="vaddr vcomm">On {esc(v["community"])} land</span>' if v.get("community") else ""
+    return (f'<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">{esc(full)}</span>{comm}<span class="vlinks">{call}'
             f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
 
 
