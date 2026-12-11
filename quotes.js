@@ -54,7 +54,11 @@ var QUOTES = [
   {who:"Spencer Sotelo", of:"Periphery", band:"periphery", q:"It felt like just a bunch of brothers writing.",
    src:"Loudwire", y:2016, check:"Loudwire / Full Metal Jackie interview (Aug 22, 2016); Metal Hammer report (Aug 23, 2016, on Louder); antiMusic report (Aug 25, 2016)"},
   {who:"Willie Adler", of:"Lamb of God", band:"lamb-of-god", q:"If you can write a great riff, that's the memorable moment, not the crazy noodling you did.",
-   src:"Total Guitar", y:2018, check:"Total Guitar '5 minutes alone' interview (Adam Rees, Aug 28, 2018, on MusicRadar); Guitar World report (Richard Bienstock, Aug 29, 2018)"}
+   src:"Total Guitar", y:2018, check:"Total Guitar '5 minutes alone' interview (Adam Rees, Aug 28, 2018, on MusicRadar); Guitar World report (Richard Bienstock, Aug 29, 2018)"},
+  {who:"Randy Blythe", of:"Lamb of God", band:"lamb-of-god", q:"I want to die a member of this band — not that I want that anytime soon.",
+   src:"Loudwire", y:2026, check:"Loudwire digital cover interview (Bryan Rolli, Mar 4, 2026); Metal Stop report (Mar 9, 2026)"},
+  {who:"Rob Dukes", of:"Exodus", band:"exodus", q:"I'm super-proud of it. I think it's the best thing I've ever done.",
+   src:"Blabbermouth", y:2026, check:"Blabbermouth interview on Goliath (David E. Gehlke, Mar 9, 2026); Metal Stop report (Mar 9, 2026)"}
 ];
 
 function quoteOfDay() {
