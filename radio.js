@@ -382,8 +382,18 @@
      continues where they left off and nothing repeats until the whole list has played. */
   var CHUNK = 50, POS = 'hmxRadioPos';
   var catalog = null, CAT = null, chunkStart = 0;
-  var catalogReady = fetch('show/catalog.json', {cache: 'no-cache'}).then(function(r){ return r.json(); })
-    .then(function(c){ CAT = c || []; catalog = CAT.map(function(x){ return x.v; }).filter(Boolean); return catalog; })
+  /* Official music videos (owner, Dec 9, 2026): when a song has an official video, heavymusix.com plays the
+     video instead of the audio-only upload. show/videos.json ({song id: {"mv": video id}}) is filled by the
+     "Music videos" robot from YouTube Music's own song/video pairing. Site only: the YouTube Music playlist
+     never changes. If a video won't play, that song falls back to its audio version. */
+  var VIDS = {}, MVBAD = {}, MVOF = {};
+  var videosReady = fetch('show/videos.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
+    .then(function(d){ d = d || {}; Object.keys(d).forEach(function(v){ if (d[v] && d[v].mv){ VIDS[v] = d[v].mv; MVOF[d[v].mv] = v; } }); })
+    .catch(function(){});
+  function playId(v){ return (VIDS[v] && !MVBAD[VIDS[v]]) ? VIDS[v] : v; }
+  function songId(id){ return MVOF[id] || id; }   // a video id back to its song id (song info, band, catalog)
+  var catalogReady = Promise.all([fetch('show/catalog.json', {cache: 'no-cache'}).then(function(r){ return r.json(); }), videosReady])
+    .then(function(a){ var c = a[0]; CAT = c || []; catalog = CAT.map(function(x){ return x.v; }).filter(Boolean); return catalog; })
     .catch(function(){ catalog = []; return catalog; });
   /* Pinned "now playing" bar along the bottom of every page: band, song, year and country.
      Stays when the player is closed, showing what's up next with a Listen button.
@@ -400,6 +410,7 @@
   fetch('show/bands.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
     .then(function(d){ BANDS = d || {}; refreshNow(); }).catch(function(){});
   function songLine(id, fallback){   // Band - Song (Year) - Country
+    id = songId(id);
     var s = SONGS[id], i = INFO[id] || {};
     var title = s ? s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim() : '';
     var text = s ? s.n + ' \u2014 ' + (title || s.t) : (fallback || '');
@@ -409,7 +420,7 @@
     if (c && c !== 'International') text += ' \u00b7 ' + c;
     return text;
   }
-  function bandOf(id){ var s = SONGS[id]; return s ? s.n : ''; }
+  function bandOf(id){ var s = SONGS[songId(id)]; return s ? s.n : ''; }
   function nextId(){   // the song after the one playing (24/7 radio only)
     if (!mode || mode.kind !== 'radio') return '';
     var list = goodSongs(); if (!list.length) return '';
@@ -422,7 +433,7 @@
     var id = vd && vd.video_id; if (!id) return;
     var text = songLine(id, vd.title);
     if (!text) return;
-    var next = bandOf(nextId()), bk = SONGS[id] && SONGS[id].b;
+    var next = bandOf(nextId()), bk = SONGS[songId(id)] && SONGS[songId(id)].b;
     setTicker(text, next, true, bk);
     if (POPOUT){ try { localStorage.setItem(NOWKEY, JSON.stringify({text: text, next: next, b: bk || '', ts: Date.now()})); } catch (x) {} }
   }
@@ -589,7 +600,7 @@
     if (from >= list.length){ orderCache = reshuffle(list); list = orderCache; from = 0; savePos(-1); }   // heard every song: new full shuffle
     from = ((from % list.length) + list.length) % list.length;
     chunkStart = from;
-    var ids = list.slice(from, from + CHUNK);
+    var ids = list.slice(from, from + CHUNK).map(playId);
     player.setLoop(false);
     player.loadPlaylist(ids, 0, startSeconds || 0);
     savePos(from);
@@ -654,11 +665,17 @@
     if (!mode) return;
     errors++;
     if (mode.kind === 'song'){
-      var v = mode.v; BAD[v] = 1; cantPlay(v, mode.label);
+      var v = mode.v;
+      if (VIDS[v] && !MVBAD[VIDS[v]]){ MVBAD[VIDS[v]] = 1; errors--; withPlayer(function(){ player.loadVideoById(v); }); return; }   // official video won't play here: audio version
+      BAD[v] = 1; cantPlay(v, mode.label);
       startDefault(); return;
     }
     if (errors > 10){ setLabel(' \u00b7 trouble loading, tap \u25c9 to try again'); errors = 0; return; }   // never skip forever
-    try { var vd = player.getVideoData && player.getVideoData(); if (vd && vd.video_id) BAD[vd.video_id] = 1; } catch (x) {}
+    try { var vd = player.getVideoData && player.getVideoData(); if (vd && vd.video_id){
+      if (MVOF[vd.video_id] && !MVBAD[vd.video_id] && mode.kind === 'radio'){   // official video won't play here: play the audio version instead
+        MVBAD[vd.video_id] = 1; errors--; loadChunk(radioIndex()); return;
+      }
+      BAD[vd.video_id] = 1; } } catch (x) {}
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
     if (mode.kind === 'episode' && atEpisodeEnd()){ nextEpisode(); return; }
     if (mode.kind === 'radio' && atEpisodeEnd()){ nextChunk(); return; }
@@ -761,8 +778,8 @@
     return true;
   }
   function runCmd(m){
-    if (m.cmd === 'song'){ mode = {kind: 'song', v: m.v, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadVideoById(m.v); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
-    if (m.cmd === 'band' && m.ids){ mode = {kind: 'band', ids: m.ids, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadPlaylist(m.ids, 0); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
+    if (m.cmd === 'song'){ mode = {kind: 'song', v: m.v, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadVideoById(playId(m.v)); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
+    if (m.cmd === 'band' && m.ids){ mode = {kind: 'band', ids: m.ids, label: m.label}; withPlayer(function(){ player.setLoop(false); player.loadPlaylist(m.ids.map(playId), 0); setLabel(m.label ? ' \u00b7 ' + m.label : ''); checkStarted(); }); }
     if (m.cmd === 'episode') window.hmxPlayEpisode(m.n);
     if (m.cmd === 'radio') playRadio();
     if (m.cmd === 'toggle' || m.cmd === 'next' || m.cmd === 'prev' || m.cmd === 'size' || m.cmd === 'off') act(m.cmd);
@@ -782,7 +799,7 @@
     if (tellPopout({cmd: 'song', v: v, label: label}, function(){ window.hmxPlaySong(v, label); })) return;
     if (wantsPopout() && launchPopout({cmd: 'song', v: v, label: label})) return;
     mode = {kind: 'song', v: v, label: label};
-    withPlayer(function(){ player.setLoop(false); player.loadVideoById(v); setLabel(label ? ' · ' + label : ''); });
+    withPlayer(function(){ player.setLoop(false); player.loadVideoById(playId(v)); setLabel(label ? ' · ' + label : ''); });
   };
   /* "Play this band" (owner, Dec 1, 2026): every song by one band, in a shuffled order, then back to the radio. */
   window.hmxPlayBand = function(ids, label){
@@ -793,7 +810,7 @@
     if (tellPopout({cmd: 'band', ids: ids, label: label}, function(){ window.hmxPlayBand(ids, label); })) return;
     if (wantsPopout() && launchPopout({cmd: 'band', ids: ids, label: label})) return;
     mode = {kind: 'band', ids: ids, label: label};
-    withPlayer(function(){ player.setLoop(false); player.loadPlaylist(ids, 0); setLabel(label ? ' \u00b7 ' + label : ''); });
+    withPlayer(function(){ player.setLoop(false); player.loadPlaylist(ids.map(playId), 0); setLabel(label ? ' \u00b7 ' + label : ''); });
   };
   window.hmxPlayEpisode = function(n){
     if (tellPopout({cmd: 'episode', n: n}, function(){ window.hmxPlayEpisode(n); })) return;

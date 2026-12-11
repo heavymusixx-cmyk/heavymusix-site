@@ -1,0 +1,40 @@
+name: Music videos
+
+# Owner, Dec 9, 2026: heavymusix.com's radio plays a song's official music video instead of the
+# audio-only version when one exists (site only; the YouTube Music playlist never changes).
+# Finds each song's official video from YouTube Music's own song/video pairing (no sign-in, no
+# YouTube quota) and writes show/videos.json. Up to 150 songs a run: new songs first, then a
+# re-check every 30 days.
+on:
+  schedule:
+    - cron: "10 11 * * *"   # every day at 6:10 AM Eastern (Eastern Standard Time; use 10 in summer)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the YouTube Music tool
+        run: pip install --quiet ytmusicapi
+      - name: Find official music videos
+        run: python scripts/music_videos.py --max 150
+      - name: Publish if changed
+        run: |
+          git config user.name "HeavyMusix Video Bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add show/videos.json
+          if git diff --cached --quiet; then echo "No change."; else
+            git commit -m "Music videos: $(date -u '+%F')"
+            git pull --rebase origin main && git push
+          fi
