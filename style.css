@@ -1132,3 +1132,10 @@ article.post.has-art>*:not(.post-art){grid-column:1}
 article.post.has-art .post-art{grid-column:2;grid-row:1 / span 4;width:120px;height:60px;object-fit:cover;border:1px solid var(--edge,#333)}
 @media (max-width:480px){article.post.has-art .post-art{width:84px;height:42px}}
 .bandposter h1,.bandposter .lead,.bandposter .kicker{margin-left:auto;margin-right:auto;max-width:none}
+
+/* Share a song (owner, Dec 9, 2026): the box a friend sees when they open a shared song link. */
+.hm-shared{margin:16px auto;max-width:720px;padding:18px 16px;text-align:center;background:#111;border:2px solid var(--bone);box-shadow:6px 6px 0 var(--blood)}
+.hm-shared-kick{margin:0 0 10px;font-family:"Pirata One",serif;font-size:24px;line-height:1.1;color:var(--bone)}
+.hm-shared-play{display:block;width:100%;min-height:56px;padding:12px 16px;border:2px solid #fff;background:var(--blood);color:#fff;font:700 18px/1.3 "Archivo",sans-serif;cursor:pointer}
+.hm-shared-play:hover,.hm-shared-play:focus-visible{background:#fff;color:#000;outline:3px solid var(--bone);outline-offset:2px}
+.hm-shared-note{margin:10px 0 0;font-size:15px;color:var(--bone)}

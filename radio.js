@@ -222,6 +222,7 @@
       '<button type="button" class="now-btn now-main" data-act="toggle" aria-label="Stop" title="Stop">&#9632;&#xFE0E;</button>' +
       '<button type="button" class="now-btn" data-act="next" aria-label="Forward" title="Forward">&#9197;&#xFE0E;</button>' +
       (POPOUT ? '' : '<button type="button" class="now-btn" data-act="size" aria-label="Full size video" title="Full">&#10530;&#xFE0E;</button>') +
+      '<button type="button" class="now-btn now-share" data-act="share" aria-label="Share this song" title="Share">&#10548;&#xFE0E;</button>' +
       '<button type="button" class="now-btn now-more" data-act="more" aria-expanded="false" aria-controls="hmx-more" aria-label="More options" title="More">&#8943;&#xFE0E;</button>' +
       '<button type="button" class="now-btn now-off" data-act="off" aria-label="Turn the radio off" title="Off">&#10005;&#xFE0E;</button>' +
       '</div>' +
@@ -231,6 +232,7 @@
     d.addEventListener('click', function(e){
       if (e.target.closest('.dock-pop')){ openPopout(); return; }
       var t = e.target.closest('.now-btn'); if (!t) return;
+      if (t.dataset.act === 'share'){ shareSong(); return; }
       if (t.dataset.act === 'more'){ var m = d.querySelector('.dock-more'), open = m.hidden; m.hidden = !open; t.setAttribute('aria-expanded', open ? 'true' : 'false'); return; }
       act(t.dataset.act);
     });
@@ -318,7 +320,7 @@
   function skip(){
     if (!player || !mode){ window.startRadio(); return; }
     try {
-      if (mode.kind === 'song'){ startDefault(); return; }
+      if (mode.kind === 'song'){ if (mode.then === 'radio') playRadio(); else startDefault(); return; }
       if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }   // band's songs done: back to the radio
       if (atEpisodeEnd()){ if (mode.kind === 'radio') nextChunk(); else nextEpisode(); return; }
       player.nextVideo();
@@ -654,7 +656,7 @@
     syncControls();
     if (e.data === 1){ errors = 0; var r = document.querySelector('#hmx-dock .dock-resume'); if (r) r.remove(); }
     if (e.data !== 0 || !mode) return;               // 0 = ended
-    if (mode.kind === 'song'){ startDefault(); return; }
+    if (mode.kind === 'song'){ if (mode.then === 'radio') playRadio(); else startDefault(); return; }
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
     if (mode.kind === 'episode' && atEpisodeEnd()) nextEpisode();
     if (mode.kind === 'radio' && atEpisodeEnd()) nextChunk();
@@ -801,6 +803,55 @@
     mode = {kind: 'song', v: v, label: label};
     withPlayer(function(){ player.setLoop(false); player.loadVideoById(playId(v)); setLabel(label ? ' · ' + label : ''); });
   };
+  /* Share a song (owner, Dec 9, 2026): the Share button sends heavymusix.com/?song=<id> through the phone's
+     own share menu (copy link on computers). The friend lands on HeavyMusix and taps one big Play button
+     (browsers never let sound start on its own), hears that song, then HeavyMusix Radio keeps rolling.
+     Only songs on HeavyMusix Radio play; any other id is ignored. Shares and opens are counted in GoatCounter. */
+  function gcEvent(name){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: name, title: name, event: true}); } catch (x) {} }
+  function songTitle(id){
+    var s = SONGS[id]; if (!s) return '';
+    var title = s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim();
+    return s.n + ' — ' + (title || s.t);
+  }
+  function currentSong(){
+    var vd = null; try { vd = player && player.getVideoData && player.getVideoData(); } catch (x) {}
+    var id = vd && vd.video_id ? songId(vd.video_id) : (mode && mode.v) || '';
+    return SONGS[id] ? id : '';
+  }
+  function shareSong(){
+    var id = currentSong();
+    if (!id){ notice('Start a song first, then tap Share to send it to a friend.'); return; }
+    var url = location.origin + '/?song=' + encodeURIComponent(id), text = songTitle(id) + ' on HeavyMusix Radio';
+    gcEvent('share-song');
+    if (navigator.share){ navigator.share({title: 'HeavyMusix Radio', text: text, url: url}).catch(function(){}); return; }
+    var done = function(){ notice('Link copied. Paste it to a friend: ' + esc(text) + '.'); };
+    try { navigator.clipboard.writeText(url).then(done, function(){ notice('Copy this link: ' + esc(url)); }); }
+    catch (x) { notice('Copy this link: ' + esc(url)); }
+  }
+  function sharedSong(){
+    var m = /[?&]song=([\w-]{6,20})(?:&|$)/.exec(location.search); if (!m) return;
+    var id = m[1];
+    catalogReady.then(function(){
+      if (!SONGS[id] || BAD[id] || document.getElementById('hmx-shared')) return;
+      var main = document.getElementById('main'); if (!main) return;
+      var box = document.createElement('div');
+      box.id = 'hmx-shared'; box.className = 'hm-shared'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', 'A song shared with you');
+      box.innerHTML = '<p class="hm-shared-kick">A MetalHead sent you a song</p>' +
+        '<button type="button" class="hm-shared-play">&#9654;&#xFE0E; Play: ' + esc(songTitle(id)) + '</button>' +
+        '<p class="hm-shared-note">Then HeavyMusix Radio keeps rolling. Free, 24/7.</p>';
+      main.insertBefore(box, main.firstChild);
+      gcEvent('share-open');
+      box.querySelector('.hm-shared-play').addEventListener('click', function(){
+        gcEvent('share-play');
+        if (window.hmPop) window.hmPop('CRANK IT! Your friend has good taste.', true);
+        if (window.hmHorns) window.hmHorns();
+        window.hmxPlaySong(id, 'Shared with you');
+        if (mode && mode.kind === 'song') mode.then = 'radio';
+        box.remove();
+      });
+      try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (x) {}
+    });
+  }
   /* "Play this band" (owner, Dec 1, 2026): every song by one band, in a shuffled order, then back to the radio. */
   window.hmxPlayBand = function(ids, label){
     ids = (ids || []).filter(function(v){ return v && !BAD[v]; });
@@ -1075,7 +1126,7 @@
 
   function boot(){
     if (!POPOUT){
-      buildNowBar(); var resumed = resumeIfPlaying(); markHome();
+      buildNowBar(); var resumed = resumeIfPlaying(); markHome(); sharedSong();
       if (!resumed){   // warm the player up quietly so the fan's first tap starts the music right away
         var warm = function(){ if (!dock() && !popoutAlive()) buildDock(true); };
         var idle = window.requestIdleCallback || function(f){ return setTimeout(f, 1); };
