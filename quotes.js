@@ -52,7 +52,9 @@ var QUOTES = [
   {who:"Ronnie James Dio", of:"Dio", band:"dio", q:"I'm proud of starting a trend that will last and has become a symbol.",
    src:"The Jerusalem Post", y:2005, check:"Jerusalem Post interview on the devil horns (David Brinn, Sep 2005); Blabbermouth report (Sep 29, 2005)"},
   {who:"Spencer Sotelo", of:"Periphery", band:"periphery", q:"It felt like just a bunch of brothers writing.",
-   src:"Loudwire", y:2016, check:"Loudwire / Full Metal Jackie interview (Aug 22, 2016); Metal Hammer report (Aug 23, 2016, on Louder); antiMusic report (Aug 25, 2016)"}
+   src:"Loudwire", y:2016, check:"Loudwire / Full Metal Jackie interview (Aug 22, 2016); Metal Hammer report (Aug 23, 2016, on Louder); antiMusic report (Aug 25, 2016)"},
+  {who:"Willie Adler", of:"Lamb of God", band:"lamb-of-god", q:"If you can write a great riff, that's the memorable moment, not the crazy noodling you did.",
+   src:"Total Guitar", y:2018, check:"Total Guitar '5 minutes alone' interview (Adam Rees, Aug 28, 2018, on MusicRadar); Guitar World report (Richard Bienstock, Aug 29, 2018)"}
 ];
 
 function quoteOfDay() {
