@@ -821,7 +821,7 @@
   function shareSong(){
     var id = currentSong();
     if (!id){ notice('Start a song first, then tap Share to send it to a friend.'); return; }
-    var url = location.origin + '/?song=' + encodeURIComponent(id), text = songTitle(id) + ' on HeavyMusix Radio';
+    var url = location.origin + '/s/' + encodeURIComponent(id) + '.html', text = songTitle(id) + ' on HeavyMusix Radio';
     gcEvent('share-song');
     if (navigator.share){ navigator.share({title: 'HeavyMusix Radio', text: text, url: url}).catch(function(){}); return; }
     var done = function(){ notice('Link copied. Paste it to a friend: ' + esc(text) + '.'); };

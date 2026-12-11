@@ -8,7 +8,11 @@ name: Music videos
 on:
   schedule:
     - cron: "10 11 * * *"   # every day at 6:10 AM Eastern (Eastern Standard Time; use 10 in summer)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      debug:
+        description: "Diagnose only: show what YouTube Music returns for this many songs (0 = normal run)"
+        default: "0"
 
 permissions:
   contents: write
@@ -28,7 +32,7 @@ jobs:
       - name: Install the YouTube Music tool
         run: pip install --quiet ytmusicapi
       - name: Find official music videos
-        run: python scripts/music_videos.py --max 150
+        run: python scripts/music_videos.py --max 150 --debug "${{ github.event.inputs.debug || '0' }}"
       - name: Publish if changed
         run: |
           git config user.name "HeavyMusix Video Bot"

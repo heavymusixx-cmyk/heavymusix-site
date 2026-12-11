@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/">
+<title>Which metal band are you? The HeavyMusix quiz</title>
+<meta name="description" content="Six quick questions, one band from HeavyMusix Radio that matches your metal soul. Free, fun, then crank it.">
+<link rel="canonical" href="https://heavymusix.com/quiz.html">
+<meta property="og:title" content="Which metal band are you? | HeavyMusix">
+<meta property="og:description" content="Six quick questions. One band. Find yours, then crank it on HeavyMusix Radio.">
+<link rel="alternate" type="application/rss+xml" title="HeavyMusix metal news" href="https://heavymusix.com/feed.xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="images/app/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=119">
+<script src="skin.js?v=7"></script>
+<meta property="og:image" content="https://heavymusix.com/og/default.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.qz{max-width:720px;margin:0 auto 28px}
+.qz-q{border:2px solid var(--bone);background:#111;padding:18px 16px;margin:0 0 18px;box-shadow:6px 6px 0 var(--blood)}
+.qz-q legend{font-family:"Pirata One",serif;font-size:26px;line-height:1.15;padding:0 6px;color:var(--bone)}
+.qz-step{display:block;font:700 14px/1.2 "Archivo",sans-serif;color:var(--blood-text);margin:0 0 6px}
+.qz-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.qz-opts button{min-height:56px;padding:10px 14px;border:2px solid #777;background:#1a1a1a;color:#f4ecdc;font:600 17px/1.3 "Archivo",sans-serif;text-align:left;cursor:pointer}
+.qz-opts button:hover,.qz-opts button:focus-visible{border-color:#fff;background:#262626;outline:3px solid var(--bone);outline-offset:2px}
+.qz-bar{height:8px;background:#222;margin:0 0 16px}.qz-bar span{display:block;height:100%;background:var(--blood);transition:width .3s}
+.qz-res{text-align:center;border:2px solid var(--bone);background:#111;padding:22px 16px;box-shadow:6px 6px 0 var(--blood)}
+.qz-res h2{font-family:"Pirata One",serif;font-size:34px;margin:4px 0 6px}
+.qz-res .qz-band{font-family:"Metal Mania","Pirata One",serif;font-size:40px;line-height:1.1;margin:8px 0;color:#fff}
+.qz-res p{font-size:18px;line-height:1.5;margin:8px 0}
+.qz-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 0}
+.qz-btns button,.qz-btns a{min-height:48px;padding:10px 16px;border:2px solid #fff;background:var(--blood);color:#fff;font:700 17px/1.2 "Archivo",sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.qz-btns .alt{background:#000}
+.qz-btns button:hover,.qz-btns a:hover,.qz-btns button:focus-visible,.qz-btns a:focus-visible{background:#fff;color:#000}
+@media (prefers-reduced-motion:reduce){.qz-bar span{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wip">&#9888; Work in progress: the Radio Show, merch and more are on the way.</div>
+<header class="site"><div class="wrap">
+  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div>
+  <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>Follow</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button></div>
+  <nav class="main" id="mainnav" aria-label="Main menu">
+    <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Find a band, song or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
+    <div class="navquick" role="group" aria-label="Most used"><a href="radio/">&#9654;&#xFE0E; Radio</a><a href="arizona-metal-shows.html">&#9873;&#xFE0E; AZ shows</a><a href="news.html">&#9998;&#xFE0E; Metal news</a><a href="submit.html">&#129304;&#xFE0E; For bands</a></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">Metal news</p><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a><a href="quotes.html">Metal hero quotes</a></div><div class="navgrp" role="group" aria-labelledby="nh-fun"><p class="navh" id="nh-fun">Fun for fans</p><a href="quiz.html" class="on" aria-current="page">Which metal band are you?</a><a href="birthday.html">Your metal birthday</a><a href="arizona-metal-shows.html#my-shows">My shows</a></div></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-bands"><p class="navh" id="nh-bands">Bands</p><a href="bands.html">Find a band</a><a href="series.html">Band Survival Kit</a><a href="fair-deal.html">Fair Deal calculator</a></div><div class="navgrp" role="group" aria-labelledby="nh-hmx"><p class="navh" id="nh-hmx">HeavyMusix</p><a href="show.html">Radio Show</a><a href="about.html">About</a><a href="newsletter.html">The HeavyMusix email</a><a href="shop.html">Shop (coming soon)</a><a href="ideas.html">Share an idea</a><a href="index.html#why" class="navhot"><span class="hot-ico" aria-hidden="true">&#129304;&#xFE0E;</span>Why HeavyMusix? <span class="hot-sub">for fans</span></a></div></div>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="kicker">Fun for fans</p>
+  <h1>Which metal band are you?</h1>
+  <p class="lede">Six quick questions. One band from HeavyMusix Radio that matches your metal soul. No sign-up, nothing saved.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="qz" id="qz" aria-live="polite">
+    <noscript><p>The quiz needs JavaScript turned on.</p></noscript>
+  </div>
+</div></section>
+<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
+</main>
+<footer class="site"><div class="iconstrip" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="20" rx="17" ry="6"/><path d="M7 20v16c0 3.3 7.6 6 17 6s17-2.7 17-6V20c0 3.3-7.6 6-17 6S7 23.3 7 20z"/><rect x="10" y="2" width="3" height="18" rx="1.5" transform="rotate(-25 11 11)"/><rect x="35" y="2" width="3" height="18" rx="1.5" transform="rotate(25 36 11)"/></svg><svg viewBox="0 0 40 48" aria-hidden="true"><rect x="5" y="1" width="8" height="26" rx="4"/><rect x="27" y="3" width="8" height="24" rx="4"/><rect x="4" y="19" width="32" height="25" rx="7"/><rect x="7" y="25" width="20" height="8" rx="4" fill="#000" opacity=".35"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="2" width="14" height="22" rx="7"/><path d="M11 20a13 13 0 0 0 26 0h-3a10 10 0 0 1-20 0z"/><rect x="22.5" y="32" width="3" height="10"/><rect x="15" y="42" width="18" height="3" rx="1.5"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg></div><div class="wrap">
+  <div><a class="logo footlogo" href="index.html" aria-label="HeavyMusix home">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><br>Where every Band and MetalHead belongs.&trade;<br>Phoenix, Arizona. Stay heavy, family! &#129304;&#xFE0E;<br>&copy; 2026 HeavyMusix. All rights reserved. HeavyMusix&trade; and &ldquo;Where every Band and MetalHead belongs.&rdquo;&trade; are trademarks of HeavyMusix.</div>
+  <div><a href="submit.html" class="foothot">&#129304;&#xFE0E; Got a band? Start here</a><br><a href="about.html">About</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="mailto:info@heavymusix.com">info@heavymusix.com</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
+  <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="index.html#radio">HeavyMusix Radio</a></div>
+</div></footer>
+<script>
+(function(){
+  /* "Which metal band are you?" (owner approved, Dec 10, 2026). Six questions, each answer leans toward one of six
+     fan types; the result is a band from HeavyMusix Radio for that type, with Play and Share. Nothing is stored or sent.
+     Fan types are about the listener, never genre labels (no genre labels anywhere on HeavyMusix). */
+  var TYPES = {
+    riff:  {name: "The Riff Lord", line: "You live for the riff that makes the whole room nod at once. Heavy, steady, unstoppable.",
+            bands: ["pantera","lamb-of-god","gojira","machine-head","exhorder","down","mastodon","meshuggah"]},
+    speed: {name: "The Speed Demon", line: "Fast hands, fast feet, faster heart rate. The neighbors have stopped asking questions.",
+            bands: ["slayer","exodus","testament","megadeth","angelus-apatrida","havok","kreator","anthrax","municipal-waste"]},
+    old:   {name: "The Old-School Warrior", line: "Denim, leather and legends. You know every word and every scream, and you sing them all.",
+            bands: ["iron-maiden","judas-priest","dio","black-sabbath","ozzy-osbourne","accept","metallica"]},
+    pit:   {name: "The Pit Boss", line: "First one in, last one out, and you always help the fallen back up. Respect.",
+            bands: ["job-for-a-cowboy","the-black-dahlia-murder","cannibal-corpse","dying-fetus","whitechapel","hatebreed","vader","death"]},
+    sci:   {name: "The Mad Scientist", line: "Odd time signatures don't scare you. You count them for fun, probably out loud.",
+            bands: ["periphery","the-faceless","necrophagist","revocation","protest-the-hero","between-the-buried-and-me","cryptopsy","obscura","destrage","sikth"]},
+    storm: {name: "The Storm Bringer", line: "Beauty one second, a hurricane the next. You feel every song all the way down.",
+            bands: ["jinjer","spiritbox","trivium","amon-amarth","sepultura","otep","fear-factory","devildriver"]}
+  };
+  var QS = [
+    {q: "Pick your morning fuel.", a: [["Black coffee, no nonsense", "old"], ["An energy drink. Make that two", "speed"], ["Whatever's left in the fridge", "pit"], ["A drink I invented myself", "sci"]]},
+    {q: "Where are you at the show?", a: [["Front row, against the rail", "storm"], ["In the pit. Obviously", "pit"], ["Up close, watching the guitarist's hands", "sci"], ["Right in the middle, headbanging", "riff"]]},
+    {q: "Your air instrument of choice?", a: [["Air guitar: the big slow riff", "riff"], ["Air drums: double kick, both feet", "speed"], ["Air vocals: the high note", "old"], ["Air everything at once", "storm"]]},
+    {q: "Your car's sound system is...", a: [["Bass so deep the mirrors shake", "riff"], ["Turned up until the dashboard rattles", "pit"], ["A tape deck. Still works", "old"], ["Tuned perfectly. I adjusted the EQ myself", "sci"]]},
+    {q: "Pick a spooky night out.", a: [["Midnight graveyard walk", "storm"], ["Haunted house, sprinting the whole way", "speed"], ["Horror movie marathon, the classics", "old"], ["Zombie fun run. I'm the zombie", "pit"]]},
+    {q: "What makes a song perfect?", a: [["A riff you can't shake", "riff"], ["Raw speed from start to finish", "speed"], ["Wild changes you didn't see coming", "sci"], ["A chorus that hits you in the chest", "storm"]]}
+  ];
+  var box = document.getElementById("qz"), i = 0, score = {}, CAT = null;
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
+  var cat = fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ CAT = c || []; return CAT; }).catch(function(){ CAT = []; return CAT; });
+  function gc(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
+  function ask(){
+    var q = QS[i];
+    box.innerHTML = '<div class="qz-bar" aria-hidden="true"><span style="width:' + Math.round(i / QS.length * 100) + '%"></span></div>' +
+      '<fieldset class="qz-q"><legend><span class="qz-step">Question ' + (i + 1) + ' of ' + QS.length + '</span>' + esc(q.q) + '</legend><div class="qz-opts">' +
+      q.a.map(function(a, k){ return '<button type="button" data-k="' + k + '">' + esc(a[0]) + '</button>'; }).join("") + '</div></fieldset>';
+    var first = box.querySelector("button"); if (first && i > 0) first.focus();
+  }
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-k]");
+    if (b){ var t = QS[i].a[+b.dataset.k][1]; score[t] = (score[t] || 0) + 1; i++; if (i < QS.length) ask(); else result(); return; }
+    if (e.target.closest("[data-again]")){ i = 0; score = {}; ask(); box.querySelector("button").focus(); }
+  });
+  function result(){
+    var best = Object.keys(score).sort(function(a, b){ return score[b] - score[a] || Math.random() - .5; })[0], T = TYPES[best];
+    gc("quiz-done");
+    cat.then(function(c){
+      var ids = {}, names = {};
+      c.forEach(function(x){ if (x.b && x.v){ (ids[x.b] = ids[x.b] || []).push(x.v); names[x.b] = x.n; } });
+      var pool = T.bands.filter(function(k){ return ids[k]; }); if (!pool.length) pool = Object.keys(ids);
+      var k = pool[Math.floor(Math.random() * pool.length)], name = names[k] || k;
+      box.innerHTML = '<div class="qz-res" tabindex="-1"><p class="kicker">You are</p><h2>' + esc(T.name) + '</h2><p>' + esc(T.line) + '</p>' +
+        '<p>Your band:</p><p class="qz-band">' + esc(name) + '</p>' +
+        '<div class="qz-btns"><button type="button" data-play>&#9654;&#xFE0E; Play ' + esc(name) + '</button>' +
+        '<button type="button" class="alt" data-share>&#10548;&#xFE0E; Share my result</button>' +
+        '<a class="alt" href="bands/' + esc(k) + '.html">Meet the band</a>' +
+        '<button type="button" class="alt" data-again>&#8635;&#xFE0E; Take it again</button></div></div>';
+      var r = box.querySelector(".qz-res"); r.focus();
+      r.querySelector("[data-play]").addEventListener("click", function(){ gc("quiz-play"); if (window.hmxPlayBand) window.hmxPlayBand(ids[k].slice(), name); });
+      r.querySelector("[data-share]").addEventListener("click", function(){
+        gc("quiz-share");
+        var text = "I'm " + T.name + " and my band is " + name + "! Which metal band are you?", url = location.origin + "/quiz.html";
+        if (navigator.share){ navigator.share({title: "Which metal band are you?", text: text, url: url}).catch(function(){}); return; }
+        var sb = this; try { navigator.clipboard.writeText(text + " " + url).then(function(){ sb.textContent = "Copied! Paste it to your friends"; }); } catch (x) {}
+      });
+    });
+  }
+  ask();
+})();
+</script>
+<script src="hmx.js?v=20"></script>
+<script src="radio.js?v=66"></script>
+<script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

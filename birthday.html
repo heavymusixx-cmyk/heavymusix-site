@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/">
+<title>Your metal birthday | HeavyMusix</title>
+<meta name="description" content="Enter your birthday and see which metal albums came out on your day and in the year you were born, then play them on HeavyMusix Radio.">
+<link rel="canonical" href="https://heavymusix.com/birthday.html">
+<meta property="og:title" content="What's your metal birthday? | HeavyMusix">
+<meta property="og:description" content="Which metal albums came out on your birthday? Find out, then crank them on HeavyMusix Radio.">
+<link rel="alternate" type="application/rss+xml" title="HeavyMusix metal news" href="https://heavymusix.com/feed.xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="images/app/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=119">
+<script src="skin.js?v=7"></script>
+<meta property="og:image" content="https://heavymusix.com/og/default.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.bd{max-width:760px;margin:0 auto 28px}
+.bd-form{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;border:2px solid var(--bone);background:#111;padding:16px;box-shadow:6px 6px 0 var(--blood)}
+.bd-form label{display:flex;flex-direction:column;gap:6px;font:700 17px/1.2 "Archivo",sans-serif;flex:1 1 220px}
+.bd-form input{min-height:48px;font-size:18px;padding:6px 10px;border:2px solid #777;background:#000;color:#f4ecdc;color-scheme:dark}
+.bd-form button,.bd-act button{min-height:48px;padding:10px 18px;border:2px solid #fff;background:var(--blood);color:#fff;font:700 17px/1.2 "Archivo",sans-serif;cursor:pointer}
+.bd-form button:hover,.bd-form button:focus-visible,.bd-act button:hover,.bd-act button:focus-visible{background:#fff;color:#000}
+.bd-note{font-size:15px;color:var(--bone);margin:10px 0 0}
+.bd-out h2{font-family:"Pirata One",serif;font-size:30px;margin:26px 0 10px}
+.bd-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bd-list li{display:flex;gap:12px;align-items:center;justify-content:space-between;border:1px solid #444;background:#141414;padding:10px 12px}
+.bd-list strong{display:block;font-size:18px}.bd-list span{color:var(--bone);font-size:15px}
+.bd-list button{flex:none;min-width:48px;min-height:48px;border:2px solid #fff;background:var(--blood);color:#fff;font:700 16px/1 "Archivo",sans-serif;cursor:pointer;padding:0 12px}
+.bd-list button:hover,.bd-list button:focus-visible{background:#fff;color:#000}
+.bd-big{font-family:"Pirata One",serif;font-size:26px;line-height:1.25;margin:18px 0 0;color:#fff}
+.bd-act{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.bd-more{margin:10px 0 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wip">&#9888; Work in progress: the Radio Show, merch and more are on the way.</div>
+<header class="site"><div class="wrap">
+  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div>
+  <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>Follow</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button></div>
+  <nav class="main" id="mainnav" aria-label="Main menu">
+    <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Find a band, song or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
+    <div class="navquick" role="group" aria-label="Most used"><a href="radio/">&#9654;&#xFE0E; Radio</a><a href="arizona-metal-shows.html">&#9873;&#xFE0E; AZ shows</a><a href="news.html">&#9998;&#xFE0E; Metal news</a><a href="submit.html">&#129304;&#xFE0E; For bands</a></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">Metal news</p><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a><a href="quotes.html">Metal hero quotes</a></div><div class="navgrp" role="group" aria-labelledby="nh-fun"><p class="navh" id="nh-fun">Fun for fans</p><a href="quiz.html">Which metal band are you?</a><a href="birthday.html" class="on" aria-current="page">Your metal birthday</a><a href="arizona-metal-shows.html#my-shows">My shows</a></div></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-bands"><p class="navh" id="nh-bands">Bands</p><a href="bands.html">Find a band</a><a href="series.html">Band Survival Kit</a><a href="fair-deal.html">Fair Deal calculator</a></div><div class="navgrp" role="group" aria-labelledby="nh-hmx"><p class="navh" id="nh-hmx">HeavyMusix</p><a href="show.html">Radio Show</a><a href="about.html">About</a><a href="newsletter.html">The HeavyMusix email</a><a href="shop.html">Shop (coming soon)</a><a href="ideas.html">Share an idea</a><a href="index.html#why" class="navhot"><span class="hot-ico" aria-hidden="true">&#129304;&#xFE0E;</span>Why HeavyMusix? <span class="hot-sub">for fans</span></a></div></div>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="kicker">Fun for fans</p>
+  <h1>Your metal birthday</h1>
+  <p class="lede">Which metal albums came out on your birthday, and in the year you were born? Find out, then crank them on HeavyMusix Radio.</p>
+</div></section>
+<section><div class="wrap"><div class="bd">
+  <form class="bd-form" id="bd-form">
+    <label for="bd-date">Your birthday<input type="date" id="bd-date" required min="1900-01-01"></label>
+    <button type="submit">Show my metal birthday</button>
+  </form>
+  <p class="bd-note">Your birthday stays on your phone. Nothing is saved or sent. Albums come from the bands on HeavyMusix Radio, with dates we've checked on two sources.</p>
+  <div class="bd-out" id="bd-out" aria-live="polite"></div>
+</div></div></section>
+<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
+</main>
+<footer class="site"><div class="iconstrip" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="20" rx="17" ry="6"/><path d="M7 20v16c0 3.3 7.6 6 17 6s17-2.7 17-6V20c0 3.3-7.6 6-17 6S7 23.3 7 20z"/><rect x="10" y="2" width="3" height="18" rx="1.5" transform="rotate(-25 11 11)"/><rect x="35" y="2" width="3" height="18" rx="1.5" transform="rotate(25 36 11)"/></svg><svg viewBox="0 0 40 48" aria-hidden="true"><rect x="5" y="1" width="8" height="26" rx="4"/><rect x="27" y="3" width="8" height="24" rx="4"/><rect x="4" y="19" width="32" height="25" rx="7"/><rect x="7" y="25" width="20" height="8" rx="4" fill="#000" opacity=".35"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="2" width="14" height="22" rx="7"/><path d="M11 20a13 13 0 0 0 26 0h-3a10 10 0 0 1-20 0z"/><rect x="22.5" y="32" width="3" height="10"/><rect x="15" y="42" width="18" height="3" rx="1.5"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(30 24 24)"><rect x="22" y="1" width="4" height="26" rx="1"/><rect x="20" y="0" width="8" height="6" rx="1"/><polygon points="24,22 10,46 15,47 24,32 33,47 38,46"/></g></svg><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 7 11.5 7 21c0 5.5 2.6 9.3 5.8 11.6V38c0 1.7 1.4 3 3 3h16.4c1.6 0 3-1.3 3-3v-5.4C38.4 30.3 41 26.5 41 21 41 11.5 35 4 24 4z"/><ellipse cx="17.5" cy="22" rx="4.5" ry="5" fill="#000"/><ellipse cx="30.5" cy="22" rx="4.5" ry="5" fill="#000"/><path d="M24 27l-2.5 5h5z" fill="#000"/></svg></div><div class="wrap">
+  <div><a class="logo footlogo" href="index.html" aria-label="HeavyMusix home">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><br>Where every Band and MetalHead belongs.&trade;<br>Phoenix, Arizona. Stay heavy, family! &#129304;&#xFE0E;<br>&copy; 2026 HeavyMusix. All rights reserved. HeavyMusix&trade; and &ldquo;Where every Band and MetalHead belongs.&rdquo;&trade; are trademarks of HeavyMusix.</div>
+  <div><a href="submit.html" class="foothot">&#129304;&#xFE0E; Got a band? Start here</a><br><a href="about.html">About</a> &middot; <a href="ideas.html">Share an idea</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="mailto:info@heavymusix.com">info@heavymusix.com</a><br><a href="newsletter.html">Get the HeavyMusix email</a> &middot; <button type="button" class="linkbtn" data-install>Get the app</button><br>
+  <a href="https://www.youtube.com/@HeavyMusix">YouTube</a> &middot; <a href="https://www.instagram.com/heavymusix/">Instagram</a> &middot; <a href="https://www.threads.com/@heavymusix">Threads</a> &middot; <a href="index.html#radio">HeavyMusix Radio</a></div>
+</div></footer>
+<script>
+(function(){
+  /* Your metal birthday (owner approved, Dec 10, 2026). Uses show/albums.json (built by build_pages.py from album years
+     and release dates the band-page task confirmed on two sources). The date never leaves the page. */
+  var form = document.getElementById("bd-form"), out = document.getElementById("bd-out"), input = document.getElementById("bd-date");
+  input.max = new Date().toISOString().slice(0, 10);
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
+  var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function gc(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
+  var data = Promise.all([
+    fetch("show/albums.json", {cache: "no-cache"}).then(function(r){ return r.json(); }),
+    fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); })
+  ]).then(function(a){ var ids = {}; (a[1] || []).forEach(function(x){ if (x.b && x.v) (ids[x.b] = ids[x.b] || []).push(x.v); }); return {albums: a[0] || [], ids: ids}; });
+  function md(s){ return s ? s.slice(5) : ""; }
+  function dayDist(a, b){   // days apart on the calendar, ignoring the year
+    var x = new Date("2001-" + a + "T12:00:00"), y = new Date("2001-" + b + "T12:00:00"), d = Math.abs(x - y) / 864e5;
+    return Math.min(d, 365 - d);
+  }
+  function row(r, ids){
+    var when = r[4] ? MON[+r[4].slice(5, 7) - 1] + " " + (+r[4].slice(8)) + ", " + r[3] : String(r[3]);
+    return '<li><div><strong>' + esc(r[2]) + '</strong><span>' + esc(r[1]) + ' &middot; ' + esc(when) + '</span></div>' +
+      (ids[r[0]] ? '<button type="button" data-band="' + esc(r[0]) + '" data-name="' + esc(r[1]) + '" aria-label="Play ' + esc(r[1]) + '">&#9654;&#xFE0E; Play</button>' : '') + '</li>';
+  }
+  var shareText = "";
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var v = input.value; if (!v) return;
+    var year = +v.slice(0, 4), day = md(v), label = MON[+v.slice(5, 7) - 1] + " " + (+v.slice(8));
+    gc("birthday-check");
+    data.then(function(d){
+      var A = d.albums, html = "";
+      var exact = A.filter(function(r){ return r[4] && md(r[4]) === day; });
+      var near = exact.length ? [] : A.filter(function(r){ return r[4] && dayDist(md(r[4]), day) <= 7; })
+        .sort(function(a, b){ return dayDist(md(a[4]), day) - dayDist(md(b[4]), day); }).slice(0, 6);
+      var born = A.filter(function(r){ return r[3] === year; });
+      if (exact.length){
+        html += '<h2>Born on ' + esc(label) + '? So were these</h2><ul class="bd-list">' + exact.map(function(r){ return row(r, d.ids); }).join("") + '</ul>';
+        shareText = exact[0][1] + "'s " + exact[0][2] + " came out on my birthday!";
+      } else if (near.length){
+        html += '<h2>Released the week of your birthday</h2><ul class="bd-list">' + near.map(function(r){ return row(r, d.ids); }).join("") + '</ul>';
+        shareText = near[0][1] + "'s " + near[0][2] + " came out the week of my birthday!";
+      }
+      if (born.length){
+        html += '<h2>Metal born in ' + year + ', same as you</h2><ul class="bd-list">' + born.slice(0, 8).map(function(r){ return row(r, d.ids); }).join("") + '</ul>' +
+          (born.length > 8 ? '<details class="bd-more"><summary>Show ' + (born.length - 8) + ' more from ' + year + '</summary><ul class="bd-list">' + born.slice(8).map(function(r){ return row(r, d.ids); }).join("") + '</ul></details>' : '');
+        if (!shareText) shareText = born[0][1] + "'s " + born[0][2] + " came out the year I was born!";
+      } else if (year < A[0][3]){
+        html += '<p class="bd-big">' + esc(A[0][1]) + ' put out ' + esc(A[0][2]) + ' in ' + A[0][3] + '. You were here before the first album on HeavyMusix Radio. Respect, elder. &#129304;&#xFE0E;</p>';
+        if (!shareText) shareText = "I was born before " + A[0][1] + "'s first album. Respect your elders!";
+      }
+      if (!html) html = '<p class="bd-big">No albums on our list for your day yet. Our band robot adds more every day, so check back soon!</p>';
+      html += '<div class="bd-act">' + (shareText ? '<button type="button" data-share>&#10548;&#xFE0E; Share my metal birthday</button>' : '') + '</div>';
+      out.innerHTML = html;
+      var h = out.querySelector("h2, .bd-big"); if (h){ h.tabIndex = -1; h.focus(); }
+    });
+  });
+  out.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-band]");
+    if (b){ gc("birthday-play"); data.then(function(d){ if (window.hmxPlayBand) window.hmxPlayBand(d.ids[b.dataset.band].slice(), b.dataset.name); }); return; }
+    var s = e.target.closest("[data-share]");
+    if (s){
+      gc("birthday-share");
+      var text = shareText + " What's your metal birthday?", url = location.origin + "/birthday.html";
+      if (navigator.share){ navigator.share({title: "My metal birthday", text: text, url: url}).catch(function(){}); return; }
+      try { navigator.clipboard.writeText(text + " " + url).then(function(){ s.textContent = "Copied! Paste it to your friends"; }); } catch (x) {}
+    }
+  });
+})();
+</script>
+<script src="hmx.js?v=20"></script>
+<script src="radio.js?v=66"></script>
+<script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

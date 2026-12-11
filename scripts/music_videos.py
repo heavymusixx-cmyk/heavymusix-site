@@ -56,10 +56,22 @@ def official_video(yt, v):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=150)
+    ap.add_argument("--debug", type=int, default=0, help="print what YouTube Music returns for this many songs, change nothing")
     a = ap.parse_args()
     from ytmusicapi import YTMusic
     yt = YTMusic()
     catalog = json.load(open("show/catalog.json", encoding="utf-8"))
+    if a.debug:   # diagnosis only (Dec 10, 2026: first run found 0 videos for 150 songs)
+        for s in catalog[: a.debug]:
+            try:
+                wp = yt.get_watch_playlist(videoId=s["v"], limit=1)
+                t0 = ((wp or {}).get("tracks") or [{}])[0]
+                print(s["v"], s.get("n"), "|", s.get("t"), "| first:", t0.get("videoId"), t0.get("videoType"),
+                      "| counterpart:", (t0.get("counterpart") or {}).get("videoId"), (t0.get("counterpart") or {}).get("videoType"),
+                      "| keys:", sorted(t0.keys()))
+            except Exception as e:
+                print(s["v"], "lookup failed:", e)
+        return
     data = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {}
     today = dt.date.today()
     ids = [s["v"] for s in catalog if s.get("v")]

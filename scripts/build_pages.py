@@ -586,7 +586,8 @@ for key, b in bands.items():
     if _tour_up:
         ld["event"] = [tour_event(b["name"], t) for t in _tour_up[:20]]
     page(f"bands/{key}.html", title,
-         cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))], gotband=False)
+         cut(desc, 160), body, nav="bands.html", ld=[ld, crumbs(("Bands", "bands.html"), (b["name"], f"bands/{key}.html"))], gotband=False,
+         image=f"og/band-{key}.png" if os.path.exists(f"og/band-{key}.png") else "og/default.png")   # the band's own share card (Dec 10, 2026)
     pages.append((f"bands/{key}.html", TODAY.isoformat()))
 
 # ---------------------------------------------------------------- radio show episodes
@@ -907,9 +908,58 @@ page("quotes.html", "Metal hero quotes: real words from metal legends | HeavyMus
      _qbody, nav="news.html")
 pages.append(("quotes.html", TODAY.isoformat()))
 
+# ---------------------------------------------------------------- song share cards
+# Owner, Dec 10, 2026: a shared song link shows the band and song in the text-message preview.
+# s/<song id>.html carries the preview (song title + the band's share picture) and forwards to /?song=<id>,
+# where the one-tap Play box waits. Hidden from Google. Pictures are made once per band (og/band-<key>.png).
+def _song_share_pages():
+    os.makedirs("s", exist_ok=True)
+    keep = set()
+    for x in load_json("show/catalog.json", []):
+        sid, bk = x.get("v"), x.get("b")
+        if not sid or not re.fullmatch(r"[\w-]{6,20}", sid) or sid in _early_roots or sid in _early_bad:
+            continue
+        bname = (bands.get(bk) or {}).get("name") or x.get("n") or "HeavyMusix Radio"
+        img = f"og/band-{bk}.png" if bk else "og/default.png"
+        if bk:
+            share_picture(img, f"{bname} on HeavyMusix Radio", "heavymusix.com  ·  Free metal radio, 24/7  ·  Tap Play")
+        if not os.path.exists(img):
+            img = "og/default.png"
+        song = re.sub(r"\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]", "",
+                      x.get("t") or "", flags=re.I).strip() or x.get("t") or ""
+        head = f"{bname} — {song} · HeavyMusix Radio"
+        doc = ("<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+               f"<title>{esc(head)}</title><meta name=\"robots\" content=\"noindex\">"
+               "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+               "<meta property=\"og:type\" content=\"music.song\"><meta property=\"og:site_name\" content=\"HeavyMusix\">"
+               f"<meta property=\"og:title\" content=\"{esc(head)}\">"
+               "<meta property=\"og:description\" content=\"A MetalHead sent you a song. Tap Play, then HeavyMusix Radio keeps rolling. Free, 24/7.\">"
+               f"<meta property=\"og:image\" content=\"{SITE}{img}\"><meta property=\"og:url\" content=\"{SITE}s/{sid}.html\">"
+               "<meta name=\"twitter:card\" content=\"summary_large_image\">"
+               f"<link rel=\"canonical\" href=\"{SITE}?song={sid}\"><meta http-equiv=\"refresh\" content=\"0; url=/?song={sid}\">"
+               f"</head><body><p><a href=\"/?song={sid}\">Play {esc(bname)} — {esc(song)} on HeavyMusix Radio</a></p></body></html>\n")
+        out = f"s/{sid}.html"
+        keep.add(sid + ".html")
+        if not os.path.exists(out) or open(out, encoding="utf-8").read() != doc:
+            with open(out, "w", encoding="utf-8") as f:
+                f.write(doc)
+    for old in os.listdir("s"):   # songs taken off the radio: their share page goes too
+        if old.endswith(".html") and old not in keep:
+            os.remove(os.path.join("s", old))
+_song_share_pages()
+
+# Your metal birthday (owner approved, Dec 10, 2026): a small album list for birthday.html, built only from album
+# years (and full release dates, "rd") the band-page task has confirmed on two sources. [band key, band, album, year, date]
+_bday = sorted(([k, b.get("name") or k, a["t"], a["y"], a.get("rd", "")] for k, b in bands.items() if _band_ids.get(k)
+                for a in b.get("albums", []) if a.get("t") and isinstance(a.get("y"), int)), key=lambda r: (r[3], r[4], r[1]))
+_bdoc = json.dumps(_bday, ensure_ascii=False, separators=(",", ":"))
+if not os.path.exists("show/albums.json") or open("show/albums.json", encoding="utf-8").read() != _bdoc:
+    with open("show/albums.json", "w", encoding="utf-8") as f:
+        f.write(_bdoc)
+
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
-        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "privacy.html", "newsletter.html"]
+        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "quiz.html", "birthday.html", "privacy.html", "newsletter.html"]
 urls = [(p, TODAY.isoformat()) for p in MAIN] + pages
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
