@@ -176,5 +176,10 @@ var HISTORY = {
     {year: 1958, type: "Born", text: "Nikki Sixx is born Frank Carlton Serafino Feranna Jr. in San Jose, California. He co-founded Mötley Crüe and wrote many of their biggest songs on bass.", band: "", source: "Wikiwand, Brave Words"},
     {year: 1981, type: "Born", text: "Zacky Vengeance is born in Olympia, Washington. He started Avenged Sevenfold with M. Shadows and The Rev at Huntington Beach High School and has played rhythm guitar in the band ever since.", band: "", source: "Wikipedia, Brave Words"},
     {year: 2015, type: "Event", text: "Motörhead play their final concert, at Berlin's Max-Schmeling-Halle. Lemmy Kilmister died 17 days later, on December 28, 2015.", band: "", source: "Brave Words, Vanyaland"}
+  ],
+  "12-12": [
+    {year: 1953, type: "Born", text: "Dave Meniketti is born in Oakland, California. The singer and lead guitarist of Y&T is the last member left from the band's classic 1974-1986 lineup.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1953, type: "Born", text: "Bruce Kulick is born in Brooklyn, New York. He played lead guitar in Kiss from 1984 to 1996, through the non-makeup years.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2014, type: "Event", text: "U.D.O. release \"Decadent\" as a single, the title track and first taste of the band's 15th studio album.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"}
   ]
 };

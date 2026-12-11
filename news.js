@@ -6,6 +6,63 @@
 */
 var NEWS = [
   {
+    date: "2026-12-11",
+    tag: "Tours",
+    title: "Faith No More book their first show in 10 years: a hometown kickoff at Oakland's Fox Theater on December 18",
+    text: [
+      "Faith No More are coming home first. The band will play the Fox Theater in Oakland, California, on Friday, December 18, their first show since August 2016 and the opening night of their reunion. Trey Spruance of Mr. Bungle and Secret Chiefs 3 is back on guitar, the man who played on \"Angel Dust\" more than three decades ago.",
+      "There is no regular on-sale. Tickets go only through a Ticketmaster request system that stays open until Sunday, December 13, at 11:59 PM Pacific, and fans hear whether they got in by Tuesday, December 15. A request does not guarantee a ticket.",
+      "After Oakland the real run begins: stadium shows with System Of A Down in Rio de Janeiro on January 15 and then Australia and New Zealand, Welcome To Rockville and Sonic Temple in May, a June and July sweep of European festivals including Download, Graspop, Hellfest and Copenhell, and stadiums in Brazil, Chile and Argentina with Alice In Chains and Mastodon from late October. No Arizona date has been announced.",
+      "Source: Consequence, Theprp.com"
+    ]
+  },
+  {
+    date: "2026-12-11",
+    tag: "Releases",
+    title: "Dream Theater announce live album \"Living The Dream: Live In Santiago\" for February 26, their first with Mike Portnoy since his return",
+    text: [
+      "Dream Theater will release \"Living The Dream: Live In Santiago\" on February 26, 2027 through InsideOutMusic. It was filmed on April 22, 2026, at the Movistar Arena in Santiago, Chile, on the world tour for their 16th album \"Parasomnia\", and it is the first live album with drummer Mike Portnoy since he rejoined in 2023.",
+      "The 17-song set packs in all of \"Parasomnia\" plus older favorites, among them \"A Rite Of Passage\", \"The Dark Eternal Night\", \"Peruvian Skies\" and the full \"A Change Of Seasons\". The live video for \"A Rite Of Passage\" is out now.",
+      "It comes as a limited 3CD and 3 Blu-ray artbook, a limited 4LP set, a 3CD and 2 Blu-ray digipak, and digitally in stereo and Dolby Atmos. The artbook adds a live \"The Count Of Tuscany\" from Plovdiv and a tour documentary. The band also plans a 30-date \"An Evening With\" arena tour of Europe in late 2027.",
+      "Source: Blabbermouth, Louder"
+    ]
+  },
+  {
+    date: "2026-12-11",
+    tag: "World",
+    title: "Finland's Korpiklaani go home to Napalm Records and announce 13th album \"Kaarne\" for April 2",
+    text: [
+      "Korpiklaani are back where they started. The Finnish band has re-signed with Napalm Records, the label that put out their 2003 debut \"Spirit of the Forest\", and will release their 13th album \"Kaarne\" (Finnish for \"raven\") on April 2, 2027. Pre-orders open Tuesday, December 15, with a first song promised soon.",
+      "Singer Jonne Järvelä says the return feels like coming home, and describes the album as a trip into old forests and myth that still keeps the band's rowdy drinking-song spirit. Bassist Jarkko Aaltonen is leaving because touring no longer fits alongside his day job; the band says he stays part of the family.",
+      "The 2027 calendar is already filling: Epic Fest in Denmark, Z! Live Rock Fest in Spain, Rokki Raikaa in Finland, Rockharz and Wolfszeit in Germany and Rock Castle in the Czech Republic.",
+      "Source: Blabbermouth, Lambgoat"
+    ]
+  },
+  {
+    date: "2026-12-11",
+    tag: "Releases",
+    title: "New Metal Friday: December 11 releases from Ozzy Osbourne and Black Sabbath, Iron Maiden and Nightwish",
+    text: [
+      "A heavy Friday to close out the year's release calendar: Ozzy and Black Sabbath's farewell show finally lands, Iron Maiden open their 50th anniversary vinyl vault, and Nightwish look back on 30 years.",
+      "Ozzy Osbourne and Black Sabbath, \"Back To The Beginning\" (Mercury): the live record of the final show in their home city of Birmingham. Iron Maiden, \"50th Anniversary Studio Album Collection Part 1: 1980-1992\" (UMe): the studio albums from those years in a color vinyl box. Nightwish, \"The Greatest 30 Years On Earth\" (Nuclear Blast): the band's 30th anniversary set.",
+      "Heilung, \"Sagas\" (Season of Mist): the new album from the ritual-music collective. Æther Realm, \"Season Of Bloodshed\" (Napalm Records): a brand-new album on Napalm. Doro, \"Wild At Heart\" (Rare Diamonds): new music from the German metal queen.",
+      "Obituary, \"Darkest Day\" and \"Xecutioner's Return\" (Relapse Records): remastered reissues from the Florida veterans. Void Sector Zero, \"Dead Space Enigma\" (Season of Mist): a new name to check out from the label's roster.",
+      "Every release here is made by real musicians. Hear the best of the week on HeavyMusix Radio at heavymusix.com/radio.",
+      "Source: Loudwire, Lambgoat, Ghost Cult"
+    ]
+  },
+  {
+    date: "2026-12-11",
+    tag: "Throwback",
+    title: "On this day in metal: Motörhead play their final concert, in Berlin (2015)",
+    text: [
+      "On December 11, 2015, Motörhead walked onstage at the Max-Schmeling-Halle in Berlin for what turned out to be the last show of their 40th anniversary tour, and the last show of their life as a band. The date had already been pushed back two weeks.",
+      "Lemmy had battled illness and surgery on the road that year, but he played a full set: \"Bomber\" to open, \"Orgasmatron\", \"Ace of Spades\", and then \"Overkill\" as the final song he ever played live.",
+      "Lemmy Kilmister died 17 days later, on December 28, 2015, and the band ended with him. Play it loud tonight.",
+      "Source: Ultimate Classic Rock, setlist.fm"
+    ]
+  },
+  {
     date: "2026-12-10",
     tag: "World",
     title: "Mongolia's The HU and Finland's Apocalyptica reunite for a 27-date North American tour in spring 2027",
