@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=121">
+<link rel="stylesheet" href="style.css?v=122">
 <script src="skin.js?v=7"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
@@ -38,31 +38,27 @@
   </nav>
 </div></header>
 <main id="main">
-<section class="hero hm-hero"><div class="hm-stage" aria-hidden="true"><i></i><i></i><i></i><s></s><b></b></div><div class="wrap">
-  <p class="kicker"><span class="hm-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>On air now, worldwide</p>
-  <h1 class="compact">Metal radio, news and Arizona shows. Free, 24/7.</h1>
-  <div class="hm-onair">
-   <div class="player cover hm-mini" id="radio">
-    <button class="playcover" type="button" aria-label="Listen now: play HeavyMusix Radio" onclick="startRadio()">
-      <span class="pc-kicker">Underground + Heavy Hitters</span>
-      <span class="pc-title">HeavyMusix <em>Radio</em></span>
-      <span class="pc-play"><span class="pc-tri"></span></span>
-      <span class="pc-cta">Listen now</span>
-    </button>
-   </div>
-   <span class="hm-playlabel" aria-hidden="true">Play HeavyMusix Radio</span>
-  </div>
-  <p class="hm-cartip">In the car? Open <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M" target="_blank" rel="noopener">HeavyMusix Radio in the YouTube Music app</a> and tap Shuffle.</p>
-  <form class="hsearch" action="search.html" role="search">
-    <input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix">
-    <button type="submit">Search</button>
-  </form>
+<section class="hero hm-hero lk1-hero"><div class="hm-stage" aria-hidden="true"><i></i><i></i><i></i><s></s><b></b></div><div class="wrap">
+  <h1 class="lk1-h1">Press play. Crank it.</h1>
+  <p class="lk1-sub">Metal radio, news and Arizona shows. Free, 24/7.</p>
+  <div class="player hm-mini lk1-radio" id="radio"><button class="lk1-play" type="button" onclick="startRadio()" aria-label="Play HeavyMusix Radio">&#9654;&#xFE0E;</button></div>
+  <span class="lk1-onair"><span class="hm-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>HeavyMusix Radio &middot; on air</span>
+  <nav class="lk1-four" aria-label="Quick links"><a href="arizona-metal-shows.html"><span aria-hidden="true">&#127915;&#xFE0E;</span>AZ shows</a><a href="news.html"><span aria-hidden="true">&#128240;&#xFE0E;</span>Metal news</a><a href="bands.html"><span aria-hidden="true">&#129304;&#xFE0E;</span>Find a band</a><a href="submit.html"><span aria-hidden="true">&#127928;&#xFE0E;</span>Got a band?</a></nav>
+</div></section>
+
+<section class="lk1-sec"><div class="wrap">
+  <h2 class="lk1-h2">Coming up in Arizona <a href="arizona-metal-shows.html">All shows &rsaquo;</a></h2>
+  <div class="lk1-list" id="lk1-shows"><p class="muted">Loading the next shows&hellip;</p></div>
+  <h2 class="lk1-h2">Latest metal news <a href="news.html">All news &rsaquo;</a></h2>
+  <div class="lk1-cards" id="lk1-news"></div>
+  <h2 class="lk1-h2">Fun for fans</h2>
+  <div class="lk1-fun"><a class="lk1-card" href="quiz.html"><div class="lk1-c"><span class="lk1-tag">Fun for fans</span><strong>Which metal band are you? &#129304;&#xFE0E;</strong></div></a><a class="lk1-card" href="birthday.html"><div class="lk1-c"><span class="lk1-tag">Fun for fans</span><strong>Your metal birthday &#127874;&#xFE0E;</strong></div></a></div>
 </div></section>
 
 <section id="hm-grid"><div class="wrap">
-  <h2 class="hmx-sr">What&rsquo;s on HeavyMusix today</h2>
+  <h2 class="lk1-h2">More on HeavyMusix today</h2>
   <div class="hm-tiles">
-  <details class="hm-tile" name="hmtile" id="t-band">
+  <details class="hm-tile" name="hmtile" id="t-band" hidden>
    <summary><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live" id="live-t-band">Get heard free. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <p>Get heard on HeavyMusix Radio. Free, always, never exclusive. Here are today&rsquo;s unsigned picks:</p>
@@ -77,7 +73,7 @@
     <p class="tile-foot"><a class="btn ghost" href="bands.html">Find a band</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
-  <details class="hm-tile" name="hmtile" id="t-az">
+  <details class="hm-tile" name="hmtile" id="t-az" hidden>
    <summary><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows</span><span class="tile-live" id="live-t-az">Every metal show in Arizona</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <aside class="hm-stub" id="hm-tonight" aria-label="Next Arizona show"></aside>
@@ -86,7 +82,7 @@
     <p class="tile-foot"><a class="btn ghost" href="arizona-metal-shows.html" id="hm-allshows">Every Arizona show</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
-  <details class="hm-tile" name="hmtile" id="t-news">
+  <details class="hm-tile" name="hmtile" id="t-news" hidden>
    <summary><span class="tile-ico" aria-hidden="true">&#9998;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal news</span><span class="tile-live" id="live-t-news">Today&rsquo;s headlines</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <div class="hm-news">
@@ -168,6 +164,20 @@
   if(lead&&N.length){ var n=N[0];
     lead.innerHTML='<a class="hm-leadcard" href="'+storyUrl(n)+'"><img class="hm-leadart" src="'+storyArt(n)+'" alt="" width="800" height="400"><span class="hm-leadtxt"><span class="tag">Top story &middot; '+esc(fmtDate(n.date))+'</span><span class="hm-leadh">'+esc(n.title)+'</span><span class="muted">'+esc(n.text[0])+'</span></span></a>'; }
   if(hl){ hl.innerHTML='<ul class="hm-hl">'+N.slice(1,5).map(function(n){return '<li><span class="tag">'+esc(n.tag)+'</span><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a></li>';}).join('')+'</ul>'; }
+})();
+</script>
+<script>
+/* Look 1 "Stage first" (owner, Dec 10, 2026): next 3 Arizona shows and the 3 newest stories, live from shows.js and news-latest.js. */
+(function(){
+  var e=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});};
+  var d=new Date(),today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],W=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var fmt=function(s){var x=new Date(s+"T12:00:00");return s===today?"Tonight":W[x.getDay()]+", "+M[x.getMonth()]+" "+x.getDate();};
+  var up=(window.SHOWS||[]).filter(function(s){return s.date>=today;}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0;}).slice(0,3);
+  var sh=document.getElementById("lk1-shows");
+  if(sh) sh.innerHTML=up.length?up.map(function(s){var c=(window.VENUES&&VENUES[s.venue]&&VENUES[s.venue].community)?" &middot; "+e(VENUES[s.venue].community):"";return '<a class="lk1-show" href="arizona-metal-shows.html"><span class="lk1-date">'+e(fmt(s.date))+'</span><span><strong>'+e(s.bands)+'</strong><span>'+e(s.venue)+', '+e(s.city)+c+'</span></span></a>';}).join(""):'<p class="muted">No shows on the calendar right now. Check back soon.</p>';
+  var nw=document.getElementById("lk1-news"),N=(window.NEWS||[]).slice(0,3);
+  if(nw&&typeof slugOf==="function") nw.innerHTML=N.map(function(n){return '<a class="lk1-card" href="news/'+e(slugOf(n))+'.html"><img src="'+e(storyArt(n))+'" alt="" loading="lazy"><div class="lk1-c"><span class="lk1-tag">'+e(n.tag)+'</span><strong>'+e(n.title)+'</strong></div></a>';}).join("");
 })();
 </script>
 <script src="history.js?v=1"></script>
