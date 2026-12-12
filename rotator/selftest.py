@@ -206,7 +206,43 @@ seam_bad = [(k, d) for k, d, p in R.repeats(s) if p < 40 and d < R.RULE and R.ma
 expect(not seam_bad, f"seam repeats {seam_bad[:3]}")
 # the real robot uses a fresh random order each day, so on any one day the plan may still need
 # spacing repairs; the block reshuffle must show up on at least one day once the rule holds
-expect(any("reshuffled among themselves" in l for l in all_logs), "block reshuffle runs once the rule holds")
+expect(any("reshuffled among themselves" in l or "Top refresh:" in l for l in all_logs),
+       "the playlist still gets freshened (block reshuffle or top refresh) once the rule holds")
+
+# ---------------------------------------------------------------- crowded playlist (Dec 12, 2026)
+# Like the real one: 7 bands own a third of an 850-song list, so the full plan can't finish in a day.
+# Its half-done moves used to leave those bands back to back; now every day must get better or
+# stay the same, and no band may ever end up back to back.
+random.seed(3)
+fresh_files()
+json.dump({"status": "done", "removed": []}, open(R.DUPES, "w"))
+def crowded_list():
+    items, n = [], 0
+    for b, c in [("Jinjer", 58), ("Job For A Cowboy", 43), ("Meshuggah", 43), ("Megadeth", 36),
+                 ("Revocation", 34), ("Angelus Apatrida", 34), ("Black Dahlia Murder", 33)]:
+        for j in range(c): items.append(mk(n, f"{b} - S{j}", b)); n += 1
+    b = 0
+    while len(items) < 700:
+        for j in range(2 + b % 17): items.append(mk(n, f"Band{b} - S{j}", f"Band{b}")); n += 1
+        b += 1
+    while len(items) < 850: items.append(mk(n, f"Single{n} - x", f"Single{n}")); n += 1
+    random.shuffle(items)
+    return items
+yc = FakeYT(crowded_list(), limit=130, fail_rate=0)
+run(yc, 0, 130)
+for i in range(10): yc.items.insert(random.randrange(len(yc.items)), mk(f"CF{i}", f"NewOne{i} - Fresh {i}", f"NewOne{i}"))
+prev = None
+for day in range(1, 6):
+    run(yc, day, 130)
+    s = songs_of(yc)
+    rep = R.rule_report(s)
+    closest = min((d for name, c, d, cnt, m in rep["worst"]), default=99)
+    expect(closest >= 1 or day == 1, f"crowded day {day}: a band is back to back")
+    expect(prev is None or rep["avoidable"] <= prev, f"crowded day {day}: rule breaks went up ({prev} -> {rep['avoidable']})")
+    prev = rep["avoidable"]
+expect(prev == 0, f"crowded playlist: bands with room still too close after 5 days ({prev})")
+pos = {x.id: i for i, x in enumerate(songs_of(yc))}
+expect(all(pos[f"itemCF{i}"] < R.FRESH_TOP for i in range(10)), "crowded playlist: fresh songs reach the top")
 
 # ---------------------------------------------------------------- quota stop in the cleanup
 random.seed(5)

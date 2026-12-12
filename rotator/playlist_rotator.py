@@ -25,6 +25,12 @@ Each run, inside YouTube's daily limit (about 180 changes):
   3. once the rule holds everywhere, it reshuffles one block of songs among themselves (a new
      block each day, top to bottom, then round again) so the radio stays fresh, and only keeps
      a reshuffle that still passes the rule, so nothing below gets bunched.
+  Dec 12, 2026: on days the full plan in step 2 can't finish inside the daily limit (a third
+  of the playlist belongs to 7 bands, so it usually can't), it is skipped: half-done, its
+  top-down moves shifted every song below them and left those bands back to back. Instead the
+  day goes to (a) fresh songs moved up one move each, (b) the quick repair, and (c) the swap
+  repair, where two songs trade places so nothing else moves. Every move is a finished
+  improvement, so the spacing only ever gets better from day to day.
 The run log shows a rule check (repeats closer than 30, and the worst bands) before and after.
 
 Usage:
@@ -541,7 +547,7 @@ def plan(playable, fresh, block_start, budget, rng, offsets=None):
 
 # ------------------------------------------------------------ quick repair (owner, Dec 9, 2026)
 REPAIR_REACH = 900   # how far (songs) a song may be moved to find it a better spot (whole playlist)
-REPAIR_SECONDS = 20  # time limit per run for the search (the YouTube moves come after)
+REPAIR_SECONDS = 45  # time limit per run for the search (the YouTube moves come after)
 
 def repair_moves(order, gaps, budget, reach=REPAIR_REACH):
     """Fixes the spacing rule with as FEW YouTube moves as possible: each move picks up ONE song
@@ -617,6 +623,90 @@ def repair_moves(order, gaps, budget, reach=REPAIR_REACH):
                 break
         if not done:
             tried.add(s.id)          # no better spot anywhere: leave this one for another day
+    return moves, order
+
+
+def swap_repair(order, gaps, budget, seconds=None, keep=()):
+    """Dec 12, 2026: fixes what single moves can't (bands with many songs that sit back to back):
+    two songs TRADE places, so no other song moves and no gap anywhere else changes. A trade is
+    kept only if the rule breaks around both spots go down. Bands with too many songs for the
+    30-song gap get as close to their widest possible spacing as trades allow. 2 YouTube moves
+    per trade. Returns ([(item id going down, item id coming up)], the order after the trades)."""
+    order, n, trades = list(order), len(order), []
+    if n < 3:
+        return trades, order
+    seconds = REPAIR_SECONDS if seconds is None else seconds
+    G = lambda k: min(gaps.get(k, 0), n - 1)
+
+    def near(i, k, skip=None):
+        """Songs between the spot i and the nearest other song of band k (up to its gap)."""
+        for d in range(1, G(k) + 1):
+            for x in ((i + d) % n, (i - d) % n):
+                if x != skip and order[x].key == k:
+                    return d - 1
+        return G(k)
+
+    def short(i):
+        k = order[i].key
+        g = G(k)
+        return (g - near(i, k)) * (10 if g >= RULE else 1)
+
+    tried, t0 = set(), time.time()
+    while len(trades) * 2 + 2 <= budget and time.time() - t0 < seconds:
+        bad = sorted((i for i in range(n) if order[i].id not in tried and short(i)), key=lambda i: -short(i))
+        if not bad:
+            break
+        i = bad[0]
+        k = order[i].key
+        here = near(i, k)
+        done = False
+        for d in range(1, n):
+            for j in (i - d, i + d):
+                if not 0 <= j < n or order[j].key == k or order[j].id in keep:
+                    continue                            # fresh songs stay put near the top
+                if order[i].id in keep and j >= FRESH_TOP:
+                    continue
+                if near(j, k, skip=i) <= here:
+                    continue                            # band k would be no better off at j
+                m = order[j].key
+                spots = {(c + e) % n for c in (i, j) for e in range(-max(G(k), G(m)), max(G(k), G(m)) + 1)}
+                spots = [x for x in spots if order[x].key in (k, m)]
+                before = sum(short(x) for x in spots)
+                order[i], order[j] = order[j], order[i]
+                after = sum(short(x) for x in spots)
+                if after < before:
+                    trades.append((order[j].id, order[i].id))   # (goes down to j, comes up to i)
+                    done = True
+                    break
+                order[i], order[j] = order[j], order[i]
+            if done:
+                break
+        if not done:
+            tried.add(order[i].id)
+    return trades, order
+
+def fresh_moves(order, fresh, gaps, top=FRESH_TOP):
+    """Dec 12, 2026: brings fresh songs that are still deep in the list up into the top `top`
+    with ONE move each (used on days the full plan can't finish), each to the spot nearest its
+    evenly spread place where its band keeps the rule. Returns ([(song, new position)], order)."""
+    order, n, moves = list(order), len(order), []
+    if not fresh or n < 3:
+        return moves, order
+    step = top / len(fresh)
+    for idx, s in enumerate(fresh):
+        i = next((x for x, o in enumerate(order) if o.id == s.id), None)
+        if i is None or i < top:
+            continue
+        base = order[:i] + order[i + 1:]
+        g, m = min(gaps.get(s.key, 0), n - 1), len(base)
+        want = min(int(idx * step) + 1, m)
+        for j in sorted(range(min(top + 30, m + 1)), key=lambda j: abs(j - want)):
+            if j >= i:
+                continue                                 # only ever moves a fresh song UP
+            if not any(base[(j + e) % m].key == s.key for e in range(-g, g)):
+                order = base[:j] + [s] + base[j:]
+                moves.append((s, j))
+                break
     return moves, order
 
 
@@ -1048,10 +1138,31 @@ def main():
     #     fix songs that sit too close to their band with one move each, before anything else
     rgaps, _ = band_gaps(playable)
     broken = rule_report(playable)["close"] > 0
-    fixes, fixed_order = repair_moves(playable, rgaps, budget // 3) if broken else ([], playable)
+    # Dec 12, 2026: when the full re-spacing plan can't finish today, its half-done top-down moves
+    # shift every song below them and undo spacing (bands landed back to back). Then the WHOLE
+    # day goes to the quick repair, where every single move is a finished improvement.
+    plan_fits = count_moves([x.id for x in playable],
+                            [x.id for x in space_out(pin_fresh(playable, fresh), rgaps,
+                                                     offsets=dict(offsets))]) <= budget
+    repaired = 0
+    if not plan_fits and fresh:
+        fm, fresh_order = fresh_moves(playable, fresh, rgaps)
+        if fm:
+            made, why = do_single_moves(yt, playlist_id, raw_by_id, fm[:max(0, budget // 3)], a.apply)
+            budget -= made
+            print(f"Fresh songs: {made} brought up into the top {FRESH_TOP} (one move each).")
+            if a.apply:
+                current, raw_by_id = to_songs(fetch_items(yt, playlist_id))
+            else:
+                current = fresh_order + [x for x in current if not x.playable]
+            playable = [x for x in current if x.playable]
+            broken = rule_report(playable)["close"] > 0
+    fixes, fixed_order = (repair_moves(playable, rgaps, budget if not plan_fits else budget // 3)
+                          if broken else ([], playable))
     if fixes:
         made, why = do_single_moves(yt, playlist_id, raw_by_id, fixes, a.apply)
         budget -= made
+        repaired += made
         print(f"Quick repair: {made} song(s) moved to a spot that keeps the band rule "
               f"(one move each{'; stopped: ' + why if why else ''}).")
         if a.apply:
@@ -1060,13 +1171,26 @@ def main():
             current = fixed_order + [x for x in current if not x.playable]
         playable = [x for x in current if x.playable]
         print_report("AFTER the quick repair", rule_report(playable))
+    if broken and not plan_fits and budget >= 4 and rule_report(playable)["close"]:
+        trades, traded = swap_repair(playable, rgaps, budget, keep={x.id for x in fresh})
+        if trades:
+            ids = [s.id for s in current]
+            # make_trades takes (top song, deep song): the first item ends where the second was
+            tm, td, tstop = make_trades(yt, playlist_id, ids, raw_by_id,
+                                        [(b, a) for a, b in trades], budget, a.apply)
+            budget -= tm
+            repaired += tm
+            by_id0 = {s.id: s for s in current}
+            current = [by_id0[i] for i in ids]
+            playable = [s for s in current if s.playable]
+            print(f"Swap repair: {td} pair(s) of songs traded places ({tm} moves; no other song moves).")
+            print_report("AFTER the swap repair", rule_report(playable))
     topped = {i: d for i, d in (mem.get("topped", {}) if mem else {}).items() if i in now_ids}
     top = []
-    behind = count_moves([x.id for x in playable],
-                         [x.id for x in space_out(pin_fresh(playable, fresh), band_gaps(playable)[0],
-                                                  offsets=dict(offsets))]) > budget
+    # the top refresh waits only while today's repairs still found work to do (Dec 12, 2026)
+    behind = not plan_fits and repaired > 0
     if behind and a.top > 0:
-        print("Top refresh skipped today: the re-spacing plan is still catching up, so it gets the moves.")
+        print("Top refresh skipped today: the spacing repairs are still catching up, so they get the moves.")
     if a.top > 0 and not first_run and budget >= 4 and not behind:
         picks, refreshed = top_refresh(playable, fresh, topped, rng, a.top)
         if picks and rule_report(refreshed)["avoidable"] <= rule_report(playable)["avoidable"]:
@@ -1081,6 +1205,10 @@ def main():
             print(f"Top refresh: {td} song(s) from deeper in the list traded into the top {a.top} spots "
                   f"({tm} moves; longest wait first, band rule kept).")
     target, block = plan(playable, fresh, block_start, budget, rng, offsets)
+    if not plan_fits and count_moves([s.id for s in current], [s.id for s in target + gone]) > budget:
+        print("Full re-spacing plan skipped today: it can't finish inside today's limit, and half-done "
+              "it would undo the repairs. The quick repair used the day instead.")
+        target = playable
     if block:
         print(f"The spacing rule already holds everywhere, so today songs {block[0] + 1}-{block[0] + block[1]} "
               "are reshuffled among themselves.")
