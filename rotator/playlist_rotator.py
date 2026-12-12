@@ -649,7 +649,8 @@ def swap_repair(order, gaps, budget, seconds=None, keep=()):
     def short(i):
         k = order[i].key
         g = G(k)
-        return (g - near(i, k)) * (10 if g >= RULE else 1)
+        miss = g - near(i, k)
+        return miss * miss * (100 if g >= RULE else 1)
 
     tried, t0 = set(), time.time()
     while len(trades) * 2 + 2 <= budget and time.time() - t0 < seconds:
