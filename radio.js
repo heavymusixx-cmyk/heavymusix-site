@@ -1257,7 +1257,6 @@
     [/arizona/, 'Arizona metal: hotter than the desert, heavier than a coffin lid.'],
     [/submit|fair-deal|series|band-kit/, 'Got a band? We want to hear it. And we\u2019ve got your back.'],
     [/bands\//, 'Like what you hear? Star this band so you never lose \u2019em.'],
-    [/quotes/, 'Words from the legends. Read \u2019em loud.'],
     [/history/, 'On this day the metal gods were busy. Take a look!']
   ];
   function pick(){
