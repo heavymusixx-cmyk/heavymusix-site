@@ -558,7 +558,7 @@ for key, b in bands.items():
     <pre class="snippet">&lt;a href="{SITE}bands/{esc(key)}.html"&gt;&lt;img src="{SITE}assets/badge.svg" alt="Played on HeavyMusix Radio" width="240" height="64"&gt;&lt;/a&gt;</pre>
   </details>
   {('<p class="wupd">Played on ' + ', '.join(f'<a href="episodes/{e["n"]}.html">Show #{e["n"]}</a>' for e in on_eps) + '.</p>') if on_eps else ''}
-  <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find another band</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
+  <div class="hm-tiles go-tiles go-wide"><a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find another band</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
   {official_html}
 </div></section>"""
     # Search (Nov 30, 2026): pages with a finished bio target what fans actually type,
@@ -802,9 +802,18 @@ recent = [n for n in news if n["date"] > week_ago and n.get("tag") not in ("Site
 groups = {}
 for n in recent:
     groups.setdefault(n["tag"], []).append(n)
-sections = "".join(f'<h2 class="sub">{esc(t)}</h2><ul class="morenews">' +
-                   "".join(f'<li><a href="news/{slug_of(n)}.html">{esc(n["title"])}</a><span class="wsrc">{fmt_date(n["date"])}</span></li>' for n in lst) +
-                   "</ul>" for t, lst in groups.items())
+WEEK_SHOW = 5   # owner's standard: long lists show a sensible amount at a time, the rest behind "Show more" (Dec 12, 2026)
+def _week_li(n):
+    return f'<li><a href="news/{slug_of(n)}.html">{esc(n["title"])}</a><span class="wsrc">{fmt_date(n["date"])}</span></li>'
+def _week_group(t, lst):
+    rows = [_week_li(n) for n in lst]
+    if len(rows) <= WEEK_SHOW + 1:
+        return f'<h2 class="sub">{esc(t)}</h2><ul class="morenews">' + "".join(rows) + "</ul>"
+    word = "story" if len(rows) - WEEK_SHOW == 1 else "stories"
+    return (f'<h2 class="sub">{esc(t)}</h2><ul class="morenews">' + "".join(rows[:WEEK_SHOW]) + "</ul>"
+            + f'<details class="morebox"><summary>Show {len(rows) - WEEK_SHOW} more {word}</summary><ul class="morenews">'
+            + "".join(rows[WEEK_SHOW:]) + "</ul></details>")
+sections = "".join(_week_group(t, lst) for t, lst in groups.items())
 body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Week in review</p>
   <h1>This week in metal</h1>
