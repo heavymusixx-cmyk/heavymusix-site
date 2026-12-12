@@ -6,6 +6,49 @@
 */
 var NEWS = [
   {
+    date: "2026-12-12",
+    tag: "Tours",
+    title: "Jinjer, Biohazard and Paradise Lost join Brutal Assault 2027, the Czech festival's 30th edition",
+    text: [
+      "Ukraine's Jinjer are headed back to the Josefov Fortress. Brutal Assault added 34 bands to its 30th-anniversary edition this week, and Jinjer sit near the top of the new names, alongside Paradise Lost and Biohazard, who will play a special set built around \"Urban Discipline\" with their original lineup.",
+      "The festival runs August 4 to 7, 2027, in the old fortress at Jaroměř in the Czech Republic, with a warm-up day on August 3. The new wave also brings Possessed, Atheist, D.R.I., Life of Agony, Snot, Integrity, Walls of Jericho, Esoteric, The Ruins of Beverast and Mental Cruelty, plus Cadaver playing \"...In Pains\" in full.",
+      "They join a bill already led by Mercyful Fate and Children of Bodom. The lineup has now passed 99 acts, and organizers say more are coming.",
+      "Source: Metal Centre, Whiplash.Net, Metal1.info"
+    ]
+  },
+  {
+    date: "2026-12-12",
+    tag: "Tours",
+    title: "Cannibal Corpse bring Deicide and Kataklysm on a 24-date European and UK tour in fall 2027",
+    text: [
+      "Cannibal Corpse have booked a four-week headline run across Europe for next fall, and they are bringing two heavyweight guests: Deicide and Kataklysm play all 24 shows.",
+      "The tour opens September 21, 2027, at the Ancienne Belgique in Brussels and ends October 23 at the Schlachthof in Wiesbaden, Germany. Along the way it hits Paris, Milan, Budapest, Vienna, Prague, Dublin, Berlin, Copenhagen and four UK nights: Glasgow on October 7, London on the 8th, Manchester on the 9th and Birmingham on the 10th.",
+      "Tickets go on sale Monday, December 14, at 11 a.m. Central European Time.",
+      "Source: Metal Blade Records, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-12",
+    tag: "Releases",
+    title: "Candlemass pack their first four albums, Abbey Road remasters and lost tapes into the 8-LP \"Black Diamonds\" box",
+    text: [
+      "Forty years after \"Epicus Doomicus Metallicus\", Candlemass are giving their early years the deluxe treatment. \"Black Diamonds\" is an eight-LP box on 180-gram vinyl, coming February 26, 2027, through Peaceville.",
+      "The first four records, \"Epicus Doomicus Metallicus\" (1986), \"Nightfall\" (1987), \"Ancient Dreams\" (1988) and \"Tales of Creation\" (1989), were newly remastered at Abbey Road Studios in London, with the original artwork recreated.",
+      "The other four LPs are the treasure: a 1985 \"Tales of Creation\" demo recorded when the band was still called Nemesis, early \"Nightfall\" mixes that Leif Edling found on a cassette in a storage unit, rough mixes from \"Ancient Dreams\", and \"Disciples of Doom\", a 1988 live set from Birmingham, England, that ends with a Black Sabbath medley. A 60-page book, posters and photo prints round it out.",
+      "Source: Blabbermouth, Devolution Magazine"
+    ]
+  },
+  {
+    date: "2026-12-12",
+    tag: "Throwback",
+    title: "On this day in metal: Bruce Kulick, Kiss guitarist through the non-makeup years, is born (1953)",
+    text: [
+      "Bruce Kulick was born on December 12, 1953, in Brooklyn, New York. He joined Kiss as lead guitarist in September 1984 and stayed until December 1996.",
+      "In that time he played on \"Asylum\", \"Crazy Nights\", \"Hot in the Shade\", \"Revenge\" and \"Carnival of Souls\", plus \"Alive III\" and Kiss's MTV Unplugged set. Before Kiss he toured with Meat Loaf's band after \"Bat Out of Hell\", and later spent more than 20 years as lead guitarist of Grand Funk Railroad. Happy birthday, Bruce.",
+      "Source: Wikipedia, I Love Heavy Metal Radio"
+    ]
+  },
+  {
     date: "2026-12-11",
     tag: "Tours",
     title: "Faith No More book their first show in 10 years: a hometown kickoff at Oakland's Fox Theater on December 18",

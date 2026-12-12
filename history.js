@@ -180,6 +180,13 @@ var HISTORY = {
   "12-12": [
     {year: 1953, type: "Born", text: "Dave Meniketti is born in Oakland, California. The singer and lead guitarist of Y&T is the last member left from the band's classic 1974-1986 lineup.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1953, type: "Born", text: "Bruce Kulick is born in Brooklyn, New York. He played lead guitar in Kiss from 1984 to 1996, through the non-makeup years.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1999, type: "Album", text: "Dark Moor release their debut album \"Shadowland\" on Arise Records, with Elisa Martin on vocals.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2014, type: "Event", text: "U.D.O. release \"Decadent\" as a single, the title track and first taste of the band's 15th studio album.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"}
+  ],
+  "12-13": [
+    {year: 1968, type: "Born", text: "Morgan Rose is born in Atlanta, Georgia. He co-founded Sevendust and has been their drummer ever since.", band: "", source: "Wikipedia, Explosion"},
+    {year: 1970, type: "Born", text: "Joel Hoekstra is born in Iowa City, Iowa. He has played guitar in Night Ranger since 2008 and Whitesnake since 2014, and toured with Trans-Siberian Orchestra.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2001, type: "Remembering", text: "Chuck Schuldiner, founder, singer and guitarist of Death, dies of a brain tumor in Florida at 34. He started the band in 1983 and led it from \"Scream Bloody Gore\" to \"The Sound of Perseverance\".", band: "death", source: "Loudwire, Wikipedia"},
+    {year: 2017, type: "Remembering", text: "Warrel Dane, the voice of Sanctuary and Nevermore, dies of a heart attack in São Paulo, Brazil, at 56, while recording his second solo album there.", band: "", source: "Blabbermouth, Wikipedia"}
   ]
 };
