@@ -1,68 +1,78 @@
 {
  "_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
- "made": "2026-12-05 20:19 UTC",
+ "made": "2026-12-12 18:10 UTC",
  "liquid_metal": {
   "source": "https://xmplaylist.com/api/station/liquidmetal/most-heard",
   "songs": [
    {
+    "band": "Kerry King",
+    "song": "My War",
+    "plays": 139
+   },
+   {
     "band": "Fear Factory",
     "song": "Detonizer",
-    "plays": 133
+    "plays": 116
    },
    {
     "band": "Death Angel",
     "song": "The Never Was",
-    "plays": 123
-   },
-   {
-    "band": "Kerry King",
-    "song": "My War",
-    "plays": 105
+    "plays": 112
    },
    {
     "band": "Machine Head",
     "song": "Sutures",
-    "plays": 103
-   },
-   {
-    "band": "Orbit Culture",
-    "song": "Nuclear God",
-    "plays": 87
-   },
-   {
-    "band": "Hatebreed",
-    "song": "Decisions Become Destinies",
-    "plays": 79
+    "plays": 96
    },
    {
     "band": "Bullet For My Valentine, Will Ramos",
     "song": "I Don't Trust Tomorrow",
-    "plays": 78
+    "plays": 91
    },
    {
-    "band": "Burn Eternal",
-    "song": "Wounds I’ve Made",
-    "plays": 78
-   },
-   {
-    "band": "Down",
-    "song": "The Myth",
-    "plays": 66
-   },
-   {
-    "band": "Power Trip",
-    "song": "Scavenger",
-    "plays": 61
+    "band": "Orbit Culture",
+    "song": "Nuclear God",
+    "plays": 90
    },
    {
     "band": "Trivium",
     "song": "The Terror",
-    "plays": 61
+    "plays": 79
+   },
+   {
+    "band": "Down",
+    "song": "The Myth",
+    "plays": 67
    },
    {
     "band": "Black Spikes",
     "song": "AUREA",
+    "plays": 63
+   },
+   {
+    "band": "Black Spikes",
+    "song": "REVANA",
+    "plays": 62
+   },
+   {
+    "band": "Burn Eternal",
+    "song": "Wounds I’ve Made",
+    "plays": 61
+   },
+   {
+    "band": "Make Them Suffer",
+    "song": "BLACK SHEEP",
     "plays": 60
+   },
+   {
+    "band": "Boundaries",
+    "song": "May this pain never leave",
+    "plays": 60
+   },
+   {
+    "band": "Hatebreed",
+    "song": "Decisions Become Destinies",
+    "plays": 59
    },
    {
     "band": "Fear Factory",
@@ -70,79 +80,89 @@
     "plays": 58
    },
    {
-    "band": "Black Spikes",
-    "song": "REVANA",
-    "plays": 57
-   },
-   {
-    "band": "200 Stab Wounds",
-    "song": "Pangs of Conscience",
+    "band": "PeelingFlesh",
+    "song": "T.D.C.U",
     "plays": 56
    },
    {
-    "band": "Showing Teeth",
-    "song": "Hellraiser",
-    "plays": 53
-   },
-   {
-    "band": "To The Grave",
-    "song": "Limb From Lamb",
-    "plays": 53
-   },
-   {
-    "band": "Boundaries",
-    "song": "May this pain never leave",
-    "plays": 53
-   },
-   {
-    "band": "Chained Saint",
-    "song": "Uncrowned",
-    "plays": 53
+    "band": "Ministry",
+    "song": "Crickets",
+    "plays": 55
    },
    {
     "band": "Nails",
     "song": "Dollar Bin Generation",
-    "plays": 52
+    "plays": 55
    },
    {
     "band": "Filth",
     "song": "Outta Pocket",
+    "plays": 55
+   },
+   {
+    "band": "Down",
+    "song": "Blood Oath",
+    "plays": 54
+   },
+   {
+    "band": "Amon Amarth",
+    "song": "Eight Legs of Thunder",
+    "plays": 54
+   },
+   {
+    "band": "Power Trip",
+    "song": "Mutual Death Warrant",
+    "plays": 54
+   },
+   {
+    "band": "200 Stab Wounds",
+    "song": "Pangs of Conscience",
+    "plays": 53
+   },
+   {
+    "band": "Amon Amarth",
+    "song": "Gjallarhorn",
     "plays": 52
    },
    {
     "band": "Crown Magnetar",
     "song": "Godkiller",
+    "plays": 52
+   },
+   {
+    "band": "To The Grave",
+    "song": "Limb From Lamb",
+    "plays": 52
+   },
+   {
+    "band": "Starkill",
+    "song": "Hanging Up My Halo",
     "plays": 51
-   },
-   {
-    "band": "Empty Shell Casing",
-    "song": "SAPPHIRE",
-    "plays": 51
-   },
-   {
-    "band": "Devildriver",
-    "song": "Dead in the Water",
-    "plays": 50
-   },
-   {
-    "band": "BIG ASS TRUCK I.E.",
-    "song": "DRAGGING MEAT",
-    "plays": 50
-   },
-   {
-    "band": "Amon Amarth",
-    "song": "Gjallarhorn",
-    "plays": 50
-   },
-   {
-    "band": "Heathen",
-    "song": "Escapegoat",
-    "plays": 49
    },
    {
     "band": "Godflesh",
     "song": "Living/Ending",
-    "plays": 49
+    "plays": 51
+   },
+   {
+    "band": "Power Trip",
+    "song": "Scavenger",
+    "plays": 51
+   },
+   {
+    "band": "Chained Saint",
+    "song": "Uncrowned",
+    "plays": 51
+   },
+   {
+    "band": "Clutch",
+    "song": "Wasted Lands",
+    "plays": 51
+   },
+   {
+    "band": "Showing Teeth",
+    "song": "Hellraiser",
+    "plays": 50
    },
    {
     "band": "Suicide Silence",
@@ -150,108 +170,88 @@
     "plays": 49
    },
    {
-    "band": "thrown",
-    "song": "split",
-    "plays": 49
-   },
-   {
-    "band": "Clutch",
-    "song": "Wasted Lands",
-    "plays": 49
-   },
-   {
-    "band": "Amon Amarth",
-    "song": "Eight Legs of Thunder",
+    "band": "Heathen",
+    "song": "Escapegoat",
     "plays": 48
-   },
-   {
-    "band": "Crypta",
-    "song": "A Portrait of Decay",
-    "plays": 47
-   },
-   {
-    "band": "Forbidden",
-    "song": "Burning The Lungs Of Earth",
-    "plays": 47
-   },
-   {
-    "band": "DevilDriver",
-    "song": "Dig Your Own Grave",
-    "plays": 47
-   },
-   {
-    "band": "Justifications",
-    "song": "Urge to Kill",
-    "plays": 47
-   },
-   {
-    "band": "Make Them Suffer",
-    "song": "BLACK SHEEP",
-    "plays": 45
    },
    {
     "band": "Tornadic",
     "song": "BRIGHTS",
+    "plays": 47
+   },
+   {
+    "band": "BIG ASS TRUCK I.E.",
+    "song": "DRAGGING MEAT",
+    "plays": 46
+   },
+   {
+    "band": "Justifications",
+    "song": "Urge to Kill",
+    "plays": 46
+   },
+   {
+    "band": "Devildriver",
+    "song": "Dead in the Water",
     "plays": 45
    },
    {
-    "band": "Saltwound, Mugshot",
-    "song": "Pound of Flesh",
+    "band": "Tony Danza Tap Dance Extravaganza",
+    "song": "Nothing_Can_Stop_What_Is_Coming",
     "plays": 45
    },
    {
-    "band": "Down",
-    "song": "Blood Oath",
+    "band": "Crypta",
+    "song": "A Portrait of Decay",
     "plays": 44
    },
    {
-    "band": "Gideon",
-    "song": "4x4",
+    "band": "DevilDriver",
+    "song": "Dig Your Own Grave",
+    "plays": 43
+   },
+   {
+    "band": "Empty Shell Casing",
+    "song": "SAPPHIRE",
     "plays": 41
    },
    {
-    "band": "PeelingFlesh, Missing Link",
-    "song": "Murderous Intent",
-    "plays": 41
+    "band": "Forbidden",
+    "song": "Burning The Lungs Of Earth",
+    "plays": 39
    },
    {
-    "band": "Ministry",
-    "song": "Crickets",
-    "plays": 40
+    "band": "Anthrax",
+    "song": "The Edge Of Perfection",
+    "plays": 39
    },
    {
-    "band": "Left to Suffer",
-    "song": "Gun In The Duffel Bag",
-    "plays": 40
+    "band": "Anthrax",
+    "song": "T.O.M.B.",
+    "plays": 38
+   },
+   {
+    "band": "Anthrax",
+    "song": "It's For the Kids",
+    "plays": 37
    },
    {
     "band": "Power Trip",
     "song": "Precinct 3",
-    "plays": 40
+    "plays": 36
    },
    {
-    "band": "DragonForce",
-    "song": "Hunger of the Beast",
-    "plays": 39
-   },
-   {
-    "band": "Distant, Darius Tehrani",
-    "song": "The Shallow Gaze",
-    "plays": 39
-   },
-   {
-    "band": "Mental Cruelty",
-    "song": "Ride Of The Valkyries",
-    "plays": 38
-   },
-   {
-    "band": "Starkill",
-    "song": "Hanging Up My Halo",
+    "band": "Castle Rat",
+    "song": "SIREN",
     "plays": 36
    },
    {
     "band": "Castle Rat",
     "song": "WIZARD",
+    "plays": 36
+   },
+   {
+    "band": "Saltwound, Mugshot",
+    "song": "Pound of Flesh",
     "plays": 35
    }
   ]
@@ -260,259 +260,287 @@
   "source": "https://metalinjection.net/feed",
   "posts": [
    {
-    "date": "2026-12-05",
-    "title": "Rob Halford's Industrial Detour: The Strange, Vital Story of 2wo",
-    "link": "https://metalinjection.net/editorials/rob-halford-2wo-trent-reznor-industrial-album",
-    "tags": [
-     "Editorials",
-     "Rob Halford",
-     "2wo"
-    ]
-   },
-   {
-    "date": "2026-12-05",
-    "title": "Watch: Rammstein's Till Lindemann Wrestles Little People in NSFW \"Ohne Sex\" Video",
-    "link": "https://metalinjection.net/news/watch-rammsteins-till-lindemann-wrestles-little-people-in-nsfw-ohne-sex-video",
+    "date": "2026-12-12",
+    "title": "Mastodon Flies Out Superfan to 100th Show",
+    "link": "https://metalinjection.net/news/mastodon-flies-out-superfan-to-100th-show",
     "tags": [
      "Latest News",
      "In the News",
-     "Rammstein",
-     "Till Lindemann"
+     "Mastodon",
+     "Faith No More",
+     "Monolord",
+     "Green Lung",
+     "Alice in Chains"
     ]
    },
    {
-    "date": "2026-12-05",
-    "title": "Ozzy Osbourne Bourbon, Will Ramos Gets a Head Tattoo + More Top Stories of the Week",
-    "link": "https://metalinjection.net/injection-reflection/ozzy-osbourne-bourbon-will-ramos-gets-a-head-tattoo-more-top-stories-of-the-week",
+    "date": "2026-12-12",
+    "title": "Ozzfest UK Announces Lineup, Tons of Tours + More Top Stories of the Week",
+    "link": "https://metalinjection.net/injection-reflection/ozzfest-uk-announces-lineup-tons-of-tours-more-top-stories-of-the-week",
     "tags": [
      "Injection Reflection"
     ]
    },
    {
-    "date": "2026-12-04",
-    "title": "Milwaukee Metal Fest Announces Initial Lineup Featuring Meshuggah, Dethklok + More",
-    "link": "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement",
-    "tags": [
-     "Festivals",
-     "Milwaukee Metal Festival"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "I Prevail Drops New Cover of Alice In Chains' Classic \"Them Bones\"",
-    "link": "https://metalinjection.net/new-music/i-prevail-alice-in-chains-cover",
-    "tags": [
-     "New Music",
-     "I Prevail"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Barbarians of California Drop \"Ding Dong Ditch\" Video For Deluxe Edition of 'Megatons'",
-    "link": "https://metalinjection.net/new-music/barbarians-of-california-ding-dong-ditch-reissue",
-    "tags": [
-     "New Music",
-     "featured",
-     "barbarians of california"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Hear Breaking Benjamin's \"Through the White\" Off 'Endless,' First New Album in 9 Years",
-    "link": "https://metalinjection.net/new-music/breaking-benjamin-through-the-white-new-single-endless-album",
-    "tags": [
-     "New Music",
-     "Breaking Benjamin"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "William Shatner Announces 2027 Tour With Metal Band The *uckers",
-    "link": "https://metalinjection.net/tour-dates/william-shatner-tour-dates-2027",
-    "tags": [
-     "Tour Dates",
-     "william shatner",
-     "featured"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Ando San Collabs With Fred Durst For New Single “Bounce”",
-    "link": "https://metalinjection.net/news/ando-san-collabs-with-fred-durst-for-new-single-bounce",
+    "date": "2026-12-11",
+    "title": "Spiritbox Releases Jujutsu Kaisen Collaboration Merch Capsule",
+    "link": "https://metalinjection.net/news/spiritbox-jujutsu-kaisen-merch-capsule",
     "tags": [
      "Latest News",
-     "fred durst",
-     "ando san"
+     "Spiritbox"
     ]
    },
    {
-    "date": "2026-12-04",
-    "title": "Get a Free Signed Archspire Print With Your Metal Injection Store Order",
-    "link": "https://metalinjection.net/exclusive-2/free-signed-archspire-print",
-    "tags": [
-     "Exclusive",
-     "ARCHSPIRE"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Listen: Currents Drops New Video For “Lost”",
-    "link": "https://metalinjection.net/new-music/currents-new-single-lost",
-    "tags": [
-     "New Music",
-     "Currents",
-     "featured"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Parkway Drive Celebrates Release of ‘Home’ With Video For “Shadow Boxing” Featuring Nooky",
-    "link": "https://metalinjection.net/new-music/parkway-drive-home-shadow-boxing-video-nooky",
-    "tags": [
-     "New Music",
-     "PARKWAY DRIVE"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Calva Louise, Savage Lands, Mastodon & More Added to Metal Injection's Top Tracks of the Week",
-    "link": "https://metalinjection.net/playlist/top-tracks-of-the-week-playlist/tracks-of-the-week-december-4",
-    "tags": [
-     "Top Tracks Of The Week",
-     "Ozzy Osbourne",
-     "PARKWAY DRIVE",
-     "Mastodon",
-     "fred durst",
-     "MGLA",
-     "bloodlines",
-     "Ingested"
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "title": "The Weekly Injection: New Releases From Hanabie., Parkway Drive, and More Out This Week – 12/4",
-    "link": "https://metalinjection.net/upcoming-releases/heavy-new-releases/the-weekly-injection-new-releases-from-hanabie-parkway-drive-and-more-out-this-week-12-4",
-    "tags": [
-     "Weekly Injection",
-     "PARKWAY DRIVE",
-     "KING BUFFALO",
-     "featured1",
-     "eleine",
-     "haxprocess",
-     "hanabie."
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Hear Ingested's New \"Concrete Casket,\" First With New Vocalist",
-    "link": "https://metalinjection.net/new-music/hear-ingesteds-new-concrete-casket-first-with-new-vocalist",
-    "tags": [
-     "New Music",
-     "Ingested"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "One of the Hottest Dudes in Metal Now Has His Own Haircare Line",
-    "link": "https://metalinjection.net/news/imminence-harald-barrett-launches-haircare-line",
+    "date": "2026-12-11",
+    "title": "Here's Every Song on the Soundtrack of 'Guitar Hero' Successor 'Stage Tour'",
+    "link": "https://metalinjection.net/news/stage-tour-guitar-hero-successor-full-soundtrack",
     "tags": [
      "Latest News",
      "featured",
-     "Imminence"
+     "stage tour"
     ]
    },
    {
-    "date": "2026-12-03",
-    "title": "Calva Louise Travel Back to the 1600s in Harpsichord-Laced New Single \"Chains\"",
-    "link": "https://metalinjection.net/new-music/calva-louise-single-chains",
+    "date": "2026-12-11",
+    "title": "\"I Hate This F*cking Band\": Kerry King on Fighting Rockstar Games Over GTA VI's Metal Radio Station",
+    "link": "https://metalinjection.net/news/kerry-king-gta-vi-radio-station",
+    "tags": [
+     "Latest News",
+     "Slayer",
+     "kerry king",
+     "Tom Araya"
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Watch Nightwish Perform \"Dark Chest of Wonders\" Live in Amsterdam From 'The Greatest 30 Years on Earth'",
+    "link": "https://metalinjection.net/new-music/nightwish-dark-chest-of-wonders-live-video-greatest-30-years-on-earth",
     "tags": [
      "New Music",
+     "nightwish"
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Watch Calva Louise's New Short Film 'The Wanderer'",
+    "link": "https://metalinjection.net/news/calva-louise-short-film-the-wanderer",
+    "tags": [
+     "Latest News",
+     "featured",
      "Calva Louise"
     ]
    },
    {
-    "date": "2026-12-03",
-    "title": "Lorna Shore's Will Ramos Didn't Get His Own Face Tattooed on the Back of His Head: He Got Something Even Better",
-    "link": "https://metalinjection.net/news/lorna-shore-will-ramos-face-tattoo",
-    "tags": [
-     "Latest News",
-     "Lorna Shore"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Watch: Ozzy Osbourne’s “Mama, I’m Coming Home” Back to the Beginning Performance Released for His Birthday",
-    "link": "https://metalinjection.net/news/ozzy-osbourne-final-mama-coming-home-performance",
-    "tags": [
-     "Latest News",
-     "Ozzy Osbourne"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "The Halo Effect Announces New Album ‘The Sum of Us,’ Hear Lead Single",
-    "link": "https://metalinjection.net/new-music/the-halo-effect-announces-new-album-the-sum-of-us-hear-lead-single",
+    "date": "2026-12-11",
+    "title": "Opeth Mark 10 Years of 'Sorceress' With Remixed and Remastered Reissue, Share New Version of \"Chrysalis\"",
+    "link": "https://metalinjection.net/new-music/opeth-remaster-sorceress-new-single-chrysalis",
     "tags": [
      "New Music",
-     "The Halo Effect"
+     "Opeth"
     ]
    },
    {
-    "date": "2026-12-03",
-    "title": "Watch: Hanabie. Has a \"Perfect Matcha Day\" In Their New Video",
-    "link": "https://metalinjection.net/new-music/watch-hanabie-has-a-perfect-matcha-day-in-their-new-video",
+    "date": "2026-12-11",
+    "title": "The Weekly Injection: New Releases From Black Sabbath/Ozzy Osbourne, Heilung, Knife, and More Out 12/11–12/25",
+    "link": "https://metalinjection.net/upcoming-releases/heavy-new-releases/the-weekly-injection-new-releases-from-black-sabbath-ozzy-osbourne-heilung-knife-and-more-out-12-11-12-25",
     "tags": [
-     "New Music",
-     "Hanabie"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Photos: DragonForce, Enisferum, Rhapsody of Fire in Montreal",
-    "link": "https://metalinjection.net/photos/photos-dragonforce-enisferum-rhapsody-of-fire",
-    "tags": [
-     "Photos",
-     "dragonforce",
-     "rhapsody of fire",
-     "featured",
-     "Enisferum"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Dayseeker Drops New Saxophone-Filled “Bloodlust” Remix Featuring Gabi Rose",
-    "link": "https://metalinjection.net/new-music/dayseeker-reimagined-bloodlust-gabi-rose-saxophone",
-    "tags": [
-     "New Music",
-     "Dayseeker"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Danny Wimmer Presents Announces Oro Open Air Festival, First Canadian Event",
-    "link": "https://metalinjection.net/tour-dates/festivals/danny-wimmer-presents-oro-open-air-festival-canada",
-    "tags": [
-     "Festivals",
-     "Danny Wimmer Presents",
-     "Oro Open Air Festival"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Mastodon Releases Cover of Black Sabbath's 'Supernaut'  in Honor of Ozzy Osbourne",
-    "link": "https://metalinjection.net/new-music/mastodon-black-sabbath-cover-supernaut",
-    "tags": [
-     "New Music",
-     "Mastodon",
+     "Weekly Injection",
+     "Ozzy Osbourne",
      "Black Sabbath",
+     "knife",
+     "Heilung",
+     "featured1",
+     "The Erinyes",
+     "Void Sector Zero"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Faith No More Announces Reunion Kickoff Show in Oakland",
+    "link": "https://metalinjection.net/tour-dates/faith-no-more-announces-reunion-kickoff-show-in-oakland",
+    "tags": [
+     "Tour Dates",
+     "Faith No More",
      "featured"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "The Hunt Release New Single, \"Onslaught\" Via New Label, Seek and Strike",
+    "link": "https://metalinjection.net/new-music/the-hunt-new-single-onslaught",
+    "tags": [
+     "New Music",
+     "The Hunt"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Amy Lee, Courtney LaPlante, and Poppy Release Official Live Footage of Their Collaboration, “End Of You”",
+    "link": "https://metalinjection.net/news/end-of-you-live-footage-evanescence-spiritbox-poppy",
+    "tags": [
+     "Latest News",
+     "evanescence",
+     "amy lee",
+     "poppy",
+     "Courtney LaPlante",
+     "featured"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Madball Announce 2027 Northwest and Canadian Tour with Brick By Brick and Cutthroat",
+    "link": "https://metalinjection.net/tour-dates/madball-northwest-2027-tour-dates",
+    "tags": [
+     "Tour Dates",
+     "madball"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Life of Agony Announce First West Coast Tour Dates In A Decade",
+    "link": "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027",
+    "tags": [
+     "Tour Dates",
+     "life of agony",
+     "Murphy's Law",
+     "featured"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Rush Add Even More Dates to Their Las Vegas Residency",
+    "link": "https://metalinjection.net/tour-dates/rush-add-even-more-dates-to-their-las-vegas-residency",
+    "tags": [
+     "Tour Dates",
+     "rush"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Watch: Professional Footage of Iron Maiden Tribute at the Rock & Roll Hall of Fame Released",
+    "link": "https://metalinjection.net/news/iron-maiden-tribute-rock-and-roll-hall-of-fame-induction",
+    "tags": [
+     "Latest News",
+     "Metallica",
+     "Rage Against The Machine",
+     "Iron Maiden",
+     "jack black",
+     "st vincent"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Watch: Dream Theater Announce New Live Album, Release Footage of \"A Rite of Passage\"",
+    "link": "https://metalinjection.net/new-music/dream-theater-live-album-new-single-2026",
+    "tags": [
+     "New Music",
+     "Dream Theater"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Slash Is Auctioning 15 Guitars From His Personal Vault for Mental Health Charities",
+    "link": "https://metalinjection.net/news/slash-guitar-auction-2026",
+    "tags": [
+     "Latest News",
+     "Guns N' Roses",
+     "slash",
+     "featured"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Listen: Bring Me The Horizon Release New Song “Prototype” For ‘Sonic the Hedgehog 4’ Soundtrack",
+    "link": "https://metalinjection.net/new-music/bring-me-the-horizon-prototype-sonic-4-soundtrack",
+    "tags": [
+     "New Music",
+     "Bring Me the Horizon"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Watch: Kerry King Drops Uncensored “Brutal Bloody Cut” of “My War” Video",
+    "link": "https://metalinjection.net/news/watch-kerry-king-drops-uncensored-brutal-bloody-cut-of-my-war-video",
+    "tags": [
+     "Latest News",
+     "kerry king"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Jack Black Joins Campaign to Rename Birmingham Airport \"Ozzy Osbourne International\"",
+    "link": "https://metalinjection.net/news/jack-black-signs-petition-rename-birmingham-airport-ozzy-osbourne",
+    "tags": [
+     "Latest News",
+     "Ozzy Osbourne",
+     "jack black",
+     "featured"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Of Mice & Men Announces 2027 U.S. Tour With Kingdom of Giants and bødyWash",
+    "link": "https://metalinjection.net/tour-dates/of-mice-and-men-2027-spring-tour-dates",
+    "tags": [
+     "Tour Dates",
+     "of mice and men"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Silent Planet Drop New Video For \"Magnolia\"",
+    "link": "https://metalinjection.net/new-music/silent-planet-drop-new-video-for-magnolia",
+    "tags": [
+     "New Music",
+     "Silent Planet",
+     "featured"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Neurosis Announces Massive Gig With Godspeed You! Black Emperor at Red Rocks",
+    "link": "https://metalinjection.net/tour-dates/neurosis-announces-massive-gig-with-godspeed-you-black-emperor-at-red-rocks",
+    "tags": [
+     "Tour Dates",
+     "neurosis"
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Watch: Knocked Loose and Denzel Curry Drop Live \"Hive Mind\" Video",
+    "link": "https://metalinjection.net/news/watch-knocked-loose-and-denzel-curry-drop-live-hive-mind-video",
+    "tags": [
+     "Latest News",
+     "Knocked Loose",
+     "Denzel Curry"
     ]
    }
   ]
  },
  "keepers": {
-  "songs_on_radio": 758,
-  "by_source": {}
+  "songs_on_radio": 854,
+  "by_source": {
+   "Full Metal Jackie": {
+    "sent": 3,
+    "kept": 3
+   },
+   "Bandcamp Daily": {
+    "sent": 11,
+    "kept": 2
+   },
+   "Label: Season of Mist": {
+    "sent": 2,
+    "kept": 0
+   },
+   "Label: Unique Leader": {
+    "sent": 3,
+    "kept": 0
+   },
+   "Metal Injection": {
+    "sent": 6,
+    "kept": 3
+   }
+  }
  },
  "radio_keys": [
   "aborted|insectpolitics",
@@ -528,11 +556,13 @@
   "angelusapatrida|betrayed",
   "angelusapatrida|bleedthecrown",
   "angelusapatrida|bloodonthesnow",
+  "angelusapatrida|childhoodsend",
   "angelusapatrida|clockwork",
   "angelusapatrida|cold",
   "angelusapatrida|cycleofruin",
   "angelusapatrida|deviltakethehindmost",
   "angelusapatrida|disposableliberty",
+  "angelusapatrida|empireofshame",
   "angelusapatrida|endman",
   "angelusapatrida|freshpleasure",
   "angelusapatrida|gernika",
@@ -591,6 +621,7 @@
   "bringmethehorizon|dehumanized",
   "bulletformyvalentine|idonttrusttomorrow",
   "burneternal|woundsivemade",
+  "calvalouise|chains",
   "cannibalcorpse|codeoftheslashers",
   "cannibalcorpse|condemnationcontagion",
   "cannibalcorpse|eviscerationplague",
@@ -611,7 +642,9 @@
   "chainedsaint|uncrowned",
   "chronosphere|killingmysins",
   "clutch|wastedlands",
+  "comebackkid|chosenhell",
   "converge|loveisnotenough",
+  "coroner|crisiumbound",
   "corrosionofconformity|wishbonesometomorrow",
   "cradleoffilth|bettertoreigninhell",
   "crisix|criticalmass",
@@ -621,12 +654,27 @@
   "crypta|lordofruins",
   "crypta|theothersideofanger",
   "crypta|trialoftraitors",
+  "cryptopsy|adesteinfidelis",
+  "cryptopsy|angelskingarden",
+  "cryptopsy|blasphemymadefresh",
+  "cryptopsy|coldhatewarmblood",
+  "cryptopsy|facelessunknown",
+  "cryptopsy|fearhisdispleasure",
   "cryptopsy|flayedtheswine",
+  "cryptopsy|foolslastacclaim",
   "cryptopsy|godlessdeceiver",
+  "cryptopsy|halothaneglow",
+  "cryptopsy|illender",
   "cryptopsy|inthekingdomwhereeverythingdiestheskyismortal",
   "cryptopsy|lasciviousundivine",
   "cryptopsy|loathe",
   "cryptopsy|obeisant",
+  "cryptopsy|ourgreatdeception",
+  "cryptopsy|shagharboursvisitors",
+  "cryptopsy|sireofsin",
+  "cryptopsy|theartofemptiness",
+  "cryptopsy|twopoundtorch",
+  "cryptopsy|webleed",
   "cryptosis|deathtechnology",
   "darkesthour|sufferdivine",
   "deathangel|theneverwas",
@@ -738,6 +786,7 @@
   "exodus|throwingdown",
   "exodus|warismyshepherd",
   "exodus|wrappedinthearmsofrage",
+  "extol|theoneandthemany",
   "fallinginreverse|joseph",
   "fayencedream|faithsmystery",
   "fearfactory|detonizer",
@@ -779,13 +828,15 @@
   "hannesgrossmann|retrospectivemonolog",
   "hatebreed|decisionsbecomedestinies",
   "hatebreed|fatalparadox",
+  "hatebreed|makethedemonsobey",
   "hatebreed|thecarrionchoir",
   "havok|givemelibertyorgivemedeath",
   "havok|noamnesty",
   "havok|scumbagindisguise",
   "heathen|escapegoat",
+  "heathen|neveragod",
   "icedearth|tenthousandstrong",
-  "iceninekills|playdead",
+  "inflames|cloudconnected",
   "ironmaiden|22acaciaavenue",
   "ironmaiden|2minutestomidnight",
   "ironmaiden|aceshigh",
@@ -912,7 +963,10 @@
   "justifications|urgetokill",
   "kerryking|mywar",
   "kerryking|rage",
+  "kerryking|residue",
+  "kerryking|toxic",
   "kittie|spitxxv",
+  "konvent|firesky",
   "kreator|phantomantichrist",
   "kreator|suicideterrorist",
   "ladrones|arribalal",
@@ -927,9 +981,11 @@
   "lambofgod|foryourmalice",
   "lambofgod|ghostwalking",
   "lambofgod|hourglass",
+  "lambofgod|intooblivion",
   "lambofgod|invictus",
   "lambofgod|laidtorest",
   "lambofgod|onegun",
+  "lambofgod|parasocialchrist",
   "lambofgod|purified",
   "lambofgod|redneck",
   "lambofgod|ruin",
@@ -939,6 +995,7 @@
   "lambofgod|wakeupdead",
   "lazarusad|absolutepower",
   "lazarusad|americandreams",
+  "lazarusad|beneaththewavesofhatred",
   "lazarusad|castingforward",
   "lazarusad|everywordunheard",
   "lazarusad|forgedinblood",
@@ -947,6 +1004,7 @@
   "lazarusad|theultimatesacrifice",
   "lazarusad|whoireallyam",
   "lefttosuffer|gunintheduffelbag",
+  "lowestcreature|sacrilegiouspain",
   "machinehead|slanderous",
   "machinehead|sutures",
   "machinehead|thebloodthesweatthetears",
@@ -962,6 +1020,7 @@
   "megadeth|countdowntoextinction",
   "megadeth|dreadandthefugitivemind",
   "megadeth|fivemagics",
+  "megadeth|foreclosureofadream",
   "megadeth|hangar182004remix",
   "megadeth|highspeeddirt",
   "megadeth|holywarsthepunishmentdue2004remix",
@@ -984,6 +1043,7 @@
   "megadeth|thiswasmylife",
   "megadeth|tippingpoint",
   "megadeth|tornadoofsouls",
+  "megadeth|tornadoofsouls2004remix",
   "megadeth|trainofconsequences",
   "megadeth|trust",
   "megadeth|victory",
@@ -1040,23 +1100,32 @@
   "metallica|masterofpuppets",
   "metallica|throughthenever",
   "metalsinpantalones|aggressionchaosanatomy",
+  "monstrosity|banishedtotheskies",
   "municipalwaste|breathegrease",
   "municipalwaste|coveredinsickthebarfer",
   "municipalwaste|sadisticmagician",
   "nails|dollarbingeneration",
   "nathancejas|jinjerwallfloweraudiotreeperformance",
   "necrophagist|advancedcorpsetumor",
+  "necrophagist|culinaryhyperversity",
   "necrophagist|diminishedtob",
+  "necrophagist|dismemberedselfimmolation",
   "necrophagist|epitaph",
   "necrophagist|extremeunction",
   "necrophagist|fermentedoffaldischarge",
+  "necrophagist|foulbodyautopsy",
   "necrophagist|ignominiousandpale",
   "necrophagist|intestinalincubation",
+  "necrophagist|mutilatethestillborn",
   "necrophagist|onlyashremains",
+  "necrophagist|pseudopathologicalvivisection",
   "necrophagist|seven",
   "necrophagist|stabwound",
   "necrophagist|symbioticintheory",
   "necrophagist|thestillbornone",
+  "necrophagist|tobreatheinacasket",
+  "necrot|drilltheskull",
+  "newworldman|deviltime",
   "nile|theoxfordhandbookofsavagegenocidalwarfare",
   "nocure|slowlyturningblue",
   "nothingface|villains",
@@ -1075,6 +1144,7 @@
   "otep|smashthecontrolmachine",
   "otep|warhead",
   "otep|zero",
+  "overgrown|waitingroom",
   "overkill|meangreenkillingmachine",
   "overtenemy|atdawntheysleep",
   "ozzyosbourne|flyinghighagain",
@@ -1120,8 +1190,10 @@
   "periphery|thegodsmustbecrazy",
   "periphery|thesummerjam",
   "periphery|zagreus",
+  "pestcontrol|thegreatdeceiver",
   "poisonthewell|primalbloom",
   "powertrip|scavenger",
+  "prong|newcommission",
   "protestthehero|blindfoldsaside",
   "protestthehero|cestlavie",
   "protestthehero|goddessbound",
@@ -1132,28 +1204,51 @@
   "protestthehero|withoutprejudice",
   "psycroptic|architectsofextinction",
   "psycroptic|cold",
+  "revocation|acrossforestsandfjords",
+  "revocation|adebtowedtothegrave",
+  "revocation|arbitersoftheapocalypse",
   "revocation|astarlessdarkness",
+  "revocation|cradlerobber",
   "revocation|crumblingimperium",
+  "revocation|datacorpse",
+  "revocation|deathless",
+  "revocation|despiritualized",
+  "revocation|diabolicalmajesty",
   "revocation|dismantlethedictator",
+  "revocation|exnihilo",
   "revocation|fathomlesscatacombs",
+  "revocation|godforsaken",
+  "revocation|lessonsinocculttheft",
   "revocation|luciferous",
+  "revocation|madnessopus",
   "revocation|newgodsnewmasters",
   "revocation|nihilisticviolence",
   "revocation|nofuneral",
   "revocation|ofunworldlyorigin",
+  "revocation|recrucified",
   "revocation|sarcophagiofthesoul",
+  "revocation|scorchedearthpolicy",
+  "revocation|spurntheoutstretchedhand",
+  "revocation|strangeandeternal",
+  "revocation|teratogenesis",
+  "revocation|thatwhichconsumesallthings",
+  "revocation|theallseeing",
+  "revocation|theblackestreaches",
+  "revocation|thegriptightens",
   "revocation|theouterones",
   "revocation|vanitas",
   "ringsofsaturn|fruitlessexistence",
   "riot|swordsandtequila",
-  "savage|letitloose",
+  "savagelands|blindarchitects",
   "sepultura|deadembryoniccells",
   "sepultura|innerself",
   "sepultura|isolation",
+  "shadowsfall|soulsdevoured",
   "sikth|floggingthehorses",
   "sikth|howmanyihelpyou",
   "sikth|pussyfoot",
   "sikth|undertheweepingmoon",
+  "slaughtertoprevail|russiangrizzlyinamerica",
   "slayer|213",
   "slayer|angelofdeath",
   "slayer|deadskinmask",
@@ -1236,6 +1331,7 @@
   "thefaceless|theeidolonreality",
   "thefaceless|thespiralingvoid",
   "thefaceless|xenochrist",
+  "thehaloeffect|mechanismofloss",
   "thehaunted|99",
   "theredchord|hourofrats",
   "thezenithpassage|algorithmicsalvation",
@@ -1249,18 +1345,42 @@
   "upfront|breakitup",
   "upfront|onceandforall",
   "uponaburningbody|killshot",
+  "vader|anactofdarkness",
   "vader|andsatanwept",
+  "vader|blackmetal",
   "vader|bones",
+  "vader|darktransmission",
   "vader|devilizer",
   "vader|emptiness",
+  "vader|epitaph",
+  "vader|freezingmoon",
+  "vader|genocidedesigned",
   "vader|iamwhofeastsuponyoursoul",
+  "vader|impure",
+  "vader|incarnation",
   "vader|incinerationofthegods",
+  "vader|intooblivion",
+  "vader|neversaymyname",
+  "vader|rampage",
+  "vader|reborninflames",
+  "vader|shockandawe",
+  "vader|silentempire",
+  "vader|sothis",
+  "vader|thearmygeddon",
+  "vader|theonemadeofdreams",
+  "vader|triumphofdeath",
+  "vader|unbendingmysticfestivalanthem2025",
   "vader|wearethehorde",
+  "vader|whendarknesscalls",
   "veilofmaya|itsnotsafetoswimtoday",
   "veilofmaya|phoenix",
   "vendetta|hate",
   "violence|gatonegro",
   "visionofdisorder|imprint",
+  "vomitory|erasedinred",
+  "vomitory|forgoreandcountry",
+  "vomitory|oblivionprotocol",
+  "vomitory|wrathunbound",
   "wallsofblood|tarnisheddreams",
   "watchtower|argonneforest",
   "watchtower|argumentsagainstdesign",
