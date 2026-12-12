@@ -23,7 +23,7 @@ var VENUES = {
   "Talking Stick Resort Amphitheatre": {address: "2121 N 83rd Ave", city: "Phoenix", zip: "85035", phone: "602-254-7200"},
   "The 44": {address: "4494 W Peoria Ave", city: "Glendale", zip: "85302", phone: "623-842-1053"},
   "The Bisbee Grand": {address: "61 Main St", city: "Bisbee", zip: "85603", phone: "520-432-5900"},
-  "The Events Center at Harrah's Ak-Chin": {address: "15406 N Maricopa Rd", city: "Maricopa", zip: "85139", phone: "480-802-3353", community: "Ak-Chin Indian Community"},
+  "The Events Center at Harrah's Ak-Chin": {address: "15406 N Maricopa Rd", city: "Maricopa", zip: "85139", phone: "480-802-5000", community: "Ak-Chin Indian Community"},
   "The Showroom at Talking Stick Resort": {address: "9800 E Indian Bend Rd", city: "Scottsdale", zip: "85256", phone: "480-850-7777", community: "Salt River Pima-Maricopa Indian Community"},
   "The Showroom at Wild Horse Pass": {address: "5040 Wild Horse Pass Blvd", city: "Chandler", zip: "85226", phone: "800-946-4452", community: "Gila River Indian Community"},
   "AVA Amphitheater at Casino Del Sol": {address: "5655 W Valencia Rd", city: "Tucson", zip: "85757", phone: "", community: "Pascua Yaqui Tribe"},
