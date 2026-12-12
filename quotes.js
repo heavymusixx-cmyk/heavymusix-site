@@ -58,7 +58,9 @@ var QUOTES = [
   {who:"Randy Blythe", of:"Lamb of God", band:"lamb-of-god", q:"I want to die a member of this band — not that I want that anytime soon.",
    src:"Loudwire", y:2026, check:"Loudwire digital cover interview (Bryan Rolli, Mar 4, 2026); Metal Stop report (Mar 9, 2026)"},
   {who:"Rob Dukes", of:"Exodus", band:"exodus", q:"I'm super-proud of it. I think it's the best thing I've ever done.",
-   src:"Blabbermouth", y:2026, check:"Blabbermouth interview on Goliath (David E. Gehlke, Mar 9, 2026); Metal Stop report (Mar 9, 2026)"}
+   src:"Blabbermouth", y:2026, check:"Blabbermouth interview on Goliath (David E. Gehlke, Mar 9, 2026); Metal Stop report (Mar 9, 2026)"},
+  {who:"Tomas Haake", of:"Meshuggah", band:"meshuggah", q:"I feel like we have at least one more in us.",
+   src:"Loudwire", y:2026, check:"Loudwire Nights interview on a 10th album (Chuck Armstrong, Dec 3, 2026); Blabbermouth report (Dec 3, 2026)"}
 ];
 
 function quoteOfDay() {
