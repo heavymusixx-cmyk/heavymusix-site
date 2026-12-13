@@ -1,7 +1,7 @@
-"""Weekly fan email: every Friday, sends "This week in HeavyMusix" to the Brevo list
+"""Weekly fan email: every Tuesday morning (owner, Dec 13, 2026: so fans have time to plan for shows), sends "This week in HeavyMusix" to the Brevo list
 "HeavyMusix Fans" (fans who signed up and confirmed by email).
 
-Content: the week's top stories, "New on HeavyMusix" (site updates from
+Content, Arizona shows first (show of the week, then coming up in Arizona), then the week's top stories, "New on HeavyMusix" (site updates from
 social/updates.json), newly announced Arizona shows coming up, 3 Band Survival Kit
 tips (tips.js; the newest ones, each from a different topic), and a link back to
 the radio. Built only from the site's own data (news.js, shows.js, updates.json, tips.js).
@@ -110,10 +110,10 @@ def build(today):
     body = f"""<div style="background:#050404;padding:24px 0"><table role="presentation" width="100%" style="max-width:600px;margin:0 auto;background:#0b0a0a;border:3px solid {bone}">
 <tr><td style="padding:8px 22px;font:13px Arial,sans-serif;color:#b9b0a2;text-align:right">Not into it anymore? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, no hard feelings.</td></tr>
 <tr><td style="background:{red};padding:18px 22px;font:700 30px Georgia,serif;color:#fff">HeavyMusix <span style="font-size:16px;font-weight:400">&middot; This week in metal</span></td></tr>
-<tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
-{f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}
 {f'<tr><td style="padding:18px 22px 0"><div style="border:2px solid {red};padding:16px;text-align:center;background:#140708"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.1em">Show of the week</div><div style="font:700 24px Georgia,serif;color:{bone};margin:6px 0">{esc(sotw["bands"])}</div><div style="font:15px Arial,sans-serif;color:#cfc7b4">{dt.date.fromisoformat(sotw["date"]).strftime("%A, %B %-d")} &middot; {esc(sotw["venue"])}, {esc(sotw["city"])}</div><a href="{SITE}arizona-metal-shows.html?ref=email" style="display:inline-block;margin-top:10px;color:#ff4a52">Directions and calendar</a></div></td></tr>' if sotw else ''}
 {f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">Coming up in Arizona</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
+<tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
+{f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:8px">3 tips for bands this week</div>{tip_rows}<a href="{SITE}band-kit.html?ref=email" style="color:#ff4a52">Want them all? Open your Band Survival Kit</a></td></tr>' if tip_rows else ''}
 <tr><td style="padding:18px 22px 24px;font:15px/1.5 Arial,sans-serif;color:{bone}">
 <a href="{SITE}?ref=email" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">&#9654;&#xFE0E; Listen to HeavyMusix Radio</a>
@@ -122,7 +122,10 @@ def build(today):
 <tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr>
 </table></div>"""
     lead_title = lead[0]["title"] if lead else "This week in metal"
-    subject = ("This week in metal: " + lead_title)[:120]
+    if sotw:  # shows lead on Tuesdays (owner, Dec 13, 2026)
+        subject = (f"Show of the week: {sotw['bands'].split(',')[0].strip()} + this week in metal")[:120]
+    else:
+        subject = ("This week in metal: " + lead_title)[:120]
     return subject, body, len(lead)
 
 
