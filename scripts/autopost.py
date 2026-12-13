@@ -143,7 +143,8 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
     try:
         api = "https://bsky.social/xrpc/"
         ses = call_json(api + "com.atproto.server.createSession",
-                        {"identifier": os.environ["BLUESKY_HANDLE"], "password": os.environ["BLUESKY_APP_PASSWORD"]})
+                        {"identifier": os.environ["BLUESKY_HANDLE"].strip().lstrip("@"),
+                         "password": os.environ["BLUESKY_APP_PASSWORD"].strip()})
         auth = {"Authorization": "Bearer " + ses["accessJwt"]}
         tags = " ".join(t for t in item.get("tags", "").split() if t.startswith("#"))[:60]
         text = clip(item["text"], 300 - len(tags) - 2) + ("\n\n" + tags if tags else "")
@@ -170,6 +171,9 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
         results["bluesky"] = f"https://bsky.app/profile/{ses.get('handle', os.environ['BLUESKY_HANDLE'])}/post/{r['uri'].rsplit('/', 1)[-1]}"
     except Exception as e:
         results["bluesky_error"] = str(e)[:300]
+        if "401" in str(e):
+            results["bluesky_error"] += (" (Bluesky refused the login: check the BLUESKY_HANDLE secret is the full handle,"
+                                         " e.g. name.bsky.social, and make a new app password for BLUESKY_APP_PASSWORD)")
 
 # ---------- Discord (HeavyMusix's own server, through a channel webhook)
 if os.getenv("DISCORD_WEBHOOK_URL") and "discord" not in done:

@@ -29,6 +29,19 @@ PAGE_OK = """() => ({u: location.pathname, h1: document.querySelectorAll('h1').l
 problems = []
 
 
+def settle(pg, want=None):
+    """Wait (up to 8 s) for the new page to show its h1 and main, instead of a fixed pause.
+    A fixed 1.2 s wait gave false alarms when the live site was slow (Dec 13, 2026)."""
+    cond = "document.querySelector('h1') && document.getElementById('main')"
+    if want:
+        cond += f" && location.pathname === '{want}'"
+    try:
+        pg.wait_for_function("() => " + cond, timeout=8000)
+    except Exception:
+        pass
+    pg.wait_for_timeout(300)
+
+
 def chrome():
     for c in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser"):
         p = shutil.which(c)
@@ -89,7 +102,7 @@ def main():
                         pg.click("button.navtoggle")
                         pg.wait_for_timeout(250)
                         pg.click(f'#mainnav a[href="{h}"]')
-                        pg.wait_for_timeout(1200)
+                        settle(pg)
                     except Exception as e:
                         problems.append(f"Menu link {h} could not be tapped ({size}, {mode}): {str(e)[:80]}")
                         continue
@@ -109,7 +122,7 @@ def main():
             pg.evaluate(f"() => {{ var a = document.createElement('a'); a.href = '{s}'; a.id = 'ct-go'; a.textContent = 'go';"
                         " document.querySelector('main').prepend(a); }")
             pg.click("#ct-go")
-            pg.wait_for_timeout(1200)
+            settle(pg, want)
             r = pg.evaluate(PAGE_OK)
             if r["u"] != want or not r["h1"]:
                 problems.append(f"Shortcut {s} did not reach {want} while the radio played (got {r['u']}).")
