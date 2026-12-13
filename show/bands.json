@@ -35980,13 +35980,113 @@
  },
  "unfathomable-ruination": {
   "name": "Unfathomable Ruination",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "London",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Unfathomable Ruination came together in London in 2010, with guitarist Daniel Herrera and drummer Doug Anderson among the founders. The 2012 debut Misshapen Congenital Entropy hit on Sevared Records, and Finitude followed in 2016 with Ben Wright roaring over a twin-guitar assault. Third album Enraged & Unbound landed on Willowtip Records in 2019, with guest growls from Aborted's Sven de Caluwé and Benighted's Julien Truchan. In December 2026 the band came back swinging with the single Harbinger of the Sundering, the first taste of a new album. Expect dizzying riffs, blast-beat storms and vocals dragged up from the bottom of the pit.",
+  "songs": 1,
+  "country_checked": "2026-12-13",
+  "albums": [
+   {
+    "t": "Misshapen Congenital Entropy",
+    "y": 2012,
+    "m": [
+     {
+      "n": "Daniel Neagoe",
+      "r": "vocals"
+     },
+     {
+      "n": "Daniel Herrera",
+      "r": "guitar"
+     },
+     {
+      "n": "Federico Benini",
+      "r": "bass"
+     },
+     {
+      "n": "Doug Anderson",
+      "r": "drums"
+     },
+     {
+      "n": "Konstantin Lühring",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Giulio Moschini",
+      "r": "guitar (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Finitude",
+    "y": 2016,
+    "rd": "2016-08-31",
+    "m": [
+     {
+      "n": "Ben Wright",
+      "r": "vocals"
+     },
+     {
+      "n": "Daniel Herrera",
+      "r": "guitar"
+     },
+     {
+      "n": "Ross Piazza",
+      "r": "guitar"
+     },
+     {
+      "n": "Federico Benini",
+      "r": "bass"
+     },
+     {
+      "n": "Doug Anderson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Enraged & Unbound",
+    "y": 2019,
+    "rd": "2019-11-22",
+    "top": true,
+    "m": [
+     {
+      "n": "Ben Wright",
+      "r": "vocals"
+     },
+     {
+      "n": "Daniel Herrera",
+      "r": "guitar"
+     },
+     {
+      "n": "Ross Piazza",
+      "r": "guitar"
+     },
+     {
+      "n": "Jake Law",
+      "r": "bass"
+     },
+     {
+      "n": "Doug Anderson",
+      "r": "drums"
+     },
+     {
+      "n": "Julien Truchan",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-13",
+  "official": "https://www.facebook.com/Unfathomable.Ruination.Official",
+  "official_ok": true
  }
 }
