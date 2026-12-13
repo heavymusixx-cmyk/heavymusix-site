@@ -188,5 +188,11 @@ var HISTORY = {
     {year: 1970, type: "Born", text: "Joel Hoekstra is born in Iowa City, Iowa. He has played guitar in Night Ranger since 2008 and Whitesnake since 2014, and toured with Trans-Siberian Orchestra.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2001, type: "Remembering", text: "Chuck Schuldiner, founder, singer and guitarist of Death, dies of a brain tumor in Florida at 34. He started the band in 1983 and led it from \"Scream Bloody Gore\" to \"The Sound of Perseverance\".", band: "death", source: "Loudwire, Wikipedia"},
     {year: 2017, type: "Remembering", text: "Warrel Dane, the voice of Sanctuary and Nevermore, dies of a heart attack in São Paulo, Brazil, at 56, while recording his second solo album there.", band: "", source: "Blabbermouth, Wikipedia"}
+  ],
+  "12-14": [
+    {year: 1942, type: "Born", text: "Dick Wagner is born in Oelwein, Iowa. The guitarist co-wrote much of Alice Cooper's \"Welcome to My Nightmare\", including \"Only Women Bleed\", and played on many Cooper albums. He died in the Phoenix area of Arizona in 2014.", band: "", source: "Wikipedia, Blabbermouth, I Love Heavy Metal Radio"},
+    {year: 1949, type: "Born", text: "Cliff Williams is born in Romford, England. He joined AC/DC on bass in 1977.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1973, type: "Born", text: "Tom S. Englund is born in Sweden. He founded Evergrey and is still its singer, guitarist and main songwriter.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2004, type: "Remembering", text: "Thousands of fans gather at the Arlington Convention Center in Texas for a public memorial to Pantera's Dimebag Darrell, with tributes from Eddie Van Halen, Zakk Wylde and Jerry Cantrell.", band: "pantera", source: "Blabbermouth, I Love Heavy Metal Radio"}
   ]
 };

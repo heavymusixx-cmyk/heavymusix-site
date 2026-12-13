@@ -6,6 +6,50 @@
 */
 var NEWS = [
   {
+    date: "2026-12-13",
+    tag: "Tours",
+    title: "Festival lineup roundup: Milwaukee Metal Fest 2027 adds Macabre, Demolition Hammer and Waking The Cadaver to a bill led by Meshuggah",
+    text: [
+      "The biggest festival news of the week came from Milwaukee. Milwaukee Metal Fest 2027 added five more names: Macabre, Demolition Hammer, Waking The Cadaver, The Tony Danza Tapdance Extravaganza and Eastblood. The festival runs May 14 to 16, 2027 at The Rave/Eagles Club in Milwaukee, Wisconsin, with an official pre-party at The X-Ray Arcade on May 13.",
+      "They join a stacked bill. Meshuggah lead Friday with Testament, Crowbar, Shadows Fall, Archspire and Shadow of Intent. Dying Fetus top Saturday with Overkill, Pig Destroyer, Helmet and Arizona's own Soulfly, plus Nailbomb. Dethklok lead Sunday with Blood Incantation, YOB, Fear Factory and Dark Angel, and Bloodbath play two different sets over the weekend, their only U.S. appearance.",
+      "Single-day tickets went on sale on December 10, and the festival says more bands are still to come. Elsewhere this week, Ozzfest returned to the UK with a July 10 bill at Milton Keynes led by Limp Bizkit, and Brutal Assault added Jinjer, Biohazard and Paradise Lost for its 30th edition.",
+      "Source: Metal Shock Finland, Theprp.com"
+    ]
+  },
+  {
+    date: "2026-12-13",
+    tag: "News",
+    title: "Slayer professionally film and record their \"Reign In Blood\" 40th anniversary show in Santiago, Chile",
+    text: [
+      "Slayer had cameras and recording gear rolling on December 10 at Estadio Santa Laura in Santiago, Chile, where they played \"Reign In Blood\" in full, from \"Angel Of Death\" to \"Raining Blood\", for the album's 40th anniversary. The 23-song set also reached back for \"South Of Heaven\" and \"Hell Awaits\".",
+      "Kerry King told Chile's Radio Futuro before the show that the band wanted this one on record, because Tom Araya was born in Chile and it is probably his last time playing there. King also said Slayer have plenty of filmed concerts that were never released, and no release plan or date has been announced for the Santiago footage.",
+      "The reunited lineup of King, Araya, Gary Holt and Paul Bostaph is keeping things rare: King said the band played 10 shows this year after six in 2025. \"Reign In Blood\" first came out on October 7, 1986.",
+      "Source: Blabbermouth, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-13",
+    tag: "Tours",
+    title: "Overkill book a 26-date European tour for fall 2027 with Forbidden and Croatia's Kryn",
+    text: [
+      "New Jersey thrash veterans Overkill will cross Europe in the fall of 2027. The 26-date run starts October 14 at La Riviera in Madrid, Spain, and ends November 13 at Musis in Arnhem, the Netherlands, with stops in Germany, Belgium, Switzerland, Italy, Croatia, Hungary and Poland.",
+      "Bay Area thrashers Forbidden are on every date. Kryn, a band from Rijeka, Croatia, open the first 20 shows through Zagreb on November 6 and sit out the final six.",
+      "Overkill's last album was \"Scorched\" in 2023, and a new one is in the works. Before Europe, US fans can catch Overkill at Milwaukee Metal Fest on May 15, 2027.",
+      "Source: Blabbermouth, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-13",
+    tag: "Throwback",
+    title: "On this day in metal: remembering Chuck Schuldiner of Death (2001)",
+    text: [
+      "On December 13, 2001, Chuck Schuldiner died at 34 after a long fight with a brain tumor. He was the founder, singer and guitarist of Death, a band he started in Florida in 1983, when he was just 16.",
+      "Across seven albums, from \"Scream Bloody Gore\" in 1987 to \"The Sound of Perseverance\" in 1998, Death went from raw and brutal to some of the most technical, thoughtful music metal had heard. Records like \"Leprosy\", \"Human\" and \"Symbolic\" still shape bands today. He also led Control Denied, whose album \"The Fragile Art of Existence\" came out in 1999.",
+      "Fans often call him the godfather of death metal, a title he never liked; he gave the credit to Venom and Motörhead. Crank up \"Crystal Mountain\" today in his honor.",
+      "Source: Wikipedia, Loudwire"
+    ]
+  },
+  {
     date: "2026-12-12",
     tag: "Tours",
     title: "Jinjer, Biohazard and Paradise Lost join Brutal Assault 2027, the Czech festival's 30th edition",
