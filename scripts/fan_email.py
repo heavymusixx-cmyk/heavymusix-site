@@ -119,7 +119,7 @@ def build(today):
 <a href="{SITE}?ref=email" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">&#9654;&#xFE0E; Listen to HeavyMusix Radio</a>
 <p style="margin:16px 0 0;color:#cfc7b4">In a band? Band submissions open soon at <a href="https://heavymusix.com/submit?ref=email" style="color:#cfc7b4">heavymusix.com/submit</a>. Free, always: where every Band and MetalHead belongs.</p>
 <p style="margin:12px 0 0;color:#cfc7b4">Stay heavy, family! &#129304;&#xFE0E; &mdash; Heavy</p></td></tr>
-<tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.</td></tr>
+<tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr>
 </table></div>"""
     lead_title = lead[0]["title"] if lead else "This week in metal"
     subject = ("This week in metal: " + lead_title)[:120]
@@ -138,7 +138,7 @@ def build_announcement():
 <tr><td style="padding:22px;font:16px/1.55 Arial,sans-serif;color:{bone}"><div style="font:700 26px Georgia,serif;margin-bottom:12px">{esc(a["title"])}</div>{paras}
 <a href="{esc(link)}" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">{esc(a.get("button", "See it on HeavyMusix"))}</a>
 <p style="margin:16px 0 0;color:#cfc7b4">&mdash; Heavy</p></td></tr>
-<tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.</td></tr></table></div>"""
+<tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr></table></div>"""
     return a["subject"][:120], body, a.get("id", "")
 
 
