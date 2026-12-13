@@ -230,6 +230,11 @@
 "ok": true,
 "y": 2006
 },
+"2rl2Q_0XiH0": {
+"al": "Control and Resistance",
+"ok": true,
+"y": 1989
+},
 "32-Mkm2mDDk": {
 "al": "Chaos of Forms",
 "ok": true,
@@ -535,11 +540,6 @@
 "al": "As Gomorrah Burns",
 "ok": true,
 "y": 2023
-},
-"7cVI37bf1V4": {
-"al": "Energetic Disassembly",
-"ok": true,
-"y": 1985
 },
 "7r6fadqo-HI": {
 "al": "Youthanasia",
@@ -2025,11 +2025,6 @@
 "ok": true,
 "y": 2009
 },
-"W-SQhllmoEI": {
-"al": "Energetic Disassembly",
-"ok": true,
-"y": 1985
-},
 "W1atrZ1WZ7g": {
 "al": "Necropolis",
 "chk": "2026-12-09",
@@ -2432,11 +2427,6 @@
 "al": "Chaos Horrific",
 "ok": true,
 "y": 2023
-},
-"b3kCSv7xz-k": {
-"al": "Energetic Disassembly",
-"ok": true,
-"y": 1985
 },
 "b4xrr81RNhQ": {
 "al": "Tempo of the Damned",
@@ -3204,6 +3194,11 @@
 "ok": true,
 "y": 1980
 },
+"lCHwfJpChXw": {
+"al": "Energetic Disassembly",
+"ok": true,
+"y": 1985
+},
 "lCm8CIS-0dE": {
 "al": "Koloss",
 "ok": true,
@@ -3398,6 +3393,11 @@
 "al": "BRIGHTS",
 "ok": true,
 "y": 2026
+},
+"od-ciOIt5Mo": {
+"al": "New Gods, New Masters",
+"ok": true,
+"y": 2025
 },
 "okjbuPE7OX8": {
 "al": "Periphery",
@@ -3717,6 +3717,11 @@
 "ok": true,
 "y": 2012
 },
+"tDS6pd0H6tc": {
+"al": "Radiant Moon",
+"ok": true,
+"y": 2015
+},
 "tEjAqCAJYpY": {
 "al": "Dark Roots of Earth",
 "ok": true,
@@ -4007,6 +4012,9 @@
 "al": "Nothing",
 "ok": true,
 "y": 2002
+},
+"xKUExpqRP88": {
+"miss": "2026-12-13"
 },
 "xNGtIOGNWNE": {
 "al": "Crown in the Grave",
