@@ -41,6 +41,7 @@ HeavyMusix welcomes everyone with metal blood, so it never carries real hate. Ro
 - The one brand line is **"Where every Band and MetalHead belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
 - **Do not use "Every band gets a turn" anywhere** (owner dropped it). The small brand line under the logo shows on every page, home included (owner, Nov 29, 2026). Home page headline (owner, Dec 1, 2026, replacing the brand line there so it isn't shown twice in a row): "Metal radio, news and Arizona shows. Free, 24/7."; "Arizona's home for metal." is the headline of the Arizona page (arizona.html).
 - Use ™ (never ®) on HeavyMusix and the brand line until the USPTO registers them.
+- **Don't name the companies that serve us (owner, Dec 14, 2026).** Site text never names HeavyMusix's own vendors (email service, mailbox service, hosting, bank, legal plan, artists' marketplaces and the like); describe them generically ("a trusted email service"). Code comments say "email sign-up form", not the company. Exception: YouTube is named where the radio plays through it, because visitors see it and its cookies must be disclosed.
 
 ## How the site is built
 
