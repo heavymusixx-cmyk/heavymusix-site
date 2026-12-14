@@ -34,6 +34,8 @@ No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio
 
 HeavyMusix welcomes everyone with metal blood, so it never carries real hate. Robots never queue, feature, write up or build a page for a band tied to racism or hate: NSBM (National Socialist black metal) and other neo-Nazi or white-power bands, bands on known NSBM or hate-scene labels and distros, bands whose lyrics, names, logos or artwork push racism, Nazi symbols or violence against people for their race, religion, ethnicity or who they are, or bands whose members are shown by reliable sources to be active in hate groups. If one is found, flag it to the owner (clear evidence or only a suspicion) and he decides; never pull a band on your own. **Allowed:** anti-religion, satanic, occult, gore and shock themes (criticizing or shocking religion is metal tradition, not hate). Jokes and site copy never mock anyone for race, religion, ethnicity, sex or disability.
 
+**Pantera and Down (owner, Dec 14, 2026: "Keep").** Both stay on HeavyMusix Radio and keep their factual band pages, but Phil Anselmo is never featured: no Radio Show talk breaks hyping him, no social clips or spotlights on him, no news write-ups praising him or interviews with him. Factual news and history (Pantera's albums, Dimebag) may still run, and his 2016 "white power" salute is never joked about or excused.
+
 ## Brand lines (owner, Nov 26, 2026)
 
 - The one brand line is **"Where every Band and MetalHead belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
