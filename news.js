@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-14",
+    tag: "News",
+    title: "Deen Castronovo, Journey drummer who played with Ozzy Osbourne, dies in Scottsdale at 62",
+    text: [
+      "Deen Castronovo, the drummer and singer known for nearly two decades behind the kit in Journey, has died at 62. Scottsdale police say crews were called to the Scottsdale Stadium clubhouse around 8:55 p.m. on Saturday, December 12, after a medical emergency. Firefighters began lifesaving efforts and took him to a hospital, where he was pronounced dead.",
+      "Police say a first look found no signs of foul play, and the Maricopa County Office of the Medical Examiner will determine the cause. His family confirmed the news on his official social media on Sunday, calling it his \"sudden passing\". He had stepped down from Journey only days earlier, on December 9, to focus on himself and his family after health scares on the band's farewell tour this fall.",
+      "Before Journey, Castronovo drummed for Ozzy Osbourne, Steve Vai, Bad English and Hardline, and later played with The Dead Daisies and Revolution Saints. He first joined Journey in 1998 and returned in 2021. Rest in peace, Deen. Our thoughts are with his family, his bandmates and everyone who loved his playing.",
+      "Source: KTAR News, Blabbermouth"
+    ]
+  },
+  {
     date: "2026-12-13",
     tag: "Tours",
     title: "Festival lineup roundup: Milwaukee Metal Fest 2027 adds Macabre, Demolition Hammer and Waking The Cadaver to a bill led by Meshuggah",

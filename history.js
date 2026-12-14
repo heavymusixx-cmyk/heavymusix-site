@@ -194,5 +194,12 @@ var HISTORY = {
     {year: 1949, type: "Born", text: "Cliff Williams is born in Romford, England. He joined AC/DC on bass in 1977.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1973, type: "Born", text: "Tom S. Englund is born in Sweden. He founded Evergrey and is still its singer, guitarist and main songwriter.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2004, type: "Remembering", text: "Thousands of fans gather at the Arlington Convention Center in Texas for a public memorial to Pantera's Dimebag Darrell, with tributes from Eddie Van Halen, Zakk Wylde and Jerry Cantrell.", band: "pantera", source: "Blabbermouth, I Love Heavy Metal Radio"}
+  ],
+  "12-15": [
+    {year: 1946, type: "Born", text: "Carmine Appice is born in New York City. The drummer made his name with Vanilla Fudge and Cactus, and later played with Ozzy Osbourne, Rod Stewart, King Kobra and Blue Murder.", band: "", source: "Wikipedia, iHeartRadio"},
+    {year: 1962, type: "Born", text: "Jean-Yves \"Blacky\" Thériault is born in Jonquière, Quebec. He played bass in Canada's Voivod.", band: "", source: "I Love Heavy Metal Radio, Born Glorious"},
+    {year: 1962, type: "Born", text: "Tim Gaines is born. He was Stryper's longtime bassist.", band: "", source: "I Love Heavy Metal Radio, iHeartRadio"},
+    {year: 1978, type: "Born", text: "Mark Jansen is born in Reuver, Netherlands. He co-founded After Forever, then started Epica in 2002 and MaYaN in 2010.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2023, type: "Album", text: "Therion release \"Leviathan III\" on Napalm Records, the final part of their Leviathan trilogy.", band: "", source: "Wikipedia, All About The Rock, I Love Heavy Metal Radio"}
   ]
 };
