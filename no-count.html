@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Visitor counting on this device | HeavyMusix</title>
+<style>
+  body{margin:0;background:#0b0a0a;color:#e8e2d4;font:18px/1.5 Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  main{max-width:420px;padding:28px;text-align:center}
+  h1{font:700 26px Georgia,serif;margin:0 0 12px}
+  #state{font-weight:700;font-size:22px;margin:18px 0}
+  .off{color:#7bd88f}.on{color:#ff4a52}
+  button{font:700 18px Arial,sans-serif;padding:14px 22px;border:2px solid #e8e2d4;background:#a3121b;color:#fff;cursor:pointer;min-height:48px}
+  a{color:#cfc7b4}
+  p.small{font-size:15px;color:#b9b0a2}
+</style>
+</head>
+<body>
+<main>
+  <h1>HeavyMusix visitor counter</h1>
+  <p>For the HeavyMusix team only: stop counting this phone or browser, so the visitor numbers show real fans.</p>
+  <p id="state" aria-live="polite">Checking...</p>
+  <button type="button" id="toggle">Switch</button>
+  <p class="small">This only affects this browser on this device. Do it once in each browser you use.</p>
+  <p class="small"><a href="/">Back to HeavyMusix</a></p>
+</main>
+<script>
+  (function(){
+    var state = document.getElementById('state'), btn = document.getElementById('toggle');
+    function skipped(){ try { return localStorage.getItem('skipgc') === 't'; } catch (e) { return null; } }
+    function show(){
+      var s = skipped();
+      if (s === null) { state.textContent = 'This browser blocks storage, so it cannot be switched off here.'; state.className = 'on'; btn.hidden = true; return; }
+      state.textContent = s ? 'Done: this browser is NOT counted.' : 'This browser IS being counted.';
+      state.className = s ? 'off' : 'on';
+      btn.textContent = s ? 'Count this browser again' : 'Stop counting this browser';
+    }
+    btn.addEventListener('click', function(){
+      try { if (skipped()) localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't'); } catch (e) {}
+      show();
+    });
+    // Opening the page switches counting off right away; the button can switch it back on.
+    try { if (!skipped()) localStorage.setItem('skipgc', 't'); } catch (e) {}
+    show();
+  })();
+</script>
+</body>
+</html>
