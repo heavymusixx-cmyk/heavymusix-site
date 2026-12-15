@@ -21,7 +21,7 @@ var HISTORY = {
   "11-18": [
     {year: 1988, type: "Album", text: "Manowar release \"Kings of Metal\", the album that gave the world \"Hail and Kill\" and \"Blood of the Kings\".", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 1997, type: "Album", text: "Metallica release \"Reload\", the companion to 1996's \"Load\", featuring \"The Memory Remains\" and \"Fuel\".", band: "metallica", source: "Ultimate Classic Rock, This Day in Metal"},
-    {year: 2016, type: "Album", text: "Metallica release \"Hardwired... to Self-Destruct\", their first album in eight years, featuring \"Moth Into Flame\".", band: "metallica", source: "I Love Heavy Metal Radio, Metallica.com"},
+    {year: 2016, type: "Album", text: "Metallica release \"Hardwired... to Self-Destruct\", their first album in eight years, featuring \"Moth Into Flame\".", band: "metallica", source: "I Love Heavy Metal Radio"},
     {year: 1949, type: "Born", text: "Happy birthday to Herman Rarebell, longtime drummer of Scorpions through their 1970s and 1980s peak.", band: "", source: "I Love Heavy Metal Radio, Scorpions history"},
     {year: 1985, type: "Album", text: "German power metal pioneers Helloween release their debut album, \"Walls of Jericho\", with Kai Hansen on vocals and guitar.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"}
   ],
@@ -201,5 +201,11 @@ var HISTORY = {
     {year: 1962, type: "Born", text: "Tim Gaines is born. He was Stryper's longtime bassist.", band: "", source: "I Love Heavy Metal Radio, iHeartRadio"},
     {year: 1978, type: "Born", text: "Mark Jansen is born in Reuver, Netherlands. He co-founded After Forever, then started Epica in 2002 and MaYaN in 2010.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2023, type: "Album", text: "Therion release \"Leviathan III\" on Napalm Records, the final part of their Leviathan trilogy.", band: "", source: "Wikipedia, All About The Rock, I Love Heavy Metal Radio"}
+  ],
+  "12-16": [
+    {year: 1961, type: "Born", text: "André Andersen is born in Moscow. The keyboardist founded Denmark's Royal Hunt.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1969, type: "Born", text: "Marios Iliopoulos is born in Thessaloniki, Greece. He founded Nightrage with fellow Greek guitarist Gus G.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1986, type: "Event", text: "Metallica's Damage, Inc. Tour plays the Edmonton Convention Centre in Canada.", band: "metallica", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2016, type: "Album", text: "Nightwish release the live set \"Vehicle of Spirit\" in Europe on Nuclear Blast, with two full 2015 shows from Tampere and London's Wembley Arena.", band: "", source: "Wikipedia, Blabbermouth"}
   ]
 };

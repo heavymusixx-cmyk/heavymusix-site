@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-15",
+    tag: "Arizona",
+    title: "Coming to Arizona: Carnifex end their 37-date \"North American Misery Tour\" at Phoenix's Van Buren on May 9",
+    text: [
+      "Carnifex will close their tour behind \"More Than Misery\" in Arizona. The California band play The Van Buren in Phoenix on Sunday, May 9, 2027, the last of 37 dates on the \"North American Misery Tour\". Left To Suffer, Crown Magnetar, Pathology and The Crimson Armada are on the tour, and Winds Of Plague join for the final three nights only: Sacramento, Los Angeles and Phoenix.",
+      "The run starts on March 20 at the Extreme Thing festival in Las Vegas, then crosses the US through Denver, Dallas, Atlanta, Brooklyn, Milwaukee and Minneapolis. Four Canadian shows follow in Winnipeg, Saskatoon, Edmonton and Calgary before the band head down through the Northwest and California. Impending Doom join for two Texas nights, in Houston on March 26 and Dallas on March 27.",
+      "\"More Than Misery\" came out on November 6 through Sumerian Records. Tickets for the tour go on sale Friday, December 18 at 10 a.m. local time.",
+      "Source: Lambgoat, Metal Injection, Theprp and Ticketmaster"
+    ]
+  },
+  {
     date: "2026-12-14",
     tag: "News",
     title: "Deen Castronovo, Journey drummer who played with Ozzy Osbourne, dies in Scottsdale at 62",
