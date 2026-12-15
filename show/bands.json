@@ -4915,14 +4915,29 @@
   ],
   "tour": [
    {
+    "d": "2027-02-27",
+    "city": "Bonneville, France",
+    "venue": "WinteRock Fest (Salle de l'Agora)"
+   },
+   {
     "d": "2027-04-09",
     "city": "Wiesbaden, Germany",
     "venue": "Schlachthof"
    },
    {
+    "d": "2027-04-10",
+    "city": "Dortmund, Germany",
+    "venue": "Junkyard"
+   },
+   {
     "d": "2027-04-13",
     "city": "Oslo, Norway",
     "venue": "John Dee"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Berlin, Germany",
+    "venue": "SO36"
    },
    {
     "d": "2027-04-18",
@@ -4933,6 +4948,11 @@
     "d": "2027-04-20",
     "city": "Vienna, Austria",
     "venue": "Arena Wien"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Munich, Germany",
+    "venue": "Feierwerk Hansa 39"
    },
    {
     "d": "2027-04-24",
@@ -4980,7 +5000,7 @@
     "venue": "Rescue Rooms"
    }
   ],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -11159,7 +11179,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/lazarusad",
   "official_ok": true
@@ -12651,7 +12671,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -15588,7 +15608,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-09"
  },
@@ -24426,7 +24446,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/drlivingdeadofficial",
   "official_ok": true
@@ -25625,8 +25645,34 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour": [
+   {
+    "d": "2027-01-16",
+    "city": "Franca, Brazil",
+    "venue": "Sesc Franca"
+   },
+   {
+    "d": "2027-01-17",
+    "city": "São Paulo, Brazil",
+    "venue": "Carioca Club"
+   },
+   {
+    "d": "2027-07-15",
+    "city": "Leoben, Austria",
+    "venue": "Area 53 Festival (festival Jul 15-17)"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air (festival Jul 28-31)"
+   },
+   {
+    "d": "2027-09-04",
+    "city": "São Paulo, Brazil",
+    "venue": "The Town (Interlagos)"
+   }
+  ],
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official": "https://www.cryptaofficial.com",
   "official_ok": true
@@ -27606,8 +27652,19 @@
     "m_tried": "2026-12-09"
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour": [
+   {
+    "d": "2027-01-08",
+    "city": "Santa Ana, CA",
+    "venue": "Constellation Room"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Roseville, CA",
+    "venue": "Goldfield Trading Post (Artery Winterfest)"
+   }
+  ],
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -27723,8 +27780,104 @@
     "m_tried": "2026-12-09"
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour": [
+   {
+    "d": "2027-01-23",
+    "city": "Savannah, GA",
+    "venue": "District Live (AURA Fest)"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Las Vegas, NV",
+    "venue": "Desert Breeze Event Center (Extreme Thing)"
+   },
+   {
+    "d": "2027-03-22",
+    "city": "Denver, CO",
+    "venue": "Marquis Theater"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Colorado Springs, CO",
+    "venue": "Black Sheep"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Charlotte, NC",
+    "venue": "The Underground"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Reading, PA",
+    "venue": "Reverb"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Syracuse, NY",
+    "venue": "The Song & Dance"
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Pontiac, MI",
+    "venue": "The Crofoot"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Sacramento, CA",
+    "venue": "Ace of Spades"
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Los Angeles, CA",
+    "venue": "The Belasco"
+   },
+   {
+    "d": "2027-05-09",
+    "city": "Phoenix, AZ",
+    "venue": "The Van Buren"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Tolmin, Slovenia",
+    "venue": "Tolminator (festival Jul 28-Aug 1)"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air (festival Jul 28-31)"
+   },
+   {
+    "d": "2027-08-04",
+    "city": "Jaroměř, Czech Republic",
+    "venue": "Brutal Assault (festival Aug 4-7)"
+   },
+   {
+    "d": "2027-08-07",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Bloodstock Open Air"
+   },
+   {
+    "d": "2027-08-12",
+    "city": "Villena, Spain",
+    "venue": "Leyendas del Rock"
+   },
+   {
+    "d": "2027-08-12",
+    "city": "Sulingen, Germany",
+    "venue": "Reload Festival (festival Aug 12-14)"
+   },
+   {
+    "d": "2027-08-13",
+    "city": "Eindhoven, Netherlands",
+    "venue": "Dynamo Metalfest (festival Aug 13-15)"
+   },
+   {
+    "d": "2027-08-18",
+    "city": "Dinkelsbühl, Germany",
+    "venue": "Summer Breeze Open Air (festival Aug 18-21)"
+   }
+  ],
+  "tour_checked": "2026-12-15",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/lefttosuffer",
   "official_ok": true
