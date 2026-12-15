@@ -36,15 +36,18 @@ esc = lambda s: html.escape(str(s or ""), quote=True)
 # Logo and brand line at the top and bottom of every email (owner, Dec 15, 2026). The brand line is real text, so it
 # still shows when a mail app blocks images. New logo: replace images/brand/email-logo.png (1120x285).
 def brand_row(width, size, pad):
+    # Fixed width AND height: when a mail app can't load the picture (iPhone Mail, Dec 15, 2026), the space
+    # stays logo-sized and shows "HeavyMusix" in big letters instead of a huge empty square.
+    height = round(width * 285 / 1120)
     return (f'<tr><td align="center" style="background:#050404;padding:{pad};text-align:center">'
             f'<a href="{SITE}?ref=email" style="color:#e8e2d4;text-decoration:none">'
-            f'<img src="{SITE}images/brand/email-logo.png" width="{width}" alt="HeavyMusix" '
-            f'style="display:block;width:100%;max-width:{width}px;height:auto;margin:0 auto;border:0;font:700 34px Georgia,serif;color:#e8e2d4"></a>'
+            f'<img src="{SITE}images/brand/email-logo.png" width="{width}" height="{height}" alt="HeavyMusix" '
+            f'style="display:block;width:{width}px;height:{height}px;margin:0 auto;border:0;font:700 {round(height * .5)}px/{height}px Georgia,serif;color:#e8e2d4;text-align:center"></a>'
             f'<div style="font:700 {size}px/1.4 Georgia,serif;color:#e8e2d4;margin-top:4px">Where every Band and MetalHead belongs.&trade;</div></td></tr>')
 
 
-HEADER = brand_row(420, 16, "14px 16px 16px")
-FOOTER = brand_row(260, 14, "16px 16px 18px")
+HEADER = brand_row(290, 15, "14px 8px 16px")
+FOOTER = brand_row(220, 14, "16px 8px 18px")
 
 
 def js_data(file, var):
