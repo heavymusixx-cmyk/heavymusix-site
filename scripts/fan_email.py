@@ -33,13 +33,18 @@ AZ = dt.timezone(dt.timedelta(hours=-7))
 esc = lambda s: html.escape(str(s or ""), quote=True)
 
 
-# Logo and brand line at the top of every email (owner, Dec 15, 2026). The brand line is real text, so it
+# Logo and brand line at the top and bottom of every email (owner, Dec 15, 2026). The brand line is real text, so it
 # still shows when a mail app blocks images. New logo: replace images/brand/email-logo.png (1120x285).
-HEADER = (f'<tr><td align="center" style="background:#050404;padding:14px 16px 16px;text-align:center">'
-          f'<a href="{SITE}?ref=email" style="color:#e8e2d4;text-decoration:none">'
-          f'<img src="{SITE}images/brand/email-logo.png" width="420" alt="HeavyMusix" '
-          f'style="display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border:0;font:700 34px Georgia,serif;color:#e8e2d4"></a>'
-          f'<div style="font:700 16px/1.4 Georgia,serif;color:#e8e2d4;margin-top:4px">Where every Band and MetalHead belongs.&trade;</div></td></tr>')
+def brand_row(width, size, pad):
+    return (f'<tr><td align="center" style="background:#050404;padding:{pad};text-align:center">'
+            f'<a href="{SITE}?ref=email" style="color:#e8e2d4;text-decoration:none">'
+            f'<img src="{SITE}images/brand/email-logo.png" width="{width}" alt="HeavyMusix" '
+            f'style="display:block;width:100%;max-width:{width}px;height:auto;margin:0 auto;border:0;font:700 34px Georgia,serif;color:#e8e2d4"></a>'
+            f'<div style="font:700 {size}px/1.4 Georgia,serif;color:#e8e2d4;margin-top:4px">Where every Band and MetalHead belongs.&trade;</div></td></tr>')
+
+
+HEADER = brand_row(420, 16, "14px 16px 16px")
+FOOTER = brand_row(260, 14, "16px 16px 18px")
 
 
 def js_data(file, var):
@@ -94,6 +99,10 @@ def build(today):
         ups = []
     ups = [u for u in ups if u.get("date", "") > week_ago][:5]
     soon = [s for s in shows if today.isoformat() <= s["date"] <= (today + dt.timedelta(days=21)).isoformat()][:8]
+    soon_title = "Coming up in Arizona"
+    if not soon:  # quiet stretch (like the holidays): list the next shows instead of nothing
+        soon = sorted([s for s in shows if s["date"] >= today.isoformat()], key=lambda s: s["date"])[:5]
+        soon_title = "Next Arizona shows"
     # Show of the week (owner, Dec 7, 2026): same pick as the shows page, the biggest bill in the next 7 days; never by any deal.
     wk = sorted([s for s in shows if today.isoformat() <= s["date"] <= (today + dt.timedelta(days=6)).isoformat()],
                 key=lambda s: (-len([b for b in s["bands"].split(",") if b.strip()]), s["date"]))
@@ -121,7 +130,7 @@ def build(today):
 {HEADER}
 <tr><td style="background:{red};padding:10px 22px;font:700 20px Georgia,serif;color:#fff;text-align:center">This week in metal</td></tr>
 {f'<tr><td style="padding:18px 22px 0"><div style="border:2px solid {red};padding:16px;text-align:center;background:#140708"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.1em">Show of the week</div><div style="font:700 24px Georgia,serif;color:{bone};margin:6px 0">{esc(sotw["bands"])}</div><div style="font:15px Arial,sans-serif;color:#cfc7b4">{dt.date.fromisoformat(sotw["date"]).strftime("%A, %B %-d")} &middot; {esc(sotw["venue"])}, {esc(sotw["city"])}</div><a href="{SITE}arizona-metal-shows.html?ref=email" style="display:inline-block;margin-top:10px;color:#ff4a52">Directions and calendar</a></div></td></tr>' if sotw else ''}
-{f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">Coming up in Arizona</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
+{f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">{soon_title}</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
 <tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:8px">3 tips for bands this week</div>{tip_rows}<a href="{SITE}band-kit.html?ref=email" style="color:#ff4a52">Want them all? Open your Band Survival Kit</a></td></tr>' if tip_rows else ''}
@@ -129,6 +138,7 @@ def build(today):
 <a href="{SITE}?ref=email" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">&#9654;&#xFE0E; Listen to HeavyMusix Radio</a>
 <p style="margin:16px 0 0;color:#cfc7b4">In a band? Band submissions open soon at <a href="https://heavymusix.com/submit?ref=email" style="color:#cfc7b4">heavymusix.com/submit</a>. Free, always.</p>
 <p style="margin:12px 0 0;color:#cfc7b4">Stay heavy, family! &#129304;&#xFE0E; &mdash; Heavy</p></td></tr>
+{FOOTER}
 <tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr>
 </table></div>"""
     lead_title = lead[0]["title"] if lead else "This week in metal"
@@ -151,6 +161,7 @@ def build_announcement():
 <tr><td style="padding:22px;font:16px/1.55 Arial,sans-serif;color:{bone}"><div style="font:700 26px Georgia,serif;margin-bottom:12px">{esc(a["title"])}</div>{paras}
 <a href="{esc(link)}" style="display:inline-block;background:{red};color:#fff;font:700 16px Arial,sans-serif;padding:12px 20px;text-decoration:none;border:2px solid {bone}">{esc(a.get("button", "See it on HeavyMusix"))}</a>
 <p style="margin:16px 0 0;color:#cfc7b4">&mdash; Heavy</p></td></tr>
+{FOOTER}
 <tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr></table></div>"""
     return a["subject"][:120], body, a.get("id", "")
 
