@@ -33,12 +33,24 @@ jobs:
         run: |
           git config user.name "HeavyMusix News Bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add wire.js sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html
+          FILES="wire.js sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html"
+          git add $FILES
           if git diff --cached --quiet; then
             echo "No new headlines this run."
           else
-            git commit -m "Wire (headline list only, not stories): $(date -u '+%F %H:%M')"
-            git pull --rebase --autostash
+            MSG="Wire (headline list only, not stories): $(date -u '+%F %H:%M')"
+            git commit -m "$MSG"
+            # If another robot rebuilt the same pages meanwhile, start from its version, put the new headlines back and rebuild.
+            if ! git pull --rebase --autostash; then
+              git rebase --abort
+              cp wire.js /tmp/wire.js
+              git fetch origin main
+              git reset --hard origin/main
+              cp /tmp/wire.js wire.js
+              python scripts/build_pages.py
+              git add $FILES
+              git commit -m "$MSG"
+            fi
             git push
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           fi
