@@ -325,7 +325,7 @@ body:not(.az) section.hero{isolation:isolate;min-height:0}
 body:not(.az) section.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://images.unsplash.com/photo-1606022875614-29303faea9fc?w=1600&q=70&auto=format") right 8% center/auto 115% no-repeat,#000;filter:grayscale(1) contrast(1.45) brightness(.62)}
 body:not(.az) section.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#030303 0%,rgba(3,3,3,.92) 38%,rgba(3,3,3,.25) 70%,rgba(3,3,3,.55) 100%),linear-gradient(0deg,#030303 0%,transparent 35%),radial-gradient(ellipse 45% 60% at 75% 50%,rgba(var(--glow),.55),transparent 70%);mix-blend-mode:normal}
 .hero .emblem{display:none}
-.hero h1{font-size:clamp(64px,11vw,150px);max-width:9ch}
+.hero h1{font-size:clamp(40px,5.4vw,72px);max-width:24ch}   /* weekly UX review, Dec 16, 2026: headlines were stacked one word per line, pushing the page itself off the first screen */
 @media (max-width:760px){body:not(.az) section.hero::before{background-position:center 12%;background-size:cover;filter:grayscale(1) contrast(1.5) brightness(.75)}body:not(.az) section.hero::after{background:linear-gradient(0deg,#030303 8%,rgba(3,3,3,.55) 55%,rgba(3,3,3,.2)),radial-gradient(ellipse 80% 50% at 50% 30%,rgba(var(--glow),.45),transparent 70%)}}
 section.horns{isolation:isolate;overflow:hidden;padding:120px 0}
 section.horns::before{content:"" !important;position:absolute;inset:0 !important;height:auto !important;z-index:-2;-webkit-mask:none !important;mask:none !important;opacity:1 !important;background:url("https://images.unsplash.com/photo-1547525372-7acfcbcd8acc?w=1800&q=70&auto=format") center 30%/cover no-repeat !important;filter:grayscale(1) contrast(1.6) brightness(.5);transform:none !important;top:0 !important}
@@ -1184,3 +1184,15 @@ article.post.has-art .post-art{grid-column:2;grid-row:1 / span 4;width:120px;hei
 .lk1-hero .lk1-four{max-width:900px;margin-left:auto;margin-right:auto}
 body:not(.az) section.hero.lk1-hero .wrap:has(>.player){display:block}
 @media (min-width:900px){.lk1-hero .wrap{padding-bottom:120px}}
+
+/* Weekly UX review (Dec 16, 2026) */
+/* News cards: the headline and first line use the whole card; the small picture sits beside the date. */
+#newslist article.post.has-art{grid-template-columns:minmax(0,1fr) auto;align-content:start}
+#newslist article.post.has-art>.tag{justify-self:start}
+#newslist article.post.has-art>h2,#newslist article.post.has-art>p{grid-column:1/-1}
+#newslist article.post.has-art .post-art{grid-row:1 / span 2}
+/* Find a band: the search box sits in the top section, so it is there the moment the page opens. */
+#findform{max-width:760px;margin-top:18px;min-height:142px}
+#findform label{font-size:16px}
+/* Keep hero link tiles clear of the holiday mascot art in the bottom-right corner on computers (same idea as .jump above). */
+@media (min-width:900px){html:is([data-skin="halloween"],[data-skin="christmas"],[data-skin="newyear"],[data-skin="july4"],[data-skin="thanksgiving"],[data-skin="valentine"],[data-skin="stpatrick"]) body:not(.az) section.hero .go-tiles{max-width:calc(100% - 270px)}}

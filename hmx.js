@@ -69,6 +69,9 @@ var HMX = window.HMX || {};
         Object.keys(countries).sort().map(function(c){ return '<option>' + esc(c) + '</option>'; }).join('') + '</select></div></form>' +
         '<div id="results" aria-live="polite"></div>';
       var q = el.querySelector('#q'), fc = el.querySelector('#fc'), out = el.querySelector('#results');
+      // Find a band (Dec 16, 2026): the search box goes in the top section; the For bands tile steps aside while a fan searches, so results sit right under the box.
+      var top = document.getElementById('findform'), gb = top && document.querySelector('main .gotband');
+      if (top){ top.innerHTML = ''; top.appendChild(el.querySelector('form.finder')); }
       // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026). They have their own page
       // (unsigned-picks.html, owner Dec 7, 2026); its link shows here only once there is at least one.
       var nU = Object.keys(d.bands).filter(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up && d.bands[k].songs; }).length;
@@ -77,6 +80,7 @@ var HMX = window.HMX || {};
       d.eps.filter(function(e){ return e.status === 'live'; }).forEach(function(e){ e.songs.forEach(function(s){ (epsBy[s.v] = epsBy[s.v] || []).push(e.n); }); });
       function draw(){
         var term = q.value.trim().toLowerCase(), country = fc.value, onlyU = false;   // unsigned picks have their own page now (owner, Dec 7, 2026)
+        if (gb) gb.hidden = !!(term || country);
         var bandsOk = {};
         Object.keys(d.bands).forEach(function(k){
           var b = d.bands[k];
