@@ -11,17 +11,46 @@ name: Playlist reshuffle
 on:
   schedule:
     - cron: "5 10 * * *"   # every day at 5:05 AM Eastern (Eastern Standard Time; use 9 in summer)
+    # Backups (owner, Dec 16, 2026: "it should always update"): GitHub sometimes skips a scheduled start.
+    # The guard job below makes these do nothing when today's reshuffle has already run.
+    - cron: "35 11 * * *"  # 6:35 AM Eastern (use 10 in summer)
+    - cron: "25 13 * * *"  # 8:25 AM Eastern (use 12 in summer)
   workflow_dispatch: {}      # run it by hand from the Actions tab
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: site-robots
   cancel-in-progress: false
 
 jobs:
+  # Once a day: an automatic start is skipped when another reshuffle already ran today (success or failure),
+  # so 5 new songs a day and YouTube's daily limit hold. The day starts at midnight Pacific, like YouTube's limit.
+  # Runs started by hand always go ahead.
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          go=yes
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            start=$(date -u -d "@$(TZ=America/Los_Angeles date -d 'today 00:00' +%s)" +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/playlist-rotator.yml/runs?per_page=30" \
+              --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and .created_at >= \"$start\" and (.conclusion == \"success\" or .conclusion == \"failure\" or .conclusion == \"timed_out\"))] | length") || n=0
+            echo "Other reshuffles finished since $start: $n"
+            if [ "${n:-0}" -gt 0 ]; then go=no; echo "Already ran today, so this start does nothing."; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
   shuffle:
+    needs: guard
+    if: needs.guard.outputs.go == 'yes'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
