@@ -36,6 +36,10 @@ HeavyMusix welcomes everyone with metal blood, so it never carries real hate. Ro
 
 **Pantera and Down (owner, Dec 14, 2026: "Keep").** Both stay on HeavyMusix Radio and keep their factual band pages, but Phil Anselmo is never featured: no Radio Show talk breaks hyping him, no social clips or spotlights on him, no news write-ups praising him or interviews with him. Factual news and history (Pantera's albums, Dimebag) may still run, and his 2016 "white power" salute is never joked about or excused.
 
+## New songs for review: 3 a day (owner, Dec 16, 2026: "Three songs a day to me would be great")
+
+The daily robot sends 3 queued songs a day to the private "HeavyMusix New Songs" review playlist. This replaces every older "5 a day" or "35 a week" wording, including in scheduled tasks. The Saturday song scout queues up to 21 songs a week (was 15) so the list doesn't run dry, keeping the same mix of sources; songs already queued count toward the 21. The quality bar, Real music only and No hate rules come first: fewer good songs beat filling all 21.
+
 ## Brand lines (owner, Nov 26, 2026)
 
 - The one brand line is **"Where every Band and MetalHead belongs."** (capital M, H and B), with a ™ after it in the header. It sits under the logo on every page and in the footer.
