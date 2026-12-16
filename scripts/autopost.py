@@ -15,6 +15,10 @@ AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 today = now.date().isoformat()
 slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "evening")
+# GitHub's timers can start hours late: a timed start only posts inside its window (8 AM-1 PM, or after 5 PM Arizona),
+# so an evening start that arrives before dawn doesn't send the morning story early. Starts by hand always go ahead.
+if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not (8 <= now.hour < 13 or now.hour >= 17):
+    print(f"Late timer ({now:%H:%M} Arizona), outside the posting windows. Nothing to do."); sys.exit(0)
 
 
 def js(file, var):
