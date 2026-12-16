@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: "41 15 * * *"
     - cron: "41 0 * * *"
+    # Backups: GitHub sometimes skips or delays a start (the Dec 15 evening post was missed). Each post goes out
+    # only once (social/posted.json), so these do nothing when the post is already up.
+    - cron: "41 17 * * *"   # 10:41 AM Arizona
+    - cron: "41 2 * * *"    # 7:41 PM Arizona
   workflow_dispatch: {}
 
 permissions:
@@ -21,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Get the newest list of what was posted
+        run: git pull --ff-only origin main
       - name: Post
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
