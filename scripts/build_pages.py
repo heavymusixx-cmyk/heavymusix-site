@@ -712,7 +712,7 @@ events = [{"@context": "https://schema.org", "@type": "MusicEvent", "name": s["b
 # saved on their own phone only (localStorage "hmxMyShows"), with Play for those bands on HeavyMusix Radio.
 MYSHOWS_HTML = """<section id="my-shows" class="myshows" aria-labelledby="my-shows-h"><div class="wrap">
   <h2 id="my-shows-h">&#9733;&#xFE0E; My shows</h2>
-  <div id="my-shows-list"><p class="muted">Going to a show? Tap the &#9734;&#xFE0E; on it below and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
+  <div id="my-shows-list"><p class="muted">Going to a show? Tap the &#9734;&#xFE0E; beside any show on this page and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
 </div></section>
 """
 MYSHOWS_JS = """<script>(function(){
@@ -735,7 +735,7 @@ MYSHOWS_JS = """<script>(function(){
   function days(d){ var a = new Date(d + "T12:00:00"), b = new Date(today + "T12:00:00"); return Math.round((a - b) / 864e5); }
   function draw(){
     mine.sort(function(a, b){ return a.date < b.date ? -1 : 1; });
-    if (!mine.length){ box.innerHTML = '<p class="muted">Going to a show? Tap the &#9734;&#xFE0E; on it below and it lands here with a countdown. Saved on this phone only, no sign-up.</p>'; return; }
+    if (!mine.length){ box.innerHTML = '<p class="muted">Going to a show? Tap the &#9734;&#xFE0E; beside any show on this page and it lands here with a countdown. Saved on this phone only, no sign-up.</p>'; return; }
     box.innerHTML = '<ul class="myshow-list">' + mine.map(function(s){
       var n = days(s.date), when = n === 0 ? "TONIGHT!" : n === 1 ? "Tomorrow!" : "in " + n + " days";
       var p = ids(s.bands);
@@ -908,7 +908,7 @@ if True:
   <p class="kicker">Arizona metal</p>
   <h1>Metal tours coming to Arizona</h1>
   <p class="lead">Announced tour dates in Phoenix, Tempe, Tucson and the rest of Arizona from bands on HeavyMusix Radio, months ahead. Dates are checked against the band and the venue; always confirm with the venue before you go.</p>
-  {('<ul class="morenews">' + rows + '</ul>') if rows else '<p>Tour dates are being added and checked band by band. Meanwhile, see this week&rsquo;s shows.</p>'}
+  {('<ul class="morenews tourlist">' + rows + '</ul>') if rows else '<p>Tour dates are being added and checked band by band. Meanwhile, see this week&rsquo;s shows.</p>'}
   <div class="hm-tiles go-tiles"><a class="hm-tile hm-go" href="arizona-metal-shows.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal shows this week</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="arizona.html"><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona metal scene</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>"""
     page("arizona-metal-tours.html", "Metal tours coming to Phoenix and Arizona" + (f": {len(az_tour)} dates" if az_tour else "") + " | HeavyMusix",

@@ -1196,3 +1196,8 @@ body:not(.az) section.hero.lk1-hero .wrap:has(>.player){display:block}
 #findform label{font-size:16px}
 /* Keep hero link tiles clear of the holiday mascot art in the bottom-right corner on computers (same idea as .jump above). */
 @media (min-width:900px){html:is([data-skin="halloween"],[data-skin="christmas"],[data-skin="newyear"],[data-skin="july4"],[data-skin="thanksgiving"],[data-skin="valentine"],[data-skin="stpatrick"]) body:not(.az) section.hero .go-tiles{max-width:calc(100% - 270px)}}
+/* Tours coming to Arizona: the whole row opens the band's page, so it is easy to tap. */
+ul.tourlist li{position:relative}
+ul.tourlist a{display:inline-block;padding:6px 0}
+ul.tourlist a::after{content:"";position:absolute;inset:0}
+ul.tourlist a:focus-visible::after{outline:3px solid var(--blood-text);outline-offset:-3px}
