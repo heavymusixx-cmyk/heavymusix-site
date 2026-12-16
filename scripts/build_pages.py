@@ -119,7 +119,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {GOTBAND if gotband else ""}
 </main>
 {FOOTER}
-<script src="hmx.js?v=20"></script>
+<script src="hmx.js?v=21"></script>
 <script src="{RADIO}"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
