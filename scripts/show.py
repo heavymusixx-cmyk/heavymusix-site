@@ -39,8 +39,10 @@ ALIASES = {
     "BeyondCreation": "Beyond Creation", "destrage": "Destrage", "DECAPITATED": "Decapitated",
     "POWER TRIP": "Power Trip", "MELVINS": "Melvins", "BATTLECROSS": "Battlecross",
     "GOROD": "Gorod", "DOWN": "Down", "BAEST": "Baest", "SpiritWorldProphet": "SpiritWorld",
-    "POISON THE WELL (OFFICIAL)": "Poison the Well",
+    "POISON THE WELL (OFFICIAL)": "Poison the Well", "shadowsfallvideos": "Shadows Fall",
 }
+# YouTube files some songs under a placeholder channel instead of the band: take the band from the add queue
+PLACEHOLDERS = {"Release", "Various Artists"}
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
              "Ola Englund", "Nathan Cejas", "Ektonorth", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
@@ -324,8 +326,15 @@ def main():
             rq = {}
         off_vids = {s.get("v") for s in rq.get("songs", [])}
         off_bands = {b["band"].lower() for b in rq.get("blocked_bands", [])}
+        try:
+            queued = {q["videoId"]: q["band"] for q in json.load(open(os.path.join("rotator", "add_queue.json"), encoding="utf-8")).get("songs", [])
+                      if q.get("videoId") and q.get("band")}
+        except (OSError, ValueError):
+            queued = {}
         for x in raw:
             name = band_for(x["t"], x["c"])
+            if name in PLACEHOLDERS:
+                name = queued.get(x["v"], name)
             if x["v"] in off_vids or name.lower() in off_bands:
                 continue
             catalog.append({"v": x["v"], "t": clean_song(x["t"], name), "n": name, "b": slug(name)})
@@ -386,7 +395,11 @@ def main():
     # 3. Plan episodes to keep the buffer full
     state = load("state.json", {"band_cycle": [], "songs": {}, "unsigned_cycle": [], "episodes": []})
     eps = state["episodes"]
-    swap_roots(eps, catalog, bands, state, rng, set(roots))
+    try:   # classical songs already taken off the playlist (rotator/roots_pending.json) leave the planned shows too
+        moved = {x.get("v") for x in json.load(open(os.path.join("rotator", "roots_pending.json"), encoding="utf-8")).get("songs", [])}
+    except (OSError, ValueError):
+        moved = set()
+    swap_roots(eps, catalog, bands, state, rng, set(roots) | moved)
     waiting = [e for e in eps if e["status"] != "live"]
     while len(waiting) < BUFFER:
         n = (eps[-1]["n"] + 1) if eps else 1
