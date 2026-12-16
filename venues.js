@@ -10,6 +10,7 @@
 var VENUES = {
   "191 Toole": {address: "191 E Toole Ave", city: "Tucson", zip: "85701", phone: "520-740-1000"},
   "Arizona Financial Theatre": {address: "400 W Washington St", city: "Phoenix", zip: "85003", phone: "602-379-2800"},
+  "Celebrity Theatre": {address: "440 N 32nd St", city: "Phoenix", zip: "85008", phone: "602-267-1600"},
   "Chase Field": {address: "401 E Jefferson St", city: "Phoenix", zip: "85004", phone: "602-514-8400"},
   "Crescent Ballroom": {address: "308 N 2nd Ave", city: "Phoenix", zip: "85003", phone: "602-716-2222"},
   "Findlay Toyota Center": {address: "3201 N Main St", city: "Prescott Valley", zip: "86314", phone: ""},

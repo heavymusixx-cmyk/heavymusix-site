@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-16",
+    tag: "Tours",
+    title: "Judas Priest announce the 18-date \"Only The Strong Survive\" US tour with In This Moment, with a new studio album on the way",
+    text: [
+      "Judas Priest are coming back to the US in spring 2027, and they are bringing new music. The \"Only The Strong Survive\" tour runs 18 shows, from April 29 at MGM Music Hall at Fenway in Boston to May 30 at the Fontainebleau in Las Vegas. In This Moment are special guests on most of the dates.",
+      "The band say the tour lines up with a new studio album, their first since \"Invincible Shield\" in 2024. There is no title or release date yet. It is also their first US tour since founding bassist Ian Hill announced his retirement on October 9 because of advanced arthritis. Davey Rimmer of Uriah Heep, who already filled in for Hill in London in September and plays with guitarist Richie Faulkner in Elegant Weapons, takes over on bass.",
+      "Other stops include Uncasville, Youngstown, Johnstown, Cherokee, St. Louis, Cincinnati, Indianapolis, Charlotte, Pikeville, Saginaw, Toledo, Moline, Waukee, Salt Lake City and Reno. There is no Arizona show on the list, so for Arizona fans the Las Vegas finale is the one to circle. Presales start today, December 16, and general tickets go on sale Friday, December 18 at 10 a.m. local time.",
+      "Source: Consequence, Metal Injection, This Day In Metal and Blabbermouth"
+    ]
+  },
+  {
     date: "2026-12-15",
     tag: "Arizona",
     title: "Coming to Arizona: Carnifex end their 37-date \"North American Misery Tour\" at Phoenix's Van Buren on May 9",

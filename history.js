@@ -207,5 +207,12 @@ var HISTORY = {
     {year: 1969, type: "Born", text: "Marios Iliopoulos is born in Thessaloniki, Greece. He founded Nightrage with fellow Greek guitarist Gus G.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1986, type: "Event", text: "Metallica's Damage, Inc. Tour plays the Edmonton Convention Centre in Canada.", band: "metallica", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2016, type: "Album", text: "Nightwish release the live set \"Vehicle of Spirit\" in Europe on Nuclear Blast, with two full 2015 shows from Tampere and London's Wembley Arena.", band: "", source: "Wikipedia, Blabbermouth"}
+  ],
+  "12-17": [
+    {year: 2010, type: "Album", text: "Germany's Tankard release \"Vol(l)ume 14\" on AFM Records, their fourteenth studio album of beer-soaked thrash.", band: "", source: "Blabbermouth, I Love Heavy Metal Radio"},
+    {year: 2010, type: "Album", text: "Dutch death metal band Sinister release \"Legacy of Ashes\" on Massacre Records.", band: "", source: "Wikipedia, Metal Express Radio"},
+    {year: 2011, type: "Event", text: "Rob Halford sings \"Breaking The Law\" and \"You've Got Another Thing Comin'\" at Alice Cooper's 11th Christmas Pudding charity show at the Comerica Theatre in Phoenix, Arizona.", band: "judas-priest", source: "Blabbermouth, Loudwire"},
+    {year: 2014, type: "Album", text: "Brazil's Angra release \"Secret Garden\" in Japan, their first album with singer Fabio Lione. Simone Simons and Doro Pesch are guests.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2021, type: "Album", text: "Poland's Behemoth release \"In Absentia Dei\", a live set filmed in an abandoned church in rural Poland.", band: "", source: "Blabbermouth, Loudwire"}
   ]
 };
