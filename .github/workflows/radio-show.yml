@@ -33,12 +33,23 @@ jobs:
         run: |
           git config user.name "HeavyMusix Show Bot"
           git config user.email "show-bot@users.noreply.github.com"
-          git add show sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html
+          FILES="show sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html"
+          git add $FILES
           if git diff --cached --quiet; then
             echo "Nothing new."
           else
             git commit -m "Radio Show: update $(date -u '+%F %H:%M')"
-            git pull --rebase --autostash
+            # If another robot rebuilt the same pages meanwhile, start again from its version and redo the shows and pages.
+            if ! git pull --rebase --autostash; then
+              git rebase --abort
+              git fetch origin main
+              git reset --hard origin/main
+              python scripts/show.py
+              python scripts/build_pages.py
+              git add $FILES
+              git diff --cached --quiet && { echo "Nothing new."; exit 0; }
+              git commit -m "Radio Show: update $(date -u '+%F %H:%M')"
+            fi
             git push
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           fi
