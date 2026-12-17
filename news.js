@@ -6,6 +6,30 @@
 */
 var NEWS = [
   {
+    date: "2026-12-17",
+    tag: "Arizona",
+    title: "Coming to Arizona: Gatta Morta, with Buzz Osborne of the Melvins, play Phoenix and Tucson in February",
+    text: [
+      "Gatta Morta bring their first US tour to Arizona for two nights in a row. The new band play Crescent Ballroom in Phoenix on Monday, February 22, 2027, and Club Congress in Tucson on Tuesday, February 23. The Tucson show is for ages 21 and up.",
+      "The lineup is made of familiar names from loud places: Buzz Osborne of the Melvins on guitar and vocals, JD Pinkus of Butthole Surfers on bass and vocals, Coady Willis of Big Business on drums and vocals, and Clinton Jacob of Mr. Phylzzz on guitar and vocals.",
+      "The tour opens on February 12 in Long Beach, California, the same day their debut album \"Immaculator\" comes out on Ipecac Recordings. The first leg stays in California and Arizona and ends in San Diego on February 25. A second leg runs from Boston on April 20 to Philadelphia on May 3, with New York, Chicago and Detroit on the way. Tickets are on sale now.",
+      "Source: Metal Injection, Consequence, Theprp, AXS and Hotel Congress"
+    ]
+  },
+  {
+    date: "2026-12-17",
+    tag: "Arizona",
+    title: "Metal in Arizona this weekend: Dec 18 to Dec 20",
+    text: [
+      "One tour, two Arizona cities: Arizona's own Eyes Set to Kill bring Sicksense and Twist It home this weekend, with Tucson on Friday and Phoenix on Saturday.",
+      "Friday, December 18: Eyes Set to Kill, Sicksense and Twist It at The Rock, Tucson.",
+      "Saturday, December 19: Eyes Set to Kill, Sicksense and Twist It at Crescent Ballroom, Phoenix.",
+      "Sunday, December 20: no metal shows on our calendar yet. Know of one? Tell us at info@heavymusix.com.",
+      "Every show has the venue's address and directions on our Arizona show calendar at heavymusix.com/az.",
+      "Source: HeavyMusix Arizona show calendar"
+    ]
+  },
+  {
     date: "2026-12-16",
     tag: "Tours",
     title: "Judas Priest announce the 18-date \"Only The Strong Survive\" US tour with In This Moment, with a new studio album on the way",

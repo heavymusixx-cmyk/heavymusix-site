@@ -214,5 +214,12 @@ var HISTORY = {
     {year: 2011, type: "Event", text: "Rob Halford sings \"Breaking The Law\" and \"You've Got Another Thing Comin'\" at Alice Cooper's 11th Christmas Pudding charity show at the Comerica Theatre in Phoenix, Arizona.", band: "judas-priest", source: "Blabbermouth, Loudwire"},
     {year: 2014, type: "Album", text: "Brazil's Angra release \"Secret Garden\" in Japan, their first album with singer Fabio Lione. Simone Simons and Doro Pesch are guests.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2021, type: "Album", text: "Poland's Behemoth release \"In Absentia Dei\", a live set filmed in an abandoned church in rural Poland.", band: "", source: "Blabbermouth, Loudwire"}
+  ],
+  "12-18": [
+    {year: 1950, type: "Born", text: "Randy Castillo is born in Albuquerque, New Mexico. He drummed for Lita Ford, for Ozzy Osbourne on \"The Ultimate Sin\", \"No Rest for the Wicked\" and \"No More Tears\", and later for Mötley Crüe.", band: "ozzy-osbourne", source: "Blabbermouth, Wikipedia"},
+    {year: 1954, type: "Born", text: "Uli Jon Roth is born in Düsseldorf, Germany. He was the Scorpions' lead guitarist from 1973 to 1978 and later became known for his Sky Guitars, with extra frets to reach violin-high notes.", band: "", source: "Wikipedia, This Day in Metal"},
+    {year: 1972, type: "Born", text: "Raymond Herrera is born in Los Angeles. He co-founded Fear Factory and played drums on their 1992 debut \"Soul of a New Machine\".", band: "fear-factory", source: "Wikipedia, This Day in Metal"},
+    {year: 1991, type: "Album", text: "Deceased release their debut album \"Luck of the Corpse\".", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
+    {year: 2015, type: "Album", text: "Baroness release \"Purple\", their fourth album, on Abraxan Hymns. Dave Fridmann produced it, and singer John Baizley made the cover art.", band: "", source: "Blabbermouth, This Day in Metal"}
   ]
 };

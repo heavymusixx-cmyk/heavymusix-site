@@ -12,6 +12,7 @@ var VENUES = {
   "Arizona Financial Theatre": {address: "400 W Washington St", city: "Phoenix", zip: "85003", phone: "602-379-2800"},
   "Celebrity Theatre": {address: "440 N 32nd St", city: "Phoenix", zip: "85008", phone: "602-267-1600"},
   "Chase Field": {address: "401 E Jefferson St", city: "Phoenix", zip: "85004", phone: "602-514-8400"},
+  "Club Congress": {address: "311 E Congress St", city: "Tucson", zip: "85701", phone: ""},
   "Crescent Ballroom": {address: "308 N 2nd Ave", city: "Phoenix", zip: "85003", phone: "602-716-2222"},
   "Findlay Toyota Center": {address: "3201 N Main St", city: "Prescott Valley", zip: "86314", phone: ""},
   "Last Exit Live": {address: "717 S Central Ave", city: "Phoenix", zip: "85004", phone: "602-271-7000"},
