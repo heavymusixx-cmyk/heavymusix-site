@@ -3,7 +3,7 @@
    in the current skin (about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. While the radio
    is playing, pages load in place, so the music is never interrupted by it.
    - Runs in <head> so the doors cover the page before it paints. Home page only, full page loads only.
-   - Skip button, Esc, or a tap anywhere opens them right away. Never shown with reduced motion or data saver.
+   - No Skip button (owner, Dec 2026: "No skip. It's really fast"); a tap anywhere or Esc still ends it. Never shown with reduced motion or data saver.
    - If the video can't play, the doors simply open on their own. Nothing is ever left covering the page.
    - The character is images/doors/<skin>.mp4: color in the top half, its cutout in the bottom half, drawn
      with WebGL so it stands in front of the real page on every phone and computer.
@@ -29,15 +29,13 @@
     '#hmd .dr2{right:0;border-left:3px solid var(--holb,var(--blood-hot));background:linear-gradient(270deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol2,#0d0809))}' +
     'html:not([data-skin=christmas]):not([data-skin=newyear]):not([data-skin=valentine]):not([data-skin=stpatrick]):not([data-skin=july4]):not([data-skin=halloween]):not([data-skin=thanksgiving]) #hmd .dr::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}' +
     '#hmd .st{position:absolute;top:0;width:100vw;height:84px;background:var(--strip,none) 0 0/auto 84px repeat-x}#hmd .st.b{top:auto;bottom:0}#hmd .dl .st{left:0}#hmd .dr2 .st{right:0}' +
-    '#hmd canvas{position:absolute;pointer-events:none}' +
-    '#hmd button{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));min-width:84px;min-height:48px;padding:8px 20px;border:2px solid #f6eede;border-radius:8px;background:#0b0809;color:#f6eede;font:400 22px/1 var(--display,serif);cursor:pointer}' +
-    '#hmd button:focus-visible{outline:3px solid #f6eede;outline-offset:3px}';
+    '#hmd canvas{position:absolute;pointer-events:none}';
   document.head.appendChild(css); D.classList.add('hmd');
 
   var logo = new Image(); logo.src = 'images/doors/logo.webp';
   var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto';
   v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = 'images/doors/' + skin + '.mp4'; v.load();
-  var root, L, R, cv, gl, btn, lc = [], done = false, raf = 0, start = 0, own = 0;
+  var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0;
   var safety = setTimeout(end, 9000);                                    // whatever happens, the page is free
 
   function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
@@ -72,10 +70,10 @@
   }
   function build(){
     if (done) return;
-    root = document.createElement('div'); root.id = 'hmd';
-    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="him" aria-hidden="true"></canvas><button type="button" aria-label="Skip the opening and go to the site">Skip</button>';
+    root = document.createElement('div'); root.id = 'hmd'; root.setAttribute('aria-hidden', 'true');
+    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="him" aria-hidden="true"></canvas>';
     document.body.insertBefore(root, document.body.firstChild); D.classList.add('hmd-on');
-    L = root.querySelector('.dl'); R = root.querySelector('.dr2'); lc = [L.querySelector('canvas'), R.querySelector('canvas')]; cv = root.querySelector('.him'); btn = root.querySelector('button');
+    L = root.querySelector('.dl'); R = root.querySelector('.dr2'); lc = [L.querySelector('canvas'), R.querySelector('canvas')]; cv = root.querySelector('.him');
     cv.width = 540; cv.height = 960; webgl(); size(); addEventListener('resize', size);
     root.addEventListener('click', end); document.addEventListener('keydown', key);
     start = performance.now(); raf = requestAnimationFrame(tick);
@@ -92,9 +90,9 @@
     var T = own ? .9 + (n - own) / 1000 : v.currentTime, t = T < 1.5 ? .3 + T * 1.467 : 2.5 + (T - 1.5), half = root.C / 2, rip = Math.pow(cl((t - 2.12) / .38), 2);
     if (own && T > 2.1) return end();
     var p = own ? 0 : .05 * ss((t - .35) / .4) + .16 * ss((t - 1) / .25) + .2 * ss((t - 1.5) / .25);
-    var x = (p + .75 * rip) * half + rip * Math.max(0, root.W / 2 + 40 - half) + (!own && t > 1 && t < 2.2 ? Math.sin(t * 70) * .011 * half : 0);
+    var x = (p + .75 * rip) * half + Math.pow(own ? rip : cl((T - 1.47) / .16), 1.6) * Math.max(0, root.W / 2 + 40 - half) + (!own && t > 1 && t < 2.2 ? Math.sin(t * 70) * .011 * half : 0);
     L.style.transform = 'translate3d(' + -x + 'px,0,0)'; R.style.transform = 'translate3d(' + x + 'px,0,0)';
-    root.firstChild.style.opacity = 1 - ss((T - 1.7) / 1.05);
+    root.firstChild.style.opacity = 1 - ss((T - 1.75) / 1.05);
     if (x < root.W / 2) drawLogo((n - start) / 1000);
     if (gl && !own && v.readyState >= 2 && v.currentTime > 0){
       try { gl.viewport(0, 0, 540, 960); gl.uniform1f(gl.prog.f, root.W > root.C ? 1 : 0); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, v); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); } catch (x2) { own = n; }
