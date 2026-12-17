@@ -671,11 +671,6 @@
 "ok": true,
 "y": 1985
 },
-"AIOdIj3eo2E": {
-"al": "The End of All Gods",
-"chk": "2026-12-09",
-"y": 2026
-},
 "ALkpjGInZTA": {
 "al": "Holy Diver",
 "ok": true,
@@ -1284,6 +1279,11 @@
 "ok": true,
 "y": 2020
 },
+"JQzC-izY7ds": {
+"al": "Krushers of the World",
+"ok": true,
+"y": 2026
+},
 "JR33edRUERg": {
 "al": "Servitude",
 "ok": true,
@@ -1781,6 +1781,11 @@
 "al": "Demonocracy",
 "ok": true,
 "y": 2012
+},
+"RzjJWYoeC0w": {
+"al": "In Death Throes",
+"chk": "2026-12-17",
+"y": 2026
 },
 "S6HfZ4PJlwY": {
 "al": "Iowa",
@@ -2843,6 +2848,11 @@
 "chk": "2026-12-10",
 "y": 1999
 },
+"gLxIOmQMD24": {
+"al": "Exodus Unknown",
+"ok": true,
+"y": 2026
+},
 "gMCXDcfa3T0": {
 "al": "The Violent Sleep of Reason",
 "ok": true,
@@ -3413,6 +3423,9 @@
 "al": "BRIGHTS",
 "ok": true,
 "y": 2026
+},
+"ocopBE0DMmY": {
+"miss": "2026-12-17"
 },
 "od-ciOIt5Mo": {
 "al": "New Gods, New Masters",
@@ -4042,11 +4055,6 @@
 "al": "Control and Resistance",
 "ok": true,
 "y": 1989
-},
-"xKUExpqRP88": {
-"al": "Harbinger of the Sundering",
-"ok": true,
-"y": 2026
 },
 "xNGtIOGNWNE": {
 "al": "Crown in the Grave",
