@@ -25534,7 +25534,7 @@
     "venue": "Matrix"
    }
   ],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-17",
   "country_checked": "2026-11-30",
   "official": "https://www.exhorder.com/",
   "official_ok": true
@@ -36401,35 +36401,315 @@
  "shadows-fall": {
   "name": "Shadows Fall",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "Massachusetts",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Shadows Fall are Massachusetts through and through, born in the mid-90s around guitarists Jon Donais and Matt Bachand. Their 1997 debut, Somber Eyes to the Sky, had Philip Labonte on vocals; Brian Fair took over after that and became the face of the band. The Art of Balance and The War Within turned them into leaders of the 2000s American metal surge, with razor-edged guitar leads sitting right beside big, shout-it-back choruses. After Fire from the Sky in 2012 they went quiet for years, then reunited and released In the Grey in December 2024, followed by Souls Devoured in 2025. The band says a new album is finished, too. The long nap is over.",
+  "songs": 1,
+  "official_tried": "2026-12-17",
+  "tour": [
+   {
+    "d": "2027-05-14",
+    "city": "Milwaukee, WI",
+    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)"
+   }
+  ],
+  "tour_checked": "2026-12-17",
+  "albums": [],
+  "country_checked": "2026-12-17"
  },
  "walls-of-jericho": {
   "name": "Walls Of Jericho",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Detroit",
+  "region": "Michigan",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Walls of Jericho came swinging out of Detroit in the late 90s and never learned how to be polite. Singer Candace Kucsulain and bassist Aaron Ruby were there on the first album, The Bound Feed the Gagged, and they are still leading the charge today. All Hail the Dead (2004) and The American Dream (2008) kept the knuckles bruised, mixing hardcore fury with serious metal weight. In November 2026 they came back with System Error: Humanity on Napalm Records, home of the single Agency. Every song sounds like a crowd shouting as one: fast, furious and impossible to stand still to. This is motor city muscle with a huge heart.",
+  "songs": 1,
+  "official_tried": "2026-12-17",
+  "tour": [],
+  "albums": [],
+  "country_checked": "2026-12-17"
  },
  "nervosa": {
   "name": "NERVOSA",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Brazil",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Nervosa started in Brazil in 2010, when guitarist Prika Amaral teamed up with drummer Fernanda Terra, and Amaral has been the engine ever since. Victim of Yourself (2014) and Agony (2016) were raw, rapid attacks from a three-piece that sounded like an army, with Fernanda Lira on bass and vocals and Pitchu Ferraz on drums. Members came and went, but Amaral kept rebuilding, and on Jailbreak (2023) she stepped up to the microphone herself while still handling guitar. Slave Machine, their sixth album, followed in April 2026 on Napalm Records. Sharp riffs, zero patience, no brakes. If your neck still works after one of their songs, play it again.",
+  "songs": 1,
+  "official": "https://www.nervosaofficial.com",
+  "official_ok": true,
+  "tour": [
+   {
+    "d": "2027-02-02",
+    "city": "Mesa, AZ",
+    "venue": "The Rosetta Room"
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Albuquerque, NM",
+    "venue": "Launchpad"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Dallas, TX",
+    "venue": "Trees"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Austin, TX",
+    "venue": "Come and Take It Live"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Corpus Christi, TX",
+    "venue": "House of Rock"
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Houston, TX",
+    "venue": "Scout Bar"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pensacola, FL",
+    "venue": "The Handlebar"
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Tampa, FL",
+    "venue": "The Orpheum"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Miami, FL",
+    "venue": "Churchill's Pub"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Orlando, FL",
+    "venue": "Conduit"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Raleigh, NC",
+    "venue": "Chapel of Bones"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Leesburg, VA",
+    "venue": "Tally Ho Theater"
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Baltimore, MD",
+    "venue": "Metro Baltimore"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Brooklyn, NY",
+    "venue": "The Meadows"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Clifton, NJ",
+    "venue": "Dingbatz"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Philadelphia, PA",
+    "venue": "Johnny Brenda's"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Lowell, MA",
+    "venue": "Taffeta Music Hall"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Hamden, CT",
+    "venue": "Space Ballroom"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Quebec City, Canada",
+    "venue": "L'Anti Bar & Spectacles"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Montreal, Canada",
+    "venue": "Foufounes Électriques"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Ottawa, Canada",
+    "venue": "The 27 Club"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Toronto, Canada",
+    "venue": "Lee's Palace"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Lakewood, OH",
+    "venue": "Mercury Music Lounge"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Flint, MI",
+    "venue": "The Machine Shop"
+   },
+   {
+    "d": "2027-03-04",
+    "city": "Joliet, IL",
+    "venue": "The Forge"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Ringle, WI",
+    "venue": "Q&Z Expo Center"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Milwaukee, WI",
+    "venue": "The Rave"
+   },
+   {
+    "d": "2027-03-08",
+    "city": "Denver, CO",
+    "venue": "HQ"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Salt Lake City, UT",
+    "venue": "Urban Lounge"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Boise, ID",
+    "venue": "Shrine Social Club"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Seattle, WA",
+    "venue": "El Corazon"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Vancouver, Canada",
+    "venue": "Rickshaw Theatre"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Portland, OR",
+    "venue": "Star Theater"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Roseville, CA",
+    "venue": "Goldfield Trading Post"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Berkeley, CA",
+    "venue": "Cornerstone"
+   },
+   {
+    "d": "2027-03-19",
+    "city": "West Hollywood, CA",
+    "venue": "Whisky a Go Go"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Pomona, CA",
+    "venue": "The Glass House"
+   }
+  ],
+  "tour_checked": "2026-12-17",
+  "albums": [
+   {
+    "t": "Victim of Yourself",
+    "y": 2014,
+    "m": [
+     {
+      "n": "Fernanda Lira",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Prika Amaral",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Pitchu Ferraz",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Agony",
+    "y": 2016,
+    "m": [
+     {
+      "n": "Fernanda Lira",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Prika Amaral",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Pitchu Ferraz",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Downfall of Mankind",
+    "y": 2018
+   },
+   {
+    "t": "Perpetual Chaos",
+    "y": 2021
+   },
+   {
+    "t": "Jailbreak",
+    "y": 2023,
+    "rd": "2023-09-29",
+    "m": [
+     {
+      "n": "Prika Amaral",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Helena Kotina",
+      "r": "guitar"
+     },
+     {
+      "n": "Hel Pyre",
+      "r": "bass"
+     },
+     {
+      "n": "Michaela Naydenova",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Slave Machine",
+    "y": 2026,
+    "rd": "2026-04-03"
+   }
+  ],
+  "country_checked": "2026-12-17"
  },
  "inception": {
   "name": "INCEPTION",
@@ -36444,24 +36724,147 @@
  },
  "sanctuary": {
   "name": "Sanctuary",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Sanctuary rose out of Seattle in the mid-80s with guitarist Lenny Rutledge, drummer Dave Budbill and the sky-scraping voice of Warrel Dane. Megadeth's Dave Mustaine produced their 1988 debut, Refuge Denied, and even dropped in a guitar solo. Into the Mirror Black (1990) went darker and deeper before the band split. They came roaring back with The Year the Sun Died in 2014, but Dane died in December 2017 while recording a solo album in Brazil. Rutledge and Budbill chose to carry the flame with Witherfall singer Joseph Michael, and in April 2026 they released Not of the Living, Sanctuary's first new song in 12 years. Dramatic, eerie and powerful, with a ghost or two still singing along.",
+  "songs": 1,
+  "official_tried": "2026-12-17",
+  "tour": [],
+  "albums": [
+   {
+    "t": "Refuge Denied",
+    "y": 1988,
+    "top": true,
+    "m": [
+     {
+      "n": "Warrel Dane",
+      "r": "vocals"
+     },
+     {
+      "n": "Lenny Rutledge",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Sean Blosl",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Jim Sheppard",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Budbill",
+      "r": "drums, backing vocals"
+     },
+     {
+      "n": "Dave Mustaine",
+      "r": "guitar, backing vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Into the Mirror Black",
+    "y": 1990,
+    "top": true,
+    "m": [
+     {
+      "n": "Warrel Dane",
+      "r": "vocals"
+     },
+     {
+      "n": "Lenny Rutledge",
+      "r": "guitar"
+     },
+     {
+      "n": "Sean Blosl",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Sheppard",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Budbill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Year the Sun Died",
+    "y": 2014,
+    "rd": "2014-10-06",
+    "m": [
+     {
+      "n": "Warrel Dane",
+      "r": "vocals"
+     },
+     {
+      "n": "Lenny Rutledge",
+      "r": "guitar"
+     },
+     {
+      "n": "Brad Hull",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Sheppard",
+      "r": "bass"
+     },
+     {
+      "n": "Dave Budbill",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "country_checked": "2026-12-17"
  },
  "imperium": {
   "name": "Imperium",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "London",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Imperium are a London five-piece with twin guitars and no interest in keeping the volume down. Ben Porter handles the vocals, Hardip Sagoo and Scott Lomas trade the riffs, Jean-Raphael Come plays bass and James Hawes hits the drums. In 2022 they won London's Metal 2 the Masses contest, which earned them a slot at the Bloodstock festival. Their first full album, Exodus Unknown, landed on July 17, 2026 through Heavy Metal Records, with Venom Inc's Tony \"Demolition Man\" Dolan guesting on Tread the Serpent. Expect fast riffs and ambitious songs that still go straight for the neck. Bring a spare one.",
+  "songs": 1,
+  "official": "https://www.imperiummetal.com",
+  "official_ok": true,
+  "tour": [],
+  "albums": [
+   {
+    "t": "Exodus Unknown",
+    "y": 2026,
+    "rd": "2026-07-17",
+    "m": [
+     {
+      "n": "Ben Porter",
+      "r": "vocals"
+     },
+     {
+      "n": "Hardip Sagoo",
+      "r": "guitar"
+     },
+     {
+      "n": "Scott Lomas",
+      "r": "guitar"
+     },
+     {
+      "n": "Jean-Raphael Come",
+      "r": "bass"
+     },
+     {
+      "n": "James Hawes",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "country_checked": "2026-12-17"
  }
 }
