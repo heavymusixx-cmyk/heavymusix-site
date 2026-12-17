@@ -3,8 +3,8 @@ name: Band Survival Kit episode
 # Weekly: voices and builds the next Band Survival Kit video (clips/series/epNN.mp4) from show/series.json.
 # Voice: Heavy's cloned voice on ElevenLabs (ELEVENLABS_API_KEY secret); Google stock voice (TTS_API_KEY) as fallback. Without a key it does nothing.
 on:
-  schedule:
-    - cron: "17 22 * * 5"    # Fridays 3:17 PM Arizona, after the weekly tips task
+  # Friday schedule paused Dec 2026: the owner chose the new animated show (3D characters) over these narrated clips.
+  # To bring it back, add under "on:"   schedule:  - cron: "17 22 * * 5"
   workflow_dispatch: {}
 
 permissions:

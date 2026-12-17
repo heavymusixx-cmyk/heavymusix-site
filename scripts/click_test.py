@@ -62,6 +62,10 @@ def new_page(b, w):
 def start(pg, path, live):
     pg.goto(BASE + "/" + path, wait_until="domcontentloaded")
     pg.wait_for_timeout(700)
+    if pg.evaluate("() => !!document.getElementById('hmd')"):   # the doors opening (Dec 2026): send him away like a fan's tap
+        pg.keyboard.press("Escape")
+        if pg.evaluate("() => !!document.getElementById('hmd')"):
+            problems.append("The doors opening did not close on the home page.")
     if live:
         pg.evaluate(PLAYING)
 
@@ -86,6 +90,11 @@ def main():
         b = p.chromium.launch(executable_path=exe, args=["--no-sandbox"]) if exe else p.chromium.launch()
         pg = new_page(b, 390)
         start(pg, "index.html", False)
+        pg.goto(BASE + "/", wait_until="domcontentloaded")
+        try:
+            pg.wait_for_function("() => !document.getElementById('hmd')", timeout=15000)   # must always finish by itself
+        except Exception:
+            problems.append("The doors opening covers the home page and never finishes.")
         links = pg.eval_on_selector_all("#mainnav a", "els => [...new Set(els.map(e => e.getAttribute('href')))]")
         pg.close()
         if len(links) < 10:

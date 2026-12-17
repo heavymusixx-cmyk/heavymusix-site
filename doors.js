@@ -1,7 +1,7 @@
 /* The doors (owner, Dec 16, 2026: "go ahead and update the site with those openings using new skins").
    Every time someone arrives at the home page, the HeavyMusix character forces the doors open onto the site
-   in the current skin (about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. While the radio
-   is playing, pages load in place, so the music is never interrupted by it.
+   in the current skin (about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. Already inside
+   the site (tapping the logo, a menu link or Back) goes straight to the home page, no doors (owner, Dec 2026).
    - Runs in <head> so the doors cover the page before it paints. Home page only, full page loads only.
    - No Skip button (owner, Dec 2026: "No skip. It's really fast"); a tap anywhere or Esc still ends it. Never shown with reduced motion or data saver.
    - If the video can't play, the doors simply open on their own. Nothing is ever left covering the page.
@@ -13,6 +13,8 @@
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
+  var nav = 'navigate'; try { nav = performance.getEntriesByType('navigation')[0].type; } catch (e) {}
+  if (!force && (nav === 'back_forward' || (nav !== 'reload' && document.referrer.indexOf(location.origin + '/') === 0))) return;   // already inside the site (the logo, a menu link, Back): straight to the page
   var skin = D.getAttribute('data-skin') || 'blood';
   try {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
