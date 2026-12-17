@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=127">
+<link rel="stylesheet" href="style.css?v=128">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=3"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
@@ -53,31 +53,17 @@
    </div>
    <span class="hm-playlabel" aria-hidden="true">Play HeavyMusix Radio</span>
   </div>
-  <p class="hm-cartip">In the car? Open <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M" target="_blank" rel="noopener">HeavyMusix Radio in the YouTube Music app</a> and tap Shuffle.</p>
   <form class="hsearch" action="search.html" role="search">
     <input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix">
     <button type="submit">Search</button>
   </form>
+  <p class="hm-cartip">In the car? Open <a href="https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M" target="_blank" rel="noopener">HeavyMusix Radio in the YouTube Music app</a> and tap Shuffle.</p>
 </div></section>
 
+
 <section id="hm-grid"><div class="wrap">
-  <h2 class="hmx-sr">What&rsquo;s on HeavyMusix today</h2>
+  <div class="hm-who" id="for-metalheads"><h2>For MetalHeads</h2>
   <div class="hm-tiles">
-  <details class="hm-tile" name="hmtile" id="t-band">
-   <summary><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live" id="live-t-band">Get heard free. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
-   <div class="tile-body">
-    <p>Get heard on HeavyMusix Radio. Free, always, never exclusive. Here are today&rsquo;s unsigned picks:</p>
-    <div id="unsigned" hidden></div>
-    <p class="tile-foot"><a class="btn btn-why" href="submit.html">&#129304;&#xFE0E; What we do for bands</a> <button type="button" class="btn ghost tile-close">Close</button></p>
-   </div>
-  </details>
-  <details class="hm-tile" name="hmtile" id="t-botd">
-   <summary><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Band of the day</span><span class="tile-live" id="live-t-botd">Today&rsquo;s unsigned pick</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
-   <div class="tile-body">
-    <div id="botd" class="hm-poster"><p class="muted">Loading today's band&hellip;</p></div>
-    <p class="tile-foot"><a class="btn ghost" href="bands.html">Find a band</a> <button type="button" class="btn ghost tile-close">Close</button></p>
-   </div>
-  </details>
   <details class="hm-tile" name="hmtile" id="t-az">
    <summary><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows</span><span class="tile-live" id="live-t-az">Every metal show in Arizona</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
@@ -97,6 +83,14 @@
     <p class="tile-foot"><a class="btn ghost" href="news.html">All news</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
+  <details class="hm-tile" name="hmtile" id="t-botd">
+   <summary><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Band of the day</span><span class="tile-live" id="live-t-botd">Today&rsquo;s unsigned pick</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div id="botd" class="hm-poster"><p class="muted">Loading today's band&hellip;</p></div>
+    <p class="tile-foot"><a class="btn ghost" href="bands.html">Find a band</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
+  <a class="hm-tile hm-go" href="bands.html"><span class="tile-ico" aria-hidden="true">&#9835;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Find a band</span><span class="tile-live">Every band on the radio</span></span><span class="tile-arrow" aria-hidden="true"></span></a>
   <details class="hm-tile" name="hmtile" id="t-hist">
    <summary><span class="tile-ico" aria-hidden="true">&#9760;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">This day in metal</span><span class="tile-live" id="live-t-hist">Births, albums and moments</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
@@ -104,36 +98,44 @@
     <p class="tile-foot"><a class="btn ghost" href="album-anniversaries.html" id="hist-more">Album anniversaries</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
+  </div></div>
+  <div class="hm-who" id="for-bands"><h2>For bands</h2>
+  <div class="hm-tiles">
+  <details class="hm-tile" name="hmtile" id="t-band">
+   <summary><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live" id="live-t-band">Get heard free. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <p>Get heard on HeavyMusix Radio. Free, always, never exclusive.</p>
+    <div id="unsigned" hidden></div>
+    <p class="tile-foot"><a class="btn btn-why" href="submit.html">&#129304;&#xFE0E; What we do for bands</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
   <details class="hm-tile" name="hmtile" id="t-tips">
    <summary><span class="tile-ico" aria-hidden="true">&#9874;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Tips for bands</span><span class="tile-live" id="live-t-tips">3 new tips every day</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <div id="hometip"><p class="muted">Loading today&rsquo;s tip&hellip;</p></div>
-    <p class="tile-foot"><a class="btn ghost" href="series.html">The Band Survival Kit</a> <a class="btn ghost" href="fair-deal.html">Fair Deal calculator</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+    <p class="tile-foot"><a class="btn ghost" href="series.html">The Band Survival Kit</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
-  </div>
+  <a class="hm-tile hm-go" href="fair-deal.html"><span class="tile-ico" aria-hidden="true">&#36;</span><span class="tile-txt"><span class="tile-name">Fair Deal calculator</span><span class="tile-live">Check a deal before you sign</span></span><span class="tile-arrow" aria-hidden="true"></span></a>
+  </div></div>
 </div></section>
+
+<section id="mybands-sec"><div class="wrap" id="mybands" data-hide-empty hidden></div></section>
 
 <section id="join" class="joinstrip hm-join"><div class="wrap">
   <div><p class="kicker">Join the HeavyMusix family</p><h2>Never miss a metal show in Arizona</h2>
   <p class="muted">Free: Arizona shows, the biggest metal news, and first word when merch, the Radio Show and band submissions go live. Unsubscribe in one click.</p>
   </div>
   <a class="btn" href="newsletter.html">&#9993; Sign up free</a>
-  <p class="soonline muted" id="soon">Coming soon: <a href="series.html">Band Survival Kit</a> videos for bands (<a href="checklist-ep1.html">free checklist</a>), <a href="shop.html">shirts and stickers</a>, and <a href="submit.html">free band submissions</a>.</p>
-</div></section>
-
-<section id="why-sec"><div class="wrap">
-  <div class="hm-card" id="why"><h2>Why MetalHeads love it here</h2>
-   <ul class="hm-why">
+  <details class="hm-tile" id="why"><summary><span class="tile-ico" aria-hidden="true">&#9829;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Why MetalHeads love it here</span><span class="tile-live">Real music, free, no paid spots</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body"><ul class="hm-why">
     <li><a href="submit.html">Bands never pay to be heard.</a> Submissions are free, always, and nobody can buy a spot.</li>
     <li><a href="about.html">Real music only.</a> No AI-generated songs, vocals or &ldquo;bands&rdquo;, ever.</li>
     <li><a href="arizona-metal-shows.html">Every Arizona show</a> with address, phone and directions.</li>
     <li><a href="radio/">Free radio, no sign-up.</a> Just press play.</li>
-   </ul></div>
+   </ul></div></details>
+  <p class="soonline muted" id="soon">Coming soon: <a href="series.html">Band Survival Kit</a> videos for bands (<a href="checklist-ep1.html">free checklist</a>), <a href="shop.html">shirts and stickers</a>, and <a href="submit.html">free band submissions</a>.</p>
 </div></section>
-
-<section id="mybands-sec"><div class="wrap" id="mybands" data-hide-empty hidden></div></section>
-
 
 </main>
 <footer class="site"><div class="wrap">
