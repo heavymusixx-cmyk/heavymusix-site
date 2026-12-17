@@ -1042,14 +1042,12 @@ body.home section.hero.hm-hero{padding-bottom:110px}
   .hm-stage b{height:48px}
   .hm-stage i{width:60%}.hm-stage i:nth-child(1){left:-14%}.hm-stage i:nth-child(2){left:20%}.hm-stage i:nth-child(3){left:54%}
 }
-/* Pop-up headbanger (owner, Dec 7, 2026: "pop up characters appearing"): the HeavyMusix skull pops up
+/* Pop-up headbanger (owner, Dec 7, 2026: "pop up characters appearing"): a HeavyMusix character pops up
    in a corner now and then with one line, then ducks back down. Tap to send it away. */
 #hm-pop{position:fixed;left:10px;bottom:0;z-index:60;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transform:translateY(110%);transition:transform .45s cubic-bezier(.2,1.5,.4,1)}
 #hm-pop.up{transform:translateY(0);pointer-events:auto}
-#hm-pop svg{width:92px;height:auto;flex:none;filter:drop-shadow(0 0 14px rgba(var(--glow),.7));cursor:pointer}
-#hm-pop.up svg{animation:hmBang .5s ease-in-out 4 alternate .4s}
-@keyframes hmBang{from{transform:rotate(-6deg) translateY(0)}to{transform:rotate(8deg) translateY(6px)}}
-#hm-pop p{margin:0 0 70px;max-width:210px;padding:10px 14px;border:2px solid var(--blood-text);border-radius:14px 14px 14px 2px;background:#0b0809;color:var(--bone);font:400 19px/1.15 var(--display);box-shadow:0 10px 30px -10px rgba(var(--glow),.8)}
+#hm-pop img{width:clamp(138px,17vw,190px);height:auto;flex:none;display:block;filter:drop-shadow(0 0 12px rgba(var(--glow),.55));cursor:pointer}
+#hm-pop p{margin:0 0 84px -10px;max-width:210px;padding:10px 14px;border:2px solid var(--blood-text);border-radius:14px 14px 14px 2px;background:#0b0809;color:var(--bone);font:400 19px/1.15 var(--display);box-shadow:0 10px 30px -10px rgba(var(--glow),.8)}
 @media (prefers-reduced-motion:reduce){#hm-pop{transition:none}}
 /* Hamburger (owner, Dec 7, 2026: "too hard, make it simple ... very cool"): three clean bone bars with a soft
    glow in the skin's color; they turn into an X when the menu opens. The open menu gets a stage-light glow on top. */

@@ -1,6 +1,7 @@
 /* The doors (owner, Dec 16, 2026: "go ahead and update the site with those openings using new skins").
-   On a fan's first visit to the home page, the HeavyMusix character forces the doors open onto the site
-   (about 3 seconds). Returning fans go straight to the page; each holiday skin plays once per fan per year.
+   Every time someone arrives at the home page, the HeavyMusix character forces the doors open onto the site
+   in the current skin (about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. While the radio
+   is playing, pages load in place, so the music is never interrupted by it.
    - Runs in <head> so the doors cover the page before it paints. Home page only, full page loads only.
    - Skip button, Esc, or a tap anywhere opens them right away. Never shown with reduced motion or data saver.
    - If the video can't play, the doors simply open on their own. Nothing is ever left covering the page.
@@ -12,16 +13,11 @@
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
-  var HOL = {christmas: 1, newyear: 1, valentine: 1, stpatrick: 1, july4: 1, halloween: 1, thanksgiving: 1};
-  var skin = D.getAttribute('data-skin') || 'blood', now = new Date();
-  var season = HOL[skin] ? skin + (now.getFullYear() + (skin === 'newyear' && now.getMonth() === 11 ? 1 : 0)) : '';
+  var skin = D.getAttribute('data-skin') || 'blood';
   try {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (navigator.connection && navigator.connection.saveData) return;
-    var seen = localStorage.getItem('hmxDoors');
-    if (!force && seen && (!season || seen.split(' ').indexOf(season) >= 0)) return;
-    localStorage.setItem('hmxDoors', ((seen || 'yes') + (season ? ' ' + season : '')).split(' ').slice(-12).join(' '));
-  } catch (e) { if (!force) return; }                                    // can't remember visits: never nag
+  } catch (e) {}
 
   var css = document.createElement('style');
   css.textContent =
