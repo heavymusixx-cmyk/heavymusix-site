@@ -1201,3 +1201,11 @@ ul.tourlist li{position:relative}
 ul.tourlist a{display:inline-block;padding:6px 0}
 ul.tourlist a::after{content:"";position:absolute;inset:0}
 ul.tourlist a:focus-visible::after{outline:3px solid var(--blood-text);outline-offset:-3px}
+/* Footer, simplified (owner, Dec 16, 2026: "clean up the bottom ... seems too much"): logo, brand line, one row of links, fine print. Socials, email sign-up and the app live in Follow. */
+footer.site .wrap{display:block;text-align:center;padding-top:34px}
+footer.site .wrap>*{line-height:1.5}
+footer.site p{margin:0}
+footer.site .foottag{color:var(--bone);font-size:16px;margin-bottom:14px}
+footer.site .footlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 8px;max-width:640px;margin:0 auto 14px}
+footer.site .footlinks a,footer.site .footlinks .linkbtn{display:inline-flex;align-items:center;min-height:44px;padding:4px 10px;font:400 17px/1.2 var(--ui);letter-spacing:.02em;color:var(--bone)}
+footer.site .footfine{font-size:13.5px;max-width:62ch;margin:0 auto;color:var(--bone-dim)}
