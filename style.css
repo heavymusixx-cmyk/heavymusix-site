@@ -124,11 +124,8 @@ ul.wire .wtag{align-self:flex-start;background:var(--blood);color:#fff;font-size
 .playbtn{flex:none;border:2px solid currentColor;background:var(--blood);color:#fff;font:700 15px "Archivo",sans-serif;padding:6px 12px;cursor:pointer}
 .playbtn:hover,.playbtn:focus-visible{background:#fff;color:#000}
 h2.sub{font-size:30px;margin:34px 0 14px}
-.finder label{display:block;font-weight:700;margin-bottom:8px}
-.finder input[type=search]{width:100%;font:500 19px "Archivo",sans-serif;padding:14px 16px;border:3px solid currentColor;background:#fff;color:#000}
-.finder input[type=search]:focus-visible{outline:3px solid var(--blood-hot);outline-offset:2px}
 .finder .filters{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:12px}
-.finder select{font:600 16px "Archivo",sans-serif;padding:8px 10px;border:2px solid currentColor;background:#fff;color:#000}
+.finder select{font:600 16px "Archivo",sans-serif;min-height:44px;padding:8px 10px;border:1px solid var(--edge);background:#0a090b;color:var(--bone)}
 .finder .chk{display:flex;gap:8px;align-items:center;margin:0;font-weight:600}
 ul.songs,ul.az,ol.tracks{list-style:none;margin:0;padding:0}
 ul.songs li{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed currentColor}
@@ -562,13 +559,13 @@ nav.main .navcol{display:flex;flex-direction:column}
 nav.main .navh{margin:18px 0 2px}
 .navfind{display:flex;gap:0;margin:12px 0 4px}
 .navfind input{flex:1;min-width:0;height:46px;padding:0 12px;background:#000;color:var(--bone);border:2px solid var(--edge,#444);border-right:0;font:16px var(--text)}
-.navfind input::placeholder{color:#9a9184}
+.navfind input::placeholder,.hsearch input::placeholder{opacity:1;color:#9a9184}
 .navfind input:focus-visible{outline:3px solid var(--blood-text);outline-offset:-3px}
 .navfind button{height:46px;padding:0 16px;background:var(--blood);color:#fff;border:2px solid var(--bone);font:400 18px/1 var(--ui);cursor:pointer}
 .navfind button:hover,.navfind button:focus-visible{background:var(--blood-hot);outline:3px solid #fff;outline-offset:-5px}
 @media (min-width:1001px){
   header.site.open nav.main{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;align-items:start}
-  nav.main .navfind{grid-column:1 / -1}
+  nav.main .navfind,nav.main .navsugg{grid-column:1 / -1}
 }
 
 /* Follow panel */
@@ -1086,7 +1083,12 @@ nav.main .navquick a.on,nav.main .navquick a:hover,nav.main .navquick a:focus-vi
 .navsugg a:hover,.navsugg a:focus-visible{background:rgba(var(--glow),.2)}
 .navsugg a.navsugg-all{color:var(--blood-text) !important;font-size:15px !important}
 .navsugg p{margin:0;padding:10px 12px;color:var(--bone-dim,#cfc7b4)}
-.hm-hero .navsugg{max-width:640px;position:relative;z-index:2}
+.hsearch + .navsugg{max-width:560px;position:relative;z-index:2}
+.hsearch:has(+ .navsugg:not(:empty)),.navfind:has(+ .navsugg:not(:empty)){margin-bottom:0 !important}
+/* The menu's search list matches the home page's (owner, Dec 16, 2026: one search everywhere) */
+nav.main .navsugg a{padding:10px 12px !important;font:700 17px/1.4 var(--text) !important;letter-spacing:0 !important;text-transform:none !important}
+nav.main .navsugg a span{font:14px/1.3 var(--text) !important;letter-spacing:0 !important}
+nav.main .navsugg a.navsugg-all{font:400 15px/1.4 var(--text) !important}
 /* Show filters (owner, Dec 7, 2026) */
 .showfilt{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
 .showfilt button{min-height:44px;padding:8px 14px;border:2px solid rgba(var(--glow),.55);border-radius:999px;background:#000;color:var(--bone);font:400 16px/1 var(--ui);cursor:pointer}
@@ -1190,8 +1192,7 @@ body:not(.az) section.hero.lk1-hero .wrap:has(>.player){display:block}
 #newslist article.post.has-art>h2,#newslist article.post.has-art>p{grid-column:1/-1}
 #newslist article.post.has-art .post-art{grid-row:1 / span 2}
 /* Find a band: the search box sits in the top section, so it is there the moment the page opens. */
-#findform{max-width:760px;margin-top:18px;min-height:142px}
-#findform label{font-size:16px}
+#findform{max-width:760px;margin-top:18px;min-height:118px}
 /* Keep hero link tiles clear of the holiday mascot art in the bottom-right corner on computers (same idea as .jump above). */
 @media (min-width:900px){html:is([data-skin="halloween"],[data-skin="christmas"],[data-skin="newyear"],[data-skin="july4"],[data-skin="thanksgiving"],[data-skin="valentine"],[data-skin="stpatrick"]) body:not(.az) section.hero .go-tiles{max-width:calc(100% - 270px)}}
 /* Tours coming to Arizona: the whole row opens the band's page, so it is easy to tap. */

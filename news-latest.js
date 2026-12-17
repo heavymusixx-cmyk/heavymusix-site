@@ -28,10 +28,10 @@ function renderLatest(el){
 function renderAll(el){
   var tags = ["All"].concat(NEWS.map(function(n){return n.tag;}).filter(function(t,i,a){return a.indexOf(t)===i;}));
   el.innerHTML =
-    '<form class="finder newsfind" onsubmit="return false" role="search">' +
-    '<label for="nq">Search the news</label>' +
-    '<input id="nq" type="search" placeholder="Try Jinjer, Trivium, tour, Arizona, new album" autocomplete="off">' +
-    '<div class="tagbtns">' + tags.map(function(t,i){return '<button type="button" class="tagbtn' + (i===0?' on':'') + '" aria-pressed="' + (i===0) + '" data-t="' + esc(t) + '">' + esc(t) + '</button>';}).join("") + '</div></form>' +
+    '<div class="finder newsfind"><form class="hsearch" action="search.html" role="search">' +   // same search as the home page (owner, Dec 16, 2026)
+    '<input id="nq" type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix" autocomplete="off">' +
+    '<button type="submit">Search</button></form>' +
+    '<div class="tagbtns">' + tags.map(function(t,i){return '<button type="button" class="tagbtn' + (i===0?' on':'') + '" aria-pressed="' + (i===0) + '" data-t="' + esc(t) + '">' + esc(t) + '</button>';}).join("") + '</div></div>' +
     '<p id="newscount" class="muted" aria-live="polite"></p><div id="newslist"></div>' +
     '<div class="btns"><button type="button" class="btn ghost" id="newsmore" hidden>Show more stories</button></div>';
   var q = el.querySelector("#nq"), out = el.querySelector("#newslist"), tag = "All", PAGE = 12, shown = PAGE;

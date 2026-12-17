@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=129">
+<link rel="stylesheet" href="style.css?v=130">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@
   <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div>
   <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>Follow</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button></div>
   <nav class="main" id="mainnav" aria-label="Main menu">
-    <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Find a band, song or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
+    <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
     <div class="navquick" role="group" aria-label="Most used"><a href="radio/">&#9654;&#xFE0E; Radio</a><a href="arizona-metal-shows.html">&#9873;&#xFE0E; AZ shows</a><a href="news.html">&#9998;&#xFE0E; Metal news</a><a href="submit.html">&#129304;&#xFE0E; For bands</a></div>
     <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">Metal news</p><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-fun"><p class="navh" id="nh-fun">Fun for fans</p><a href="quiz.html">Which metal band are you?</a><a href="birthday.html">Your metal birthday</a><a href="arizona-metal-shows.html#my-shows">My shows</a></div></div>
     <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-bands"><p class="navh" id="nh-bands">Bands</p><a href="bands.html">Find a band</a><a href="series.html">Band Survival Kit</a><a href="fair-deal.html">Fair Deal calculator</a></div><div class="navgrp" role="group" aria-labelledby="nh-hmx"><p class="navh" id="nh-hmx">HeavyMusix</p><a href="show.html">Radio Show</a><a href="about.html">About</a><a href="newsletter.html">The HeavyMusix email</a><a href="shop.html">Shop (coming soon)</a><a href="ideas.html">Share an idea</a><a href="index.html#why" class="navhot"><span class="hot-ico" aria-hidden="true">&#129304;&#xFE0E;</span>Why HeavyMusix? <span class="hot-sub">for fans</span></a></div></div>
@@ -41,7 +41,7 @@
   <p class="kicker">Search HeavyMusix</p>
   <h1>Find it fast</h1>
   <form class="hsearch" role="search" onsubmit="return false">
-    <input id="sq" type="search" name="q" placeholder="Band, song, city, country or story" aria-label="Search HeavyMusix" autofocus>
+    <input id="sq" type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix" autofocus>
     <button type="submit">Search</button>
   </form>
   <div id="sres" class="sresults" aria-live="polite"><p class="lead">Type a band, song, city, country or word like tour or album.</p></div>
@@ -55,7 +55,7 @@
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="news.js?v=19"></script><script src="venues.js?v=6"></script><script src="shows.js?v=7"></script>
+<script src="news.js?v=20"></script><script src="venues.js?v=6"></script><script src="shows.js?v=7"></script>
 <script>
 (function(){
   var q=document.getElementById('sq'), out=document.getElementById('sres'), D=null;
@@ -120,10 +120,14 @@
        (so a band search doesn't dump every song) and always show the band. */
     var exact=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&norm(b.name)===norm(term);});
     if(exact.length===1&&(e===true||(e&&e.type==='submit'))){var u='bands/'+exact[0]+'.html';if(window.hmxReplace)window.hmxReplace(u);else location.replace(u);return;}
-    var bands=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&(has(b.name)||has(where(b)));}).slice(0,30);
+    var bands=Object.keys(D.bands).filter(function(k){var b=D.bands[k];return b.songs&&(has(b.name)||(' '+punct(fold(where(b)).replace(/[,-]/g,' '))).indexOf(' '+pterm)>-1);}).slice(0,30);
     var songs=D.cat.filter(function(s){return has(s.t)&&!has(s.n);}).slice(0,40);
+    var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
+    /* Local date, so tonight's shows still show in the evening (UTC had already moved to tomorrow). */
+    var d0=new Date(), today=d0.getFullYear()+'-'+String(d0.getMonth()+1).padStart(2,'0')+'-'+String(d0.getDate()).padStart(2,'0');
+    var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
     /* No band or song matches what was typed: try the closest spelling and say so. */
-    if(!typed&&!bands.length&&!songs.length){
+    if(!typed&&!bands.length&&!songs.length&&!news.length&&!shows.length){
       var alts=didYouMean(term);
       if(alts.length){
         draw(e,alts[0]);
@@ -135,12 +139,8 @@
         return;
       }
     }
-    /* Only one band matches and no song title does: open that band too (works for every band, partial names included). */
-    if(bands.length===1&&!songs.length&&(e===true||(e&&e.type==='submit'))){var u1='bands/'+bands[0]+'.html';if(window.hmxReplace)window.hmxReplace(u1);else location.replace(u1);return;}
-    var news=(window.NEWS||[]).filter(function(n){return has(n.title+' '+n.tag+' '+n.text.join(' '));}).slice(0,20);
-    /* Local date, so tonight's shows still show in the evening (UTC had already moved to tomorrow). */
-    var d0=new Date(), today=d0.getFullYear()+'-'+String(d0.getMonth()+1).padStart(2,'0')+'-'+String(d0.getDate()).padStart(2,'0');
-    var shows=(window.SHOWS||[]).filter(function(s){return s.date>=today&&has(s.bands+' '+s.venue+' '+s.city);}).slice(0,20);
+    /* Only one band matches and no song title does: open that band too (works for every band, partial names included; a word like "tour" or a city never jumps to a band). */
+    if(bands.length===1&&!songs.length&&has(D.bands[bands[0]].name)&&(e===true||(e&&e.type==='submit'))){var u1='bands/'+bands[0]+'.html';if(window.hmxReplace)window.hmxReplace(u1);else location.replace(u1);return;}
     /* Weekly UX review (Dec 2, 2026): short, useful lists first (shows before news), 5 of each with the rest one tap away. */
     function group(title,cls,items,row,noun,more){
       if(!items.length) return '';
@@ -157,11 +157,12 @@
     out.innerHTML=h||'<p class="lead">Nothing yet for that. Try a band name, a song, a city or a country.</p>';
   }
   var pre=new URLSearchParams(location.search).get('q'); if(pre) q.value=pre;
-  q.addEventListener('input',draw); q.form.addEventListener('submit',function(ev){ev.preventDefault();draw(ev);});
+  /* Typing shows the same list as the home page (radio.js); Search or Enter draws the full results here. */
+  q.form.addEventListener('submit',function(ev){ev.preventDefault();draw(ev);});
 })();
 </script>
-<script src="hmx.js?v=22"></script>
-<script src="radio.js?v=68"></script>
+<script src="hmx.js?v=23"></script>
+<script src="radio.js?v=69"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

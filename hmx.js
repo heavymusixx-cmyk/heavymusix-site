@@ -62,16 +62,16 @@ var HMX = window.HMX || {};
       var countries = {};
       Object.keys(d.bands).forEach(function(k){ var c = d.bands[k].country; if (c) countries[c] = 1; });
       el.innerHTML =
-        '<form class="finder" onsubmit="return false" role="search">' +
-        '<label for="q">Search bands, songs, cities or countries</label>' +
-        '<input id="q" type="search" placeholder="Try Death Angel, Tornado of Souls, Sweden or Arizona" autocomplete="off">' +
+        '<div class="finder"><form class="hsearch" action="search.html" role="search">' +   // same search as the home page (owner, Dec 16, 2026)
+        '<input id="q" type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix" autocomplete="off">' +
+        '<button type="submit">Search</button></form>' +
         '<div class="filters"><select id="fc" aria-label="Country"><option value="">All countries</option>' +
-        Object.keys(countries).sort().map(function(c){ return '<option>' + esc(c) + '</option>'; }).join('') + '</select></div></form>' +
+        Object.keys(countries).sort().map(function(c){ return '<option>' + esc(c) + '</option>'; }).join('') + '</select></div></div>' +
         '<div id="results" aria-live="polite"></div>';
       var q = el.querySelector('#q'), fc = el.querySelector('#fc'), out = el.querySelector('#results');
       // Find a band (Dec 16, 2026): the search box goes in the top section; the For bands tile steps aside while a fan searches, so results sit right under the box.
       var top = document.getElementById('findform'), gb = top && document.querySelector('main .gotband');
-      if (top){ top.innerHTML = ''; top.appendChild(el.querySelector('form.finder')); }
+      if (top){ top.innerHTML = ''; top.appendChild(el.querySelector('div.finder')); }
       // Unsigned picks show only once Heavy has signed the band up (owner, Dec 5, 2026). They have their own page
       // (unsigned-picks.html, owner Dec 7, 2026); its link shows here only once there is at least one.
       var nU = Object.keys(d.bands).filter(function(k){ return d.bands[k].unsigned && d.bands[k].signed_up && d.bands[k].songs; }).length;

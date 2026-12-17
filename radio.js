@@ -1085,9 +1085,24 @@
     for (var i = 0; i < words.length; i++){ if (q.length >= 4 && sDist(q, words[i], q.length <= 5 ? 1 : 2) <= (q.length <= 5 ? 1 : 2)) return 6; }
     return 9;
   }
+  /* One search everywhere (owner, Dec 16, 2026): the home page's search box, list and Enter key work the same on
+     every page. Pages without the news get the newest headlines quietly, the first time a fan taps a search box. */
+  var SBOX = 'form.navfind input[type=search], form.hsearch input[type=search]', NEWSX = null, newsAsked = false;
+  function newsData(){ return (window.NEWS && window.storyUrl) ? {list: window.NEWS, url: window.storyUrl} : NEWSX; }
+  function askNews(){
+    if (newsAsked || newsData()) return; newsAsked = true;
+    fetch('news-latest.js?v=1').then(function(r){ if (!r.ok) throw 0; return r.text(); }).then(function(t){
+      NEWSX = new Function(t + '\nreturn {list: NEWS, url: storyUrl};')();   // our own file; kept apart so it never swaps out a page's full news
+      var a = document.activeElement; if (a && a.matches && a.matches(SBOX) && a.value) suggest(a);
+    }).catch(function(){ newsAsked = false; });
+  }
+  document.addEventListener('focusin', function(e){ if (e.target.matches && e.target.matches(SBOX)) askNews(); });
+  document.addEventListener('submit', function(e){ var b = e.target.nextElementSibling; if (b && b.classList.contains('navsugg')) b.innerHTML = ''; });
   document.addEventListener('input', function(e){
-    var inp = e.target.closest && e.target.closest('form.navfind input[type=search], form.hsearch input[type=search]');
-    if (!inp) return;
+    var inp = e.target.closest && e.target.closest(SBOX);
+    if (inp){ askNews(); suggest(inp); }
+  });
+  function suggest(inp){
     var form = inp.form, box = form.nextElementSibling;
     if (!box || !box.classList.contains('navsugg')){
       box = document.createElement('div'); box.className = 'navsugg'; box.id = 'navsugg-' + Math.random().toString(36).slice(2, 7);
@@ -1109,17 +1124,17 @@
       if (sc < 9) songs.push({k: x.b, t: t, n: x.n, w: sc});
     });
     songs.sort(function(a, b){ return a.w - b.w; }); songs = songs.slice(0, 3);
-    var stories = [];   // headlines too, on pages that have the news loaded
-    if (q.length >= 3 && window.NEWS && window.storyUrl){
+    var stories = [], nd = newsData();   // headlines too
+    if (q.length >= 3 && nd){
       var fq = sFold(raw);
-      window.NEWS.some(function(n){ if (sFold(n.title).indexOf(fq) > -1) stories.push(n); return stories.length >= 2; });
+      nd.list.some(function(n){ if (sFold(n.title).indexOf(fq) > -1) stories.push(n); return stories.length >= 2; });
     }
     var html = bands.slice(0, stories.length ? 4 : 5).map(function(b){ return '<a href="bands/' + esc(b.k) + '.html"><strong>' + esc(b.n) + '</strong>' + (b.c ? '<span>' + esc(b.c) + '</span>' : '') + '</a>'; }).join('') +
       songs.map(function(x){ return '<a href="bands/' + esc(x.k) + '.html"><strong>' + esc(x.t) + '</strong><span>Song by ' + esc(x.n) + '</span></a>'; }).join('') +
-      stories.map(function(n){ return '<a href="' + esc(window.storyUrl(n)) + '"><strong>' + esc(n.title) + '</strong><span>News</span></a>'; }).join('');
+      stories.map(function(n){ return '<a href="' + esc(nd.url(n)) + '"><strong>' + esc(n.title) + '</strong><span>News</span></a>'; }).join('');
     box.innerHTML = (html || '<p>Not on HeavyMusix Radio yet. Tap below to search the news and shows.</p>') +
       '<a class="navsugg-all" href="search.html?q=' + encodeURIComponent(raw) + '">Search everything for &ldquo;' + esc(raw) + '&rdquo; &rsaquo;</a>';
-  });
+  }
   document.addEventListener('click', function(e){
     if (e.target.closest && e.target.closest('.navsugg a')){ var b = e.target.closest('.navsugg'); setTimeout(function(){ b.innerHTML = ''; var f = b.previousElementSibling; if (f && f.reset) f.reset(); }, 0); }
   });
