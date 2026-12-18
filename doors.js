@@ -27,9 +27,9 @@
     'html.hmd,html.hmd body{overflow:hidden}html.hmd:not(.hmd-on){background:#0a0506}html.hmd:not(.hmd-on) body{visibility:hidden}' +   // nothing shows before the doors do
     '#hmd{position:fixed;inset:0;z-index:99991;overflow:hidden;cursor:pointer}' +
     '#hmd .sh{position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 38%,rgba(var(--glow,209,22,31),.5),transparent),rgba(0,0,0,.6)}' +
-    '#hmd .dr{position:absolute;top:0;bottom:0;width:calc(50% + 1px);overflow:hidden;will-change:transform}' +
+    '#hmd .dr{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;will-change:transform}' +
     '#hmd.go .dl{box-shadow:inset -3px 0 var(--holb,var(--blood-hot)),0 0 60px #000}#hmd.go .dr2{box-shadow:inset 3px 0 var(--holb,var(--blood-hot)),0 0 60px #000}' +   // no seam line while the logo is read (owner, Dec 18, 2026); it shows once he starts pushing
-    '#hmd .dl{left:0;background:linear-gradient(90deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +   // the doors meet in one smooth color: no dark crack down the middle (owner, Dec 18, 2026)
+    '#hmd .dl{left:0;width:calc(50% + 1px);background:linear-gradient(90deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +   // the doors meet in one smooth color: no dark crack down the middle (owner, Dec 18, 2026)
     '#hmd .dr2{right:0;background:linear-gradient(270deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +
     'html:not([data-skin=christmas]):not([data-skin=newyear]):not([data-skin=valentine]):not([data-skin=stpatrick]):not([data-skin=july4]):not([data-skin=halloween]):not([data-skin=thanksgiving]) #hmd .dr::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}' +
     '#hmd .st{position:absolute;top:0;width:100vw;height:84px;background:var(--strip,none) 0 0/auto 84px repeat-x}#hmd .st.b{top:auto;bottom:0}#hmd .dl .st{left:0}#hmd .dr2 .st{right:0}' +
@@ -49,13 +49,16 @@
     root.W = vw; root.C = w;
     cv.style.cssText = 'width:' + w + 'px;height:' + h + 'px;left:' + (vw - w) / 2 + 'px;top:' + (vh - h) / 2 + 'px';
     var dpr = Math.min(2, devicePixelRatio || 1), lw = Math.min(vw * .92, 760);
-    lc.forEach(function(c, i){ c.width = vw / 2 * dpr; c.height = lw * .36 * dpr; c.style.cssText = 'width:' + vw / 2 + 'px;height:' + lw * .36 + 'px;top:' + vh * .42 + 'px;' + (i ? 'right:0' : 'left:0'); c.lw = lw; c.dpr = dpr; });
+    lc.forEach(function(c, i){ var cw = i > 1 ? vw : vw / 2; c.width = cw * dpr; c.height = lw * .36 * dpr; c.style.cssText = 'width:' + cw + 'px;height:' + lw * .36 + 'px;top:' + vh * .42 + 'px;' + (i === 1 ? 'right:0' : 'left:0'); c.lw = lw; c.dpr = dpr; c.dirty = true; });
   }
-  function drawLogo(t){                                                  // the logo ripples like a flag, split across both doors
-    if (!logo.naturalWidth) return;
+  function drawLogo(t, whole){                                           // the logo ripples like a flag: one whole piece while the doors are shut
+    if (!logo.naturalWidth) return;                                      // (no crack through the hand, owner Dec 18, 2026), split across both doors once they move
     lc.forEach(function(c, i){
-      var x = c.getContext('2d'), k = c.lw / logo.naturalWidth, H = logo.naturalHeight * k, x0 = (root.W - c.lw) / 2 - (i ? root.W / 2 : 0);
-      x.setTransform(c.dpr, 0, 0, c.dpr, 0, 0); x.clearRect(0, 0, root.W, c.height);
+      var x = c.getContext('2d'), on = whole ? i > 1 : i < 2;
+      x.setTransform(c.dpr, 0, 0, c.dpr, 0, 0);
+      if (!on) { if (c.dirty) { x.clearRect(0, 0, root.W, c.height); c.dirty = false; } return; }
+      var k = c.lw / logo.naturalWidth, H = logo.naturalHeight * k, x0 = (root.W - c.lw) / 2 - (i === 1 ? root.W / 2 : 0);
+      x.clearRect(0, 0, root.W, c.height); c.dirty = true;
       for (var u = 0; u < logo.naturalWidth; u += 4) x.drawImage(logo, u, 0, 4, logo.naturalHeight, x0 + u * k, c.lw * .06 + c.lw * .011 * Math.sin(u * .0105 - t * 4.2), 4 * k + .6, H);
     });
   }
@@ -75,9 +78,9 @@
   function build(){
     if (done) return;
     root = document.createElement('div'); root.id = 'hmd'; root.setAttribute('aria-hidden', 'true');
-    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="him" aria-hidden="true"></canvas>';
+    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="lg" aria-hidden="true"></canvas><canvas class="him" aria-hidden="true"></canvas>';
     document.body.insertBefore(root, document.body.firstChild); D.classList.add('hmd-on');
-    L = root.querySelector('.dl'); R = root.querySelector('.dr2'); lc = [L.querySelector('canvas'), R.querySelector('canvas')]; cv = root.querySelector('.him');
+    L = root.querySelector('.dl'); R = root.querySelector('.dr2'); lc = [L.querySelector('canvas'), R.querySelector('canvas'), root.querySelector('.lg')]; cv = root.querySelector('.him');
     cv.width = 540; cv.height = 960; webgl(); size(); addEventListener('resize', size);
     root.addEventListener('click', end); document.addEventListener('keydown', key);
     start = performance.now(); raf = requestAnimationFrame(tick);
@@ -102,7 +105,7 @@
     var x = (p + .75 * rip) * half + Math.pow(own ? rip : cl((T - 1.47) / .16), 1.6) * Math.max(0, root.W / 2 + 40 - half) + (!own && t > 1 && t < 2.2 ? Math.sin(t * 70) * .011 * half : 0);
     L.style.transform = 'translate3d(' + -x + 'px,0,0)'; R.style.transform = 'translate3d(' + x + 'px,0,0)';
     root.firstChild.style.opacity = 1 - ss((T - 1.75) / 1.05);
-    if (x < root.W / 2) drawLogo((n - start) / 1000);
+    if (x < root.W / 2) drawLogo((n - start) / 1000, x < .5);
     if (gl && !own && v.readyState >= 2 && v.currentTime > 0){
       try { gl.viewport(0, 0, 540, 960); gl.uniform1f(gl.prog.f, root.W > root.C ? 1 : 0); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, v); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); } catch (x2) { own = n; }
     }
