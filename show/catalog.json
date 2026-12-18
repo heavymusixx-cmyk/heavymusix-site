@@ -6,10 +6,16 @@
   "b": "kreator"
  },
  {
-  "v": "vw1_ap71c9A",
-  "t": "The Proverbial Bellow",
-  "n": "Between the Buried and Me",
-  "b": "between-the-buried-and-me"
+  "v": "suLozOIMTVk",
+  "t": "Precinct 3",
+  "n": "Power Trip",
+  "b": "power-trip"
+ },
+ {
+  "v": "gtHUqA4Zcrc",
+  "t": "Scorched Earth Policy",
+  "n": "Revocation",
+  "b": "revocation"
  },
  {
   "v": "uI1LT0JHZho",
@@ -28,6 +34,12 @@
   "t": "Barbarians Blood",
   "n": "Mastodon",
   "b": "mastodon"
+ },
+ {
+  "v": "okllbZ1u4Rk",
+  "t": "The Eldritch",
+  "n": "Watchtower",
+  "b": "watchtower"
  },
  {
   "v": "HGzcMvP-XTQ",
@@ -94,6 +106,12 @@
   "t": "Hangman",
   "n": "Imperium",
   "b": "imperium"
+ },
+ {
+  "v": "RzjJWYoeC0w",
+  "t": "Forever Scorned",
+  "n": "Vomitory",
+  "b": "vomitory"
  },
  {
   "v": "t04LQ1wl6hk",
@@ -420,8 +438,8 @@
   "b": "cryptopsy"
  },
  {
-  "v": "okllbZ1u4Rk",
-  "t": "The Eldritch",
+  "v": "lCHwfJpChXw",
+  "t": "Cimmerian Shadows",
   "n": "Watchtower",
   "b": "watchtower"
  },
@@ -2052,16 +2070,16 @@
   "b": "periphery"
  },
  {
-  "v": "g0d0f9LN9Vg",
-  "t": "Triumph of Death",
-  "n": "Vader",
-  "b": "vader"
- },
- {
   "v": "pRuK1HE2bWQ",
   "t": "A Grave Robber's Work",
   "n": "The Black Dahlia Murder",
   "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "g0d0f9LN9Vg",
+  "t": "Triumph of Death",
+  "n": "Vader",
+  "b": "vader"
  },
  {
   "v": "tl_kMbxWNjw",
@@ -2808,16 +2826,16 @@
   "b": "meshuggah"
  },
  {
-  "v": "qfbcI5UMGAs",
-  "t": "We’ll Be Back",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
   "v": "k3Ziiq5-WoA",
   "t": "Ragnarok",
   "n": "Periphery",
   "b": "periphery"
+ },
+ {
+  "v": "qfbcI5UMGAs",
+  "t": "We’ll Be Back",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
   "v": "xf5f7VkN4hw",
@@ -2860,12 +2878,6 @@
   "t": "Hypocrites & Critics",
   "n": "Jinjer",
   "b": "jinjer"
- },
- {
-  "v": "lCHwfJpChXw",
-  "t": "Cimmerian Shadows",
-  "n": "Watchtower",
-  "b": "watchtower"
  },
  {
   "v": "X8aixHaubKs",
@@ -2982,16 +2994,16 @@
   "b": "pantera"
  },
  {
-  "v": "lndSVflNnqU",
-  "t": "Reborn in Flames",
-  "n": "Vader",
-  "b": "vader"
- },
- {
   "v": "Bqb6UKy7hU0",
   "t": "XenoChrist",
   "n": "The Faceless",
   "b": "the-faceless"
+ },
+ {
+  "v": "lndSVflNnqU",
+  "t": "Reborn in Flames",
+  "n": "Vader",
+  "b": "vader"
  },
  {
   "v": "lKVZKG7CcMU",
@@ -3822,10 +3834,10 @@
   "b": "gojira"
  },
  {
-  "v": "gtHUqA4Zcrc",
-  "t": "Scorched Earth Policy",
-  "n": "Revocation",
-  "b": "revocation"
+  "v": "vw1_ap71c9A",
+  "t": "The Proverbial Bellow",
+  "n": "Between the Buried and Me",
+  "b": "between-the-buried-and-me"
  },
  {
   "v": "p7NLUoSBwNc",
@@ -3936,6 +3948,12 @@
   "b": "exhorder"
  },
  {
+  "v": "WVCsRxwBkDE",
+  "t": "Sarcophagi of the Soul",
+  "n": "Revocation",
+  "b": "revocation"
+ },
+ {
   "v": "zEpPPUh-nLE",
   "t": "Our Great Deception",
   "n": "Cryptopsy",
@@ -3952,12 +3970,6 @@
   "t": "I Am Colossus",
   "n": "Meshuggah",
   "b": "meshuggah"
- },
- {
-  "v": "WVCsRxwBkDE",
-  "t": "Sarcophagi of the Soul",
-  "n": "Revocation",
-  "b": "revocation"
  },
  {
   "v": "s9kxHQwj4lU",
@@ -4812,16 +4824,16 @@
   "b": "necrophagist"
  },
  {
-  "v": "q1Oz1t-gBsM",
-  "t": "Antiseed",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
   "v": "6uUR4Xf2pBA",
   "t": "Aftermath",
   "n": "The Black Dahlia Murder",
   "b": "the-black-dahlia-murder"
+ },
+ {
+  "v": "q1Oz1t-gBsM",
+  "t": "Antiseed",
+  "n": "Exodus",
+  "b": "exodus"
  },
  {
   "v": "PSzBNz-7fpI",
@@ -4932,16 +4944,16 @@
   "b": "every-time-i-die"
  },
  {
-  "v": "sONL6QUMR9E",
-  "t": "Tornado Of Souls (2004 Remix)",
-  "n": "Megadeth",
-  "b": "megadeth"
- },
- {
   "v": "r-2473dJONg",
   "t": "Blood Of The Scribe",
   "n": "Lamb of God",
   "b": "lamb-of-god"
+ },
+ {
+  "v": "sONL6QUMR9E",
+  "t": "Tornado Of Souls (2004 Remix)",
+  "n": "Megadeth",
+  "b": "megadeth"
  },
  {
   "v": "iiLM3Ni5v-g",
@@ -5004,16 +5016,16 @@
   "b": "overgrown"
  },
  {
-  "v": "I86iUvkgQeM",
-  "t": "Tempo of the Damned",
-  "n": "Exodus",
-  "b": "exodus"
- },
- {
   "v": "YA_B5TKG9U8",
   "t": "Hymn Of Sanity",
   "n": "The Faceless",
   "b": "the-faceless"
+ },
+ {
+  "v": "I86iUvkgQeM",
+  "t": "Tempo of the Damned",
+  "n": "Exodus",
+  "b": "exodus"
  },
  {
   "v": "3qmefkPpwD0",
@@ -5086,17 +5098,5 @@
   "t": "Kill The King",
   "n": "Megadeth",
   "b": "megadeth"
- },
- {
-  "v": "RzjJWYoeC0w",
-  "t": "Forever Scorned",
-  "n": "Vomitory",
-  "b": "vomitory"
- },
- {
-  "v": "suLozOIMTVk",
-  "t": "Precinct 3",
-  "n": "Power Trip",
-  "b": "power-trip"
  }
 ]
