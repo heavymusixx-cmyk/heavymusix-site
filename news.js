@@ -6,6 +6,30 @@
 */
 var NEWS = [
   {
+    date: "2026-12-18",
+    tag: "Arizona",
+    title: "Coming to Arizona: Unto Others bring Pallbearer and Wayfarer to Mesa's Nile Theater on April 18",
+    text: [
+      "Arizona, mark Sunday, April 18, 2027: Portland's Unto Others bring their spring North American headline tour to the Nile Theater in Mesa, with Pallbearer and Wayfarer opening. Tickets go on general sale today, December 18, at 10 a.m. local time.",
+      "The 25-date run starts April 16 in Berkeley, California and hits Los Angeles the night before Mesa, then winds through Texas, the East Coast, Canada and the Midwest before it ends May 16 in Portland, Oregon. Wayfarer join every show except the Berkeley opener.",
+      "The tour backs Unto Others' new album \"Nothing Lasts Forever\", due March 19 on BLKIIBLK Records. The band have already shared the single \"Negative Charge\". Some outlets list the Arizona stop as Phoenix; the Nile Theater is on Main Street in downtown Mesa.",
+      "Source: Theprp.com, Lambgoat, Exclaim!"
+    ]
+  },
+  {
+    date: "2026-12-18",
+    tag: "Releases",
+    title: "New Metal Friday: December 18 releases from Sonata Arctica, Knife and Black Death",
+    text: [
+      "The last big release Friday before the holidays is a short one, but there is something for everybody: a live album from Finland, German speed metal on Napalm and a Cleveland cult band back with new music.",
+      "Sonata Arctica, \"Live In Latin America\" (Reigning Phoenix): ten songs recorded across Chile, Argentina, Venezuela, Colombia, Brazil and Peru on their Clear Cold Beyond world tour, plus two studio bonus tracks.",
+      "Knife, \"Into Your Nightmare\" (Napalm Records): the German four-piece's third album of raw, fast speed metal with black metal and crust punk in its blood. Black Death, \"Breaking The Chains Of Hell\" (Hells Headbangers): the Cleveland band's long-awaited follow-up to their 1984 debut.",
+      "The Erinyes, \"Hide And Seek\" (Frontiers): a new album from the band fronted by three singers, Justine Daaé, Mizuho Lin and Nicoletta Rosellini. Brother Against Brother, \"The Legion Awakens\" (Frontiers): a new album on the Italian label.",
+      "Violent Testimony, \"Annihilate\" (HPGD), and The Pulse Theory, \"Dreaming In Dystopia\" (self-released), round out the week.",
+      "Source: Metal Injection, Loudwire, Napalm Records, Sonata Arctica"
+    ]
+  },
+  {
     date: "2026-12-17",
     tag: "Arizona",
     title: "Coming to Arizona: Gatta Morta, with Buzz Osborne of the Melvins, play Phoenix and Tucson in February",

@@ -221,5 +221,11 @@ var HISTORY = {
     {year: 1972, type: "Born", text: "Raymond Herrera is born in Los Angeles. He co-founded Fear Factory and played drums on their 1992 debut \"Soul of a New Machine\".", band: "fear-factory", source: "Wikipedia, This Day in Metal"},
     {year: 1991, type: "Album", text: "Deceased release their debut album \"Luck of the Corpse\".", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 2015, type: "Album", text: "Baroness release \"Purple\", their fourth album, on Abraxan Hymns. Dave Fridmann produced it, and singer John Baizley made the cover art.", band: "", source: "Blabbermouth, This Day in Metal"}
+  ],
+  "12-19": [
+    {year: 1947, type: "Born", text: "Jimmy Bain is born in Newtonmore, Scotland. He played bass in Rainbow and then in Dio, and later in Last in Line. He died in 2016.", band: "dio", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2001, type: "Event", text: "Judas Priest record \"Live in London\" at Brixton Academy, their last live album with Tim \"Ripper\" Owens on vocals. It came out in 2003.", band: "judas-priest", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2008, type: "Album", text: "Germany's Tankard release \"Thirst\", their 13th studio album, on AFM Records.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 2025, type: "Event", text: "Amorphis release \"Crowned in Crimson\", their theme song for the Finnish film \"Son of Revenge: The Story of Kalevala\".", band: "", source: "Blabbermouth, Chaoszine"}
   ]
 };
