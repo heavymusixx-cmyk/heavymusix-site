@@ -55,6 +55,34 @@ jobs:
               out["ok"] = "heavymusix" in name.lower().replace(" ", "")
               if not out["ok"]:
                   out["error"] = "Signed in, but not as the HeavyMusix channel"
+              else:
+                  # Read-only list of every song in HeavyMusix Radio as the signed-in owner sees it (owner, Dec 18, 2026:
+                  # new songs were not reaching the site). The site's own reader sees the playlist like a visitor who is
+                  # not signed in, and YouTube hides some songs there; this shows which ones and why. About 40 quota units.
+                  yt = build("youtube", "v3", credentials=creds)
+                  pl = open("rotator/playlist.txt").read().split("list=")[1].split("&")[0].strip()
+                  rows, tok = [], None
+                  while True:
+                      r = yt.playlistItems().list(part="snippet,status", playlistId=pl, maxResults=50, pageToken=tok).execute()
+                      for it in r["items"]:
+                          sn = it["snippet"]
+                          rows.append({"v": sn.get("resourceId", {}).get("videoId", ""), "t": sn.get("title", ""),
+                                       "c": sn.get("videoOwnerChannelTitle", ""), "added": sn.get("publishedAt", "")[:10],
+                                       "privacy": (it.get("status") or {}).get("privacyStatus", "")})
+                      tok = r.get("nextPageToken")
+                      if not tok:
+                          break
+                  info2 = {}
+                  ids = [x["v"] for x in rows if x["v"]]
+                  for i in range(0, len(ids), 50):
+                      for v in yt.videos().list(part="status,contentDetails", id=",".join(ids[i:i + 50])).execute().get("items", []):
+                          info2[v["id"]] = {"embeddable": v["status"].get("embeddable"), "privacy": v["status"].get("privacyStatus"),
+                                            "age": (v.get("contentDetails", {}).get("contentRating") or {}).get("ytRating") == "ytAgeRestricted",
+                                            "blocked": ((v.get("contentDetails", {}).get("regionRestriction") or {}).get("blocked") or [])[:5]}
+                  for x in rows:
+                      x.update(info2.get(x["v"], {"gone": True}))
+                  json.dump({"checked_utc": out["checked_utc"], "songs": rows}, open("rotator/playlist_items.json", "w"), indent=0, ensure_ascii=False)
+                  out["playlist_songs"] = len(rows)
           except Exception as e:
               msg = str(e)
               for key in ("client_secret", "refresh_token", "token"):
@@ -69,7 +97,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Playlist Bot"
           git config user.email "playlist-bot@users.noreply.github.com"
-          git add rotator/signin_check.json
+          git add rotator/signin_check.json; [ -f rotator/playlist_items.json ] && git add rotator/playlist_items.json || true
           if git diff --cached --quiet; then echo "Nothing to save."; else
             git commit -m "YouTube sign-in check $(date -u '+%F %H:%M')"
             git pull --rebase
