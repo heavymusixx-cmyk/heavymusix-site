@@ -27,10 +27,10 @@
     'html.hmd,html.hmd body{overflow:hidden}html.hmd:not(.hmd-on){background:#0a0506}html.hmd:not(.hmd-on) body{visibility:hidden}' +   // nothing shows before the doors do
     '#hmd{position:fixed;inset:0;z-index:99991;overflow:hidden;cursor:pointer}' +
     '#hmd .sh{position:absolute;inset:0;background:radial-gradient(60% 45% at 50% 38%,rgba(var(--glow,209,22,31),.5),transparent),rgba(0,0,0,.6)}' +
-    '#hmd .dr{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;will-change:transform}' +
+    '#hmd .dr{position:absolute;top:0;bottom:0;width:calc(50% + 1px);overflow:hidden;will-change:transform}' +
     '#hmd.go .dl{box-shadow:inset -3px 0 var(--holb,var(--blood-hot)),0 0 60px #000}#hmd.go .dr2{box-shadow:inset 3px 0 var(--holb,var(--blood-hot)),0 0 60px #000}' +   // no seam line while the logo is read (owner, Dec 18, 2026); it shows once he starts pushing
-    '#hmd .dl{left:0;background:linear-gradient(90deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol2,#0d0809))}' +
-    '#hmd .dr2{right:0;background:linear-gradient(270deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol2,#0d0809))}' +
+    '#hmd .dl{left:0;background:linear-gradient(90deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +   // the doors meet in one smooth color: no dark crack down the middle (owner, Dec 18, 2026)
+    '#hmd .dr2{right:0;background:linear-gradient(270deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +
     'html:not([data-skin=christmas]):not([data-skin=newyear]):not([data-skin=valentine]):not([data-skin=stpatrick]):not([data-skin=july4]):not([data-skin=halloween]):not([data-skin=thanksgiving]) #hmd .dr::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}' +
     '#hmd .st{position:absolute;top:0;width:100vw;height:84px;background:var(--strip,none) 0 0/auto 84px repeat-x}#hmd .st.b{top:auto;bottom:0}#hmd .dl .st{left:0}#hmd .dr2 .st{right:0}' +
     '#hmd canvas{position:absolute;pointer-events:none}';
