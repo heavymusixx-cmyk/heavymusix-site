@@ -33,13 +33,18 @@
     '#hmd .dr2{right:0;background:linear-gradient(270deg,var(--hol2,#0d0809),var(--hol1,var(--blood)) 55%,var(--hol1,var(--blood)))}' +
     'html:not([data-skin=christmas]):not([data-skin=newyear]):not([data-skin=valentine]):not([data-skin=stpatrick]):not([data-skin=july4]):not([data-skin=halloween]):not([data-skin=thanksgiving]) #hmd .dr::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}' +
     '#hmd .st{position:absolute;top:0;width:100vw;height:84px;background:var(--strip,none) 0 0/auto 84px repeat-x}#hmd .st.b{top:auto;bottom:0}#hmd .dl .st{left:0}#hmd .dr2 .st{right:0}' +
-    '#hmd canvas{position:absolute;pointer-events:none}';
+    '#hmd canvas{position:absolute;pointer-events:none}' +
+    // the shock flash (owner, Dec 18, 2026: "a big shock eye catching flash", "first a flash, wall shows up"): ONE burst of light, then the wall appears out of it, plus a jolt.
+    // One flash only, well under the 3-flashes-a-second accessibility limit; never shown with reduced motion (the doors skip entirely).
+    '#hmd .fl{position:absolute;inset:0;opacity:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle at 50% 46%,#fff 0,#fff 30%,rgba(var(--glow,209,22,31),.95) 62%,rgba(var(--glow,209,22,31),.6) 100%)}' +
+    '#hmd .fl{opacity:1}#hmd .fl.on{animation:hmdf .7s ease-out forwards}@keyframes hmdf{0%,12%{opacity:1}100%{opacity:0}}' +
+    '#hmd.bang{animation:hmdj .32s ease-out}@keyframes hmdj{0%,100%{transform:none}20%{transform:translate(-7px,4px)}45%{transform:translate(6px,-5px)}70%{transform:translate(-3px,2px)}}';
   document.head.appendChild(css); D.classList.add('hmd');
 
   var logo = new Image(); logo.src = 'images/doors/logo.webp';
   var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto';
   v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = 'images/doors/' + skin + '.mp4'; v.load();
-  var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0, holdEnd = 0, kicked = false, bad = false;
+  var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0, holdEnd = 0, kicked = false, flashed = false, bad = false;
   var safety = setTimeout(end, 9000 + HOLD);                                    // whatever happens, the page is free
 
   function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
@@ -78,7 +83,7 @@
   function build(){
     if (done) return;
     root = document.createElement('div'); root.id = 'hmd'; root.setAttribute('aria-hidden', 'true');
-    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="lg" aria-hidden="true"></canvas><canvas class="him" aria-hidden="true"></canvas>';
+    root.innerHTML = '<div class="sh"></div><div class="dr dl"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><div class="dr dr2"><div class="st"></div><div class="st b"></div><canvas aria-hidden="true"></canvas></div><canvas class="lg" aria-hidden="true"></canvas><div class="fl"></div><canvas class="him" aria-hidden="true"></canvas>';
     document.body.insertBefore(root, document.body.firstChild); D.classList.add('hmd-on');
     L = root.querySelector('.dl'); R = root.querySelector('.dr2'); lc = [L.querySelector('canvas'), R.querySelector('canvas'), root.querySelector('.lg')]; cv = root.querySelector('.him');
     cv.width = 540; cv.height = 960; webgl(); size(); addEventListener('resize', size);
@@ -97,7 +102,8 @@
   function key(e){ if (e.key === 'Escape') end(); }
   function tick(n){
     if (done) return; raf = requestAnimationFrame(tick);
-    if (!holdEnd && (logo.naturalWidth || n - start > 1500)) holdEnd = n + HOLD;   // the hold starts once the logo is on the doors
+    if (!flashed && (logo.naturalWidth || n - start > 1500)) { flashed = true; root.querySelector('.fl').classList.add('on'); root.classList.add('bang'); }   // the flash comes first, the wall appears out of it (owner, Dec 18, 2026)
+    if (!holdEnd && (logo.naturalWidth || n - start > 1500)) holdEnd = n + HOLD + 500;   // + the flash fading, so the logo still gets its full time to be read   // the hold starts once the logo is on the doors
     if (!kicked && holdEnd && n >= holdEnd) kick();
     var T = own ? .9 + (n - own) / 1000 : v.currentTime, t = T < 1.5 ? .3 + T * 1.467 : 2.5 + (T - 1.5), half = root.C / 2, rip = Math.pow(cl((t - 2.12) / .38), 2);
     if (own && T > 2.1) return end();
