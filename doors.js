@@ -1,6 +1,6 @@
 /* The doors (owner, Dec 16, 2026: "go ahead and update the site with those openings using new skins").
    Every time someone arrives at the home page, the HeavyMusix character forces the doors open onto the site
-   in the current skin (about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. Already inside
+   in the current skin (a short hold on the logo, then about 3 seconds). Owner, Dec 16, 2026: "Always come up", a tap sends him away. Already inside
    the site (tapping the logo, a menu link or Back) goes straight to the home page, no doors (owner, Dec 2026).
    - Runs in <head> so the doors cover the page before it paints. Home page only, full page loads only.
    - No Skip button (owner, Dec 2026: "No skip. It's really fast"); a tap anywhere or Esc still ends it. Never shown with reduced motion or data saver.
@@ -10,6 +10,7 @@
    Preview any time: heavymusix.com/?doors=1 (add &skin=halloween and so on). Turn it all off: set ON to false. */
 (function(){
   var ON = true;
+  var HOLD = 1300;   // owner, Dec 18, 2026: a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
@@ -37,8 +38,8 @@
   var logo = new Image(); logo.src = 'images/doors/logo.webp';
   var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto';
   v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = 'images/doors/' + skin + '.mp4'; v.load();
-  var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0;
-  var safety = setTimeout(end, 9000);                                    // whatever happens, the page is free
+  var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0, holdEnd = 0, kicked = false, bad = false;
+  var safety = setTimeout(end, 9000 + HOLD);                                    // whatever happens, the page is free
 
   function cl(x){ return x < 0 ? 0 : x > 1 ? 1 : x; }
   function ss(x){ x = cl(x); return x * x * (3 - 2 * x); }
@@ -79,16 +80,21 @@
     cv.width = 540; cv.height = 960; webgl(); size(); addEventListener('resize', size);
     root.addEventListener('click', end); document.addEventListener('keydown', key);
     start = performance.now(); raf = requestAnimationFrame(tick);
-    if (gl){
-      var go = function(){ if (own || done || !v.paused) return; var p = v.play(); if (p && p.catch) p.catch(function(){ own = own || performance.now(); }); };
-      if (v.readyState >= 3) go(); else v.addEventListener('canplay', go, {once: true});
-      v.addEventListener('error', function(){ own = own || performance.now(); }); v.addEventListener('ended', end);
-      setTimeout(function(){ if (!v.currentTime) { own = own || performance.now(); v.pause(); } }, 2600);     // slow connection: open without him
-    } else own = performance.now();
+    if (gl){ v.addEventListener('error', fail); v.addEventListener('ended', end); }
+  }
+  function fail(){ if (kicked) own = own || performance.now(); else bad = true; }
+  function kick(){                                                       // the hold is over: he forces the doors
+    kicked = true;
+    if (!gl || bad) { own = performance.now(); return; }
+    var go = function(){ if (own || done || !v.paused) return; var p = v.play(); if (p && p.catch) p.catch(fail); };
+    if (v.readyState >= 3) go(); else v.addEventListener('canplay', go, {once: true});
+    setTimeout(function(){ if (!v.currentTime) { fail(); v.pause(); } }, 2600);     // slow connection: open without him
   }
   function key(e){ if (e.key === 'Escape') end(); }
   function tick(n){
     if (done) return; raf = requestAnimationFrame(tick);
+    if (!holdEnd && (logo.naturalWidth || n - start > 1500)) holdEnd = n + HOLD;   // the hold starts once the logo is on the doors
+    if (!kicked && holdEnd && n >= holdEnd) kick();
     var T = own ? .9 + (n - own) / 1000 : v.currentTime, t = T < 1.5 ? .3 + T * 1.467 : 2.5 + (T - 1.5), half = root.C / 2, rip = Math.pow(cl((t - 2.12) / .38), 2);
     if (own && T > 2.1) return end();
     var p = own ? 0 : .05 * ss((t - .35) / .4) + .16 * ss((t - 1) / .25) + .2 * ss((t - 1.5) / .25);
