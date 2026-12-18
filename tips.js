@@ -207,7 +207,27 @@ var TIPS = [
   {id:"r13", cat:"run", added:"2026-12-11", title:"Give everyone their own login",
    text:"One shared password for the band's socials, distributor and email means one phishing text can lock everyone out, and an ex-member keeps the keys. Where a service offers team access, invite each member with their own login and only the access they need. Turn on two-step verification everywhere, and remove people the day they leave the band."},
   {id:"t14", cat:"tour", added:"2026-12-11", title:"Send a day sheet the night before",
-   text:"The night before each show, send the band one message with everything: leave time, drive time, load-in, soundcheck, doors, set time, the venue address and day-of contact, parking, where you're sleeping and the pay deal. Pin it in the band chat. Nobody asks the same question ten times, and nobody shows up late with the wrong time."}
+   text:"The night before each show, send the band one message with everything: leave time, drive time, load-in, soundcheck, doors, set time, the venue address and day-of contact, parking, where you're sleeping and the pay deal. Pin it in the band chat. Nobody asks the same question ten times, and nobody shows up late with the wrong time."},
+
+  {id:"p13", cat:"protect", added:"2026-12-18", title:"Song stolen? Copyright small claims costs $100",
+   text:"The US Copyright Claims Board handles infringement cases worth up to $30,000 total, without federal court. Filing costs $100 ($40 to file, $60 more if the other side doesn't opt out), and you don't need a lawyer. You do need a registration or a pending application for the song, and the other side can opt out. Talk to a music lawyer about your own case.",
+   src:"Copyright Claims Board (ccb.gov), US Copyright Office, Haynes Boone"},
+  {id:"s13", cat:"save", added:"2026-12-18", title:"Owe tax on band pay? Mark January 15",
+   text:"If nobody withholds tax from your show pay or merch money, the IRS generally expects estimated payments once you expect to owe $1,000 or more for the year. The last payment for 2026 is due January 15, 2027, and paying short can bring a penalty even if you get a refund later. Set aside a slice of every payout, and ask a tax pro what applies to you.",
+   src:"IRS (Estimated tax FAQ), Kiplinger"},
+  {id:"m14", cat:"make", added:"2026-12-18", title:"Let Bandcamp fans pay more than your price",
+   text:"When you price a release on Bandcamp, leave on the option that lets fans pay more if they want. Bandcamp says plenty of buyers do, which lifts your average sale without raising the price for anyone. Set a fair, simple price, then thank the fans who chip in extra in your next post.",
+   src:"Bandcamp help center, Roland, Orphiq"},
+  {id:"b14", cat:"shows", added:"2026-12-18", title:"Ask the sound tech for a board recording",
+   text:"Before soundcheck, hand the sound tech a USB drive and ask if they can record the board mix of your set, and tip them if they do. It costs almost nothing and shows you the tempo drift, sloppy endings and weak spots to fix at rehearsal. It won't sound like a record, so use it to practice and share only the clips that hold up."},
+  {id:"p14", cat:"protect", added:"2026-12-18", title:"Never pay for guaranteed streams",
+   text:"Services that sell guaranteed streams or paid playlist spots break Spotify's rules. When Spotify flags fake plays, it can withhold royalties and pull your music, and it charges distributors a fee per flagged track that some pass straight to the band. Your distributor can take songs down or close your account. Spend that money on shows, merch and your email list instead.",
+   src:"Spotify for Artists support, TuneCore support, SoundCloud help"},
+  {id:"s14", cat:"save", added:"2026-12-18", title:"Check the library before you book a studio",
+   text:"Some public libraries run recording studios that cardholders can book free or at a low rate, with good mics, interfaces and recording software. Expect limits, like a few hours a month, and bring your own drive, since files can be wiped after each session. Use those hours for demos and vocal takes, and save paid studio time for the parts that need it.",
+   src:"Chattanooga Public Library, Brooklyn Public Library, Westport Library"},
+  {id:"b15", cat:"shows", added:"2026-12-18", title:"Don't overplay your hometown",
+   text:"If local fans can see you every weekend, they skip this one and plan to catch the next. Space out your hometown shows, play nearby towns in between, and make each local date feel like an event with a strong bill and a new song or new merch. Bookers notice when your draw grows instead of thinning out."}
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
