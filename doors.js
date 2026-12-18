@@ -10,7 +10,7 @@
    Preview any time: heavymusix.com/?doors=1 (add &skin=halloween and so on). Turn it all off: set ON to false. */
 (function(){
   var ON = true;
-  var HOLD = 1500;   // owner, Dec 18, 2026: a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
+  var HOLD = 1800;   // owner, Dec 18, 2026: a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
