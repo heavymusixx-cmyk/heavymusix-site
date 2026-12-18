@@ -2,7 +2,7 @@ name: Radio Show builder
 
 on:
   schedule:
-    - cron: "20 10 * * *"    # 5:20 AM Eastern, right after the morning stories and headlines (Eastern Standard Time; use 9 in summer)
+    - cron: "20 2-22/4 * * *"    # every 4 hours, including 5:20 AM Eastern right after the morning stories (owner, Dec 18, 2026: playlist adds and removals reach the site the same day)
   workflow_dispatch: {}      # run it by hand from the Actions tab
 
 permissions:
@@ -21,7 +21,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Read the playlist as the owner sees it (read-only; owner, Dec 18, 2026, "Anything I add on my playlist should be on the radio", "Anything I remove should not be in player or site")
+        continue-on-error: true
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          pip install --quiet google-api-python-client google-auth
+          python rotator/list_playlist.py --out "$RUNNER_TEMP/owner_view.json"
       - name: Build episodes, song list and band directory
+        env:
+          OWNER_VIEW: ${{ runner.temp }}/owner_view.json
         run: python scripts/show.py
       - name: Install picture maker
         run: pip install --quiet pillow

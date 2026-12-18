@@ -315,6 +315,28 @@ def main():
     try:
         raw = read_playlist(PLAYLIST)
         print(f"Playlist read: {len(raw)} videos")
+        # Owner, Dec 18, 2026: "Anything I add on my playlist should be on the radio" and "Anything I remove should
+        # not be in player or site". YouTube hides some songs from visitors who are not signed in (e.g. its music-only
+        # "- Topic" versions), so each run also reads the playlist as the signed-in owner (rotator/list_playlist.py,
+        # into OWNER_VIEW) and adds every song there that can play on the site. Only a copy made in the last 2 hours
+        # (this run) is used, so a song taken off the playlist is never brought back from an older list.
+        try:
+            own = json.load(open(os.environ.get("OWNER_VIEW") or os.path.join("rotator", "playlist_items.json"), encoding="utf-8"))
+            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.strptime(own["checked_utc"], "%Y-%m-%d %H:%M").replace(tzinfo=dt.timezone.utc)
+            if age < dt.timedelta(hours=2):
+                have = {x["v"] for x in raw}
+                extra = [{"v": x["v"], "t": x["t"], "c": x["c"]} for x in own["songs"] if x.get("site_ok") and x["v"] and x["v"] not in have]
+                listed = {x["v"] for x in own["songs"]}
+                gone = [x for x in raw if x["v"] not in listed]
+                if gone and len(listed) > 50:   # the owner's view is the truth: anything not on it is off the radio
+                    raw = [x for x in raw if x["v"] in listed]
+                    print(f"Songs no longer on the playlist, left off: {len(gone)}")
+                raw += extra
+                print(f"Songs added from the owner's view of the playlist: {len(extra)}")
+            else:
+                print("Owner's view of the playlist is not from this run; using the public view only")
+        except (OSError, ValueError, KeyError) as e:
+            print(f"Owner's view of the playlist not available ({e})")
     except Exception as e:
         print(f"Could not read playlist ({e}); keeping the saved catalog")
         raw = None

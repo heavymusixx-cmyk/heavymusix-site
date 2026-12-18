@@ -3,6 +3,7 @@ name: YouTube sign-in check
 # Checks that the YT_TOKEN secret signs in as the HeavyMusix YouTube channel.
 # Read-only: never touches the playlist. Writes the result (no secrets) to
 # rotator/signin_check.json so Claude and the caretaker can see it.
+# Also writes rotator/playlist_items.json (list_playlist.py).
 # Runs by hand from the Actions tab, whenever rotator/signin_check_request.txt changes,
 # and every Monday as an early warning.
 on:
@@ -55,34 +56,6 @@ jobs:
               out["ok"] = "heavymusix" in name.lower().replace(" ", "")
               if not out["ok"]:
                   out["error"] = "Signed in, but not as the HeavyMusix channel"
-              else:
-                  # Read-only list of every song in HeavyMusix Radio as the signed-in owner sees it (owner, Dec 18, 2026:
-                  # new songs were not reaching the site). The site's own reader sees the playlist like a visitor who is
-                  # not signed in, and YouTube hides some songs there; this shows which ones and why. About 40 quota units.
-                  yt = build("youtube", "v3", credentials=creds)
-                  pl = open("rotator/playlist.txt").read().split("list=")[1].split("&")[0].strip()
-                  rows, tok = [], None
-                  while True:
-                      r = yt.playlistItems().list(part="snippet,status", playlistId=pl, maxResults=50, pageToken=tok).execute()
-                      for it in r["items"]:
-                          sn = it["snippet"]
-                          rows.append({"v": sn.get("resourceId", {}).get("videoId", ""), "t": sn.get("title", ""),
-                                       "c": sn.get("videoOwnerChannelTitle", ""), "added": sn.get("publishedAt", "")[:10],
-                                       "privacy": (it.get("status") or {}).get("privacyStatus", "")})
-                      tok = r.get("nextPageToken")
-                      if not tok:
-                          break
-                  info2 = {}
-                  ids = [x["v"] for x in rows if x["v"]]
-                  for i in range(0, len(ids), 50):
-                      for v in yt.videos().list(part="status,contentDetails", id=",".join(ids[i:i + 50])).execute().get("items", []):
-                          info2[v["id"]] = {"embeddable": v["status"].get("embeddable"), "privacy": v["status"].get("privacyStatus"),
-                                            "age": (v.get("contentDetails", {}).get("contentRating") or {}).get("ytRating") == "ytAgeRestricted",
-                                            "blocked": ((v.get("contentDetails", {}).get("regionRestriction") or {}).get("blocked") or [])[:5]}
-                  for x in rows:
-                      x.update(info2.get(x["v"], {"gone": True}))
-                  json.dump({"checked_utc": out["checked_utc"], "songs": rows}, open("rotator/playlist_items.json", "w"), indent=0, ensure_ascii=False)
-                  out["playlist_songs"] = len(rows)
           except Exception as e:
               msg = str(e)
               for key in ("client_secret", "refresh_token", "token"):
@@ -93,6 +66,11 @@ jobs:
           json.dump(out, open("rotator/signin_check.json", "w"), indent=1)
           print(json.dumps(out))
           PY
+      - name: List every playlist song as the owner sees it (read-only; the site uses it so no song is missed)
+        continue-on-error: true
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: python rotator/list_playlist.py
       - name: Save the result
         run: |
           git config user.name "HeavyMusix Playlist Bot"
