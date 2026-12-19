@@ -1,0 +1,80 @@
+"""Daily visitor count from GoatCounter (owner, Dec 18, 2026).
+
+Reads yesterday's numbers (Arizona time) with the read-only GOATCOUNTER_TOKEN
+("Read statistics" only) and writes reports/visitors.json on the "reports" branch:
+HeavyMusix visitors, AZMusix visitors (pages under /azmusix/) and the top pages.
+The owner's own visits are left out by GoatCounter itself (his home IP is on the
+ignore list and his browsers are switched off with #toggle-goatcounter).
+"""
+import datetime as dt
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+SITE = "https://heavymusix.goatcounter.com"
+AZ = dt.timezone(dt.timedelta(hours=-7))  # Arizona: no daylight saving
+OUT = os.environ.get("OUT", "visitors.json")
+
+
+def api(path, **params):
+    url = SITE + "/api/v0/" + path + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={
+        "Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"],
+        "Content-Type": "application/json",
+    })
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def main():
+    day = (dt.datetime.now(AZ) - dt.timedelta(days=1)).date()
+    start = dt.datetime.combine(day, dt.time(0), AZ).astimezone(dt.timezone.utc)
+    end = start + dt.timedelta(hours=23, minutes=59, seconds=59)
+    rng = {"start": start.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
+
+    total = api("stats/total", **rng)
+    page = api("stats/hits", limit=100, **rng)
+    hits = [h for h in page.get("hits", []) if not h.get("event")]
+
+    az = [h for h in hits if str(h.get("path", "")).startswith("/azmusix")]
+    hm = [h for h in hits if h not in az]
+    count = lambda hs: sum(int(h.get("count", 0)) for h in hs)
+    top = sorted(hm, key=lambda h: -int(h.get("count", 0)))[:5]
+
+    row = {
+        "date": day.isoformat(),
+        "all_visitors": int(total.get("total", count(hits))),
+        "heavymusix_visitors": count(hm),
+        "azmusix_visitors": count(az),
+        "top_pages": [{"path": h.get("path"), "title": h.get("title", ""), "visitors": int(h.get("count", 0))} for h in top],
+        "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+    }
+
+    hist = []
+    if os.path.exists(OUT):
+        try:
+            hist = json.load(open(OUT))
+        except Exception:
+            hist = []
+    hist = [r for r in hist if r.get("date") != row["date"]] + [row]
+    hist = sorted(hist, key=lambda r: r["date"])[-120:]
+    json.dump(hist, open(OUT, "w"), indent=1)
+    print(json.dumps(row, indent=1))
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write(f"### Visitors {row['date']} (Arizona)\n\nHeavyMusix: **{row['heavymusix_visitors']}** · "
+                    f"AZMusix: **{row['azmusix_visitors']}** · All: {row['all_visitors']}\n\n")
+            for t in row["top_pages"]:
+                f.write(f"- {t['path']}: {t['visitors']}\n")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except urllib.error.HTTPError as e:
+        print("GoatCounter answered", e.code, e.read()[:300])
+        sys.exit(1)
