@@ -218,6 +218,23 @@ try:
 except FileNotFoundError:
     notes.append("Robot run list not available here (no gh).")
 
+# 9b. Did every connected social account get the latest post? A later "nothing to do" run
+# counts as a success above, so read the post log itself (Dec 19, 2026: Facebook missed posts unseen).
+try:
+    posted = json.load(open("social/posted.json", encoding="utf-8"))
+    keys = sorted(posted)[-6:]
+    if keys:
+        plats = ("facebook", "instagram", "threads", "bluesky", "discord")
+        recent = {p for k in keys for p in plats if p in posted[k]}
+        missed = sorted(p for p in recent if p not in posted[keys[-1]])
+        if missed:
+            problems.append(f"Auto-post: {', '.join(missed)} missed the latest post ({keys[-1]}) but posted in the days before. "
+                            "Check the newest Auto-post run log for the platform's own reason.")
+        else:
+            notes.append(f"Latest social post ({keys[-1]}) reached: {', '.join(sorted(recent)) or 'none'}.")
+except (FileNotFoundError, ValueError) as e:
+    notes.append(f"social/posted.json could not be read ({e}).")
+
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",
