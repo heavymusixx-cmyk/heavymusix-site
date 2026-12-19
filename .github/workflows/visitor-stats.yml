@@ -3,13 +3,14 @@ name: Visitor stats
 # Every morning: yesterday's visitors (Arizona time) for HeavyMusix and AZMusix from GoatCounter,
 # with the owner's own visits left out. Saved to reports/visitors.json on the "reports" branch
 # (not part of the website) for the daily report. Added Dec 18, 2026 (owner's request).
+# Also the Facebook Page numbers (followers, reach, engagement) in facebook.json, read only.
 on:
   schedule:
     - cron: "7 13 * * *"   # 6:07 AM Arizona
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [".github/workflows/visitor-stats.yml", "scripts/visitor_stats.py"]
+    paths: [".github/workflows/visitor-stats.yml", "scripts/visitor_stats.py", "scripts/facebook_stats.py"]
 
 permissions:
   contents: write
@@ -32,11 +33,17 @@ jobs:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
           OUT: rep/visitors.json
         run: python scripts/visitor_stats.py
+      - name: Read yesterday's Facebook numbers
+        continue-on-error: true
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          OUT: rep/facebook.json
+        run: python scripts/facebook_stats.py
       - name: Save
         run: |
           cd rep
           git config user.name "HeavyMusix Bot"
           git config user.email "heavymusixx@gmail.com"
-          git add visitors.json
+          git add visitors.json facebook.json 2>/dev/null || git add visitors.json
           git diff --cached --quiet || git commit -m "Visitor stats $(date -u +%F)"
           git push origin reports
