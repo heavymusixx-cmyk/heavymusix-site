@@ -1525,8 +1525,14 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour": [
+   {
+    "d": "2027-08-07",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Bloodstock Open Air"
+   }
+  ],
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-12-08",
   "official": "https://www.facebook.com/TheZenithPassage",
   "official_ok": true
@@ -4343,8 +4349,14 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour": [
+   {
+    "d": "2027-08-08",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Bloodstock Open Air"
+   }
+  ],
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official": "https://www.crisixband.com",
   "official_ok": true
@@ -14633,7 +14645,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official": "https://www.moshoholics.com",
   "official_ok": true
@@ -17308,7 +17320,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/OphidianI",
   "official_ok": true
@@ -22063,7 +22075,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -24453,7 +24465,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-09"
  },
@@ -26196,7 +26208,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official": "https://spiritworldprophet.com/",
   "official_ok": true
@@ -30372,14 +30384,8 @@
     "m_tried": "2026-12-09"
    }
   ],
-  "tour": [
-   {
-    "d": "2026-12-04",
-    "city": "Colorado Springs, CO",
-    "venue": "Black Sheep"
-   }
-  ],
-  "tour_checked": "2026-11-30",
+  "tour": [],
+  "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-09"
  },
@@ -37394,13 +37400,302 @@
  },
  "immolation": {
   "name": "Immolation",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Yonkers",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Immolation crawled out of Yonkers, New York, where guitarist Robert Vigna co-founded a band called Rigor Mortis in 1986 and renamed it Immolation once bassist and growler Ross Dolan joined in 1988. Their 1991 debut Dawn of Possession is still named among the most important death metal records ever made. Vigna's twisted, unpredictable riffs and Dolan's cavernous roar became the band's signature across a dozen albums, from Close to a World Below to Majesty and Decay and Atonement. Drummer Steve Shalaty has pounded the kit since 2003, and Descent landed on Nuclear Blast in 2026. Dark, heavy and relentless, four decades on.",
+  "songs": 1,
+  "country_checked": "2026-12-19",
+  "albums": [
+   {
+    "t": "Dawn of Possession",
+    "y": 1991,
+    "rd": "1991-07-16",
+    "top": true,
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Thomas Wilkinson",
+      "r": "guitar"
+     },
+     {
+      "n": "Craig Smilowski",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Here in After",
+    "y": 1996,
+    "rd": "1996-02-13",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Thomas Wilkinson",
+      "r": "guitar"
+     },
+     {
+      "n": "Craig Smilowski",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Failures for Gods",
+    "y": 1999,
+    "rd": "1999-06-01",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Thomas Wilkinson",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Hernandez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Close to a World Below",
+    "y": 2000,
+    "rd": "2000-11-07",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Thomas Wilkinson",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Hernandez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Unholy Cult",
+    "y": 2002,
+    "rd": "2002-10-28",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Taylor",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Hernandez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Harnessing Ruin",
+    "y": 2005,
+    "rd": "2005-02-05",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Taylor",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Shadows in the Light",
+    "y": 2007,
+    "rd": "2007-05-08",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Taylor",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Majesty and Decay",
+    "y": 2010,
+    "rd": "2010-03-09",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Taylor",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Kingdom of Conspiracy",
+    "y": 2013,
+    "rd": "2013-05-10",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Taylor",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Atonement",
+    "y": 2017,
+    "rd": "2017-02-24",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Bouks",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Acts of God",
+    "y": 2022,
+    "rd": "2022-02-18",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Bouks",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Descent",
+    "y": 2026,
+    "rd": "2026-04-10",
+    "m": [
+     {
+      "n": "Ross Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Robert Vigna",
+      "r": "guitar"
+     },
+     {
+      "n": "Alex Bouks",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Shalaty",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-10",
+    "city": "Philadelphia, PA",
+    "venue": "Decibel Metal & Beer Fest"
+   }
+  ],
+  "tour_checked": "2026-12-19",
+  "official_tried": "2026-12-19"
  }
 }
