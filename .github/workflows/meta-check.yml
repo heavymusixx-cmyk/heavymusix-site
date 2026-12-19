@@ -1,0 +1,32 @@
+name: Facebook key check (read only)
+# Reads the Page name and whether the key expires. Never posts. Never prints the key.
+on:
+  workflow_dispatch: {}
+  push:
+    paths: [".github/workflows/meta-check.yml"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check
+        env:
+          T: ${{ secrets.META_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, datetime
+          t = os.environ["T"].strip()
+          def get(path, **q):
+              q["access_token"] = t
+              try:
+                  with urllib.request.urlopen("https://graph.facebook.com/v21.0/" + path + "?" + urllib.parse.urlencode(q), timeout=30) as r:
+                      return json.loads(r.read())
+              except urllib.error.HTTPError as e:
+                  return json.loads(e.read() or b"{}")
+          me = get("me", fields="id,name,followers_count,fan_count")
+          print("Speaks as:", me.get("name"), "| id:", me.get("id"), "| error:", (me.get("error") or {}).get("message"))
+          d = get("debug_token", input_token=t).get("data", {})
+          exp = d.get("expires_at")
+          print("Type:", d.get("type"), "| valid:", d.get("is_valid"), "| expires:", "NEVER" if exp == 0 else (datetime.datetime.utcfromtimestamp(exp).isoformat() if exp else exp))
+          print("Data access until:", datetime.datetime.utcfromtimestamp(d["data_access_expires_at"]).date() if d.get("data_access_expires_at") else "n/a")
+          print("Permissions:", ", ".join(sorted(d.get("scopes", []))))
+          PY
