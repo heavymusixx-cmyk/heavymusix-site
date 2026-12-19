@@ -3424,7 +3424,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Sepultura came roaring out of Belo Horizonte, Minas Gerais, in 1984, with brothers Max and Igor Cavalera at the core of the early lineup alongside bassist Paulo Jr. Beneath the Remains in 1989 and Arise in 1991 put a Brazilian band at the front of the world's fastest, angriest metal. Chaos A.D. and Roots then slowed the tempo and dug in, mixing pounding Brazilian percussion into crushing riffs. With Derrick Green on the mic from Against onward and Andreas Kisser on lead guitar, they cut 15 studio albums through Quadra in 2020, then played their final show in Sao Paulo on November 7, 2026.",
-  "songs": 3,
+  "songs": 4,
   "albums": [
    {
     "t": "Morbid Visions",
@@ -6348,7 +6348,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Psycroptic were born in Hobart, Tasmania in 1999, built around brothers Joe Haley on guitar and Dave Haley on drums. Joe writes riffs that twist and spiral at insane speed, and Dave's drumming is a precision blast machine. Jason Peppiatt has roared up front since 2005, with Todd Stern on bass since 2015. Records like The Scepter of the Ancients and Ob(Servant) carried them from the bottom of the world to stages across the globe, and Nuclear Blast and Prosthetic came calling. In 2026 they joined Metal Blade with The Pulse of Annihilation. Fast, tight and furious, they prove brains and brutality can share a stage.",
-  "songs": 2,
+  "songs": 3,
   "albums": [
    {
     "t": "The Isle of Disenchantment",
@@ -8821,7 +8821,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Gojira formed in 1996 in Ondres, a small town in southwest France near Bayonne, first playing as Godzilla before taking the name Gojira in 2001. Brothers Joe Duplantier on vocals and guitar and Mario Duplantier on drums drive the band, with Christian Andreu on guitar and Jean-Michel Labadie on bass. From Mars to Sirius won over critics in 2005, The Way of All Flesh kept climbing, and Magma in 2016 broke them to a far bigger audience. Their sound is massive and precise: pick-scraping riffs, machine-gun drumming and lyrics with the planet itself on their mind. Fortitude followed in 2021, and in 2027 they open for System of a Down at the Rose Bowl.",
-  "songs": 13,
+  "songs": 14,
   "albums": [
    {
     "t": "Terra Incognita",
@@ -15112,7 +15112,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Dying Fetus crawled out of Upper Marlboro, Maryland, in 1991. Guitarist and vocalist John Gallagher started it with bassist and vocalist Jason Netherton, and Gallagher has steered the band ever since, stacking bone-snapping grooves on top of fast, technical riffing and a two-pronged vocal assault of deep growls and harsher roars. Purification Through Violence, Killing on Adrenaline and Destroy the Opposition built their name in the underground. Descend into Depravity and Reign Supreme on Relapse made them a fixture at the heavy end of the scene. Make Them Beg for Death arrived in 2023, and they're still hammering stages across North America.",
-  "songs": 9,
+  "songs": 13,
   "albums": [
    {
     "t": "Purification Through Violence",
@@ -25709,7 +25709,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Crypta formed in São Paulo, Brazil, in 2019, after bassist and vocalist Fernanda Lira and drummer Luana Dametto left Nervosa. Guitarist Tainá Bergamaschi has been there from the start, and Victoria Villarreal joined as the band's permanent second guitarist in April 2026. Their debut Echoes of the Soul (2021) came out on Napalm Records. Shades of Sorrow (2023) widened the attack, and the 2026 single A Portrait of Decay opens a new chapter. The songs are dark, punishing and full of hooks, with Lira's throat-shredding growl over hammering drums and razor-sharp twin guitars.",
-  "songs": 5,
+  "songs": 6,
   "albums": [
    {
     "t": "Echoes of the Soul",
@@ -35493,7 +35493,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Monstrosity crawled out of Florida in 1990, built around founder and drummer Lee Harrison, the one member who has never left. Their 1992 debut Imperial Doom put George \"Corpsegrinder\" Fisher on the mic, and Millennium and In Dark Purity kept the band grinding through the '90s. Singers and guitarists came and went across Rise to Power, Spiritual Apocalypse and The Passage of Existence, but the assault never softened. In 2026 they returned on Metal Blade with Screams From Beneath the Surface, their first album in seven years, with original bassist Mark Van Erp back and Ed Webb on vocals. Think thick, churning riffs and drums like artillery.",
-  "songs": 1,
+  "songs": 2,
   "albums": [
    {
     "t": "Imperial Doom",
@@ -36739,7 +36739,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Nervosa started in Brazil in 2010, when guitarist Prika Amaral teamed up with drummer Fernanda Terra, and Amaral has been the engine ever since. Victim of Yourself (2014) and Agony (2016) were raw, rapid attacks from a three-piece that sounded like an army, with Fernanda Lira on bass and vocals and Pitchu Ferraz on drums. Members came and went, but Amaral kept rebuilding, and on Jailbreak (2023) she stepped up to the microphone herself while still handling guitar. Slave Machine, their sixth album, followed in April 2026 on Napalm Records. Sharp riffs, zero patience, no brakes. If your neck still works after one of their songs, play it again.",
-  "songs": 4,
+  "songs": 6,
   "official": "https://www.nervosaofficial.com",
   "official_ok": true,
   "tour": [
@@ -37383,6 +37383,17 @@
  },
  "execution": {
   "name": "Execution",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "immolation": {
+  "name": "Immolation",
   "city": "",
   "region": "",
   "country": "",
