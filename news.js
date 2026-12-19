@@ -1876,7 +1876,7 @@ var NEWS = [
     tag: "Coming soon",
     title: "Band Survival Kit: an animated series for unsigned bands",
     text: [
-      "Update, December 7, 2026: plans changed for the better. The cartoon is parked, and Band Survival Kit is now short, fun videos hosted by Heavy, about a minute each.",
+      "Update, December 2026: plans changed for the better. Band Survival Kit is now short, fun videos, about 3 minutes each, that teach one real piece of the business at a time.",
       "Band Survival Kit is made for metal bands, packed with truth nuggets about the music business.",
       "Each episode takes on one real problem bands run into, from money and contracts to booking and not getting ripped off, and comes with a free checklist right here on the site.",
       "The first episodes are almost ready."
