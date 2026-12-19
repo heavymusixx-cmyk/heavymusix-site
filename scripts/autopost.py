@@ -6,7 +6,7 @@ Text comes from social/queue.json (written by the morning content task) when it 
 otherwise it is built from news.js / history.js. Each platform is skipped quietly until its secrets exist:
   THREADS_TOKEN (+ THREADS_USER_ID, optional) (Threads API)
   IG_USER_ID + META_PAGE_TOKEN             (Instagram professional account linked to the Facebook Page)
-  FB_PAGE_ID + META_PAGE_TOKEN             (Facebook Page)
+  META_PAGE_TOKEN (+ FB_PAGE_ID, optional)  (Facebook Page; a Page token posts as the Page)
 Never posts the same thing twice: social/posted.json remembers what went out."""
 import datetime, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -122,9 +122,10 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and img and "instagr
         results["instagram_error"] = str(e)[:300]
 
 # ---------- Facebook Page
-if os.getenv("META_PAGE_TOKEN") and os.getenv("FB_PAGE_ID") and "facebook" not in done:
-    try:
-        p = call(f"https://graph.facebook.com/v21.0/{os.environ['FB_PAGE_ID']}/feed",
+if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
+    try:   # a Page token speaks for the Page itself, so "me" works when FB_PAGE_ID isn't set
+        page = (os.getenv("FB_PAGE_ID") or "").strip() or "me"
+        p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
                  {"message": item["text"], "link": item["link"], "access_token": os.environ["META_PAGE_TOKEN"]})
         results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
     except Exception as e:
