@@ -14,6 +14,22 @@ import datetime, html, json, os, re, shutil, subprocess
 from email.utils import format_datetime
 from urllib.parse import quote
 
+
+def _playall_n(songs):
+    return sum(1 for s in songs if s["v"] not in UNPLAYABLE)
+
+
+def _playall_text(songs):
+    # Owner, Dec 18, 2026: make it plain this plays every song by the band, band only, then back to the radio.
+    n = _playall_n(songs)
+    return "Play their song" if n == 1 else f"Play all {n} songs"
+
+
+def _playall_aria(name, songs):
+    n = _playall_n(songs)
+    return f"Play {name}'s song" if n == 1 else f"Play all {n} {name} songs"
+
+
 def cut(s, n):
     """Shorten to n chars at a word boundary, with an ellipsis (no cut-off words)."""
     s = " ".join(str(s).split())
@@ -519,7 +535,7 @@ for key, b in bands.items():
   <p class="kicker">{'HeavyMusix Bloodline' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') and b.get('signed_up') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>
-  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}">&#9654;&#xFE0E; Play {esc(b["name"])}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
+  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}" aria-label="{esc(_playall_aria(b["name"], songs))}">&#9654;&#xFE0E; {esc(_playall_text(songs))}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
   <p>{esc(intro)}</p>
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <details class="listenbox"{' open' if len(songs) <= 3 else ''}><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> Listen: {len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</summary>
