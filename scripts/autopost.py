@@ -68,8 +68,16 @@ done = posted.get(key, {})
 
 def call(url, data):
     req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode(), method="POST")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:   # keep the platform's own reason (never includes the token)
+        try:
+            msg = json.loads(e.read()).get("error", {})
+            why = f"{msg.get('type', '')} {msg.get('code', '')}/{msg.get('error_subcode', '')}: {msg.get('message', '')}"
+        except Exception:
+            why = ""
+        raise RuntimeError(f"HTTP {e.code} {why}".strip()) from None
 
 
 def permalink(url):
