@@ -1,0 +1,33 @@
+name: Take down a Facebook post (by hand or by the complaint watcher)
+# Owner, Dec 19, 2026: "manage email in case someone does say something and adjust right away or take down if complaining".
+# Deletes ONE post or video from the HeavyMusix Facebook Page by its id. Instagram posts can't be deleted by robots
+# (Meta doesn't allow it); those go to the owner with steps. Never touches anyone else's page.
+on:
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: "Facebook post or video id (the number in the post link, e.g. 1501072919761452_1221... or a video id)"
+        required: true
+      reason:
+        description: "Why (short)"
+        required: true
+jobs:
+  takedown:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete the post
+        env:
+          T: ${{ secrets.META_PAGE_TOKEN }}
+          ID: ${{ inputs.post_id }}
+          WHY: ${{ inputs.reason }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          pid = os.environ["ID"].strip()
+          if not re.fullmatch(r"[0-9_]+", pid): raise SystemExit("Not a post id: " + pid)
+          req = urllib.request.Request(f"https://graph.facebook.com/v21.0/{pid}?access_token={os.environ['T'].strip()}", method="DELETE")
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r: print("Deleted", pid, r.read().decode(), "| reason:", os.environ["WHY"])
+          except urllib.error.HTTPError as e:
+              print("Meta refused:", e.code, (json.loads(e.read() or b"{}").get("error") or {}).get("message")); raise SystemExit(1)
+          PY
