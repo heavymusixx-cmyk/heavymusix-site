@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2026-12-17",
+  "all_visitors": 13,
+  "heavymusix_visitors": 11,
+  "azmusix_visitors": 2,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 5
+   },
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/the-black-dahlia-murder.html",
+    "title": "The Black Dahlia Murder: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 1
+   },
+   {
+    "path": "/news/2026-11-28-hellfest-2027-goes-huge-for-its-20th-edition-308-bands-on-10.html",
+    "title": "Hellfest 2027 goes huge for its 20th edition: 308 bands on 10 stages, with Gojira, Judas Priest and Faith No More | HeavyMusix",
+    "visitors": 1
+   },
+   {
+    "path": "/ideas.html",
+    "title": "Share an idea | HeavyMusix",
+    "visitors": 1
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
+ }
+]
