@@ -41,26 +41,11 @@ def load(path, default):
         return default
 
 
-# ---------- what to post
-queue = load("social/queue.json", [])
-item = next((q for q in queue if q.get("date") == today and q.get("slot") == slot), None)
-if not item:
-    if slot == "morning":
-        news = [n for n in js("news.js", "NEWS") if n["date"] == today and n.get("tag") not in ("Site", "Coming soon")]
-        if not news:
-            print("No story for today yet; nothing to post."); sys.exit(0)
-        n, s = news[0], slug_of(news[0])
-        item = {"text": f"{n['title']}\n\n{clip(n['text'][0], 330)}",
-                "link": f"{SITE}news/{s}.html", "image": f"{SITE}og/{s}.png",
-                "tags": "#HeavyMusixRadio #UnsignedMetal #MetalNews"}
-    else:
-        hist = js("history.js", "HISTORY").get(now.strftime("%m-%d"), [])
-        if not hist:
-            print("No history for today; nothing to post."); sys.exit(0)
-        h = sorted(hist, key=lambda x: x["year"])[0]
-        item = {"text": f"Today in metal history: {h['year']}\n\n{clip(h['text'], 330)}\n\nWhat else happened today?",
-                "link": f"{SITE}today/", "image": f"{SITE}og/history-{now.strftime('%m-%d')}.png",
-                "tags": "#MetalHistory #HeavyMusixRadio"}
+# ---------- what to post (owner, Dec 19, 2026: every post sells heavymusix.com; plan in scripts/social_plan.py)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+import social_plan
+item = social_plan.plan(now.date(), slot)
+item["link"] = social_plan.link(item, "facebook")
 key = f"{today}-{slot}"
 posted = load("social/posted.json", {})
 done = posted.get(key, {})
@@ -96,12 +81,41 @@ def image_ok(u):
         return False
 
 
-img = item.get("image") if item.get("image") and image_ok(item["image"]) else None
+# ---------- the picture: a tall HeavyMusix card with the horns-hand logo, pushed to the repo so Instagram and
+# Threads can fetch it from a public address (owner, Dec 19, 2026: "add the logo with the hand").
+img = None
+try:
+    import ig_card
+    card_path = f"social/cards/{key}.jpg"
+    if not os.path.exists(card_path):
+        ig_card.make(card_path, item["kicker"], item["big"], item["body"])
+        for old_card in os.listdir("social/cards"):   # keep two weeks of cards
+            if old_card[:10] < (now.date() - datetime.timedelta(days=14)).isoformat():
+                os.remove(os.path.join("social/cards", old_card))
+        subprocess.run(["git", "config", "user.name", "HeavyMusix Social Bot"], check=False)
+        subprocess.run(["git", "config", "user.email", "social-bot@users.noreply.github.com"], check=False)
+        subprocess.run(["git", "add", "-A", "social/cards"], check=True)
+        subprocess.run(["git", "commit", "-qm", f"Social card {key}"], check=False)
+        for _ in range(4):
+            if subprocess.run(["git", "push", "-q"]).returncode == 0:
+                break
+            subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], check=False)
+    url = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/{card_path}"
+    for _ in range(12):   # the public copy can take a few seconds to appear
+        if image_ok(url):
+            img = url
+            break
+        time.sleep(5)
+except Exception as e:
+    print("Card not made:", str(e)[:200])
 results = {}
 
 # ---------- Threads (500 characters max)
 if os.getenv("THREADS_TOKEN") and "threads" not in done:
-    text = clip(item["text"], 500 - len(item["link"]) - 4) + "\n\n" + item["link"]
+    tl = social_plan.link(item, "threads")
+    head = item["hook"] + "\n\n"
+    tail = "\n\n" + item["more"] + "\n👉 " + tl
+    text = head + clip(item["text"], 500 - len(head) - len(tail)) + tail
     tok = os.environ["THREADS_TOKEN"].strip().strip('"')
     try:
         uid = (os.getenv("THREADS_USER_ID") or "").strip()
@@ -125,7 +139,7 @@ if os.getenv("THREADS_TOKEN") and "threads" not in done:
 
 # ---------- Instagram (needs a picture)
 if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and img and "instagram" not in done:
-    cap = f"{item['text']}\n\nFull story: link in bio or heavymusix.com\n\n{item.get('tags', '#HeavyMusixRadio')}"
+    cap = social_plan.caption(item, "instagram")
     base = f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}"
     tok = os.environ["META_PAGE_TOKEN"]
     try:
@@ -141,7 +155,7 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
     try:   # a Page token speaks for the Page itself, so "me" works when FB_PAGE_ID isn't set
         page = (os.getenv("FB_PAGE_ID") or "").strip() or "me"
         p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
-                 {"message": item["text"], "link": item["link"], "access_token": os.environ["META_PAGE_TOKEN"]})
+                 {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": os.environ["META_PAGE_TOKEN"]})
         results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
     except Exception as e:
         results["facebook_error"] = str(e)[:300]
@@ -155,8 +169,8 @@ def call_json(url, data, headers=None, raw=None, ctype="application/json"):
         return json.loads(txt) if txt else {}
 
 
-title = item["text"].split("\n")[0]
-blurb = item["text"].split("\n\n", 1)[1] if "\n\n" in item["text"] else ""
+title = f"{item['kicker']}: {item['big']}"
+blurb = item["body"]
 
 # ---------- Bluesky (300 characters max; link card with the share picture)
 if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesky" not in done:
@@ -167,14 +181,16 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
                          "password": os.environ["BLUESKY_APP_PASSWORD"].strip()})
         auth = {"Authorization": "Bearer " + ses["accessJwt"]}
         tags = " ".join(t for t in item.get("tags", "").split() if t.startswith("#"))[:60]
-        text = clip(item["text"], 300 - len(tags) - 2) + ("\n\n" + tags if tags else "")
-        card = {"uri": item["link"], "title": clip(title, 300), "description": clip(blurb, 300)}
+        tags = "#metal #HeavyMusix"
+        tail = "\n\n🤘 heavymusix.com " + tags
+        text = clip(item["hook"] + "\n\n" + item["text"], 300 - len(tail)) + tail
+        card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " Free metal radio 24/7 on HeavyMusix.", 300)}
         if img:
             try:
                 with urllib.request.urlopen(img, timeout=30) as r:
                     data = r.read()
                 if len(data) < 950000:
-                    card["thumb"] = call_json(api + "com.atproto.repo.uploadBlob", None, auth, raw=data, ctype="image/png")["blob"]
+                    card["thumb"] = call_json(api + "com.atproto.repo.uploadBlob", None, auth, raw=data, ctype="image/jpeg")["blob"]
             except Exception:
                 pass
         facets, b = [], text.encode("utf-8")
@@ -198,7 +214,7 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
 # ---------- Discord (HeavyMusix's own server, through a channel webhook)
 if os.getenv("DISCORD_WEBHOOK_URL") and "discord" not in done:
     try:
-        emb = {"title": clip(title, 250), "url": item["link"], "description": clip(blurb, 1000), "color": 0xA3121B,
+        emb = {"title": clip(title, 250), "url": social_plan.link(item, "discord"), "description": clip(blurb, 1000), "color": 0xA3121B,
                "footer": {"text": "HeavyMusix: Where every Band and MetalHead belongs"}}
         if img:
             emb["image"] = {"url": img}
@@ -212,7 +228,7 @@ if os.getenv("DISCORD_WEBHOOK_URL") and "discord" not in done:
 if not results:
     print("No accounts connected yet (or already posted). Nothing to do."); sys.exit(0)
 done.update({k: v for k, v in results.items() if not k.endswith("_error")})
-done["what"] = item["text"].split("\n")[0][:120]
+done["what"] = title[:120]
 done["site_link"] = item["link"]
 posted[key] = done
 cutoff = (now.date() - datetime.timedelta(days=60)).isoformat()

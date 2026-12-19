@@ -1,0 +1,164 @@
+"""What each auto-post says (owner, Dec 19, 2026: "all posting auto should promote the site well that really brings in
+traffic ... the site promotion needs to be the one to get people into it").
+
+News, history, shows and tips are the HOOK; heavymusix.com is the PAYOFF. Every post points to one exact page with a
+reason to click, and ends with the same site pitch. Some evenings are pure site promotion (radio, bands, the email).
+
+Weekly plan (Arizona time):
+  every morning  today's top metal news (Arizona stories first)
+  Mon evening    Arizona metal shows this week
+  Tue evening    PROMO for fans: HeavyMusix Radio, free 24/7
+  Wed evening    Tip for bands (Band Survival Kit)
+  Thu evening    This day in metal history
+  Fri evening    PROMO for bands: HeavyMusix is built for bands (submissions "opening soon" until the lawyer signs off)
+  Sat evening    This day in metal history, with a fan question
+  Sun evening    PROMO: the free weekly HeavyMusix email (goes out Tuesday mornings)
+
+Facts come only from the site's own checked files (news.js, history.js, shows.js, tips.js). No genre labels.
+Each link carries ?utm_source=<site> so the visitor report shows which site and which kind of post brings people in.
+"""
+import datetime, json, re, subprocess
+
+SITE = "https://heavymusix.com/"
+PITCH = "🤘 Free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place: heavymusix.com"
+TAGS = "#metal #heavymetal #metalhead #metalnews #HeavyMusix"
+
+
+def js(file, var):
+    code = f"eval(require('fs').readFileSync({json.dumps(file)},'utf8')+';process.stdout.write(JSON.stringify({var}))')"
+    return json.loads(subprocess.check_output(["node", "-e", code], text=True))
+
+
+def clip(s, n):
+    return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def first_sentence(s, n=220):
+    m = re.match(r"(.+?[.!?])(\s|$)", s)
+    return clip(m.group(1) if m else s, n)
+
+
+def slug_of(n):
+    return n["date"] + "-" + re.sub(r"[^a-z0-9]+", "-", n["title"].lower()).strip("-")[:60]
+
+
+def _news(day):
+    news = [n for n in js("news.js", "NEWS") if n["date"] == day.isoformat() and n.get("tag") not in ("Site", "Coming soon")]
+    if not news:
+        return None
+    news.sort(key=lambda n: 0 if ("arizona" in n["title"].lower() or n.get("tag") == "Arizona") else 1)
+    n = news[0]
+    az = n["title"].lower().startswith("coming to arizona")
+    title = re.sub(r"^coming to arizona:\s*", "", n["title"], flags=re.I)
+    body = first_sentence(n["text"][0])
+    return {"kicker": "Coming to Arizona" if az else "Metal news", "big": clip(title, 70), "body": body,
+            "hook": ("🔥 COMING TO ARIZONA 🔥" if az else "🚨 METAL NEWS 🚨"),
+            "text": f"{n['title']}\n\n{clip(n['text'][0], 330)}",
+            "ask": "Who's going? 🤘" if az else "Thoughts? Tell us below 👇",
+            "page": f"news/{slug_of(n)}.html", "more": "Full story and the rest of today's metal news on heavymusix.com",
+            "tags": TAGS + (" #ArizonaMetal #PhoenixMetal" if az else "")}
+
+
+HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Event": "On this day"}
+
+
+def _history(day, question=False):
+    hist = js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
+    if not hist:
+        return None
+    h = sorted(hist, key=lambda x: x["year"])[day.toordinal() % len(hist)] if question else sorted(hist, key=lambda x: x["year"])[0]
+    died = h.get("type") == "Died"
+    return {"kicker": HIST_KICK.get(h.get("type"), "On this day"), "big": str(h["year"]), "body": clip(h["text"], 230),
+            "hook": "🕯️ TODAY IN METAL HISTORY" if died else "⚡ TODAY IN METAL HISTORY ⚡",
+            "text": f"{h['year']}: {clip(h['text'], 330)}",
+            "ask": ("Share a favorite memory below 🖤" if died else
+                    ("Where were you when you first heard them? 👇" if question else "Did you know this one? 👇")),
+            "page": "today/", "more": f"{len(hist)} moments from today in metal history on heavymusix.com",
+            "tags": TAGS + " #metalhistory"}
+
+
+def _shows(day):
+    end = day + datetime.timedelta(days=7)
+    shows = [s for s in js("shows.js", "SHOWS") if day.isoformat() <= s["date"] < end.isoformat()]
+    if not shows:
+        return None
+    lines = []
+    for s in shows[:3]:
+        d = datetime.date.fromisoformat(s["date"])
+        lines.append(f"{d:%a}: {s['bands'].split(',')[0].strip()} at {s['venue']}, {s['city']}")
+    body = " · ".join(lines)
+    return {"kicker": "Arizona shows this week", "big": f"{len(shows)} show{'s' if len(shows) != 1 else ''}",
+            "body": clip(body, 230), "hook": "🎟️ ARIZONA METAL THIS WEEK 🎟️",
+            "text": "Arizona metal shows this week:\n\n" + "\n".join(lines) + ("\n…and more" if len(shows) > 3 else ""),
+            "ask": "Which one are you hitting? 🤘", "page": "arizona-metal-shows.html",
+            "more": "Every Arizona metal show with dates, venues and directions on heavymusix.com",
+            "tags": TAGS + " #ArizonaMetal #PhoenixMetal #livemusic"}
+
+
+def _tip(day):
+    tips = js("tips.js", "TIPS")
+    if not tips:
+        return None
+    t = tips[day.isocalendar()[1] * 3 % len(tips)]
+    return {"kicker": "Tip for bands", "big": clip(t["title"], 60), "body": first_sentence(t["text"], 230),
+            "hook": "🎸 TIP FOR BANDS 🎸", "text": f"Tip for bands: {t['title']}\n\n{clip(t['text'], 330)}",
+            "ask": "Bands: what's the best advice you ever got? 👇", "page": "series.html",
+            "more": "Three new free tips for bands every day on heavymusix.com",
+            "tags": TAGS + " #bandlife #musicbusiness #unsignedbands"}
+
+
+PROMOS = {
+    "radio": {"kicker": "HeavyMusix Radio", "big": "Free 24/7",
+              "body": "Underground bands and the heavy hitters you love, nonstop. No signup, no cost. Just hit play.",
+              "hook": "🎧 FREE METAL RADIO, 24/7 🎧",
+              "text": "HeavyMusix Radio never stops: underground bands and the heavy hitters you love, all day, all night.\n\nNo signup. No cost. Just hit play.",
+              "ask": "What should we crank next? 👇", "page": "", "more": "Press play at heavymusix.com",
+              "tags": TAGS + " #metalradio #newmetal"},
+    "bands": {"kicker": "Got a band?", "big": "Built for bands",
+              "body": "Free tips for bands, a Fair Deal calculator and HeavyMusix Radio. Band submissions open soon, so get ready now.",
+              "hook": "🤘 GOT A BAND? 🤘",
+              "text": "HeavyMusix is built for bands: free tips every day, a Fair Deal calculator to check any offer, and HeavyMusix Radio.\n\nBand submissions open soon. Get ready now.",
+              "ask": "Tag a band that needs to see this 👇", "page": "submit.html",
+              "more": "Everything for bands on heavymusix.com", "tags": TAGS + " #unsignedbands #bandlife #undergroundmetal"},
+    "email": {"kicker": "Free weekly email", "big": "Join the family",
+              "body": "Arizona shows, the week's biggest metal news and tips for bands, every Tuesday morning. Free. Unsubscribe anytime.",
+              "hook": "📬 THE HEAVYMUSIX EMAIL 📬",
+              "text": "One email a week, every Tuesday morning: Arizona shows first, the week's biggest metal news and tips for bands.\n\nFree. Unsubscribe anytime.",
+              "ask": "Join the family 🤘", "page": "newsletter.html", "more": "Sign up free on heavymusix.com",
+              "tags": TAGS + " #ArizonaMetal"},
+}
+
+
+def plan(day, slot):
+    """The post for this day and slot, with a fallback so there is always something worth posting."""
+    wd = day.weekday()   # Mon=0
+    if slot == "morning":
+        order = [lambda: _news(day), lambda: _history(day)]
+    else:
+        order = {0: [lambda: _shows(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],
+                 3: [lambda: _history(day)], 4: [lambda: dict(PROMOS["bands"])],
+                 5: [lambda: _history(day, question=True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
+        order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
+    for f in order:
+        it = f()
+        if it:
+            return it
+    return dict(PROMOS["radio"])
+
+
+def link(item, source):
+    return f"{SITE}{item['page']}?utm_source={source}&utm_medium=social&utm_campaign=autopost"
+
+
+def caption(item, source):
+    """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
+    where = "👉 Link in bio" if source == "instagram" else "👉 " + link(item, source)
+    return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{item['tags']}")
+
+
+if __name__ == "__main__":
+    import sys
+    d = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.date.today()
+    for s in ("morning", "evening"):
+        it = plan(d, s)
+        print(f"=== {d:%a %b %d} {s}: {it['kicker']} | {it['big']}\n{caption(it, 'instagram')}\n")

@@ -27,6 +27,8 @@ jobs:
       - uses: actions/checkout@v5
       - name: Get the newest list of what was posted
         run: git pull --ff-only origin main
+      - name: Tools for the post pictures
+        run: pip install --quiet pillow
       - name: Post
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
