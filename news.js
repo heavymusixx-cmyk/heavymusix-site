@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-19",
+    tag: "Tours",
+    title: "Fire In The Mountains 2027 completes its lineup: Katatonia play their first two albums, with Zeal & Ardor, Primordial and Wolves In The Throne Room",
+    text: [
+      "Fire In The Mountains has revealed the final wave for its 2027 edition, July 22 to 25 at Red Eagle Campground on the Blackfeet Nation in Montana. The headline grabber: Sweden's Katatonia will celebrate their first two albums, \"Dance Of December Souls\" and \"Brave Murder Day\", the bleak, crushing records that started it all for them.",
+      "The last round also brings Zeal & Ardor, Primordial playing \"The Gathering Wilderness\", Wolves In The Throne Room, Messa and Moonlight Sorcery, plus Cinder Well, Quest Master, Blood Star, Norcvlt, Ponoka, Iron Tusk and Pollux.",
+      "They join a bill that was already stacked: Cavalera playing Sepultura's \"Roots\" in full, Nevermore, Cynic, Godspeed You! Black Emperor, Russian Circles, Bell Witch, Thou, Havukruunu and Stormkeep. Four days of heavy music under the Montana mountains, about as far from a parking-lot festival as it gets.",
+      "Source: Metal Injection, Lambgoat"
+    ]
+  },
+  {
     date: "2026-12-18",
     tag: "Arizona",
     title: "Coming to Arizona: Unto Others bring Pallbearer and Wayfarer to Mesa's Nile Theater on April 18",

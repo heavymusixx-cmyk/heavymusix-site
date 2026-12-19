@@ -227,5 +227,11 @@ var HISTORY = {
     {year: 2001, type: "Event", text: "Judas Priest record \"Live in London\" at Brixton Academy, their last live album with Tim \"Ripper\" Owens on vocals. It came out in 2003.", band: "judas-priest", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2008, type: "Album", text: "Germany's Tankard release \"Thirst\", their 13th studio album, on AFM Records.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 2025, type: "Event", text: "Amorphis release \"Crowned in Crimson\", their theme song for the Finnish film \"Son of Revenge: The Story of Kalevala\".", band: "", source: "Blabbermouth, Chaoszine"}
+  ],
+  "12-20": [
+    {year: 1945, type: "Born", text: "Peter Criss is born in Brooklyn, New York. He was the original drummer of Kiss.", band: "", source: "Metal Odyssey, BraveWords"},
+    {year: 1997, type: "Born", text: "Suzuka Nakamoto, known as Su-metal, is born in Hiroshima, Japan. She is the lead singer of Babymetal.", band: "", source: "Wikipedia, Generasia"},
+    {year: 2006, type: "Event", text: "Iron Maiden play The Point in Dublin on the \"A Matter of Life and Death\" tour, a leg where they played the new album in its entirety.", band: "iron-maiden", source: "Wikipedia, Metal Odyssey"},
+    {year: 2013, type: "Event", text: "Within Temptation release \"Dangerous\", featuring former Killswitch Engage singer Howard Jones, with its video, ahead of the album \"Hydra\".", band: "", source: "Blabbermouth, Wikipedia"}
   ]
 };
