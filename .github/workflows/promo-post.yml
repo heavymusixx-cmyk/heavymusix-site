@@ -1,0 +1,79 @@
+name: Post promo V9 (by hand)
+# Owner, Dec 19, 2026: "Use V9 everywhere we can auto post." Posts the promo once each to the Facebook Page (video),
+# Instagram (Reel) and Threads (video). Pin it in the apps afterwards (Meta doesn't let robots pin).
+# Remembers what went out in social/promo/posted.json so a second start never double-posts.
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Post
+        env:
+          T: ${{ secrets.META_PAGE_TOKEN }}
+          IG: ${{ secrets.IG_USER_ID || '17841476290685506' }}
+          TH: ${{ secrets.THREADS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.parse
+          T = os.environ["T"].strip(); IG = os.environ["IG"].strip(); TH = (os.environ.get("TH") or "").strip()
+          VIDEO = "https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/social/promo/heavymusix-promo-v9.mp4"
+          BASE = ("Where every Band and MetalHead belongs. 🤘\n\n"
+                  "HeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place.\n\n"
+                  "Metal is in our blood. 🩸\n\n{link}\n\n"
+                  "#metal #heavymetal #metalhead #HeavyMusix #ArizonaMetal #metalradio")
+          site = lambda s: f"https://heavymusix.com/?utm_source={s}&utm_medium=social&utm_campaign=promo_v9"
+          path = "social/promo/posted.json"
+          done = json.load(open(path)) if os.path.exists(path) else {}
+          def call(url, data=None):
+              req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, method="POST" if data else "GET")
+              try:
+                  with urllib.request.urlopen(req, timeout=180) as r: return json.loads(r.read())
+              except urllib.error.HTTPError as e:
+                  try: return {"error": (json.loads(e.read() or b"{}").get("error") or {}).get("message", str(e.code))}
+                  except Exception: return {"error": str(e.code)}
+          def wait(url, key, ok, bad):
+              for _ in range(60):
+                  s = call(url)
+                  if s.get(key) in ok: return True
+                  if s.get(key) in bad: return False
+                  time.sleep(10)
+              return False
+          g = "https://graph.facebook.com/v21.0/"
+          if "instagram" not in done:
+              c = call(g + f"{IG}/media", {"media_type": "REELS", "video_url": VIDEO, "share_to_feed": "true",
+                       "caption": BASE.format(link="👉 Link in bio: heavymusix.com"), "access_token": T})
+              if "id" in c and wait(g + f"{c['id']}?fields=status_code&access_token={T}", "status_code", ("FINISHED",), ("ERROR", "EXPIRED")):
+                  p = call(g + f"{IG}/media_publish", {"creation_id": c["id"], "access_token": T})
+                  if "id" in p:
+                      done["instagram"] = call(g + f"{p['id']}?fields=permalink&access_token={T}").get("permalink") or p["id"]
+                  else: print("instagram_error", p)
+              else: print("instagram_error", c)
+          if "facebook" not in done:
+              f = call(g + "me/videos", {"file_url": VIDEO, "description": BASE.format(link="👉 " + site("facebook")),
+                       "title": "HeavyMusix: Where every Band and MetalHead belongs", "access_token": T})
+              if "id" in f: done["facebook"] = f"https://www.facebook.com/{f['id']}"; done["facebook_video_id"] = f["id"]
+              else: print("facebook_error", f)
+          if TH and "threads" not in done:
+              me = call(f"https://graph.threads.net/v1.0/me?fields=id&access_token={urllib.parse.quote(TH)}")
+              if "id" in me:
+                  b = f"https://graph.threads.net/v1.0/{me['id']}"
+                  c = call(b + "/threads", {"media_type": "VIDEO", "video_url": VIDEO, "text": BASE.format(link="👉 " + site("threads"))[:500], "access_token": TH})
+                  if "id" in c and wait(f"https://graph.threads.net/v1.0/{c['id']}?fields=status&access_token={urllib.parse.quote(TH)}", "status", ("FINISHED",), ("ERROR", "EXPIRED")):
+                      p = call(b + "/threads_publish", {"creation_id": c["id"], "access_token": TH})
+                      if "id" in p:
+                          done["threads"] = call(f"https://graph.threads.net/v1.0/{p['id']}?fields=permalink&access_token={urllib.parse.quote(TH)}").get("permalink") or p["id"]
+                      else: print("threads_error", p)
+                  else: print("threads_error", c)
+              else: print("threads_error", me)
+          json.dump(done, open(path, "w"), indent=1)
+          print(json.dumps(done, indent=1))
+          PY
+      - name: Remember what was posted
+        run: |
+          git config user.name "HeavyMusix Social Bot"; git config user.email "social-bot@users.noreply.github.com"
+          git add social/promo/posted.json
+          if ! git diff --cached --quiet; then git commit -m "Promo V9 posted"; git pull --rebase; git push; fi
