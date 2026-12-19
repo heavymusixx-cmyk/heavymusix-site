@@ -1,5 +1,5 @@
 name: Facebook key check (read only)
-# Reads the Page name and whether the key expires. Never posts. Never prints the key.
+# Reads the Page name, whether the key expires and which Instagram account is linked. Never posts. Never prints the key.
 on:
   workflow_dispatch: {}
   push:
@@ -29,4 +29,6 @@ jobs:
           print("Type:", d.get("type"), "| valid:", d.get("is_valid"), "| expires:", "NEVER" if exp == 0 else (datetime.datetime.utcfromtimestamp(exp).isoformat() if exp else exp))
           print("Data access until:", datetime.datetime.utcfromtimestamp(d["data_access_expires_at"]).date() if d.get("data_access_expires_at") else "n/a")
           print("Permissions:", ", ".join(sorted(d.get("scopes", []))))
+          ig = get(me.get("id") or "me", fields="instagram_business_account{id,username},connected_instagram_account{id,username}")
+          print("Instagram linked to the Page:", ig.get("instagram_business_account") or ig.get("connected_instagram_account") or "none", "| error:", (ig.get("error") or {}).get("message"))
           PY
