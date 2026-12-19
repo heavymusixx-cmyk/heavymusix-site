@@ -102,12 +102,19 @@ results = {}
 # ---------- Threads (500 characters max)
 if os.getenv("THREADS_TOKEN") and "threads" not in done:
     text = clip(item["text"], 500 - len(item["link"]) - 4) + "\n\n" + item["link"]
-    tok = os.environ["THREADS_TOKEN"]
+    tok = os.environ["THREADS_TOKEN"].strip().strip('"')
     try:
-        uid = os.getenv("THREADS_USER_ID")
+        uid = (os.getenv("THREADS_USER_ID") or "").strip()
         if not uid:   # only the token was added: look up the account id from it
-            with urllib.request.urlopen(f"https://graph.threads.net/v1.0/me?fields=id,username&access_token={tok}", timeout=30) as r:
-                uid = json.loads(r.read())["id"]
+            try:
+                with urllib.request.urlopen(f"https://graph.threads.net/v1.0/me?fields=id,username&access_token={urllib.parse.quote(tok)}", timeout=30) as r:
+                    uid = json.loads(r.read())["id"]
+            except urllib.error.HTTPError as e:   # say why Threads refused the key (never prints the key)
+                try:
+                    m = json.loads(e.read()).get("error", {})
+                except Exception:
+                    m = {}
+                raise RuntimeError(f"Threads refused the key (HTTP {e.code} {m.get('code', '')}: {m.get('message', '')})") from None
         base = f"https://graph.threads.net/v1.0/{uid}"
         c = call(f"{base}/threads", {"media_type": "IMAGE" if img else "TEXT", "text": text, **({"image_url": img} if img else {}), "access_token": tok})
         time.sleep(30)
