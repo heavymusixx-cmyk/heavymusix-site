@@ -32,5 +32,39 @@
    }
   ],
   "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
+ },
+ {
+  "date": "2026-12-18",
+  "all_visitors": 17,
+  "heavymusix_visitors": 17,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 9
+   },
+   {
+    "path": "/news/2026-12-18-new-metal-friday-december-18-releases-from-sonata-arctica-kn.html",
+    "title": "New Metal Friday: December 18 releases from Sonata Arctica, Knife and Black Death | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/series.html",
+    "title": "Band Survival Kit | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/news/2026-12-11-new-metal-friday-december-11-releases-from-ozzy-osbourne-and.html",
+    "title": "New Metal Friday: December 11 releases from Ozzy Osbourne and Black Sabbath, Iron Maiden and Nightwish | HeavyMusix",
+    "visitors": 1
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
  }
 ]
