@@ -22,17 +22,21 @@ OUT = os.environ.get("OUT", "visitors.json")
 def api(path, **params):
     url = SITE + "/api/v0/" + path + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={
-        "Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"],
+        "Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"].strip(),
         "Content-Type": "application/json",
     })
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        print("GoatCounter", path, "answered", e.code, e.read()[:300])
+        raise
 
 
 def main():
     day = (dt.datetime.now(AZ) - dt.timedelta(days=1)).date()
     start = dt.datetime.combine(day, dt.time(0), AZ).astimezone(dt.timezone.utc)
-    end = start + dt.timedelta(hours=23, minutes=59, seconds=59)
+    end = start + dt.timedelta(hours=24)
     rng = {"start": start.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
 
     total = api("stats/total", **rng)
@@ -75,6 +79,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except urllib.error.HTTPError as e:
-        print("GoatCounter answered", e.code, e.read()[:300])
+    except urllib.error.HTTPError:
         sys.exit(1)
