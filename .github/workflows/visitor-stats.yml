@@ -31,6 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Read yesterday's numbers
+        continue-on-error: true   # one source failing must never stop the others
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
           OUT: rep/visitors.json
