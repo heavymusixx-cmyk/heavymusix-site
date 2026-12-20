@@ -1,5 +1,5 @@
 name: Facebook key check (read only)
-# Reads the Page name, whether the key expires and which Instagram account is linked. Never posts. Never prints the key.
+# Reads the Page name, whether the key expires and which Instagram account is linked. Never posts. Never prints the key. (rechecked Dec 20, 2026 for messaging)
 on:
   workflow_dispatch: {}
   push:
