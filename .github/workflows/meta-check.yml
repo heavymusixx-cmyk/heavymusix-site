@@ -30,6 +30,10 @@ jobs:
           print("Type:", d.get("type"), "| valid:", d.get("is_valid"), "| expires:", "NEVER" if exp == 0 else (datetime.datetime.utcfromtimestamp(exp).isoformat() if exp else exp))
           print("Data access until:", datetime.datetime.utcfromtimestamp(d["data_access_expires_at"]).date() if d.get("data_access_expires_at") else "n/a")
           print("Permissions:", ", ".join(sorted(d.get("scopes", []))))
+          conv = get((me.get("id") or "me") + "/conversations", platform="instagram", limit=1)
+          print("Instagram messages reachable:", "yes" if "data" in conv else "NO: " + str((conv.get("error") or {}).get("message")))
+          if os.environ.get("NEED_CHECK") == "1" and "data" not in conv:
+              raise SystemExit("Instagram messages not reachable")
           need = {"instagram_manage_messages"}
           if os.environ.get("NEED_CHECK") == "1" and not need <= set(d.get("scopes", [])):
               raise SystemExit("Missing on the key: " + ", ".join(sorted(need - set(d.get("scopes", [])))))
