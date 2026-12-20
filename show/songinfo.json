@@ -773,7 +773,7 @@
 },
 "B9CJxE2Qp-E": {
 "al": "Manual Manic Procedures",
-"chk": "2026-12-20",
+"ok": true,
 "y": 2024
 },
 "BDbQHBzzSZU": {
@@ -4347,6 +4347,11 @@
 "al": "Periphery II: This Time It’s Personal",
 "chk": "2026-12-09",
 "y": 2012
+},
+"y5D7ruAX63c": {
+"al": "Fentanyl Zombie Apocalypse",
+"ok": true,
+"y": 2026
 },
 "y5L7dbYZ1gk": {
 "al": "Epitaph",
