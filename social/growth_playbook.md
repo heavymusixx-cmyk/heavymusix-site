@@ -25,9 +25,12 @@ Judge every change by site visits and email sign-ups, not likes.
   to replies lifts engagement a lot. Short, opinion-starting metal posts work best there.
 - **YouTube Shorts:** a small test audience first; retention and swipe-away rate decide.
   Clear, niche-consistent titles under ~60 characters.
-- **Collab posts** (one post shown on both accounts' feeds) beat tags for reach. Inviting a
-  band to collab sends them a notification, so it counts as outreach: the owner approves
-  the wording and the list first.
+- **Collab posts** (one post shown on both accounts' feeds) beat tags for reach. Owner approved
+  (Dec 20, 2026) collab invites to any band on our radio, worldwide: autopost.py adds ONE band
+  (checked "ig" + "ig_ok") as collaborator on each Reel about that band, so 1-2 invites a day,
+  never mass invites. Known Meta bug: API invites may not notify the band, so they sit "Pending";
+  the daily manager checks /<media>/collaborators and lists accepted/pending in the report.
+  Filling checked Instagram handles for radio bands (2 sources) is a daily job until all are done.
 - **Reddit:** at most 1 post in 10 about HeavyMusix; r/Metal is strict. Only with the
   owner's OK, from a real account, following each subreddit's rules. Never spam.
 - **Trial Reels** (test a Reel on non-followers first) open at 1,000 followers. Use them then.
@@ -52,7 +55,6 @@ Judge every change by site visits and email sign-ups, not likes.
   "Allow access to messages" in the Instagram app (owner, tonight). Instagram captions add the
   "Comment METAL" line by themselves once social/comment_dm.json says "live": true; until then
   never promise a DM anywhere.
-- Collab invites to bands: owner approves list and wording first.
 - Reddit: owner decides whether to make an account.
 
 ## This week

@@ -229,12 +229,18 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
         if vid:
             loc = ig_location(tok)
             reel = {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok}
+            # Collab invite (owner, Dec 20, 2026: "all bands on our radio"): the Reel is offered to the band
+            # it's about, so it can show on their profile too. One band per post; only checked handles.
+            collab = [m.lstrip("@") for m in social_plan.band_mentions(item.get("text", ""), 1)]
+            extra = {**({"location_id": loc} if loc else {}), **({"collaborators": json.dumps(collab)} if collab else {})}
             try:
-                c = call(f"{base}/media", {**reel, **({"location_id": loc} if loc else {})})
+                c = call(f"{base}/media", {**reel, **extra})
+                if collab:
+                    results["instagram_collab"] = collab[0]
             except Exception:
-                if not loc:
+                if not extra:
                     raise
-                c = call(f"{base}/media", reel)   # a location Instagram won't take never stops the post
+                c = call(f"{base}/media", reel)   # a location or collab Instagram won't take never stops the post
             wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code")
         else:
             c = call(f"{base}/media", {"image_url": img, "caption": clip(cap, 2100), "access_token": tok})
