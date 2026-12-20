@@ -43,6 +43,7 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_SERVER_ID: ${{ secrets.DISCORD_SERVER_ID }}
         run: python3 scripts/autopost.py
@@ -51,7 +52,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Social Bot"
           git config user.email "social-bot@users.noreply.github.com"
-          git add social/posted.json
+          git add social/posted.json social/tiktok.enc 2>/dev/null || git add social/posted.json
           if ! git diff --cached --quiet; then
             git commit -m "Social: posted $(date -u '+%F %H:%M')"
             git pull --rebase

@@ -1013,7 +1013,7 @@ if not os.path.exists("show/albums.json") or open("show/albums.json", encoding="
 
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
-        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "quiz.html", "birthday.html", "privacy.html", "newsletter.html"]
+        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "quiz.html", "birthday.html", "privacy.html", "terms.html", "newsletter.html"]
 urls = [(p, TODAY.isoformat()) for p in MAIN] + pages
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

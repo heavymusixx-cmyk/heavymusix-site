@@ -1,0 +1,32 @@
+name: TikTok connect (one time)
+# Heavy connects his TikTok on heavymusix.com/tiktok-connect.html; that page shows a one-time code.
+# Run this with the code: it trades it for a year-long sign-in and saves it encrypted (social/tiktok.enc).
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "The code shown on the TikTok connect page"
+        required: true
+concurrency: site-robots
+permissions:
+  contents: write
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trade the code for a sign-in
+        env:
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TT_CODE: ${{ inputs.code }}
+        run: |
+          echo "::add-mask::$TT_CODE"
+          cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Connected. Scopes:', tiktok.connect(os.environ['TT_CODE']))"
+      - name: Save it (encrypted)
+        run: |
+          git config user.name "HeavyMusix Social Bot"
+          git config user.email "social-bot@users.noreply.github.com"
+          git add social/tiktok.enc
+          git commit -m "TikTok connected (sign-in saved encrypted)"
+          git pull --rebase
+          git push

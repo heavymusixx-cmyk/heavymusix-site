@@ -260,6 +260,23 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
             results["bluesky_error"] += (" (Bluesky refused the login: check the BLUESKY_HANDLE secret is the full handle,"
                                          " e.g. name.bsky.social, and make a new app password for BLUESKY_APP_PASSWORD)")
 
+# ---------- TikTok (owner, Dec 19, 2026): the same 12-second video, uploaded as a file. Needs the one-time
+# connect (social/tiktok.enc) and TIKTOK_CLIENT_SECRET. Until TikTok approves the app it only allows private
+# posts, so the post is skipped and reported as waiting, not as an error.
+if os.getenv("TIKTOK_CLIENT_SECRET") and os.path.exists("social/tiktok.enc") and "tiktok" not in done and vid:
+    try:
+        import tiktok
+        cap = social_plan.caption(item, "tiktok")
+        if item.get("music_credit"):
+            cap += "\n" + item["music_credit"]
+        results["tiktok"] = "publish id " + tiktok.post_video(f"social/cards/{key}.mp4", cap)
+        subprocess.run(["git", "add", "social/tiktok.enc"], check=False)
+    except Exception as e:
+        if type(e).__name__ == "WaitingForApproval":
+            print("TikTok: waiting for TikTok to approve the app (public posts only after approval).")
+        else:
+            results["tiktok_error"] = str(e)[:300]
+
 # ---------- Discord (HeavyMusix's own server, through a channel webhook)
 if os.getenv("DISCORD_WEBHOOK_URL") and "discord" not in done:
     try:

@@ -152,7 +152,7 @@ def link(item, source):
 
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
-    where = "👉 Link in bio" if source == "instagram" else "👉 " + link(item, source)
+    where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
     return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{item['tags']}")
 
 
