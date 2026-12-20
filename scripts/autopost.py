@@ -50,7 +50,7 @@ item = social_plan.plan(now.date(), slot)
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
 for q in load("social/queue.json", []):
     if q.get("date") == today and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit") and v})
         print("Using the hand-written post from social/queue.json")
         break
 item["link"] = social_plan.link(item, "facebook")
@@ -96,6 +96,12 @@ try:
     import ig_card
     card_path = f"social/cards/{key}.jpg"
     reel_path = f"social/cards/{key}.mp4"
+    # A finished promo video named in the queue (owner, Dec 19, 2026: "I am ok with you creating videos like V9 and
+    # posting") is posted instead of the daily reel; its music credit comes from the queue entry.
+    if item.get("video") and os.path.exists(item["video"]) and not os.path.exists(reel_path):
+        import shutil
+        shutil.copyfile(item["video"], reel_path)
+        json.dump({"credit": item.get("music_credit", "")}, open(reel_path + ".json", "w"))
     if not os.path.exists(card_path) or not os.path.exists(reel_path):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
         # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
