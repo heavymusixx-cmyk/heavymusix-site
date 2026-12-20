@@ -163,6 +163,30 @@ def wait_ready(url, field, done=("FINISHED",), bad=("ERROR", "EXPIRED")):
         time.sleep(10)
     return False
 
+def ig_location(tok):
+    """Phoenix, Arizona as the Reel's location, so Instagram shows it to people nearby (owner, Dec 19, 2026).
+    Looked up once through Meta's place search and saved in social/ig_location.json; never guessed. If Meta won't
+    answer, it tries again a week later and the Reel simply goes out without a location."""
+    saved = load("social/ig_location.json", {})
+    if saved.get("id"):
+        return saved["id"]
+    if saved.get("tried", "") > (now.date() - datetime.timedelta(days=7)).isoformat():
+        return None
+    found = {"tried": today}
+    try:
+        q = urllib.parse.urlencode({"type": "place", "q": "Phoenix, Arizona", "fields": "id,name,location", "access_token": tok})
+        with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/search?{q}", timeout=30) as r:
+            for pl in json.loads(r.read()).get("data", []):
+                l = pl.get("location", {})
+                if pl.get("name", "").lower().startswith("phoenix") and l.get("state") in ("AZ", "Arizona") and not l.get("street"):
+                    found = {"id": pl["id"], "name": pl["name"], "found": today}
+                    break
+    except Exception as e:
+        found["error"] = str(e)[:150]
+    json.dump(found, open("social/ig_location.json", "w"), indent=1)
+    return found.get("id")
+
+
 results = {}
 
 # ---------- Threads (500 characters max)
@@ -203,7 +227,14 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
     tok = os.environ["META_PAGE_TOKEN"]
     try:
         if vid:
-            c = call(f"{base}/media", {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok})
+            loc = ig_location(tok)
+            reel = {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok}
+            try:
+                c = call(f"{base}/media", {**reel, **({"location_id": loc} if loc else {})})
+            except Exception:
+                if not loc:
+                    raise
+                c = call(f"{base}/media", reel)   # a location Instagram won't take never stops the post
             wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code")
         else:
             c = call(f"{base}/media", {"image_url": img, "caption": clip(cap, 2100), "access_token": tok})

@@ -47,12 +47,19 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_SERVER_ID: ${{ secrets.DISCORD_SERVER_ID }}
         run: python3 scripts/autopost.py
+      - name: YouTube Shorts (evening video, owner Dec 19, 2026)
+        continue-on-error: true
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          pip install --quiet google-api-python-client google-auth
+          python3 scripts/yt_short.py
       - name: Remember what was posted
         if: always()
         run: |
           git config user.name "HeavyMusix Social Bot"
           git config user.email "social-bot@users.noreply.github.com"
-          git add social/posted.json social/tiktok.enc 2>/dev/null || git add social/posted.json
+          git add social/posted.json; git add social/tiktok.enc social/ig_location.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "Social: posted $(date -u '+%F %H:%M')"
             git pull --rebase
