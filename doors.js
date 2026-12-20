@@ -10,7 +10,8 @@
    Preview any time: heavymusix.com/?doors=1 (add &skin=halloween and so on). Turn it all off: set ON to false. */
 (function(){
   var ON = true;
-  var HOLD = 1800;   // owner, Dec 18, 2026: a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
+  var SPEED = 1.15;  // owner, Dec 20, 2026: the push plays a little faster (about 2.6 s instead of 3)
+  var HOLD = 1500;   // owner, Dec 20, 2026: "a little bit too long" (was 1800 from Dec 18); a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
@@ -90,7 +91,7 @@
   function kick(){                                                       // the hold is over: he forces the doors
     kicked = true; root.classList.add('go');
     if (!gl || bad) { own = performance.now(); return; }
-    var go = function(){ if (own || done || !v.paused) return; var p = v.play(); if (p && p.catch) p.catch(fail); };
+    var go = function(){ if (own || done || !v.paused) return; v.playbackRate = SPEED; var p = v.play(); if (p && p.catch) p.catch(fail); };
     if (v.readyState >= 3) go(); else v.addEventListener('canplay', go, {once: true});
     setTimeout(function(){ if (!v.currentTime) { fail(); v.pause(); } }, 2600);     // slow connection: open without him
   }
@@ -99,7 +100,7 @@
     if (done) return; raf = requestAnimationFrame(tick);
     if (!holdEnd && (logo.naturalWidth || n - start > 1500)) holdEnd = n + HOLD;   // the hold starts once the logo is on the doors
     if (!kicked && holdEnd && n >= holdEnd) kick();
-    var T = own ? .9 + (n - own) / 1000 : v.currentTime, t = T < 1.5 ? .3 + T * 1.467 : 2.5 + (T - 1.5), half = root.C / 2, rip = Math.pow(cl((t - 2.12) / .38), 2);
+    var T = own ? .9 + (n - own) * SPEED / 1000 : v.currentTime, t = T < 1.5 ? .3 + T * 1.467 : 2.5 + (T - 1.5), half = root.C / 2, rip = Math.pow(cl((t - 2.12) / .38), 2);
     if (own && T > 2.1) return end();
     var p = own ? 0 : .05 * ss((t - .35) / .4) + .16 * ss((t - 1) / .25) + .2 * ss((t - 1.5) / .25);
     var x = (p + .75 * rip) * half + Math.pow(own ? rip : cl((T - 1.47) / .16), 1.6) * Math.max(0, root.W / 2 + 40 - half) + (!own && t > 1 && t < 2.2 ? Math.sin(t * 70) * .011 * half : 0);
