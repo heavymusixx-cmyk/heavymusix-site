@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:47+00:00",
+ "updated": "2026-12-20T03:50+00:00",
  "accounts": {
   "instagram": {
    "followers": 16,
@@ -13,7 +13,18 @@
    "followers": null
   }
  },
- "errors": [],
+ "errors": [
+  "views: (#10) Application does not have permission for this action",
+  "reach: (#10) Application does not have permission for this action",
+  "shares: (#10) Application does not have permission for this action",
+  "saved: (#10) Application does not have permission for this action",
+  "total_interactions: (#10) Application does not have permission for this action",
+  "follows: (#10) Application does not have permission for this action",
+  "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
+  "ig_reels_video_view_total_time: (#10) Application does not have permission for this action",
+  "post_impressions_unique: (#100) The value must be a valid insights metric",
+  "followers_count: Tried accessing nonexisting field (insights)"
+ ],
  "posts": [
   {
    "platform": "facebook",
