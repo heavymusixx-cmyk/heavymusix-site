@@ -83,38 +83,79 @@ def image_ok(u):
 
 # ---------- the picture: a tall HeavyMusix card with the horns-hand logo, pushed to the repo so Instagram and
 # Threads can fetch it from a public address (owner, Dec 19, 2026: "add the logo with the hand").
-img = None
+img = vid = None
 try:
     import ig_card
     card_path = f"social/cards/{key}.jpg"
-    if not os.path.exists(card_path):
+    reel_path = f"social/cards/{key}.mp4"
+    if not os.path.exists(card_path) or not os.path.exists(reel_path):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
-        for old_card in os.listdir("social/cards"):   # keep two weeks of cards
-            if old_card[:10] < (now.date() - datetime.timedelta(days=14)).isoformat():
+        # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
+        # "video": true in social/free_music.json, rotating through their heaviest 12-second parts.
+        try:
+            import make_reel
+            tracks = [t for t in load("social/free_music.json", {}).get("tracks", []) if t.get("video") and t.get("file") and os.path.exists(t["file"])]
+            parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
+            if parts:
+                t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
+                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st)
+                item["music_credit"] = t["credit"]
+                json.dump({"credit": t["credit"]}, open(reel_path + ".json", "w"))
+        except Exception as e:
+            print("Video not made:", str(e)[:200])
+        for old_card in os.listdir("social/cards"):   # keep two weeks of pictures, one week of videos
+            days = 7 if old_card.endswith((".mp4", ".json")) else 14
+            if old_card[:10] < (now.date() - datetime.timedelta(days=days)).isoformat():
                 os.remove(os.path.join("social/cards", old_card))
         subprocess.run(["git", "config", "user.name", "HeavyMusix Social Bot"], check=False)
         subprocess.run(["git", "config", "user.email", "social-bot@users.noreply.github.com"], check=False)
         subprocess.run(["git", "add", "-A", "social/cards"], check=True)
-        subprocess.run(["git", "commit", "-qm", f"Social card {key}"], check=False)
+        subprocess.run(["git", "commit", "-qm", f"Social card and video {key}"], check=False)
         for _ in range(4):
             if subprocess.run(["git", "push", "-q"]).returncode == 0:
                 break
             subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], check=False)
+    if os.path.exists(reel_path + ".json") and "music_credit" not in item:
+        item["music_credit"] = load(reel_path + ".json", {}).get("credit", "")
     url = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/{card_path}"
     for _ in range(12):   # the public copy can take a few seconds to appear
         if image_ok(url):
             img = url
             break
         time.sleep(5)
+    if os.path.exists(reel_path):
+        vurl = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/{reel_path}"
+        for _ in range(12):
+            if image_ok(vurl):
+                vid = vurl
+                break
+            time.sleep(5)
 except Exception as e:
     print("Card not made:", str(e)[:200])
+
+
+def wait_ready(url, field, done=("FINISHED",), bad=("ERROR", "EXPIRED")):
+    """Videos need processing before they can be published; wait up to about 5 minutes."""
+    for _ in range(30):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                st = json.loads(r.read()).get(field)
+        except Exception:
+            st = None
+        if st in done:
+            return True
+        if st in bad:
+            return False
+        time.sleep(10)
+    return False
+
 results = {}
 
 # ---------- Threads (500 characters max)
 if os.getenv("THREADS_TOKEN") and "threads" not in done:
     tl = social_plan.link(item, "threads")
     head = item["hook"] + "\n\n"
-    tail = "\n\n" + item["more"] + "\n👉 " + tl
+    tail = "\n\n" + item["more"] + "\n👉 " + tl + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
     text = head + clip(item["text"], 500 - len(head) - len(tail)) + tail
     tok = os.environ["THREADS_TOKEN"].strip().strip('"')
     try:
@@ -130,21 +171,29 @@ if os.getenv("THREADS_TOKEN") and "threads" not in done:
                     m = {}
                 raise RuntimeError(f"Threads refused the key (HTTP {e.code} {m.get('code', '')}: {m.get('message', '')})") from None
         base = f"https://graph.threads.net/v1.0/{uid}"
-        c = call(f"{base}/threads", {"media_type": "IMAGE" if img else "TEXT", "text": text, **({"image_url": img} if img else {}), "access_token": tok})
-        time.sleep(30)
+        if vid:
+            c = call(f"{base}/threads", {"media_type": "VIDEO", "text": text, "video_url": vid, "access_token": tok})
+            wait_ready(f"https://graph.threads.net/v1.0/{c['id']}?fields=status&access_token={urllib.parse.quote(tok)}", "status")
+        else:
+            c = call(f"{base}/threads", {"media_type": "IMAGE" if img else "TEXT", "text": text, **({"image_url": img} if img else {}), "access_token": tok})
+            time.sleep(30)
         p = call(f"{base}/threads_publish", {"creation_id": c["id"], "access_token": tok})
         results["threads"] = permalink(f"https://graph.threads.net/v1.0/{p['id']}?fields=permalink&access_token={tok}") or p.get("id", "ok")
     except Exception as e:
         results["threads_error"] = str(e)[:300]
 
 # ---------- Instagram (needs a picture)
-if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and img and "instagram" not in done:
-    cap = social_plan.caption(item, "instagram")
+if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and "instagram" not in done:
+    cap = social_plan.caption(item, "instagram") + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
     base = f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}"
     tok = os.environ["META_PAGE_TOKEN"]
     try:
-        c = call(f"{base}/media", {"image_url": img, "caption": clip(cap, 2100), "access_token": tok})
-        time.sleep(30)
+        if vid:
+            c = call(f"{base}/media", {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok})
+            wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code")
+        else:
+            c = call(f"{base}/media", {"image_url": img, "caption": clip(cap, 2100), "access_token": tok})
+            time.sleep(30)
         p = call(f"{base}/media_publish", {"creation_id": c["id"], "access_token": tok})
         results["instagram"] = permalink(f"https://graph.facebook.com/v21.0/{p['id']}?fields=permalink&access_token={tok}") or p.get("id", "ok")
     except Exception as e:

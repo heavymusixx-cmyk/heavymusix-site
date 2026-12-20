@@ -24,7 +24,12 @@
    "mood": "groovy, heavy",
    "status": "approved",
    "file": "assets/music/dark-wrath.mp3",
-   "clip_start": 63
+   "video": true,
+   "clip_starts": [
+    45.5,
+    62.8,
+    114.5
+   ]
   },
   {
    "title": "Igniserrata",
@@ -81,7 +86,12 @@
    "mood": "fast, aggressive",
    "status": "approved",
    "file": "assets/music/insatiable-human.mp3",
-   "clip_start": 7
+   "video": true,
+   "clip_starts": [
+    6.5,
+    43.2,
+    121.0
+   ]
   },
   {
    "title": "The Wisdom of Nature",
@@ -105,7 +115,7 @@
    "mood": "aggressive, dark",
    "status": "approved",
    "file": "assets/music/guayota-returns.mp3",
-   "clip_start": 56
+   "video": false
   },
   {
    "title": "Holistic Thought",
@@ -217,5 +227,6 @@
    "status": "hold",
    "note": "hold: on streaming services, YouTube claims not ruled out"
   }
- ]
+ ],
+ "_videos": "Daily videos use only tracks with \"video\": true (owner, Dec 19, 2026: \"3 and 1 only, choose the heaviest parts\"): Dark Wrath and Insatiable Human, rotating between the heaviest 12-second parts in clip_starts."
 }

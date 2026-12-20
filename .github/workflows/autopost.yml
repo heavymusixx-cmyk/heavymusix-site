@@ -27,8 +27,13 @@ jobs:
       - uses: actions/checkout@v5
       - name: Get the newest list of what was posted
         run: git pull --ff-only origin main
-      - name: Tools for the post pictures
-        run: pip install --quiet pillow
+      - name: Tools for the post pictures and videos
+        run: |
+          pip install --quiet pillow
+          for i in 1 2 3; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg > /dev/null && break
+            echo "ffmpeg install failed, retry $i"; sleep 20
+          done
       - name: Post
         env:
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
