@@ -56,6 +56,11 @@ def main():
         "top_pages": [{"path": h.get("path"), "title": h.get("title", ""), "visitors": int(h.get("count", 0))} for h in top],
         "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
     }
+    # Metal hub (owner, Dec 20, 2026): anonymous city requests and city picks guide which cities get added next.
+    ev = [h for h in page.get("hits", []) if h.get("event")]
+    for key, pre in (("city_requests", "city-request/"), ("city_picks", "my-city/")):
+        row[key] = {str(h["path"]).lstrip("/")[len(pre):]: int(h.get("count", 0))
+                    for h in ev if str(h.get("path", "")).lstrip("/").startswith(pre)}
 
     hist = []
     if os.path.exists(OUT):
