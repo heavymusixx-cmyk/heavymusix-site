@@ -222,7 +222,9 @@ except FileNotFoundError:
 # counts as a success above, so read the post log itself (Dec 19, 2026: Facebook missed posts unseen).
 try:
     posted = json.load(open("social/posted.json", encoding="utf-8"))
-    keys = sorted(posted)[-6:]
+    # Date first, then slot in day order ("morning" sorts after "evening" as plain text).
+    _slot = {"morning": 0, "midday": 1, "afternoon": 2, "evening": 3}
+    keys = sorted(posted, key=lambda k: (k[:10], _slot.get(k[11:], 9)))[-6:]
     if keys:
         plats = ("facebook", "instagram", "threads", "bluesky", "discord")
         recent = {p for k in keys for p in plats if p in posted[k]}
