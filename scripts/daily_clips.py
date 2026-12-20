@@ -25,14 +25,14 @@ if news:
     n = news[0]
     body = [p for p in n["text"] if not p.lower().startswith("source:")]
     beats = [short(body[0]), short(body[1]) if len(body) > 1 else ""]
-    subprocess.run([sys.executable, "scripts/make_clip.py", "clips/news.mp4", "Metal news", n["title"], *beats, "heavymusix.com/news"], check=True)
+    subprocess.run([sys.executable, "scripts/make_clip_hook.py", "clips/news.mp4", "Metal news", n["title"], *beats, "heavymusix.com/news"], check=True)
     info["made"].append({"file": "news.mp4", "title": n["title"]})
 hist = sorted(js("history.js", "HISTORY").get(mmdd, []), key=lambda h: h["year"])
 if hist:
     label = now.strftime("%B %-d")
     first = hist[0]
     beats = [f"{h['year']}: {short(h['text'], 80)}" for h in hist[1:3]] or [""]
-    subprocess.run([sys.executable, "scripts/make_clip.py", "clips/history.mp4", f"{label} in metal history",
+    subprocess.run([sys.executable, "scripts/make_clip_hook.py", "clips/history.mp4", f"{label} in metal history",
                     f"{first['year']}: {short(first['text'], 110)}", *(beats + [""])[:2], "heavymusix.com/today"], check=True)
     info["made"].append({"file": "history.mp4", "title": f"{label} in metal history"})
 json.dump(info, open("clips/info.json", "w"), indent=1)

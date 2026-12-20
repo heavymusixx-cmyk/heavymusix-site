@@ -134,7 +134,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     if music and os.path.exists(music):
-        cmd += ["-ss", str(start), "-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.4,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
+        cmd += ["-ss", str(start), "-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.05,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
                 "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-f", "lavfi", "-t", str(SECS), "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
@@ -148,24 +148,24 @@ def make(out, kicker, big, body, music=None, start=0.0):
         fr.alpha_composite(front)
         g = glow.copy()
         g.putalpha(g.split()[3].point(lambda v, k=0.75 + 0.25 * math.sin(t * 3): int(v * k)))
-        lo = _ease(t / 0.6)
+        lo = _ease(t / 0.3)   # hook first (owner, Dec 19, 2026: 50% skipped in the first 3 s): everything is on screen by 0.6 s
         fr.alpha_composite(g)
         fr.alpha_composite(logo, (lx, int(ly - 60 * (1 - lo))))
         if t < 9:
-            k = _ease((t - 0.5) / 0.35)
+            k = _ease((t - 0.05) / 0.2)
             if k > 0:
                 kl = kick_l if k >= 1 else kick_l.resize((W, H)).copy()
                 if k < 1:
                     kl.putalpha(kl.split()[3].point(lambda v, k=k: int(v * k)))
                 fr.alpha_composite(kl)
-            k = _ease((t - 0.9) / 0.6)
+            k = _ease((t - 0.1) / 0.25)
             if k > 0:
                 tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                 tmp.alpha_composite(big_l, (0, int(80 * (1 - k))))
                 if k < 1:
                     tmp.putalpha(tmp.split()[3].point(lambda v, k=k: int(v * k)))
                 fr.alpha_composite(tmp)
-            k = _ease((t - 1.8) / 0.7)
+            k = _ease((t - 0.3) / 0.3)
             if k > 0:
                 b = body_l if k >= 1 else body_l.copy()
                 if k < 1:
@@ -177,7 +177,10 @@ def make(out, kicker, big, body, music=None, start=0.0):
             if k < 1:
                 e.putalpha(e.split()[3].point(lambda v, k=k: int(v * k)))
             fr.alpha_composite(e)
-        p.stdin.write(fr.convert("RGB").tobytes())
+        out_fr = fr.convert("RGB")
+        if t < 0.15:   # red flash on the first hit
+            out_fr = Image.blend(out_fr, Image.new("RGB", (W, H), (200, 20, 30)), 0.4 * (1 - t / 0.15))
+        p.stdin.write(out_fr.tobytes())
     p.stdin.close()
     if p.wait() != 0:
         raise SystemExit("ffmpeg failed")
