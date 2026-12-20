@@ -61,6 +61,25 @@ def band_tags(text, n=3):
     return out
 
 
+def band_mentions(text, n=3):
+    """@mentions for the bands a post is about, so the band is notified and may reshare (owner, Dec 19, 2026:
+    "Tag bands in posts"). Only handles confirmed as the band's own official Instagram on two sources
+    ("ig": "handle", "ig_ok": true in show/bands.json). Instagram and Threads use the same handle."""
+    try:
+        bands = json.load(open("show/bands.json", encoding="utf-8")).values()
+    except Exception:
+        return []
+    low = " " + re.sub(r"[^a-z0-9]+", " ", text.lower()) + " "
+    out = []
+    for b in sorted(bands, key=lambda b: len(b.get("name", "")), reverse=True):
+        key = " " + re.sub(r"[^a-z0-9]+", " ", b.get("name", "").lower()).strip() + " "
+        if b.get("ig") and b.get("ig_ok") and len(key.strip()) >= 3 and key in low:
+            out.append("@" + b["ig"].lstrip("@")); low = low.replace(key, " ")
+        if len(out) >= n:
+            break
+    return out
+
+
 def ig_tags(tags):
     """Instagram counts hashtags against a small cap; keep the 5 most useful: bands and Arizona first, then #metal, #HeavyMusix."""
     ts = tags.split()
@@ -189,6 +208,10 @@ def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
     where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
     tags = ig_tags(item["tags"]) if source == "instagram" else item["tags"].strip()
+    if source in ("instagram", "threads"):
+        m = band_mentions(item.get("text", ""))
+        if m:
+            tags = " ".join(m) + "\n" + tags
     return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{tags}")
 
 
