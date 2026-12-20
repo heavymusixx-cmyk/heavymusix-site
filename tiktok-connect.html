@@ -62,9 +62,9 @@
 </div></footer>
 <script>
 (function(){
-  var KEYS={live:"awb8f9yfzgck0rni"};
+  var KEYS={live:"awb8f9yfzgck0rni",test:"sbawqzh8xqp57d23m9"};
   var q=new URLSearchParams(location.search);
-  var key=q.get("ck")||KEYS.live;
+  var key=q.get("test")?KEYS.test:KEYS.live;
   var redirect="https://heavymusix.com/tiktok-connect.html";
   var go=document.getElementById("tt-go"), out=document.getElementById("tt-result");
   function say(html){out.innerHTML=html;}

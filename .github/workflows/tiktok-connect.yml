@@ -1,12 +1,17 @@
 name: TikTok connect (one time)
 # Heavy connects his TikTok on heavymusix.com/tiktok-connect.html; that page shows a one-time code.
 # Run this with the code: it trades it for a year-long sign-in and saves it encrypted (social/tiktok.enc).
+# "test" = TikTok's test mode (sandbox), used for the app review demo; it also posts one private test video.
 on:
   workflow_dispatch:
     inputs:
       code:
         description: "The code shown on the TikTok connect page"
         required: true
+      test:
+        description: "TikTok test mode (sandbox): connect and post one private test video"
+        type: boolean
+        default: false
 concurrency: site-robots
 permissions:
   contents: write
@@ -18,11 +23,23 @@ jobs:
       - name: Trade the code for a sign-in
         env:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_SANDBOX_SECRET: ${{ secrets.TIKTOK_SANDBOX_SECRET }}
+          TIKTOK_MODE: ${{ inputs.test && 'sandbox' || 'live' }}
           TT_CODE: ${{ inputs.code }}
         run: |
           echo "::add-mask::$TT_CODE"
           cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Connected. Scopes:', tiktok.connect(os.environ['TT_CODE']))"
+      - name: Test mode only - post one private test video
+        if: ${{ inputs.test }}
+        env:
+          TIKTOK_SANDBOX_SECRET: ${{ secrets.TIKTOK_SANDBOX_SECRET }}
+          TIKTOK_MODE: sandbox
+        run: |
+          f=$(ls -1 social/cards/*.mp4 | tail -1)
+          echo "Posting $f privately"
+          cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Posted:', tiktok.post_video('$f', 'HeavyMusix test post: free metal radio, news and Arizona shows. heavymusix.com #metal #HeavyMusix', 'SELF_ONLY'))"
       - name: Save it (encrypted)
+        if: ${{ !inputs.test }}
         run: |
           git config user.name "HeavyMusix Social Bot"
           git config user.email "social-bot@users.noreply.github.com"

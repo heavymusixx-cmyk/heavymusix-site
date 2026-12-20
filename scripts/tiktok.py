@@ -11,16 +11,19 @@ How it works:
 """
 import json, os, subprocess, urllib.parse, urllib.request
 
-CLIENT_KEY = os.getenv("TIKTOK_CLIENT_KEY", "awb8f9yfzgck0rni")   # not secret: it shows in the sign-in link
+SANDBOX = os.getenv("TIKTOK_MODE") == "sandbox"   # TikTok's test mode, used for the review demo video
+# Client keys are not secret: they show in the sign-in link.
+CLIENT_KEY = "sbawqzh8xqp57d23m9" if SANDBOX else os.getenv("TIKTOK_CLIENT_KEY", "awb8f9yfzgck0rni")
 REDIRECT = "https://heavymusix.com/tiktok-connect.html"
-ENC = "social/tiktok.enc"
+ENC = "social/tiktok-sandbox.enc" if SANDBOX else "social/tiktok.enc"
 API = "https://open.tiktokapis.com/v2/"
 
 
 def _secret():
-    s = (os.getenv("TIKTOK_CLIENT_SECRET") or "").strip().strip('"').strip("'")
+    name = "TIKTOK_SANDBOX_SECRET" if SANDBOX else "TIKTOK_CLIENT_SECRET"
+    s = (os.getenv(name) or "").strip().strip('"').strip("'")
     if not s:
-        raise RuntimeError("TIKTOK_CLIENT_SECRET secret is missing")
+        raise RuntimeError(name + " secret is missing")
     return s
 
 
@@ -85,19 +88,19 @@ class WaitingForApproval(Exception):
     pass
 
 
-def post_video(path, caption):
-    """Direct-post one video file. Returns TikTok's publish id."""
+def post_video(path, caption, privacy="PUBLIC_TO_EVERYONE"):
+    """Direct-post one video file. Returns TikTok's publish id. (Test mode: privacy="SELF_ONLY".)"""
     tok = access_token()
     info = _api("post/publish/creator_info/query/", tok, {})
     levels = info.get("privacy_level_options", [])
     size = os.path.getsize(path)
     try:
         init = _api("post/publish/video/init/", tok, {
-            "post_info": {"title": caption[:2200], "privacy_level": "PUBLIC_TO_EVERYONE",
+            "post_info": {"title": caption[:2200], "privacy_level": privacy,
                           "disable_duet": False, "disable_comment": False, "disable_stitch": False},
             "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}})
     except RuntimeError as e:
-        if "unaudited" in str(e) or "private" in str(e).lower() or "PUBLIC_TO_EVERYONE" not in levels:
+        if privacy == "PUBLIC_TO_EVERYONE" and ("unaudited" in str(e) or "private" in str(e).lower() or "PUBLIC_TO_EVERYONE" not in levels):
             raise WaitingForApproval(str(e))
         raise
     req = urllib.request.Request(init["upload_url"], data=open(path, "rb").read(), method="PUT", headers={
