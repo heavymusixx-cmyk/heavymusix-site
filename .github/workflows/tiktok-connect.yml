@@ -29,13 +29,14 @@ jobs:
         run: |
           echo "::add-mask::$TT_CODE"
           cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Connected. Scopes:', tiktok.connect(os.environ['TT_CODE']))"
+          ls -la ../social/tiktok*.enc
       - name: Test mode only - post one private test video
         if: ${{ inputs.test }}
         env:
           TIKTOK_SANDBOX_SECRET: ${{ secrets.TIKTOK_SANDBOX_SECRET }}
           TIKTOK_MODE: sandbox
         run: |
-          f=$(ls -1 social/cards/*.mp4 | tail -1)
+          f=$(ls -1 social/cards/*.mp4 2>/dev/null | tail -1); [ -n "$f" ] || f=social/promo/heavymusix-promo-v9.mp4
           echo "Posting $f privately"
           cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Posted:', tiktok.post_video('$f', 'HeavyMusix test post: free metal radio, news and Arizona shows. heavymusix.com #metal #HeavyMusix', 'SELF_ONLY'))"
       - name: Save it (encrypted)
