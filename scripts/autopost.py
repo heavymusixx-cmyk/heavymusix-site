@@ -110,7 +110,7 @@ try:
             import make_reel
             tracks = [t for t in load("social/free_music.json", {}).get("tracks", []) if t.get("video") and t.get("file") and os.path.exists(t["file"])]
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
-            if parts:
+            if parts and not item.get("video"):   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
                 make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st)
                 item["music_credit"] = t["credit"]
