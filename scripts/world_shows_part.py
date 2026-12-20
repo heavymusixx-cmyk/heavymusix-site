@@ -1,0 +1,243 @@
+# ---------------------------------------------------------------- metal shows worldwide (owner, Dec 20, 2026)
+# "We become a metal hub for news and shows around the metal fans around the world": every upcoming show we know
+# of, by country and city. Sources: Arizona shows (shows.js), the checked tour dates of every radio band
+# (show/bands.json "tour"), and shows the world-shows robot checked on two sources (show/world_shows.json, "ok": true).
+# Writes metal-shows.html (the hub), metal-shows/<city>.html (cities with 3+ shows) and world-shows.js (home card).
+# Executed inside build_pages.py (exec), so it uses its helpers: page, esc, bands, news, shows, slug_of, tour_event ...
+US_ST = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK "
+            "OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR".split())
+CA_PR = set("ON QC BC AB MB NS NB SK NL PE".split())
+COUNTRY_FIX = {"UK": "United Kingdom", "England": "United Kingdom", "Scotland": "United Kingdom", "Wales": "United Kingdom",
+               "Northern Ireland": "United Kingdom", "USA": "United States", "US": "United States", "U.S.": "United States",
+               "Czechia": "Czech Republic", "Holland": "Netherlands", "The Netherlands": "Netherlands"}
+NEWS_SKIP_CITY = {"Nice", "Reading", "Mobile", "Orange", "Normal", "Wolf", "Hell", "Sale", "Bath", "Split", "Commerce"}
+
+
+def world_place(city):
+    """("Los Angeles", "CA", "United States") from "Los Angeles, CA"; ("London", "", "United Kingdom") from "London, UK"."""
+    parts = [x.strip() for x in (city or "").rsplit(",", 1)]
+    if len(parts) < 2 or not parts[0] or not parts[1]:
+        return None
+    name, tail = parts
+    if tail in US_ST:
+        return name, tail, "United States"
+    if tail in CA_PR:
+        return name, tail, "Canada"
+    return name, "", COUNTRY_FIX.get(tail, tail)
+
+
+def w_slug(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+W_ROWS, _w_seen = [], set()
+
+
+def _w_add(d, bill, venue, city_txt, band_key=""):
+    p = world_place(city_txt)
+    if not p or d < TODAY.isoformat():
+        return
+    k = (d, (venue or "").lower().strip())
+    if venue and k in _w_seen:
+        return
+    _w_seen.add(k)
+    name, region, country = p
+    W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
+                   "key": w_slug(name + ("-" + region if region else "") + ("" if region else "-" + country)),
+                   "show": name + (", " + region if region else ""), "band": band_key})
+
+
+for _s in shows:                                             # Arizona (full bills, already checked daily)
+    _w_add(_s["date"], _s["bands"], _s["venue"], f'{_s["city"]}, AZ')
+for _bk, _b in bands.items():                                # every radio band's checked tour dates
+    for _t in (_b.get("tour") or []):
+        _w_add(_t.get("d", ""), _b["name"], _t.get("venue", ""), _t.get("city", ""), _bk if os.path.exists(f"bands/{_bk}.html") else "")
+for _s in load_json("show/world_shows.json", {"shows": []}).get("shows", []):   # big metal cities, two sources each
+    if _s.get("ok"):
+        _w_add(_s.get("d", ""), _s.get("bands", ""), _s.get("venue", ""), _s.get("city", ""))
+W_ROWS.sort(key=lambda r: (r["d"], r["bands"].lower()))
+
+W_CITY = {}
+for _r in W_ROWS:
+    W_CITY.setdefault(_r["key"], {"show": _r["show"], "name": _r["name"], "country": _r["country"], "rows": []})["rows"].append(_r)
+W_COUNTRY = {}
+for _k, _c in W_CITY.items():
+    W_COUNTRY.setdefault(_c["country"], []).append(_k)
+_w_order = sorted(W_COUNTRY, key=lambda c: (-sum(len(W_CITY[k]["rows"]) for k in W_COUNTRY[c]), c))
+for _c in W_COUNTRY:
+    W_COUNTRY[_c].sort(key=lambda k: (-len(W_CITY[k]["rows"]), W_CITY[k]["show"]))
+
+
+def _w_txt(t):
+    return " ".join(str(x) for x in t) if isinstance(t, list) else str(t or "")
+
+
+def _w_news(city):
+    """Newest metal news that names this city (word match), for the city's local news."""
+    nm = city["name"]
+    if len(nm) < 4 or nm in NEWS_SKIP_CITY:
+        return []
+    rx = re.compile(r"\b" + re.escape(nm) + r"\b")
+    return [n for n in news if n.get("tag") not in ("Site", "Coming soon") and rx.search(n.get("title", "") + " " + _w_txt(n.get("text", "")))][:3]
+
+
+W_PAGE_MIN = 3   # a city gets its own page once it has 3+ upcoming shows (thin pages hurt more than help)
+
+
+def _w_li(r):
+    d = datetime.date.fromisoformat(r["d"])
+    who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
+    return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
+            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span></li>')
+
+
+def _w_list(rows, n=5):
+    if len(rows) <= n:
+        return '<ul class="morenews">' + "".join(_w_li(r) for r in rows) + "</ul>"
+    return ('<ul class="morenews">' + "".join(_w_li(r) for r in rows[:n]) + "</ul>"
+            f'<details class="wmore"><summary>Show {len(rows) - n} more</summary><ul class="morenews">'
+            + "".join(_w_li(r) for r in rows[n:]) + "</ul></details>")
+
+
+def _w_news_html(city):
+    ns = _w_news(city)
+    if not ns:
+        return ""
+    return (f'<p class="wnews-h">Metal news from {esc(city["name"])}</p><ul class="wnews">'
+            + "".join(f'<li><a href="news/{esc(quote(slug_of(n)))}.html">{esc(n["title"])}</a></li>' for n in ns) + "</ul>")
+
+
+W_REQ = """<section class="wreq" id="request-city" aria-labelledby="wreq-h"><div class="wrap">
+  <h2 id="wreq-h">Don&rsquo;t see your city?</h2>
+  <p>Tell us where you rock. The cities fans ask for most are the ones we add next.</p>
+  <form id="cityreq" class="cityreq">
+    <label for="cityreq-in">Your city and country</label>
+    <div class="cityreq-row"><input id="cityreq-in" name="city" type="text" maxlength="60" required autocomplete="address-level2" placeholder="e.g. Monterrey, Mexico"><button type="submit">Request my city</button></div>
+    <p class="muted small">We only count the city name. No email, no account, nothing else.</p>
+    <p id="cityreq-msg" role="status" aria-live="polite"></p>
+  </form>
+</div></section>"""
+
+W_JS = """<script>(function(){
+  var K = "hm-city", sel = document.getElementById("mycity");
+  function get(){ try { return localStorage.getItem(K) || ""; } catch(e){ return ""; } }
+  function put(v){ try { if (v) localStorage.setItem(K, v); else localStorage.removeItem(K); } catch(e){} }
+  function gc(p){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: p, title: p, event: true}); } catch(e){} }
+  function show(v){
+    var out = document.getElementById("mycity-out"); if (!out) return;
+    var src = v && document.getElementById("city-" + v);
+    if (!src){ out.innerHTML = ""; out.hidden = true; return; }
+    out.hidden = false;
+    out.innerHTML = '<h2 class="mycity-h">Your city: ' + src.getAttribute("data-name") + '</h2>' + src.querySelector(".wbody").innerHTML;
+  }
+  if (sel){
+    var v = get(); if (v && document.getElementById("city-" + v)) { sel.value = v; show(v); }
+    sel.addEventListener("change", function(){ put(sel.value); show(sel.value); if (sel.value) gc("my-city/" + sel.value); });
+  }
+  var f = document.getElementById("cityreq");
+  if (f) f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var inp = document.getElementById("cityreq-in"), msg = document.getElementById("cityreq-msg");
+    var c = (inp.value || "").replace(/[^A-Za-z\\u00C0-\\u024F0-9 ,.'-]/g, "").trim().slice(0, 60);
+    if (c.length < 2){ msg.textContent = "Type your city and country first."; inp.focus(); return; }
+    gc("city-request/" + c.toLowerCase().replace(/[^a-z0-9\\u00C0-\\u024F]+/g, "-").replace(/^-|-$/g, ""));
+    msg.textContent = "Got it! " + c + " is on our list. Keep the radio loud.";
+    inp.value = "";
+  });
+})();</script>"""
+
+W_CSS = """<style>
+.wpick{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}
+.wpick label{font-weight:700}
+.wpick select,.cityreq input{min-height:44px;padding:.5rem .7rem;border-radius:8px;border:1px solid #555;background:#111;color:#f2f2f2;font:inherit;max-width:100%}
+.mycity{border:1px solid #444;border-radius:12px;padding:1rem;margin:1rem 0;background:#121212}
+.mycity-h{margin-top:0}
+.wcountry .tile-body h3{margin:1.2rem 0 .4rem}
+.wcity{border-top:1px solid #333;padding:.4rem 0}
+.wcity summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.wmore summary{min-height:44px;display:inline-flex;align-items:center;cursor:pointer}
+.wnews-h{font-weight:700;margin:.8rem 0 .2rem}
+.wnews{margin:0 0 .6rem 1.1rem}
+.cityreq-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0}
+.cityreq-row input{flex:1 1 14rem}
+.cityreq button{min-height:44px}
+.wstats{font-size:1.05rem}
+</style>"""
+
+# ---- city pages (3+ shows)
+fresh_dir("metal-shows")
+W_HAS_PAGE = set()
+for _k, _c in W_CITY.items():
+    if len(_c["rows"]) < W_PAGE_MIN:
+        continue
+    W_HAS_PAGE.add(_k)
+    _body = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">Metal shows worldwide &middot; {esc(_c["country"])}</p>
+  <h1>Metal shows in {esc(_c["show"])}</h1>
+  <p class="lead">{len(_c["rows"])} upcoming metal shows in {esc(_c["name"])}, from bands on HeavyMusix Radio and checked listings. Always confirm with the venue before you go.</p>
+  {_w_list(_c["rows"], 10)}
+  {_w_news_html(_c)}
+  {go_tiles([("metal-shows.html", "Metal shows worldwide", "&#127758;&#xFE0E;"), ("radio/", "Play HeavyMusix Radio", "&#9654;&#xFE0E;")])}
+</div></section>
+{W_REQ}{W_JS}"""
+    _ld = []
+    for _r in _c["rows"][:50]:
+        _ld.append({"@context": "https://schema.org", **tour_event(_r["bands"], {"d": _r["d"], "venue": _r["venue"], "city": _r["show"] + ("" if _r["region"] else ", " + _r["country"])})})
+    _ld.append(crumbs(("Metal shows worldwide", "metal-shows.html"), (f"Metal shows in {_c['show']}", f"metal-shows/{_k}.html")))
+    page(f"metal-shows/{_k}.html", f"Metal shows in {_c['show']}: upcoming concerts | HeavyMusix",
+         cut(f"Upcoming metal concerts in {_c['show']}: {', '.join(r['bands'] for r in _c['rows'][:4])} and more. Free, updated daily.", 158),
+         W_CSS + _body, nav="metal-shows.html", ld=_ld)
+    pages.append((f"metal-shows/{_k}.html", TODAY.isoformat()))
+
+# ---- the hub
+_n_cities, _n_countries = len(W_CITY), len(W_COUNTRY)
+_opts, _sections = [], []
+for _cn in _w_order:
+    _opts.append(f'<optgroup label="{esc(_cn)}">' + "".join(
+        f'<option value="{esc(k)}">{esc(W_CITY[k]["show"])} ({len(W_CITY[k]["rows"])})</option>' for k in W_COUNTRY[_cn]) + "</optgroup>")
+    _cities = []
+    for _k in W_COUNTRY[_cn]:
+        _c = W_CITY[_k]
+        _more = f'<p><a href="metal-shows/{esc(_k)}.html">All {len(_c["rows"])} shows in {esc(_c["name"])}</a></p>' if _k in W_HAS_PAGE else ""
+        _cities.append(f'<details class="wcity" id="city-{esc(_k)}" data-name="{esc(_c["show"])}"><summary>{esc(_c["show"])} '
+                       f'&middot; {len(_c["rows"])} show{"s" if len(_c["rows"]) != 1 else ""}</summary><div class="wbody">'
+                       f'{_w_list(_c["rows"][:10] if _k in W_HAS_PAGE else _c["rows"])}{_w_news_html(_c)}{_more}</div></details>')
+    _ns = sum(len(W_CITY[k]["rows"]) for k in W_COUNTRY[_cn])
+    _sections.append(f'<details class="hm-tile wcountry" id="country-{w_slug(_cn)}"><summary><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span>'
+                     f'<span class="tile-txt"><span class="tile-name">{esc(_cn)}</span><span class="tile-live">{_ns} show{"s" if _ns != 1 else ""} in '
+                     f'{len(W_COUNTRY[_cn])} cit{"ies" if len(W_COUNTRY[_cn]) != 1 else "y"}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
+                     f'<div class="tile-body">{"".join(_cities)}<p class="tile-foot"><button type="button" class="btn ghost tile-close">Close</button></p></div></details>')
+
+W_BODY = f"""<section class="hero"><div class="wrap">
+  <p class="kicker">The metal hub</p>
+  <h1>Metal shows near you, worldwide</h1>
+  <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
+  <div class="wpick"><label for="mycity">Your city</label><select id="mycity"><option value="">Pick your city</option>{"".join(_opts)}</select></div>
+  <p class="muted small">We remember your pick on this device only. No account needed.</p>
+  <div class="mycity" id="mycity-out" hidden></div>
+  <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters, venue directions and My shows.</p>
+</div></section>
+<section aria-labelledby="w-browse"><div class="wrap">
+  <h2 id="w-browse">Browse by country</h2>
+  <div class="hm-tiles">{"".join(_sections)}</div>
+  <p class="muted small">Dates come from the bands and venues and are checked before they go up. Always confirm with the venue before you go.</p>
+</div></section>
+{W_REQ}{W_JS}"""
+page("metal-shows.html", f"Metal shows near you, worldwide: {len(W_ROWS)} upcoming concerts | HeavyMusix",
+     cut(f"Find metal concerts in your city: {len(W_ROWS)} upcoming shows in {_n_cities} cities and {_n_countries} countries, updated daily. Free from HeavyMusix.", 158),
+     W_CSS + W_BODY, nav="metal-shows.html",
+     ld=crumbs(("Metal shows worldwide", "metal-shows.html")))
+pages.append(("metal-shows.html", TODAY.isoformat()))
+
+# ---- data for the home page "Your local metal" card (next 5 shows per city)
+_wjs = {"cities": [[k, W_CITY[k]["show"], W_CITY[k]["country"], 1 if k in W_HAS_PAGE else 0,
+                    [[r["d"], r["bands"], r["venue"]] for r in W_CITY[k]["rows"][:5]],
+                    [[slug_of(n), n["title"]] for n in _w_news(W_CITY[k])[:2]]]
+                   for cn in _w_order for k in W_COUNTRY[cn]], "total": len(W_ROWS)}
+_wdoc = "/* Built by scripts/build_pages.py: metal shows worldwide for the home page card. Do not edit by hand. */\nvar WORLD = " + json.dumps(_wjs, ensure_ascii=False, separators=(",", ":")) + ";\n"
+if not os.path.exists("world-shows.js") or open("world-shows.js", encoding="utf-8").read() != _wdoc:
+    with open("world-shows.js", "w", encoding="utf-8") as _f:
+        _f.write(_wdoc)
+print(f"Metal shows worldwide: {len(W_ROWS)} shows, {_n_cities} cities, {_n_countries} countries, {len(W_HAS_PAGE)} city pages.")

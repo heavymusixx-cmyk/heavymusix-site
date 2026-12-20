@@ -34,14 +34,14 @@
   <nav class="main" id="mainnav" aria-label="Main menu">
     <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
     <div class="navquick" role="group" aria-label="Most used"><a href="radio/">&#9654;&#xFE0E; Radio</a><a href="arizona-metal-shows.html">&#9873;&#xFE0E; AZ shows</a><a href="news.html">&#9998;&#xFE0E; Metal news</a><a href="submit.html">&#129304;&#xFE0E; For bands</a></div>
-    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">Metal news</p><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-fun"><p class="navh" id="nh-fun">Fun for fans</p><a href="quiz.html">Which metal band are you?</a><a href="birthday.html">Your metal birthday</a><a href="arizona-metal-shows.html#my-shows">My shows</a></div></div>
+    <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-az"><p class="navh" id="nh-az">Arizona</p><a href="arizona.html">Arizona metal scene</a><a href="arizona-metal-history.html">Arizona metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-news"><p class="navh" id="nh-news">News and shows</p><a href="metal-shows.html">Metal shows worldwide</a><a href="this-week-in-metal.html">This week in metal</a><a href="index.html#t-hist">Today in metal history</a></div><div class="navgrp" role="group" aria-labelledby="nh-fun"><p class="navh" id="nh-fun">Fun for fans</p><a href="quiz.html">Which metal band are you?</a><a href="birthday.html">Your metal birthday</a><a href="arizona-metal-shows.html#my-shows">My shows</a></div></div>
     <div class="navcol"><div class="navgrp" role="group" aria-labelledby="nh-bands"><p class="navh" id="nh-bands">Bands</p><a href="bands.html">Find a band</a><a href="series.html">Band Survival Kit</a><a href="fair-deal.html">Fair Deal calculator</a></div><div class="navgrp" role="group" aria-labelledby="nh-hmx"><p class="navh" id="nh-hmx">HeavyMusix</p><a href="show.html">Radio Show</a><a href="about.html">About</a><a href="newsletter.html">The HeavyMusix email</a><a href="shop.html">Shop (coming soon)</a><a href="ideas.html">Share an idea</a><a href="index.html#why" class="navhot"><span class="hot-ico" aria-hidden="true">&#129304;&#xFE0E;</span>Why HeavyMusix? <span class="hot-sub">for fans</span></a></div></div>
   </nav>
 </div></header>
 <main id="main">
 <section class="hero hm-hero"><div class="hm-stage" aria-hidden="true"><i></i><i></i><i></i><s></s><b></b></div><div class="wrap">
   <p class="kicker"><span class="hm-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>On air now, worldwide</p>
-  <h1 class="compact">Metal radio, news and Arizona shows. Free, 24/7.</h1>
+  <h1 class="compact">Metal radio, news and shows near you. Free, 24/7.</h1>
   <div class="hm-onair">
    <div class="player cover hm-mini" id="radio">
     <button class="playcover" type="button" aria-label="Listen now: play HeavyMusix Radio" onclick="startRadio()">
@@ -64,6 +64,14 @@
 <section id="hm-grid"><div class="wrap">
   <div class="hm-who" id="for-metalheads"><h2>For MetalHeads</h2>
   <div class="hm-tiles">
+  <details class="hm-tile" name="hmtile" id="t-local">
+   <summary><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Your local metal</span><span class="tile-live" id="live-t-local">Shows and news in your city, worldwide</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <div class="tile-body">
+    <div class="wpick"><label for="hm-mycity">Your city</label><select id="hm-mycity"><option value="">Pick your city</option></select></div>
+    <div id="hm-local-out" aria-live="polite"><p class="muted">Pick your city to see its next metal shows and local metal news. We remember it on this device only.</p></div>
+    <p class="tile-foot"><a class="btn ghost" href="metal-shows.html">Shows worldwide</a> <a class="btn ghost" href="metal-shows.html#request-city">Request your city</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+   </div>
+  </details>
   <details class="hm-tile" name="hmtile" id="t-az">
    <summary><span class="tile-ico" aria-hidden="true">&#9873;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Arizona shows</span><span class="tile-live" id="live-t-az">Every metal show in Arizona</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
@@ -240,6 +248,40 @@
   [300,1200,3000].forEach(function(ms){setTimeout(fill,ms);});
 })();
 </script>
+<style>.wpick{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.4rem 0 1rem}.wpick label{font-weight:700}.wpick select{min-height:44px;padding:.5rem .7rem;border-radius:8px;border:1px solid #555;background:#111;color:#f2f2f2;font:inherit;max-width:100%}</style>
+<script>(function(){
+  /* Your local metal (owner, Dec 20, 2026: "a card for your local metal news and shows"). Data: world-shows.js, loaded only when needed. */
+  var K="hm-city", tile=document.getElementById("t-local"), sel=document.getElementById("hm-mycity"), out=document.getElementById("hm-local-out"), live=document.getElementById("live-t-local"), loading=false, ready=false;
+  if(!tile||!sel)return;
+  function get(){try{return localStorage.getItem(K)||"";}catch(e){return "";}}
+  function put(v){try{if(v)localStorage.setItem(K,v);else localStorage.removeItem(K);}catch(e){}}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function day(d){var x=new Date(d+"T12:00:00");return x.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});}
+  function find(k){var c=(window.WORLD&&WORLD.cities)||[];for(var i=0;i<c.length;i++)if(c[i][0]===k)return c[i];return null;}
+  function draw(){
+    var c=find(sel.value);
+    if(!c){out.innerHTML='<p class="muted">Pick your city to see its next metal shows and local metal news. We remember it on this device only.</p>';live.textContent="Shows and news in your city, worldwide";return;}
+    var h='<ul class="morenews">'+c[4].map(function(r){return '<li><strong>'+esc(r[1])+'</strong><span class="wsrc">'+esc(day(r[0]))+(r[2]?' &middot; '+esc(r[2]):'')+'</span></li>';}).join("")+'</ul>';
+    if(c[5]&&c[5].length)h+='<p><strong>Metal news from '+esc(c[1])+'</strong></p><ul>'+c[5].map(function(n){return '<li><a href="news/'+encodeURIComponent(n[0])+'.html">'+esc(n[1])+'</a></li>';}).join("")+'</ul>';
+    h+='<p><a href="'+(c[3]?'metal-shows/'+esc(c[0])+'.html':'metal-shows.html#city-'+esc(c[0]))+'">Every show in '+esc(c[1])+'</a></p>';
+    out.innerHTML=h;
+    live.textContent=c[4].length?("Next in "+c[1]+": "+day(c[4][0][0])):("Your city: "+c[1]);
+  }
+  function fill(){
+    if(ready)return;ready=true;
+    var groups={},order=[];
+    WORLD.cities.forEach(function(c){if(!groups[c[2]]){groups[c[2]]=[];order.push(c[2]);}groups[c[2]].push(c);});
+    sel.innerHTML='<option value="">Pick your city</option>'+order.map(function(g){return '<optgroup label="'+esc(g)+'">'+groups[g].map(function(c){return '<option value="'+esc(c[0])+'">'+esc(c[1])+'</option>';}).join("")+'</optgroup>';}).join("");
+    var v=get();if(v&&find(v))sel.value=v;draw();
+  }
+  function load(){
+    if(window.WORLD){fill();return;}if(loading)return;loading=true;
+    var s=document.createElement("script");s.src="world-shows.js?v="+(new Date().toISOString().slice(0,10));s.onload=fill;document.body.appendChild(s);
+  }
+  sel.addEventListener("change",function(){put(sel.value);draw();try{if(sel.value&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"my-city/"+sel.value,title:"my-city",event:true});}catch(e){}});
+  tile.addEventListener("toggle",function(){if(tile.open)load();});
+  if(get()){if("requestIdleCallback"in window)requestIdleCallback(load);else setTimeout(load,1500);}
+})();</script>
 <script src="radio.js?v=71"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

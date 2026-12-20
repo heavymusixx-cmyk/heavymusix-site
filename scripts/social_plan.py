@@ -20,7 +20,7 @@ Each link carries ?utm_source=<site> so the visitor report shows which site and 
 import datetime, json, os, re, subprocess
 
 SITE = "https://heavymusix.com/"
-PITCH = "🤘 Free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place: heavymusix.com"
+PITCH = "🤘 Free 24/7 metal radio, metal news and metal shows in your city, worldwide, plus tips for bands. All free: heavymusix.com"
 TAGS = "#metal #heavymetal #metalhead #metalnews #HeavyMusix"
 
 
@@ -141,11 +141,13 @@ def _shows(day):
         d = datetime.date.fromisoformat(s["date"])
         lines.append(f"{d:%a}: {s['bands'].split(',')[0].strip()} at {s['venue']}, {s['city']}")
     body = " · ".join(lines)
-    return {"kicker": "Arizona shows this week", "big": f"{len(shows)} show{'s' if len(shows) != 1 else ''}",
-            "body": clip(body, 230), "hook": "🎟️ ARIZONA METAL THIS WEEK 🎟️",
-            "text": "Arizona metal shows this week:\n\n" + "\n".join(lines) + ("\n…and more" if len(shows) > 3 else ""),
-            "ask": "Which one are you hitting? 🤘", "page": "arizona-metal-shows.html",
-            "more": "Every Arizona metal show with dates, venues and directions on heavymusix.com",
+    w = _world_numbers()
+    elsewhere = (f"\n\nNot in Arizona? Find metal shows in your city: {w[0]} cities in {w[1]} countries." if w else "")
+    return {"kicker": "Metal shows this week", "big": f"{len(shows)} in Arizona",
+            "body": clip(body, 230), "hook": "🎟️ METAL SHOWS THIS WEEK 🎟️",
+            "text": "This week in Arizona:\n\n" + "\n".join(lines) + ("\n…and more" if len(shows) > 3 else "") + elsewhere,
+            "ask": "Which show are you hitting, and where? 🤘", "page": "metal-shows.html",
+            "more": "Shows near you, anywhere in the world, on heavymusix.com",
             "tags": TAGS + " #ArizonaMetal #PhoenixMetal #livemusic"}
 
 
@@ -172,15 +174,37 @@ PROMOS = {
               "body": "Free tips for bands, a Fair Deal calculator and HeavyMusix Radio. Band submissions open soon, so get ready now.",
               "hook": "🤘 GOT A BAND? 🤘",
               "text": "HeavyMusix is built for bands: free tips every day, a Fair Deal calculator to check any offer, and HeavyMusix Radio.\n\nBand submissions open soon. Get ready now.",
-              "ask": "Tag a band that needs to see this 👇", "page": "submit.html",
+              "ask": "Bands: what's the hardest part of the business for you? 👇", "page": "submit.html",
               "more": "Everything for bands on heavymusix.com", "tags": TAGS + " #unsignedbands #bandlife #undergroundmetal"},
     "email": {"kicker": "Free weekly email", "big": "Join the family",
-              "body": "Arizona shows, the week's biggest metal news and tips for bands, every Tuesday morning. Free. Unsubscribe anytime.",
+              "body": "Metal shows, the week's biggest metal news and tips for bands, every Tuesday morning. Free. Unsubscribe anytime.",
               "hook": "📬 THE HEAVYMUSIX EMAIL 📬",
-              "text": "One email a week, every Tuesday morning: Arizona shows first, the week's biggest metal news and tips for bands.\n\nFree. Unsubscribe anytime.",
+              "text": "One email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Unsubscribe anytime.",
               "ask": "Join the family 🤘", "page": "newsletter.html", "more": "Sign up free on heavymusix.com",
-              "tags": TAGS + " #ArizonaMetal"},
+              "tags": TAGS + " #metalhead"},
 }
+
+
+def _world_numbers():
+    """(cities, countries) from world-shows.js, or None."""
+    try:
+        w = js("world-shows.js", "WORLD")
+        return len(w["cities"]), len({c[2] for c in w["cities"]})
+    except Exception:
+        return None
+
+
+def _hub(day):
+    """Thursday evening: the metal hub, shows and news in your city anywhere (owner, Dec 20, 2026)."""
+    w = _world_numbers()
+    if not w:
+        return None
+    return {"kicker": "Metal near you", "big": f"{w[0]} cities",
+            "body": f"Metal shows in {w[0]} cities across {w[1]} countries, plus local metal news. Pick your city once and it's always first.",
+            "hook": "🌍 METAL SHOWS NEAR YOU, WORLDWIDE 🌍",
+            "text": f"Where are you rocking from? HeavyMusix now lists metal shows in {w[0]} cities across {w[1]} countries, plus local metal news.\n\nPick your city once and it's always first. Don't see it? Request it and we'll add it.",
+            "ask": "Drop your city below 👇", "page": "metal-shows.html",
+            "more": "Find your city on heavymusix.com", "tags": TAGS + " #metalconcert #livemetal #metalshows"}
 
 
 def plan(day, slot):
@@ -189,8 +213,8 @@ def plan(day, slot):
     if slot == "morning":
         order = [lambda: _news(day), lambda: _history(day)]
     else:
-        order = {0: [lambda: _shows(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],
-                 3: [lambda: _history(day)], 4: [lambda: dict(PROMOS["bands"])],
+        order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],
+                 3: [lambda: _hub(day)], 4: [lambda: dict(PROMOS["bands"])],
                  5: [lambda: _history(day, question=True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
         order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
     for f in order:
