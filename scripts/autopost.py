@@ -217,9 +217,35 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
 if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
     try:   # a Page token speaks for the Page itself, so "me" works when FB_PAGE_ID isn't set
         page = (os.getenv("FB_PAGE_ID") or "").strip() or "me"
-        p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
-                 {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": os.environ["META_PAGE_TOKEN"]})
-        results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
+        ftok = os.environ["META_PAGE_TOKEN"]
+        fcap = social_plan.caption(item, "facebook") + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
+        reel_id = None
+        # Facebook barely shows link posts (every link post had 0 views, Dec 19, 2026), so the day's video goes up
+        # as a native Facebook Reel, which Facebook shows to people who don't follow the Page yet. The link stays
+        # in the description. If the Reel upload fails, it falls back to the old link post.
+        if vid:
+            try:
+                if page == "me":
+                    with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/me?fields=id&access_token={urllib.parse.quote(ftok)}", timeout=30) as r:
+                        page = json.loads(r.read())["id"]
+                s = call(f"https://graph.facebook.com/v21.0/{page}/video_reels", {"upload_phase": "start", "access_token": ftok})
+                up = urllib.request.Request(f"https://rupload.facebook.com/video-upload/v21.0/{s['video_id']}", method="POST",
+                                            headers={"Authorization": f"OAuth {ftok}", "file_url": vid})
+                with urllib.request.urlopen(up, timeout=120) as r:
+                    json.loads(r.read() or b"{}")
+                f = call(f"https://graph.facebook.com/v21.0/{page}/video_reels",
+                         {"upload_phase": "finish", "video_id": s["video_id"], "video_state": "PUBLISHED",
+                          "description": clip(fcap, 2000), "access_token": ftok})
+                if f.get("success") is not False:
+                    reel_id = s["video_id"]
+            except Exception as e:
+                results["facebook_reel_error"] = str(e)[:200]
+        if reel_id:
+            results["facebook"] = f"https://www.facebook.com/reel/{reel_id}"
+        else:
+            p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
+                     {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": ftok})
+            results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
     except Exception as e:
         results["facebook_error"] = str(e)[:300]
 
