@@ -9,10 +9,6 @@
  },
  {
   "day": "2026-12-18",
-  "followers": 0,
-  "likes": 0,
-  "page_post_engagements": 0,
-  "page_views_total": 0,
-  "page_daily_follows_unique": 0
+  "error": "(#100) Tried accessing nonexisting field (followers_count)"
  }
 ]
