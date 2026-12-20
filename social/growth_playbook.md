@@ -1,0 +1,57 @@
+# HeavyMusix growth playbook
+
+Every robot that posts, captions, makes videos or reads social stats follows this file.
+The weekly growth deep dive rewrites the "This week" section. Everything here stays inside
+CLAUDE.md's rules (real music only, no hate, no genre labels, never "exclusive", Phil Anselmo
+never featured, outreach messages shown to the owner first).
+
+Goal, in order: people listening on heavymusix.com, email sign-ups, then followers.
+Judge every change by site visits and email sign-ups, not likes.
+
+## What the platforms reward (researched Dec 20, 2026)
+
+- **Instagram Reels reach new people; sends (DM shares) matter most for that.** Likes matter
+  more for followers. Make Reels people want to send to a metal friend: a surprising fact,
+  "on this day" history, a band most people haven't heard, an Arizona show worth going to.
+- **Original content only.** Accounts that mostly repost get pushed less. No other app's
+  watermark on any video. Our own logo is fine.
+- **The first second decides it.** Every platform shows a new video to a small test group
+  first and stops pushing it if they swipe away. Hook on screen in the first ~0.5 s
+  (make_reel.py and make_clip_hook.py already do this). Keep Reels/Shorts 15-30 s.
+- **Consistency beats volume.** Two strong posts a day are better than five weak ones.
+- **No engagement bait.** Never "tag 3 friends", "comment YES", "share if you agree".
+  Ask real questions instead ("First metal show you ever went to?").
+- **Threads runs on replies.** Posts that start a conversation get shown more, and replying
+  to replies lifts engagement a lot. Short, opinion-starting metal posts work best there.
+- **YouTube Shorts:** a small test audience first; retention and swipe-away rate decide.
+  Clear, niche-consistent titles under ~60 characters.
+- **Collab posts** (one post shown on both accounts' feeds) beat tags for reach. Inviting a
+  band to collab sends them a notification, so it counts as outreach: the owner approves
+  the wording and the list first.
+- **Reddit:** at most 1 post in 10 about HeavyMusix; r/Metal is strict. Only with the
+  owner's OK, from a real account, following each subreddit's rules. Never spam.
+- **Trial Reels** (test a Reel on non-followers first) open at 1,000 followers. Use them then.
+
+## Daily habits for the social manager
+
+1. Reply to every new comment on Instagram, Facebook and Threads, like a real person:
+   short, warm, varied wording, no links pasted in replies, never the same reply twice in a row.
+2. Read social.json (reports branch): note which post had the best views, sends/shares and
+   average watch time; make tomorrow's posts more like the winners and drop what flops.
+3. Every caption: one clear reason to tap through (listen free 24/7, Arizona shows this week,
+   the band's page). Instagram: max 5 hashtags, specific first. Tag bands only with
+   "ig_ok": true.
+4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
+   evening slot.
+5. Report what changed and why in the daily email, owner's actions first.
+
+## Waiting on the owner
+
+- Comment-to-DM ("Comment METAL and we'll DM you the free radio link"): needs Instagram
+  messaging permission on our Meta app (owner, tonight). Until it is live, never promise a DM.
+- Collab invites to bands: owner approves list and wording first.
+- Reddit: owner decides whether to make an account.
+
+## This week
+
+(Filled in by the weekly growth deep dive.)
