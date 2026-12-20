@@ -10,6 +10,9 @@ CA_PR = set("ON QC BC AB MB NS NB SK NL PE".split())
 COUNTRY_FIX = {"UK": "United Kingdom", "England": "United Kingdom", "Scotland": "United Kingdom", "Wales": "United Kingdom",
                "Northern Ireland": "United Kingdom", "USA": "United States", "US": "United States", "U.S.": "United States",
                "Czechia": "Czech Republic", "Holland": "Netherlands", "The Netherlands": "Netherlands"}
+CITY_ALIAS = {"Frankfurt am Main": "Frankfurt", "Montréal": "Montreal", "Köln": "Cologne", "München": "Munich", "Wien": "Vienna",
+              "Praha": "Prague", "Kraków": "Krakow", "Lisboa": "Lisbon", "New York City": "New York", "NYC": "New York",
+              "Québec City": "Quebec City", "Zürich": "Zurich", "Göteborg": "Gothenburg", "København": "Copenhagen"}
 NEWS_SKIP_CITY = {"Nice", "Reading", "Mobile", "Orange", "Normal", "Wolf", "Hell", "Sale", "Bath", "Split", "Commerce"}
 
 
@@ -19,10 +22,11 @@ def world_place(city):
     if len(parts) < 2 or not parts[0] or not parts[1]:
         return None
     name, tail = parts
+    name = CITY_ALIAS.get(name, name)
     if tail in US_ST:
         return name, tail, "United States"
     if tail in CA_PR:
-        return name, tail, "Canada"
+        return name, "", "Canada"   # tour pages mix "Toronto, ON" and "Toronto, Canada": one Toronto
     return name, "", COUNTRY_FIX.get(tail, tail)
 
 
@@ -212,10 +216,10 @@ for _cn in _w_order:
 
 W_BODY = f"""<section class="hero"><div class="wrap">
   <p class="kicker">The metal hub</p>
-  <h1>Metal shows near you, worldwide</h1>
+  <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
   <div class="wpick"><label for="mycity">Your city</label><select id="mycity"><option value="">Pick your city</option>{"".join(_opts)}</select></div>
-  <p class="muted small">We remember your pick on this device only. No account needed.</p>
+  <p class="muted small">We remember your city on this device only. No account needed. Going to a show? Star it in <a href="arizona-metal-shows.html#my-shows">My shows</a> on the Arizona shows page.</p>
   <div class="mycity" id="mycity-out" hidden></div>
   <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters, venue directions and My shows.</p>
 </div></section>

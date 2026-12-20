@@ -199,12 +199,12 @@ def _hub(day):
     w = _world_numbers()
     if not w:
         return None
-    return {"kicker": "Metal near you", "big": f"{w[0]} cities",
+    return {"kicker": "Your metal shows", "big": f"{w[0]} cities",
             "body": f"Metal shows in {w[0]} cities across {w[1]} countries, plus local metal news. Pick your city once and it's always first.",
-            "hook": "🌍 METAL SHOWS NEAR YOU, WORLDWIDE 🌍",
-            "text": f"Where are you rocking from? HeavyMusix now lists metal shows in {w[0]} cities across {w[1]} countries, plus local metal news.\n\nPick your city once and it's always first. Don't see it? Request it and we'll add it.",
+            "hook": "🌍 YOUR METAL SHOWS, WORLDWIDE 🌍",
+            "text": f"Find your metal shows! HeavyMusix now lists metal shows in {w[0]} cities across {w[1]} countries, plus local metal news.\n\nPick your city once and it's always first. Don't see it? Request it and we'll add it.",
             "ask": "Drop your city below 👇", "page": "metal-shows.html",
-            "more": "Find your city on heavymusix.com", "tags": TAGS + " #metalconcert #livemetal #metalshows"}
+            "more": "Find your metal shows on heavymusix.com", "tags": TAGS + " #metalconcert #livemetal #metalshows"}
 
 
 def plan(day, slot):

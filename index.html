@@ -65,7 +65,7 @@
   <div class="hm-who" id="for-metalheads"><h2>For MetalHeads</h2>
   <div class="hm-tiles">
   <details class="hm-tile" name="hmtile" id="t-local">
-   <summary><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Your local metal</span><span class="tile-live" id="live-t-local">Shows and news in your city, worldwide</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <summary><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Your metal shows</span><span class="tile-live" id="live-t-local">Shows and news in your city, worldwide</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
     <div class="wpick"><label for="hm-mycity">Your city</label><select id="hm-mycity"><option value="">Pick your city</option></select></div>
     <div id="hm-local-out" aria-live="polite"><p class="muted">Pick your city to see its next metal shows and local metal news. We remember it on this device only.</p></div>
@@ -250,7 +250,7 @@
 </script>
 <style>.wpick{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.4rem 0 1rem}.wpick label{font-weight:700}.wpick select{min-height:44px;padding:.5rem .7rem;border-radius:8px;border:1px solid #555;background:#111;color:#f2f2f2;font:inherit;max-width:100%}</style>
 <script>(function(){
-  /* Your local metal (owner, Dec 20, 2026: "a card for your local metal news and shows"). Data: world-shows.js, loaded only when needed. */
+  /* Your metal shows (owner, Dec 20, 2026: "a card for your local metal news and shows"). Data: world-shows.js, loaded only when needed. */
   var K="hm-city", tile=document.getElementById("t-local"), sel=document.getElementById("hm-mycity"), out=document.getElementById("hm-local-out"), live=document.getElementById("live-t-local"), loading=false, ready=false;
   if(!tile||!sel)return;
   function get(){try{return localStorage.getItem(K)||"";}catch(e){return "";}}
