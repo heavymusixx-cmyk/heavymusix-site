@@ -1,0 +1,189 @@
+"""Animated vertical clip (Reels / Shorts / TikTok / Threads) in the new HeavyMusix post look (owner, Dec 19, 2026:
+"add the logo with the hand ... a better post that is exciting"; "We can work different vids").
+
+12 seconds, 1080x1920, 30 fps. Stage lights that sway, the horns-hand logo with a pulsing red glow, the red kicker
+pops in, the big line (year or headline, Metal Mania) slides up, the checked fact fades in, then an end card:
+"FREE METAL RADIO 24/7" + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
+Content ID; see social/free_music.json) or silent when none is on hand. Credit goes in the caption.
+
+    python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3]
+"""
+import math, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFilter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ig_card as C
+
+W, H, FPS, SECS = 1080, 1920, 30, 12
+
+
+def _ease(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def _bg():
+    bg = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(bg)
+    for y in range(H):
+        k = max(0.0, 1 - y / 1500)
+        d.line([(0, y), (W, y)], fill=(int(10 + 95 * k ** 1.4), int(3 + 6 * k), int(6 + 8 * k)))
+    return bg.convert("RGBA")
+
+
+def _front():
+    """Crowd throwing horns at the bottom and a soft dark panel behind the words, drawn over the lights."""
+    bg = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shade = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(shade).rounded_rectangle([50, 560, W - 50, 1500], radius=60, fill=170)
+    shade = shade.filter(ImageFilter.GaussianBlur(50))
+    bg.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), shade)
+    try:
+        import pro_look
+        crowd = pro_look.CROWD
+        ch = 420
+        crowd = crowd.resize((int(crowd.width * ch / crowd.height), ch), Image.LANCZOS)
+        for x in range(-40, W, crowd.width - 40):
+            bg.alpha_composite(crowd, (x, H - ch + 90))
+    except Exception:
+        pass
+    return bg
+
+
+def _beams(t):
+    beams = Image.new("RGBA", (W // 4, H // 4), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(beams)
+    for i, (ox, ang, col) in enumerate(((30, .3, (255, 40, 40)), (118, -.08, (255, 170, 60)), (160, .12, (210, 210, 255)), (240, -.34, (255, 40, 40)))):
+        a = ang + 0.12 * math.sin(t * 1.3 + i * 1.7)
+        L, sp = 600, .085
+        bd.polygon([(ox, -5), (ox + math.sin(a - sp) * L, math.cos(a - sp) * L), (ox + math.sin(a + sp) * L, math.cos(a + sp) * L)], fill=col + (60,))
+    return beams.filter(ImageFilter.GaussianBlur(4)).resize((W, H))
+
+
+def _layer(draw_fn):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw_fn(im)
+    return im
+
+
+def make(out, kicker, big, body, music=None):
+    bg = _bg()
+    front = _front()
+    logo = Image.open(C.LOGO).convert("RGBA")
+    lw = 940
+    logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
+    lx, ly = (W - lw) // 2, 330
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    glow.paste(Image.new("RGBA", logo.size, C.RED + (255,)), (lx, ly), logo.split()[3])
+    glow = glow.filter(ImageFilter.GaussianBlur(26))
+    d0 = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    # kicker pill
+    kf = C._font(C.METAL, 54)
+    kw = d0.textlength(kicker.upper(), font=kf)
+    ky = ly + logo.height + 110
+
+    def kick(im):
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([(W - kw) / 2 - 40, ky - 44, (W + kw) / 2 + 40, ky + 44], radius=44, fill=C.RED)
+        d.text((W / 2, ky + 2), kicker.upper(), font=kf, fill=(255, 255, 255), anchor="mm")
+    kick_l = _layer(kick)
+    # big line
+    size = 300 if len(big) <= 5 else 130
+    while size > 64:
+        bf = C._font(C.METAL, size)
+        blines = C._wrap(d0, big, bf, W - 120)
+        if len(blines) <= (1 if len(big) <= 5 else 4):
+            break
+        size -= 8
+    by0 = ky + 100 + size * 0.6
+
+    def bigl(im):
+        y = by0
+        for ln in blines:
+            C._glow_text(im, (W / 2, y), ln, bf, C.CREAM, C.RED, blur=18)
+            y += size * 1.02
+    big_l = _layer(bigl)
+    body_top = by0 + len(blines) * size * 1.02 + 10
+    fs = 52
+    while fs > 34:
+        tf = C._font(C.BOLD, fs)
+        tl = C._wrap(d0, body, tf, W - 150)
+        if len(tl) * fs * 1.3 <= 1480 - body_top:
+            break
+        fs -= 2
+
+    def bodyl(im):
+        d = ImageDraw.Draw(im)
+        y = body_top
+        for ln in tl:
+            d.text((W / 2 + 2, y + 3), ln, font=tf, fill=(0, 0, 0), anchor="ma")
+            d.text((W / 2, y), ln, font=tf, fill=C.CREAM, anchor="ma")
+            y += fs * 1.3
+    body_l = _layer(bodyl)
+
+    def endl(im):
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([60, 560, W - 60, 1420], radius=40, fill=(0, 0, 0, 175))
+        d.text((W / 2, 700), "FREE METAL RADIO 24/7", font=C._font(C.BOLD, 54), fill=C.CREAM, anchor="mm")
+        d.text((W / 2, 790), "News  ·  Arizona shows  ·  Tips for bands", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
+        C._glow_text(im, (W / 2, 990), "HEAVYMUSIX.COM", C._font(C.METAL, 120), (255, 255, 255), C.RED, blur=16)
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, 1180), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 40), fill=(214, 204, 192), anchor="mm")
+        d.text((W / 2, 1300), "Press play. It's free.", font=C._font(C.METAL, 64), fill=C.RED, anchor="mm")
+    end_l = _layer(endl)
+
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
+    if music and os.path.exists(music):
+        cmd += ["-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.4,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
+                "-map", "0:v", "-map", "[a]"]
+    else:
+        cmd += ["-f", "lavfi", "-t", str(SECS), "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
+    cmd += ["-t", str(SECS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for i in range(FPS * SECS):
+        t = i / FPS
+        fr = bg.copy()
+        fr.alpha_composite(_beams(t))
+        fr.alpha_composite(front)
+        g = glow.copy()
+        g.putalpha(g.split()[3].point(lambda v, k=0.75 + 0.25 * math.sin(t * 3): int(v * k)))
+        lo = _ease(t / 0.6)
+        fr.alpha_composite(g)
+        fr.alpha_composite(logo, (lx, int(ly - 60 * (1 - lo))))
+        if t < 9:
+            k = _ease((t - 0.5) / 0.35)
+            if k > 0:
+                kl = kick_l if k >= 1 else kick_l.resize((W, H)).copy()
+                if k < 1:
+                    kl.putalpha(kl.split()[3].point(lambda v, k=k: int(v * k)))
+                fr.alpha_composite(kl)
+            k = _ease((t - 0.9) / 0.6)
+            if k > 0:
+                tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                tmp.alpha_composite(big_l, (0, int(80 * (1 - k))))
+                if k < 1:
+                    tmp.putalpha(tmp.split()[3].point(lambda v, k=k: int(v * k)))
+                fr.alpha_composite(tmp)
+            k = _ease((t - 1.8) / 0.7)
+            if k > 0:
+                b = body_l if k >= 1 else body_l.copy()
+                if k < 1:
+                    b.putalpha(b.split()[3].point(lambda v, k=k: int(v * k)))
+                fr.alpha_composite(b)
+        if t >= 8.6:
+            k = _ease((t - 8.6) / 0.5)
+            e = end_l.copy()
+            if k < 1:
+                e.putalpha(e.split()[3].point(lambda v, k=k: int(v * k)))
+            fr.alpha_composite(e)
+        p.stdin.write(fr.convert("RGB").tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        raise SystemExit("ffmpeg failed")
+    return out
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None)

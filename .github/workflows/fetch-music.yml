@@ -1,0 +1,26 @@
+name: Fetch approved music (one time)
+# Owner, Dec 19, 2026 ("Just do what we need to do"): downloads approved tracks from social/free_music.json into
+# assets/music so the daily videos can use them. Human-made, CC BY 4.0, not in Content ID (checked Dec 7, 2026).
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Download
+        run: |
+          mkdir -p assets/music
+          B=https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks
+          curl -fsSL -A "Mozilla/5.0" -o assets/music/insatiable-human.mp3 $B/u1IgGUMBjdwEjGcCFbieEqsOsFSP6cVO7ZWVrvzF.mp3
+          curl -fsSL -A "Mozilla/5.0" -o assets/music/guayota-returns.mp3 $B/0lpFAQ3PYN6rUX38SMwFeQCVMIsM50MRcsucFMPr.mp3
+          curl -fsSL -A "Mozilla/5.0" -o assets/music/dark-wrath.mp3 $B/LdvbmxpRFpyD9O1OHFurOB1OqXjw9Y76zmBQHYbi.mp3
+          ls -la assets/music; file assets/music/*
+      - name: Save
+        run: |
+          git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
+          git add assets/music
+          git commit -m "Approved music for the daily videos (David J. Barrios, CC BY 4.0)" || exit 0
+          git pull --rebase; git push
