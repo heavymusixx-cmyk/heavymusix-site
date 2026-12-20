@@ -2,7 +2,7 @@
 "Look at stats and adjust posts accordingly"). Read only, never posts. Writes social.json on the "reports" branch:
   {"updated": ..., "accounts": {...followers...}, "posts": [{platform, id, when, kind, text, link, views, likes, ...}]}
 The daily social review (a Claude scheduled task) reads it to decide what to post, when, and how to open each video.
-Needs META_PAGE_TOKEN + IG_USER_ID (Instagram and the Facebook Page; the key needs instagram_manage_insights, added Dec 19, 2026) and THREADS_TOKEN. Missing keys are skipped.
+Needs META_PAGE_TOKEN + IG_USER_ID (Instagram and the Facebook Page; the key needs instagram_manage_insights, added Dec 19, 2026; it must be the Page key) and THREADS_TOKEN. Missing keys are skipped.
 Meta renames metrics now and then, so every metric is asked for on its own and a missing one is simply left out."""
 import datetime, json, os, urllib.error, urllib.parse, urllib.request
 
