@@ -2,7 +2,7 @@
 Never posts in groups or other people's spaces. Runs on GitHub twice a day.
 
 Morning slot (8:41 AM Arizona): today's lead story.   Evening slot (5:41 PM): today in metal history.
-Text comes from social/queue.json (written by the morning content task) when it has an entry for today and the slot;
+Text comes from social/queue.json (written by the daily social review) when it has an entry for today and the slot;
 otherwise it is built from news.js / history.js. Each platform is skipped quietly until its secrets exist:
   THREADS_TOKEN (+ THREADS_USER_ID, optional) (Threads API)
   IG_USER_ID + META_PAGE_TOKEN             (Instagram professional account linked to the Facebook Page)
@@ -45,6 +45,14 @@ def load(path, default):
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 import social_plan
 item = social_plan.plan(now.date(), slot)
+# The daily social review may hand-write a slot in social/queue.json ({"date","slot", and any of kicker, big, body,
+# hook, text, ask, page, more, tags}): a better hook, a band-focused post, or a repost of a past winner. Its fields
+# replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
+for q in load("social/queue.json", []):
+    if q.get("date") == today and q.get("slot") == slot:
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags") and v})
+        print("Using the hand-written post from social/queue.json")
+        break
 item["link"] = social_plan.link(item, "facebook")
 key = f"{today}-{slot}"
 posted = load("social/posted.json", {})
