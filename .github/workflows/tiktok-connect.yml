@@ -12,6 +12,9 @@ on:
         description: "TikTok test mode (sandbox): connect and post one private test video"
         type: boolean
         default: false
+      check:
+        description: "Test mode: instead of posting, report what TikTok did with this publish id"
+        required: false
 concurrency: site-robots
 permissions:
   contents: write
@@ -36,6 +39,10 @@ jobs:
           TIKTOK_SANDBOX_SECRET: ${{ secrets.TIKTOK_SANDBOX_SECRET }}
           TIKTOK_MODE: sandbox
         run: |
+          if [ -n "${{ inputs.check }}" ]; then
+            cd scripts && python3 -c "import os,json,tiktok; os.chdir('..'); print('Status:', json.dumps(tiktok.status('${{ inputs.check }}')))"
+            exit 0
+          fi
           f=$(ls -1 social/cards/*.mp4 2>/dev/null | tail -1); [ -n "$f" ] || f=social/promo/heavymusix-promo-v9.mp4
           echo "Posting $f privately"
           cd scripts && python3 -c "import os,tiktok; os.chdir('..'); print('Posted:', tiktok.post_video('$f', 'HeavyMusix test post: free metal radio, news and Arizona shows. heavymusix.com #metal #HeavyMusix', 'SELF_ONLY'))"

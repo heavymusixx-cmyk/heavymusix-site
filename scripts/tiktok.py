@@ -109,6 +109,11 @@ def post_video(path, caption, privacy="PUBLIC_TO_EVERYONE"):
     return init.get("publish_id", "ok")
 
 
+def status(publish_id):
+    """What TikTok did with a post: PROCESSING_UPLOAD, PUBLISH_COMPLETE or FAILED (with a reason)."""
+    return _api("post/publish/status/fetch/", access_token(), {"publish_id": publish_id})
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 2 and sys.argv[1] == "connect":
