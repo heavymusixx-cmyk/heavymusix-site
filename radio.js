@@ -1096,7 +1096,21 @@
       var a = document.activeElement; if (a && a.matches && a.matches(SBOX) && a.value) suggest(a);
     }).catch(function(){ newsAsked = false; });
   }
-  document.addEventListener('focusin', function(e){ if (e.target.matches && e.target.matches(SBOX)) askNews(); });
+  /* The band list is read once per visit (the page loads in place so the music keeps playing), so a fan who stays on
+     the site never saw bands added since. Tapping a search box re-reads it when it's over 5 minutes old (owner, Dec 19, 2026:
+     a newly added band was missing from search). Only the search lists and song names change; the radio order is untouched. */
+  var listsAt = Date.now();
+  function freshLists(){
+    if (Date.now() - listsAt < 300000) return; listsAt = Date.now();
+    Promise.all([fetch('show/bands.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }),
+                 fetch('show/catalog.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : null; })])
+      .then(function(a){
+        if (a[0]) BANDS = a[0];
+        if (a[1] && a[1].length){ CAT = a[1]; CAT.forEach(function(x){ if (x.v) SONGS[x.v] = x; }); }
+        var f = document.activeElement; if (f && f.matches && f.matches(SBOX) && f.value) suggest(f);
+      }).catch(function(){ listsAt = 0; });
+  }
+  document.addEventListener('focusin', function(e){ if (e.target.matches && e.target.matches(SBOX)){ askNews(); freshLists(); } });
   document.addEventListener('submit', function(e){ var b = e.target.nextElementSibling; if (b && b.classList.contains('navsugg')) b.innerHTML = ''; });
   document.addEventListener('input', function(e){
     var inp = e.target.closest && e.target.closest(SBOX);
