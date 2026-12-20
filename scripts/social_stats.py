@@ -1,0 +1,108 @@
+"""Daily numbers for every recent HeavyMusix post on Instagram, Facebook and Threads (owner, Dec 19, 2026:
+"Look at stats and adjust posts accordingly"). Read only, never posts. Writes social.json on the "reports" branch:
+  {"updated": ..., "accounts": {...followers...}, "posts": [{platform, id, when, kind, text, link, views, likes, ...}]}
+The daily social review (a Claude scheduled task) reads it to decide what to post, when, and how to open each video.
+Needs META_PAGE_TOKEN + IG_USER_ID (Instagram and the Facebook Page) and THREADS_TOKEN. Missing keys are skipped.
+Meta renames metrics now and then, so every metric is asked for on its own and a missing one is simply left out."""
+import datetime, json, os, urllib.error, urllib.parse, urllib.request
+
+OUT = os.environ.get("OUT", "social.json")
+META = os.environ.get("META_PAGE_TOKEN", "").strip()
+IG = os.environ.get("IG_USER_ID", "").strip()
+TH = os.environ.get("THREADS_TOKEN", "").strip().strip('"')
+FB = "https://graph.facebook.com/v21.0/"
+THR = "https://graph.threads.net/v1.0/"
+errors = []
+
+
+def get(base, path, tok, **q):
+    q["access_token"] = tok
+    try:
+        with urllib.request.urlopen(base + path + "?" + urllib.parse.urlencode(q), timeout=30) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        try:
+            return json.loads(e.read())
+        except ValueError:
+            return {"error": {"message": f"HTTP {e.code}"}}
+    except Exception as e:
+        return {"error": {"message": str(e)[:120]}}
+
+
+def metric(base, obj, tok, name, **q):
+    r = get(base, f"{obj}/insights", tok, metric=name, **q)
+    if "error" in r:
+        return None
+    d = (r.get("data") or [{}])[0]
+    if "values" in d:
+        return (d["values"] or [{}])[-1].get("value")
+    return d.get("total_value", {}).get("value")
+
+
+accounts, posts = {}, []
+
+# ---------- Instagram
+if META and IG:
+    me = get(FB, IG, META, fields="followers_count,media_count,username")
+    if "error" in me:
+        errors.append("instagram: " + me["error"].get("message", "")[:150])
+    else:
+        accounts["instagram"] = {"followers": me.get("followers_count"), "posts": me.get("media_count")}
+        media = get(FB, f"{IG}/media", META, fields="id,timestamp,media_type,media_product_type,caption,permalink,like_count,comments_count", limit=30)
+        for m in media.get("data", []):
+            row = {"platform": "instagram", "id": m["id"], "when": m.get("timestamp"),
+                   "kind": (m.get("media_product_type") or m.get("media_type") or "").lower(),
+                   "text": (m.get("caption") or "")[:140], "link": m.get("permalink"),
+                   "likes": m.get("like_count"), "comments": m.get("comments_count")}
+            for name in ["views", "reach", "shares", "saved", "total_interactions", "follows",
+                         "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]:
+                v = metric(FB, m["id"], META, name)
+                if v is not None:
+                    row[name] = v
+            posts.append(row)
+
+# ---------- Facebook Page
+if META:
+    page = get(FB, "me", META, fields="id,followers_count,fan_count")
+    if "error" in page:
+        errors.append("facebook: " + page["error"].get("message", "")[:150])
+    else:
+        accounts["facebook"] = {"followers": page.get("followers_count"), "likes": page.get("fan_count")}
+        feed = get(FB, "me/posts", META, fields="id,created_time,message,permalink_url,shares,"
+                   "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)", limit=30)
+        for p in feed.get("data", []):
+            row = {"platform": "facebook", "id": p["id"], "when": p.get("created_time"), "kind": "post",
+                   "text": (p.get("message") or "")[:140], "link": p.get("permalink_url"),
+                   "likes": p.get("reactions", {}).get("summary", {}).get("total_count"),
+                   "comments": p.get("comments", {}).get("summary", {}).get("total_count"),
+                   "shares": (p.get("shares") or {}).get("count", 0)}
+            for name in ["post_media_view", "post_impressions_unique", "post_clicks", "post_video_views"]:
+                v = metric(FB, p["id"], META, name)
+                if v is not None:
+                    row[name] = v
+            posts.append(row)
+
+# ---------- Threads
+if TH:
+    me = get(THR, "me", TH, fields="id,username")
+    if "error" in me:
+        errors.append("threads: " + me["error"].get("message", "")[:150])
+    else:
+        f = metric(THR, me["id"], TH, "followers_count")
+        accounts["threads"] = {"followers": f}
+        ths = get(THR, "me/threads", TH, fields="id,timestamp,text,permalink,media_type", limit=30)
+        for t in ths.get("data", []):
+            row = {"platform": "threads", "id": t["id"], "when": t.get("timestamp"),
+                   "kind": (t.get("media_type") or "").lower(), "text": (t.get("text") or "")[:140], "link": t.get("permalink")}
+            for name in ["views", "likes", "replies", "reposts", "quotes", "shares"]:
+                v = metric(THR, t["id"], TH, name)
+                if v is not None:
+                    row[name] = v
+            posts.append(row)
+
+out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
+       "accounts": accounts, "errors": errors, "posts": sorted(posts, key=lambda p: p.get("when") or "", reverse=True)}
+json.dump(out, open(OUT, "w"), indent=1, ensure_ascii=False)
+print(json.dumps({"accounts": accounts, "posts": len(posts), "errors": errors}))
+if os.getenv("GITHUB_STEP_SUMMARY"):
+    open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("Social " + json.dumps({"accounts": accounts, "posts": len(posts), "errors": errors}) + "\n")
