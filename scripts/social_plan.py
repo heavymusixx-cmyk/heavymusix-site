@@ -100,7 +100,7 @@ def _news(day):
     news = [n for n in js("news.js", "NEWS") if n["date"] == day.isoformat() and n.get("tag") not in ("Site", "Coming soon")]
     if not news:
         return None
-    news.sort(key=lambda n: 0 if ("arizona" in n["title"].lower() or n.get("tag") == "Arizona") else 1)
+    # Worldwide hub (owner, Dec 20, 2026): the day's lead story leads, Arizona stories no longer jump the line.
     n = news[0]
     az = n["title"].lower().startswith("coming to arizona")
     title = re.sub(r"^coming to arizona:\s*", "", n["title"], flags=re.I)
