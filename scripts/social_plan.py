@@ -245,7 +245,8 @@ def dm_live():
     """True once scripts/comment_dm.py has really sent a DM (never promise a DM before that)."""
     try:
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "social", "comment_dm.json")) as f:
-            return bool(json.load(f).get("live"))
+            st = json.load(f)
+        return bool(st.get("live") or st.get("invite"))   # "invite": owner turned the invitation on (Dec 20, 2026)
     except Exception:
         return False
 

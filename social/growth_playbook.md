@@ -52,9 +52,10 @@ Judge every change by site visits and email sign-ups, not likes.
 
 - Comment-to-DM ("Comment METAL and we'll DM you the free radio link"): built
   (scripts/comment_dm.py, hourly). Needs instagram_manage_messages on the Page key and
-  "Allow access to messages" in the Instagram app (owner, tonight). Instagram captions add the
-  "Comment METAL" line by themselves once social/comment_dm.json says "live": true; until then
-  never promise a DM anywhere.
+  "Allow access to messages" in the Instagram app (owner, tonight). Owner turned it on Dec 20, 2026
+  ("Go live"): Instagram captions carry the "Comment METAL" line. If a DM fails, the robot answers
+  the comment publicly with the bio link; the daily report must flag any "last_error"/"failed" in
+  social/comment_dm.json so it gets fixed fast.
 - Reddit: owner decides whether to make an account.
 
 ## This week

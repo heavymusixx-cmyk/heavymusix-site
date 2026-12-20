@@ -38,6 +38,7 @@ DM_TEXT = (
     "https://heavymusix.com/newsletter.html" + UTM + "\n\n"
     "Crank it up! - Heavy, HeavyMusix"
 )
+FALLBACK = "Our DMs are acting up right now, grab the free 24/7 metal radio at the link in our bio 🤘"
 PUBLIC_REPLIES = [
     "Sent! Check your DMs 🤘",
     "Check your messages, it's in there 🤘🔥",
@@ -113,9 +114,17 @@ def main():
         try:
             api(f"{ig}/messages", {"recipient": {"comment_id": c["id"]}, "message": {"text": DM_TEXT}})
         except RuntimeError as e:
+            # Safety net (owner, Dec 20, 2026: "Go live"): nobody who comments gets ignored. Answer in public with the
+            # bio link, mark the comment done, and flag it for the daily report.
             st["last_error"] = f"{now:%Y-%m-%d %H:%M}Z DM failed: {e}"
+            st["failed"] = st.get("failed", 0) + 1
             print(st["last_error"])
-            break  # usually the permission isn't on yet; try again next run
+            try:
+                api(f"{c['id']}/replies", {"message": FALLBACK})
+            except RuntimeError as e2:
+                print("fallback reply failed:", e2)
+            st["done"][c["id"]] = now.date().isoformat()
+            continue
         st["done"][c["id"]] = now.date().isoformat()
         st["live"] = True
         if c.get("username"):
