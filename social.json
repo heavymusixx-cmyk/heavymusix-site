@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-20T04:11+00:00",
+ "updated": "2026-12-20T04:17+00:00",
  "accounts": {
   "instagram": {
    "followers": 16,
    "posts": 4
+  },
+  "facebook": {
+   "followers": 0,
+   "likes": 0
   },
   "threads": {
    "followers": 0
@@ -12,10 +16,23 @@
  "errors": [
   "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
   "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
-  "facebook: (#100) Tried accessing nonexisting field (followers_count)"
+  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122100515967589764",
+   "when": "2026-12-20T02:38:37+0000",
+   "kind": "post",
+   "text": "Free metal radio 24/7, metal news & Arizona shows 🤘 Where every Band and MetalHead belongs. Link in bio! #metal #heavymetal #metalhead #ariz",
+   "link": "https://www.facebook.com/reel/2345839692659320/",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
   {
    "platform": "instagram",
    "id": "18388121605233339",
@@ -26,7 +43,7 @@
    "likes": 3,
    "comments": 0,
    "views": 9,
-   "reach": 5,
+   "reach": 6,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
@@ -76,6 +93,20 @@
    "shares": 0
   },
   {
+   "platform": "facebook",
+   "id": "1501072919761452_122100421095589764",
+   "when": "2026-12-19T23:57:27+0000",
+   "kind": "post",
+   "text": "Where every Band and MetalHead belongs. 🤘\n\nHeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place",
+   "link": "https://www.facebook.com/reel/1211288891437289/",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
    "platform": "instagram",
    "id": "17954558415125030",
    "when": "2026-12-19T23:57:00+0000",
@@ -115,12 +146,82 @@
    "link": "https://www.instagram.com/p/DhJb3atGP0P/",
    "likes": 0,
    "comments": 0,
-   "views": 8,
+   "views": 10,
    "reach": 3,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
    "follows": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122100335769589764",
+   "when": "2026-12-19T21:51:50+0000",
+   "kind": "post",
+   "text": "Today in metal history: 1947\n\nJimmy Bain is born in Newtonmore, Scotland. He played bass in Rainbow and then in Dio, and later in Last in Li",
+   "link": "https://www.facebook.com/122100552981589764/posts/122100335769589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122099645817589764",
+   "when": "2026-12-19T05:43:41+0000",
+   "kind": "post",
+   "text": "Today in metal history: 1950\n\nRandy Castillo is born in Albuquerque, New Mexico. He drummed for Lita Ford, for Ozzy Osbourne on \"The Ultimat",
+   "link": "https://www.facebook.com/122100552981589764/posts/122099645817589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122099393559589764",
+   "when": "2026-12-19T02:28:17+0000",
+   "kind": "post",
+   "text": "🤘 HeavyMusix is on Facebook! Free 24/7 metal radio, metal news and Arizona shows. Where every Band and MetalHead belongs.™ Crank it up: ",
+   "link": "https://www.facebook.com/122100552981589764/posts/122099393559589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122099364405589764",
+   "when": "2026-12-19T01:44:09+0000",
+   "kind": "post",
+   "text": "",
+   "link": "https://www.facebook.com/122100552981589764/posts/122099364405589764?substory_index=1733125151709810",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 3,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_1204000752052650",
+   "when": "2026-12-19T01:43:48+0000",
+   "kind": "post",
+   "text": "",
+   "link": "https://www.facebook.com/122100552981589764/posts/1204000752052650?substory_index=1204000752052650",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 1,
+   "post_clicks": 0,
+   "post_video_views": 0
   },
   {
    "platform": "threads",
