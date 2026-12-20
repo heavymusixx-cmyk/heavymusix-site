@@ -17,7 +17,7 @@ Weekly plan (Arizona time):
 Facts come only from the site's own checked files (news.js, history.js, shows.js, tips.js). No genre labels.
 Each link carries ?utm_source=<site> so the visitor report shows which site and which kind of post brings people in.
 """
-import datetime, json, re, subprocess
+import datetime, json, os, re, subprocess
 
 SITE = "https://heavymusix.com/"
 PITCH = "🤘 Free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place: heavymusix.com"
@@ -212,7 +212,18 @@ def caption(item, source):
         m = band_mentions(item.get("text", ""))
         if m:
             tags = " ".join(m) + "\n" + tags
+    if source == "instagram" and dm_live():
+        where = "💬 Comment METAL and we'll DM you the free radio link 🤘\n" + where
     return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{tags}")
+
+
+def dm_live():
+    """True once scripts/comment_dm.py has really sent a DM (never promise a DM before that)."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "social", "comment_dm.json")) as f:
+            return bool(json.load(f).get("live"))
+    except Exception:
+        return False
 
 
 if __name__ == "__main__":

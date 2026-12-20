@@ -1,0 +1,37 @@
+name: Instagram comment-to-DM
+
+# Someone comments METAL on an @heavymusix post -> one DM with the free radio link and the email
+# sign-up (scripts/comment_dm.py). Hourly; Instagram allows a private reply up to 7 days later.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    paths: ["scripts/comment_dm.py", ".github/workflows/comment-dm.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comment-dm
+  cancel-in-progress: false
+
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Answer METAL comments
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID || '17841476290685506' }}   # @heavymusix (not secret)
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/comment_dm.py
+      - name: Remember who got a DM
+        run: |
+          git config user.name "HeavyMusix Social Bot"
+          git config user.email "social-bot@users.noreply.github.com"
+          git add social/comment_dm.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Social: comment DMs $(date -u '+%F %H:%M')"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+          fi

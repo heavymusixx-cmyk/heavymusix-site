@@ -47,8 +47,11 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## Waiting on the owner
 
-- Comment-to-DM ("Comment METAL and we'll DM you the free radio link"): needs Instagram
-  messaging permission on our Meta app (owner, tonight). Until it is live, never promise a DM.
+- Comment-to-DM ("Comment METAL and we'll DM you the free radio link"): built
+  (scripts/comment_dm.py, hourly). Needs instagram_manage_messages on the Page key and
+  "Allow access to messages" in the Instagram app (owner, tonight). Instagram captions add the
+  "Comment METAL" line by themselves once social/comment_dm.json says "live": true; until then
+  never promise a DM anywhere.
 - Collab invites to bands: owner approves list and wording first.
 - Reddit: owner decides whether to make an account.
 
