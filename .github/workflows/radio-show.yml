@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "20 2-22/4 * * *"    # every 4 hours, including 5:20 AM Eastern right after the morning stories (owner, Dec 18, 2026: playlist adds and removals reach the site the same day)
   workflow_dispatch: {}      # run it by hand from the Actions tab
+  push:                      # refresh on request: change rotator/refresh_request.txt (owner, Dec 19, 2026: "do a new refresh now")
+    branches: [main]
+    paths: ["rotator/refresh_request.txt", ".github/workflows/radio-show.yml"]
 
 permissions:
   contents: write
