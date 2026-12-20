@@ -1,8 +1,12 @@
 name: Post promo V9 (by hand)
-# Owner, Dec 19, 2026: "Use V9 everywhere we can auto post." Posts the promo once each to the Facebook Page (video),
-# Instagram (Reel) and Threads (video). Pin it in the apps afterwards (Meta doesn't let robots pin).
-# Remembers what went out in social/promo/posted.json so a second start never double-posts.
+# Owner, Dec 19, 2026: "Use V9 everywhere we can auto post" and, on how often, "Do what you think is best partner":
+# V9 stays pinned on each profile, and is reposted ONCE A MONTH (first Saturday, 10:41 AM Arizona) with a fresh caption
+# to the Facebook Page (video), Instagram (Reel) and Threads (video). Not weekly: repeats wear out followers, get shown
+# to fewer people and give the song's copyright matching more chances to flag it.
+# Remembers each month in social/promo/posted.json so a second start never double-posts.
 on:
+  schedule:
+    - cron: "41 17 1-7 * *"   # days 1-7; the script only posts on the Saturday among them
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -21,13 +25,23 @@ jobs:
           import json, os, time, urllib.request, urllib.parse
           T = os.environ["T"].strip(); IG = os.environ["IG"].strip(); TH = (os.environ.get("TH") or "").strip()
           VIDEO = "https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/social/promo/heavymusix-promo-v9.mp4"
-          BASE = ("Where every Band and MetalHead belongs. 🤘\n\n"
+          import datetime
+          now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7)))
+          if os.getenv("GITHUB_EVENT_NAME") == "schedule" and now.weekday() != 5:
+              print("Not the first Saturday; nothing to do."); raise SystemExit(0)
+          month = now.strftime("%Y-%m")
+          HOOKS = ["Where every Band and MetalHead belongs. 🤘",
+                   "New here? This is HeavyMusix. 🤘",
+                   "Metal is in our blood. Is it in yours? 🩸",
+                   "Free metal radio. Real bands. One family. 🤘"]
+          BASE = (HOOKS[now.month % len(HOOKS)] + "\n\n"
                   "HeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place.\n\n"
                   "Metal is in our blood. 🩸\n\n{link}\n\n"
                   "#metal #heavymetal #metalhead #HeavyMusix #ArizonaMetal #metalradio")
           site = lambda s: f"https://heavymusix.com/?utm_source={s}&utm_medium=social&utm_campaign=promo_v9"
           path = "social/promo/posted.json"
-          done = json.load(open(path)) if os.path.exists(path) else {}
+          log = json.load(open(path)) if os.path.exists(path) else {}
+          done = log.setdefault(month, {})
           def call(url, data=None):
               req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, method="POST" if data else "GET")
               try:
@@ -69,7 +83,7 @@ jobs:
                       else: print("threads_error", p)
                   else: print("threads_error", c)
               else: print("threads_error", me)
-          json.dump(done, open(path, "w"), indent=1)
+          json.dump(log, open(path, "w"), indent=1)
           print(json.dumps(done, indent=1))
           PY
       - name: Remember what was posted
