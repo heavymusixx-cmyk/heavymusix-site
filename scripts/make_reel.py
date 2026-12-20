@@ -6,7 +6,7 @@ pops in, the big line (year or headline, Metal Mania) slides up, the checked fac
 "FREE METAL RADIO 24/7" + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
 Content ID; see social/free_music.json) or silent when none is on hand. Credit goes in the caption.
 
-    python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3]
+    python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3 [START_SECONDS]]
 """
 import math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter
@@ -66,7 +66,7 @@ def _layer(draw_fn):
     return im
 
 
-def make(out, kicker, big, body, music=None):
+def make(out, kicker, big, body, music=None, start=0.0):
     bg = _bg()
     front = _front()
     logo = Image.open(C.LOGO).convert("RGBA")
@@ -134,7 +134,7 @@ def make(out, kicker, big, body, music=None):
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     if music and os.path.exists(music):
-        cmd += ["-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.4,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
+        cmd += ["-ss", str(start), "-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.4,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
                 "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-f", "lavfi", "-t", str(SECS), "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
@@ -186,4 +186,4 @@ def make(out, kicker, big, body, music=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None)
+    make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None, float(a[5]) if len(a) > 5 else 0.0)
