@@ -38,6 +38,41 @@ def first_sentence(s, n=220):
     return clip(m.group(1) if m else s, n)
 
 
+_BANDS = None
+
+
+def band_tags(text, n=3):
+    """Hashtags for the bands a post is about (#JudasPriest), so fans who follow those bands find it
+    (owner, Dec 19, 2026: "get us noticed"). Only bands on HeavyMusix Radio, longest names first."""
+    global _BANDS
+    if _BANDS is None:
+        try:
+            _BANDS = sorted({b.get("name", "") for b in json.load(open("show/bands.json", encoding="utf-8")).values()}, key=len, reverse=True)
+        except Exception:
+            _BANDS = []
+    out, low = [], " " + re.sub(r"[^a-z0-9]+", " ", text.lower()) + " "
+    for name in _BANDS:
+        key = " " + re.sub(r"[^a-z0-9]+", " ", name.lower()).strip() + " "
+        tag = "#" + re.sub(r"[^A-Za-z0-9]", "", name.title() if name.isupper() or name.islower() else name)
+        if len(key.strip()) >= 3 and len(tag) > 3 and key in low and tag not in out:
+            out.append(tag); low = low.replace(key, " ")
+        if len(out) >= n:
+            break
+    return out
+
+
+def ig_tags(tags):
+    """Instagram counts hashtags against a small cap; keep the 5 most useful: bands and Arizona first, then #metal, #HeavyMusix."""
+    ts = tags.split()
+    first = [x for x in ts if x not in ("#metal", "#heavymetal", "#metalhead", "#metalnews", "#HeavyMusix")]
+    keep = (first + ["#metal", "#HeavyMusix", "#metalhead"])
+    seen = []
+    for x in keep:
+        if x not in seen:
+            seen.append(x)
+    return " ".join(seen[:5])
+
+
 def slug_of(n):
     return n["date"] + "-" + re.sub(r"[^a-z0-9]+", "-", n["title"].lower()).strip("-")[:60]
 
@@ -56,7 +91,7 @@ def _news(day):
             "text": f"{n['title']}\n\n{clip(n['text'][0], 330)}",
             "ask": "Who's going? 🤘" if az else "Thoughts? Tell us below 👇",
             "page": f"news/{slug_of(n)}.html", "more": "Full story and the rest of today's metal news on heavymusix.com",
-            "tags": TAGS + (" #ArizonaMetal #PhoenixMetal" if az else "")}
+            "tags": " ".join(band_tags(n["title"] + " " + n["text"][0], 2)) + " " + TAGS + (" #ArizonaMetal #PhoenixMetal" if az else "")}
 
 
 HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Event": "On this day"}
@@ -74,7 +109,7 @@ def _history(day, question=False):
             "ask": ("Share a favorite memory below 🖤" if died else
                     ("Where were you when you first heard them? 👇" if question else "Did you know this one? 👇")),
             "page": "today/", "more": f"{len(hist)} moments from today in metal history on heavymusix.com",
-            "tags": TAGS + " #metalhistory"}
+            "tags": " ".join(band_tags(h["text"], 2)) + " " + TAGS + " #metalhistory"}
 
 
 def _shows(day):
@@ -153,7 +188,8 @@ def link(item, source):
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
     where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
-    return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{item['tags']}")
+    tags = ig_tags(item["tags"]) if source == "instagram" else item["tags"].strip()
+    return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{tags}")
 
 
 if __name__ == "__main__":

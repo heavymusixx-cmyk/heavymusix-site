@@ -32,6 +32,9 @@ def get(base, path, tok, **q):
 def metric(base, obj, tok, name, **q):
     r = get(base, f"{obj}/insights", tok, metric=name, **q)
     if "error" in r:
+        msg = f"{name}: " + r["error"].get("message", "")[:140]
+        if msg not in errors and len(errors) < 12:
+            errors.append(msg)   # e.g. a missing permission, so the review knows why a number is blank
         return None
     d = (r.get("data") or [{}])[0]
     if "values" in d:
