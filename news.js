@@ -6,6 +6,18 @@
 */
 var NEWS = [
   {
+    date: "2026-12-20",
+    tag: "Tours",
+    title: "Primus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Copenhell",
+    text: [
+      "Primus are coming back around in 2027. Les Claypool, Larry LaLonde and drummer John \"Hoffer\" Hoffman have booked a 14-date US headlining run for May, with Amigo The Devil along as special guest on every headline night.",
+      "The tour opens May 8 at the Boeing Center at Tech Port in San Antonio and works through Houston, Birmingham, Milwaukee, Peoria, Wichita, Lincoln, Oklahoma City, Albuquerque and Vail. The big night is May 28 at Red Rocks Amphitheatre in Morrison, Colorado, and the run wraps May 29 at Sandy Amphitheater in Utah. Primus also play Sonic Temple in Columbus, Ohio, on May 16, a festival stop without Amigo The Devil. There is no Arizona date on this leg; the closest stop is Albuquerque on May 25.",
+      "In June the trio cross the ocean, starting at the UK's Download Festival on June 13 and hitting Hellfest in France, Copenhell in Denmark, Firenze Rocks in Italy and Mad Cool in Madrid, plus headline shows in Amsterdam, Berlin, Vienna and Hamburg into early July.",
+      "Tickets for the US dates went on sale Friday, December 18, with limited VIP packages at each headline stop.",
+      "Source: Blabbermouth, Metal Injection"
+    ]
+  },
+  {
     date: "2026-12-19",
     tag: "Tours",
     title: "Fire In The Mountains 2027 completes its lineup: Katatonia play their first two albums, with Zeal & Ardor, Primordial and Wolves In The Throne Room",

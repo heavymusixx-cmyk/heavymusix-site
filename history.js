@@ -233,5 +233,11 @@ var HISTORY = {
     {year: 1997, type: "Born", text: "Suzuka Nakamoto, known as Su-metal, is born in Hiroshima, Japan. She is the lead singer of Babymetal.", band: "", source: "Wikipedia, Generasia"},
     {year: 2006, type: "Event", text: "Iron Maiden play The Point in Dublin on the \"A Matter of Life and Death\" tour, a leg where they played the new album in its entirety.", band: "iron-maiden", source: "Wikipedia, Metal Odyssey"},
     {year: 2013, type: "Event", text: "Within Temptation release \"Dangerous\", featuring former Killswitch Engage singer Howard Jones, with its video, ahead of the album \"Hydra\".", band: "", source: "Blabbermouth, Wikipedia"}
+  ],
+  "12-21": [
+    {year: 1953, type: "Born", text: "Bobby Liebling is born in Brooklyn, New York. He founded Pentagram and is the band's singer and only constant member.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1983, type: "Event", text: "Van Halen release \"Jump\", the lead single from \"1984\". It becomes the band's only No. 1 hit on the Billboard Hot 100.", band: "", source: "I Love Heavy Metal Radio, iHeart, Wikipedia"},
+    {year: 1994, type: "Album", text: "Japan's Loudness release their eleventh studio album, \"Heavy Metal Hippies\".", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 2012, type: "Album", text: "Phoenix thrashers Flotsam and Jetsam release their eleventh studio album, \"Ugly Noise\".", band: "flotsam-and-jetsam", source: "I Love Heavy Metal Radio, Wikipedia"}
   ]
 };
