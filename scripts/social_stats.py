@@ -79,7 +79,7 @@ if META:
                    "likes": p.get("reactions", {}).get("summary", {}).get("total_count"),
                    "comments": p.get("comments", {}).get("summary", {}).get("total_count"),
                    "shares": (p.get("shares") or {}).get("count", 0)}
-            for name in ["post_media_view", "post_impressions_unique", "post_clicks", "post_video_views"]:
+            for name in ["post_media_view", "post_clicks", "post_video_views"]:
                 v = metric(FB, p["id"], META, name)
                 if v is not None:
                     row[name] = v
@@ -91,7 +91,8 @@ if TH:
     if "error" in me:
         errors.append("threads: " + me["error"].get("message", "")[:150])
     else:
-        f = metric(THR, me["id"], TH, "followers_count")
+        r = get(THR, f"{me['id']}/threads_insights", TH, metric="followers_count")
+        f = (r.get("data") or [{}])[0].get("total_value", {}).get("value") if "error" not in r else None
         accounts["threads"] = {"followers": f}
         ths = get(THR, "me/threads", TH, fields="id,timestamp,text,permalink,media_type", limit=30)
         for t in ths.get("data", []):
