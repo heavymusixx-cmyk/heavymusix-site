@@ -99,6 +99,8 @@
     "visitors": 1
    }
   ],
-  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {}
  }
 ]
