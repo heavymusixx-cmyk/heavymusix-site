@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T04:17+00:00",
+ "updated": "2026-12-20T17:43+00:00",
  "accounts": {
   "instagram": {
-   "followers": 16,
-   "posts": 4
+   "followers": 17,
+   "posts": 5
   },
   "facebook": {
    "followers": 0,
@@ -19,6 +19,51 @@
   "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122101125435589764",
+   "when": "2026-12-20T15:44:52+0000",
+   "kind": "post",
+   "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
+   "link": "https://www.facebook.com/reel/1678296897091192/",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18113410607343762",
+   "when": "2026-12-20T15:44:18+0000",
+   "kind": "reels",
+   "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
+   "link": "https://www.instagram.com/reel/DhLQMhICVfX/",
+   "likes": 0,
+   "comments": 0,
+   "views": 10,
+   "reach": 5,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 10007,
+   "ig_reels_video_view_total_time": 70055
+  },
+  {
+   "platform": "threads",
+   "id": "18256158241311480",
+   "when": "2026-12-20T15:43:28+0000",
+   "kind": "video",
+   "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
+   "link": "https://www.threads.com/@heavymusix/post/DhLQF_hhSiE",
+   "views": 11,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "platform": "facebook",
    "id": "1501072919761452_122100515967589764",
@@ -42,13 +87,13 @@
    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
    "likes": 3,
    "comments": 0,
-   "views": 9,
-   "reach": 6,
+   "views": 25,
+   "reach": 20,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 18419,
-   "ig_reels_video_view_total_time": 128933
+   "ig_reels_avg_watch_time": 8792,
+   "ig_reels_video_view_total_time": 184638
   },
   {
    "platform": "threads",
@@ -85,7 +130,7 @@
    "kind": "video",
    "text": "Where every Band and MetalHead belongs. 🤘\n\nHeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place",
    "link": "https://www.threads.com/@heavymusix/post/DhJj3bYtyNV",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -113,15 +158,15 @@
    "kind": "reels",
    "text": "Where every Band and MetalHead belongs. 🤘\n\nHeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place",
    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "views": 14,
-   "reach": 8,
+   "views": 28,
+   "reach": 21,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 28553,
-   "ig_reels_video_view_total_time": 285536
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 13490,
+   "ig_reels_video_view_total_time": 323763
   },
   {
    "platform": "threads",
@@ -130,7 +175,7 @@
    "kind": "image",
    "text": "⚡ TODAY IN METAL HISTORY ⚡\n\n2001: Judas Priest record \"Live in London\" at Brixton Academy, their last live album with Tim \"Ripper\" Owens on ",
    "link": "https://www.threads.com/@heavymusix/post/DhJgix7lmYP",
-   "views": 4,
+   "views": 6,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -147,7 +192,7 @@
    "likes": 0,
    "comments": 0,
    "views": 10,
-   "reach": 3,
+   "reach": 4,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,

@@ -66,5 +66,39 @@
    }
   ],
   "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
+ },
+ {
+  "date": "2026-12-19",
+  "all_visitors": 20,
+  "heavymusix_visitors": 19,
+  "azmusix_visitors": 1,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 8
+   },
+   {
+    "path": "/arizona-metal-shows.html",
+    "title": "Metal shows in Phoenix & Arizona this week | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/bands/nuclear-remains.html",
+    "title": "Nuclear Remains: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/periphery.html",
+    "title": "Periphery: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 1
+   },
+   {
+    "path": "/bands/testament.html",
+    "title": "Testament: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 1
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off)."
  }
 ]
