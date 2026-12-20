@@ -93,6 +93,11 @@ def pick_tips(today, week_ago, n=3):
 def build(today):
     news = js_data("news.js", "NEWS")
     shows = js_data("shows.js", "SHOWS")
+    try:   # the worldwide metal hub (owner, Dec 20, 2026): everyone gets the link to their own city's shows
+        _w = js_data("world-shows.js", "WORLD")["cities"]
+        world = (len(_w), len({c[2] for c in _w}))
+    except Exception:
+        world = None
     week_ago = (today - dt.timedelta(days=7)).isoformat()
     stories = [n for n in news if n["date"] > week_ago]
     lead = [n for n in stories if n.get("tag") != "Throwback"][:6] + [n for n in stories if n.get("tag") == "Throwback"][:1]
@@ -134,6 +139,7 @@ def build(today):
 <tr><td style="background:{red};padding:10px 22px;font:700 20px Georgia,serif;color:#fff;text-align:center">This week in metal</td></tr>
 {f'<tr><td style="padding:18px 22px 0"><div style="border:2px solid {red};padding:16px;text-align:center;background:#140708"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.1em">Show of the week</div><div style="font:700 24px Georgia,serif;color:{bone};margin:6px 0">{esc(sotw["bands"])}</div><div style="font:15px Arial,sans-serif;color:#cfc7b4">{dt.date.fromisoformat(sotw["date"]).strftime("%A, %B %-d")} &middot; {esc(sotw["venue"])}, {esc(sotw["city"])}</div><a href="{SITE}arizona-metal-shows.html?ref=email" style="display:inline-block;margin-top:10px;color:#ff4a52">Directions and calendar</a></div></td></tr>' if sotw else ''}
 {f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">{soon_title}</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
+{f'<tr><td style="padding:14px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="border:1px solid #555;padding:14px;background:#111"><div style="font:700 18px Georgia,serif;margin-bottom:4px">Not in Arizona? Find your metal shows</div>Upcoming metal shows in {world[0]} cities across {world[1]} countries. Pick your city once and it&rsquo;s always first.<br><a href="{SITE}metal-shows.html?ref=email" style="color:#ff4a52">See shows in your city</a> &middot; <a href="{SITE}metal-shows.html?ref=email#request-city" style="color:#ff4a52">Request your city</a></div></td></tr>' if world else ''}
 <tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:8px">3 tips for bands this week</div>{tip_rows}<a href="{SITE}band-kit.html?ref=email" style="color:#ff4a52">Want them all? Open your Band Survival Kit</a></td></tr>' if tip_rows else ''}
