@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
+  "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",
+  "numbers": "First read (Dec 21 04:00 UTC): 5 subscribers, 2 Shorts. 'On this day: 2001' (Judas Priest history, Dec 19 evening) 1,329 views, 16 likes, 1 comment. 'Free weekly email' promo (Dec 20 evening) 3 views after about 3 hours. Watch time is blank until the YouTube Analytics API is turned on in the Google Cloud project (owner action).",
+  "check_next": "One history Short is not a pattern yet. Watch the next history Shorts (Thu and Sat evenings) vs promo Shorts. If history keeps winning on YouTube by a wide margin, make the evening YouTube video a history/news one more nights a week."
+ },
+ {
+  "date": "2026-12-20",
   "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
   "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
   "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
