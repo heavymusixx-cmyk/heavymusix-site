@@ -67,3 +67,13 @@ Judge every change by site visits and email sign-ups, not likes.
 - Instagram: 2 a day (morning and evening), plus the collab invite on Reels. More feed posts a day cut reach per post there.
 - YouTube Shorts: the evening video. TikTok: 1-2 a day, scheduled from Heavy's Chrome after his yes.
 - Never the same kind of post twice in one day; the worldwide shows post at most 3 times a week. If reach per post drops for two weeks after a change, cut back.
+
+## Growth deep dive (Dec 20, 2026; owner: "deep deep dive, do everything possible to grow")
+What the research says works for a small, new metal brand, in order of payoff for us:
+1. Other people's audiences first: band shares (band page emails/notes), Instagram collab Reels (small accounts see the biggest lift), guests on the Radio Show who share their episode.
+2. YouTube Shorts is our best channel: keep one a day, hook in the first second, topical (news, anniversaries); point Shorts to longer content once the Radio Show exists.
+3. Local search: city show pages with MusicEvent markup (live); win small queries ("<band> <city>", "metal shows <city>"), not "concerts near me".
+4. Email: a giveaway (band merch, tickets) is the fastest list builder; needs the giveaway rules OK'd first. Referral programs only after the list has real engagement.
+5. Reddit and Facebook groups: helpful first, links rarely (under 10%), each group's rules read first; Friday self-promo threads where allowed.
+6. Later, the big moves metal media used: a HeavyMusix showcase night with bands (MetalSucks and Metal Injection did showcases/festivals), partnerships with other sites.
+Not worth it now: Mastodon, Tumblr (tiny metal reach). Parked on the After launch list.
