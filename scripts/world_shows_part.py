@@ -74,6 +74,41 @@ for _c in W_COUNTRY:
     W_COUNTRY[_c].sort(key=lambda k: (-len(W_CITY[k]["rows"]), W_CITY[k]["show"]))
 
 
+# City picker order (owner's friend, Dec 20, 2026: "some kind of sorting on the city names selector. Either by state or
+# city by alpha"): US cities grouped by state, A to Z; then every other country A to Z, cities A to Z inside each.
+US_STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+             "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
+             "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas",
+             "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts",
+             "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana",
+             "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico",
+             "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
+             "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
+             "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington",
+             "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"}
+
+
+def _alpha(t):
+    import unicodedata
+    return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+
+
+def _pick_groups():
+    """[(group label, [city keys])]: US states first (A-Z), then countries (A-Z); cities A-Z inside each."""
+    us, other = {}, {}
+    for k, c in W_CITY.items():
+        if c["country"] == "United States":
+            st = c["show"].rsplit(",", 1)[-1].strip()
+            us.setdefault(f"United States: {US_STATES.get(st, st)}", []).append(k)
+        else:
+            other.setdefault(c["country"], []).append(k)
+    out = []
+    for groups in (us, other):
+        for g in sorted(groups, key=_alpha):
+            out.append((g, sorted(groups[g], key=lambda k: _alpha(W_CITY[k]["show"]))))
+    return out
+
+
 def _w_txt(t):
     return " ".join(str(x) for x in t) if isinstance(t, list) else str(t or "")
 
@@ -198,9 +233,10 @@ for _k, _c in W_CITY.items():
 # ---- the hub
 _n_cities, _n_countries = len(W_CITY), len(W_COUNTRY)
 _opts, _sections = [], []
+for _g, _ks in _pick_groups():
+    _opts.append(f'<optgroup label="{esc(_g)}">' + "".join(
+        f'<option value="{esc(k)}">{esc(W_CITY[k]["show"])} ({len(W_CITY[k]["rows"])})</option>' for k in _ks) + "</optgroup>")
 for _cn in _w_order:
-    _opts.append(f'<optgroup label="{esc(_cn)}">' + "".join(
-        f'<option value="{esc(k)}">{esc(W_CITY[k]["show"])} ({len(W_CITY[k]["rows"])})</option>' for k in W_COUNTRY[_cn]) + "</optgroup>")
     _cities = []
     for _k in W_COUNTRY[_cn]:
         _c = W_CITY[_k]
@@ -238,8 +274,8 @@ pages.append(("metal-shows.html", TODAY.isoformat()))
 # ---- data for the home page "Your local metal" card (next 5 shows per city)
 _wjs = {"cities": [[k, W_CITY[k]["show"], W_CITY[k]["country"], 1 if k in W_HAS_PAGE else 0,
                     [[r["d"], r["bands"], r["venue"]] for r in W_CITY[k]["rows"][:5]],
-                    [[slug_of(n), n["title"]] for n in _w_news(W_CITY[k])[:2]]]
-                   for cn in _w_order for k in W_COUNTRY[cn]], "total": len(W_ROWS)}
+                    [[slug_of(n), n["title"]] for n in _w_news(W_CITY[k])[:2]], g]
+                   for g, ks in _pick_groups() for k in ks], "total": len(W_ROWS)}
 _wdoc = "/* Built by scripts/build_pages.py: metal shows worldwide for the home page card. Do not edit by hand. */\nvar WORLD = " + json.dumps(_wjs, ensure_ascii=False, separators=(",", ":")) + ";\n"
 if not os.path.exists("world-shows.js") or open("world-shows.js", encoding="utf-8").read() != _wdoc:
     with open("world-shows.js", "w", encoding="utf-8") as _f:

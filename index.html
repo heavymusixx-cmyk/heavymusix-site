@@ -261,7 +261,7 @@
   function fill(){
     if(ready)return;ready=true;
     var groups={},order=[];
-    WORLD.cities.forEach(function(c){if(!groups[c[2]]){groups[c[2]]=[];order.push(c[2]);}groups[c[2]].push(c);});
+    WORLD.cities.forEach(function(c){var g=c[6]||c[2];if(!groups[g]){groups[g]=[];order.push(g);}groups[g].push(c);});
     sel.innerHTML='<option value="">Pick your city</option>'+order.map(function(g){return '<optgroup label="'+esc(g)+'">'+groups[g].map(function(c){return '<option value="'+esc(c[0])+'">'+esc(c[1])+'</option>';}).join("")+'</optgroup>';}).join("");
     var v=get();if(v&&find(v))sel.value=v;draw();
   }
