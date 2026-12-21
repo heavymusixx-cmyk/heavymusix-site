@@ -39,7 +39,7 @@ def w_slug(s):
 W_ROWS, _w_seen = [], set()
 
 
-def _w_add(d, bill, venue, city_txt, band_key=""):
+def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     p = world_place(city_txt)
     if not p or d < TODAY.isoformat():
         return
@@ -50,17 +50,17 @@ def _w_add(d, bill, venue, city_txt, band_key=""):
     name, region, country = p
     W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
                    "key": w_slug(name + ("-" + region if region else "") + ("" if region else "-" + country)),
-                   "show": name + (", " + region if region else ""), "band": band_key})
+                   "show": name + (", " + region if region else ""), "band": band_key, "age": age})
 
 
 for _s in shows:                                             # Arizona (full bills, already checked daily)
-    _w_add(_s["date"], _s["bands"], _s["venue"], f'{_s["city"]}, AZ')
+    _w_add(_s["date"], _s["bands"], _s["venue"], f'{_s["city"]}, AZ', "", _s.get("age", ""))
 for _bk, _b in bands.items():                                # every radio band's checked tour dates
     for _t in (_b.get("tour") or []):
-        _w_add(_t.get("d", ""), _b["name"], _t.get("venue", ""), _t.get("city", ""), _bk if os.path.exists(f"bands/{_bk}.html") else "")
+        _w_add(_t.get("d", ""), _b["name"], _t.get("venue", ""), _t.get("city", ""), _bk if os.path.exists(f"bands/{_bk}.html") else "", _t.get("age", ""))
 for _s in load_json("show/world_shows.json", {"shows": []}).get("shows", []):   # big metal cities, two sources each
     if _s.get("ok"):
-        _w_add(_s.get("d", ""), _s.get("bands", ""), _s.get("venue", ""), _s.get("city", ""))
+        _w_add(_s.get("d", ""), _s.get("bands", ""), _s.get("venue", ""), _s.get("city", ""), "", _s.get("age", ""))
 W_ROWS.sort(key=lambda r: (r["d"], r["bands"].lower()))
 
 W_CITY = {}
@@ -129,7 +129,7 @@ def _w_li(r):
     d = datetime.date.fromisoformat(r["d"])
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
     return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
-            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span></li>')
+            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}</li>')
 
 
 def _w_list(rows, n=5):

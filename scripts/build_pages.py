@@ -649,12 +649,21 @@ this_week = [s for s in shows if s["date"] < week_end]
 later = [s for s in shows if s["date"] >= week_end][:60]
 
 
+def age_html(show, short=False):
+    """Age limit pill (owner, Dec 20, 2026). Only from the show's own listing or the venue's own policy; unknown says so."""
+    a = (show or {}).get("age", "")
+    if a:
+        return f'<span class="sage" title="Age limit for this show">{esc(a)}</span>'
+    return ('<span class="sage unk" title="The venue hasn\'t posted an age limit for this show yet">'
+            + ("Age: not posted" if short else "Age limit not posted yet") + "</span>")
+
+
 def show_rows(lst):
     if not lst:
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
         f'<li data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
-        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{venue_html(s["venue"], s)}</li>'
+        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{age_html(s)}{venue_html(s["venue"], s)}</li>'
         for s in lst) + "</ul>"
 
 
@@ -690,6 +699,7 @@ def venue_html(name, show=None):
     call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
             if v.get("phone") else "")
     comm = f'<span class="vaddr vcomm">On {esc(v["community"])} land</span>' if v.get("community") else ""
+    comm += f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
     return (f'<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">{esc(full)}</span>{comm}<span class="vlinks">{call}'
             f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
 
@@ -703,7 +713,7 @@ if _wk:
     _s = _wk[0]
     _d = datetime.date.fromisoformat(_s["date"])
     show_week = (f'<div class="showweek"><p class="kicker">Show of the week</p><p class="sw-bands">{esc(_s["bands"])}</p>'
-                 f'<p class="sw-when">{_d.strftime("%A, %B %-d")} &middot; {esc(_s["venue"])}, {esc(_s["city"])}</p>{venue_html(_s["venue"], _s)}</div>')
+                 f'<p class="sw-when">{_d.strftime("%A, %B %-d")} &middot; {esc(_s["venue"])}, {esc(_s["city"])}</p>{age_html(_s)}{venue_html(_s["venue"], _s)}</div>')
 # Show filters (owner, Dec 7, 2026: "find something to do in two taps"): Tonight, This weekend, and the cities that have shows.
 _city_count = {}
 for _s in shows:

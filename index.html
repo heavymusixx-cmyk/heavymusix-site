@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=132">
+<link rel="stylesheet" href="style.css?v=133">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=15"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
@@ -144,7 +144,7 @@
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="news-latest.js?v=1"></script><script src="venues.js?v=7"></script><script src="shows.js?v=7"></script><script>
+<script src="news-latest.js?v=1"></script><script src="venues.js?v=8"></script><script src="shows.js?v=8"></script><script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   var today=new Date(Date.now()-7*3600e3).toISOString().slice(0,10);
@@ -154,10 +154,10 @@
   var st=document.getElementById('hm-tonight');
   if(st){ if(!up.length){st.hidden=true;} else { var s=up[0],p=dparts(s.date);
     st.innerHTML='<p class="hm-stubk">'+(s.date===today?'Tonight in Arizona':'Next show in Arizona')+'</p><div class="hm-stubtop"><div class="hm-date" aria-hidden="true"><span>'+esc(p.dow)+'</span><b>'+p.day+'</b><span>'+esc(p.mon)+'</span></div><strong>'+esc(s.bands)+'</strong></div>'+
-    '<p>'+esc(s.date===today?'Tonight':p.dow+', '+p.mon+' '+p.day)+' &middot; '+esc(s.venue)+', '+esc(s.city)+'</p>'+(typeof venueDetails==='function'?venueDetails(s.venue,s):''); } }
+    '<p>'+esc(s.date===today?'Tonight':p.dow+', '+p.mon+' '+p.day)+' &middot; '+esc(s.venue)+', '+esc(s.city)+'</p>'+(typeof showAge==='function'?showAge(s):'')+(typeof venueDetails==='function'?venueDetails(s.venue,s):''); } }
   var row=document.getElementById('azshows');
   if(row){ var rest=up.slice(1,13); row.innerHTML=rest.length?rest.map(function(s){var p=dparts(s.date);
-    return '<article class="hm-show"><span class="hm-showd">'+esc(p.dow+', '+p.mon+' '+p.day)+'</span><strong>'+esc(s.bands)+'</strong><span class="muted">'+esc(s.venue)+' &middot; '+esc(s.city)+'</span>'+(typeof venueDetails==='function'?venueDetails(s.venue,s):'')+'</article>';
+    return '<article class="hm-show"><span class="hm-showd">'+esc(p.dow+', '+p.mon+' '+p.day)+'</span><strong>'+esc(s.bands)+'</strong><span class="muted">'+esc(s.venue)+' &middot; '+esc(s.city)+'</span>'+(typeof showAge==='function'?showAge(s):'')+(typeof venueDetails==='function'?venueDetails(s.venue,s):'')+'</article>';
   }).join(''):'<p class="muted">New Arizona shows are added every morning.</p>'; }
   var N=window.NEWS||[], lead=document.getElementById('hm-lead'), hl=document.getElementById('latest');
   if(lead&&N.length){ var n=N[0];

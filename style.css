@@ -1243,3 +1243,8 @@ body.home a.showad .tile-txt{padding:12px 0}
 body.home a.showad .tile-live{white-space:normal}
 body.home #hm-grid .showad{grid-column:1/-1;margin-top:26px}
 
+
+/* Show age limit pill (owner, Dec 20, 2026: age limits help fans plan) */
+.sage{display:inline-block;width:max-content;margin:.3rem .4rem 0 0;padding:2px 10px;border:1px solid var(--blood-text);border-radius:999px;font:600 13px/1.5 var(--text,inherit);color:var(--bone)}
+.sage.unk{border-color:#555;color:#b9b0a2;font-weight:400;font-style:italic}
+.vkids{font-size:14px}
