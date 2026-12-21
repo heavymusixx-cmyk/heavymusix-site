@@ -5333,7 +5333,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official": "https://www.annihilatormetal.com/",
   "official_ok": true
@@ -6347,7 +6347,7 @@
     "venue": "Graspop Metal Meeting"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -6571,29 +6571,8 @@
     ]
    }
   ],
-  "tour": [
-   {
-    "d": "2026-12-01",
-    "city": "Denver, CO",
-    "venue": "HQ"
-   },
-   {
-    "d": "2026-12-02",
-    "city": "Omaha, NE",
-    "venue": "Reverb Lounge"
-   },
-   {
-    "d": "2026-12-04",
-    "city": "Indianapolis, IN",
-    "venue": "Black Circle Brewing Co."
-   },
-   {
-    "d": "2026-12-06",
-    "city": "Brooklyn, NY",
-    "venue": "The Wood Shop"
-   }
-  ],
-  "tour_checked": "2026-11-30",
+  "tour": [],
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-11-30",
   "official": "https://www.psycroptic.com/",
   "official_ok": true
@@ -8776,7 +8755,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official": "https://www.angelusapatrida.com/",
   "official_ok": true
@@ -9280,7 +9259,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -11365,7 +11344,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-11-30",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -24702,7 +24681,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -26691,8 +26670,126 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour": [
+   {
+    "d": "2027-04-16",
+    "city": "McKees Rocks, PA",
+    "venue": "Roxian Theatre",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Detroit, MI",
+    "venue": "Saint Andrew's Hall",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Denver, CO",
+    "venue": "Summit Music Hall",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-04-28",
+    "city": "Vancouver, Canada",
+    "venue": "Commodore Ballroom",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-01",
+    "city": "San Diego, CA",
+    "venue": "House of Blues",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-02",
+    "city": "Los Angeles, CA",
+    "venue": "The Belasco",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-09",
+    "city": "New Orleans, LA",
+    "venue": "The Joy Theater",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-11",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-12",
+    "city": "Charlotte, NC",
+    "venue": "The Underground",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-16",
+    "city": "Toronto, Canada",
+    "venue": "The Concert Hall",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-18",
+    "city": "Ottawa, Canada",
+    "venue": "Bronson Centre",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-19",
+    "city": "Montreal, Canada",
+    "venue": "MTELUS",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   },
+   {
+    "d": "2027-05-20",
+    "city": "Reading, PA",
+    "venue": "Reverb",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://concertful.com/tour/archspire"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official": "https://archspire.net/",
   "official_ok": true
@@ -28175,14 +28272,192 @@
  },
  "peelingflesh": {
   "name": "PeelingFlesh",
-  "city": "",
-  "region": "",
+  "city": "Oklahoma City",
+  "region": "Oklahoma",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "PeelingFlesh rose up in Oklahoma in 2021 with one mission: prove slam and hip-hop belong in the same pit. Vocalist Damonteal Harris leads the charge with guitarists Mychal Soto and Jason Parrish and drummer Joe Pelletier. They flooded the underground with EPs and mixtapes, then joined Unique Leader for Slamaholics Vol. 2 in 2023 and the full-length The G Code in 2024. A self-titled album followed in November 2026, loaded with guest vocalists from across the heavy scene. The grooves are filthy, the breakdowns are nasty and the swagger is pure gangster rap. Neighbors, you've been warned.",
+  "songs": 1,
+  "country_checked": "2026-12-21",
+  "albums": [
+   {
+    "t": "Slamaholics Vol. 2 (EP)",
+    "y": 2023,
+    "rd": "2023-09-08",
+    "m_tried": "2026-12-21"
+   },
+   {
+    "t": "The G Code",
+    "y": 2024,
+    "top": true,
+    "m_tried": "2026-12-21"
+   },
+   {
+    "t": "PeelingFlesh",
+    "y": 2026,
+    "rd": "2026-11-27",
+    "m_tried": "2026-12-21"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-24",
+    "city": "Karlsruhe, Germany",
+    "venue": "Substage",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Munich, Germany",
+    "venue": "Technikum",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Berlin, Germany",
+    "venue": "Hole44",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Hamburg, Germany",
+    "venue": "Kent Club",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Tilburg, Netherlands",
+    "venue": "Poppodium 013",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Exeter, UK",
+    "venue": "Phoenix",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Birmingham, UK",
+    "venue": "O2 Academy 2",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-04",
+    "city": "London, UK",
+    "venue": "O2 Academy Islington",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Manchester, UK",
+    "venue": "Club Academy",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Leeds, UK",
+    "venue": "The Key Club",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-08",
+    "city": "Glasgow, UK",
+    "venue": "Slay",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Bristol, UK",
+    "venue": "The Fleece",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Southampton, UK",
+    "venue": "Engine Rooms",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Paris, France",
+    "venue": "Glazart",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Brussels, Belgium",
+    "venue": "Botanique",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Cologne, Germany",
+    "venue": "Essigfabrik",
+    "src": [
+     "https://metalinjection.net/new-music/listen-peelingflesh-drop-crackology-off-upcoming-self-titled-lp",
+     "https://www.ents24.com/london-events/o2-academy-islington/peelingflesh/7543373"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-21",
+  "official_tried": "2026-12-21"
  },
  "saltwound": {
   "name": "Saltwound",
@@ -37832,14 +38107,132 @@
  },
  "crowquill": {
   "name": "Crowquill",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Leeds",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Crowquill crawled out of the Leeds hardcore scene in 2024 and started drawing blood right away. A self-titled EP in 2025 got the scene talking, and DAZE and Hardlore Records lined up behind their debut full-length, Slept With Cannula, which landed in November 2026. This is jagged, feral metallic hardcore that swings from frantic chaos to crushing weight in a heartbeat, the kind of noise that brings the late-'90s metalcore wildness roaring back to life. Tracks like Fused and Cannula hit like a nightmare on the hospital ward. Bring a helmet: they hit the UK, Ireland and Sweden in early 2027.",
+  "songs": 1,
+  "country_checked": "2026-12-21",
+  "albums": [
+   {
+    "t": "Crowquill (EP)",
+    "y": 2025,
+    "m_tried": "2026-12-21"
+   },
+   {
+    "t": "Slept With Cannula",
+    "y": 2026,
+    "rd": "2026-11-20",
+    "top": true,
+    "m_tried": "2026-12-21"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-22",
+    "city": "Southampton, UK",
+    "venue": "Joiners",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-23",
+    "city": "London, UK",
+    "venue": "Reality Unfolds (New Cross Inn)",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-25",
+    "city": "Dublin, Ireland",
+    "venue": "The Grand Social",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Cork, Ireland",
+    "venue": "Dali",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Belfast, UK",
+    "venue": "Oh Yeah Centre",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Manchester, UK",
+    "venue": "Star & Garter",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Glasgow, UK",
+    "venue": "Mono",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Leeds, UK",
+    "venue": "Boom",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Norwich, UK",
+    "venue": "Deadwax",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Örebro, Sweden",
+    "venue": "Tegelbruket",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Linköping, Sweden",
+    "venue": "Unprotected Hardcore Fest",
+    "src": [
+     "https://stereogum.com/2515824/crowquill-announce-debut-album-slept-with-cannula-hear-cannula/music",
+     "https://metalinjection.net/new-music/uk-hardcore-upstarts-crowquill-go-straight-for-the-vein-with-cannula"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-21",
+  "official_tried": "2026-12-21"
  },
  "crucifyce": {
   "name": "Crucifyce",
@@ -37854,13 +38247,37 @@
  },
  "guilt-trip": {
   "name": "Guilt Trip",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Manchester",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Guilt Trip are Manchester's metallic hardcore wrecking crew, led by Oldham-born vocalist Jay Valentine. The 2016 debut EP Unrelenting Force kicked the door in, and the full-lengths River Of Lies (2019) and Severance (2023) built them a reputation as one of the UK's heaviest live bands. Roadrunner Records signed them in 2025, and third album Armour Of Angels dropped in June 2026. Valentine is joined by guitarists Jak Maden and Sam Baker, bassist Lily Kilcoyne and drummer Tom Aimson. Expect massive grooves, punishing breakdowns and a Machine Head cover of Davidian they've earned the right to play.",
+  "songs": 1,
+  "country_checked": "2026-12-21",
+  "albums": [
+   {
+    "t": "River Of Lies",
+    "y": 2019,
+    "m_tried": "2026-12-21"
+   },
+   {
+    "t": "Severance",
+    "y": 2023,
+    "top": true,
+    "m_tried": "2026-12-21"
+   },
+   {
+    "t": "Armour Of Angels",
+    "y": 2026,
+    "rd": "2026-06-05",
+    "top": true,
+    "m_tried": "2026-12-21"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-21",
+  "official_tried": "2026-12-21"
  }
 }
