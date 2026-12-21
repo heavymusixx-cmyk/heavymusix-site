@@ -67,6 +67,13 @@ def main():
     row["listeners"] = sum(int(h.get("count", 0)) for h in ev if evp(h) == "listen-start")
     row["listening_hours"] = round(0.5 * sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-30min/")), 1)
     row["avg_listeners_now"] = round(row["listening_hours"] / 24, 2)
+    # Back office (owner, Dec 20, 2026): the steps from visitor to fan, counted with no cookies (radio.js).
+    sumpre = lambda pre: sum(int(h.get("count", 0)) for h in ev if evp(h).startswith(pre))
+    row["signup_clicks"] = sumpre("signup-click/")
+    row["signup_clicks_by_page"] = {evp(h)[13:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("signup-click/")}
+    row["follow_opens"] = sumpre("follow-open")
+    row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
+    row["song_shares"] = sumpre("share-song")
 
     hist = []
     if os.path.exists(OUT):

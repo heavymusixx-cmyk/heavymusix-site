@@ -79,6 +79,9 @@ def main():
         "youtube_subscribers": (acc.get("youtube") or {}).get("subscribers"),
         "youtube_views": (acc.get("youtube") or {}).get("views"),
         "email_subscribers": email_subscribers(),
+        "signup_clicks_yesterday": last_v.get("signup_clicks"),
+        "follow_opens_yesterday": last_v.get("follow_opens"),
+        "song_shares_yesterday": last_v.get("song_shares"),
     }
     card = load("scorecard.json", {"days": []})
     days = [d for d in card.get("days", []) if d.get("date") != row["date"]]
@@ -131,6 +134,8 @@ def main():
         "summary": {
             "visitors_last_7_days": sum(v.get("heavymusix_visitors") or 0 for v in week_v),
             "listening_hours_last_7_days": round(sum(v.get("listening_hours") or 0 for v in week_v), 2),
+            "signup_clicks_last_7_days": sum(v.get("signup_clicks") or 0 for v in week_v),
+            "visitor_to_signup_click_rate_7d": round(sum(v.get("signup_clicks") or 0 for v in week_v) / max(1, sum(v.get("heavymusix_visitors") or 0 for v in week_v)), 3),
             "change": change,
             "working_last_14_days": working,
             "top_posts_last_14_days": [{"platform": p.get("platform"), "views": p.get("views") or p.get("post_video_views") or 0,

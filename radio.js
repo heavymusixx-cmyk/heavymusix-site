@@ -78,6 +78,16 @@
     if (from && !h.contains(from)) window.scrollTo(0, 0);   // opened from a button lower on the page: show the panel under the banner
     var first = p.querySelector('a,button'); if (first) first.focus({preventScroll: true});
   }
+  /* Back office (owner, Dec 20, 2026): count, with no cookies and nothing personal, how many people tap the email
+     sign-up, open Follow and tap each platform, so we can see which steps turn visitors into fans. */
+  document.addEventListener('click', function(e){
+    if (!e.target.closest) return;
+    var a = e.target.closest('a[href*="sibforms.com"]');
+    if (a){ gcEvent('signup-click/' + (location.pathname.replace(/^\/|\.html$/g, '') || 'home')); return; }
+    var fr = e.target.closest('.followpanel li[class^="f-"] a');
+    if (fr){ gcEvent('follow-tap/' + fr.parentNode.className.replace(/^f-|\s.*$/g, '')); return; }
+    if (e.target.closest('[data-follow]')) gcEvent('follow-open');
+  }, true);
   document.addEventListener('click', function(e){
     if (!e.target.closest) return;
     var h = hdr(); if (!h) return;
