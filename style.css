@@ -1242,3 +1242,10 @@ body.home a.showad .showad-k{display:block;color:var(--blood-text);font:700 14px
 body.home a.showad .tile-txt{padding:12px 0}
 body.home a.showad .tile-live{white-space:normal}
 body.home #hm-grid .showad{grid-column:1/-1;margin-top:26px}
+
+/* Footer social icons (built by radio.js from FOLLOW) */
+.footsocial{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 6px}
+.footsocial a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--edge,#333);border-radius:50%;color:var(--bone);text-decoration:none}
+.footsocial svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.footsocial a:hover{color:var(--blood-text);border-color:var(--blood-hot);background:#140b0d}
+.footsocial a:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}

@@ -10,17 +10,30 @@
 
   /* Header menus: the hamburger (site menu) and Follow (email, socials, app).
      One opens at a time. Close with the X, Escape, a click outside, or by picking something. */
+  /* Order = where fans are most likely to follow. Empty href = hidden until the account is live. */
   var FOLLOW = [
     {k: 'email', name: 'Get the HeavyMusix email', note: 'Free, once a week. Unsubscribe any time with one click.', href: 'newsletter.html', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
     {k: 'instagram', name: 'Instagram', note: '@heavymusix', href: 'https://www.instagram.com/heavymusix/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
-    {k: 'threads', name: 'Threads', note: '@heavymusix', href: 'https://www.threads.com/@heavymusix', icon: 'M16 12a4 4 0 1 1-1.2-2.8M16 9v4.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1'},
+    {k: 'tiktok', name: 'TikTok', note: '@heavymusix', href: 'https://www.tiktok.com/@heavymusix', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
     {k: 'youtube', name: 'YouTube', note: '@HeavyMusix', href: 'https://www.youtube.com/@HeavyMusix', icon: 'M8 5v14l11-7z'},
     {k: 'facebook', name: 'Facebook', note: 'HeavyMusix', href: 'https://www.facebook.com/profile.php?id=61597692933742', icon: 'M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5a.5.5 0 0 1 .5-.5z'},
-    {k: 'tiktok', name: 'TikTok', note: 'Coming soon', href: '', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
-    {k: 'x', name: 'X', note: 'Coming soon', href: '', icon: 'M5 4l14 16M19 4L5 20'},
+    {k: 'threads', name: 'Threads', note: '@heavymusix', href: 'https://www.threads.com/@heavymusix', icon: 'M16 12a4 4 0 1 1-1.2-2.8M16 9v4.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1'},
+    {k: 'reddit', name: 'Reddit', note: 'r/HeavyMusix', href: 'https://www.reddit.com/r/HeavyMusix/', icon: 'M4 14.5a8 5 0 1 0 16 0a8 5 0 1 0-16 0M12 9.5l1.2-5 4 1M9 14h.01M15 14h.01M9.5 17c1.5.8 3.5.8 5 0'},
     {k: 'bluesky', name: 'Bluesky', note: '@heavymusix.com', href: 'https://bsky.app/profile/heavymusix.com', icon: 'M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z'},
+    {k: 'x', name: 'X', note: '@HeavyMusix', href: '', icon: 'M5 4l14 16M19 4L5 20'},
     {k: 'discord', name: 'Discord', note: 'Coming soon', href: '', icon: 'M4 5h16v10H9l-5 4z'}
   ];
+  /* Footer: one row of social icons on every page, built from FOLLOW so the two never disagree. */
+  function footSocial(){
+    var f = document.querySelector('footer.site .wrap'); if (!f || f.querySelector('.footsocial')) return;
+    var row = document.createElement('p'); row.className = 'footsocial';
+    row.innerHTML = FOLLOW.filter(function(x){ return /^https?:/.test(x.href); }).map(function(x){
+      return '<a href="' + x.href + '" target="_blank" rel="noopener" aria-label="HeavyMusix on ' + x.name + ' (opens a new tab)" title="' + x.name + '"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + x.icon + '"/></svg></a>';
+    }).join('');
+    var links = f.querySelector('.footlinks');
+    if (links && links.nextSibling) f.insertBefore(row, links.nextSibling); else f.appendChild(row);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', footSocial); else footSocial();
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){
     var h = hdr(); if (!h) return null;
