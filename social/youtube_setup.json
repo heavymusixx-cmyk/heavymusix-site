@@ -1,0 +1,37 @@
+{
+ "run_utc": "2026-12-21 03:39",
+ "apply": true,
+ "done": [
+  "24/7 playlist: title/description set (was 'HeavyMusix Radio:  Underground + Heavy Hitters')",
+  "channel description and keywords set",
+  "Fresh Adds playlist created",
+  "home page section added for PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+ ],
+ "errors": [
+  "Fresh Adds: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=PLPuSDtpj-iEY&maxResults=50&alt=json returned \"The playlist identified with the request's",
+  "home page sections (YouTube may not allow this through the API; set by hand): <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/channelSections?part=snippet%2CcontentDetails&alt=json returned \"One or more channels a"
+ ],
+ "fresh_songs": [
+  "qk3oFX6p2WA",
+  "suLozOIMTVk",
+  "jyihw0jBMPs",
+  "ocopBE0DMmY",
+  "0r1hmo8DYiA",
+  "gLxIOmQMD24",
+  "RzjJWYoeC0w",
+  "06ngdtPaX5I",
+  "JQzC-izY7ds",
+  "uI1LT0JHZho",
+  "okllbZ1u4Rk",
+  "4rqpHLtNLjQ",
+  "-0Z26EtKqTY",
+  "nr7q3W6b_n8",
+  "BpDqnQ7fx0o",
+  "6uosg6DDUl4",
+  "Q-pP6Mc_a3A",
+  "JHZO0TdutT0",
+  "YeMLuPnh8Ow",
+  "jFK-eE9eq88"
+ ],
+ "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+}
