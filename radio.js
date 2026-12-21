@@ -23,17 +23,6 @@
     {k: 'x', name: 'X', note: '@HeavyMusix', href: '', icon: 'M5 4l14 16M19 4L5 20'},
     {k: 'discord', name: 'Discord', note: 'Coming soon', href: '', icon: 'M4 5h16v10H9l-5 4z'}
   ];
-  /* Footer: one row of social icons on every page, built from FOLLOW so the two never disagree. */
-  function footSocial(){
-    var f = document.querySelector('footer.site .wrap'); if (!f || f.querySelector('.footsocial')) return;
-    var row = document.createElement('p'); row.className = 'footsocial';
-    row.innerHTML = FOLLOW.filter(function(x){ return /^https?:/.test(x.href); }).map(function(x){
-      return '<a href="' + x.href + '" target="_blank" rel="noopener" aria-label="HeavyMusix on ' + x.name + ' (opens a new tab)" title="' + x.name + '"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + x.icon + '"/></svg></a>';
-    }).join('');
-    var links = f.querySelector('.footlinks');
-    if (links && links.nextSibling) f.insertBefore(row, links.nextSibling); else f.appendChild(row);
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', footSocial); else footSocial();
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){
     var h = hdr(); if (!h) return null;
