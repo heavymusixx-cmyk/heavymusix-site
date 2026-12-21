@@ -45,10 +45,13 @@
   <div id="signup" class="signup">
     <p class="callout" id="signup-soon" role="status"><strong>Sign-ups open very soon.</strong> The HeavyMusix email is built and almost ready. Check back in a few days, or put HeavyMusix on your phone so you don&rsquo;t forget.</p>
     <div class="btns">
-      <a class="btn" id="signup-btn" href="newsletter.html" aria-label="Sign me up, free (opens in a new tab)" hidden>Sign me up (free)</a>
+      <button type="button" class="btn" id="signup-btn" aria-expanded="false" aria-controls="signup-box" hidden>Sign me up (free)</button>
       <button type="button" class="btn ghost" data-install>Get the HeavyMusix app</button>
     </div>
-    <p class="small" id="signup-how" hidden><strong>Takes about 30 seconds:</strong> tap Sign me up, type your email on our sign-up page (it opens on its own page), then tap the link in the confirmation email we send you. Don&rsquo;t see it? Check spam or Promotions.</p>
+    <p class="small" id="signup-how" hidden><strong>Takes about 30 seconds:</strong> tap Sign me up, type your email in the box that opens right here (the radio keeps playing), then tap the link in the confirmation email we send you. Don&rsquo;t see it? Check spam or Promotions.</p>
+    <div id="signup-box" class="signup-box" style="scroll-margin-top:150px" hidden>
+      <p class="small"><a id="signup-alt" href="#" target="_blank" rel="noopener">Form not showing? Open it on its own page</a></p>
+    </div>
   </div>
 </div></section>
 
@@ -82,10 +85,24 @@
   var SIGNUP = "https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==";
   if (!SIGNUP) return;
   var b = document.getElementById("signup-btn"), soon = document.getElementById("signup-soon");
-  if (b){ b.href = SIGNUP; b.target = "_blank"; b.rel = "noopener"; b.hidden = false; }
+  if (b) b.hidden = false;
   if (soon) soon.hidden = true;
-  var how = document.getElementById("signup-how");
+  var how = document.getElementById("signup-how"), box = document.getElementById("signup-box"), alt = document.getElementById("signup-alt");
   if (how) how.hidden = false;
+  if (alt) alt.href = SIGNUP;
+  /* Dec 21, 2026: the form opens in a box on this page (loaded only on tap), so fans never leave HeavyMusix and
+     the radio keeps playing. Before, the button sent them to the email service's own page, and nobody signed up. */
+  if (b && box) b.addEventListener("click", function(){
+    try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: "signup-click/newsletter", title: "signup-click/newsletter", event: true}); } catch (x) {}
+    if (!box.querySelector("iframe")){
+      var f = document.createElement("iframe");
+      f.src = SIGNUP; f.title = "HeavyMusix email sign-up form"; f.loading = "eager";
+      f.style.cssText = "display:block;width:100%;max-width:560px;height:640px;border:0;border-radius:6px;background:#fff;margin:12px 0 6px";
+      box.insertBefore(f, box.firstChild);
+    }
+    box.hidden = false; b.setAttribute("aria-expanded", "true");
+    box.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+  });
 })();
 </script>
 

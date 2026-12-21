@@ -89,6 +89,9 @@ def go_tiles(items, label=""):
                    f'<span class="tile-txt"><span class="tile-name">{esc(it[1])}</span></span><span class="tile-arrow" aria-hidden="true"></span></a>')
     return nav + "".join(out) + "</div>"
 
+# Fan email tile (Dec 21, 2026): story, band and history pages are where Google and social visitors land, and they
+# never offered the email; the sign-up lived only in the menu and Follow. One tile above the footer fixes that.
+FANMAIL = """<section class="gotband fanmail" aria-label="For MetalHeads"><div class="wrap"><a class="hm-tile hm-go" href="newsletter.html"><span class="tile-ico" aria-hidden="true">&#9993;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Get the HeavyMusix email</span><span class="tile-live">The week in metal and shows near you, every Tuesday. Free, one-click unsubscribe.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>"""
 GOTBAND = """<section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>"""
 
 
@@ -132,6 +135,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 {head_nav}
 <main id="main">
 {body}
+{FANMAIL}
 {GOTBAND if gotband else ""}
 </main>
 {FOOTER}

@@ -2,6 +2,18 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
+   "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
+   "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
+   "Daily stats now record where visitors come from (top referrers) and their countries, so we can see which promotion brings people"
+  ],
+  "why": "Dec 20: 6 people opened the email page, none joined (list stayed at 2). The form sent them off-site to a strange address, stopped the radio on phones, and the pages people actually land on never asked for the email. Decision test: same data already disclosed, honest, professional, costs nothing, aims at the #2 growth goal (email sign-ups)",
+  "undo": "git revert the 'Sign-up: box on our page' commit",
+  "check_next": "signup-click/newsletter vs email_subscribers daily; top_referrers after 3 days; if the box shows blank for anyone, fall back to the link"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Email sign-up page: a short 'Takes about 30 seconds' line under the button explaining the 3 steps (sign-up page opens on its own page, then confirm in the email, check spam or Promotions)"
   ],
   "why": "6 visitors opened the sign-up page on Dec 20 and none joined (list stayed at 2). Nothing on our page warned that the form opens on another page or that a confirmation email must be clicked. Decision test: honest, professional, helps email growth, costs nothing",

@@ -75,6 +75,14 @@ def main():
     row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
     row["song_shares"] = sumpre("share-song")
 
+    # Where visitors come from (Dec 21, 2026): Google, Instagram, YouTube, Facebook... and which countries.
+    # Without this we can't tell which promotion works. One failing call never stops the rest.
+    for key, ep in (("top_referrers", "stats/toprefs"), ("top_countries", "stats/locations")):
+        try:
+            st = api(ep, limit=10, **rng).get("stats") or []
+            row[key] = [{"name": x.get("name") or "(direct or unknown)", "visitors": int(x.get("count", 0))} for x in st][:10]
+        except Exception as e:  # noqa: BLE001
+            print(ep, "skipped:", e)
     hist = []
     if os.path.exists(OUT):
         try:
