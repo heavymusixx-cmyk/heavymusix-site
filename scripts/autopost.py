@@ -283,6 +283,15 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
                 results["facebook_reel_error"] = str(e)[:200]
         if reel_id:
             results["facebook"] = f"https://www.facebook.com/reel/{reel_id}"
+            # Dec 21, 2026: links in a Reel's description can't be tapped, and Facebook favors link-free posts, so the
+            # Page adds the site link as the first comment, where it can be tapped. A failure never stops the post.
+            try:
+                time.sleep(20)
+                call(f"https://graph.facebook.com/v21.0/{reel_id}/comments",
+                     {"message": "👉 Tap here for the full story, plus free metal radio 24/7: " + item["link"], "access_token": ftok})
+                results["facebook_link_comment"] = True
+            except Exception as e:
+                results["facebook_link_comment_error"] = str(e)[:200]
         else:
             p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
                      {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": ftok})

@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-21",
+  "change": "Facebook Reels: the Page now adds the site link as the first comment (tappable), 20 s after each Reel posts.",
+  "why": "Facebook is our #1 source of visitors, but links in Reel descriptions can't be tapped; publishers report link-in-first-comment keeps reach. Decision test: free, honest, no spam (one comment on our own post)",
+  "undo": "git revert the 'Facebook: link in first comment' commit",
+  "check_next": "facebook_link_comment in posted.json; Facebook referrals in visitors.json top_referrers"
+ },
+ {
+  "date": "2026-12-21",
   "change": "Fan question posts Wed/Fri/Sun afternoons (replace promo posts); max-image-preview:large on all indexable pages for Google Discover; research-ranked growth plan added to the playbook. Note: the earlier Shorts-description link change helps little, since Shorts description links aren't clickable; the channel link and a weekly long video are the real route (next).",
   "why": "Promos were our weakest posts; replies drive Threads/Facebook reach; Discover is ~13% of publisher referrals and needs large images. Decision test: free, honest, aimed at visits and sign-ups",
   "undo": "git revert the 'Growth: fan questions, Discover images, ranked plan' commit",
