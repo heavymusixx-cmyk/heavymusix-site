@@ -1,0 +1,148 @@
+{
+ "updated": "2026-12-20 23:13 Arizona",
+ "summary": {
+  "visitors_last_7_days": 47,
+  "listening_hours_last_7_days": 0,
+  "change": {
+   "visitors_yesterday": {
+    "now": 19
+   },
+   "azmusix_visitors_yesterday": {
+    "now": 1
+   },
+   "listeners_yesterday": {
+    "now": 0
+   },
+   "listening_hours_yesterday": {
+    "now": 0.0
+   },
+   "avg_listeners_now": {
+    "now": 0.0
+   },
+   "instagram_followers": {
+    "now": 17
+   },
+   "facebook_followers": {
+    "now": 0
+   },
+   "threads_followers": {
+    "now": 0
+   },
+   "youtube_subscribers": {
+    "now": 5
+   },
+   "youtube_views": {
+    "now": 1328
+   },
+   "email_subscribers": {
+    "now": 2
+   }
+  },
+  "working_last_14_days": {
+   "platform:youtube": {
+    "posts": 3,
+    "views": 1335,
+    "interactions": 18,
+    "views_per_post": 445.0,
+    "interactions_per_post": 6.0
+   },
+   "type:history": {
+    "posts": 5,
+    "views": 1353,
+    "interactions": 18,
+    "views_per_post": 270.6,
+    "interactions_per_post": 3.6
+   },
+   "platform:instagram": {
+    "posts": 5,
+    "views": 119,
+    "interactions": 8,
+    "views_per_post": 23.8,
+    "interactions_per_post": 1.6
+   },
+   "type:shows": {
+    "posts": 10,
+    "views": 110,
+    "interactions": 6,
+    "views_per_post": 11.0,
+    "interactions_per_post": 0.6
+   },
+   "type:email": {
+    "posts": 4,
+    "views": 31,
+    "interactions": 2,
+    "views_per_post": 7.8,
+    "interactions_per_post": 0.5
+   },
+   "platform:threads": {
+    "posts": 7,
+    "views": 40,
+    "interactions": 0,
+    "views_per_post": 5.7,
+    "interactions_per_post": 0.0
+   },
+   "type:news": {
+    "posts": 5,
+    "views": 4,
+    "interactions": 0,
+    "views_per_post": 0.8,
+    "interactions_per_post": 0.0
+   },
+   "platform:facebook": {
+    "posts": 9,
+    "views": 4,
+    "interactions": 0,
+    "views_per_post": 0.4,
+    "interactions_per_post": 0.0
+   }
+  },
+  "top_posts_last_14_days": [
+   {
+    "platform": "youtube",
+    "views": 1332,
+    "text": "On this day: 2001 #Shorts",
+    "link": "https://youtube.com/shorts/Sl82yCqL97g"
+   },
+   {
+    "platform": "instagram",
+    "views": 33,
+    "text": "Where every Band and MetalHead belongs. 🤘 HeavyMusix: free metal radio 24/7, met",
+    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/"
+   },
+   {
+    "platform": "instagram",
+    "views": 31,
+    "text": "Free metal radio 24/7, metal news & Arizona shows 🤘 Where every Band and MetalHe",
+    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/"
+   },
+   {
+    "platform": "instagram",
+    "views": 23,
+    "text": "📬 THE HEAVYMUSIX EMAIL 📬 One email a week, every Tuesday morning: metal shows, t",
+    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/"
+   },
+   {
+    "platform": "instagram",
+    "views": 20,
+    "text": "🚨 METAL NEWS 🚨 Primus book a 14-date spring 2027 US tour with Amigo The Devil, i",
+    "link": "https://www.instagram.com/reel/DhLQMhICVfX/"
+   }
+  ]
+ },
+ "days": [
+  {
+   "date": "2026-12-20",
+   "visitors_yesterday": 19,
+   "azmusix_visitors_yesterday": 1,
+   "listeners_yesterday": 0,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 17,
+   "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 5,
+   "youtube_views": 1328,
+   "email_subscribers": 2
+  }
+ ]
+}
