@@ -1,74 +1,80 @@
 [
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Email tiles on story, band and history pages now open the sign-up form straight away (newsletter.html#join), one tap fewer"
-  ],
-  "why": "Every extra step loses people; the tile already says what the email is. Counted separately as signup-click/tile",
-  "undo": "git revert the 'Sign-up: tiles open the form directly' commit",
-  "check_next": "signup-click/tile vs subscribers"
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
-   "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
-   "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
-   "Daily stats now record where visitors come from (top referrers) and their countries, so we can see which promotion brings people"
-  ],
-  "why": "Dec 20: 6 people opened the email page, none joined (list stayed at 2). The form sent them off-site to a strange address, stopped the radio on phones, and the pages people actually land on never asked for the email. Decision test: same data already disclosed, honest, professional, costs nothing, aims at the #2 growth goal (email sign-ups)",
-  "undo": "git revert the 'Sign-up: box on our page' commit",
-  "check_next": "signup-click/newsletter vs email_subscribers daily; top_referrers after 3 days; if the box shows blank for anyone, fall back to the link"
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Email sign-up page: a short 'Takes about 30 seconds' line under the button explaining the 3 steps (sign-up page opens on its own page, then confirm in the email, check spam or Promotions)"
-  ],
-  "why": "6 visitors opened the sign-up page on Dec 20 and none joined (list stayed at 2). Nothing on our page warned that the form opens on another page or that a confirmation email must be clicked. Decision test: honest, professional, helps email growth, costs nothing",
-  "undo": "git revert the 'Sign-up page: explain the 3 steps' commit",
-  "check_next": "signup-click/newsletter vs email_subscribers in the scorecard over the next week"
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Menu: removed the small 'for fans' tag from 'Why HeavyMusix?'"
-  ],
-  "why": "Owner asked; the pitch speaks to fans and bands, and 'For MetalHeads' sits right below it",
-  "undo": "git revert the 'Why HeavyMusix tag' commit",
-  "check_next": ""
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Menu regrouped to match the home page: For MetalHeads (shows, My shows, news, history, quiz, birthday), For bands, HeavyMusix, HeavyMusix home scene",
-   "'Why HeavyMusix?' moved to the top of the menu, under the quick buttons"
-  ],
-  "why": "Fun for fans had only 2 links; the menu now uses the same two audiences as the home page; our best pitch to first-timers was buried. Decision test: clearer, professional, helps growth",
-  "undo": "git revert the 'Menu: For MetalHeads' commit",
-  "check_next": "GoatCounter clicks on index.html#why after a week"
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "My shows works worldwide: stars on metal-shows.html, every city page and the Your city box; one shared list on every shows page",
-   "Menu: My shows back under News and shows (metal-shows.html#my-shows); Local scenes says Arizona metal shows"
-  ],
-  "why": "Owner, Dec 21, 2026: free to adjust the site; existing My shows made to fit the worldwide hub",
-  "undo": "git revert the 'My shows worldwide' commit",
-  "check_next": "GoatCounter myshows-save events after a week"
- },
- {
-  "date": "2026-12-21",
-  "changed": [
-   "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
-   "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
-   "News filters: Arizona last",
-   "Home, About, Newsletter, Band Survival Kit, This week in metal: worldwide wording, Arizona as our home scene",
-   "Weekly fan email: 'Find your metal shows' first, stories, then 'Arizona, our home scene'; subject leads with the top story"
-  ],
-  "why": "Owner, Dec 21, 2026: 'no more az connection as we are world wide' and 'The hamburger needs updating too'; Decision test: helps grow worldwide, true, professional",
-  "undo": "git revert the 'Worldwide sweep' commit",
-  "check_next": "Starring shows only works on the Arizona list: worldwide My shows is on the After launch list"
- }
+  {
+    "date": "2026-12-21",
+    "change": "Pop-up character no longer rises over the email sign-up box or any form field, and ducks away when someone taps into a form or opens the sign-up box (radio.js v79).",
+    "why": "On phones its speech bubble covered the city box and Subscribe button on newsletter.html#join, costing sign-ups. Decision test: legal, professional, helps fans sign up, no cost.",
+    "undo": "Remove formCovers() and its three listeners in radio.js."
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Email tiles on story, band and history pages now open the sign-up form straight away (newsletter.html#join), one tap fewer"
+    ],
+    "why": "Every extra step loses people; the tile already says what the email is. Counted separately as signup-click/tile",
+    "undo": "git revert the 'Sign-up: tiles open the form directly' commit",
+    "check_next": "signup-click/tile vs subscribers"
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
+      "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
+      "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
+      "Daily stats now record where visitors come from (top referrers) and their countries, so we can see which promotion brings people"
+    ],
+    "why": "Dec 20: 6 people opened the email page, none joined (list stayed at 2). The form sent them off-site to a strange address, stopped the radio on phones, and the pages people actually land on never asked for the email. Decision test: same data already disclosed, honest, professional, costs nothing, aims at the #2 growth goal (email sign-ups)",
+    "undo": "git revert the 'Sign-up: box on our page' commit",
+    "check_next": "signup-click/newsletter vs email_subscribers daily; top_referrers after 3 days; if the box shows blank for anyone, fall back to the link"
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Email sign-up page: a short 'Takes about 30 seconds' line under the button explaining the 3 steps (sign-up page opens on its own page, then confirm in the email, check spam or Promotions)"
+    ],
+    "why": "6 visitors opened the sign-up page on Dec 20 and none joined (list stayed at 2). Nothing on our page warned that the form opens on another page or that a confirmation email must be clicked. Decision test: honest, professional, helps email growth, costs nothing",
+    "undo": "git revert the 'Sign-up page: explain the 3 steps' commit",
+    "check_next": "signup-click/newsletter vs email_subscribers in the scorecard over the next week"
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Menu: removed the small 'for fans' tag from 'Why HeavyMusix?'"
+    ],
+    "why": "Owner asked; the pitch speaks to fans and bands, and 'For MetalHeads' sits right below it",
+    "undo": "git revert the 'Why HeavyMusix tag' commit",
+    "check_next": ""
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Menu regrouped to match the home page: For MetalHeads (shows, My shows, news, history, quiz, birthday), For bands, HeavyMusix, HeavyMusix home scene",
+      "'Why HeavyMusix?' moved to the top of the menu, under the quick buttons"
+    ],
+    "why": "Fun for fans had only 2 links; the menu now uses the same two audiences as the home page; our best pitch to first-timers was buried. Decision test: clearer, professional, helps growth",
+    "undo": "git revert the 'Menu: For MetalHeads' commit",
+    "check_next": "GoatCounter clicks on index.html#why after a week"
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "My shows works worldwide: stars on metal-shows.html, every city page and the Your city box; one shared list on every shows page",
+      "Menu: My shows back under News and shows (metal-shows.html#my-shows); Local scenes says Arizona metal shows"
+    ],
+    "why": "Owner, Dec 21, 2026: free to adjust the site; existing My shows made to fit the worldwide hub",
+    "undo": "git revert the 'My shows worldwide' commit",
+    "check_next": "GoatCounter myshows-save events after a week"
+  },
+  {
+    "date": "2026-12-21",
+    "changed": [
+      "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
+      "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
+      "News filters: Arizona last",
+      "Home, About, Newsletter, Band Survival Kit, This week in metal: worldwide wording, Arizona as our home scene",
+      "Weekly fan email: 'Find your metal shows' first, stories, then 'Arizona, our home scene'; subject leads with the top story"
+    ],
+    "why": "Owner, Dec 21, 2026: 'no more az connection as we are world wide' and 'The hamburger needs updating too'; Decision test: helps grow worldwide, true, professional",
+    "undo": "git revert the 'Worldwide sweep' commit",
+    "check_next": "Starring shows only works on the Arizona list: worldwide My shows is on the After launch list"
+  }
 ]

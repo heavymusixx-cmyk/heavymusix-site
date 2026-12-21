@@ -1357,9 +1357,28 @@
     var d = document.getElementById('hmx-dock'); if (!d) return false;
     var r = d.getBoundingClientRect(); return r.left >= 0 && r.width > 0 && r.left < 160;   // only when the player sits over the corner (phones)
   }
+  /* Never over a form (Dec 21, 2026: on phones the bubble covered the email sign-up's city box and Subscribe
+     button). Stay down when any visible form field, button or embedded form (the sign-up box) sits in the
+     corner he rises into, or while someone is typing in a form. */
+  function formCovers(){
+    var a = document.activeElement;
+    if (a && /^(INPUT|TEXTAREA|SELECT|IFRAME)$/.test(a.tagName) && !(a.closest && a.closest('#hmx-dock'))) return true;
+    var zoneR = Math.min(innerWidth, 440), zoneT = innerHeight - 360;
+    var els = document.querySelectorAll('input[type=email],textarea,iframe:not([src*="youtube"])');   // sign-up boxes, not the search bars
+    for (var i = 0; i < els.length; i++){
+      if (els[i].closest && els[i].closest('#hmx-dock,#hm-pop,header,nav')) continue;
+      var r = els[i].getBoundingClientRect();
+      if (r.width && r.height && r.bottom > zoneT && r.top < innerHeight && r.left < zoneR && r.right > 0) return true;
+    }
+    return false;
+  }
+  document.addEventListener('focusin', function(ev){ var t = ev.target; if (t && /^(INPUT|TEXTAREA|SELECT|IFRAME)$/.test(t.tagName)) down(); });
+  document.addEventListener('click', function(){ setTimeout(function(){ if (el && el.classList.contains('up') && formCovers()) down(); }, 600); }, true);   // a tap that opens the sign-up box sends him away
+  window.addEventListener('scroll', function(){ if (el && el.classList.contains('up') && formCovers()) down(); }, {passive: true});
+  window.addEventListener('blur', function(){ if (document.activeElement && document.activeElement.tagName === 'IFRAME') down(); });   // tapping into the sign-up box
   window.hmPop = function(text, soon){
     setTimeout(function(){
-      if (dockCovers()) return;
+      if (dockCovers() || formCovers()) return;
       var e = make(); e.querySelector('p').textContent = text;
       var im = e.querySelector('img'), calm = false; try { calm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (x) {}
       var src = 'images/pop/' + who() + (calm ? '-still' : '') + '.webp';
