@@ -2,6 +2,42 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
  "sent": [
   {
+   "date": "2026-12-21",
+   "outlet": "KAMP Student Radio (University of Arizona)",
+   "type": "college radio, Tucson",
+   "to": "gm@kamp.arizona.edu",
+   "source": "studentmedia.arizona.edu/kamp-radio (Email KAMP Radio)",
+   "angle": "Tucson city page (Iron Maidens 191 Toole Jan 31; Caskets/Nerv/Point North The Rock Mar 6) + Heavy as guest",
+   "subject": "Free Tucson metal shows list for KAMP listeners",
+   "status": "sent",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a29a52afbc17d3b"
+  },
+  {
+   "date": "2026-12-21",
+   "outlet": "Blaze Radio (ASU)",
+   "type": "college radio, Phoenix/Tempe",
+   "to": "stationmanager@blazeradioonline.com",
+   "source": "blazeradioonline.com/page/contact-us (all media requests)",
+   "angle": "Arizona list + Tempe/Phoenix pages (Avatar Marquee May 15; Meshuggah Arizona Financial Theatre Apr 27), story idea, Heavy as guest",
+   "subject": "Free Arizona metal shows list (and a Valley story idea)",
+   "status": "sent",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a29a52ae136cbac"
+  },
+  {
+   "date": "2026-12-21",
+   "outlet": "The Metalverse",
+   "type": "metal webzine (Pennsylvania)",
+   "to": "news@themetalverse.net",
+   "source": "themetalverse.net/contact-us (news tips and story ideas)",
+   "angle": "worldwide finder + Philadelphia/Pittsburgh pages; added to SOURCE_SITES",
+   "subject": "Free worldwide metal show finder, with Philadelphia and Pittsburgh pages",
+   "status": "sent",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a29a52b1fa0e40d"
+  },
+  {
    "date": "2026-12-20",
    "outlet": "Phoenix New Times",
    "type": "local press",
@@ -39,32 +75,52 @@
   {
    "outlet": "Native Dave Talks",
    "type": "podcast, Phoenix/Tucson metal scenes",
-   "contact": "verify on spreaker.com/podcast/native-dave-talks--5834778",
-   "angle": "Heavy as a guest: free Arizona show list, local bands"
+   "contact": "mendozaraphael9@gmail.com (podcast's own Spreaker listing)",
+   "angle": "Heavy as a guest: free Arizona show list, local bands",
+   "notes": "Dec 21: Spreaker shows no active episodes; check the YouTube channel is active before pitching"
   },
   {
    "outlet": "The Desert Vibe Podcast",
    "type": "podcast, Arizona music scene",
-   "contact": "verify on the show's site",
-   "angle": "Arizona metal shows list; Heavy as a guest"
+   "contact": "none found (Apple listing points to thedesertvibepodcast.com; site not reachable from here)",
+   "angle": "Arizona metal shows list; Heavy as a guest",
+   "notes": "hosts Walt Richardson and Glen Gardner; singer-songwriter leaning"
   },
   {
    "outlet": "Sound Sisters Podcast",
    "type": "podcast, Mesa, alternative/punk/metal",
-   "contact": "verify on their website",
+   "contact": "none found (Dec 21)",
    "angle": "local scene, show list"
   },
   {
    "outlet": "No Cover Phoenix",
    "type": "local rock/metal magazine",
-   "contact": "verify",
+   "contact": "none found (Dec 21)",
    "angle": "show list partnership"
   },
   {
    "outlet": "Metal Local Radio",
    "type": "internet radio (metallocal.com)",
-   "contact": "verify",
+   "contact": "none found (Dec 21)",
    "angle": "cross-promo, unsigned bands"
+  },
+  {
+   "outlet": "The Cosmic Clash",
+   "type": "Austin music site (metal/hardcore live coverage)",
+   "contact": "only partnerships/booking emails and a general form on thecosmicclash.com/about-us; no tips address",
+   "angle": "Austin city page (15 shows)"
+  },
+  {
+   "outlet": "ATX Metal Podcast",
+   "type": "podcast, Austin metal scene (active Dec 2026)",
+   "contact": "none found (atxmp.transistor.fm not reachable from here)",
+   "angle": "Austin city page; Heavy as guest"
+  },
+  {
+   "outlet": "ZRockR Magazine",
+   "type": "Las Vegas rock/metal site",
+   "contact": "none found",
+   "angle": "Las Vegas city page (21 shows)"
   }
  ],
  "not_a_fit": [

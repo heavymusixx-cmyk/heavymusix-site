@@ -343,6 +343,8 @@ SOURCE_SITES = {
     "Chaoszine": "https://www.chaoszine.net/", "ThePRP": "https://www.theprp.com/",
     "Season of Mist": "https://www.season-of-mist.com/", "Metal Blade Records": "https://www.metalblade.com/",
     "Atom Splitter PR": "https://www.atomsplitterpr.com/", "International Judo Federation": "https://www.ijf.org/",
+    "The Metalverse": "https://www.themetalverse.net/", "Metalverse": "https://www.themetalverse.net/",
+    "Blaze Radio": "https://www.blazeradioonline.com/", "KAMP Student Radio": "https://studentmedia.arizona.edu/kamp-radio",
 }
 
 
