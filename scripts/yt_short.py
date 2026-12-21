@@ -1,6 +1,7 @@
 """Posts the day's HeavyMusix video to YouTube Shorts on the @HeavyMusix channel (owner, Dec 19, 2026: "YouTube Shorts").
-Runs after scripts/autopost.py in the Auto-post workflow. Evening slot only (one Short a day keeps well inside YouTube's
-daily upload allowance, which the playlist robots share). Uses the same video autopost.py made
+Runs after scripts/autopost.py in the Auto-post workflow. Morning and evening slots: two Shorts a day (owner, Dec 20, 2026:
+"Should we do more?"; Shorts are our best reach). The playlist reshuffle's daily budget was trimmed (180 -> 130 changes)
+so both uploads fit inside YouTube's daily allowance, which the playlist robots share. Afternoon slot never uploads. Uses the same video autopost.py made
 (social/cards/<date>-<slot>.mp4) and its music credit, and remembers the upload in social/posted.json.
 Sign-in: the YT_TOKEN secret (the HeavyMusix Google account, "youtube" permission, which includes uploads).
 Note: YouTube keeps uploads from unaudited API projects private. If YouTube locks the Short as private, that is
@@ -11,8 +12,8 @@ AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "evening")
 key = f"{now.date().isoformat()}-{slot}"
-if slot != "evening":
-    print("Shorts go up with the evening post only."); sys.exit(0)
+if slot not in ("morning", "evening"):
+    print("Shorts go up with the morning and evening posts only."); sys.exit(0)
 raw = os.environ.get("YT_TOKEN", "").strip()
 if not raw:
     print("No YT_TOKEN; skipping Shorts."); sys.exit(0)
