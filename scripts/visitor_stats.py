@@ -61,6 +61,12 @@ def main():
     for key, pre in (("city_requests", "city-request/"), ("city_picks", "my-city/")):
         row[key] = {str(h["path"]).lstrip("/")[len(pre):]: int(h.get("count", 0))
                     for h in ev if str(h.get("path", "")).lstrip("/").startswith(pre)}
+    # Listening (Dec 20, 2026): anonymous radio.js events. listen-start = people who pressed play;
+    # listen-30min/<n> = people who reached their n-th half hour. Hours / 24 = average listeners at any moment.
+    evp = lambda h: str(h.get("path", "")).lstrip("/")
+    row["listeners"] = sum(int(h.get("count", 0)) for h in ev if evp(h) == "listen-start")
+    row["listening_hours"] = round(0.5 * sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-30min/")), 1)
+    row["avg_listeners_now"] = round(row["listening_hours"] / 24, 2)
 
     hist = []
     if os.path.exists(OUT):

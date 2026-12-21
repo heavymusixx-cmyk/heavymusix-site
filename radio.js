@@ -650,7 +650,23 @@
     var idx = player.getPlaylistIndex(), list = player.getPlaylist() || [];
     return idx >= list.length - 1;
   }
+  /* Listening numbers (owner, Dec 20, 2026: own stream and label deals one day need real listener numbers).
+     Anonymous GoatCounter events, no personal data: "listen-start" once per page when music first plays,
+     "listen-30min/<n>" for the n-th 30 minutes actually playing (numbered, since GoatCounter counts each event name
+     once per visitor). scripts/visitor_stats.py adds them up: blocks x 0.5 = listening hours; hours / 24 = average
+     listeners at any moment, the number the own-stream switch and label talks need. */
+  var listenStarted = false, listenSecs = 0, listenTimer = null;
+  function trackListening(){
+    if (!listenStarted){ listenStarted = true; gcEvent('listen-start'); }
+    if (listenTimer) return;
+    listenTimer = setInterval(function(){
+      try { if (!player || player.getPlayerState() !== 1) return; } catch (x) { return; }
+      listenSecs += 15;
+      if (listenSecs % 1800 === 0) gcEvent('listen-30min/' + (listenSecs / 1800));
+    }, 15000);
+  }
   function onState(e){
+    if (e.data === 1) trackListening();
     if (e.data === 1 && mode && mode.kind === 'radio') savePos(radioIndex());
     if (e.data === 1) nowPlaying();
     syncControls();
