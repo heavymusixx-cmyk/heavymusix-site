@@ -1,16 +1,13 @@
 {
- "run_utc": "2026-12-21 03:39",
+ "run_utc": "2026-12-21 03:41",
  "apply": true,
  "done": [
-  "24/7 playlist: title/description set (was 'HeavyMusix Radio:  Underground + Heavy Hitters')",
-  "channel description and keywords set",
-  "Fresh Adds playlist created",
-  "home page section added for PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+  "24/7 playlist already set",
+  "channel already set",
+  "Fresh Adds filled with 20 songs",
+  "home page section added for PLPuSDtpj-iEY"
  ],
- "errors": [
-  "Fresh Adds: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=PLPuSDtpj-iEY&maxResults=50&alt=json returned \"The playlist identified with the request's",
-  "home page sections (YouTube may not allow this through the API; set by hand): <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/channelSections?part=snippet%2CcontentDetails&alt=json returned \"One or more channels a"
- ],
+ "errors": [],
  "fresh_songs": [
   "qk3oFX6p2WA",
   "suLozOIMTVk",
@@ -33,5 +30,6 @@
   "YeMLuPnh8Ow",
   "jFK-eE9eq88"
  ],
+ "fresh_playlist": "https://music.youtube.com/playlist?list=PLPuSDtpj-iEY",
  "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
 }
