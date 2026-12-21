@@ -23,6 +23,39 @@ BOLD = os.path.join(ROOT, "assets", "fonts", "Poppins-Bold.ttf")
 W, H, FPS = 1080, 1920, 30
 BONE, RED, HOT, INK, GOLD = (244, 236, 220), (163, 18, 27), (209, 22, 31), (8, 8, 8), (232, 179, 58)
 font = lambda s: ImageFont.truetype(BOLD, s)
+# Running gag (owner, Dec 20, 2026: "a joke all the time on the lessons", the quick guitar pinch squeal "each time"):
+# a real, human-played pinch-harmonic squeal (social/sting/squeal.*, recorded by Heavy or a guitarist friend, never AI,
+# never copied from any show) hits when the episode's money-tip beat lands, and an off-screen heckler ("PRODUCER")
+# gets one line on screen with the host's comeback. No other show or band is ever named. Lines rotate by episode.
+HECKLES = [   # witty for MetalHeads, not dumb (owner, Dec 20, 2026); "anime band", never "cartoon band" (owner's word)
+    ("Hey, didn't some anime band already do the guitar squeal thing?", "Never heard of 'em. Back to the money."),
+    ("Do we owe royalties on that squeal?", "Only if it signs a 360 deal."),
+    ("Was that squeal really necessary?", "It's in the contract. Read yours too."),
+    ("Can you turn the squeal down?", "This amp only has one setting."),
+    ("That squeal was flat.", "So is your merch table. Fix that first."),
+    ("Who keeps letting the guitarist near the button?", "He's been asking for a solo since 1986."),
+]
+
+
+def sting_file():
+    d = os.path.join(ROOT, "social", "sting")
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.lower().split(".")[-1] in ("wav", "mp3", "m4a", "ogg"):
+                return os.path.join(d, f)
+    return None
+
+
+def money_beat(ep):
+    """Which beat is the money tip: 'sting_beat' in the script, else the first beat with a $ or %, else the last."""
+    if isinstance(ep.get("sting_beat"), int):
+        return ep["sting_beat"]
+    for i, b in enumerate(ep["beats"]):
+        if "$" in b or "%" in b:
+            return i
+    return len(ep["beats"]) - 1
+
+
 END = 8.0  # seconds of end card after the voice (owner, Dec 7, 2026: long enough to read)
 
 
@@ -122,6 +155,9 @@ def render(ep, talk, audio, out):
         gd.line([(0, y), (W, y)], fill=(int(8 + 110 * max(0, 1 - y / 900)), 8, 10))
     head, tag, endlogo = brand()
     cartoon_on = STYLE == "cartoon" and ep.get("cast")
+    sting = sting_file()
+    gag_at = starts[min(money_beat(ep), len(starts) - 1)] if sting and starts else None
+    heckle = tuple(ep["heckle"]) if ep.get("heckle") else HECKLES[(ep["n"] - 1) % len(HECKLES)]
     tmp = tempfile.mkdtemp()
     for i in range(int(FPS * secs)):
         t = i / FPS
@@ -168,6 +204,16 @@ def render(ep, talk, audio, out):
                 top += hgt + 22
             if cartoon_on:
                 cartoon.scene(im, BOLD, ep["cast"], ep.get("scene", []), t, talk, 1300, H - 20)
+            if gag_at is not None and gag_at + 0.7 <= t < gag_at + 4.2:   # the heckler, right after the squeal
+                a = ease((t - gag_at - 0.7) / 0.35)
+                y0 = int(H - 330 + (1 - a) * 200)
+                d.rectangle([40, y0, W - 40, y0 + 250], fill=(14, 12, 12), outline=GOLD, width=3)
+                d.text((70, y0 + 22), "PRODUCER (off screen):", font=font(30), fill=GOLD)
+                yy = y0 + 62
+                for ln in wrap(d, heckle[0], font(36), W - 150)[:2]:
+                    d.text((70, yy), ln, font=font(36), fill=BONE); yy += 44
+                if t >= gag_at + 2.0:
+                    d.text((70, yy + 6), "HEAVY: " + heckle[1], font=font(34), fill=HOT)
         else:
             a = ease((t - talk) / 0.8)
             blend(im, endlogo, (50, 470))
@@ -181,7 +227,13 @@ def render(ep, talk, audio, out):
         d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
         im.save(f"{tmp}/f{i:05d}.png")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%05d.png"]
-    if audio:
+    if audio and gag_at is not None:
+        ms = int(gag_at * 1000)
+        cmd += ["-i", audio, "-i", sting, "-filter_complex",
+                f"[1:a]apad=pad_dur={END}[v];[2:a]volume=0.8,adelay={ms}|{ms}[s];"
+                f"[v][s]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
+                "-map", "0:v", "-map", "[a]"]
+    elif audio:
         cmd += ["-i", audio, "-filter_complex", f"[1:a]apad=pad_dur={END}[a]", "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-f", "lavfi", "-t", str(secs), "-i", "anullsrc=r=44100:cl=stereo"]

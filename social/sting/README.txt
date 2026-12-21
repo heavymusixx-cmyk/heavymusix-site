@@ -1,0 +1,1 @@
+The HeavyMusix squeal: put ONE short real guitar pinch-harmonic squeal here (wav, mp3 or m4a, about 1 second), recorded by Heavy or a guitarist friend. Never AI, never copied from any show. scripts/series_episode.py plays it in every lesson video when the money tip lands.
