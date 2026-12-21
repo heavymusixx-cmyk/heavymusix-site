@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-12-20",
+  "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
+  "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
+  "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
+  "check_next": "Dec 22-23: views, reach, avg watch time and replies/comments on the Dec 21 evening post vs Thursday's planned hub post (same content, old hook). Keep the question hook if it gets more views or any replies."
+ },
+ {
+  "date": "2026-12-20",
+  "change": "Checked official Instagram handles added to show/bands.json (ig + ig_ok) for Metallica, Megadeth, Gojira, Slayer, Judas Priest, Lamb of God (first 6; none were set before).",
+  "why": "Posts about these bands now @mention them on Instagram and Threads and can carry a collab invite, the cheapest way to reach other people's audiences.",
+  "numbers": "0 of 199 radio bands had a checked handle before today. Each handle seen linked on two separate music news/listing sites.",
+  "check_next": "Next posts naming these bands: confirm the @mention shows and whether collab invites are accepted. Continue with Iron Maiden, Mastodon, Trivium, Spiritbox (only one source found so far)."
+ }
+]

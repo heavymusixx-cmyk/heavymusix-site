@@ -9014,7 +9014,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.gojira-music.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "gojiraofficial",
+  "ig_ok": true
  },
  "aborted": {
   "name": "Aborted",
@@ -10149,7 +10151,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.megadeth.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "megadeth",
+  "ig_ok": true
  },
  "enforced": {
   "name": "Enforced",
@@ -13662,7 +13666,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.metallica.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "metallica",
+  "ig_ok": true
  },
  "cradle-of-filth": {
   "name": "Cradle Of Filth",
@@ -20027,7 +20033,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://judaspriest.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "judaspriest",
+  "ig_ok": true
  },
  "accept": {
   "name": "Accept",
@@ -22387,7 +22395,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.slayer.net",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "slayerbandofficial",
+  "ig_ok": true
  },
  "municipal-waste": {
   "name": "Municipal Waste",
@@ -27225,7 +27235,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.lamb-of-god.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "lambofgod",
+  "ig_ok": true
  },
  "devildriver": {
   "name": "DevilDriver",
