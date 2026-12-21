@@ -1,0 +1,67 @@
+name: Public view screenshots
+
+# Takes screenshots of public pages as a logged-out visitor (owner, Dec 20, 2026: "Show me what my youtube channel
+# looks like public view"). Saves them to shots/ on the "reports" branch. Read only: never signs in anywhere.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated URLs"
+        required: true
+        default: "https://www.youtube.com/@HeavyMusix https://www.youtube.com/@HeavyMusix/playlists https://heavymusix.com/"
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: reports
+          path: rep
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install a browser
+        run: |
+          pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+      - name: Take the screenshots
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir -p rep/shots
+          python - <<'PY'
+          import os, re
+          from playwright.sync_api import sync_playwright
+          urls = os.environ["URLS"].split()
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              for kind, ctx in (("computer", b.new_context(viewport={"width": 1280, "height": 900}, device_scale_factor=2, locale="en-US")),
+                                ("phone", b.new_context(**p.devices["iPhone 13"], locale="en-US"))):
+                  pg = ctx.new_page()
+                  for u in urls:
+                      name = re.sub(r"[^A-Za-z0-9]+", "-", u.split("//", 1)[-1]).strip("-")[:60]
+                      try:
+                          pg.goto(u, wait_until="domcontentloaded", timeout=45000)
+                          for label in ("Reject all", "Accept all"):   # a consent screen, if any
+                              btn = pg.get_by_role("button", name=label)
+                              if btn.count():
+                                  btn.first.click(); pg.wait_for_timeout(1500); break
+                          pg.wait_for_timeout(6000)
+                          pg.screenshot(path=f"rep/shots/{name}-{kind}.png", full_page=False)
+                          print("ok", u, kind)
+                      except Exception as e:
+                          print("failed", u, kind, str(e)[:120])
+              b.close()
+          PY
+      - name: Save
+        run: |
+          cd rep
+          git config user.name "HeavyMusix Bot"
+          git config user.email "heavymusixx@gmail.com"
+          git add shots
+          git diff --cached --quiet || git commit -m "Public view screenshots $(date -u +%F)"
+          git push origin reports
