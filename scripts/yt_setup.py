@@ -44,7 +44,7 @@ KEYWORDS = 'HeavyMusix "metal radio" "metal news" "metal shows" "heavy metal" Me
 FRESH_N = 20
 # Heavy's personal playlists kept off the public channel (owner, Dec 20, 2026: "make it private").
 MAKE_PRIVATE = []
-RESTORE_PUBLIC = ["My Jinjer Set List"]   # one-time undo (owner, Dec 20, 2026: "Take that back, leave it")
+RESTORE_PUBLIC = []   # one-time list; emptied after use so Heavy controls his own playlists
 
 
 def fresh_songs():
