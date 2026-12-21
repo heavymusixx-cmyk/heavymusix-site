@@ -92,8 +92,8 @@
   if (alt) alt.href = SIGNUP;
   /* Dec 21, 2026: the form opens in a box on this page (loaded only on tap), so fans never leave HeavyMusix and
      the radio keeps playing. Before, the button sent them to the email service's own page, and nobody signed up. */
-  if (b && box) b.addEventListener("click", function(){
-    try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: "signup-click/newsletter", title: "signup-click/newsletter", event: true}); } catch (x) {}
+  function openBox(ev){
+    try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: ev, title: ev, event: true}); } catch (x) {}
     if (!box.querySelector("iframe")){
       var f = document.createElement("iframe");
       f.src = SIGNUP; f.title = "HeavyMusix email sign-up form"; f.loading = "eager";
@@ -102,7 +102,12 @@
     }
     box.hidden = false; b.setAttribute("aria-expanded", "true");
     box.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
-  });
+  }
+  if (b && box){
+    b.addEventListener("click", function(){ openBox("signup-click/newsletter"); });
+    /* newsletter.html#join (the email tiles on story, band and history pages) opens the form straight away: one tap fewer. */
+    if (location.hash === "#join") openBox("signup-click/tile");
+  }
 })();
 </script>
 

@@ -2,6 +2,15 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Email tiles on story, band and history pages now open the sign-up form straight away (newsletter.html#join), one tap fewer"
+  ],
+  "why": "Every extra step loses people; the tile already says what the email is. Counted separately as signup-click/tile",
+  "undo": "git revert the 'Sign-up: tiles open the form directly' commit",
+  "check_next": "signup-click/tile vs subscribers"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
    "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
    "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
