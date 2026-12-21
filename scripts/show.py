@@ -20,6 +20,9 @@ SONGS_PER_EPISODE = 12
 UNSIGNED_SLOTS = 3
 NEWS_AFTER_SONG = 6
 BUFFER = 5
+# No song over 8 minutes in a Radio Show episode (owner, Dec 20, 2026: ads "not in middle of song"): YouTube only puts
+# ads in the middle of videos about 8 minutes or longer. Long songs still play on the 24/7 radio.
+MAX_SHOW_SECONDS = 480
 RELEASE_GAP_DAYS = 7
 # Launch hold (Heavy, Nov 28, 2026): episodes can be recorded and marked ready now,
 # but none go live until launch day. On launch day set this to True.
@@ -97,6 +100,28 @@ def http(url, body=None):
         return r.read().decode("utf-8", "replace")
 
 
+def _secs(txt):
+    m = re.fullmatch(r"(?:(\d+):)?(\d{1,2}):(\d{2})", (txt or "").strip())
+    return (int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3))) if m else 0
+
+
+def _find_time(o):
+    """The first 'm:ss' text inside a lockup (its duration badge), in seconds; 0 if none."""
+    if isinstance(o, dict):
+        for v in o.values():
+            t = _find_time(v)
+            if t:
+                return t
+    elif isinstance(o, list):
+        for v in o:
+            t = _find_time(v)
+            if t:
+                return t
+    elif isinstance(o, str):
+        return _secs(o)
+    return 0
+
+
 def _item(o):
     if not isinstance(o, dict):
         return None
@@ -109,11 +134,13 @@ def _item(o):
             ch = md["metadata"]["contentMetadataViewModel"]["metadataRows"][0]["metadataParts"][0]["text"]["content"]
         except Exception:
             ch = ""
-        return {"v": x.get("contentId"), "t": (md.get("title") or {}).get("content", ""), "c": ch}
+        return {"v": x.get("contentId"), "t": (md.get("title") or {}).get("content", ""), "c": ch,
+                "d": _find_time(x.get("contentImage") or {})}
     if "playlistVideoRenderer" in o:
         r = o["playlistVideoRenderer"]
         return {"v": r.get("videoId"), "t": ((r.get("title") or {}).get("runs") or [{}])[0].get("text", ""),
-                "c": ((r.get("shortBylineText") or {}).get("runs") or [{}])[0].get("text", "")}
+                "c": ((r.get("shortBylineText") or {}).get("runs") or [{}])[0].get("text", ""),
+                "d": int(r.get("lengthSeconds") or 0)}
     return None
 
 
@@ -200,7 +227,7 @@ def plan_episode(n, catalog, bands, state, rng):
     bad = {x["v"] for x in load("unplayable.json", {"songs": []}).get("songs", [])}
     by_band = {}
     for s in catalog:
-        if s["v"] not in bad:
+        if s["v"] not in bad and s.get("d", 0) <= MAX_SHOW_SECONDS:
             by_band.setdefault(s["b"], []).append(s["v"])
     # Only unsigned bands Heavy has signed up get the guaranteed spots (owner, Dec 5, 2026); the rest play in the main rotation
     unsigned = sorted(b for b in by_band if bands.get(b, {}).get("unsigned") and bands.get(b, {}).get("signed_up"))
@@ -277,6 +304,44 @@ def plan_episode(n, catalog, bands, state, rng):
             "status": "needs_voice", "planned": dt.datetime.now(AZ).strftime("%Y-%m-%d")}
 
 
+def swap_long(eps, catalog, bands, rng):
+    """In episodes not yet live, replace any song over MAX_SHOW_SECONDS with a shorter song by the same band
+    (or, if it has none, by a band not already in the episode). Clip codes stay; only the intro wording changes."""
+    dur = {x["v"]: x.get("d", 0) for x in catalog}
+    by_band = {}
+    for x in catalog:
+        if x.get("d", 0) <= MAX_SHOW_SECONDS:
+            by_band.setdefault(x["b"], []).append(x)
+    for e in eps:
+        if e["status"] == "live":
+            continue
+        used_v = {x["v"] for x in e["songs"]}
+        used_b = {x["b"] for x in e["songs"]}
+        for i, x in enumerate(e["songs"]):
+            if dur.get(x["v"], 0) <= MAX_SHOW_SECONDS:
+                continue
+            same = [y for y in by_band.get(x["b"], []) if y["v"] not in used_v]
+            if same:
+                new, b = rng.choice(same), x["b"]
+            else:
+                free = [bb for bb in by_band if bb not in used_b and not bands.get(bb, {}).get("unsigned")]
+                if not free:
+                    continue
+                b = rng.choice(free)
+                new = rng.choice(by_band[b])
+            new_song = {"v": new["v"], "b": b, "band": bands.get(b, {}).get("name", new["n"]), "song": new["t"]}
+            for c in e["clips"]:
+                for pre in ("Intro: ", "Unsigned spotlight: "):
+                    if c["role"] == pre + x["band"] + " - " + x["song"]:
+                        c["role"] = pre + new_song["band"] + " - " + new_song["song"]
+            for st in e["seq"]:
+                if st.get("song") == x["v"]:
+                    st["song"] = new["v"]
+            e["songs"][i] = new_song
+            used_v.add(new["v"]); used_b.add(b)
+            print(f"Episode {e['n']}: swapped long song {x['band']} - {x['song']} ({dur[x['v']]}s) for {new_song['band']} - {new_song['song']}")
+
+
 def swap_roots(eps, catalog, bands, state, rng, roots_vids):
     """In episodes not yet live, replace any roots (classical/jazz) song with a metal song by a band
     not already in that episode. Clip codes stay the same; only the intro wording changes."""
@@ -341,6 +406,7 @@ def main():
     except Exception as e:
         print(f"Could not read playlist ({e}); keeping the saved catalog")
         raw = None
+    old_len = {x["v"]: x.get("d", 0) for x in old}
     if raw:
         catalog = []
         try:   # songs and bands the owner took off the radio (rotator/remove_queue.json) never show on the site
@@ -360,7 +426,11 @@ def main():
                 name = queued.get(x["v"], name)
             if x["v"] in off_vids or name.lower() in off_bands:
                 continue
-            catalog.append({"v": x["v"], "t": clean_song(x["t"], name), "n": name, "b": slug(name)})
+            entry = {"v": x["v"], "t": clean_song(x["t"], name), "n": name, "b": slug(name)}
+            d = x.get("d") or old_len.get(x["v"], 0)
+            if d:
+                entry["d"] = d   # length in seconds (shows skip songs over MAX_SHOW_SECONDS)
+            catalog.append(entry)
         save("catalog.json", catalog)
     else:
         catalog = old
@@ -423,6 +493,7 @@ def main():
     except (OSError, ValueError):
         moved = set()
     swap_roots(eps, catalog, bands, state, rng, set(roots) | moved)
+    swap_long(eps, catalog, bands, rng)
     waiting = [e for e in eps if e["status"] != "live"]
     while len(waiting) < BUFFER:
         n = (eps[-1]["n"] + 1) if eps else 1
