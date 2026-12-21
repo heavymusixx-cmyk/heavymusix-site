@@ -125,19 +125,63 @@ def _w_news(city):
 W_PAGE_MIN = 3   # a city gets its own page once it has 3+ upcoming shows (thin pages hurt more than help)
 
 
+import urllib.parse
+
+
+def _w_map(r):
+    """A map and directions link for the venue (owner, Dec 20, 2026: "to see the details for clubs I can't click").
+    A maps search for the venue and city, so we never state an address we haven't checked."""
+    if not r["venue"]:
+        return ""
+    q = urllib.parse.quote(f'{r["venue"]}, {r["show"]}' + ("" if r["region"] else f', {r["country"]}'))
+    return (f' <a class="wmap" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener"'
+            f' aria-label="Map and directions to {esc(r["venue"])} (opens a new tab)">Map</a>')
+
+
 def _w_li(r):
     d = datetime.date.fromisoformat(r["d"])
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
     return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
-            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}</li>')
+            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}{_w_map(r)}</span>{age_html(r, short=True)}</li>')
+
+
+def _w_run_li(rs):
+    """A band playing the same venue 3+ nights (a residency) is one row, with every date folded underneath,
+    so one big run doesn't bury every other show in the city (owner, Dec 20, 2026, Las Vegas)."""
+    r = rs[0]
+    a, b = datetime.date.fromisoformat(rs[0]["d"]), datetime.date.fromisoformat(rs[-1]["d"])
+    span = f'{a.strftime("%b %-d")} to {b.strftime("%b %-d, %Y")}'
+    who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
+    dates = "".join(f'<li>{datetime.date.fromisoformat(x["d"]).strftime("%a, %b %-d, %Y")}{age_html(x, short=True)}</li>' for x in rs)
+    return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
+            f'{(" at " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}: {span}{_w_map(r)}</span>'
+            f'<details class="wrun"><summary>All {len(rs)} dates</summary><ul>{dates}</ul></details></li>')
+
+
+def _w_items(rows):
+    """Rows as list items, in date order, with each 3+ night run at one venue folded into one item."""
+    groups = {}
+    for r in rows:
+        groups.setdefault((r["bands"].lower(), r["venue"].lower(), r["key"]), []).append(r)
+    out, done = [], set()
+    for r in rows:
+        g = (r["bands"].lower(), r["venue"].lower(), r["key"])
+        if len(groups[g]) >= 3 and r["venue"]:
+            if g not in done:
+                done.add(g)
+                out.append(_w_run_li(groups[g]))
+        else:
+            out.append(_w_li(r))
+    return out
 
 
 def _w_list(rows, n=5):
-    if len(rows) <= n:
-        return '<ul class="morenews">' + "".join(_w_li(r) for r in rows) + "</ul>"
-    return ('<ul class="morenews">' + "".join(_w_li(r) for r in rows[:n]) + "</ul>"
-            f'<details class="wmore"><summary>Show {len(rows) - n} more</summary><ul class="morenews">'
-            + "".join(_w_li(r) for r in rows[n:]) + "</ul></details>")
+    items = _w_items(rows)
+    if len(items) <= n:
+        return '<ul class="morenews">' + "".join(items) + "</ul>"
+    return ('<ul class="morenews">' + "".join(items[:n]) + "</ul>"
+            f'<details class="wmore"><summary>Show {len(items) - n} more</summary><ul class="morenews">'
+            + "".join(items[n:]) + "</ul></details>")
 
 
 def _w_news_html(city):
@@ -203,6 +247,10 @@ W_CSS = """<style>
 .cityreq-row input{flex:1 1 14rem}
 .cityreq button{min-height:44px}
 .wstats{font-size:1.05rem}
+.wmap{display:inline-flex;align-items:center;min-height:24px;padding:0 .45rem;margin-left:.4rem;border:1px solid #666;border-radius:6px;font-size:.85em;color:#f2f2f2;text-decoration:none;white-space:nowrap}
+.wmap:hover,.wmap:focus-visible{border-color:#f2f2f2;text-decoration:underline}
+.wrun summary{min-height:44px;display:inline-flex;align-items:center;cursor:pointer;font-size:.9em}
+.wrun ul{margin:.2rem 0 .4rem 1.1rem}
 </style>"""
 
 # ---- city pages (3+ shows)
@@ -272,8 +320,25 @@ page("metal-shows.html", f"Metal shows near you, worldwide: {len(W_ROWS)} upcomi
 pages.append(("metal-shows.html", TODAY.isoformat()))
 
 # ---- data for the home page "Your local metal" card (next 5 shows per city)
+def _w_card_rows(rows):
+    """Next shows for the home card, a 3+ night run at one venue as one entry ("Metallica (12 nights, Jan 28 to Mar 13)")."""
+    groups, out, done = {}, [], set()
+    for r in rows:
+        groups.setdefault((r["bands"].lower(), r["venue"].lower()), []).append(r)
+    for r in rows:
+        g = groups[(r["bands"].lower(), r["venue"].lower())]
+        if len(g) >= 3 and r["venue"]:
+            if id(g) in done:
+                continue
+            done.add(id(g))
+            a, b = datetime.date.fromisoformat(g[0]["d"]), datetime.date.fromisoformat(g[-1]["d"])
+            out.append([r["d"], f'{r["bands"]} ({len(g)} nights, {a.strftime("%b %-d")} to {b.strftime("%b %-d")})', r["venue"]])
+        else:
+            out.append([r["d"], r["bands"], r["venue"]])
+    return out
+
 _wjs = {"cities": [[k, W_CITY[k]["show"], W_CITY[k]["country"], 1 if k in W_HAS_PAGE else 0,
-                    [[r["d"], r["bands"], r["venue"]] for r in W_CITY[k]["rows"][:5]],
+                    _w_card_rows(W_CITY[k]["rows"])[:5],
                     [[slug_of(n), n["title"]] for n in _w_news(W_CITY[k])[:2]], g]
                    for g, ks in _pick_groups() for k in ks], "total": len(W_ROWS)}
 _wdoc = "/* Built by scripts/build_pages.py: metal shows worldwide for the home page card. Do not edit by hand. */\nvar WORLD = " + json.dumps(_wjs, ensure_ascii=False, separators=(",", ":")) + ";\n"
