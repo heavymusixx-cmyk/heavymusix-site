@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 23:14 Arizona",
+ "updated": "2026-12-20 23:55 Arizona",
  "summary": {
   "visitors_last_7_days": 47,
   "listening_hours_last_7_days": 0,
@@ -52,16 +52,16 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 3,
-    "views": 1335,
+    "views": 1334,
     "interactions": 18,
-    "views_per_post": 445.0,
+    "views_per_post": 444.7,
     "interactions_per_post": 6.0
    },
    "type:history": {
     "posts": 5,
-    "views": 1353,
+    "views": 1352,
     "interactions": 18,
-    "views_per_post": 270.6,
+    "views_per_post": 270.4,
     "interactions_per_post": 3.6
    },
    "platform:instagram": {
@@ -73,9 +73,9 @@
    },
    "type:shows": {
     "posts": 10,
-    "views": 110,
+    "views": 111,
     "interactions": 6,
-    "views_per_post": 11.0,
+    "views_per_post": 11.1,
     "interactions_per_post": 0.6
    },
    "type:email": {
@@ -87,9 +87,9 @@
    },
    "platform:threads": {
     "posts": 7,
-    "views": 40,
+    "views": 41,
     "interactions": 0,
-    "views_per_post": 5.7,
+    "views_per_post": 5.9,
     "interactions_per_post": 0.0
    },
    "type:news": {
@@ -110,7 +110,7 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1332,
+    "views": 1331,
     "text": "On this day: 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
