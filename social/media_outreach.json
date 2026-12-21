@@ -1,0 +1,16 @@
+{
+ "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
+ "sent": [
+  {"date": "2026-12-20", "outlet": "Phoenix New Times", "type": "local press", "to": "editorial@newtimes.com", "source": "phoenixnewtimes.com Contact Us page (editorial tips and story ideas)", "angle": "free guide to every Arizona metal show + worldwide finder", "subject": "Free guide to every metal show in Arizona (Phoenix-made)", "status": "sent", "follow_up_after": "2026-12-31"}
+ ],
+ "targets": [
+  {"outlet": "Heavy Blog Is Heavy", "type": "metal blog", "contact": "mail@heavyblogisheavy.com", "source": "heavyblogisheavy.com/about (press releases and submissions)", "angle": "worldwide show finder + we credit and link their reviews in our news"},
+  {"outlet": "No Clean Singing", "type": "metal blog (Seattle)", "contact": "islander@nocleansinging.com", "source": "nocleansinging.com About page", "angle": "show finder for their readers; Seattle city page"},
+  {"outlet": "Ever-Metal", "type": "metal zine", "contact": "contact@ever-metal.com", "source": "ever-metal.com/contact-me", "angle": "news partnership: we link their reviews"},
+  {"outlet": "Native Dave Talks", "type": "podcast, Phoenix/Tucson metal scenes", "contact": "verify on spreaker.com/podcast/native-dave-talks--5834778", "angle": "Heavy as a guest: free Arizona show list, local bands"},
+  {"outlet": "The Desert Vibe Podcast", "type": "podcast, Arizona music scene", "contact": "verify on the show's site", "angle": "Arizona metal shows list; Heavy as a guest"},
+  {"outlet": "Sound Sisters Podcast", "type": "podcast, Mesa, alternative/punk/metal", "contact": "verify on their website", "angle": "local scene, show list"},
+  {"outlet": "No Cover Phoenix", "type": "local rock/metal magazine", "contact": "verify", "angle": "show list partnership"},
+  {"outlet": "Metal Local Radio", "type": "internet radio (metallocal.com)", "contact": "verify", "angle": "cross-promo, unsigned bands"}
+ ]
+}
