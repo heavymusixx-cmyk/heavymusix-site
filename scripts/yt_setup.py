@@ -43,7 +43,8 @@ CHANNEL_DESC = (
 KEYWORDS = 'HeavyMusix "metal radio" "metal news" "metal shows" "heavy metal" MetalHead "metal history" "new metal"'
 FRESH_N = 20
 # Heavy's personal playlists kept off the public channel (owner, Dec 20, 2026: "make it private").
-MAKE_PRIVATE = ["My Jinjer Set List"]
+MAKE_PRIVATE = []
+RESTORE_PUBLIC = ["My Jinjer Set List"]   # one-time undo (owner, Dec 20, 2026: "Take that back, leave it")
 
 
 def fresh_songs():
@@ -145,14 +146,15 @@ def main():
     # 3b. Personal playlists: private (songs untouched).
     try:
         for pl in mine:
-            if pl["snippet"]["title"] in MAKE_PRIVATE:
+            want = "private" if pl["snippet"]["title"] in MAKE_PRIVATE else ("public" if pl["snippet"]["title"] in RESTORE_PUBLIC else None)
+            if want:
                 st = yt.playlists().list(part="snippet,status", id=pl["id"]).execute()["items"][0]
-                if st["status"].get("privacyStatus") != "private":
+                if st["status"].get("privacyStatus") != want:
                     if apply:
                         yt.playlists().update(part="snippet,status", body={"id": pl["id"],
                             "snippet": {"title": st["snippet"]["title"], "description": st["snippet"].get("description", "")},
-                            "status": {"privacyStatus": "private"}}).execute()
-                    report["done"].append(f"made private: {pl['snippet']['title']}")
+                            "status": {"privacyStatus": want}}).execute()
+                    report["done"].append(f"made {want}: {pl['snippet']['title']}")
     except Exception as e:
         report["errors"].append(f"make private: {str(e)[:200]}")
 
