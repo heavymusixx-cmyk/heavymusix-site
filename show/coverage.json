@@ -1,5 +1,5 @@
 {
- "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted.",
+ "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
  "updated": "2026-12-20",
  "missing_cities": [
   "Rio de Janeiro, Brazil",
@@ -39,5 +39,30 @@
   "Yuma and Lake Havasu rooms",
   "Phoenix and Tempe small rooms that book local metal (check each is open and books metal before adding)"
  ],
- "covered": []
+ "covered": [],
+ "priority_cities": [
+  {
+   "city": "Las Vegas, NV",
+   "why": "Heavy, Dec 20, 2026: \"I'm sure there are more metal shows and venues in Vegas\". Do a deep pass: every club below, next 120 days, each show confirmed per CLAUDE.md (band's own page, or two independent sources).",
+   "clubs": [
+    "Backstage Bar & Billiards (601 Fremont St)",
+    "Bizarre Bar (1301 S Main St)",
+    "Swan Dive (1301 S Main St)",
+    "The Usual Place",
+    "Sinwave",
+    "Count's Vamp'd Rock Bar & Grill",
+    "Fremont Country Club",
+    "House of Blues (Mandalay Bay)",
+    "Brooklyn Bowl",
+    "AREA15 / The Portal",
+    "24 Oxford (Virgin Hotels)",
+    "The Theater at Virgin Hotels",
+    "PH Live (Planet Hollywood)",
+    "BleauLive Theater (Fontainebleau)",
+    "The Pearl (Palms)",
+    "Griffin",
+    "Copa Room (Tuscany Suites)"
+   ]
+  }
+ ]
 }
