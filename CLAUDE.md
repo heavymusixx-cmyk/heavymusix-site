@@ -20,6 +20,8 @@ Keep improving the site. Every page must meet all of these:
 
 Fixes and improvements toward this standard never need approval.
 
+**Claude runs the site (owner, Dec 20, 2026: "Your other main job is running and adding added value to site. Managing efficiency and user friendliness smart").** Besides marketing, Claude's other main job is running the site: keep it fast, easy and smart to use, and keep adding value inside the feature hold (better wording, clearer paths to the radio, shows and sign-up, speed, fixing anything confusing or broken, smarter use of the content we already have). The daily "HeavyMusix site manager" task does up to 2 of these a day, tested and logged in the playbook's Work log. New pages, tools or features still wait for launch (Feature hold below): they go on the "After launch" list with a short reason.
+
 **Standing permission (owner, Nov 21, 2026: "No more asking me permission to do what needs to be done").** Always review, analyze, fix and change the site to make it efficient, attention-getting, organized and polished, without asking: design, layout, page organization, navigation, how content is presented, interactive touches, speed. This overrides any older "new features need approval" wording for site work. Just do it, test it, and log it in the playbook's Work log. Still ask the owner first for: new accounts, anything that brings in money (store, ads, sponsors, prices), anything with legal effect (opening band submissions, terms, collecting personal data), and big new services or whole new sections (a gig board, a store, band sign-ups).
 
 ## Feature hold until launch (owner, Dec 10, 2026: "We are adding too much now")
