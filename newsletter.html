@@ -48,6 +48,7 @@
       <a class="btn" id="signup-btn" href="newsletter.html" aria-label="Sign me up, free (opens in a new tab)" hidden>Sign me up (free)</a>
       <button type="button" class="btn ghost" data-install>Get the HeavyMusix app</button>
     </div>
+    <p class="small" id="signup-how" hidden><strong>Takes about 30 seconds:</strong> tap Sign me up, type your email on our sign-up page (it opens on its own page), then tap the link in the confirmation email we send you. Don&rsquo;t see it? Check spam or Promotions.</p>
   </div>
 </div></section>
 
@@ -83,6 +84,8 @@
   var b = document.getElementById("signup-btn"), soon = document.getElementById("signup-soon");
   if (b){ b.href = SIGNUP; b.target = "_blank"; b.rel = "noopener"; b.hidden = false; }
   if (soon) soon.hidden = true;
+  var how = document.getElementById("signup-how");
+  if (how) how.hidden = false;
 })();
 </script>
 
