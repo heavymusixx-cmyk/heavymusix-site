@@ -12,7 +12,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [".github/workflows/visitor-stats.yml", "scripts/visitor_stats.py", "scripts/facebook_stats.py", "scripts/social_stats.py"]
+    paths: [".github/workflows/visitor-stats.yml", "scripts/visitor_stats.py", "scripts/facebook_stats.py", "scripts/social_stats.py", "scripts/scorecard.py"]
 
 permissions:
   contents: write
@@ -51,11 +51,17 @@ jobs:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
           OUT: rep/social.json
         run: python scripts/social_stats.py
+      - name: Scorecard (growth numbers day by day; owner Dec 20, 2026)
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          REP: rep
+        run: python scripts/scorecard.py
       - name: Save
         run: |
           cd rep
           git config user.name "HeavyMusix Bot"
           git config user.email "heavymusixx@gmail.com"
-          git add visitors.json; git add facebook.json social.json 2>/dev/null || true
+          git add visitors.json; git add facebook.json social.json scorecard.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Visitor stats $(date -u +%F)"
           git push origin reports

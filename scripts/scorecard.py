@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""HeavyMusix scorecard: the growth numbers, kept day by day (owner, Dec 20, 2026: "set up back office work and
+reports to measure investments and roi. Including what's working and not, adjusting for views subscribers and email
+and listeners").
+
+Runs after the stats robots in the Visitor stats workflow. Reads the reports branch files they just wrote
+(visitors.json, social.json, facebook.json), adds the email list size, and keeps one row per day in scorecard.json
+(on the reports branch, never on the website). It also writes a "summary": today vs 7 and 30 days ago for every
+number, and what's working: average views per post by platform and by post type over the last 14 days.
+
+Money is NOT here: the reports branch is public. Costs and ROI live in the owner's private Investments & ROI sheet;
+the weekly scorecard task reads this file and fills the sheet's growth numbers.
+"""
+import datetime as dt
+import json
+import os
+import re
+import urllib.request
+
+AZ = dt.timezone(dt.timedelta(hours=-7))
+REP = os.environ.get("REP", "rep")
+OUT = os.path.join(REP, "scorecard.json")
+LIST_NAME = "HeavyMusix Fans"
+
+
+def load(name, default):
+    try:
+        with open(os.path.join(REP, name), encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def email_subscribers():
+    key = os.environ.get("BREVO_API_KEY", "").strip()
+    if not key:
+        return None
+    req = urllib.request.Request("https://api.brevo.com/v3/contacts/lists?limit=50",
+                                 headers={"api-key": key, "accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            lists = json.load(r).get("lists", [])
+    except Exception as e:  # the email service being down must not stop the scorecard
+        print("email list:", str(e)[:120])
+        return None
+    lst = next((l for l in lists if l.get("name", "").strip().lower() == LIST_NAME.lower()), None)
+    return (lst.get("uniqueSubscribers") or lst.get("totalSubscribers") or 0) if lst else 0
+
+
+def post_type(text):
+    t = (text or "").lower()
+    for kind, words in (("email", ["heavymusix email", "join the family"]), ("history", ["this day", "on this day", "years ago", "history"]),
+                        ("shows", ["shows", "tour", "live in"]), ("tips", ["tip", "band survival"]),
+                        ("promo", ["free metal radio", "24/7"]), ("news", [])):
+        if not words or any(w in t for w in words):
+            return kind
+    return "news"
+
+
+def main():
+    today = dt.datetime.now(AZ).date()
+    visitors = load("visitors.json", [])
+    social = load("social.json", {})
+    fb = load("facebook.json", [])
+    acc = social.get("accounts", {})
+    last_v = visitors[-1] if visitors else {}
+    week_v = [v for v in visitors if v.get("date", "") >= (today - dt.timedelta(days=7)).isoformat()]
+
+    row = {
+        "date": today.isoformat(),
+        "visitors_yesterday": last_v.get("heavymusix_visitors"),
+        "azmusix_visitors_yesterday": last_v.get("azmusix_visitors"),
+        "listeners_yesterday": last_v.get("listeners"),
+        "listening_hours_yesterday": last_v.get("listening_hours"),
+        "avg_listeners_now": last_v.get("avg_listeners_now"),
+        "instagram_followers": (acc.get("instagram") or {}).get("followers"),
+        "facebook_followers": (acc.get("facebook") or {}).get("followers") or (fb[-1].get("followers") if fb else None),
+        "threads_followers": (acc.get("threads") or {}).get("followers"),
+        "youtube_subscribers": (acc.get("youtube") or {}).get("subscribers"),
+        "youtube_views": (acc.get("youtube") or {}).get("views"),
+        "email_subscribers": email_subscribers(),
+    }
+    card = load("scorecard.json", {"days": []})
+    days = [d for d in card.get("days", []) if d.get("date") != row["date"]]
+    # keep yesterday's real number if a source failed today (None) so trends don't break
+    if days:
+        for k, v in row.items():
+            if v is None and days[-1].get(k) is not None and not k.endswith("_yesterday"):
+                row[k] = days[-1][k]
+    days.append(row)
+    days = days[-400:]
+
+    def ago(n):
+        want = (today - dt.timedelta(days=n)).isoformat()
+        older = [d for d in days if d["date"] <= want]
+        return older[-1] if older else None
+
+    change = {}
+    for k in row:
+        if k == "date":
+            continue
+        now = row[k]
+        c = {"now": now}
+        for n in (7, 30):
+            past = ago(n)
+            if past and isinstance(now, (int, float)) and isinstance(past.get(k), (int, float)):
+                c[f"vs_{n}d"] = round(now - past[k], 2)
+        change[k] = c
+
+    # what's working: last 14 days of posts, by platform and by type
+    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=14)).isoformat()[:10]
+    groups = {}
+    for p in social.get("posts", []):
+        if (p.get("when") or "")[:10] < cut:
+            continue
+        views = p.get("views") or p.get("post_video_views") or p.get("post_media_view") or 0
+        inter = sum(p.get(k) or 0 for k in ("likes", "comments", "replies", "shares", "saved", "reposts"))
+        for g in (f"platform:{p.get('platform')}", f"type:{post_type(p.get('text'))}"):
+            s = groups.setdefault(g, {"posts": 0, "views": 0, "interactions": 0})
+            s["posts"] += 1
+            s["views"] += views
+            s["interactions"] += inter
+    working = {g: dict(s, views_per_post=round(s["views"] / s["posts"], 1),
+                       interactions_per_post=round(s["interactions"] / s["posts"], 2))
+               for g, s in sorted(groups.items(), key=lambda x: -x[1]["views"] / max(1, x[1]["posts"]))}
+    top = sorted((p for p in social.get("posts", []) if (p.get("when") or "")[:10] >= cut),
+                 key=lambda p: -(p.get("views") or p.get("post_video_views") or 0))[:5]
+
+    card = {
+        "updated": dt.datetime.now(AZ).strftime("%Y-%m-%d %H:%M Arizona"),
+        "summary": {
+            "visitors_last_7_days": sum(v.get("heavymusix_visitors") or 0 for v in week_v),
+            "listening_hours_last_7_days": round(sum(v.get("listening_hours") or 0 for v in week_v), 2),
+            "change": change,
+            "working_last_14_days": working,
+            "top_posts_last_14_days": [{"platform": p.get("platform"), "views": p.get("views") or p.get("post_video_views") or 0,
+                                        "text": re.sub(r"\s+", " ", p.get("text") or "")[:80], "link": p.get("link")} for p in top],
+        },
+        "days": days,
+    }
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(card, f, indent=1, ensure_ascii=False)
+    print("scorecard:", json.dumps(row))
+
+
+if __name__ == "__main__":
+    main()
