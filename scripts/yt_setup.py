@@ -42,6 +42,8 @@ CHANNEL_DESC = (
     "Listen free and find your shows: " + SITE)
 KEYWORDS = 'HeavyMusix "metal radio" "metal news" "metal shows" "heavy metal" MetalHead "metal history" "new metal"'
 FRESH_N = 20
+# Heavy's personal playlists kept off the public channel (owner, Dec 20, 2026: "make it private").
+MAKE_PRIVATE = ["My Jinjer Set List"]
 
 
 def fresh_songs():
@@ -139,6 +141,20 @@ def main():
         report["fresh_playlist"] = f"https://music.youtube.com/playlist?list={fresh_id}" if fresh_id else ""
     except Exception as e:
         report["errors"].append(f"Fresh Adds: {str(e)[:200]}")
+
+    # 3b. Personal playlists: private (songs untouched).
+    try:
+        for pl in mine:
+            if pl["snippet"]["title"] in MAKE_PRIVATE:
+                st = yt.playlists().list(part="snippet,status", id=pl["id"]).execute()["items"][0]
+                if st["status"].get("privacyStatus") != "private":
+                    if apply:
+                        yt.playlists().update(part="snippet,status", body={"id": pl["id"],
+                            "snippet": {"title": st["snippet"]["title"], "description": st["snippet"].get("description", "")},
+                            "status": {"privacyStatus": "private"}}).execute()
+                    report["done"].append(f"made private: {pl['snippet']['title']}")
+    except Exception as e:
+        report["errors"].append(f"make private: {str(e)[:200]}")
 
     # 4. Channel home page sections (best effort).
     try:
