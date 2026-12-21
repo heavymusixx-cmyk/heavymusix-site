@@ -1054,6 +1054,7 @@ body.home section.hero.hm-hero{padding-bottom:110px}
 header.site.open nav.main{background:radial-gradient(ellipse 80% 120px at 50% 0,rgba(var(--glow),.28),transparent 100%),#070607}
 nav.main .navquick a.on{border-color:var(--blood-text);background:rgba(var(--glow),.22);color:var(--bone)}
 nav.main .navquick{grid-column:1 / -1}
+nav.main .navwhy{grid-column:1 / -1;width:100%;margin:0 0 4px}   /* "Why HeavyMusix?" right under the quick buttons, where first-timers see it (Dec 21, 2026) */
 nav.main .navquick a{padding:10px 8px !important;border-bottom:2px solid rgba(var(--glow),.55) !important;font-size:18px !important;white-space:nowrap}
 nav.main .navquick a.on,nav.main .navquick a:hover,nav.main .navquick a:focus-visible{border-bottom-color:var(--bone) !important}
 /* Fun touches (owner, Dec 7, 2026: "fun, entertaining, catchy, easy, friendly ... change it up"). Small moves that
