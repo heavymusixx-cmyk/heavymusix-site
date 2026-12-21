@@ -1,0 +1,8 @@
+{
+ "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted.",
+ "updated": "2026-12-20",
+ "missing_cities": ["Bogotá, Colombia", "São Paulo, Brazil", "Rio de Janeiro, Brazil", "Bergen, Norway", "Reykjavík, Iceland", "Kraków, Poland", "Rome, Italy", "Athens, Greece", "Istanbul, Turkey", "Seoul, South Korea", "Taipei, Taiwan", "Jakarta, Indonesia", "Singapore", "Manila, Philippines", "Bangkok, Thailand", "Cape Town, South Africa", "Johannesburg, South Africa", "Tel Aviv, Israel"],
+ "thin_countries": ["Finland (2 cities: metal's home turf; add Tampere, Turku, Oulu, Helsinki clubs)", "Norway (1)", "Denmark (1)", "Italy (2)", "Japan (2: Tokyo and Osaka clubs)", "Ireland (1)", "Sweden (4: add Gothenburg, Malmö)", "Argentina (1)", "Chile (2)", "Mexico (5: Monterrey, Guadalajara)", "Canada (9: Quebec City, Calgary, Edmonton, Winnipeg, Halifax)", "Greece (0)", "Portugal (2)"],
+ "arizona_clubs_to_check": ["Flagstaff venues (Orpheum Theater, Flagstaff Green Room)", "Prescott and Prescott Valley rooms", "Yuma and Lake Havasu rooms", "Phoenix and Tempe small rooms that book local metal (check each is open and books metal before adding)"],
+ "covered": []
+}
