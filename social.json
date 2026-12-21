@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T22:17+00:00",
+ "updated": "2026-12-21T03:07+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 5
+   "posts": 6
   },
   "facebook": {
    "followers": 0,
@@ -19,6 +19,51 @@
   "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122101492827589764",
+   "when": "2026-12-21T00:44:53+0000",
+   "kind": "post",
+   "text": "📬 THE HEAVYMUSIX EMAIL 📬\n\nOne email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Uns",
+   "link": "https://www.facebook.com/reel/1431194629088821/",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17979647184173142",
+   "when": "2026-12-21T00:44:25+0000",
+   "kind": "reels",
+   "text": "📬 THE HEAVYMUSIX EMAIL 📬\n\nOne email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Uns",
+   "link": "https://www.instagram.com/reel/DhMN_oSuqB3/",
+   "likes": 1,
+   "comments": 1,
+   "views": 15,
+   "reach": 13,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 11122,
+   "ig_reels_video_view_total_time": 144591
+  },
+  {
+   "platform": "threads",
+   "id": "17922749283520495",
+   "when": "2026-12-21T00:43:44+0000",
+   "kind": "video",
+   "text": "📬 THE HEAVYMUSIX EMAIL 📬\n\nOne email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Uns",
+   "link": "https://www.threads.com/@heavymusix/post/DhMN69EysiO",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "platform": "facebook",
    "id": "1501072919761452_122101125435589764",
@@ -42,13 +87,13 @@
    "link": "https://www.instagram.com/reel/DhLQMhICVfX/",
    "likes": 0,
    "comments": 0,
-   "views": 13,
-   "reach": 9,
+   "views": 18,
+   "reach": 10,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7863,
-   "ig_reels_video_view_total_time": 86497
+   "ig_reels_avg_watch_time": 9588,
+   "ig_reels_video_view_total_time": 124654
   },
   {
    "platform": "threads",
@@ -57,7 +102,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
    "link": "https://www.threads.com/@heavymusix/post/DhLQF_hhSiE",
-   "views": 11,
+   "views": 14,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -87,13 +132,13 @@
    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
    "likes": 3,
    "comments": 0,
-   "views": 27,
-   "reach": 21,
+   "views": 31,
+   "reach": 25,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 9079,
-   "ig_reels_video_view_total_time": 199758
+   "ig_reels_avg_watch_time": 8359,
+   "ig_reels_video_view_total_time": 217335
   },
   {
    "platform": "threads",
@@ -160,13 +205,13 @@
    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
    "likes": 3,
    "comments": 0,
-   "views": 32,
-   "reach": 25,
+   "views": 33,
+   "reach": 26,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 12123,
-   "ig_reels_video_view_total_time": 339463
+   "ig_reels_avg_watch_time": 11736,
+   "ig_reels_video_view_total_time": 340346
   },
   {
    "platform": "threads",

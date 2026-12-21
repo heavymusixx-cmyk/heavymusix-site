@@ -101,6 +101,9 @@
   ],
   "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
   "city_requests": {},
-  "city_picks": {}
+  "city_picks": {},
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0
  }
 ]
