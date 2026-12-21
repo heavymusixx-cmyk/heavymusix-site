@@ -105,12 +105,23 @@ def _news(day):
     # Worldwide hub (owner, Dec 20, 2026: "The post still show Arizona news"): social posts never lead with Arizona.
     title = re.sub(r"^coming to arizona:\s*", "", n["title"], flags=re.I)
     body = first_sentence(n["text"][0])
-    return {"kicker": "Metal news", "big": clip(title, 70), "body": body,
+    return {"kicker": "Metal news", "big": _short_head(title), "body": body,
             "hook": "🚨 METAL NEWS 🚨",
             "text": f"{title}\n\n{clip(n['text'][0], 330)}",
             "ask": "Thoughts? Tell us below 👇",
             "page": f"news/{slug_of(n)}.html", "more": "Full story and the rest of today's metal news on heavymusix.com",
             "tags": " ".join(band_tags(title + " " + n["text"][0], 2)) + " " + TAGS}
+
+
+def _short_head(t, n=70):
+    """Picture headline: whole title if it fits, else the part before the first comma or ' plus ', never a cut-off '…'."""
+    if len(t) <= n:
+        return t
+    for sep in (", plus ", " plus ", ", ", " with "):
+        head = t.split(sep)[0]
+        if 20 <= len(head) <= n:
+            return head
+    return clip(t, n)
 
 
 HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Event": "On this day"}
