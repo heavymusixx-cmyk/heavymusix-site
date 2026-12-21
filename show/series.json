@@ -127,6 +127,33 @@
      "say": "Ten minutes of email. Zero broken backs."
     }
    ]
+  },
+  {
+   "n": 4,
+   "stage": "Getting paid",
+   "title": "Free radio money: sign up for SoundExchange",
+   "tip": "m8",
+   "script": "MetalHeads! Your song just got played on satellite radio. The crowd goes wild! But did you get paid? In the US, satellite and internet radio pay royalties for every play of a recording, and a group called SoundExchange collects that money. Here's the split. Half goes to whoever owns the recording. Forty-five percent goes to the featured artist. That's your band! The last five percent goes to a fund for session players. Own your own recordings? Then up to ninety-five percent can come to you. But here's the scary part, scarier than any horror movie: if you never sign up, your money just sits there, unclaimed. Signing up with SoundExchange is free. And the songwriters collect separately, by joining a performing rights group. BMI, for one, charges songwriters nothing. Spotify streams pay a different way, so this is extra money, not the same money. Next time: more ways to get paid. This is the Band Survival Kit from HeavyMusix. Stay heavy, family!",
+   "beats": [
+    "Satellite and internet radio pay for plays",
+    "50% recording owner, 45% featured artist",
+    "Own your recordings? Up to 95% is yours",
+    "Free to sign up. Unclaimed money waits."
+   ],
+   "sting_beat": 2,
+   "heckle": [
+    "Free money? What's the catch?",
+    "Paperwork. The scariest thing in metal."
+   ],
+   "made": "",
+   "approved": "",
+   "src": [
+    "https://www.soundexchange.com/what-we-do/for-artists-labels-and-producers/key-terms/",
+    "https://routenote.com/radar/soundexchange-50-45-5-who-gets-paid/",
+    "https://theplayground.co.uk/heres-how-to-submit-your-music-to-siriusxm-radio-as-an-independent-artist/",
+    "https://www.bmi.com/faq/entry/what_is_the_fee_to_join_as_a_songwriter",
+    "https://orphiq.com/resources/ascap-vs-bmi-vs-sesac"
+   ]
   }
  ],
  "style": "pro"
