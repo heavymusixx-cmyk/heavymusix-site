@@ -860,7 +860,8 @@ MYSHOWS_JS = """<script>(function(){
     if (pl){ var s = mine.filter(function(x){ return x.k === pl.getAttribute("data-msplay"); })[0]; var p = s ? ids(s.bands) : []; if (p.length && window.hmxPlayBand){ gc("myshows-play"); window.hmxPlayBand(p, s.bands); } }
   });
   stars(); draw();
-  fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ cat = c || []; draw(); }).catch(function(){});
+  try { var mo, t; mo = new MutationObserver(function(){ clearTimeout(t); t = setTimeout(stars, 150); }); mo.observe(document.body, {childList: true, subtree: true}); } catch (x) {}   // rows drawn later (Your city) get stars too
+  fetch("/show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ cat = c || []; draw(); }).catch(function(){});
 })();</script>"""
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",

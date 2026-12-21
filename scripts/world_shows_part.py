@@ -255,7 +255,7 @@ for _k, _c in W_CITY.items():
   {_w_news_html(_c)}
   {go_tiles([("metal-shows.html", "Metal shows worldwide", "&#127758;&#xFE0E;"), ("radio/", "Play HeavyMusix Radio", "&#9654;&#xFE0E;")])}
 </div></section>
-{W_REQ}{W_JS}"""
+{MYSHOWS_HTML}{W_REQ}{W_JS}{MYSHOWS_JS}"""
     _ld = []
     for _r in _c["rows"][:50]:
         _ld.append({"@context": "https://schema.org", **tour_event(_r["bands"], {"d": _r["d"], "venue": _r["venue"], "city": _r["show"] + ("" if _r["region"] else ", " + _r["country"])})})
@@ -290,16 +290,16 @@ W_BODY = f"""<section class="hero"><div class="wrap">
   <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
   <div class="wpick"><label for="mycity">Your city</label><select id="mycity"><option value="">Pick your city</option>{"".join(_opts)}</select></div>
-  <p class="muted small">We remember your city on this device only. No account needed. Going to a show? Star it in <a href="arizona-metal-shows.html#my-shows">My shows</a> on the Arizona shows page.</p>
+  <p class="muted small">We remember your city on this device only. No account needed. Going to a show? Tap the &#9734;&#xFE0E; beside it and it lands in <a href="#my-shows">My shows</a> with a countdown.</p>
   <div class="mycity" id="mycity-out" hidden></div>
-  <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters, venue directions and My shows.</p>
+  <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters and venue directions.</p>
 </div></section>
-<section aria-labelledby="w-browse"><div class="wrap">
+{MYSHOWS_HTML}<section aria-labelledby="w-browse"><div class="wrap">
   <h2 id="w-browse">Browse by country</h2>
   <div class="hm-tiles">{"".join(_sections)}</div>
   <p class="muted small">Dates come from the bands and venues and are checked before they go up. Always confirm with the venue before you go.</p>
 </div></section>
-{W_REQ}{W_JS}"""
+{W_REQ}{W_JS}{MYSHOWS_JS}"""
 page("metal-shows.html", f"Metal shows near you, worldwide: {len(W_ROWS)} upcoming concerts | HeavyMusix",
      cut(f"Find metal concerts in your city: {len(W_ROWS)} upcoming shows in {_n_cities} cities and {_n_countries} countries, updated daily. Free from HeavyMusix.", 158),
      W_CSS + W_BODY, nav="metal-shows.html",

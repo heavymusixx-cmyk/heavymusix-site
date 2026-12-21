@@ -2,6 +2,16 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "My shows works worldwide: stars on metal-shows.html, every city page and the Your city box; one shared list on every shows page",
+   "Menu: My shows back under News and shows (metal-shows.html#my-shows); Local scenes says Arizona metal shows"
+  ],
+  "why": "Owner, Dec 21, 2026: free to adjust the site; existing My shows made to fit the worldwide hub",
+  "undo": "git revert the 'My shows worldwide' commit",
+  "check_next": "GoatCounter myshows-save events after a week"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
    "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
    "News filters: Arizona last",
