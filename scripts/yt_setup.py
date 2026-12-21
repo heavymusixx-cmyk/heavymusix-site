@@ -117,10 +117,14 @@ def main():
                 "snippet": {"title": FRESH_TITLE, "description": FRESH_DESC, "defaultLanguage": "en"},
                 "status": {"privacyStatus": "public"}}).execute()["id"]
             report["done"].append("Fresh Adds playlist created")
+            import time; time.sleep(20)   # a brand-new playlist isn't readable for a few seconds
         want = fresh_songs()
         report["fresh_songs"] = want
         if fresh_id:
-            have = R.fetch_items(yt, fresh_id)
+            try:
+                have = R.fetch_items(yt, fresh_id)
+            except Exception:
+                have = []                                           # just created and not readable yet: start empty
             have_v = [h["snippet"]["resourceId"]["videoId"] for h in have]
             if have_v != want:
                 if apply:
