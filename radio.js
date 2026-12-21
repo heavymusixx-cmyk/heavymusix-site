@@ -641,10 +641,17 @@
     if (typeof it === 'string'){
       djStop();
       if (BAD[it]){ epStep(k + 1); return; }
-      withPlayer(function(){ player.setLoop(false); player.loadVideoById({videoId: playId(it), startSeconds: t || 0}); });
+      withPlayer(function(){
+        player.setLoop(false);
+        var cued = false;   // cued while Heavy was talking: start it right away, no loading gap
+        try { var vd = player.getVideoData && player.getVideoData(); cued = !t && player.getPlayerState() === 5 && vd && vd.video_id === playId(it); } catch (x) {}
+        if (cued) player.playVideo(); else player.loadVideoById({videoId: playId(it), startSeconds: t || 0});
+      });
       return;
     }
     try { if (player && player.pauseVideo) player.pauseVideo(); } catch (x) {}
+    var nx = list[k + 1];   // get the next song ready on YouTube while the talk break plays
+    if (typeof nx === 'string' && !BAD[nx]) withPlayer(function(){ try { player.cueVideoById(playId(nx)); } catch (x) {} });
     if (!djAudio){
       djAudio = new Audio(); djAudio.preload = 'auto';
       djAudio.addEventListener('ended', function(){ if (mode && mode.kind === 'episode') epStep((mode.k || 0) + 1); });
