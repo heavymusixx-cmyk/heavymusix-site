@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# Two runs at once both saving to the reports branch made one fail (Dec 20, 2026): runs wait in line now.
+concurrency:
+  group: visitor-stats
+  cancel-in-progress: false
+
 jobs:
   stats:
     runs-on: ubuntu-latest
@@ -64,4 +69,4 @@ jobs:
           git config user.email "heavymusixx@gmail.com"
           git add visitors.json; git add facebook.json social.json scorecard.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Visitor stats $(date -u +%F)"
-          git push origin reports
+          for i in 1 2 3; do git push origin reports && break; git pull --rebase -X theirs origin reports || true; sleep 5; done
