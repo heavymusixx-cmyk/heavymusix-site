@@ -42,12 +42,13 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           OUT: rep/facebook.json
         run: python scripts/facebook_stats.py
-      - name: Read every recent post's numbers (Instagram, Facebook, Threads)
+      - name: Read every recent post's numbers (Instagram, Facebook, Threads, YouTube)
         continue-on-error: true
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841476290685506' }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
           OUT: rep/social.json
         run: python scripts/social_stats.py
       - name: Save

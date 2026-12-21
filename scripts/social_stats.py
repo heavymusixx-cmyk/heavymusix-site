@@ -1,4 +1,4 @@
-"""Daily numbers for every recent HeavyMusix post on Instagram, Facebook and Threads (owner, Dec 19, 2026:
+"""Daily numbers for every recent HeavyMusix post on Instagram, Facebook, Threads and YouTube (owner, Dec 19, 2026:
 "Look at stats and adjust posts accordingly"). Read only, never posts. Writes social.json on the "reports" branch:
   {"updated": ..., "accounts": {...followers...}, "posts": [{platform, id, when, kind, text, link, views, likes, ...}]}
 The daily social review (a Claude scheduled task) reads it to decide what to post, when, and how to open each video.
@@ -103,6 +103,68 @@ if TH:
                 if v is not None:
                     row[name] = v
             posts.append(row)
+
+# ---------- YouTube (owner, Dec 20, 2026: "How to increase you tube views?" -> numbers first). Read only.
+# YT_TOKEN = the HeavyMusix Google sign-in (same secret the Shorts and playlist robots use). Views, likes and comments
+# per recent upload; average view time and % watched come from YouTube Analytics when the project allows it.
+YT = os.environ.get("YT_TOKEN", "").strip()
+if YT:
+    try:
+        tk = json.loads(YT)
+        body = urllib.parse.urlencode({"client_id": tk["client_id"], "client_secret": tk["client_secret"],
+                                       "refresh_token": tk["refresh_token"], "grant_type": "refresh_token"}).encode()
+        with urllib.request.urlopen(tk.get("token_uri", "https://oauth2.googleapis.com/token"), body, timeout=30) as r:
+            at = json.loads(r.read())["access_token"]
+
+        def yget(url, **q):
+            req = urllib.request.Request(url + "?" + urllib.parse.urlencode(q), headers={"Authorization": "Bearer " + at})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                try:
+                    return json.loads(e.read())
+                except ValueError:
+                    return {"error": {"message": f"HTTP {e.code}"}}
+
+        API = "https://www.googleapis.com/youtube/v3/"
+        ch = yget(API + "channels", part="statistics,contentDetails", mine="true")
+        if "error" in ch:
+            errors.append("youtube: " + str(ch["error"].get("message", ""))[:150])
+        else:
+            c = ch["items"][0]
+            st = c.get("statistics", {})
+            accounts["youtube"] = {"subscribers": int(st.get("subscriberCount", 0)), "views": int(st.get("viewCount", 0)),
+                                   "videos": int(st.get("videoCount", 0))}
+            up = c["contentDetails"]["relatedPlaylists"]["uploads"]
+            items = yget(API + "playlistItems", part="contentDetails", playlistId=up, maxResults=30).get("items", [])
+            ids = [i["contentDetails"]["videoId"] for i in items]
+            if ids:
+                vids = yget(API + "videos", part="snippet,statistics,status", id=",".join(ids)).get("items", [])
+                rows = {}
+                for v in vids:
+                    vs = v.get("statistics", {})
+                    rows[v["id"]] = {"platform": "youtube", "id": v["id"], "when": v["snippet"].get("publishedAt"),
+                                     "kind": "short", "text": v["snippet"].get("title", "")[:140],
+                                     "link": f"https://youtube.com/shorts/{v['id']}",
+                                     "privacy": v.get("status", {}).get("privacyStatus"),
+                                     "views": int(vs.get("viewCount", 0)), "likes": int(vs.get("likeCount", 0)),
+                                     "comments": int(vs.get("commentCount", 0))}
+                today = datetime.date.today()
+                an = yget("https://youtubeanalytics.googleapis.com/v2/reports", ids="channel==MINE",
+                          startDate=(today - datetime.timedelta(days=90)).isoformat(), endDate=today.isoformat(),
+                          metrics="views,averageViewDuration,averageViewPercentage,subscribersGained",
+                          dimensions="video", filters="video==" + ",".join(ids))
+                if "error" in an:
+                    errors.append("youtube analytics (watch time): " + str(an["error"].get("message", ""))[:140])
+                else:
+                    for row in an.get("rows", []):
+                        if row[0] in rows:
+                            rows[row[0]].update({"avg_view_seconds": row[2], "avg_percent_watched": row[3],
+                                                 "subscribers_gained": row[4]})
+                posts.extend(rows.values())
+    except Exception as e:
+        errors.append("youtube: " + str(e)[:150])
 
 out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
        "accounts": accounts, "errors": errors, "posts": sorted(posts, key=lambda p: p.get("when") or "", reverse=True)}

@@ -34,9 +34,32 @@ credit = ""
 if os.path.exists(video + ".json"):
     credit = json.load(open(video + ".json")).get("credit", "")
 
-title = f"{item['kicker']}: {item['big']}"
-title = (title if len(title) <= 88 else title[:87].rsplit(" ", 1)[0] + "…") + " #Shorts"
-desc = (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
+
+
+def short_title(item):
+    """Band-first titles under about 60 characters (owner, Dec 20, 2026: "yes" to band-first Short titles): fans search
+    band names, so news and history Shorts lead with the band or person from the checked text; promos keep
+    "kicker: big"."""
+    import re
+    text = (item.get("text") or "").strip().split("\n")[0]
+    year = ""
+    m = re.match(r"(\d{4}):\s*(.+)", text)
+    if m:
+        year, text = m.group(1), m.group(2)
+    news = item.get("kicker", "").lower() in ("metal news",) or year
+    if news and text:
+        t = re.match(r"(.+?[.!?])(\s|$)", text)
+        t = (t.group(1) if t else text).rstrip(".")
+        if year and len(t) + 7 <= 60:
+            t += f" ({year})"
+        return t if len(t) <= 60 else t[:59].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    t = f"{item['kicker']}: {item['big']}"
+    return t if len(t) <= 60 else t[:59].rsplit(" ", 1)[0] + "…"
+
+
+title = short_title(item)
+RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+desc = (f"🎧 Free metal 24/7, HeavyMusix Radio: {RADIO}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
         f"{social_plan.PITCH}\n\n{credit}\n\n{item['tags']}").strip()
 
 try:
