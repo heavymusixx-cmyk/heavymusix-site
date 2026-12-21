@@ -2,6 +2,13 @@
  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel.",
  "sent": [
   {
+   "band": "Alkaloid",
+   "slug": "alkaloid",
+   "channel": "email",
+   "to": "alkaloid.metal@gmail.com",
+   "date": "2026-12-21"
+  },
+  {
    "band": "Designing Creation",
    "slug": "designing-creation",
    "channel": "instagram",
@@ -14,6 +21,14 @@
    "channel": "instagram",
    "to": "@fayencedream",
    "date": "2026-12-20"
+  },
+  {
+   "band": "Unburier",
+   "slug": "unburier",
+   "channel": "email",
+   "to": "curtis@csquared.info",
+   "date": "2026-12-13",
+   "note": "Found in sent mail Dec 21: 'Unburier has a page on HeavyMusix' went out Dec 13. Already contacted."
   }
  ],
  "leads": [
@@ -22,6 +37,50 @@
    "ig": "@crucifyce_official",
    "date": "2026-12-20",
    "what": "They followed HeavyMusix first; followed back. Not on the radio yet. Lead for the Saturday song scout (normal quality, Real music only and No hate checks)."
+  }
+ ],
+ "no_email": [
+  {
+   "band": "Overt Enemy",
+   "slug": "overt-enemy",
+   "checked": "2026-12-21",
+   "why": "Own site and Bandcamp have contact forms only; the only address is on a third-party listing"
+  },
+  {
+   "band": "Funeral Dancer",
+   "slug": "funeral-dancer",
+   "checked": "2026-12-21",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Narcotic Wasteland",
+   "slug": "narcotic-wasteland",
+   "checked": "2026-12-21",
+   "why": "Only PR and booking-agent addresses published"
+  },
+  {
+   "band": "Fusion Bomb",
+   "slug": "fusion-bomb",
+   "checked": "2026-12-21",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Decessus",
+   "slug": "decessus",
+   "checked": "2026-12-21",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Black Spikes",
+   "slug": "black-spikes",
+   "checked": "2026-12-21",
+   "why": "Bandcamp contact form only; own site not reachable"
+  },
+  {
+   "band": "First Fragment",
+   "slug": "first-fragment",
+   "checked": "2026-12-21",
+   "why": "Bandcamp contact form only"
   }
  ]
 }
