@@ -103,6 +103,26 @@ def main():
     except Exception as e:
         report["errors"].append(f"channel: {str(e)[:200]}")
 
+    # 2b. Reach and safety settings the API allows (owner, Dec 20, 2026: "Make sure that we are reaching out"):
+    # the channel is NOT made for kids (kids channels lose comments and reach) and its country is the United States.
+    try:
+        c = yt.channels().list(part="status,brandingSettings", mine=True).execute()["items"][0]
+        report["made_for_kids"] = c.get("status", {}).get("madeForKids")
+        report["self_declared_made_for_kids"] = c.get("status", {}).get("selfDeclaredMadeForKids")
+        if c.get("status", {}).get("selfDeclaredMadeForKids") is not False:
+            if apply:
+                yt.channels().update(part="status", body={"id": c["id"], "status": {"selfDeclaredMadeForKids": False}}).execute()
+            report["done"].append("channel set to not made for kids")
+        ch = c.get("brandingSettings", {}).get("channel", {})
+        report["country"] = ch.get("country")
+        if ch.get("country") != "US":
+            ch["country"] = "US"
+            if apply:
+                yt.channels().update(part="brandingSettings", body={"id": c["id"], "brandingSettings": {"channel": ch}}).execute()
+            report["done"].append("channel country set to United States")
+    except Exception as e:
+        report["errors"].append(f"kids/country: {str(e)[:200]}")
+
     # 3. Fresh Adds playlist.
     fresh_id = None
     try:
