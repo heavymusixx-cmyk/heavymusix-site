@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-21",
+    tag: "Tours",
+    title: "Soulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple",
+    text: [
+      "Soulfly will headline 35 shows across the United States next spring, with Nailbomb and Incite on the bill. The run opens April 11 at The Observatory OC in Santa Ana, California, and wraps May 22 at the El Rey Theater in Albuquerque, New Mexico.",
+      "Along the way the tour lands at three of the biggest American metal weekends: Welcome To Rockville in Daytona Beach on May 8, Milwaukee Metal Fest on May 15 and Sonic Temple in Columbus on May 16. Club stops include Seattle, Denver, Brooklyn's Saint Vitus, Washington, D.C., Nashville and St. Louis.",
+      "Incite, fronted by Max Cavalera's stepson Richie Cavalera, rounds out the package. There is no Arizona date on this run; the closest stop for desert MetalHeads is Albuquerque on May 22. Tickets are on sale now through the band's official site.",
+      "Source: Blabbermouth, Metal Injection, Louder"
+    ]
+  },
+  {
     date: "2026-12-20",
     tag: "Tours",
     title: "Primus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Copenhell",

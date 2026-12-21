@@ -239,5 +239,11 @@ var HISTORY = {
     {year: 1983, type: "Event", text: "Van Halen release \"Jump\", the lead single from \"1984\". It becomes the band's only No. 1 hit on the Billboard Hot 100.", band: "", source: "I Love Heavy Metal Radio, iHeart, Wikipedia"},
     {year: 1994, type: "Album", text: "Japan's Loudness release their eleventh studio album, \"Heavy Metal Hippies\".", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 2012, type: "Album", text: "Phoenix thrashers Flotsam and Jetsam release their eleventh studio album, \"Ugly Noise\".", band: "flotsam-and-jetsam", source: "I Love Heavy Metal Radio, Wikipedia"}
+  ],
+  "12-22": [
+    {year: 1962, type: "Born", text: "Bruce Corbitt is born in Dallas, Texas. He fronted the Texas thrash bands Rigor Mortis and Warbeast, and died in 2019.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1964, type: "Born", text: "Peter \"Peavy\" Wagner is born in Herne, Germany. He founded Rage in 1984 and is the band's bassist and singer.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1966, type: "Born", text: "Marcel \"Schmier\" Schirmer is born in Freiburg im Breisgau, Germany. He is a founding member of Destruction and its singer and bassist.", band: "", source: "Wikipedia, Famous Birthdays"},
+    {year: 1984, type: "Event", text: "Autograph release \"Turn Up the Radio\", the lead single from their debut album \"Sign In Please\". It climbs to No. 29 on the Billboard Hot 100.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
   ]
 };
