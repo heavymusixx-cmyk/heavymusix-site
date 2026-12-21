@@ -318,10 +318,44 @@ _tail = _nsrc[re.search(r"^\];[ \t]*$", _nsrc, re.M).end():]
 with open("news-latest.js", "w", encoding="utf-8") as _f:
     _f.write("/* Built by scripts/build_pages.py from news.js: the newest 40 stories. Do not edit by hand. */\nvar NEWS = "
              + json.dumps(news[:40], ensure_ascii=False) + ";" + _tail)
+
+# Credit AND link the outlets we use (owner, Dec 20, 2026: HeavyMusix tells zines "when our news uses
+# your pieces, we credit and link you"). Known outlet names in a "Source:" line become links to the
+# outlet's home page; unknown names stay plain text. Add outlets here as the news robot uses them.
+SOURCE_SITES = {
+    "Blabbermouth": "https://blabbermouth.net/", "Metal Injection": "https://metalinjection.net/",
+    "No Clean Singing": "https://www.nocleansinging.com/", "Heavy Blog Is Heavy": "https://www.heavyblogisheavy.com/",
+    "Invisible Oranges": "https://www.invisibleoranges.com/", "Decibel": "https://www.decibelmagazine.com/",
+    "MetalSucks": "https://www.metalsucks.net/", "Revolver": "https://www.revolvermag.com/",
+    "Loudwire": "https://loudwire.com/", "Kerrang!": "https://www.kerrang.com/", "Kerrang": "https://www.kerrang.com/",
+    "Metal Hammer": "https://www.loudersound.com/metal-hammer", "Louder": "https://www.loudersound.com/",
+    "Phoenix New Times": "https://www.phoenixnewtimes.com/", "BraveWords": "https://bravewords.com/",
+    "Brave Words": "https://bravewords.com/", "Lambgoat": "https://lambgoat.com/", "Ghost Cult": "https://ghostcultmag.com/",
+    "Angry Metal Guy": "https://www.angrymetalguy.com/", "Metal Insider": "https://www.metalinsider.net/",
+    "Metal Storm": "https://metalstorm.net/", "Distorted Sound": "https://distortedsoundmag.com/",
+    "Consequence": "https://consequence.net/", "Rolling Stone": "https://www.rollingstone.com/",
+    "Billboard": "https://www.billboard.com/", "Bandcamp Daily": "https://daily.bandcamp.com/",
+    "Chaoszine": "https://www.chaoszine.net/", "ThePRP": "https://www.theprp.com/",
+    "Season of Mist": "https://www.season-of-mist.com/", "Metal Blade Records": "https://www.metalblade.com/",
+}
+
+
+def src_links(line):
+    """'Source: Blabbermouth, Metal Injection' -> each known outlet linked (new tab), the rest plain."""
+    m = re.match(r"(?i)(source:\s*)(.*)", line)
+    if not m:
+        return esc(line)
+    names = [x.strip() for x in re.split(r",|\band\b|;", m.group(2)) if x.strip()]
+    out = []
+    for nm in names:
+        url = SOURCE_SITES.get(nm)
+        out.append(f'<a href="{url}" target="_blank" rel="noopener">{esc(nm)}</a>' if url else esc(nm))
+    return esc(m.group(1)) + ", ".join(out)
+
 fresh_dir("news")
 for i, n in enumerate(news):
     slug = slug_of(n)
-    paras = "".join(f'<p class="src">{esc(p)}</p>' if re.match(r"(?i)source:", p) else f"<p>{esc(p)}</p>"
+    paras = "".join(f'<p class="src">{src_links(p)}</p>' if re.match(r"(?i)source:", p) else f"<p>{esc(p)}</p>"
                     for p in n["text"])
     more = [m for m in news if m is not n][:6]
     in_story = bands_in(n["title"] + " " + " ".join(n["text"]), n["title"])
