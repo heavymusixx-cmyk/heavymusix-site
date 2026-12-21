@@ -890,7 +890,7 @@ sections = "".join(_week_group(t, lst) for t, lst in groups.items())
 body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Week in review</p>
   <h1>This week in metal</h1>
-  <p class="lead">The {len(recent)} biggest metal stories of the past seven days, from around the world and the Arizona desert. Updated every day.</p>
+  <p class="lead">The {len(recent)} biggest metal stories of the past seven days, from around the world. Updated every day.</p>
   {sections or '<p class="muted">New stories land every morning.</p>'}
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this week in metal</button><a class="sharebtn" href="news.html">All news</a></div>
 </div></section>"""

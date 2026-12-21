@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
+   "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
+   "News filters: Arizona last",
+   "Home, About, Newsletter, Band Survival Kit, This week in metal: worldwide wording, Arizona as our home scene",
+   "Weekly fan email: 'Find your metal shows' first, stories, then 'Arizona, our home scene'; subject leads with the top story"
+  ],
+  "why": "Owner, Dec 21, 2026: 'no more az connection as we are world wide' and 'The hamburger needs updating too'; Decision test: helps grow worldwide, true, professional",
+  "undo": "git revert the 'Worldwide sweep' commit",
+  "check_next": "Starring shows only works on the Arizona list: worldwide My shows is on the After launch list"
+ }
+]
