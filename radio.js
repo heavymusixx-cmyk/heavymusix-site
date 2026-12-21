@@ -415,13 +415,15 @@
      video instead of the audio-only upload. show/videos.json ({song id: {"mv": video id}}) is filled by the
      "Music videos" robot from YouTube Music's own song/video pairing. Site only: the YouTube Music playlist
      never changes. If a video won't play, that song falls back to its audio version. */
+  /* The home page already asked for the band and song lists (window.HMJ in index.html): reuse that download instead of fetching 700 KB again. */
+  function shared(f){ return (window.HMJ && window.HMJ.has && window.HMJ.has(f)) ? window.HMJ(f) : fetch('show/' + f, {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }); }
   var VIDS = {}, MVBAD = {}, MVOF = {};
   var videosReady = fetch('show/videos.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
     .then(function(d){ d = d || {}; Object.keys(d).forEach(function(v){ if (d[v] && d[v].mv){ VIDS[v] = d[v].mv; MVOF[d[v].mv] = v; } }); })
     .catch(function(){});
   function playId(v){ return (VIDS[v] && !MVBAD[VIDS[v]]) ? VIDS[v] : v; }
   function songId(id){ return MVOF[id] || id; }   // a video id back to its song id (song info, band, catalog)
-  var catalogReady = Promise.all([fetch('show/catalog.json', {cache: 'no-cache'}).then(function(r){ return r.json(); }), videosReady])
+  var catalogReady = Promise.all([shared('catalog.json'), videosReady])
     .then(function(a){ var c = a[0]; CAT = c || []; catalog = CAT.map(function(x){ return x.v; }).filter(Boolean); return catalog; })
     .catch(function(){ catalog = []; return catalog; });
   /* Pinned "now playing" bar along the bottom of every page: band, song, year and country.
@@ -436,7 +438,7 @@
   fetch('show/songinfo.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
     .then(function(d){ INFO = d || {}; refreshNow(); }).catch(function(){});
   var BANDS = {};   // band key -> {country, ...} from show/bands.json, for the country in the scroll
-  fetch('show/bands.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
+  shared('bands.json')
     .then(function(d){ BANDS = d || {}; refreshNow(); }).catch(function(){});
   function songLine(id, fallback){   // Band - Song (Year) - Country
     id = songId(id);
