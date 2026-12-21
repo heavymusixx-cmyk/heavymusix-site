@@ -125,7 +125,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
         d = ImageDraw.Draw(im)
         d.rounded_rectangle([60, 560, W - 60, 1420], radius=40, fill=(0, 0, 0, 175))
         d.text((W / 2, 700), "FREE METAL RADIO 24/7", font=C._font(C.BOLD, 54), fill=C.CREAM, anchor="mm")
-        d.text((W / 2, 790), "News  ·  Arizona shows  ·  Tips for bands", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
+        d.text((W / 2, 790), "News  ·  Shows worldwide  ·  Tips for bands", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
         C._glow_text(im, (W / 2, 990), "HEAVYMUSIX.COM", C._font(C.METAL, 120), (255, 255, 255), C.RED, blur=16)
         d = ImageDraw.Draw(im)
         d.text((W / 2, 1180), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 40), fill=(214, 204, 192), anchor="mm")

@@ -126,7 +126,7 @@ def make(out, kicker, big, body):
         ty += size * 1.3
     # bottom call to action
     cf = _font(METAL, 58)
-    d.text((W / 2, H - 172), "FREE METAL RADIO 24/7  ·  NEWS  ·  ARIZONA SHOWS", font=_font(BOLD, 28), fill=CREAM, anchor="mm")
+    d.text((W / 2, H - 172), "FREE METAL RADIO 24/7  ·  NEWS  ·  SHOWS WORLDWIDE", font=_font(BOLD, 28), fill=CREAM, anchor="mm")
     d.rectangle([W / 2 - 60, H - 150, W / 2 + 60, H - 144], fill=RED)
     _glow_text(im, (W / 2, H - 92), "HEAVYMUSIX.COM", cf, (255, 255, 255), RED, blur=10)
     d = ImageDraw.Draw(im)

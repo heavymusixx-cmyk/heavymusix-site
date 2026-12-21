@@ -6,7 +6,7 @@ reason to click, and ends with the same site pitch. Some evenings are pure site 
 
 Weekly plan (Arizona time):
   every morning  today's top metal news (Arizona stories first)
-  Mon evening    Arizona metal shows this week
+  Mon evening    metal shows this week, worldwide
   Tue evening    PROMO for fans: HeavyMusix Radio, free 24/7
   Wed evening    Tip for bands (Band Survival Kit)
   Thu evening    This day in metal history
@@ -102,15 +102,15 @@ def _news(day):
         return None
     # Worldwide hub (owner, Dec 20, 2026): the day's lead story leads, Arizona stories no longer jump the line.
     n = news[0]
-    az = n["title"].lower().startswith("coming to arizona")
+    # Worldwide hub (owner, Dec 20, 2026: "The post still show Arizona news"): social posts never lead with Arizona.
     title = re.sub(r"^coming to arizona:\s*", "", n["title"], flags=re.I)
     body = first_sentence(n["text"][0])
-    return {"kicker": "Coming to Arizona" if az else "Metal news", "big": clip(title, 70), "body": body,
-            "hook": ("🔥 COMING TO ARIZONA 🔥" if az else "🚨 METAL NEWS 🚨"),
-            "text": f"{n['title']}\n\n{clip(n['text'][0], 330)}",
-            "ask": "Who's going? 🤘" if az else "Thoughts? Tell us below 👇",
+    return {"kicker": "Metal news", "big": clip(title, 70), "body": body,
+            "hook": "🚨 METAL NEWS 🚨",
+            "text": f"{title}\n\n{clip(n['text'][0], 330)}",
+            "ask": "Thoughts? Tell us below 👇",
             "page": f"news/{slug_of(n)}.html", "more": "Full story and the rest of today's metal news on heavymusix.com",
-            "tags": " ".join(band_tags(n["title"] + " " + n["text"][0], 2)) + " " + TAGS + (" #ArizonaMetal #PhoenixMetal" if az else "")}
+            "tags": " ".join(band_tags(title + " " + n["text"][0], 2)) + " " + TAGS}
 
 
 HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Event": "On this day"}
@@ -132,23 +132,38 @@ def _history(day, question=False):
 
 
 def _shows(day):
-    end = day + datetime.timedelta(days=7)
-    shows = [s for s in js("shows.js", "SHOWS") if day.isoformat() <= s["date"] < end.isoformat()]
-    if not shows:
+    """Metal shows this week, worldwide (owner, Dec 20, 2026: posts are for the whole world, not Arizona)."""
+    end = (day + datetime.timedelta(days=7)).isoformat()
+    try:
+        cities = js("world-shows.js", "WORLD")["cities"]
+    except Exception:
         return None
+    picks, seen = [], set()
+    for c in cities:
+        for d, bands, venue in c[4]:
+            if day.isoformat() <= d < end:
+                picks.append((d, bands.split(",")[0].split(":")[0].strip(), venue, c[1], c[2]))
+    if not picks:
+        return None
+    picks.sort()
     lines = []
-    for s in shows[:3]:
-        d = datetime.date.fromisoformat(s["date"])
-        lines.append(f"{d:%a}: {s['bands'].split(',')[0].strip()} at {s['venue']}, {s['city']}")
-    body = " · ".join(lines)
+    for d, band, venue, city, country in picks:
+        if city in seen:
+            continue
+        seen.add(city)
+        place = city if country == "United States" else f"{city}, {country}"
+        lines.append(f"{datetime.date.fromisoformat(d):%a}: {band} at {venue}, {place}")
+        if len(lines) == 4:
+            break
     w = _world_numbers()
-    elsewhere = (f"\n\nNot in Arizona? Find metal shows in your city: {w[0]} cities in {w[1]} countries." if w else "")
-    return {"kicker": "Metal shows this week", "big": f"{len(shows)} in Arizona",
-            "body": clip(body, 230), "hook": "🎟️ METAL SHOWS THIS WEEK 🎟️",
-            "text": "This week in Arizona:\n\n" + "\n".join(lines) + ("\n…and more" if len(shows) > 3 else "") + elsewhere,
+    return {"kicker": "Metal shows this week", "big": f"{len(picks)} shows worldwide",
+            "body": clip(" · ".join(lines), 230), "hook": "🎟️ METAL SHOWS THIS WEEK 🎟️",
+            "text": "Metal shows this week around the world:\n\n" + "\n".join(lines)
+                    + ("\n…and more" if len(picks) > len(lines) else "")
+                    + (f"\n\nFind yours: {w[0]} cities in {w[1]} countries." if w else ""),
             "ask": "Which show are you hitting, and where? 🤘", "page": "metal-shows.html",
             "more": "Shows near you, anywhere in the world, on heavymusix.com",
-            "tags": TAGS + " #ArizonaMetal #PhoenixMetal #livemusic"}
+            "tags": TAGS + " #livemusic #metalshows"}
 
 
 def _tip(day):
