@@ -28,6 +28,19 @@ Fixes and improvements toward this standard never need approval.
 
 Claude implements its own ideas for marketing and the site without asking, and always tells Heavy what it did (daily report, site log or phone note) so he can say no and have it undone. Always Heavy's, never a robot's: agreements and contracts, money of any kind, partnerships, offers, and adding music or bands to HeavyMusix Radio or the Radio Show (Heavy reviews every song and band first; robots may only queue songs to his private review playlist).
 
+## Decision test (owner, Dec 20, 2026: "decisions are made by will they be beneficial to HeavyMusix and AZMusix")
+
+Every idea, change, post, message and robot decision must pass all of these before it happens. If any answer is no, don't do it (or log why on the After-launch list):
+
+1. **Legal and moral?** No copyright risk, no false claims, no spam, nothing that breaks a platform's rules or our own (Real music only, No hate, We say only what's true).
+2. **Professional?** Would a respected music brand put its name on it? Fun and goofy is fine; sloppy, cheap-looking or silly for its own sake is not.
+3. **Good for us, the bands and the fans?** All three, not one at the expense of another.
+4. **Adds real value?** It solves a real problem or gives people something they'll use, not just "more stuff".
+5. **Helps us grow?** More listeners, visitors, email sign-ups, followers, band trust or reputation, shown by the numbers where we have them.
+6. **Return on investment, short and long term?** Weigh the cost (time, robot runs, API allowance, Heavy's attention, any risk) against what it brings now and how it builds toward HeavyMusix and AZMusix earning money long term (audience, trust, brand, future merch, Bloodline, label and AZMusix services). Prefer the cheapest thing that moves the numbers; drop what costs more than it returns.
+
+Log the short reason in the change's log line (growth_log.json, site_log.json or press_desk.json) so Heavy can see why it passed.
+
 ## Feature hold until launch (owner, Dec 10, 2026: "We are adding too much now")
 
 Until HeavyMusix launches, **no new pages, tools or features** on the site. Still allowed: fixes, polish, accessibility, speed, and the robots' normal daily content (news, shows, band pages, videos, song years, tips, health checks). Every new idea (yours or the owner's) is captured, dated, on the "After launch" list in Road to Launch instead of being built; at launch the owner and Claude pick from it and roll them out a few at a time. Home page: the owner tried look 1, "Stage first", live on Dec 10, 2026 and switched back the same night ("I like the old home page"): keep today's home page. Look 1 stays only as a preview (preview/home-a.html). Still parked, the Song of the Week fan vote, and licensed band photos. This hold overrides the "Standing permission" for new features, not for fixes.
