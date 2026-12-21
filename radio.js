@@ -656,7 +656,16 @@
      once per visitor). scripts/visitor_stats.py adds them up: blocks x 0.5 = listening hours; hours / 24 = average
      listeners at any moment, the number the own-stream switch and label talks need. */
   var listenStarted = false, listenSecs = 0, listenTimer = null;
+  function notCounted(){
+    // Owner, Dec 20, 2026: "Don't include me or the bots". His browsers carry skipgc (no-count.html) and his home IP
+    // is ignored by GoatCounter; robots (automated browsers) are skipped here too, on top of GoatCounter's own bot filter.
+    try { if (localStorage.getItem('skipgc') === 't') return true; } catch (x) {}
+    var n = navigator || {};
+    return !!(n.webdriver || window.Cypress || window.__nightmare || window.callPhantom || window._phantom ||
+              /bot|crawl|spider|headless|lighthouse|preview/i.test(n.userAgent || ''));
+  }
   function trackListening(){
+    if (notCounted()) return;
     if (!listenStarted){ listenStarted = true; gcEvent('listen-start'); }
     if (listenTimer) return;
     listenTimer = setInterval(function(){
