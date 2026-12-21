@@ -14,10 +14,11 @@ SITE = "https://heavymusix.com/"
 AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 today = now.date().isoformat()
-slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "evening")
-# GitHub's timers can start hours late: a timed start only posts inside its window (8 AM-1 PM, or after 5 PM Arizona),
-# so an evening start that arrives before dawn doesn't send the morning story early. Starts by hand always go ahead.
-if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not (8 <= now.hour < 13 or now.hour >= 17):
+slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "afternoon" if now.hour < 17 else "evening")
+# GitHub's timers can start hours late: a timed start only posts inside its windows (morning 8 AM-1 PM, afternoon
+# 1-5 PM, evening after 5 PM Arizona), so an evening start that arrives before dawn doesn't send the morning story early.
+# Starts by hand always go ahead.
+if os.getenv("GITHUB_EVENT_NAME") == "schedule" and not (now.hour >= 8):
     print(f"Late timer ({now:%H:%M} Arizona), outside the posting windows. Nothing to do."); sys.exit(0)
 
 
@@ -57,6 +58,9 @@ item["link"] = social_plan.link(item, "facebook")
 key = f"{today}-{slot}"
 posted = load("social/posted.json", {})
 done = posted.get(key, {})
+# Afternoon slot (owner, Dec 20, 2026: "post as much as possible" without looking spammy): a third post only where
+# more posts a day help (Threads, Facebook, Bluesky, Discord). Instagram stays at 2 a day and TikTok is posted by hand.
+SKIP = {"instagram", "tiktok"} if slot == "afternoon" else set()
 
 
 def call(url, data):
@@ -221,7 +225,7 @@ if os.getenv("THREADS_TOKEN") and "threads" not in done:
         results["threads_error"] = str(e)[:300]
 
 # ---------- Instagram (needs a picture)
-if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and "instagram" not in done:
+if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and "instagram" not in done and "instagram" not in SKIP:
     cap = social_plan.caption(item, "instagram") + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
     base = f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}"
     tok = os.environ["META_PAGE_TOKEN"]
@@ -340,7 +344,7 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
 # ---------- TikTok (owner, Dec 19, 2026): the same 12-second video, uploaded as a file. Needs the one-time
 # connect (social/tiktok.enc) and TIKTOK_CLIENT_SECRET. Until TikTok approves the app it only allows private
 # posts, so the post is skipped and reported as waiting, not as an error.
-if os.getenv("TIKTOK_CLIENT_SECRET") and os.path.exists("social/tiktok.enc") and "tiktok" not in done and vid:
+if os.getenv("TIKTOK_CLIENT_SECRET") and os.path.exists("social/tiktok.enc") and "tiktok" not in done and "tiktok" not in SKIP and vid:
     try:
         import tiktok
         cap = social_plan.caption(item, "tiktok")

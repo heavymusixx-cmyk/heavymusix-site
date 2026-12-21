@@ -61,3 +61,9 @@ Judge every change by site visits and email sign-ups, not likes.
 ## This week
 
 (Filled in by the weekly growth deep dive.)
+
+## Posting rhythm (owner, Dec 20, 2026: "post as much as possible ... so we don't look desperate, spamming")
+- Threads, Facebook, Bluesky (and Discord once it opens): 3 a day (8:41 AM news, 1:41 PM afternoon post, 5:41 PM evening post).
+- Instagram: 2 a day (morning and evening), plus the collab invite on Reels. More feed posts a day cut reach per post there.
+- YouTube Shorts: the evening video. TikTok: 1-2 a day, scheduled from Heavy's Chrome after his yes.
+- Never the same kind of post twice in one day; the worldwide shows post at most 3 times a week. If reach per post drops for two weeks after a change, cut back.

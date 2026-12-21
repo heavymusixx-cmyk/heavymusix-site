@@ -155,7 +155,7 @@ def _tip(day):
     tips = js("tips.js", "TIPS")
     if not tips:
         return None
-    t = tips[day.isocalendar()[1] * 3 % len(tips)]
+    t = tips[day.toordinal() * 3 % len(tips)]   # a different tip each day it is used
     return {"kicker": "Tip for bands", "big": clip(t["title"], 60), "body": first_sentence(t["text"], 230),
             "hook": "🎸 TIP FOR BANDS 🎸", "text": f"Tip for bands: {t['title']}\n\n{clip(t['text'], 330)}",
             "ask": "Bands: what's the best advice you ever got? 👇", "page": "series.html",
@@ -212,6 +212,14 @@ def plan(day, slot):
     wd = day.weekday()   # Mon=0
     if slot == "morning":
         order = [lambda: _news(day), lambda: _history(day)]
+    elif slot == "afternoon":
+        # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,
+        # Fri bands, Sat history question, Sun email).
+        # The worldwide shows post runs at most 3 times a week in all (here Tue; evenings Mon and Thu).
+        order = {0: [lambda: _tip(day)], 1: [lambda: _hub(day)], 2: [lambda: dict(PROMOS["radio"])],
+                 3: [lambda: _tip(day)], 4: [lambda: dict(PROMOS["email"])], 5: [lambda: _tip(day)],
+                 6: [lambda: dict(PROMOS["bands"])]}[wd]
+        order += [lambda: dict(PROMOS["radio"])]
     else:
         order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],
                  3: [lambda: _hub(day)], 4: [lambda: dict(PROMOS["bands"])],
@@ -254,6 +262,6 @@ def dm_live():
 if __name__ == "__main__":
     import sys
     d = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.date.today()
-    for s in ("morning", "evening"):
+    for s in ("morning", "afternoon", "evening"):
         it = plan(d, s)
         print(f"=== {d:%a %b %d} {s}: {it['kicker']} | {it['big']}\n{caption(it, 'instagram')}\n")
