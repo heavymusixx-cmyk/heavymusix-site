@@ -1114,3 +1114,15 @@ print(f"Built {len(news)} stories, {sum(1 for p, _ in pages if p.startswith('ban
 
 if OG_FORCE:   # every share picture is now in the current style
     open(_og_mark, "w").close()
+
+# Menu check (owner, Dec 21, 2026: "Don't forget the hamburger adjustments when you make changes"): every hand-made page
+# must carry the same hamburger menu as index.html (only the "current page" highlight may differ). Prints a warning to fix.
+def _menu_of(t):
+    i, j = t.find('<nav class="main"'), t.find("</nav>")
+    return re.sub(r' class="on" aria-current="page"| class="navhot on"', "", t[i:j]).replace('class="navhot on"', 'class="navhot"') if i >= 0 and j > i else None
+_ref = _menu_of(open("index.html", encoding="utf-8").read())
+_off = [f for f in sorted(os.listdir(".")) + ["radio/index.html", "article.html"]
+        if f.endswith(".html") and os.path.exists(f) and not f.startswith("google")
+        and (lambda m: m is not None and m != _ref)(_menu_of(open(f, encoding="utf-8").read()))]
+if _off:
+    print("WARNING: hamburger menu differs from index.html on:", ", ".join(_off))
