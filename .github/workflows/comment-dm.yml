@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: "23 * * * *"
   push:
-    paths: ["scripts/comment_dm.py", ".github/workflows/comment-dm.yml"]
+    paths: ["scripts/comment_dm.py", "scripts/comment_inbox.py", "social/comment_replies.json", ".github/workflows/comment-dm.yml"]
   workflow_dispatch: {}
 
 permissions:
@@ -26,11 +26,17 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841476290685506' }}   # @heavymusix (not secret)
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 scripts/comment_dm.py
+      - name: Fan comment inbox (collect new comments, post queued replies)
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID || '17841476290685506' }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 scripts/comment_inbox.py both
       - name: Remember who got a DM
         run: |
           git config user.name "HeavyMusix Social Bot"
           git config user.email "social-bot@users.noreply.github.com"
-          git add social/comment_dm.json
+          git add social/comment_dm.json social/comments_inbox.json social/comment_replies.json
           if ! git diff --cached --quiet; then
             git commit -m "Social: comment DMs $(date -u '+%F %H:%M')"
             for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
