@@ -1,0 +1,49 @@
+name: YouTube setup
+
+# YouTube and YouTube Music setup (owner, Dec 20, 2026: "get yt set up right organized ... smaller playlist is fine
+# but we have a main player 24/7"). scripts/yt_setup.py: the 24/7 playlist's title and description, the channel
+# description, and the small "Fresh Adds" playlist. Never touches the 24/7 playlist's songs or order.
+on:
+  schedule:
+    - cron: "10 7 * * 6"   # Fri 11:10 PM Pacific / Arizona: after the day's reshuffle and Short, before YouTube's quota resets
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the YouTube tools
+        run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi
+      - name: Sign in as HeavyMusix (from the YT_TOKEN secret)
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
+          printf '%s' "$YT_TOKEN" > rotator/token.json
+      - name: Set up YouTube
+        run: python scripts/yt_setup.py --apply
+      - name: Remove the sign-in file
+        if: always()
+        run: rm -f rotator/token.json rotator/client_secret.json
+      - name: Save what was done
+        if: always()
+        run: |
+          git config user.name "HeavyMusix"
+          git config user.email "heavymusixx@gmail.com"
+          git add social/youtube_setup.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nothing to save."; else
+            git commit -m "YouTube setup $(date -u '+%F')"
+            git pull --rebase
+            git push
+          fi

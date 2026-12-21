@@ -1,0 +1,160 @@
+"""YouTube and YouTube Music setup for HeavyMusix (owner, Dec 20, 2026: "Get me noticed on YouTube and YouTube music.
+Do what it needs to be done to get views" ... "get yt set up right organized ... smaller playlist is fine but we have a
+main player 24/7").
+
+What it does (safe to run again; it only changes what is different):
+  1. The 24/7 playlist HeavyMusix Radio (rotator/playlist.txt): sets a searchable title and description and keeps it
+     public. It NEVER adds, removes or reorders songs there; the daily reshuffle robot owns the songs and order.
+  2. The channel: description and keywords (no genre labels; worldwide; real music only).
+  3. "HeavyMusix Radio: Fresh Adds", a small public playlist: the 20 newest songs added to HeavyMusix Radio
+     (one per band), from rotator/playlist_items.json. Refreshed weekly by the "YouTube setup" workflow.
+  4. Tries to put the 24/7 playlist and Fresh Adds on the channel's home page (YouTube may refuse this through the
+     API; that is reported, never fatal).
+Quota: about 300 units plus 50 per song changed in Fresh Adds. The workflow runs late Friday night Pacific, after the
+day's reshuffle and Short, so it never takes quota the 24/7 playlist needs.
+Sign-in: rotator/token.json written from the YT_TOKEN secret, the same as the reshuffle robot.
+Writes social/youtube_setup.json with what it did."""
+import json, os, sys, datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "rotator"))
+import playlist_rotator as R
+
+SITE = "https://heavymusix.com"
+MAIN_TITLE = "HeavyMusix Radio: Metal 24/7, Worldwide"
+MAIN_DESC = (
+    "HeavyMusix Radio: free metal, 24/7. Heavy hitters and new bands from around the world, all in one playlist, "
+    "with new songs added every week.\n\n"
+    "Press Play, not Shuffle: our order keeps bands spaced out so you hear a different band every song.\n\n"
+    "Real music only: every song is written and played by real people. No AI music, no hate.\n\n"
+    "Free metal news, metal shows in your city worldwide, band pages and tips for bands: " + SITE + "\n\n"
+    "Where every Band and MetalHead belongs.")
+FRESH_TITLE = "HeavyMusix Radio: Fresh Adds"
+FRESH_DESC = (
+    "The 20 newest songs added to HeavyMusix Radio, one per band, updated every week. Hear them all, then keep going "
+    "on the full 24/7 playlist: HeavyMusix Radio: Metal 24/7, Worldwide.\n\n"
+    "Real music only. Free metal radio, news and shows in your city worldwide: " + SITE)
+CHANNEL_DESC = (
+    "HeavyMusix: free metal radio 24/7, metal news from around the world, and metal shows in your city, worldwide. "
+    "Daily metal news and metal history Shorts, plus the HeavyMusix Radio playlist that never stops.\n\n"
+    "Real music only (no AI music) and no hate. Where every Band and MetalHead belongs.\n\n"
+    "Listen free and find your shows: " + SITE)
+KEYWORDS = 'HeavyMusix "metal radio" "metal news" "metal shows" "heavy metal" MetalHead "metal history" "new metal"'
+FRESH_N = 20
+
+
+def fresh_songs():
+    data = json.load(open(os.path.join(ROOT, "rotator", "playlist_items.json"), encoding="utf-8"))
+    cat = {c["v"]: c for c in json.load(open(os.path.join(ROOT, "show", "catalog.json"), encoding="utf-8"))}
+    ok = [s for s in data.get("songs", []) if s.get("privacy") == "public" and s.get("embeddable") and not s.get("age")
+          and not s.get("blocked") and s.get("added")]
+    ok.sort(key=lambda s: s["added"], reverse=True)
+    out, bands = [], set()
+    for s in ok:
+        band = (cat.get(s["v"], {}).get("b") or s.get("c", "")).lower()
+        if band in bands:
+            continue
+        bands.add(band); out.append(s["v"])
+        if len(out) >= FRESH_N:
+            break
+    return out
+
+
+def main():
+    apply = "--apply" in sys.argv
+    report = {"run_utc": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), "apply": apply, "done": [], "errors": []}
+    yt = R.youtube_client(scheduled=True)
+    main_id = R.extract_id(open(R.LINK_FILE).read())
+
+    # 1. The 24/7 playlist: title, description, public. Songs untouched.
+    try:
+        p = yt.playlists().list(part="snippet,status", id=main_id).execute()["items"][0]
+        sn, st = p["snippet"], p["status"]
+        if sn.get("title") != MAIN_TITLE or sn.get("description") != MAIN_DESC or st.get("privacyStatus") != "public":
+            body = {"id": main_id, "snippet": {"title": MAIN_TITLE, "description": MAIN_DESC,
+                                               "defaultLanguage": sn.get("defaultLanguage", "en")},
+                    "status": {"privacyStatus": "public"}}
+            if apply:
+                yt.playlists().update(part="snippet,status", body=body).execute()
+            report["done"].append(f"24/7 playlist: title/description set (was '{sn.get('title')}')")
+        else:
+            report["done"].append("24/7 playlist already set")
+    except Exception as e:
+        report["errors"].append(f"24/7 playlist: {str(e)[:200]}")
+
+    # 2. Channel description and keywords.
+    chan_id = None
+    try:
+        c = yt.channels().list(part="brandingSettings,id", mine=True).execute()["items"][0]
+        chan_id = c["id"]
+        ch = c.get("brandingSettings", {}).get("channel", {})
+        if ch.get("description") != CHANNEL_DESC or ch.get("keywords") != KEYWORDS:
+            ch.update({"description": CHANNEL_DESC, "keywords": KEYWORDS})
+            if apply:
+                yt.channels().update(part="brandingSettings",
+                                     body={"id": chan_id, "brandingSettings": {"channel": ch}}).execute()
+            report["done"].append("channel description and keywords set")
+        else:
+            report["done"].append("channel already set")
+    except Exception as e:
+        report["errors"].append(f"channel: {str(e)[:200]}")
+
+    # 3. Fresh Adds playlist.
+    fresh_id = None
+    try:
+        mine, tok = [], None
+        while True:
+            r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+            mine += r["items"]; tok = r.get("nextPageToken")
+            if not tok:
+                break
+        hit = [p for p in mine if p["snippet"]["title"] == FRESH_TITLE]
+        if hit:
+            fresh_id = hit[0]["id"]
+        elif apply:
+            fresh_id = yt.playlists().insert(part="snippet,status", body={
+                "snippet": {"title": FRESH_TITLE, "description": FRESH_DESC, "defaultLanguage": "en"},
+                "status": {"privacyStatus": "public"}}).execute()["id"]
+            report["done"].append("Fresh Adds playlist created")
+        want = fresh_songs()
+        report["fresh_songs"] = want
+        if fresh_id:
+            have = R.fetch_items(yt, fresh_id)
+            have_v = [h["snippet"]["resourceId"]["videoId"] for h in have]
+            if have_v != want:
+                if apply:
+                    for h in have:                                  # simplest exact order: clear, then add in order
+                        yt.playlistItems().delete(id=h["id"]).execute()
+                    for v in want:
+                        yt.playlistItems().insert(part="snippet", body={"snippet": {
+                            "playlistId": fresh_id, "resourceId": {"kind": "youtube#video", "videoId": v}}}).execute()
+                report["done"].append(f"Fresh Adds filled with {len(want)} songs")
+            else:
+                report["done"].append("Fresh Adds already current")
+        report["fresh_playlist"] = f"https://music.youtube.com/playlist?list={fresh_id}" if fresh_id else ""
+    except Exception as e:
+        report["errors"].append(f"Fresh Adds: {str(e)[:200]}")
+
+    # 4. Channel home page sections (best effort).
+    try:
+        secs = yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
+        shown = {pid for s in secs for pid in s.get("contentDetails", {}).get("playlists", [])}
+        for pos, pid in enumerate([main_id, fresh_id]):
+            if pid and pid not in shown:
+                if apply:
+                    yt.channelSections().insert(part="snippet,contentDetails", body={
+                        "snippet": {"type": "singlePlaylist", "position": pos},
+                        "contentDetails": {"playlists": [pid]}}).execute()
+                report["done"].append(f"home page section added for {pid}")
+    except Exception as e:
+        report["errors"].append(f"home page sections (YouTube may not allow this through the API; set by hand): {str(e)[:160]}")
+
+    report["main_playlist"] = f"https://music.youtube.com/playlist?list={main_id}"
+    print(json.dumps(report, indent=1))
+    if apply:
+        json.dump(report, open(os.path.join(ROOT, "social", "youtube_setup.json"), "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
