@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T07:05+00:00",
+ "updated": "2026-12-21T18:42+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 6
+   "posts": 7
   },
   "facebook": {
    "followers": 0,
@@ -14,8 +14,8 @@
   },
   "youtube": {
    "subscribers": 5,
-   "views": 1328,
-   "videos": 3
+   "views": 1348,
+   "videos": 4
   }
  },
  "errors": [
@@ -26,14 +26,71 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "Nv2FMRRY5xQ",
+   "when": "2026-12-21T15:45:00Z",
+   "kind": "short",
+   "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
+   "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122102124723589764",
+   "when": "2026-12-21T15:44:47+0000",
+   "kind": "post",
+   "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
+   "link": "https://www.facebook.com/reel/1728376449074614/",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17965037148293751",
+   "when": "2026-12-21T15:44:20+0000",
+   "kind": "reels",
+   "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
+   "link": "https://www.instagram.com/reel/DhN0_gWAfB2/",
+   "likes": 0,
+   "comments": 0,
+   "views": 6,
+   "reach": 5,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3675,
+   "ig_reels_video_view_total_time": 22053
+  },
+  {
+   "platform": "threads",
+   "id": "18006646793812905",
+   "when": "2026-12-21T15:43:28+0000",
+   "kind": "video",
+   "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
+   "link": "https://www.threads.com/@heavymusix/post/DhN042Uuhgy",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "_9o_hvPWXwQ",
    "when": "2026-12-21T05:26:27Z",
    "kind": "short",
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 2,
-   "likes": 0,
+   "views": 7,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -44,8 +101,8 @@
    "text": "Free weekly email: Join the family #Shorts",
    "link": "https://youtube.com/shorts/yrZ-Xl-wJC8",
    "privacy": "public",
-   "views": 3,
-   "likes": 0,
+   "views": 5,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -71,13 +128,13 @@
    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/",
    "likes": 1,
    "comments": 1,
-   "views": 24,
-   "reach": 19,
+   "views": 25,
+   "reach": 21,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7916,
-   "ig_reels_video_view_total_time": 158335
+   "ig_reels_avg_watch_time": 7329,
+   "ig_reels_video_view_total_time": 161240
   },
   {
    "platform": "threads",
@@ -86,7 +143,7 @@
    "kind": "video",
    "text": "📬 THE HEAVYMUSIX EMAIL 📬\n\nOne email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Uns",
    "link": "https://www.threads.com/@heavymusix/post/DhMN69EysiO",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -116,13 +173,13 @@
    "link": "https://www.instagram.com/reel/DhLQMhICVfX/",
    "likes": 0,
    "comments": 0,
-   "views": 20,
-   "reach": 11,
+   "views": 29,
+   "reach": 20,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 9005,
-   "ig_reels_video_view_total_time": 135076
+   "ig_reels_avg_watch_time": 6189,
+   "ig_reels_video_view_total_time": 154742
   },
   {
    "platform": "threads",
@@ -131,7 +188,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
    "link": "https://www.threads.com/@heavymusix/post/DhLQF_hhSiE",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -146,7 +203,7 @@
    "text": "On this day: 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1332,
+   "views": 1335,
    "likes": 16,
    "comments": 2
   },

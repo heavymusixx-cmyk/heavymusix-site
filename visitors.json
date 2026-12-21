@@ -156,6 +156,54 @@
   "signup_clicks_by_page": {},
   "follow_opens": 0,
   "follow_taps": {},
-  "song_shares": 0
+  "song_shares": 0,
+  "top_referrers": [
+   {
+    "name": "www.facebook.com",
+    "visitors": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 6
+   },
+   {
+    "name": "heavymusix.com",
+    "visitors": 5
+   },
+   {
+    "name": "heavymusix.com/index.html",
+    "visitors": 3
+   },
+   {
+    "name": "YouTube",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 2
+   },
+   {
+    "name": "www.bing.com",
+    "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/metal-shows.html",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 49
+   },
+   {
+    "name": "Ireland",
+    "visitors": 3
+   }
+  ]
  }
 ]

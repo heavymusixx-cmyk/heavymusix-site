@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:05 Arizona",
+ "updated": "2026-12-21 11:42 Arizona",
  "summary": {
   "visitors_last_7_days": 75,
   "listening_hours_last_7_days": 0,
@@ -34,7 +34,7 @@
     "now": 5
    },
    "youtube_views": {
-    "now": 1328
+    "now": 1348
    },
    "email_subscribers": {
     "now": 2
@@ -51,43 +51,43 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 3,
-    "views": 1337,
-    "interactions": 18,
-    "views_per_post": 445.7,
-    "interactions_per_post": 6.0
+    "posts": 4,
+    "views": 1371,
+    "interactions": 21,
+    "views_per_post": 342.8,
+    "interactions_per_post": 5.25
    },
    "type:history": {
     "posts": 5,
-    "views": 1353,
+    "views": 1356,
     "interactions": 18,
-    "views_per_post": 270.6,
+    "views_per_post": 271.2,
     "interactions_per_post": 3.6
    },
    "platform:instagram": {
-    "posts": 5,
-    "views": 120,
+    "posts": 6,
+    "views": 136,
     "interactions": 8,
-    "views_per_post": 24.0,
-    "interactions_per_post": 1.6
+    "views_per_post": 22.7,
+    "interactions_per_post": 1.33
    },
    "type:shows": {
-    "posts": 10,
-    "views": 113,
-    "interactions": 6,
-    "views_per_post": 11.3,
-    "interactions_per_post": 0.6
+    "posts": 14,
+    "views": 162,
+    "interactions": 8,
+    "views_per_post": 11.6,
+    "interactions_per_post": 0.57
    },
    "type:email": {
     "posts": 4,
-    "views": 32,
-    "interactions": 2,
-    "views_per_post": 8.0,
-    "interactions_per_post": 0.5
+    "views": 36,
+    "interactions": 3,
+    "views_per_post": 9.0,
+    "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 7,
-    "views": 41,
+    "posts": 8,
+    "views": 47,
     "interactions": 0,
     "views_per_post": 5.9,
     "interactions_per_post": 0.0
@@ -100,7 +100,7 @@
     "interactions_per_post": 0.0
    },
    "platform:facebook": {
-    "posts": 9,
+    "posts": 10,
     "views": 4,
     "interactions": 0,
     "views_per_post": 0.4,
@@ -110,7 +110,7 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1332,
+    "views": 1335,
     "text": "On this day: 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
@@ -128,15 +128,15 @@
    },
    {
     "platform": "instagram",
-    "views": 24,
-    "text": "📬 THE HEAVYMUSIX EMAIL 📬 One email a week, every Tuesday morning: metal shows, t",
-    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/"
+    "views": 29,
+    "text": "🚨 METAL NEWS 🚨 Primus book a 14-date spring 2027 US tour with Amigo The Devil, i",
+    "link": "https://www.instagram.com/reel/DhLQMhICVfX/"
    },
    {
     "platform": "instagram",
-    "views": 20,
-    "text": "🚨 METAL NEWS 🚨 Primus book a 14-date spring 2027 US tour with Amigo The Devil, i",
-    "link": "https://www.instagram.com/reel/DhLQMhICVfX/"
+    "views": 25,
+    "text": "📬 THE HEAVYMUSIX EMAIL 📬 One email a week, every Tuesday morning: metal shows, t",
+    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/"
    }
   ]
  },
@@ -169,7 +169,7 @@
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 5,
-   "youtube_views": 1328,
+   "youtube_views": 1348,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
