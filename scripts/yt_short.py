@@ -60,8 +60,11 @@ def short_title(item):
 
 title = short_title(item)
 RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
-desc = (f"🎧 Free metal 24/7, HeavyMusix Radio: {RADIO}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
-        f"{social_plan.PITCH}\n\n{credit}\n\n{item['tags']}").strip()
+# Dec 21, 2026: Shorts are ~98% of all our views but sent 2 visitors a day, and the first line sent viewers to the
+# YouTube playlist instead of our site (where listeners, sign-ups and shows are counted). First line = the site now.
+SITE = "https://heavymusix.com/?utm_source=youtube&utm_medium=short&utm_campaign=autopost"
+desc = (f"🎧 Free metal radio 24/7 + metal shows near you: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
+        f"{social_plan.PITCH}\nAlso on YouTube Music: {RADIO}\n\n{credit}\n\n{item['tags']}").strip()
 
 try:
     from google.oauth2.credentials import Credentials

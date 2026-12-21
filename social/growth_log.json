@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-21",
+  "change": "YouTube Shorts: first line of every description now points to heavymusix.com (with tracking), the YouTube Music playlist moved lower. Growth playbook 'This week' filled with the first real numbers: history beats promos, real photos beat robot cards, Facebook shares send the most visitors, views aren't converting yet.",
+  "why": "Shorts are ~85% of our views but sent 2 visitors on Dec 20; plays on the YouTube playlist never count as HeavyMusix listeners, which the own-stream and label plans need. Reverses the Dec 20 playlist-on-top choice. Decision test: honest, free, aimed at visits, listeners and sign-ups; #7: our biggest audience was being handed to another site.",
+  "undo": "git revert the 'Growth: Shorts link to the site' commit",
+  "check_next": "top_referrers 'YouTube' count over the next 7 days vs 2/day"
+ },
+ {
   "date": "2026-12-20",
   "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
   "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",

@@ -60,7 +60,20 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
-(Filled in by the weekly growth deep dive.)
+Dec 21, 2026 (first real numbers, Dec 14-20; small sample, re-check Sunday):
+- **Views don't turn into visits yet.** ~1,550 post views in 14 days, ~30 site visitors a day. YouTube Shorts are ~85% of
+  all views (one "On this day" history Short: 1,335) but sent 2 visitors on Dec 20. Fixed: the Short's first line now
+  points to heavymusix.com (it pointed to the YouTube playlist). Every video ends on one spoken/on-screen reason to visit.
+- **Facebook sends the most visitors** (10 of 31 on Dec 20) even with tiny post reach: shares from real people's
+  profiles work. Keep the site link in every Facebook post; Heavy sharing a post from his own profile is worth it.
+- **History wins, promos lose.** History posts: ~270 views each; news ~1; site promos 5-30. Lead with history and
+  "on this day" on YouTube and Instagram; fold the promo into a history/news post's last line instead of a promo post.
+- **Real people beat robot cards.** The Meet & Greet photo post was our best on Threads (55) and Instagram (49).
+  Ask Heavy for one real photo or 10-second phone clip a week (a show, a record, his setup); post it as is.
+- **Email:** sign-ups were 0 because the form sent people off-site and only the menu offered it. Fixed Dec 21: form in
+  a box on newsletter.html (radio keeps playing) and an email tile on all 541 story/band/history pages. Judge by
+  signup-click/* vs email_subscribers in the scorecard.
+- **Where visitors come from** is now in reports visitors.json (top_referrers, top_countries): read it before changing posts.
 
 ## Posting rhythm (owner, Dec 20, 2026: "post as much as possible ... so we don't look desperate, spamming")
 - Threads, Facebook, Bluesky (and Discord once it opens): 3 a day (8:41 AM news, 1:41 PM afternoon post, 5:41 PM evening post).
