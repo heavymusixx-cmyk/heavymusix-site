@@ -461,6 +461,93 @@ eps = load_json("show/episodes.json", {}).get("episodes", [])
 live = [e for e in eps if e.get("status") == "live"]
 where = lambda b: ", ".join(x for x in (b.get("city"), b.get("region"), b.get("country")) if x)
 fresh_dir("bands")
+# Show and club helpers (used by band pages, Arizona shows and the worldwide shows)
+VENUES = js_data("venues.js", "VENUES") if os.path.exists("venues.js") else {}
+
+def age_html(show, short=False):
+    """Age limit pill (owner, Dec 20, 2026). Only from the show's own listing or the venue's own policy; unknown says so."""
+    a = (show or {}).get("age", "")
+    if a:
+        return f'<span class="sage" title="Age limit for this show">{esc(a)}</span>'
+    return ('<span class="sage unk" title="The venue hasn\'t posted an age limit for this show yet">'
+            + ("Age: not posted" if short else "Age limit not posted yet") + "</span>")
+
+
+def show_rows(lst):
+    if not lst:
+        return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
+    return '<ul class="morenews">' + "".join(
+        f'<li class="srow" data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
+        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{age_html(s)}{venue_html(s["venue"], s)}</li>'
+        for s in lst) + "</ul>"
+
+
+def show_badge(date):
+    """Tonight / This weekend badge (owner, Dec 1, 2026), same rules as showWeekendSoon() in shows.js."""
+    d = datetime.date.fromisoformat(date)
+    days = (d - TODAY).days
+    if days == 0:
+        return '<span class="sbadge">Tonight</span>'
+    if 0 < days <= 6 and d.weekday() in (4, 5, 6):
+        return '<span class="sbadge wk">This weekend</span>'
+    return ""
+
+
+def calendar_html(s):
+    """Add to calendar: an all-day Google Calendar event (same as calendarLink() in venues.js). s["where"], if given,
+    is the full place for shows outside Arizona ("Las Vegas, NV")."""
+    d = datetime.date.fromisoformat(s["date"])
+    url = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + quote(f'{s["bands"]} at {s["venue"]}', safe="")
+           + f'&dates={d:%Y%m%d}/{d + datetime.timedelta(days=1):%Y%m%d}&location=' + quote(f'{s["venue"]}, ' + (s.get("where") or f'{s["city"]}, AZ'), safe="")
+           + "&details=" + quote("Found on HeavyMusix: https://heavymusix.com/arizona-metal-shows.html", safe=""))
+    return (f'<a class="vcal" href="{url}" target="_blank" rel="noopener" aria-label="Add {esc(s["bands"])} at {esc(s["venue"])} '
+            f'to Google Calendar (opens in a new tab)">&#43; Add to calendar</a>')
+
+
+def venue_html(name, show=None):
+    """Address, tap-to-call, Directions and Add to calendar (same markup as venueDetails() in venues.js)."""
+    v = VENUES.get(name)
+    cal = calendar_html(show) if show else ""
+    if not v:
+        return f'<span class="vlinks">{cal}</span>' if cal else ""
+    full = f'{v["address"]}, {v["city"]}, AZ {v.get("zip", "")}'.strip()
+    maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{name}, {full}", safe="")
+    call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
+            if v.get("phone") else "")
+    comm = f'<span class="vaddr vcomm">On {esc(v["community"])} land</span>' if v.get("community") else ""
+    comm += f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
+    return (f'<details class="vdet"><summary>Club info</summary><span class="vname">{esc(name)}</span><span class="vaddr">{esc(full)}</span>{comm}<span class="vlinks">{call}'
+            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
+
+
+# Clubs outside Arizona (owner, Dec 20, 2026: "click the date and band or vice versa and club data comes up"):
+# show/venues_world.json {"<Venue> | <City, ST or City, Country>": {"address", "phone", "kids", "src": [..]}}, each detail
+# confirmed on the venue's own site plus one more source by the nightly world-shows task. Never guessed.
+WVENUES = load_json("show/venues_world.json", {})
+
+
+def world_venue_html(venue, place, show):
+    """Club info for any show: Arizona clubs from venues.js, others from venues_world.json, else a map search."""
+    if not venue:
+        return ""
+    if place.endswith(", AZ") and VENUES.get(venue):
+        return venue_html(venue, dict(show, venue=venue, city=place[:-4]))
+    v = WVENUES.get(f"{venue} | {place}") or {}
+    cal = calendar_html(dict(show, venue=venue, where=place))
+    if v.get("address"):
+        full = f'{v["address"]}'
+        maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{venue}, {full}", safe="")
+        call = (f'<a class="vcall" href="tel:{esc(re.sub(r"[^0-9+]", "", v["phone"]))}" aria-label="Call {esc(venue)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
+                if v.get("phone") else "")
+        kids = f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
+        return (f'<details class="vdet"><summary>Club info</summary><span class="vname">{esc(venue)}</span><span class="vaddr">{esc(full)}</span>{kids}<span class="vlinks">{call}'
+                f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(venue)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
+    maps = "https://www.google.com/maps/search/?api=1&query=" + quote(f"{venue}, {place}", safe="")
+    return (f'<details class="vdet"><summary>Club info</summary><span class="vname">{esc(venue)}</span><span class="vaddr">{esc(place)}</span>'
+            f'<span class="vaddr vnote">We haven\'t checked this club\'s address and phone yet. The map finds it for you.</span><span class="vlinks">'
+            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Find {esc(venue)} on the map (opens Google Maps in a new tab)">&#10148;&#xFE0E; Map</a>{cal}</span></details>')
+
+
 for key, b in bands.items():
     songs = [s for s in catalog if s.get("b") == key]
     if not songs:
@@ -549,7 +636,8 @@ for key, b in bands.items():
     _tour = sorted([t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()], key=lambda t: t["d"])
     tour_html = ""
     if _tour:
-        _tli = [f'<li><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span></li>' for t in _tour]
+        _tli = [f'<li class="srow"><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span>{age_html(t, short=True)}'
+                f'{world_venue_html(t.get("venue", ""), t.get("city", ""), {"date": t["d"], "bands": b["name"]})}</li>' for t in _tour]
         # Weekly UX review (Dec 2, 2026): the next 5 dates show, plus any Arizona dates (our home fans), the rest one tap away.
         _az = [bool(re.search(r'(,\s*AZ\b|Arizona)', t.get("city") or "")) for t in _tour]
         _show = [li for i, li in enumerate(_tli) if i < 5 or _az[i]]
@@ -641,67 +729,11 @@ for e in live:
     pages.append((f"episodes/{e['n']}.html", (e.get("live") or TODAY.isoformat())[:10]))
 
 # ---------------------------------------------------------------- Arizona shows this week
-VENUES = js_data("venues.js", "VENUES") if os.path.exists("venues.js") else {}
 shows = sorted((s for s in js_data("shows.js", "SHOWS") if s["date"] >= TODAY.isoformat()),
                key=lambda s: (s["date"], s["city"]))
 week_end = (TODAY + datetime.timedelta(days=7)).isoformat()
 this_week = [s for s in shows if s["date"] < week_end]
 later = [s for s in shows if s["date"] >= week_end][:60]
-
-
-def age_html(show, short=False):
-    """Age limit pill (owner, Dec 20, 2026). Only from the show's own listing or the venue's own policy; unknown says so."""
-    a = (show or {}).get("age", "")
-    if a:
-        return f'<span class="sage" title="Age limit for this show">{esc(a)}</span>'
-    return ('<span class="sage unk" title="The venue hasn\'t posted an age limit for this show yet">'
-            + ("Age: not posted" if short else "Age limit not posted yet") + "</span>")
-
-
-def show_rows(lst):
-    if not lst:
-        return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
-    return '<ul class="morenews">' + "".join(
-        f'<li data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
-        f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{age_html(s)}{venue_html(s["venue"], s)}</li>'
-        for s in lst) + "</ul>"
-
-
-def show_badge(date):
-    """Tonight / This weekend badge (owner, Dec 1, 2026), same rules as showWeekendSoon() in shows.js."""
-    d = datetime.date.fromisoformat(date)
-    days = (d - TODAY).days
-    if days == 0:
-        return '<span class="sbadge">Tonight</span>'
-    if 0 < days <= 6 and d.weekday() in (4, 5, 6):
-        return '<span class="sbadge wk">This weekend</span>'
-    return ""
-
-
-def calendar_html(s):
-    """Add to calendar: an all-day Google Calendar event (same as calendarLink() in venues.js)."""
-    d = datetime.date.fromisoformat(s["date"])
-    url = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + quote(f'{s["bands"]} at {s["venue"]}', safe="")
-           + f'&dates={d:%Y%m%d}/{d + datetime.timedelta(days=1):%Y%m%d}&location=' + quote(f'{s["venue"]}, {s["city"]}, AZ', safe="")
-           + "&details=" + quote("Found on HeavyMusix: https://heavymusix.com/arizona-metal-shows.html", safe=""))
-    return (f'<a class="vcal" href="{url}" target="_blank" rel="noopener" aria-label="Add {esc(s["bands"])} at {esc(s["venue"])} '
-            f'to Google Calendar (opens in a new tab)">&#43; Add to calendar</a>')
-
-
-def venue_html(name, show=None):
-    """Address, tap-to-call, Directions and Add to calendar (same markup as venueDetails() in venues.js)."""
-    v = VENUES.get(name)
-    cal = calendar_html(show) if show else ""
-    if not v:
-        return f'<span class="vlinks">{cal}</span>' if cal else ""
-    full = f'{v["address"]}, {v["city"]}, AZ {v.get("zip", "")}'.strip()
-    maps = "https://www.google.com/maps/dir/?api=1&destination=" + quote(f"{name}, {full}", safe="")
-    call = (f'<a class="vcall" href="tel:+1{re.sub(r"[^0-9]", "", v["phone"])}" aria-label="Call {esc(name)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
-            if v.get("phone") else "")
-    comm = f'<span class="vaddr vcomm">On {esc(v["community"])} land</span>' if v.get("community") else ""
-    comm += f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
-    return (f'<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">{esc(full)}</span>{comm}<span class="vlinks">{call}'
-            f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
 
 
 cities = sorted({s["city"] for s in shows})

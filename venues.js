@@ -46,12 +46,30 @@ function venueDetails(name, show){
   var full = v.address + ", " + v.city + ", AZ " + (v.zip || "");
   var maps = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(name + ", " + full);
   // Address, phone and Directions sit behind one tap (owner, Dec 1, 2026: shorter pages)
-  return '<details class="vdet"><summary>Address, directions &amp; calendar</summary><span class="vaddr">' + e(full.trim()) + '</span>' +
+  return '<details class="vdet"><summary>Club info</summary><span class="vname">' + e(name) + '</span><span class="vaddr">' + e(full.trim()) + '</span>' +
     (v.community ? '<span class="vaddr vcomm">On ' + e(v.community) + ' land</span>' : '') +
     (v.kids ? '<span class="vaddr vkids">Ages: ' + e(v.kids) + '</span>' : '') + '<span class="vlinks">' +
     (v.phone ? '<a class="vcall" href="tel:+1' + v.phone.replace(/\D/g, "") + '" aria-label="Call ' + e(name) + ' at ' + e(v.phone) + '">&#9742;&#xFE0E; ' + e(v.phone) + '</a>' : '') +
     '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' + cal +
     '</span></details>';
+}
+
+/* Club info for a show anywhere in the world (owner, Dec 20, 2026: "click the date and band or vice versa and club data
+   comes up"). info = {w: "City, ST", a: checked address, p: phone, k: rules for younger fans, c: community} from
+   world-shows.js; without a checked address it says so and offers a map search. */
+function clubInfo(venue, bands, date, info){
+  info = info || {};
+  var e = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
+  if (!venue) return "";
+  var cal = calendarLink({date: date, bands: bands, venue: venue, city: info.w || "", where: info.w || ""}, e);
+  var dir = info.a ? "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(venue + ", " + info.a)
+                   : "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(venue + ", " + (info.w || ""));
+  return '<details class="vdet"><summary>Club info</summary><span class="vname">' + e(venue) + '</span><span class="vaddr">' + e(info.a || info.w || "") + '</span>' +
+    (info.c ? '<span class="vaddr vcomm">On ' + e(info.c) + ' land</span>' : '') +
+    (info.k ? '<span class="vaddr vkids">Ages: ' + e(info.k) + '</span>' : '') +
+    (info.a ? '' : '<span class="vaddr vnote">We haven\'t checked this club\'s address and phone yet. The map finds it for you.</span>') +
+    '<span class="vlinks">' + (info.p ? '<a class="vcall" href="tel:' + e(String(info.p).replace(/[^0-9+]/g, "").replace(/^(\d{10})$/, "+1$1")) + '" aria-label="Call ' + e(venue) + ' at ' + e(info.p) + '">&#9742;&#xFE0E; ' + e(info.p) + '</a>' : '') +
+    '<a class="vdir" href="' + dir + '" target="_blank" rel="noopener" aria-label="' + (info.a ? 'Directions to ' : 'Find ') + e(venue) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; ' + (info.a ? 'Directions' : 'Map') + '</a>' + cal + '</span></details>';
 }
 
 /* "Add to calendar" for one show: an all-day Google Calendar event (Dec 2, 2026). */
@@ -60,7 +78,7 @@ function calendarLink(s, e){
   n.setUTCDate(n.getUTCDate() + 1);
   var d2 = n.toISOString().slice(0, 10).replace(/-/g, "");
   var url = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(s.bands + " at " + s.venue) +
-    "&dates=" + d1 + "/" + d2 + "&location=" + encodeURIComponent(s.venue + ", " + s.city + ", AZ") +
+    "&dates=" + d1 + "/" + d2 + "&location=" + encodeURIComponent(s.venue + ", " + (s.where || s.city + ", AZ")) +
     "&details=" + encodeURIComponent("Found on HeavyMusix: https://heavymusix.com/arizona-metal-shows.html");
   return '<a class="vcal" href="' + url + '" target="_blank" rel="noopener" aria-label="Add ' + e(s.bands) + ' at ' + e(s.venue) + ' to Google Calendar (opens in a new tab)">&#43; Add to calendar</a>';
 }

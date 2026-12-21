@@ -78,6 +78,16 @@
     if (from && !h.contains(from)) window.scrollTo(0, 0);   // opened from a button lower on the page: show the panel under the banner
     var first = p.querySelector('a,button'); if (first) first.focus({preventScroll: true});
   }
+  /* Club info on tap (owner, Dec 20, 2026: "Pick a city bands show up click the date and band or vice versa and club data
+     comes up"): tapping anywhere on a show row (date, band or club name) opens or closes that show's Club info panel.
+     Links, buttons and the panel itself keep working as normal. */
+  document.addEventListener('click', function(e){
+    if (!e.target.closest || e.target.closest('a,button,input,select,summary,label,.vdet,.wrun')) return;
+    var row = e.target.closest('.srow'); if (!row) return;
+    var d = row.querySelector('details.vdet'); if (!d) return;
+    d.open = !d.open;
+    if (d.open){ var s = d.querySelector('summary'); if (s) s.focus({preventScroll: true}); }
+  });
   /* Back office (owner, Dec 20, 2026): count, with no cookies and nothing personal, how many people tap the email
      sign-up, open Follow and tap each platform, so we can see which steps turn visitors into fans. */
   document.addEventListener('click', function(e){

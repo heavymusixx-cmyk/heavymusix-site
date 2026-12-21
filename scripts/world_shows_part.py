@@ -125,24 +125,11 @@ def _w_news(city):
 W_PAGE_MIN = 3   # a city gets its own page once it has 3+ upcoming shows (thin pages hurt more than help)
 
 
-import urllib.parse
-
-
-def _w_map(r):
-    """A map and directions link for the venue (owner, Dec 20, 2026: "to see the details for clubs I can't click").
-    A maps search for the venue and city, so we never state an address we haven't checked."""
-    if not r["venue"]:
-        return ""
-    q = urllib.parse.quote(f'{r["venue"]}, {r["show"]}' + ("" if r["region"] else f', {r["country"]}'))
-    return (f' <a class="wmap" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener"'
-            f' aria-label="Map and directions to {esc(r["venue"])} (opens a new tab)">Map</a>')
-
-
 def _w_li(r):
     d = datetime.date.fromisoformat(r["d"])
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
-    return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
-            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}{_w_map(r)}</span>{age_html(r, short=True)}</li>')
+    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
+            f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}</li>')
 
 
 def _w_run_li(rs):
@@ -153,9 +140,9 @@ def _w_run_li(rs):
     span = f'{a.strftime("%b %-d")} to {b.strftime("%b %-d, %Y")}'
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
     dates = "".join(f'<li>{datetime.date.fromisoformat(x["d"]).strftime("%a, %b %-d, %Y")}{age_html(x, short=True)}</li>' for x in rs)
-    return (f'<li data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
-            f'{(" at " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}: {span}{_w_map(r)}</span>'
-            f'<details class="wrun"><summary>All {len(rs)} dates</summary><ul>{dates}</ul></details></li>')
+    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
+            f'{(" at " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}: {span}</span>'
+            f'{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}<details class="wrun"><summary>All {len(rs)} dates</summary><ul>{dates}</ul></details></li>')
 
 
 def _w_items(rows):
@@ -320,6 +307,21 @@ page("metal-shows.html", f"Metal shows near you, worldwide: {len(W_ROWS)} upcomi
 pages.append(("metal-shows.html", TODAY.isoformat()))
 
 # ---- data for the home page "Your local metal" card (next 5 shows per city)
+def _w_vinfo(r):
+    """Checked club details for the home card's Club info panel: Arizona from venues.js, others from venues_world.json."""
+    place = r["show"] if r["region"] else r["show"] + ", " + r["country"]
+    v = VENUES.get(r["venue"]) if place.endswith(", AZ") else WVENUES.get(f'{r["venue"]} | {place}')
+    out = {"w": place}
+    if v and v.get("address"):
+        out["a"] = (f'{v["address"]}, {v["city"]}, AZ {v.get("zip", "")}'.strip() if place.endswith(", AZ") else v["address"])
+        for k, kk in (("phone", "p"), ("kids", "k"), ("community", "c")):
+            if v.get(k):
+                out[kk] = v[k]
+    if r.get("age"):
+        out["g"] = r["age"]
+    return out
+
+
 def _w_card_rows(rows):
     """Next shows for the home card, a 3+ night run at one venue as one entry ("Metallica (12 nights, Jan 28 to Mar 13)")."""
     groups, out, done = {}, [], set()
@@ -332,9 +334,9 @@ def _w_card_rows(rows):
                 continue
             done.add(id(g))
             a, b = datetime.date.fromisoformat(g[0]["d"]), datetime.date.fromisoformat(g[-1]["d"])
-            out.append([r["d"], f'{r["bands"]} ({len(g)} nights, {a.strftime("%b %-d")} to {b.strftime("%b %-d")})', r["venue"]])
+            out.append([r["d"], f'{r["bands"]} ({len(g)} nights, {a.strftime("%b %-d")} to {b.strftime("%b %-d")})', r["venue"], _w_vinfo(r)])
         else:
-            out.append([r["d"], r["bands"], r["venue"]])
+            out.append([r["d"], r["bands"], r["venue"], _w_vinfo(r)])
     return out
 
 _wjs = {"cities": [[k, W_CITY[k]["show"], W_CITY[k]["country"], 1 if k in W_HAS_PAGE else 0,
