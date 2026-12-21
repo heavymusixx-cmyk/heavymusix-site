@@ -35,9 +35,9 @@ jobs:
                    "Metal is in our blood. Is it in yours? 🩸",
                    "Free metal radio. Real bands. One family. 🤘"]
           BASE = (HOOKS[now.month % len(HOOKS)] + "\n\n"
-                  "HeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place.\n\n"
+                  "HeavyMusix: free metal radio 24/7, metal news, metal shows in your city worldwide and tips for bands, all in one place.\n\n"
                   "Metal is in our blood. 🩸\n\n{link}\n\n"
-                  "#metal #heavymetal #metalhead #HeavyMusix #ArizonaMetal #metalradio")
+                  "#metal #heavymetal #metalhead #HeavyMusix #metalshows #metalradio")
           site = lambda s: f"https://heavymusix.com/?utm_source={s}&utm_medium=social&utm_campaign=promo_v9"
           path = "social/promo/posted.json"
           log = json.load(open(path)) if os.path.exists(path) else {}
