@@ -341,6 +341,7 @@ SOURCE_SITES = {
     "Billboard": "https://www.billboard.com/", "Bandcamp Daily": "https://daily.bandcamp.com/",
     "Chaoszine": "https://www.chaoszine.net/", "ThePRP": "https://www.theprp.com/",
     "Season of Mist": "https://www.season-of-mist.com/", "Metal Blade Records": "https://www.metalblade.com/",
+    "Atom Splitter PR": "https://www.atomsplitterpr.com/", "International Judo Federation": "https://www.ijf.org/",
 }
 
 

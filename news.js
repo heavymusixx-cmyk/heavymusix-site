@@ -7,6 +7,17 @@
 var NEWS = [
   {
     date: "2026-12-21",
+    tag: "News",
+    title: "Five Finger Death Punch's Zoltan Bathory becomes the first American ambassador for the International Judo Federation",
+    text: [
+      "Riffs by night, throws by day. Five Finger Death Punch founder and guitarist Zoltan Bathory has been named an official ambassador for judo by the International Judo Federation, the sport's world governing body. He is the first American ever to get the title.",
+      "IJF President Marius Vizer handed him the ambassador diploma at the federation's gala in Dushanbe, Tajikistan, held alongside the World Judo Masters. Bathory is a fourth-degree black belt in judo.",
+      "The mat has followed him on the road for years: Bathory has filled his touring crew with fellow black belts so he can keep training between shows. Next time the pit gets rough, remember the guitarist knows how to land a fall.",
+      "Source: Atom Splitter PR, International Judo Federation"
+    ]
+  },
+  {
+    date: "2026-12-21",
     tag: "Tours",
     title: "Soulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple",
     text: [

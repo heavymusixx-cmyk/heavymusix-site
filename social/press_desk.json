@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-21",
+    "stories_added": [
+      {
+        "title": "Five Finger Death Punch's Zoltan Bathory becomes the first American ambassador for the International Judo Federation",
+        "link": "https://heavymusix.com/news/2026-12-21-five-finger-death-punch-s-zoltan-bathory-becomes-the-first-a.html",
+        "from": "Atom Splitter PR",
+        "checked": "International Judo Federation's own announcement (ijf.org) confirms the appointment, the Dushanbe gala, Marius Vizer, first American, fourth dan; touring with black-belt crew confirmed in a BJJEE interview. Release-only details (age 9, USA Judo donation, still competing) left out.",
+        "decision_test": "True and checked, fun metal-adjacent news about a major band, no money or deal involved."
+      }
+    ],
+    "skipped": [
+      {"item": "FAUN sign with Napalm Records, new single 'Winter' + 2027 US/Canada and Europe tours (Atom Splitter PR)", "why": "Medieval folk ballad, not metal; not a fit for a metal news story."},
+      {"item": "Press-list confirmations (Atom Splitter PR, Rajko Dolhar)", "why": "Not releases; already thanked by an earlier run."}
+    ],
+    "waiting_for_confirmation": [],
+    "needs_heavy": [],
+    "thank_yous": ["Atom Splitter PR (press@atomsplitterpr.com), Zoltan Bathory story"]
+  }
+]
