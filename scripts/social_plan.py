@@ -233,6 +233,36 @@ def _hub(day):
             "more": "Find your metal shows on heavymusix.com", "tags": TAGS + " #metalconcert #livemetal #metalshows"}
 
 
+# Fan questions (Dec 21, 2026; owner: "posting things like what's your fav band ... fun"). Promos were our weakest
+# posts (5-30 views) and Threads/Facebook reward replies, so three afternoons a week ask fans a real question instead.
+# Never engagement bait ("comment YES", "tag 3 friends"), never genre labels, never a promise to play a band.
+QUESTIONS = [
+    ("Favorite band right now?", "Who's your favorite band right now, and what's the song that hooked you?"),
+    ("First metal show?", "What was the first metal show you ever went to? Who played, and where?"),
+    ("Save one album", "Your house is on fire. You can save ONE metal album. Which one?"),
+    ("Gateway song", "What song got you into metal? Be honest, we won't judge... much."),
+    ("Best show this year", "Best band you saw live this year? Tell us the city too."),
+    ("Local legends", "Name a local band from your city that everyone should hear."),
+    ("On repeat", "What's on repeat for you this week?"),
+    ("Opening track", "Greatest opening track on a metal album, ever? Go."),
+    ("Most-worn shirt", "Which band shirt have you worn the most? Bonus points for holes."),
+    ("Album cover", "Favorite metal album cover of all time?"),
+    ("Loudest show", "Loudest show you've ever been to? Are your ears still ringing?"),
+    ("Dream lineup", "Build a 3-band dream bill. Who opens, who headlines?"),
+    ("Underrated", "Most underrated band in metal? Make your case."),
+    ("Car or headphones", "Where does metal hit hardest: car, headphones, gym or the pit?"),
+]
+
+
+def _question(day):
+    big, text = QUESTIONS[(day.toordinal() // 7 * 3 + day.weekday()) % len(QUESTIONS)]
+    return {"kicker": "MetalHeads, tell us", "big": big, "body": text,
+            "hook": "🤘 METALHEADS, TELL US 🤘", "text": text,
+            "ask": "Drop your answer below 👇", "page": "",
+            "more": "Crank HeavyMusix Radio while you think: free metal 24/7 at heavymusix.com",
+            "tags": TAGS + " #metalfamily #metalcommunity"}
+
+
 def plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
@@ -242,9 +272,9 @@ def plan(day, slot):
         # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,
         # Fri bands, Sat history question, Sun email).
         # The worldwide shows post runs at most 3 times a week in all (here Tue; evenings Mon and Thu).
-        order = {0: [lambda: _tip(day)], 1: [lambda: _hub(day)], 2: [lambda: dict(PROMOS["radio"])],
-                 3: [lambda: _tip(day)], 4: [lambda: dict(PROMOS["email"])], 5: [lambda: _tip(day)],
-                 6: [lambda: dict(PROMOS["bands"])]}[wd]
+        order = {0: [lambda: _tip(day)], 1: [lambda: _hub(day)], 2: [lambda: _question(day)],
+                 3: [lambda: _tip(day)], 4: [lambda: _question(day)], 5: [lambda: _tip(day)],
+                 6: [lambda: _question(day)]}[wd]
         order += [lambda: dict(PROMOS["radio"])]
     else:
         order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],

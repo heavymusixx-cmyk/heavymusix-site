@@ -109,6 +109,7 @@ def page(path, title, desc, body, nav=None, ld=None, extra_head="", image="og/de
 <base href="/">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
+{'' if 'name="robots"' in extra_head else '<meta name="robots" content="max-image-preview:large">'}
 <link rel="canonical" href="{SITE}{path}">
 <meta property="og:type" content="{'article' if path.startswith('news/') else 'website'}">
 <meta property="og:site_name" content="HeavyMusix">

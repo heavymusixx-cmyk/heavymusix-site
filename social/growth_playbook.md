@@ -73,6 +73,26 @@ Dec 21, 2026 (first real numbers, Dec 14-20; small sample, re-check Sunday):
 - **Email:** sign-ups were 0 because the form sent people off-site and only the menu offered it. Fixed Dec 21: form in
   a box on newsletter.html (radio keeps playing) and an email tile on all 541 story/band/history pages. Judge by
   signup-click/* vs email_subscribers in the scorecard.
+- **Fan questions:** Wed, Fri and Sun afternoons (Threads, Facebook, Bluesky) now ask a real fan question
+  (QUESTIONS in scripts/social_plan.py) instead of a promo. Measure replies vs the old promos; keep or cut in 2 weeks.
+
+Research, Dec 21, 2026 (what works for small publishers, newsletters and creators in 2025-26; ranked; do in order):
+1. YouTube: Shorts links are NOT clickable (YouTube removed them, Aug 2023). Routes that work: the channel link next to
+   Subscribe (must be heavymusix.com), and each Short's "related video" pointing to a weekly long "This week in metal
+   history" video whose description link IS clickable. Build that weekly video (robot); owner checks advanced features.
+2. Facebook: native video/photo posts, site link in the FIRST COMMENT, not the post (link posts get little reach and
+   some Pages are capped at 2 link posts a month). Fan and city show groups: owner joins and helps.
+3. Instagram: make Reels people SEND to a friend (sends are a top-3 ranking signal). One Story a day with a link sticker
+   to the day's page. Trial Reels once allowed.
+4. Bluesky clicks far above its size (one publisher: 3,800 visits from 3,300 followers); Threads users barely click.
+   Get into metal starter packs; use Threads for talk, Bluesky for links.
+5. Google Discover: big real images (max-image-preview:large added Dec 21), plain headlines, fresh stories.
+6. Email: a gentle sign-up box after ~30 s or the 2nd page, with a clear gift, roughly doubles sign-ups vs no gift.
+   Must be accessible (Esc closes, focus kept) and shown once per visitor.
+7. Bands: one personal note per featured band with a ready 1080px image and the page link (owner sends).
+8. Real photos and clips from Heavy at shows beat robot cards.
+9. Communities (city subreddits, Discords): helpful weekly show roundups, about 9 helpful posts per self-link (owner).
+Avoid: link posts on Threads, a link sticker on every Story, pop-ups on arrival, spreading effort evenly over 6 apps.
 - **Where visitors come from** is now in reports visitors.json (top_referrers, top_countries): read it before changing posts.
 
 ## Posting rhythm (owner, Dec 20, 2026: "post as much as possible ... so we don't look desperate, spamming")
