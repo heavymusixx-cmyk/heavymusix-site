@@ -110,5 +110,52 @@
   "follow_opens": 0,
   "follow_taps": {},
   "song_shares": 0
+ },
+ {
+  "date": "2026-12-20",
+  "all_visitors": 31,
+  "heavymusix_visitors": 28,
+  "azmusix_visitors": 1,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 8
+   },
+   {
+    "path": "/newsletter.html",
+    "title": "Get the HeavyMusix email | HeavyMusix",
+    "visitors": 6
+   },
+   {
+    "path": "/bands/jinjer.html",
+    "title": "Jinjer: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 3
+   },
+   {
+    "path": "/arizona.html",
+    "title": "Arizona Metal | HeavyMusix",
+    "visitors": 3
+   },
+   {
+    "path": "/bands/designing-creation.html",
+    "title": "Designing Creation: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {
+   "los-angeles-ca": 1,
+   "new-york-ny": 1
+  },
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "follow_taps": {},
+  "song_shares": 0
  }
 ]
