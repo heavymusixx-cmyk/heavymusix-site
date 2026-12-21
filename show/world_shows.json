@@ -1,4 +1,479 @@
 {
  "note": "Big metal city shows for metal-shows.html. Each: d (YYYY-MM-DD), bands, venue, city ('London, UK' or 'Los Angeles, CA'), src (2+ independent URLs), ok (true only after two sources agree). Filled by the HeavyMusix world metal shows scheduled task.",
- "shows": []
+ "shows": [
+  {
+   "d": "2027-01-01",
+   "bands": "High On Fire, Zeke",
+   "venue": "The Showbox",
+   "city": "Seattle, WA",
+   "src": [
+    "https://www.showboxpresents.com/events/detail/1191992",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-02",
+   "bands": "Neurosis",
+   "venue": "The Wiltern",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/neurosis-announces-new-2026-and-2027-tour-dates-in-support-of-first-new-album-in-a-decade",
+    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-15",
+   "bands": "Obituary, Horrendous",
+   "venue": "Saint Vitus",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://season-of-mist.com/live",
+    "https://songkick.com/concerts/43537887-obituary-at-saint-vitus-bar"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-16",
+   "bands": "Obituary, Horrendous",
+   "venue": "Saint Vitus",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://season-of-mist.com/live",
+    "https://songkick.com/concerts/43537888-obituary-at-saint-vitus-bar"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-19",
+   "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
+   "venue": "Metro",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://lambgoat.com/news/55210"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-26",
+   "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
+   "venue": "Brooklyn Monarch",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://lambgoat.com/news/55210",
+    "https://songkick.com/concerts/43453876-wolves-in-the-throne-room-at-brooklyn-monarch"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-03",
+   "bands": "Wolves in the Throne Room, Spirit Possession, Stygian Bough",
+   "venue": "Come and Take It Live",
+   "city": "Austin, TX",
+   "src": [
+    "https://lambgoat.com/news/55210",
+    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-06",
+   "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
+   "venue": "The Regent Theater",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://lambgoat.com/news/55210",
+    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-10",
+   "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
+   "venue": "Neumos",
+   "city": "Seattle, WA",
+   "src": [
+    "https://lambgoat.com/news/55210",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-17",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "Come and Take It Live",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
+    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-21",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Belasco",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
+    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-23",
+   "bands": "Firewind, Powerglove",
+   "venue": "Come and Take It Live",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
+    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-26",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "El Corazon",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Firewind, Powerglove",
+   "venue": "Reggies",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Currents, Stick To Your Guns, Dreamwake",
+   "venue": "Riviera Theatre",
+   "city": "Chicago, IL",
+   "src": [
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more",
+    "https://concertfix.com/concerts/chicago-il+hard-rock-metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Northlane, ALLT, Aviana, Reliqa",
+   "venue": "Irving Plaza",
+   "city": "New York, NY",
+   "src": [
+    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
+    "https://songkick.com/concerts/43438911-northlane-at-irving-plaza"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-02",
+   "bands": "Firewind, Powerglove",
+   "venue": "HQ",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.jambase.com/show/firewind-hq-20270302",
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-02",
+   "bands": "Currents, Vana, Stick to Your Guns, Dreamwake",
+   "venue": "Summit Music Hall",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.jambase.com/show/currents-summit-music-hall-20270302",
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-04",
+   "bands": "Haken, Thank You Scientist",
+   "venue": "Moonline",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://www.axs.com/venues/134981/moonline-austin-tickets"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-04",
+   "bands": "Beyond Creation, Decrepit Birth, Vulvodynia",
+   "venue": "Le Poisson Rouge",
+   "city": "New York, NY",
+   "src": [
+    "https://season-of-mist.com/live",
+    "https://songkick.com/concerts/43540201-beyond-creation-at-le-poisson-rouge"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Northlane, ALLT, Aviana, Reliqa",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Currents",
+   "venue": "The Wiltern",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalconcertsla.com/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Firewind, Powerglove",
+   "venue": "1720",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
+    "https://metalconcertsla.com/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Northlane, Aviana, ALLT, Reliqa",
+   "venue": "Summit Music Hall",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.jambase.com/show/northlane-summit-music-hall-20270309",
+    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Haken, Thank You Scientist",
+   "venue": "The Regent Theater",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://www.ticketmaster.com/the-regent-theater-billets-los-angeles/venue/74649?page=2"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Summit Music Hall",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.jambase.com/show/boundaries-summit-music-hall-20270313",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "Haken, Thank You Scientist, Einar Solberg",
+   "venue": "The Crocodile",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Týr, Dynazty, Dominum, Edge of Paradise",
+   "venue": "Reggies",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://blabbermouth.net/news/tyr-announces-march-april-2027-north-american-tour-with-dynazty-dominum-and-edge-of-paradise"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-17",
+   "bands": "Northlane, ALLT, Aviana, Reliqa",
+   "venue": "Neptune Theatre",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-19",
+   "bands": "Haken, Thank You Scientist, Einar Solberg",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
+   "bands": "Dayseeker, Fit For A King, Rain City Drive, Colorblind",
+   "venue": "Terminal 5",
+   "city": "New York, NY",
+   "src": [
+    "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+    "https://songkick.com/concerts/43551401-dayseeker-at-terminal-5"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-22",
+   "bands": "Sevendust, SOiL, Drift Mothership",
+   "venue": "Summit Music Hall",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.jambase.com/show/sevendust-summit-music-hall-20270322",
+    "https://blabbermouth.net/news/sevendust-to-celebrate-30th-anniversary-of-debut-album-with-u-s-headline-tour-in-march-april-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
+   "bands": "Týr, Dynazty, Dominum, Edge of Paradise",
+   "venue": "El Corazon",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/tyr-announces-march-april-2027-north-american-tour-with-dynazty-dominum-and-edge-of-paradise",
+    "https://concerts.hypebot.com/cities/metal/seattle-wa"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-25",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "Irving Plaza",
+   "city": "New York, NY",
+   "src": [
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
+    "https://songkick.com/concerts/43487578-beast-in-black-at-irving-plaza"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-26",
+   "bands": "Haken, Thank You Scientist, Einar Solberg",
+   "venue": "Irving Plaza",
+   "city": "New York, NY",
+   "src": [
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://songkick.com/concerts/43485293-haken-at-irving-plaza"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-27",
+   "bands": "The Plot In You",
+   "venue": "United Heritage Hall",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://www.ticketsmarter.com/e/the-plot-in-you-tickets-austin-3-27-2027-united-heritage-hall/3528141"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-29",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "Warsaw",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/",
+    "https://songkick.com/concerts/43549591-nails-at-warsaw"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-04",
+   "bands": "Týr, Dynazty, Dominum, Edge of Paradise",
+   "venue": "Come and Take It Live",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/tyr-announces-march-april-2027-north-american-tour-with-dynazty-dominum-and-edge-of-paradise",
+    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-04",
+   "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
+   "venue": "Terminal 5",
+   "city": "New York, NY",
+   "src": [
+    "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour",
+    "https://songkick.com/concerts/43488177-plot-in-you-at-terminal-5"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-12",
+   "bands": "Apocalyptica, The Hu, Skáld",
+   "venue": "Showbox SoDo",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu",
+    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-14",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Metro",
+   "city": "Chicago, IL",
+   "src": [
+    "https://do312.com/events/2027/4/14/elder-tickets",
+    "https://concertfix.com/concerts/chicago-il+hard-rock-metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-15",
+   "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
+   "venue": "The Salt Shed",
+   "city": "Chicago, IL",
+   "src": [
+    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
+   ],
+   "ok": true
+  }
+ ],
+ "rotation": "Austin, TX"
 }
