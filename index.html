@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=133">
+<link rel="stylesheet" href="style.css?v=134">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=15"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
@@ -252,7 +252,7 @@
   function draw(){
     var c=find(sel.value);
     if(!c){out.innerHTML='<p class="muted">Pick your city to see its next metal shows and local metal news. We remember it on this device only.</p>';live.textContent="Shows and news in your city, worldwide";return;}
-    var h='<ul class="morenews">'+c[4].map(function(r){return '<li><strong>'+esc(r[1])+'</strong><span class="wsrc">'+esc(day(r[0]))+(r[2]?' &middot; '+esc(r[2]):'')+'</span></li>';}).join("")+'</ul>';
+    var h='<ul class="morenews">'+c[4].map(function(r){var m=r[2]?' <a class="wmap" href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(r[2]+', '+c[1]+(c[1].indexOf(',')<0?', '+c[2]:''))+'" target="_blank" rel="noopener" aria-label="Map and directions to '+esc(r[2])+' (opens a new tab)">Map</a>':'';return '<li><strong>'+esc(r[1])+'</strong><span class="wsrc">'+esc(day(r[0]))+(r[2]?' &middot; '+esc(r[2]):'')+m+'</span></li>';}).join("")+'</ul>';
     if(c[5]&&c[5].length)h+='<p><strong>Metal news from '+esc(c[1])+'</strong></p><ul>'+c[5].map(function(n){return '<li><a href="news/'+encodeURIComponent(n[0])+'.html">'+esc(n[1])+'</a></li>';}).join("")+'</ul>';
     h+='<p><a href="'+(c[3]?'metal-shows/'+esc(c[0])+'.html':'metal-shows.html#city-'+esc(c[0]))+'">Every show in '+esc(c[1])+'</a></p>';
     out.innerHTML=h;
