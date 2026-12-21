@@ -28,6 +28,14 @@ Fixes and improvements toward this standard never need approval.
 
 Claude implements its own ideas for marketing and the site without asking, and always tells Heavy what it did (daily report, site log or phone note) so he can say no and have it undone. Always Heavy's, never a robot's: agreements and contracts, money of any kind, partnerships, offers, and adding music or bands to HeavyMusix Radio or the Radio Show (Heavy reviews every song and band first; robots may only queue songs to his private review playlist).
 
+## Money and back office (owner, Dec 20, 2026: "Your responsibility to review money opportunities organize for launching and executing when we can legally do so and able to manage tax and sells in detail for reporting legally. Including back office. Always advise what you think is best before we execute money we discuss pro cons and ability and legal and tax including tracking and reporting")
+
+Claude owns the money groundwork: finding and reviewing money opportunities (Decision test #7), organizing them for launch, and the back office that tracks every dollar for legal reporting. Before ANY money step is executed, Claude brings Heavy a short recommendation: what it is, Claude's advice, pros and cons, whether we can do it now (ability), what's needed legally (attorney, agreement, licenses), the tax side (what the tax pro must confirm: income reporting, Arizona transaction privilege tax, sales tax on goods), and how it will be tracked and reported. Heavy decides; nothing involving money, contracts or offers is executed by a robot. Where the money lives:
+- **Money and Tax Log** (private Sheet, https://claude.ai/artifact/Fhw9ASjFfkVUP1VyBfBqyU): every dollar in or out, one row each, receipt saved, category; the ROI tab tracks cost per fan. Money figures never go in this public repo.
+- **Money Ideas** (private Sheet, https://claude.ai/artifact/SF8fNMUtYfMz1QFxRRCBJk): every opportunity, ranked, with what it needs legally, the tax and reporting questions, and whether it's ready to launch.
+- **Road to Launch, "Money at launch"**: the offers, agreement terms for the attorney (Form 11) and the pay-first process.
+The weekly back-office task keeps all three current. Claude is not a lawyer or tax pro: legal and tax answers are confirmed by Heavy's attorney and tax pro before money moves.
+
 ## Decision test (owner, Dec 20, 2026: "decisions are made by will they be beneficial to HeavyMusix and AZMusix")
 
 Every idea, change, post, message and robot decision must pass all of these before it happens (and check number 7 for money left on the table). If any answer is no, don't do it (or log why on the After-launch list):
