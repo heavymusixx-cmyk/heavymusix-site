@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-20 23:13 Arizona",
+ "updated": "2026-12-20 23:14 Arizona",
  "summary": {
   "visitors_last_7_days": 47,
   "listening_hours_last_7_days": 0,
+  "signup_clicks_last_7_days": 0,
+  "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
     "now": 19
@@ -36,6 +38,15 @@
    },
    "email_subscribers": {
     "now": 2
+   },
+   "signup_clicks_yesterday": {
+    "now": 0
+   },
+   "follow_opens_yesterday": {
+    "now": 0
+   },
+   "song_shares_yesterday": {
+    "now": 0
    }
   },
   "working_last_14_days": {
@@ -142,7 +153,10 @@
    "threads_followers": 0,
    "youtube_subscribers": 5,
    "youtube_views": 1328,
-   "email_subscribers": 2
+   "email_subscribers": 2,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
   }
  ]
 }

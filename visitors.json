@@ -104,6 +104,11 @@
   "city_picks": {},
   "listeners": 0,
   "listening_hours": 0.0,
-  "avg_listeners_now": 0.0
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "follow_taps": {},
+  "song_shares": 0
  }
 ]
