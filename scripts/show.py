@@ -7,7 +7,8 @@ Runs on GitHub Actions (free). Each run it:
        - no band repeats until every band has played, then a new random round
        - no song by a band repeats until all of that band's songs have played
        - unsigned bands Heavy has signed up ("signed_up": true) get guaranteed spots every episode
-  4. Looks for Heavy's uploaded DJ clips (titles containing E001-01 style codes)
+  4. Finds Heavy's talk breaks: audio files in show/clips/ named by code (E001-01.mp3), played from heavymusix.com
+     between the songs (owner, Dec 20, 2026); a YouTube upload titled with the code still works as a fallback
   5. Marks episodes ready when every clip is uploaded, and releases one a week
 Writes show/episodes.json for the website. Python standard library only.
 """
@@ -441,15 +442,27 @@ def main():
         m = re.search(r"E(\d{3})-(\d{2})", u["t"])
         if m:
             found[f"E{m.group(1)}-{m.group(2)}"] = u["v"]
-    print(f"DJ clips found: {len(found)}")
+    # Heavy's talk breaks live on heavymusix.com (owner, Dec 20, 2026: "Songs play on yt but the dj from the site"):
+    # an audio file named by its code in show/clips/ (E001-01.mp3, .m4a or .ogg) wins over a YouTube upload.
+    audio = {}
+    clip_dir = os.path.join(DIR, "clips")
+    if os.path.isdir(clip_dir):
+        for f in sorted(os.listdir(clip_dir)):
+            m = re.match(r"(E\d{3}-\d{2})\.(mp3|m4a|ogg)$", f, re.I)
+            if m:
+                audio[m.group(1).upper()] = f"{DIR}/clips/{f}"
+    print(f"DJ clips found: {len(found)} on YouTube, {len(audio)} on the site")
 
     # 5. Ready / release (one episode a week; first one the day it is ready)
     last_live = max((dt.date.fromisoformat(e["live"]) for e in eps if e.get("live")), default=None)
     for e in eps:
         for c in e["clips"]:
-            if c["code"] in found:
+            if c["code"] in audio:
+                c["a"] = audio[c["code"]]
+                c.pop("v", None)
+            elif c["code"] in found:
                 c["v"] = found[c["code"]]
-        have = sum(1 for c in e["clips"] if c.get("v"))
+        have = sum(1 for c in e["clips"] if c.get("a") or c.get("v"))
         e["clips_done"], e["clips_total"] = have, len(e["clips"])
         if e["status"] == "live":
             continue
@@ -473,7 +486,7 @@ def main():
                 "clips_done": e["clips_done"], "clips_total": e["clips_total"],
                 "songs": e["songs"], "clips": [{"code": c["code"], "role": c["role"]} for c in e["clips"]]}
         if e["status"] == "live":
-            vmap = {c["code"]: c.get("v") for c in e["clips"]}
+            vmap = {c["code"]: ({"a": c["a"]} if c.get("a") else c.get("v")) for c in e["clips"]}
             item["play"] = [vmap[s["clip"]] if "clip" in s else s["song"] for s in e["seq"]]
         pub.append(item)
     ready_ahead = sum(1 for e in eps if e["status"] == "ready")

@@ -1,0 +1,1 @@
+Heavy's Radio Show talk breaks go here, named by code: E001-01.mp3 (show open), E001-02.mp3 ... E001-90.mp3 (news break), E001-99.mp3 (show close). MP3, about 128-192 kbps, mono is fine. Voice only: never a song playing underneath.

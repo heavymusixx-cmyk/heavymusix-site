@@ -315,6 +315,10 @@
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && document.body.classList.contains('hmx-big')) setBig(false); });
   function togglePlay(){
     if (!mode || !player){ window.startRadio(); return; }
+    if (mode.kind === 'episode' && djAudio && djAudio.src && typeof (episodes[mode.i] || {play: []}).play[mode.k] !== 'string'){
+      if (djPlaying()) djAudio.pause(); else { var p = djAudio.play(); if (p && p.catch) p.catch(function(){}); }
+      return;
+    }
     try { if (player.getPlayerState() === 1 || player.getPlayerState() === 3) player.pauseVideo(); else player.playVideo(); } catch (x) {}
   }
   function skip(){
@@ -322,6 +326,7 @@
     try {
       if (mode.kind === 'song'){ if (mode.then === 'radio') playRadio(); else startDefault(); return; }
       if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }   // band's songs done: back to the radio
+      if (mode.kind === 'episode'){ epStep((mode.k || 0) + 1); return; }
       if (atEpisodeEnd()){ if (mode.kind === 'radio') nextChunk(); else nextEpisode(); return; }
       player.nextVideo();
     } catch (x) {}
@@ -620,17 +625,43 @@
     });
   }
 
+  /* The Radio Show (owner, Dec 20, 2026: "Songs play on yt but the dj from the site"): an episode's "play" list mixes
+     YouTube song ids (strings, the bands' own uploads) with Heavy's talk breaks, {"a": "show/clips/E001-01.mp3"},
+     which play from heavymusix.com in a plain audio element while the YouTube player waits. One item at a time. */
+  var djAudio = null;
+  function djStop(){ if (djAudio){ try { djAudio.pause(); } catch (x) {} } }
+  function djPlaying(){ return !!(djAudio && !djAudio.paused && !djAudio.ended); }
+  function epStep(k, t){
+    if (!mode || mode.kind !== 'episode' || !episodes || !episodes[mode.i]) return;
+    var ep = episodes[mode.i], list = ep.play;
+    if (k >= list.length){ nextEpisode(); return; }
+    mode.k = k;
+    var it = list[k];
+    setLabel(' · Show #' + ep.n);
+    if (typeof it === 'string'){
+      djStop();
+      if (BAD[it]){ epStep(k + 1); return; }
+      withPlayer(function(){ player.setLoop(false); player.loadVideoById({videoId: playId(it), startSeconds: t || 0}); });
+      return;
+    }
+    try { if (player && player.pauseVideo) player.pauseVideo(); } catch (x) {}
+    if (!djAudio){
+      djAudio = new Audio(); djAudio.preload = 'auto';
+      djAudio.addEventListener('ended', function(){ if (mode && mode.kind === 'episode') epStep((mode.k || 0) + 1); });
+      djAudio.addEventListener('error', function(){ if (mode && mode.kind === 'episode') epStep((mode.k || 0) + 1); });   // a missing clip never stops the show
+      djAudio.addEventListener('playing', function(){ trackListening(); syncControls(); });
+      djAudio.addEventListener('pause', syncControls);
+    }
+    djAudio.src = it.a;
+    try { djAudio.currentTime = t || 0; } catch (x) {}
+    var p = djAudio.play(); if (p && p.catch) p.catch(function(){});
+  }
   function playEpisode(i){
     loadEpisodes().then(function(eps){
       if (!eps.length){ playRadio(); return; }
       i = ((i % eps.length) + eps.length) % eps.length;
-      mode = {kind: 'episode', i: i};
-      var list = eps[i].play.filter(function(v){ return !BAD[v]; });
-      withPlayer(function(){
-        player.setLoop(false);
-        player.loadPlaylist(list.length ? list : eps[i].play, 0);
-        setLabel(' · Show #' + eps[i].n);
-      });
+      mode = {kind: 'episode', i: i, k: 0};
+      epStep(0);
     });
   }
 
@@ -675,6 +706,7 @@
     }, 15000);
   }
   function onState(e){
+    if (e.data === 1) djStop();   // a song (or anything on YouTube) started: no talk break plays over it
     if (e.data === 1) trackListening();
     if (e.data === 1 && mode && mode.kind === 'radio') savePos(radioIndex());
     if (e.data === 1) nowPlaying();
@@ -683,7 +715,7 @@
     if (e.data !== 0 || !mode) return;               // 0 = ended
     if (mode.kind === 'song'){ if (mode.then === 'radio') playRadio(); else startDefault(); return; }
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
-    if (mode.kind === 'episode' && atEpisodeEnd()) nextEpisode();
+    if (mode.kind === 'episode'){ epStep((mode.k || 0) + 1); return; }
     if (mode.kind === 'radio' && atEpisodeEnd()) nextChunk();
   }
 
@@ -704,7 +736,7 @@
       }
       BAD[vd.video_id] = 1; } } catch (x) {}
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
-    if (mode.kind === 'episode' && atEpisodeEnd()){ nextEpisode(); return; }
+    if (mode.kind === 'episode'){ setTimeout(function(){ epStep((mode.k || 0) + 1); }, 400); return; }
     if (mode.kind === 'radio' && atEpisodeEnd()){ nextChunk(); return; }
     setTimeout(function(){ try { player.nextVideo(); } catch (x) {} }, 400);
   }
@@ -717,7 +749,7 @@
     try {
       var st = {m: mode.kind, t: Math.floor(player.getCurrentTime() || 0), ts: Date.now()};
       if (mode.kind === 'radio') st.idx = radioIndex();
-      if (mode.kind === 'episode'){ st.i = mode.i; st.idx = player.getPlaylistIndex(); }
+      if (mode.kind === 'episode'){ st.i = mode.i; st.idx = mode.k || 0; if (djPlaying()) st.t = Math.floor(djAudio.currentTime || 0); }
       if (mode.kind === 'band'){ st.ids = mode.ids; st.label = mode.label || ''; st.idx = player.getPlaylistIndex(); }
       if (mode.kind === 'song'){ var vd = player.getVideoData && player.getVideoData(); st.v = (vd && vd.video_id) || mode.v; st.label = mode.label || ''; }
       sessionStorage.setItem(KEY, JSON.stringify(st));
@@ -772,8 +804,8 @@
       loadEpisodes().then(function(eps){
         if (!eps.length) return;
         var i = Math.min(st.i || 0, eps.length - 1);
-        mode = {kind: 'episode', i: i};
-        withPlayer(function(){ player.setLoop(false); player.loadPlaylist(eps[i].play, st.idx || 0, st.t || 0); setLabel(' \u00b7 Show #' + eps[i].n); checkStarted(); });
+        mode = {kind: 'episode', i: i, k: st.idx || 0};
+        epStep(st.idx || 0, st.t || 0); checkStarted();
       });
     } else {
       mode = {kind: 'radio'};
