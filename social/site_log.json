@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Top link 'For bands' renamed 'Get heard' on every page (still goes to the For bands page)"
+  ],
+  "why": "Owner chose 'Get heard': 'Bands' next to 'For bands' was confusing.",
+  "undo": "git revert the 'Top link: Get heard' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Menu trimmed from 16 to 12 links: 'Metal shows worldwide' and 'Find a band' removed (same as Shows and Bands at the top); the three Arizona links became one 'Arizona home scene'; My shows first"
   ],
   "why": "Owner OK'd: menu should fit one phone screen.",
