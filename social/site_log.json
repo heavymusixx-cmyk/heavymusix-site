@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Shows page: 5 city links (Dresden, Grand Rapids, Joliet, Reading, Saarbrucken) led to missing pages; the city pages and the matching world-shows.js are now published",
+   "Page rebuild robot now also publishes metal-shows/, metal-shows.html and world-shows.js so new city pages can't go missing again"
+  ],
+  "why": "Broken links (404s) on metal-shows.html, found in the daily check. Fix only, no design change (design freeze). Decision test: true, useful, no cost.",
+  "undo": "git revert 'Fix: missing city pages on the shows page'"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Terms page: new YouTube section (we use YouTube API Services; link to YouTube's Terms of Service, which visitors agree to; Google Privacy Policy link; not endorsed by YouTube)",
    "Privacy page: fuller 'The music player' section with the same two links",
    "Pop-out player: pauses when its window is minimized or hidden and resumes when it's back; wording no longer promises it plays after you leave"
