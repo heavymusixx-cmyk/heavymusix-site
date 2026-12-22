@@ -60,6 +60,13 @@ Judge every change by site visits and email sign-ups, not likes.
    2-3 tips on one theme as "Part One / Part Two" ("Money bands leave on the table, Part One").
    Curiosity is fine, but the hook must stay true: no "illegal", "secret" or "nobody tells you"
    unless it's literally so. Keep whichever format gets more views and shares in social.json.
+   Pain-first hooks for bands (Dec 21, 2026, from band-marketing creators): open on the band's
+   real pain, then the free fix we already have. "Playing to half-empty rooms?" / "No one can
+   come to a show they don't know about." -> our free show listings in cities worldwide (counts
+   only from the build's "Metal shows worldwide:" line) and the tip "Promote your own shows".
+   True line bands can act on: we check show dates on the band's own official site, so keep
+   your tour page up to date. Story hooks ("I watched a band...") only for things that really
+   happened; never invent a story.
 4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
    evening slot.
 5. Report what changed and why in the daily email, owner's actions first.
