@@ -444,11 +444,8 @@
     id = songId(id);
     var s = SONGS[id], i = INFO[id] || {};
     var title = s ? s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim() : '';
-    var text = s ? s.n + ' \u2014 ' + (title || s.t) : (fallback || '');
+    var text = s ? s.n + ' \u00b7 ' + (title || s.t) : (fallback || '');   // owner, Dec 22, 2026 (Style C): just band and song, "Jinjer · Pisces"
     if (!text) return '';
-    if (i.y && i.ok) text += ' (' + i.y + ')';   // owner, Nov 22, 2026: band, song, year, country (no album). Year only once checked on a second source ("ok": true), same rule as band pages.
-    var c = s && BANDS[s.b] && BANDS[s.b].country;
-    if (c && c !== 'International') text += ' \u00b7 ' + c;
     return text;
   }
   function bandOf(id){ var s = SONGS[songId(id)]; return s ? s.n : ''; }
@@ -464,7 +461,7 @@
     var id = vd && vd.video_id; if (!id) return;
     var text = songLine(id, vd.title);
     if (!text) return;
-    var next = bandOf(nextId()), bk = SONGS[songId(id)] && SONGS[songId(id)].b;
+    var next = songLine(nextId()) || bandOf(nextId()), bk = SONGS[songId(id)] && SONGS[songId(id)].b;
     setTicker(text, next, true, bk);
     if (POPOUT){ try { localStorage.setItem(NOWKEY, JSON.stringify({text: text, next: next, b: bk || '', ts: Date.now()})); } catch (x) {} }
   }
@@ -481,7 +478,7 @@
     var p = savedPos();
     if (p === null){ p = Math.floor(Math.random() * list.length) - 1; savePos(p); }   // new listener: pick their starting song now, so tapping plays exactly this one
     var L = list.length, id = list[((p + 1) % L + L) % L], nx = list[((p + 2) % L + L) % L];
-    setTicker(songLine(id), bandOf(nx), false, SONGS[id] && SONGS[id].b);
+    setTicker(songLine(id), songLine(nx) || bandOf(nx), false, SONGS[id] && SONGS[id].b);
   }
 
   /* "Who's this?" (owner, Dec 7, 2026): one tap from the song in the scroll to that band's page; the music keeps playing. */
@@ -507,8 +504,8 @@
     var hint = live ? 'Live now on HeavyMusix Radio: ' + text + '. Show the player.' : 'Live now on HeavyMusix Radio: ' + text + '. Play it.';
     var line = function(copy){
       return '<button type="button" class="tick-live"' + (copy ? ' tabindex="-1"' : '') + ' aria-label="' + esc(hint) + '">' +
-        '<span class="tick-label">LIVE NOW:</span> ' + esc(text) + '</button>' +
-        (next ? '<span class="tick-next"><span class="tick-label">NEXT:</span> ' + esc(next) + '</span>' : '');
+        '<span class="tick-label">Now playing</span> ' + esc(text) + '</button>' +
+        (next ? '<span class="tick-next"><span class="tick-label">Up next</span> ' + esc(next) + '</span>' : '');
     };
     parts[0].innerHTML = line(false); parts[1].innerHTML = line(true);
     tk.hidden = false;

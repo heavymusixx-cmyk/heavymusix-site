@@ -1277,3 +1277,100 @@ footer.site a.footlogo{width:230px}
 /* Header button says Join free, in red (owner, Dec 22, 2026: "I like the join free and not follow") */
 header.site .followbtn{background:#b3121d;color:#fff;border-color:#fff;white-space:nowrap}
 header.site .followbtn:hover,header.site .followbtn:focus-visible{background:#d1161f;color:#fff}
+
+/* =====================================================================================================
+   STYLE C, "Quiet and black" (owner, Dec 22, 2026: "Do style c", "I like the style go with it now and
+   incorporate it into the site with skins"). Plain dark ground, hairlines instead of boxes, letter-spaced
+   capitals for everything you tap, Pirata One for titles, one red button per screen. The skins still set
+   the accent colors (--blood, --blood-text, --bone) and the holiday page tint (--page) and garland.
+   Mockups: https://claude.ai/artifact/9ZjEc6pVc221U7AW4vLA9s (style C).
+   ===================================================================================================== */
+:root,html[data-skin]{--display:"Pirata One",Georgia,serif !important;--ui:"Archivo",system-ui,sans-serif !important;--hair:rgba(232,226,212,.16)}
+body{background:var(--page,#000) !important;background-image:none !important}
+.wip{display:none !important}
+/* Header: Menu at left, Join free at right, the logo and slogan alone in the middle, the four page links under it */
+header.site,html[data-skin] header.site{position:relative !important;top:auto;background:var(--page,#000) !important;border:0 !important;box-shadow:none !important;backdrop-filter:none !important}
+header.site .wrap{display:grid !important;grid-template-columns:1fr auto 1fr;grid-template-areas:"menu brand join" "nav nav nav";align-items:center;column-gap:16px;row-gap:0;max-width:1200px;min-height:0 !important;padding:22px 40px 0 !important}
+header.site .hdrbtns{display:contents !important}
+header.site .brand{grid-area:brand;display:flex !important;flex-direction:column;align-items:center;text-align:center;margin:0}
+header.site .logo{width:260px !important;margin:0 auto}
+header.site .logo::before{content:none !important}
+header.site .brand-tag{display:block !important;margin:8px 0 0 !important;font:600 12px/1.3 var(--text) !important;letter-spacing:.16em !important;text-transform:uppercase;color:var(--bone-dim,#a8a296) !important;white-space:normal !important;max-width:none !important}
+header.site .navtoggle{grid-area:menu;justify-self:start;display:inline-flex !important;flex-direction:row !important;align-items:center;gap:10px !important;width:auto !important;height:44px !important;padding:0 !important;border:0 !important;background:none !important;box-shadow:none !important;color:var(--bone) !important;cursor:pointer}
+header.site .navtoggle span{display:block;width:22px !important;height:1.6px !important;margin:0 !important;background:currentColor !important;position:static !important}
+header.site .navtoggle span:nth-child(2){display:none !important}
+header.site .navtoggle{position:relative}
+header.site .navtoggle span:nth-child(1){position:absolute !important;left:0;top:17px}
+header.site .navtoggle span:nth-child(3){position:absolute !important;left:0;top:25px}
+header.site .navtoggle::after{content:"Menu";margin-left:32px;font:600 13px/1 var(--text);letter-spacing:.16em;text-transform:uppercase}
+header.site.open .navtoggle::after{content:"Close"}
+header.site.open .navtoggle span:nth-child(1){transform:translateY(4px) rotate(45deg) !important}
+header.site.open .navtoggle span:nth-child(3){transform:translateY(-4px) rotate(-45deg) !important}
+header.site .followbtn{grid-area:join;justify-self:end;display:inline-flex !important;align-items:center;height:44px !important;margin:0 !important;padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;animation:none !important;color:var(--bone) !important;font:600 13px/1 var(--text) !important;letter-spacing:.16em !important;text-transform:uppercase;text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:1px;white-space:nowrap}
+header.site .followbtn svg{display:none}
+header.site .followbtn:hover,header.site .followbtn:focus-visible{color:var(--blood-text) !important}
+header.site .navtoggle:focus-visible,header.site .followbtn:focus-visible{outline:2px solid var(--bone);outline-offset:4px}
+header.site .topnav{grid-area:nav;display:flex;justify-content:center;gap:44px;padding:14px 0 8px;margin:0}
+header.site .topnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;color:var(--bone);font:600 13px/1 var(--text);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid transparent}
+header.site .topnav a:hover,header.site .topnav a:focus-visible,header.site .topnav a.on{color:var(--blood-text);border-bottom-color:currentColor}
+header.site nav.main{grid-column:1/-1}
+@media (min-width:1001px){header.site nav.main{left:40px;right:auto;top:calc(100% - 52px)}}
+/* The now-playing strip: hairlines, "Now playing" and "Up next" only */
+#hmx-now,html[data-skin] #hmx-now{background:transparent !important;border-top:1px solid var(--hair) !important;border-bottom:1px solid var(--hair);height:42px}
+#hmx-now .hmx-tick{background:transparent !important;font-size:14px}
+.hmx-tick .tick-label{font-size:11px;letter-spacing:.16em;margin-right:8px;color:var(--blood-text)}
+.hmx-tick .tick-next{color:var(--bone)}
+#hmx-now .hmx-who{display:none !important}
+html[data-skin] header.site::after{height:14px !important;background-size:auto 14px !important}
+/* Pages: no stage lights, photos or boxes; hairlines and space */
+.hm-stage,.hm-stage.lite{display:none !important}
+section.hero,body:not(.az) section.hero,html[data-skin] body:not(.az) section.hero{background:transparent !important;border-bottom:0 !important}
+body:not(.az) section.hero::before,body:not(.az) section.hero::after{content:none !important;display:none !important}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:0;text-shadow:none !important}
+.kicker{font:600 12px/1.3 var(--text) !important;letter-spacing:.24em !important;text-transform:uppercase !important;color:var(--blood-text) !important}
+.kicker::before{content:none !important}
+.btn,.hero .btn,body section:not(.hero) .btn{border-radius:0 !important;clip-path:none !important;box-shadow:none !important;font:600 14px/1 var(--text) !important;letter-spacing:.18em !important;text-transform:uppercase !important;padding:16px 26px !important;background:var(--blood) !important;color:#fff !important;border:0 !important}
+.btn.ghost,body section:not(.hero) .btn.ghost{background:transparent !important;color:var(--bone) !important;border:1px solid var(--bone) !important}
+.btn:hover,.btn:focus-visible{filter:brightness(1.15)}
+.card,article.post,body section:not(.hero):nth-of-type(even) .card,body section:not(.hero):nth-of-type(even) article.post{background:transparent !important;border:0 !important;border-bottom:1px solid var(--hair) !important;box-shadow:none !important;clip-path:none !important}
+.hm-tile,body.home .hm-tile{background:transparent !important;border:0 !important;border-bottom:1px solid var(--hair) !important;box-shadow:none !important;clip-path:none !important;border-radius:0 !important}
+.hm-tiles{gap:0 !important}
+.tile-ico{display:none !important}
+.tile-name,.go-tiles .tile-name,body.home .tile-name{font:600 15px/1.3 var(--text) !important;letter-spacing:.16em !important;text-transform:uppercase !important;color:var(--bone)}
+.tile-live{color:var(--bone-dim)}
+.hm-who>h2,section h2.sub{padding-bottom:12px;border-bottom:1px solid var(--hair)}
+footer.site{border-top:1px solid var(--hair);background:var(--page,#000) !important}
+footer.site .footlinks a,footer.site .footlinks .linkbtn{font:600 12px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+/* Home: the centered hero, one red bar */
+body.home section.hero.hm-hero{padding:56px 0 64px !important}
+body.home .hm-hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+body.home .hm-hero .kicker,body.home .hm-hero .hsearch,body.home .hm-hero .hm-cartip,body.home .hm-playlabel{display:none !important}
+body.home .hm-hero h1.compact{margin:0 !important;max-width:22ch;font-size:clamp(34px,4.2vw,48px) !important;line-height:1.1 !important}
+body.home .hm-hero .hm-onair{display:block !important;margin:6px 0 0 !important;padding:0 !important;border:0 !important;background:none !important;width:min(100%,420px)}
+body.home .hm-hero .player.cover{width:100%;margin:0;background:none;border:0;box-shadow:none}
+.playcover.pc-c{display:flex !important;align-items:center;justify-content:center;gap:14px;width:100%;height:64px;padding:0 24px !important;border:0 !important;border-radius:0 !important;background:var(--blood) !important;color:#fff !important;box-shadow:none !important;cursor:pointer}
+.playcover.pc-c .pc-kicker,.playcover.pc-c .pc-title{display:none !important}
+.playcover.pc-c .pc-play{position:static !important;width:auto !important;height:auto !important;margin:0 !important;border:0 !important;background:none !important;box-shadow:none !important;animation:none !important}
+.playcover.pc-c .pc-tri{display:block;width:0;height:0;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff !important;margin:0 !important}
+.playcover.pc-c .pc-cta{position:static !important;margin:0 !important;padding:0 !important;background:none !important;color:#fff !important;font:700 15px/1 var(--text) !important;letter-spacing:.2em !important;text-transform:uppercase !important}
+.playcover.pc-c:hover,.playcover.pc-c:focus-visible{filter:brightness(1.15)}
+.playcover.pc-c:focus-visible{outline:2px solid var(--bone);outline-offset:4px}
+.hm-free{margin:-8px 0 0;font-size:15px;color:var(--bone-dim)}
+body.home #hm-grid{padding-top:24px}
+@media (max-width:699px){
+  header.site .wrap{grid-template-columns:auto 1fr auto;grid-template-areas:"menu . join" "brand brand brand" "nav nav nav";padding:12px 20px 0 !important}
+  header.site .brand{margin-top:6px}
+  header.site .logo{width:min(240px,64vw) !important}
+  header.site .brand-tag{font-size:10.5px !important;letter-spacing:.12em !important}
+  header.site .topnav{justify-content:space-between;gap:0;padding:10px 0 4px}
+  header.site .topnav a{font-size:12px;letter-spacing:.14em}
+  body.home section.hero.hm-hero{padding:36px 0 44px !important}
+  body.home .hm-hero h1.compact{font-size:32px !important}
+}
+@media (max-width:360px){header.site .topnav a{font-size:11px;letter-spacing:.08em}}
+body.home .hm-onair .player.hm-mini,body.home .hm-onair .player.hm-mini .playcover.pc-c{width:100% !important;height:64px !important;aspect-ratio:auto !important;border-radius:0 !important;animation:none !important;border:0 !important}
+body.home .hm-mini .playcover.pc-c>span.pc-cta{position:static !important;width:auto !important;height:auto !important;overflow:visible !important;clip:auto !important}
+body.home .hm-mini .playcover.pc-c .pc-tri{margin-left:0 !important;border-width:9px 0 9px 15px !important}
+.playcover.pc-c{flex-direction:row !important}
+.bandposter{border:0 !important;border-top:1px solid var(--hair) !important;border-bottom:1px solid var(--hair) !important;box-shadow:none !important;background:transparent !important}
+.bandposter h1{text-shadow:none !important}

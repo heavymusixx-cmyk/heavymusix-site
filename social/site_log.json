@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Whole site in Style C (Quiet and black), the look Heavy picked: centered logo with slogan, Menu left, Join free right, Shows/News/Bands/For bands under the logo on every screen, strip shows only Now playing and Up next, home has one red Listen free bar, boxes replaced by hairlines; skins keep their colors and holiday art"
+  ],
+  "why": "Owner: 'Do style c', 'go with it now and incorporate it into the site with skins'.",
+  "undo": "git revert the 'Design: Style C' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Header button now says Join free, in red, instead of + Follow (same panel opens)"
   ],
   "why": "Owner: 'I like the join free and not follow.'",

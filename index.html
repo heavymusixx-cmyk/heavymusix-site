@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=151">
+<link rel="stylesheet" href="style.css?v=152">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=15"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
@@ -30,7 +30,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="wip"><button type="button" class="wipplay" data-playradio>Free 24/7 metal radio. <span aria-hidden="true">&#9654;&#xFE0E;</span> Press play.</button></div>
 <header class="site"><div class="wrap">
-  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div>
+  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div><nav class="topnav" aria-label="Main pages"><a href="metal-shows.html">Shows</a><a href="news.html">News</a><a href="bands.html">Bands</a><a href="submit.html">For bands</a></nav>
   <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow>Join free</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button></div>
   <nav class="main" id="mainnav" aria-label="Main menu">
     <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
@@ -46,15 +46,16 @@
   <h1 class="compact">Metal radio, news and shows near you. Free, 24/7.</h1>
   <div class="hm-onair">
    <div class="player cover hm-mini" id="radio">
-    <button class="playcover" type="button" aria-label="Play HeavyMusix Radio: free, no sign-up" onclick="startRadio()">
+    <button class="playcover pc-c" type="button" aria-label="Play HeavyMusix Radio: free, no sign-up" onclick="startRadio()">
       <span class="pc-kicker">Underground + Heavy Hitters</span>
       <span class="pc-title">HeavyMusix <em>Radio</em></span>
       <span class="pc-play"><span class="pc-tri"></span></span>
-      <span class="pc-cta">Listen now</span>
+      <span class="pc-cta">Listen free</span>
     </button>
    </div>
    <span class="hm-playlabel" aria-hidden="true" onclick="startRadio()">Play HeavyMusix Radio<small>Free. No sign-up. Just press play.</small></span>
   </div>
+  <p class="hm-free">No sign-up. Just press play.</p>
   <form class="hsearch" action="search.html" role="search">
     <input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix">
     <button type="submit">Search</button>
@@ -279,7 +280,7 @@
   tile.addEventListener("toggle",function(){if(tile.open)load();});
   if(get()){if("requestIdleCallback"in window)requestIdleCallback(load);else setTimeout(load,1500);}
 })();</script>
-<script src="radio.js?v=87"></script>
+<script src="radio.js?v=88"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
