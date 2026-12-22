@@ -1,0 +1,9 @@
+[
+ {
+  "date": "2026-12-22",
+  "idea": "One control strip instead of three: Play/Stop, the now-playing scroll, and band info opened by tapping the band name in the scroll, so the separate \"Who's this?\" button goes away",
+  "research": "Music players people know (Spotify, Apple Music, YouTube Music) keep one bar with play and the song; tapping the song or artist opens the details, with no separate info button. Fewer separate buttons in a small strip = less crowding (owner: 'too crowded').",
+  "changes": "radio.js now-playing strip; header buttons",
+  "status": "for discussion with Heavy"
+ }
+]
