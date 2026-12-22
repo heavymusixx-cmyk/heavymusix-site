@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "After joining, the message now names the email to look for and says to check Spam"
+  ],
+  "why": "Live test (Dec 22, 12:17 AM, our own address): the one-box form worked, but Gmail put the confirmation email in Spam. Two earlier test confirmations (Nov 25, Dec 15) reached the inbox.",
+  "undo": "git revert this commit",
+  "check_next": "Dec 22: compare join-sent with new confirmed fans; if people don't confirm, fix the confirmation email (wording, sender setup) first: nothing else matters more for the list"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Header is one clean row on computers: Menu, logo with slogan, Shows / News / Bands / For bands, Join free. Phones: Menu, logo and Join free on one line, slogan under them, the four links in a thin row; music scroll with Play stays under it",
    "Whole site: buttons, menu, labels, tags, show names and story/card headlines in clean bold type; metal lettering kept for the logo, titles and tile names",
    "News page: every story card leads with a full-width picture",

@@ -41,7 +41,7 @@
         fetch(SIGNUP + '?isAjax=1', {method: 'POST', body: new FormData(f)}).then(function(r){ return r.json(); }).then(function(j){
           if (j && j.success){
             gcEvent('join-sent/' + where);
-            d.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>\uD83E\uDD18 Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
+            d.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>\uD83E\uDD18 Almost in! Check your email.</strong> Open \u201cConfirm your HeavyMusix sign-up\u201d and tap the link to finish. <strong>Don\u2019t see it? Check your Spam folder</strong> and mark it Not spam, so your metal gets through.</p>';
             d.firstChild.focus();
           } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
         }).catch(function(){
