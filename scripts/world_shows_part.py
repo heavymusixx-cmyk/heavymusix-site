@@ -247,7 +247,7 @@ for _k, _c in W_CITY.items():
     if len(_c["rows"]) < W_PAGE_MIN:
         continue
     W_HAS_PAGE.add(_k)
-    _body = f"""<section class="hero"><div class="wrap">
+    _body = f"""<section class="hero cityhero"><div class="wrap">
   <p class="kicker">Metal shows worldwide &middot; {esc(_c["country"])}</p>
   <h1>Metal shows in {esc(_c["show"])}</h1>
   <p class="lead">{len(_c["rows"])} upcoming metal shows in {esc(_c["name"])}, from bands on HeavyMusix Radio and checked listings. Always confirm with the venue before you go.</p>
@@ -285,7 +285,7 @@ for _cn in _w_order:
                      f'{len(W_COUNTRY[_cn])} cit{"ies" if len(W_COUNTRY[_cn]) != 1 else "y"}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
                      f'<div class="tile-body">{"".join(_cities)}<p class="tile-foot"><button type="button" class="btn ghost tile-close">Close</button></p></div></details>')
 
-W_BODY = f"""<section class="hero"><div class="wrap">
+W_BODY = f"""<section class="hero cityhero"><div class="wrap">
   <p class="kicker">The metal hub</p>
   <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>

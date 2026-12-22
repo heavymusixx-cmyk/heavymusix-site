@@ -1331,3 +1331,12 @@ ul.morenews li.srow.has-day{padding-left:78px;min-height:92px}
 @media (max-width:360px){ul.morenews li.srow.has-day{padding-left:66px}.sday{width:54px}.sday i{font-size:26px}}
 @media (min-width:700px){article.post.story>img.storyart:first-child{aspect-ratio:auto;height:clamp(240px,27vw,340px)}}
 main>section:first-child:has(>.wrap>article.post.story){padding-top:28px}
+/* Design review, Dec 22, 2026: our own art behind the band poster block (a stage: lights, amp walls, drums, crowd)
+   and behind the shows pages (a metal city at night). Dark overlays keep every word at AA contrast. */
+.bandposter{background:linear-gradient(rgba(0,0,0,.84),rgba(0,0,0,.74) 40%,rgba(0,0,0,.74) 70%,rgba(0,0,0,.45)),url("images/art/band-stage.svg") center bottom/auto 90% no-repeat,#0b0809}
+body:not(.az) section.hero.cityhero::before{inset:0 0 auto 0;height:clamp(340px,50vw,620px);background:url("images/art/city-night.svg") center 60%/cover no-repeat,#000;filter:none;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+body:not(.az) section.hero.cityhero{background:var(--page,#030303)}
+@media (max-width:760px){body:not(.az) section.hero.cityhero::after,html[data-skin] body:not(.az) section.hero.cityhero::after{background:linear-gradient(0deg,var(--page,#030303) 6%,rgba(var(--page-rgb,3,3,3),.88) 50%,rgba(var(--page-rgb,3,3,3),.78))}}
+.bandposter .kicker,body:not(.az) section.hero.cityhero .kicker,body:not(.az) section.hero.cityhero .lead{text-shadow:0 0 2px #000,0 0 8px #000,0 0 14px #000}
+@media (min-width:700px){.bandposter{padding-block:34px 30px;background:radial-gradient(ellipse 42% 75% at 50% 45%,rgba(0,0,0,.82),rgba(0,0,0,.72) 60%,rgba(0,0,0,.3)),url("images/art/band-stage.svg") center 62%/cover no-repeat,#0b0809}}
+.bandposter .kicker{display:inline-flex;background:rgba(0,0,0,.72);padding:3px 12px}
