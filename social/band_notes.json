@@ -81,6 +81,42 @@
    "slug": "first-fragment",
    "checked": "2026-12-21",
    "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Nuclear Remains",
+   "slug": "nuclear-remains",
+   "checked": "2026-12-22",
+   "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email"
+  },
+  {
+   "band": "Imperium",
+   "slug": "imperium",
+   "checked": "2026-12-22",
+   "why": "Bandcamp contact form only; own site not reachable from here"
+  },
+  {
+   "band": "Chronosphere",
+   "slug": "chronosphere",
+   "checked": "2026-12-22",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Konvent",
+   "slug": "konvent",
+   "checked": "2026-12-22",
+   "why": "Bandcamp contact form only; label-run otherwise"
+  },
+  {
+   "band": "Chained Saint",
+   "slug": "chained-saint",
+   "checked": "2026-12-22",
+   "why": "No band email found on its pages; only third-party booking listings"
+  },
+  {
+   "band": "Crowquill",
+   "slug": "crowquill",
+   "checked": "2026-12-22",
+   "why": "No official site or published email found"
   }
  ]
 }
