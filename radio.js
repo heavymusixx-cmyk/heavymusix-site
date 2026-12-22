@@ -12,7 +12,7 @@
      One opens at a time. Close with the X, Escape, a click outside, or by picking something. */
   /* Order = where fans are most likely to follow. Empty href = hidden until the account is live. */
   var FOLLOW = [
-    {k: 'email', name: 'Get the HeavyMusix email', note: 'Free, once a week. Unsubscribe any time with one click.', href: 'newsletter.html', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
+    {k: 'email', name: 'Get the HeavyMusix email', note: 'Free every Tuesday: metal news and shows near you. One-click unsubscribe.', href: 'newsletter.html#join', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
     {k: 'instagram', name: 'Instagram', note: '@heavymusix', href: 'https://www.instagram.com/heavymusix/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
     {k: 'tiktok', name: 'TikTok', note: '@heavymusix', href: 'https://www.tiktok.com/@heavymusix', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
     {k: 'youtube', name: 'YouTube', note: '@HeavyMusix', href: 'https://www.youtube.com/@HeavyMusix', icon: 'M8 5v14l11-7z'},
@@ -33,7 +33,7 @@
     p.setAttribute('role', 'region'); p.setAttribute('aria-labelledby', 'hmx-follow-h');
     var svg = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + d + '"/></svg>'; };
     // Only live accounts show; "Coming soon" rows were dead ends (5 of 9 on Nov 29, 2026). Fill in href to make one appear.
-    p.innerHTML = '<p class="followh" id="hmx-follow-h">Follow HeavyMusix</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
+    p.innerHTML = '<p class="followh" id="hmx-follow-h">Join HeavyMusix, free</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
       var inner = svg(f.icon) + '<span><strong>' + f.name + '</strong><small>' + f.note + '</small></span>';
       if (!f.href) return '<li class="f-' + f.k + ' is-soon"><span class="frow" aria-disabled="true">' + inner + '</span></li>';
       var out = /^https?:/.test(f.href);

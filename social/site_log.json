@@ -2,6 +2,17 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Home: 'Tips for bands' is now 'Band Survival Kit' inside For bands (videos coming soon + today's 3 tips); the separate video card under both groups is gone",
+   "For bands page: the Survival Kit line said 'free checklists'; now says short videos (coming soon) and 3 free tips a day, which is what exists",
+   "Join free panel heading says 'Join HeavyMusix, free' (was 'Follow HeavyMusix'), email row goes straight to the form",
+   "404 page no longer says the site is 'a work in progress'"
+  ],
+  "why": "Owner: 'The band survival kit videos should be part of for bands and not just tips ... check analyze fix repeat so it all makes sense'.",
+  "undo": "git revert the 'Survival Kit under For bands' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "News page in Style C: filters are spaced capitals with an underline on the chosen one, 'Site' and 'Coming soon' filters removed, stories are calm rows with bone titles and small red labels; every label (Tours, News...) on the site lost its box",
    "Search icon beside Menu on every page: opens the menu with the cursor in the search box",
    "Two unused fonts no longer load on any page (faster)"

@@ -112,15 +112,15 @@
    </div>
   </details>
   <details class="hm-tile" name="hmtile" id="t-tips">
-   <summary><span class="tile-ico" aria-hidden="true">&#9874;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Tips for bands</span><span class="tile-live" id="live-t-tips">3 new tips every day</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
+   <summary><span class="tile-ico" aria-hidden="true">&#9874;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Band Survival Kit</span><span class="tile-live" id="live-t-tips">Short videos, coming soon. 3 free tips today.</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
+    <p><strong>Videos, coming soon:</strong> short, fun videos (about 3 minutes) that each teach one real piece of the band business: booking, getting paid, merch, contracts.</p>
     <div id="hometip"><p class="muted">Loading today&rsquo;s tip&hellip;</p></div>
-    <p class="tile-foot"><a class="btn ghost" href="series.html">The Band Survival Kit</a> <button type="button" class="btn ghost tile-close">Close</button></p>
+    <p class="tile-foot"><a class="btn ghost" href="series.html">Band Survival Kit</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
   <a class="hm-tile hm-go" href="fair-deal.html"><span class="tile-ico" aria-hidden="true">&#36;</span><span class="tile-txt"><span class="tile-name">Fair Deal calculator</span><span class="tile-live">Check a deal before you sign</span></span><span class="tile-arrow" aria-hidden="true"></span></a>
   </div></div>
-  <a class="hm-tile hm-go showad" href="series.html"><img src="images/pop/drummer-still.webp" alt="" width="292" height="400" loading="lazy"><span class="tile-txt"><span class="showad-k">New videos &middot; Coming soon</span><span class="tile-name">Band Survival Kit</span><span class="tile-live">Short, fun videos that teach bands the business. Worth a watch for every MetalHead.</span></span><span class="tile-arrow" aria-hidden="true"></span></a>
 </div></section>
 
 <section id="mybands-sec"><div class="wrap" id="mybands" data-hide-empty hidden></div></section>
@@ -241,7 +241,6 @@
     var d=txt('#hm-tonight .hm-stubtop strong'); if(d){ var when=(txt('#hm-tonight .hm-stubk').indexOf('Tonight')===0)?'Tonight: ':(txt('#hm-tonight > p:not(.hm-stubk)')||'').split(' \u00b7 ')[0]+': '; set('live-t-az',cut(when+d,70)); }
     set('live-t-news',cut(txt('#hm-lead .hm-leadh'),80));
     var h=document.querySelector('#tihist li span'); if(h){var c=h.cloneNode(true);[].forEach.call(c.querySelectorAll('a'),function(a){a.remove();}); set('live-t-hist',cut(c.textContent.trim(),80));}
-    set('live-t-tips',cut(txt('#hometip h3'),70));
   }
   [300,1200,3000].forEach(function(ms){setTimeout(fill,ms);});
 })();
@@ -280,7 +279,7 @@
   tile.addEventListener("toggle",function(){if(tile.open)load();});
   if(get()){if("requestIdleCallback"in window)requestIdleCallback(load);else setTimeout(load,1500);}
 })();</script>
-<script src="radio.js?v=92"></script>
+<script src="radio.js?v=93"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
