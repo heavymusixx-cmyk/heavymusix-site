@@ -1265,3 +1265,8 @@ ul.morenews li.srow{position:relative}
 /* Top bar: plays the radio (replaced "Work in progress", Dec 21, 2026) */
 .wipplay{background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;min-height:24px;padding:0 12px}
 .wipplay:hover{text-decoration:underline}
+/* Play / Stop button in the now-playing strip (Dec 21, 2026) */
+#hmx-now .hmx-stripplay{flex:none;display:flex;align-items:center;justify-content:center;gap:6px;min-width:82px;margin:0;padding:0 12px;border:0;border-right:1px solid #000;background:#b3121d;color:#fff;font:700 15px/1 var(--text);cursor:pointer;white-space:nowrap}
+#hmx-now .hmx-stripplay:hover,#hmx-now .hmx-stripplay:focus-visible{background:#fff;color:#000;outline:3px solid #fff;outline-offset:-3px}
+#hmx-now .hmx-stripplay:focus-visible{outline-color:#b3121d}
+@media (max-width:600px){#hmx-now .hmx-stripplay{min-width:72px;padding:0 10px;font-size:14px}#hmx-now .hmx-who{padding:0 9px;font-size:13px}}

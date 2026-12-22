@@ -2,6 +2,16 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Every page: red Play / Stop button at the left end of the now-playing strip, always in view while scrolling",
+   "Play taps now counted by button (strip, top bar, scrolling text) in the daily stats"
+  ],
+  "why": "Owner loved it. 28 visitors and 0 listeners on Dec 20; the top bar scrolls away. Chosen over a pop-up because it interrupts nobody.",
+  "undo": "git revert the 'Radio: Play button on the strip' commit",
+  "check_next": "Dec 28: play_taps and listeners after a week. Still near zero: try the small slide-up play bar in place of the skull pop-up."
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Which metal band are you? quiz taken off the site: page, every menu, sitemap and the update list for the fan email; old links go to the home page"
   ],
   "why": "Owner said go: results missed twice, and it did not send people to the radio, shows or email.",

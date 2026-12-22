@@ -337,6 +337,7 @@
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && document.body.classList.contains('hmx-big')) setBig(false); });
   function togglePlay(){
     if (!mode || !player){ window.startRadio(); return; }
+    clearTimeout(checkStarted._t);   // a fan's own Stop always wins over the "did it start?" check
     if (mode.kind === 'episode' && djAudio && djAudio.src && typeof (episodes[mode.i] || {play: []}).play[mode.k] !== 'string'){
       if (djPlaying()) djAudio.pause(); else { var p = djAudio.play(); if (p && p.catch) p.catch(function(){}); }
       return;
@@ -381,7 +382,20 @@
     if (cmd === 'off') turnOff();
   }
   window.hmxAct = act;
+  /* Play / Stop button at the left end of the now-playing strip, always in view on every page
+     (owner, Dec 21, 2026: "Button on every page?" ... "Yes love that idea"). Taps are counted as play-tap/strip. */
+  function syncStrip(){
+    var b = document.getElementById('hmx-stripplay'); if (!b) return;
+    var st = -1, on = false, out = !mode && !POPOUT && popoutAlive();
+    if (mode && player){ try { st = player.getPlayerState(); } catch (x) {} on = st === 1 || st === 3 || st === -1; }
+    if (mode && djPlaying()) on = true;
+    var k = out ? 'out' : on ? 'on' : 'off'; if (b.dataset.st === k) return;
+    b.dataset.st = k;
+    b.innerHTML = '<span aria-hidden="true">' + (on ? '&#9632;' : '&#9654;') + '&#xFE0E;</span> ' + (out ? 'Player' : on ? 'Stop' : 'Play');
+    b.setAttribute('aria-label', out ? 'Player: show the radio player' : on ? 'Stop HeavyMusix Radio' : 'Play HeavyMusix Radio');
+  }
   function syncControls(){
+    syncStrip();
     var d = dock(); if (!d) return;
     var st = -1; try { st = player.getPlayerState(); } catch (x) {}
     var playing = st === 1 || st === 3 || st === -1;
@@ -532,7 +546,7 @@
     b.id = 'hmx-now';
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', 'HeavyMusix Radio: now playing');
-    b.innerHTML = TICK_HTML('now-tick') + '<span class="hmx-sr hmx-live" aria-live="polite"></span>';
+    b.innerHTML = (POPOUT ? '' : '<button type="button" id="hmx-stripplay" class="hmx-stripplay"></button>') + TICK_HTML('now-tick') + '<span class="hmx-sr hmx-live" aria-live="polite"></span>';
     attachBar(b);
     window.addEventListener('storage', function(e){ if (e.key === NOWKEY || e.key === ALIVE) refreshNow(); });
     setInterval(function(){ if (!mode){ refreshNow(); syncControls(); } }, 15000);   // pop-out closed or song changed there
@@ -540,8 +554,11 @@
   }
   document.addEventListener('click', function(e){
     if (!e.target.closest) return;
-    var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
+    var sp = e.target.closest('#hmx-stripplay');
+    if (sp && mode && player){ togglePlay(); setTimeout(syncControls, 250); return; }   // playing: stop; stopped: carry on
+    var lv = sp || e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
+      if (!mode) gcEvent('play-tap/' + (sp ? 'strip' : lv.hasAttribute('data-playradio') ? 'topbar' : 'scroll'));
       if (mode && player){   // already playing here: bring the player back to normal size and make sure it plays
         try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (x) {}
         var d = dock(); if (d){ d.classList.remove('min'); var f = d.querySelector('.now-btn'); if (f) f.focus(); }
