@@ -1365,3 +1365,66 @@ header.site .followbtn{background:#b3121d;color:#fff;border-color:#fff;white-spa
 #hm-pop .hm-go1:hover,#hm-pop .hm-go1:focus-visible{background:#fff;color:#000}
 #hm-pop .hm-no{min-height:32px;border:0;background:none;color:var(--bone);font:600 14px/1 var(--text);text-decoration:underline;cursor:pointer}
 @media (max-width:360px){header.site .logo .tm{display:none}}
+/* Design review, Dec 22, 2026: our own art behind the band poster block (a stage: lights, amp walls, drums, crowd)
+   and behind the shows pages (a metal city at night). Dark overlays keep every word at AA contrast. */
+.bandposter{background:linear-gradient(rgba(0,0,0,.84),rgba(0,0,0,.74) 40%,rgba(0,0,0,.74) 70%,rgba(0,0,0,.45)),url("images/art/band-stage.svg") center bottom/auto 90% no-repeat,#0b0809}
+body:not(.az) section.hero.cityhero::before{inset:0 0 auto 0;height:clamp(340px,50vw,620px);background:url("images/art/city-night.svg") center 60%/cover no-repeat,#000;filter:none;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+body:not(.az) section.hero.cityhero{background:var(--page,#030303)}
+@media (max-width:760px){body:not(.az) section.hero.cityhero::after,html[data-skin] body:not(.az) section.hero.cityhero::after{background:linear-gradient(0deg,var(--page,#030303) 6%,rgba(var(--page-rgb,3,3,3),.88) 50%,rgba(var(--page-rgb,3,3,3),.78))}}
+.bandposter .kicker,body:not(.az) section.hero.cityhero .kicker,body:not(.az) section.hero.cityhero .lead{text-shadow:0 0 2px #000,0 0 8px #000,0 0 14px #000}
+@media (min-width:700px){.bandposter{padding-block:34px 30px;background:radial-gradient(ellipse 42% 75% at 50% 45%,rgba(0,0,0,.82),rgba(0,0,0,.72) 60%,rgba(0,0,0,.3)),url("images/art/band-stage.svg") center 62%/cover no-repeat,#0b0809}}
+.bandposter .kicker{display:inline-flex;background:rgba(0,0,0,.72);padding:3px 12px}
+/* Header, one clean row (owner, Dec 22, 2026: "Logo slogan top links follow hamburger is too much", "Too scrunched",
+   "All of it"). Computers: Menu, logo + slogan, the four page links, Follow, all in one sticky row.
+   Phones: Menu, logo + slogan and the red Join free on one line, the four links on a thin row under them.
+   Owner: "Yes logo slogan at top and music scroll with play". */
+header.site .wrap{display:flex !important;flex-wrap:nowrap;align-items:center;gap:14px;grid-template-areas:none;grid-template-columns:none;padding-bottom:0}
+header.site .brand{display:block;flex:0 0 auto}
+header.site .hdrbtns{display:contents}
+header.site .navtoggle{order:-1}
+header.site .topnav{order:1;flex:1 1 auto;justify-content:center;gap:2px;background:none;border:0}
+header.site .topnav a{min-height:48px;padding:0 16px;font-size:17px}
+header.site .followbtn{order:2;margin-left:0}
+header.site .brand-tag{display:block;font-size:13px !important;white-space:nowrap;margin-top:2px}
+nav.main .navfollow{display:flex;align-items:center;width:100%;min-height:44px;margin:0;padding:11px 6px;background:none;border:0;border-bottom:1px solid var(--edge,#222);color:inherit;font:400 18px/1.2 var(--ui);letter-spacing:.03em;text-align:left;cursor:pointer}
+nav.main .navfollow:hover,nav.main .navfollow:focus-visible{color:#fff;text-decoration:underline}
+nav.main .navfollow:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+@media (max-width:1100px){header.site .topnav a{padding:0 11px;font-size:16px}header.site .logo{width:210px}}
+@media (max-width:899px){
+  header.site .wrap{flex-wrap:wrap;column-gap:12px;row-gap:0;padding:6px 12px 0}
+  header.site .brand-tag{display:block;font-size:min(12.5px,3.2vw) !important;white-space:nowrap}
+  header.site .topnav{order:3;flex:1 0 100%;margin:4px -12px 0;border-top:1px solid var(--edge,#333)}
+  header.site .topnav a{flex:1;min-height:42px;padding:0 4px;font-size:15px}
+  header.site .followbtn{margin-left:auto;height:40px}
+}
+@media (max-width:699px){header.site .logo{width:min(180px,44vw)}header.site .followbtn{height:40px;padding:0 12px;font-size:15px}}
+/* ===== Site-wide type and card system (owner, Dec 22, 2026: "Redesign the ... thing go. The entire site with the research").
+   Research: decorative display faces read well only at large sizes and short words; running text, buttons and labels read
+   faster in a plain face at 16px or more (Google Fonts readability guide; ODPHP health-literacy guide). News pages with
+   bigger pictures on story cards got more page views and better recall (Nieman Lab, 2015).
+   So: the metal lettering stays for the logo, page and section titles and tile names; everything you read or tap
+   (buttons, menu, labels, tags, list links, story and card headlines) uses Archivo, bold. */
+:root{--ui:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif}
+nav.main a,.btn,.hero .btn,body section:not(.hero) .btn,.kicker,.tag,.pc-kicker,.pc-cta,.hsearch button,.wip,.card .date,ul.morenews li strong,nav.main .navfollow,.followbtn,.navquick a,.navquick button,.navh,.navtoggle b,.hmx-who,.sharebtn,.vdet>summary{font-family:var(--text) !important;font-weight:700 !important;font-stretch:90% !important;letter-spacing:.01em !important}
+.btn,.hero .btn,body section:not(.hero) .btn{font-size:17px}
+.kicker{font-size:15px;text-transform:uppercase !important;letter-spacing:.1em !important}
+.tag{text-transform:uppercase !important;letter-spacing:.08em !important;font-size:12px !important}
+.navh{text-transform:uppercase;letter-spacing:.1em !important}
+nav.main a{font-size:17px !important}
+.card a,ul.morenews a,footer.site a{font-family:var(--text);letter-spacing:0}
+ul.morenews li>strong,ul.morenews li>strong a{font-size:18px;line-height:1.25}
+.card h3,.card h2,#newslist article.post h2,#newslist article.post h3,article.post:not(.story) h2,article.post:not(.story) h3{font-family:var(--text) !important;font-weight:800;font-stretch:82%;line-height:1.12;letter-spacing:-.005em;text-wrap:balance}
+#newslist article.post h2,#newslist article.post h3{font-size:clamp(20px,2.1vw,24px)}
+#newslist article.post.has-art:first-child h2,#newslist article.post.has-art:first-child h3{font-size:clamp(26px,3.4vw,40px)}
+/* News cards: the picture on top of every card, not a stamp in the corner */
+#newslist article.post.has-art{display:flex;flex-direction:column;padding-top:0 !important}
+#newslist article.post.has-art .post-art{order:-1;width:calc(100% + 36px) !important;max-width:none;height:auto !important;aspect-ratio:5/2;object-fit:cover;margin:0 -18px 14px;border:0;border-bottom:3px solid var(--blood-text)}
+#newslist article.post.has-art:first-child .post-art{max-height:320px}
+#newslist article.post.has-art:nth-child(even) .post-art{transform:scaleX(-1)}
+@media (max-width:699px){
+  header.site .brand{display:contents}
+  header.site .logo{order:0;margin:0 auto}
+  header.site .followbtn{order:2}
+  header.site .brand-tag{order:3;flex:1 0 100%;text-align:center;margin:2px 0 4px;font-size:min(12.5px,3.3vw) !important}
+  header.site .topnav{order:4;margin-top:0}
+}

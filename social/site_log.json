@@ -2,6 +2,18 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Header is one clean row on computers: Menu, logo with slogan, Shows / News / Bands / For bands, Join free. Phones: Menu, logo and Join free on one line, slogan under them, the four links in a thin row; music scroll with Play stays under it",
+   "Whole site: buttons, menu, labels, tags, show names and story/card headlines in clean bold type; metal lettering kept for the logo, titles and tile names",
+   "News page: every story card leads with a full-width picture",
+   "Band pages: our own stage art behind the band name; city and worldwide shows pages: our own metal-city-at-night art"
+  ],
+  "why": "Owner: 'Logo slogan top links follow hamburger is too much', 'Too scrunched', 'Redesign ... the entire site with the research', 'look great easy to use quick and not cluttered'. Research: decorative faces only for big short titles (Google Fonts readability guide); 16px+ plain text (ODPHP); bigger pictures on news cards raised page views and recall (Nieman Lab 2015). Re-applied on top of the 'Join and listen' commit, which had dropped the header and art styles; its real logo and Join free button are kept.",
+  "undo": "git revert the 'Design: one-row header, site-wide type, picture cards' commit",
+  "check_next": "Jan 5: pages per visitor, join-tap, play_taps, news story opens"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Real horns-hand logo in the header and footer",
    "Header button is now Join free: one email box, one tap, in our style, with the socials under it",
    "Same one-box form on the home page and the email page (replaces the plain white form with two boxes)",
