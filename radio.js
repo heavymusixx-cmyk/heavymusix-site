@@ -381,7 +381,17 @@
     if (cmd === 'off') turnOff();
   }
   window.hmxAct = act;
+  function syncActs(){   // the Listen free button under the scroll shows Play or Stop (owner, Dec 22, 2026: "needs to be better")
+    var b = document.getElementById('hmx-actplay'); if (!b) return;
+    var st = -1; try { st = player ? player.getPlayerState() : -1; } catch (x) {}
+    var on = !!(mode && player && (st === 1 || st === 3));
+    b.classList.toggle('on', on);
+    b.querySelector('b').textContent = on ? 'Playing now' : 'Listen free';
+    b.querySelector('small').textContent = on ? 'Tap to stop' : '24/7 metal radio. No sign-up.';
+    b.setAttribute('aria-label', on ? 'Stop HeavyMusix Radio' : 'Play HeavyMusix Radio, free');
+  }
   function syncControls(){
+    syncActs();
     var d = dock(); if (!d) return;
     var st = -1; try { st = player.getPlayerState(); } catch (x) {}
     var playing = st === 1 || st === 3 || st === -1;
@@ -535,8 +545,8 @@
        ... below the scroll ... in a nice professional placement"). Play uses the same data-playradio handler as everywhere. */
     if (!POPOUT && !document.getElementById('hmx-acts')){
       var a = document.createElement('div'); a.id = 'hmx-acts'; a.setAttribute('role', 'group'); a.setAttribute('aria-label', 'Listen or join');
-      a.innerHTML = '<button type="button" class="acts-play" data-playradio><span aria-hidden="true">&#9654;&#xFE0E;</span> Listen free</button>' +
-        '<a class="acts-join" href="newsletter.html#join">Join free</a>';
+      a.innerHTML = '<button type="button" class="acts-play" id="hmx-actplay"><span class="acts-ico" aria-hidden="true"></span>' +
+        '<span class="acts-txt"><b>Listen free</b><small>24/7 metal radio. No sign-up.</small></span></button>';
       b.insertAdjacentElement('afterend', a);
     }
     window.addEventListener('storage', function(e){ if (e.key === NOWKEY || e.key === ALIVE) refreshNow(); });
@@ -545,6 +555,13 @@
   }
   document.addEventListener('click', function(e){
     if (!e.target.closest) return;
+    if (e.target.closest('#hmx-actplay')){
+      if (mode && player) togglePlay();
+      else if (!POPOUT && popoutAlive()) tellPopout({cmd: 'show'}, function(){ window.hmxPlayRadio(); });
+      else window.hmxPlayRadio();
+      setTimeout(syncActs, 300); setTimeout(syncActs, 1500);
+      return;
+    }
     var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
       if (mode && player){   // already playing here: bring the player back to normal size and make sure it plays

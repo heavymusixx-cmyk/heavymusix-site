@@ -1401,3 +1401,24 @@ body.home .hm-mini .playcover.pc-c .pc-tri{margin-left:0 !important;border-width
 #hmx-acts .acts-play:focus-visible,#hmx-acts .acts-join:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
 body.home #hmx-acts{display:none}
 @media (max-width:480px){#hmx-acts{gap:10px;padding:12px 16px}#hmx-acts .acts-play,#hmx-acts .acts-join{flex:1;min-width:0;padding:0 10px;letter-spacing:.14em}}
+/* Listen free under the scroll, v2 (owner, Dec 22, 2026: "needs to be better and remove the sign up"): one button,
+   a play circle with a two-line label, turns into Stop while playing. Join free is the header button. */
+#hmx-acts .acts-join{display:none !important}
+#hmx-acts{padding:16px 20px}
+#hmx-acts .acts-play{display:inline-flex;align-items:center;gap:14px;min-width:0;width:min(100%,360px);height:auto;padding:10px 22px 10px 10px;justify-content:flex-start;border:0;background:var(--blood);color:#fff;text-align:left;letter-spacing:0;text-transform:none}
+#hmx-acts .acts-ico{flex:none;position:relative;width:44px;height:44px;border-radius:50%;background:#fff}
+#hmx-acts .acts-ico::after{content:"";position:absolute;left:17px;top:13px;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent var(--blood)}
+#hmx-acts .acts-play.on .acts-ico::after{left:15px;top:15px;width:14px;height:14px;border:0;background:var(--blood)}
+#hmx-acts .acts-txt{display:flex;flex-direction:column;gap:4px}
+#hmx-acts .acts-txt b{font:700 15px/1 var(--text);letter-spacing:.18em;text-transform:uppercase}
+#hmx-acts .acts-txt small{font:400 13px/1.2 var(--text);opacity:.9}
+#hmx-acts .acts-play.on{background:#000;border:1px solid var(--blood-text)}
+#hmx-acts .acts-play.on .acts-ico{background:var(--blood-text)}
+#hmx-acts .acts-play.on .acts-ico::after{background:#000}
+@media (prefers-reduced-motion:no-preference){#hmx-acts .acts-play:not(.on) .acts-ico{animation:actsPulse 2.4s ease-out infinite}}
+@keyframes actsPulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%,100%{box-shadow:0 0 0 10px rgba(255,255,255,0)}}
+@media (max-width:480px){#hmx-acts .acts-play{width:100%;flex:none}}
+/* Header Join free as a real button (owner, Dec 22, 2026: "make it a button that says join free") */
+header.site .followbtn{height:42px !important;padding:0 18px !important;background:var(--blood) !important;color:#fff !important;text-decoration:none !important;border:0 !important}
+header.site .followbtn:hover,header.site .followbtn:focus-visible{filter:brightness(1.15);color:#fff !important}
+@media (max-width:699px){header.site .followbtn{height:40px !important;padding:0 14px !important;font-size:12px !important;letter-spacing:.12em !important}}

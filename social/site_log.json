@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Under the scroll: Join free removed; Listen free is now one bigger button with a white play circle and '24/7 metal radio. No sign-up.', and it switches to 'Playing now / Tap to stop' while music plays",
+   "Header Join free is now a solid red button"
+  ],
+  "why": "Owner: 'The play for free on each page needs to be better and remove the sign up ... make it a button that says join free'.",
+  "undo": "git revert the 'Listen free v2' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Every page except home: a red Listen free button and an outlined Join free button, centered right under the now-playing scroll (home already has its big Listen free)"
   ],
   "why": "Owner: 'Add a play button on each page and a sign up ... below the scroll ... in a nice professional placement'.",
