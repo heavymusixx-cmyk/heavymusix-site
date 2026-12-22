@@ -12,7 +12,6 @@
      One opens at a time. Close with the X, Escape, a click outside, or by picking something. */
   /* Order = where fans are most likely to follow. Empty href = hidden until the account is live. */
   var FOLLOW = [
-    {k: 'email', name: 'Get the HeavyMusix email', note: 'Free, once a week. Unsubscribe any time with one click.', href: 'newsletter.html', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
     {k: 'instagram', name: 'Instagram', note: '@heavymusix', href: 'https://www.instagram.com/heavymusix/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
     {k: 'tiktok', name: 'TikTok', note: '@heavymusix', href: 'https://www.tiktok.com/@heavymusix', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
     {k: 'youtube', name: 'YouTube', note: '@HeavyMusix', href: 'https://www.youtube.com/@HeavyMusix', icon: 'M8 5v14l11-7z'},
@@ -24,6 +23,36 @@
     {k: 'discord', name: 'Discord', note: 'Coming soon', href: '', icon: 'M4 5h16v10H9l-5 4z'}
   ];
   function hdr(){ return document.querySelector('header.site'); }
+  /* JOIN FORM (Dec 22, 2026; owner: "I want what gets people to join and easy"). One box, one tap, in our own style,
+     on the page the fan is already on: <div data-joinform="place"></div>. Sends only the email to our sign-up form;
+     the fan confirms from the email we send (double opt-in). If the quick way fails, the full form opens instead. */
+  var SIGNUP = "https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==", jn = 0;
+  function joinForms(root){
+    (root || document).querySelectorAll('[data-joinform]:empty').forEach(function(d){
+      var id = 'jf' + (++jn), where = d.getAttribute('data-joinform');
+      d.innerHTML = '<form class="joinform" method="post" action="' + SIGNUP + '" target="_blank"><label for="' + id + '">Your email</label>' +
+        '<div class="joinrow"><input id="' + id + '" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com"><button type="submit">Join free</button></div>' +
+        '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +
+        '<p class="joinfine">Unsubscribe in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p><p class="joinmsg" role="status"></p></form>';
+      var f = d.firstChild, m = f.querySelector('.joinmsg'), b = f.querySelector('button');
+      f.addEventListener('focusin', function(){ if (!f.dataset.s){ f.dataset.s = 1; gcEvent('join-start/' + where); } });
+      f.addEventListener('submit', function(e){
+        e.preventDefault(); gcEvent('signup-click/' + where); b.disabled = true; m.textContent = 'One second...';
+        fetch(SIGNUP + '?isAjax=1', {method: 'POST', body: new FormData(f)}).then(function(r){ return r.json(); }).then(function(j){
+          if (j && j.success){
+            gcEvent('join-sent/' + where);
+            d.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>\uD83E\uDD18 Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
+            d.firstChild.focus();
+          } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
+        }).catch(function(){
+          b.disabled = false; gcEvent('join-fallback/' + where);
+          m.innerHTML = 'Our quick form is having a bad day. <a href="' + SIGNUP + '" target="_blank" rel="noopener">Join here instead</a>.';
+        });
+      });
+    });
+  }
+  window.hmxJoinForms = joinForms;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ joinForms(); }); else joinForms();
   function followPanel(){
     var h = hdr(); if (!h) return null;
     var p = document.getElementById('hmx-follow');
@@ -33,7 +62,7 @@
     p.setAttribute('role', 'region'); p.setAttribute('aria-labelledby', 'hmx-follow-h');
     var svg = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + d + '"/></svg>'; };
     // Only live accounts show; "Coming soon" rows were dead ends (5 of 9 on Nov 29, 2026). Fill in href to make one appear.
-    p.innerHTML = '<p class="followh" id="hmx-follow-h">Follow HeavyMusix</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
+    p.innerHTML = '<p class="followh" id="hmx-follow-h">Join the HeavyMusix family</p><p class="joinwhy">Upcoming shows, the week\u2019s biggest metal news and new bands. Free, every Tuesday.</p><div data-joinform="panel"></div><p class="followh follow2">Or follow us</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
       var inner = svg(f.icon) + '<span><strong>' + f.name + '</strong><small>' + f.note + '</small></span>';
       if (!f.href) return '<li class="f-' + f.k + ' is-soon"><span class="frow" aria-disabled="true">' + inner + '</span></li>';
       var out = /^https?:/.test(f.href);
@@ -41,7 +70,7 @@
     }).join('') +
     '<li class="f-app"><button type="button" class="frow" data-install>' + svg('M12 3v11M7 10l5 5 5-5M4 20h16') + '<span><strong>Get the app</strong><small>HeavyMusix Radio on your home screen</small></span></button></li></ul>' +
     '<p class="followfine">Free, always. Unfollow or unsubscribe any time, no questions asked.</p>';
-    h.querySelector('.wrap').appendChild(p);
+    h.querySelector('.wrap').appendChild(p); joinForms(p);
     return p;
   }
   function setBtns(sel, open, labels){
@@ -77,7 +106,8 @@
     h.classList.add('following'); p.hidden = false;
     setBtns('[data-follow]', true);
     if (from && !h.contains(from)) window.scrollTo(0, 0);   // opened from a button lower on the page: show the panel under the banner
-    var first = p.querySelector('a,button'); if (first) first.focus({preventScroll: true});
+    var hov = false; try { hov = matchMedia('(hover: hover)').matches; } catch (x) {}
+    var first = hov ? p.querySelector('input[type=email]') : p.querySelector('.followh'); if (first){ if (!hov) first.tabIndex = -1; first.focus({preventScroll: true}); }   // phones: don't throw the keyboard up over the panel
   }
   /* Club info on tap (owner, Dec 20, 2026: "Pick a city bands show up click the date and band or vice versa and club data
      comes up"): tapping anywhere on a show row (date, band or club name) opens or closes that show's Club info panel.
@@ -1057,6 +1087,7 @@
       });
       if (nb) attachBar(nb);
       if (push) history.pushState({hmx: 1}, '', url);
+      joinForms();
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: location.pathname + location.search, title: document.title}); } catch(e){}
       var hash = new URL(url, location.href).hash;
       var target = hash && document.getElementById(hash.slice(1));
@@ -1369,8 +1400,10 @@
   function make(){
     if (el && document.body.contains(el)) return el;
     el = document.createElement('div'); el.id = 'hm-pop'; el.setAttribute('aria-hidden', 'true');
-    el.innerHTML = '<img alt="" width="292" height="400"><p></p>';
+    el.innerHTML = '<img alt="" width="292" height="400"><div class="hm-say"><p></p><div class="hm-act"></div></div>';
     el.addEventListener('click', down);
+    el.addEventListener('mouseenter', function(){ clearTimeout(hideT); }); el.addEventListener('focusin', function(){ clearTimeout(hideT); });
+    el.addEventListener('mouseleave', function(){ if (el.classList.contains('up')) hideT = setTimeout(down, 4000); });
     document.body.appendChild(el); return el;
   }
   function down(){ if (el) el.classList.remove('up'); clearTimeout(hideT); }
@@ -1397,13 +1430,19 @@
   document.addEventListener('click', function(){ setTimeout(function(){ if (el && el.classList.contains('up') && formCovers()) down(); }, 600); }, true);   // a tap that opens the sign-up box sends him away
   window.addEventListener('scroll', function(){ if (el && el.classList.contains('up') && formCovers()) down(); }, {passive: true});
   window.addEventListener('blur', function(){ if (document.activeElement && document.activeElement.tagName === 'IFRAME') down(); });   // tapping into the sign-up box
-  window.hmPop = function(text, soon){
+  window.hmPop = function(text, soon, act){   // act = {label, run}: a hook with one button (owner, Dec 22, 2026)
     setTimeout(function(){
       if (dockCovers() || formCovers()) return;
-      var e = make(); e.querySelector('p').textContent = text;
+      var e = make(), box = e.querySelector('.hm-act'); e.querySelector('p').textContent = text; box.innerHTML = '';
+      if (act){
+        e.removeAttribute('aria-hidden'); e.setAttribute('role', 'region'); e.setAttribute('aria-label', 'From HeavyMusix');
+        var go = document.createElement('button'), no = document.createElement('button');
+        go.type = no.type = 'button'; go.className = 'hm-go1'; go.textContent = act.label; no.className = 'hm-no'; no.textContent = 'Not now';
+        go.addEventListener('click', act.run); box.appendChild(go); box.appendChild(no);
+      } else e.setAttribute('aria-hidden', 'true');
       var im = e.querySelector('img'), calm = false; try { calm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (x) {}
       var src = 'images/pop/' + who() + (calm ? '-still' : '') + '.webp';
-      function up(){ im.onload = im.onerror = null; void e.offsetWidth; e.classList.add('up'); clearTimeout(hideT); hideT = setTimeout(down, 6500); }
+      function up(){ im.onload = im.onerror = null; void e.offsetWidth; e.classList.add('up'); clearTimeout(hideT); hideT = setTimeout(down, act ? 14000 : 6500); }
       if (im.getAttribute('src') === src && im.complete) up();
       else { im.onload = up; im.onerror = null; im.src = src; }                // rises only once his picture is ready
     }, soon ? 900 : 0);
@@ -1420,6 +1459,25 @@
     var path = location.pathname;
     for (var i = 0; i < PAGE.length; i++) if (PAGE[i][0].test(path) && Math.random() < 0.7) return PAGE[i][1];
     return LINES[Math.floor(Math.random() * LINES.length)];
+  }
+  /* HOOKS (owner, Dec 22, 2026: "I want what gets people to join ... And listen. Just like the promo hooks"). Once per visit,
+     one short hook with one button: quiet page = press play (on a band's page, that band); music already on = join.
+     Taps are counted as play-tap/hook, play-tap/hook-band and join-tap/hook. */
+  function ev(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
+  function hook(){
+    var p = location.pathname, sp = document.getElementById('hmx-stripplay'), on = sp && sp.dataset.st !== 'off';
+    if (on){
+      if (/newsletter/.test(p)) return null;
+      return {text: 'You\u2019ve got good taste. Get the metal email, free every Tuesday.', label: 'Join free', run: function(){ ev('join-tap/hook'); var b = document.querySelector('header.site .followbtn'); if (b) setTimeout(function(){ b.click(); }, 60); }};
+    }
+    var play = function(n){ return function(){ ev(n); if (window.hmxPlayRadio) window.hmxPlayRadio(); }; };
+    var bb = /\/bands\//.test(p) && document.querySelector('main [data-playband]'), nm = document.querySelector('main h1');
+    if (bb && nm){ var name = nm.textContent.trim(); return {text: 'Don\u2019t just read about ' + name + '. Turn it up.', label: '\u25B6 Play ' + (name.length > 16 ? 'this band' : name), run: function(){ ev('play-tap/hook-band'); bb.click(); }}; }
+    if (/news|this-week-in-metal/.test(p)) return {text: 'Reading metal news in silence? That\u2019s just wrong.', label: '\u25B6 Play the radio', run: play('play-tap/hook')};
+    if (/metal-shows|arizona/.test(p)) return {text: 'Warm up for the show. Free metal, 24/7.', label: '\u25B6 Play the radio', run: play('play-tap/hook')};
+    if (/newsletter|submit|privacy|terms|ideas/.test(p)) return null;
+    var Q = ['It\u2019s way too quiet in here.', 'Your neighbors are getting too comfortable.', 'One tap. No sign-up. All metal.'];
+    return {text: Q[Math.floor(Math.random() * Q.length)], label: '\u25B6 Play the radio', run: play('play-tap/hook')};
   }
   /* A burst of horns from the Play button when the radio starts. */
   window.hmHorns = function(){
@@ -1438,7 +1496,9 @@
   function greet(){
     var seen = false; try { seen = sessionStorage.getItem('hm-pop') === '1'; sessionStorage.setItem('hm-pop', '1'); } catch (x) {}
     if (seen) return;
-    setTimeout(function(){ window.hmPop(pick()); }, 9000);
+    setTimeout(function(){
+      var h = hook(); if (h) window.hmPop(h.text, false, h); else window.hmPop(pick());
+    }, 9000);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', greet); else greet();
 })();

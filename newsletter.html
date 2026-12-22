@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=143">
+<link rel="stylesheet" href="style.css?v=142">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,8 +25,8 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div><nav class="topnav" aria-label="Main pages"><a href="metal-shows.html">Shows</a><a href="news.html">News</a><a href="bands.html">Bands</a><a href="submit.html">For bands</a></nav>
-  <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>Follow</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span><b aria-hidden="true">Menu</b></button></div>
+  <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div>
+  <div class="hdrbtns"><button class="followbtn" type="button" aria-expanded="false" aria-controls="hmx-follow" data-follow>Join free</button><button class="navtoggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span><b aria-hidden="true">Menu</b></button></div>
   <nav class="main" id="mainnav" aria-label="Full menu">
     <form class="navfind" action="search.html" role="search"><input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
     <div class="navquick" role="group" aria-label="Most used"><button type="button" class="navplay" data-playradio><span aria-hidden="true">&#9654;&#xFE0E;</span> Play radio</button><a href="metal-shows.html"><span aria-hidden="true">&#127758;&#xFE0E;</span> Shows</a><a href="news.html"><span aria-hidden="true">&#9998;&#xFE0E;</span> News</a><a href="bands.html"><span aria-hidden="true">&#9835;&#xFE0E;</span> Bands</a></div>
@@ -40,18 +40,10 @@
 <section class="hero"><div class="wrap">
   <p class="kicker">Free, once a week</p>
   <h1>Get the HeavyMusix email</h1>
-  <p class="lead">The week&rsquo;s biggest metal news, metal shows coming up, what&rsquo;s new on HeavyMusix, the whole Band Survival Kit for bands, and first word when band submissions open, merch drops and the Radio Show goes live.</p>
-  <div id="signup" class="signup">
-    <p class="callout" id="signup-soon" role="status"><strong>Sign-up form not loading?</strong> Email <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> and we&rsquo;ll help you join.</p>
-    <div class="btns">
-      <button type="button" class="btn" id="signup-btn" aria-expanded="false" aria-controls="signup-box" hidden>Sign me up (free)</button>
-      <button type="button" class="btn ghost" data-install>Get the HeavyMusix app</button>
-    </div>
-    <p class="small" id="signup-how" hidden><strong>Takes about 30 seconds:</strong> tap Sign me up, type your email in the box that opens right here (the radio keeps playing), then tap the link in the confirmation email we send you. Don&rsquo;t see it? Check spam or Promotions.</p>
-    <div id="signup-box" class="signup-box" style="scroll-margin-top:150px" hidden>
-      <p class="small"><a id="signup-alt" href="#" target="_blank" rel="noopener">Form not showing? Open it on its own page</a></p>
-    </div>
-  </div>
+  <p class="lead">One email. All the metal you missed.</p>
+  <ul class="check joinlist"><li>Metal shows coming up</li><li>The week&rsquo;s biggest news, new albums and tours</li><li>First word when band submissions open</li></ul>
+  <div id="join" data-joinform="newsletter"></div>
+  <noscript><p>Email <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> and we&rsquo;ll add you by hand.</p></noscript>
 </div></section>
 
 <section><div class="wrap">
@@ -78,37 +70,7 @@
   </ul>
 </div></section>
 
-<script>
-/* Email sign-up form (HeavyMusix Fans list, double opt-in). Clear SIGNUP to hide the button. */
-(function(){
-  var SIGNUP = "https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==";
-  if (!SIGNUP) return;
-  var b = document.getElementById("signup-btn"), soon = document.getElementById("signup-soon");
-  if (b) b.hidden = false;
-  if (soon) soon.hidden = true;
-  var how = document.getElementById("signup-how"), box = document.getElementById("signup-box"), alt = document.getElementById("signup-alt");
-  if (how) how.hidden = false;
-  if (alt) alt.href = SIGNUP;
-  /* Dec 21, 2026: the form opens in a box on this page (loaded only on tap), so fans never leave HeavyMusix and
-     the radio keeps playing. Before, the button sent them to the email service's own page, and nobody signed up. */
-  function openBox(ev){
-    try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: ev, title: ev, event: true}); } catch (x) {}
-    if (!box.querySelector("iframe")){
-      var f = document.createElement("iframe");
-      f.src = SIGNUP; f.title = "HeavyMusix email sign-up form"; f.loading = "eager";
-      f.style.cssText = "display:block;width:100%;max-width:560px;height:640px;border:0;border-radius:6px;background:#fff;margin:12px 0 6px";
-      box.insertBefore(f, box.firstChild);
-    }
-    box.hidden = false; b.setAttribute("aria-expanded", "true");
-    box.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
-  }
-  if (b && box){
-    b.addEventListener("click", function(){ openBox("signup-click/newsletter"); });
-    /* newsletter.html#join (the email tiles on story, band and history pages) opens the form straight away: one tap fewer. */
-    if (location.hash === "#join") openBox("signup-click/tile");
-  }
-})();
-</script>
+<script>if (location.hash === "#join") setTimeout(function(){ var i = document.querySelector("#join input[type=email]"); if (i) i.focus(); }, 400);</script>
 
 <section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
 </main>
@@ -118,7 +80,7 @@
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="radio.js?v=83"></script>
+<script src="radio.js?v=85"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

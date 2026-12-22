@@ -2,13 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
-   "Header is one clean row: Menu, logo with the slogan, Shows / News / Bands / For bands, Follow (computers). Phones: Menu and logo with slogan on one line, the four links in a thin row under them; Follow moved into the menu ('Follow us', replacing 'Share an idea', still in the footer)",
-   "Band pages: our own stage art (lights, amp walls, drums, crowd) behind the band name block",
-   "City and worldwide shows pages: our own metal-city-at-night art behind the page title"
+   "Real horns-hand logo in the header and footer",
+   "Header button is now Join free: one email box, one tap, in our style, with the socials under it",
+   "Same one-box form on the home page and the email page (replaces the plain white form with two boxes)",
+   "Pop-up character now carries a hook with one button: play the radio, play this band, or join if music is already on",
+   "Privacy page: says the city box is optional"
   ],
-  "why": "Owner: 'Logo slogan top links follow hamburger is too much', 'Too scrunched', 'All of it'. Band and city pages are our most-opened page types after home and had no pictures. Contrast checked: every word over the art stays readable (dark overlays).",
-  "undo": "git revert the 'Design: one-row header' and 'Design (not live): stage art' commits",
-  "check_next": "Jan 5: menu_opens, follow_opens, pages per visitor"
+  "why": "Owner: 'I want what gets people to join and easy... use the real logo too... And listen. Just like the promo hooks.' 6 people opened the email page on Dec 20 and none tapped sign-up; 28 visitors, 0 listeners.",
+  "undo": "git revert the 'Join and listen' commit",
+  "check_next": "Dec 29: join_steps, signup_clicks, listeners, play_taps"
  },
  {
   "date": "2026-12-22",
