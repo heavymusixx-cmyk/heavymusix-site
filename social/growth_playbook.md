@@ -83,6 +83,11 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
+Dec 22, 2026 (afternoon), the story to tell. Asked why he built HeavyMusix, Heavy said: "Love of metal one place so I don't have to search." He uses the site and playlist himself to see who's playing Phoenix.
+- **Lead with this, not "free 24/7 metal radio"** (people can hear metal anywhere): "I love metal and got tired of searching for it, so I put it all in one place." Shows, news and radio together is the reason to come.
+- **Use it in:** promo-type posts, the daily fan-question post when it fits, bios when next edited, and band/media notes. Hooks for people who missed a show: "Ever find out a band played your town the day after?"
+- History Shorts stay the lead format on YouTube with the same hooks and the same one ask at the end; this is a wording change for promos, not a new plan. Compare promo views before and after at the Jan 6, 2027 review (promos before: 5-30 views).
+
 Dec 22, 2026, owner's standing direction ("Just keep learning what's working with advertising and posting. What people say, the results ... I will eventually make my videos and I can do the video ads, but let's keep tracking"):
 - **Keep tracking, keep learning.** Every daily run and every weekly deep dive records what worked and what didn't, from the numbers AND from what people say (comments, replies, DMs, shares, what fans ask). Quote the real words that show what people care about (no names) in growth_log.json.
 - **Hold the big moves.** Our stats and Facebook are new; give the current plan time. Small, logged tweaks only until the Jan 6, 2027 review.
