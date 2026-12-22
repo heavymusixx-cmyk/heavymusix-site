@@ -1,0 +1,38 @@
+name: Top song
+
+# Puts a famous song in spot 1 of HeavyMusix Radio right away (owner, Dec 22, 2026). The daily reshuffle does the
+# same as its last step; this one runs by hand or when rotator/top_song.py changes. One YouTube change (50 units).
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["rotator/top_song.py"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  top:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the YouTube tools
+        run: pip install --quiet google-api-python-client google-auth-oauthlib
+      - name: Sign in as HeavyMusix (from the YT_TOKEN secret)
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
+          printf '%s' "$YT_TOKEN" > rotator/token.json
+      - name: Move a famous song to the top
+        run: python rotator/top_song.py --apply
+      - name: Remove the sign-in file
+        if: always()
+        run: rm -f rotator/token.json rotator/client_secret.json

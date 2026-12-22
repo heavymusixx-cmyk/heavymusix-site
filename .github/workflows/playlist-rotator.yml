@@ -82,6 +82,9 @@ jobs:
           ROOTS=$(cat rotator/roots_moved_today.txt 2>/dev/null || echo 0)
           REMOVED=$(cat rotator/removed_today.txt 2>/dev/null || echo 0)
           python rotator/playlist_rotator.py --apply --scheduled --budget $((130 - ADDED - ROOTS - REMOVED))
+      - name: A famous song opens the playlist (one move; owner, Dec 22, 2026)
+        continue-on-error: true
+        run: python rotator/top_song.py --apply
       - name: Remove the sign-in file
         if: always()
         run: rm -f rotator/token.json rotator/client_secret.json
