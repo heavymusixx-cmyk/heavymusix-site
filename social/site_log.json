@@ -2,6 +2,14 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Quiz: Saturday question now has bed with headphones and video games (out: somewhere quiet, learning something specific); show question adds headbanging away from the pit"
+  ],
+  "why": "Owner asked for these answers.",
+  "undo": "git revert the 'Quiz: new Saturday and show answers' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Which metal band are you? rebuilt: 9 new questions (color, food, behavior, a metal band, other music and more); answers now really pick the band; result says why and names two more bands; Back button"
   ],
   "why": "Owner: 'The questions should be better. Like music color behavior food metal band other music.'",
