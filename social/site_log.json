@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Email sign-up page: our own Style C form (one email box and a red Join free) replaces the email service's white form; 'Almost in! Check your email' shows in our style; the service's form opens below only if ours fails"
+  ],
+  "why": "Owner: 'I thought the sign up page was in our color and style not a white page', 'Can we not have our own template?' 'Yes'.",
+  "undo": "git revert the 'Sign-up: our own form' commit",
+  "check_next": "Heavy tries one real sign-up; then join-sent/newsletter vs join-fallback/newsletter in stats"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Whole site in Style C (Quiet and black), the look Heavy picked: centered logo with slogan, Menu left, Join free right, Shows/News/Bands/For bands under the logo on every screen, strip shows only Now playing and Up next, home has one red Listen free bar, boxes replaced by hairlines; skins keep their colors and holiday art"
   ],
   "why": "Owner: 'Do style c', 'go with it now and incorporate it into the site with skins'.",
