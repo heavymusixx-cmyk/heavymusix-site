@@ -2,6 +2,22 @@
  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel.",
  "sent": [
   {
+   "band": "Crisix",
+   "slug": "crisix",
+   "channel": "email",
+   "to": "booking@crisixband.com",
+   "date": "2026-12-22",
+   "source": "crisixband.com home page (band's own booking address)"
+  },
+  {
+   "band": "Analepsy",
+   "slug": "analepsy",
+   "channel": "email",
+   "to": "contact@analepsy.pt",
+   "date": "2026-12-22",
+   "source": "analepsy.pt/contact (general inquiries)"
+  },
+  {
    "band": "Alkaloid",
    "slug": "alkaloid",
    "channel": "email",
@@ -117,6 +133,37 @@
    "slug": "crowquill",
    "checked": "2026-12-22",
    "why": "No official site or published email found"
+  },
+  {
+   "band": "Vomitory",
+   "slug": "vomitory",
+   "checked": "2026-12-22",
+   "why": "Own site lists only label, agent and management addresses"
+  },
+  {
+   "band": "Ladrones",
+   "slug": "ladrones",
+   "checked": "2026-12-22",
+   "why": "Own site lists only management and booking companies"
+  },
+  {
+   "band": "Flotsam and Jetsam",
+   "slug": "flotsam-and-jetsam",
+   "checked": "2026-12-22",
+   "why": "No email on own site, social links only"
+  },
+  {
+   "band": "Monstrosity",
+   "slug": "monstrosity",
+   "checked": "2026-12-22",
+   "why": "No email on own site"
+  },
+  {
+   "band": "Psycroptic",
+   "slug": "psycroptic",
+   "checked": "2026-12-22",
+   "why": "No email on own site"
   }
- ]
+ ],
+ "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first."
 }
