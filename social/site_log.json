@@ -2,6 +2,14 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Quiz: Deftones removed as a result"
+  ],
+  "why": "Owner: 'Remove it. I'm not a Deftones fan'",
+  "undo": "git revert the 'Quiz: Deftones out' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Quiz: old and new generation answers mixed (records and cassettes to phone clips); new first question 'How did metal first get you?'; ticket question is now half classic bands, half newer ones; 10 questions"
   ],
   "why": "Owner: 'It has to be a mix of old and new generation questions. It's metal.'",
