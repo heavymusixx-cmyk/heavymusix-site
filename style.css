@@ -1340,3 +1340,28 @@ body:not(.az) section.hero.cityhero{background:var(--page,#030303)}
 .bandposter .kicker,body:not(.az) section.hero.cityhero .kicker,body:not(.az) section.hero.cityhero .lead{text-shadow:0 0 2px #000,0 0 8px #000,0 0 14px #000}
 @media (min-width:700px){.bandposter{padding-block:34px 30px;background:radial-gradient(ellipse 42% 75% at 50% 45%,rgba(0,0,0,.82),rgba(0,0,0,.72) 60%,rgba(0,0,0,.3)),url("images/art/band-stage.svg") center 62%/cover no-repeat,#0b0809}}
 .bandposter .kicker{display:inline-flex;background:rgba(0,0,0,.72);padding:3px 12px}
+/* Header, one clean row (owner, Dec 22, 2026: "Logo slogan top links follow hamburger is too much", "Too scrunched",
+   "All of it"). Computers: Menu, logo + slogan, the four page links, Follow, all in one sticky row.
+   Phones: Menu and logo + slogan on one line, the four links on a thin row under them; no Follow button
+   (it's in the menu and the footer). Owner: "Yes logo slogan at top and music scroll with play". */
+header.site .wrap{display:flex !important;flex-wrap:nowrap;align-items:center;gap:14px;grid-template-areas:none;grid-template-columns:none;padding-bottom:0}
+header.site .brand{display:block;flex:0 0 auto}
+header.site .hdrbtns{display:contents}
+header.site .navtoggle{order:-1}
+header.site .topnav{order:1;flex:1 1 auto;justify-content:center;gap:2px;background:none;border:0}
+header.site .topnav a{min-height:48px;padding:0 16px;font-size:17px}
+header.site .followbtn{order:2;margin-left:0}
+header.site .brand-tag{display:block;font-size:13px !important;white-space:nowrap;margin-top:2px}
+header.site .brand .logo{font-size:40px !important}
+nav.main .navfollow{display:flex;align-items:center;width:100%;min-height:44px;margin:0;padding:11px 6px;background:none;border:0;border-bottom:1px solid var(--edge,#222);color:inherit;font:400 18px/1.2 var(--ui);letter-spacing:.03em;text-align:left;cursor:pointer}
+nav.main .navfollow:hover,nav.main .navfollow:focus-visible{color:#fff;text-decoration:underline}
+nav.main .navfollow:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}
+@media (max-width:1100px){header.site .topnav a{padding:0 11px;font-size:16px}header.site .brand .logo{font-size:34px !important}}
+@media (max-width:899px){
+  header.site .wrap{flex-wrap:wrap;column-gap:12px;row-gap:0;padding:6px 12px 0}
+  header.site .brand-tag{display:block;font-size:min(12.5px,3.2vw) !important;white-space:nowrap}
+  header.site .topnav{order:3;flex:1 0 100%;margin:4px -12px 0;border-top:1px solid var(--edge,#333)}
+  header.site .topnav a{flex:1;min-height:42px;padding:0 4px;font-size:15px}
+  header.site .followbtn{margin-left:auto;height:40px}
+}
+@media (max-width:699px){header.site .followbtn{display:none}header.site .brand .logo{font-size:min(36px,9vw) !important}}

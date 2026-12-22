@@ -2,6 +2,17 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Header is one clean row: Menu, logo with the slogan, Shows / News / Bands / For bands, Follow (computers). Phones: Menu and logo with slogan on one line, the four links in a thin row under them; Follow moved into the menu ('Follow us', replacing 'Share an idea', still in the footer)",
+   "Band pages: our own stage art (lights, amp walls, drums, crowd) behind the band name block",
+   "City and worldwide shows pages: our own metal-city-at-night art behind the page title"
+  ],
+  "why": "Owner: 'Logo slogan top links follow hamburger is too much', 'Too scrunched', 'All of it'. Band and city pages are our most-opened page types after home and had no pictures. Contrast checked: every word over the art stays readable (dark overlays).",
+  "undo": "git revert the 'Design: one-row header' and 'Design (not live): stage art' commits",
+  "check_next": "Jan 5: menu_opens, follow_opens, pages per visitor"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "News stories: new original poster art across the top of every story, the news list and home news (6 pictures: news, tours, releases, Arizona, throwback, stage)",
    "Story headlines in bold condensed type so long titles read in about 4 lines on a phone",
    "Every show list: ticket-stub date block (month, day, weekday) on each show; band tour dates lead with the city"
