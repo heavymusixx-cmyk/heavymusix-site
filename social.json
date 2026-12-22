@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T21:38+00:00",
+ "updated": "2026-12-22T06:31+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 7
+   "posts": 8
   },
   "facebook": {
    "followers": 0,
@@ -15,7 +15,7 @@
   "youtube": {
    "subscribers": 5,
    "views": 1348,
-   "videos": 4
+   "videos": 5
   }
  },
  "errors": [
@@ -26,14 +26,99 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "AxVFMUsXvbo",
+   "when": "2026-12-22T02:28:46Z",
+   "kind": "short",
+   "text": "Is your city on it?: 315 cities",
+   "link": "https://youtube.com/shorts/AxVFMUsXvbo",
+   "privacy": "public",
+   "views": 6,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122102585199589764",
+   "when": "2026-12-22T02:28:06+0000",
+   "kind": "post",
+   "text": "🌍 IS YOUR CITY ON IT? 🌍\n\nHeavyMusix now lists metal shows in 315 cities across 40 countries, plus local metal news.\n\nPick your city once and",
+   "link": "https://www.facebook.com/reel/1163143273124464/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18136135831696023",
+   "when": "2026-12-22T02:27:36+0000",
+   "kind": "reels",
+   "text": "🌍 IS YOUR CITY ON IT? 🌍\n\nHeavyMusix now lists metal shows in 315 cities across 40 countries, plus local metal news.\n\nPick your city once and",
+   "link": "https://www.instagram.com/reel/DhO-mY9NM3m/",
+   "likes": 1,
+   "comments": 0,
+   "views": 25,
+   "reach": 20,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5191,
+   "ig_reels_video_view_total_time": 119405
+  },
+  {
+   "platform": "threads",
+   "id": "18137826364693365",
+   "when": "2026-12-22T02:26:54+0000",
+   "kind": "video",
+   "text": "🌍 IS YOUR CITY ON IT? 🌍\n\nHeavyMusix now lists metal shows in 315 cities across 40 countries, plus local metal news.\n\nPick your city once and",
+   "link": "https://www.threads.com/@heavymusix/post/DhO-hS9hFSX",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122102472519589764",
+   "when": "2026-12-21T22:47:16+0000",
+   "kind": "post",
+   "text": "🎸 TIP FOR BANDS 🎸\n\nTip for bands: Track your draw\n\nYour draw is how many people come to see your band, and it's the first thing bookers ask ",
+   "link": "https://www.facebook.com/reel/1644293516904783/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18202261120350242",
+   "when": "2026-12-21T22:46:50+0000",
+   "kind": "video",
+   "text": "🎸 TIP FOR BANDS 🎸\n\nTip for bands: Track your draw\n\nYour draw is how many people come to see your band, and it's the first thing bookers ask ",
+   "link": "https://www.threads.com/@heavymusix/post/DhOlVmpMrzE",
+   "views": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "Nv2FMRRY5xQ",
    "when": "2026-12-21T15:45:00Z",
    "kind": "short",
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 64,
-   "likes": 1,
+   "views": 117,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -60,12 +145,12 @@
    "likes": 0,
    "comments": 0,
    "views": 8,
-   "reach": 5,
+   "reach": 6,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3223,
-   "ig_reels_video_view_total_time": 22565
+   "ig_reels_avg_watch_time": 4142,
+   "ig_reels_video_view_total_time": 33137
   },
   {
    "platform": "threads",
@@ -74,7 +159,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
    "link": "https://www.threads.com/@heavymusix/post/DhN042Uuhgy",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -89,7 +174,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 8,
+   "views": 14,
    "likes": 1,
    "comments": 0
   },
@@ -128,13 +213,13 @@
    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/",
    "likes": 1,
    "comments": 1,
-   "views": 27,
-   "reach": 22,
+   "views": 29,
+   "reach": 24,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6764,
-   "ig_reels_video_view_total_time": 162336
+   "ig_reels_avg_watch_time": 6299,
+   "ig_reels_video_view_total_time": 163774
   },
   {
    "platform": "threads",
@@ -203,7 +288,7 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1337,
+   "views": 1343,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 9,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:38 Arizona",
+ "updated": "2026-12-21 23:31 Arizona",
  "summary": {
   "visitors_last_7_days": 75,
   "listening_hours_last_7_days": 0,
@@ -51,72 +51,79 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 4,
-    "views": 1415,
-    "interactions": 21,
-    "views_per_post": 353.8,
-    "interactions_per_post": 5.25
+    "posts": 5,
+    "views": 1486,
+    "interactions": 22,
+    "views_per_post": 297.2,
+    "interactions_per_post": 4.4
    },
    "type:history": {
     "posts": 5,
-    "views": 1358,
+    "views": 1364,
     "interactions": 18,
-    "views_per_post": 271.6,
+    "views_per_post": 272.8,
     "interactions_per_post": 3.6
    },
    "platform:instagram": {
-    "posts": 6,
-    "views": 140,
-    "interactions": 8,
-    "views_per_post": 23.3,
-    "interactions_per_post": 1.33
+    "posts": 7,
+    "views": 167,
+    "interactions": 9,
+    "views_per_post": 23.9,
+    "interactions_per_post": 1.29
    },
    "type:shows": {
-    "posts": 14,
-    "views": 205,
-    "interactions": 8,
-    "views_per_post": 14.6,
-    "interactions_per_post": 0.57
+    "posts": 17,
+    "views": 292,
+    "interactions": 11,
+    "views_per_post": 17.2,
+    "interactions_per_post": 0.65
    },
    "type:email": {
     "posts": 4,
-    "views": 39,
+    "views": 41,
     "interactions": 3,
-    "views_per_post": 9.8,
+    "views_per_post": 10.2,
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 8,
-    "views": 47,
+    "posts": 10,
+    "views": 55,
     "interactions": 0,
-    "views_per_post": 5.9,
+    "views_per_post": 5.5,
     "interactions_per_post": 0.0
    },
+   "type:tips": {
+    "posts": 2,
+    "views": 5,
+    "interactions": 1,
+    "views_per_post": 2.5,
+    "interactions_per_post": 0.5
+   },
    "type:news": {
-    "posts": 5,
-    "views": 4,
+    "posts": 6,
+    "views": 10,
     "interactions": 0,
-    "views_per_post": 0.8,
+    "views_per_post": 1.7,
     "interactions_per_post": 0.0
    },
    "platform:facebook": {
-    "posts": 10,
+    "posts": 12,
     "views": 4,
-    "interactions": 0,
-    "views_per_post": 0.4,
-    "interactions_per_post": 0.0
+    "interactions": 2,
+    "views_per_post": 0.3,
+    "interactions_per_post": 0.17
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1337,
+    "views": 1343,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 64,
+    "views": 117,
     "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
     "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
    },
@@ -135,8 +142,8 @@
    {
     "platform": "instagram",
     "views": 29,
-    "text": "🚨 METAL NEWS 🚨 Primus book a 14-date spring 2027 US tour with Amigo The Devil, i",
-    "link": "https://www.instagram.com/reel/DhLQMhICVfX/"
+    "text": "📬 THE HEAVYMUSIX EMAIL 📬 One email a week, every Tuesday morning: metal shows, t",
+    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/"
    }
   ]
  },
