@@ -1274,3 +1274,6 @@ ul.morenews li.srow{position:relative}
 footer.site a.footlogo{width:230px}
 @media (max-width:640px){.logo{width:min(200px,49vw)}.logo .tm{font-size:10px !important}}
 @media (max-width:360px){header.site .logo .tm{display:none}}
+/* Header button says Join free, in red (owner, Dec 22, 2026: "I like the join free and not follow") */
+header.site .followbtn{background:#b3121d;color:#fff;border-color:#fff;white-space:nowrap}
+header.site .followbtn:hover,header.site .followbtn:focus-visible{background:#d1161f;color:#fff}

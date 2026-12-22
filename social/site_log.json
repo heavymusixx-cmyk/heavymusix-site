@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Header button now says Join free, in red, instead of + Follow (same panel opens)"
+  ],
+  "why": "Owner: 'I like the join free and not follow.'",
+  "undo": "git revert the 'Header: Join free' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Site look rolled back to how it was right after the quiz came off (Dec 21, 11:22 PM): no top links bar, no Play button on the scroll strip, Follow and the menu button as before, old type, old story art, old home page",
    "One change kept on top: the real horns-hand logo in the header and footer"
   ],
