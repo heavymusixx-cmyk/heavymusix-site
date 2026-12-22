@@ -1512,3 +1512,7 @@ ul.morenews li .wsrc{color:var(--bone-dim)}
 .sage.unk{color:var(--bone-dim) !important;font-style:normal !important}
 .sbadge{border:0 !important;padding:0 !important;background:none !important;color:var(--blood-text) !important;font:700 11px/1.2 var(--text) !important;letter-spacing:.2em !important}
 .ms-star{border:1px solid var(--hair) !important;background:transparent !important;width:44px !important;height:44px !important;font-size:20px !important}
+ul.morenews li.ms-row,ul.morenews li.srow:has(.ms-star){padding-right:58px !important}
+ul.morenews li>strong a{text-decoration:none !important}
+.vdet>summary{background:none !important;width:max-content}
+.vdet{margin-top:6px}

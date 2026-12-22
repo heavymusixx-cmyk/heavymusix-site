@@ -2,6 +2,16 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Band pages and every show list in Style C: thin lines, plain band names, small spaced-out labels for age and Club info, quieter star button",
+   "Listen free taps now counted by where they happen (home hero, under the scroll per page, the scroll, the menu) in the daily stats"
+  ],
+  "why": "Owner: 'Yep' to finishing band pages, show lists and tap counting.",
+  "undo": "git revert the 'Band pages and shows in Style C' commit",
+  "check_next": "Dec 29: play_taps by page"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Get heard page: the Band Survival Kit section now shows the drummer video card first (videos coming soon, what they teach), then the daily tips; its button says 'See the Band Survival Kit'",
    "Band Survival Kit page: the drummer character beside the intro; 'Tell me when it starts' goes straight to the sign-up form"
   ],
