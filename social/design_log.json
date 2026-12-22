@@ -3,6 +3,28 @@
   "date": "2026-12-22",
   "scores": {
    "us": {
+    "first_impression": 7,
+    "phone_readability": 8,
+    "artwork_personality": 7,
+    "spacing_polish": 7,
+    "speed_to_music_or_shows": 9,
+    "note": "After the owner-requested redesign pass."
+   },
+   "competitors": "Not scored: Metal Injection, Revolver and Pitchfork blocked us tonight, and no browser here could reach Blabbermouth, Lambgoat or Songkick. We don't judge a look we couldn't see."
+  },
+  "gap": "Cluttered two-row header, decorative lettering on every button and label, small stamp pictures on news cards, no pictures on band and city pages.",
+  "changed": [
+   "One-row header with links, logo and slogan, Join free",
+   "Archivo bold for everything read or tapped; metal lettering for logo, titles, tile names",
+   "Full-width picture on every news card",
+   "Stage art on band pages, metal-city art on shows pages"
+  ],
+  "next": "Give each story type 2-3 art variants so the news grid repeats less; polish the footer and Find a band page; score competitors side by side when a browser can reach them."
+ },
+ {
+  "date": "2026-12-22",
+  "scores": {
+   "us": {
     "first_impression": 6,
     "phone_readability": 6,
     "artwork_personality": 5,
