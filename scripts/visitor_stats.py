@@ -72,6 +72,7 @@ def main():
     row["signup_clicks"] = sumpre("signup-click/")
     row["signup_clicks_by_page"] = {evp(h)[13:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("signup-click/")}
     row["follow_opens"] = sumpre("follow-open")
+    row["menu_opens"] = sumpre("menu-open")
     row["play_taps"] = {evp(h)[9:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("play-tap/")}   # which play button gets used
     row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
     row["song_shares"] = sumpre("share-song")

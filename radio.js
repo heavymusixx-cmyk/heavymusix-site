@@ -67,6 +67,7 @@
     closeMenus(false);
     h.classList.add('open');
     setBtns('.navtoggle', true, ['Open menu', 'Close menu']);
+    gcEvent('menu-open');   // how often the full menu gets used (Dec 21, 2026)
     var n = h.querySelector('nav.main'); if (n) n.scrollTop = 0;
   }
   function openFollow(from){

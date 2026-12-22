@@ -1279,12 +1279,13 @@ ul.morenews li.srow{position:relative}
 .navtoggle{position:relative;gap:3px !important;justify-content:flex-start !important;padding-top:7px !important}
 .navtoggle span{height:3px !important;flex:none}
 .navtoggle b{position:absolute;left:0;right:0;bottom:4px;font:700 11px/1 var(--text);letter-spacing:.02em;text-align:center;color:var(--bone)}
+header.site.open .navtoggle b{font-size:0}header.site.open .navtoggle b::after{content:"Close";font-size:11px}
 header.site.open .navtoggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
 header.site.open .navtoggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 nav.main .navquick .navplay{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;border:2px solid #fff;border-radius:10px;background:#b3121d;color:#fff;font:400 18px/1 var(--ui);cursor:pointer;white-space:nowrap}
 nav.main .navquick .navplay:hover,nav.main .navquick .navplay:focus-visible{background:#fff;color:#000}
 @media (max-width:600px){.topnav{gap:0}.topnav a{flex:1;padding:0 4px;font-size:15px}
-nav.main .navgrp{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}nav.main .navgrp .navh{grid-column:1 / -1;margin:12px 0 0}}
+nav.main .navgrp{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}nav.main .navgrp .navh{grid-column:1 / -1;margin:12px 0 0}nav.main .navgrp a:last-child:nth-child(even){grid-column:1 / -1}}
 @media (min-width:900px){header.site.open nav.main{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:600px){nav.main .navgrp a{font-size:17px !important;line-height:1.2 !important;padding:9px 4px !important;min-height:44px;display:flex;align-items:center}
 nav.main .navquick .navplay,nav.main .navquick a{min-height:46px}nav.main .navfind{margin-top:8px}}
