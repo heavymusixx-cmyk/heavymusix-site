@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-22",
+  "changed": [
+   "Menu button moved to the top left, Follow to the right, on every page",
+   "Header and menu buttons organized: red = do it now, black with a light edge = go or open; same shape and height"
+  ],
+  "why": "Owner: 'Hamburger left do it if research proves, organize design buttons. Do it.' Usability guidance: people look for hidden menus top left. Red Follow was competing with the red Play button.",
+  "undo": "git revert the 'Menu left' commit",
+  "check_next": "Jan 4: menu_opens, play_taps/strip, follow_opens"
+ },
+ {
   "date": "2026-12-21",
   "changed": [
    "Every page: Shows, News, Bands and For bands are now visible links at the top (they replace the 'Free 24/7 metal radio' bar, which repeated the red Play button)",

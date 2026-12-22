@@ -1287,6 +1287,24 @@ nav.main .navquick .navplay:hover,nav.main .navquick .navplay:focus-visible{back
 @media (max-width:600px){.topnav{gap:0}.topnav a{flex:1;padding:0 4px;font-size:15px}
 nav.main .navgrp{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}nav.main .navgrp .navh{grid-column:1 / -1;margin:12px 0 0}nav.main .navgrp a:last-child:nth-child(even){grid-column:1 / -1}}
 @media (min-width:900px){header.site.open nav.main{grid-template-columns:repeat(3,1fr)}}
+/* Menu button on the left, Follow on the right; one button system (owner, Dec 22, 2026: "Hamburger left do it if research proves, organize design buttons").
+   Red = do it now (Play, Search, Sign up). Black with a light edge = go or open. Same square corners and height everywhere in the header and menu. */
+header.site .hdrbtns{display:contents}
+header.site .navtoggle{order:-1;flex:none;width:48px;height:48px;border-color:var(--bone)}
+header.site .brand{flex:0 1 auto}
+header.site .followbtn{margin-left:auto;height:44px;background:#000;color:var(--bone);border:2px solid var(--bone);animation:none}
+header.site .followbtn:hover,header.site .followbtn:focus-visible{background:var(--bone);color:#000}
+nav.main .navquick a,nav.main .navquick .navplay{border-radius:0;height:48px;min-height:48px}
+nav.main .navquick a{border-color:var(--bone) !important;background:#000}
+nav.main .navquick a:hover,nav.main .navquick a:focus-visible{background:var(--bone);color:#000}
+@media (min-width:1001px){header.site nav.main{left:22px;right:auto}}
+@media (max-width:640px){
+  header.site .wrap{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"menu logo follow" "menu tag tag";column-gap:10px}
+  header.site .navtoggle{grid-area:menu;align-self:center;width:46px;height:50px}
+  header.site .followbtn{grid-area:follow;margin:0;height:40px;padding:0 9px}
+}
+@media (max-width:480px){header.site .followbtn svg{display:none}header.site .followbtn{padding:0 10px}header.site .brand-tag{font-size:min(13px,3.15vw) !important}
+  header.site .brand .logo{font-size:min(36px,9.2vw) !important}}
 @media (max-width:600px){nav.main .navgrp a{font-size:17px !important;line-height:1.2 !important;padding:9px 4px !important;min-height:44px;display:flex;align-items:center}
 nav.main .navquick .navplay,nav.main .navquick a{min-height:46px}nav.main .navfind{margin-top:8px}}
 /* News page: the newest story leads with a big picture, and stories start on the first screen */
