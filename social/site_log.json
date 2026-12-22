@@ -2,6 +2,17 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Radio Show page: no longer says Show #1 is being recorded now",
+   "Email page: removed old 'sign-ups open very soon' and 'the very first one' wording (the email is already going out)",
+   "Checklist page: no longer credits an Episode 1 that isn't out",
+   "AZMusix page: removed the spring 2027 date and 'opens very soon'"
+  ],
+  "why": "Owner asked for a second check for promises we can't keep yet.",
+  "undo": "git revert the 'Site: second sweep' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Every page: the 'Work in progress' bar is now 'Free 24/7 metal radio. Press play.' and a tap starts the radio",
    "Menu: Shop (coming soon) taken out until there is something to buy",
    "For bands: Radio Show spot now says 'Once the show starts'; Handbook line removed",

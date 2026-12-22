@@ -42,7 +42,7 @@ var HMX = window.HMX || {};
       var coming = d.eps.filter(function(e){ return e.status !== 'live'; }).length;
       var h = '';
       if (!live.length){
-        h += '<div class="card"><h3>No episodes yet</h3><p>Show #1 of the HeavyMusix Radio Show is being recorded now. When it drops, it will be right here with its full track list.</p>' +
+        h += '<div class="card"><h3>No episodes yet</h3><p>Show #1 is in the works. When it&rsquo;s ready, it will be right here with its full track list.</p>' +
              '<p class="muted">New here? Follow <a href="https://www.instagram.com/heavymusix/">@heavymusix</a> to hear the moment Show #1 is live.</p></div>';
       } else {
         h += '<div class="eplist">' + live.map(function(e){
