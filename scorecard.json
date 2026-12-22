@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 00:28 Arizona",
+ "updated": "2026-12-22 12:54 Arizona",
  "summary": {
   "visitors_last_7_days": 88,
   "listening_hours_last_7_days": 0,
@@ -34,7 +34,7 @@
     "now": 5
    },
    "youtube_views": {
-    "now": 1348
+    "now": 1571
    },
    "email_subscribers": {
     "now": 2
@@ -51,45 +51,52 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 5,
-    "views": 1486,
-    "interactions": 22,
-    "views_per_post": 297.2,
-    "interactions_per_post": 4.4
+    "posts": 6,
+    "views": 1771,
+    "interactions": 25,
+    "views_per_post": 295.2,
+    "interactions_per_post": 4.17
    },
    "type:history": {
     "posts": 5,
-    "views": 1364,
+    "views": 1377,
     "interactions": 18,
-    "views_per_post": 272.8,
+    "views_per_post": 275.4,
     "interactions_per_post": 3.6
-   },
-   "platform:instagram": {
-    "posts": 7,
-    "views": 172,
-    "interactions": 9,
-    "views_per_post": 24.6,
-    "interactions_per_post": 1.29
    },
    "type:shows": {
     "posts": 17,
-    "views": 297,
-    "interactions": 11,
-    "views_per_post": 17.5,
-    "interactions_per_post": 0.65
+    "views": 414,
+    "interactions": 12,
+    "views_per_post": 24.4,
+    "interactions_per_post": 0.71
+   },
+   "platform:instagram": {
+    "posts": 8,
+    "views": 182,
+    "interactions": 9,
+    "views_per_post": 22.8,
+    "interactions_per_post": 1.12
+   },
+   "type:news": {
+    "posts": 10,
+    "views": 177,
+    "interactions": 3,
+    "views_per_post": 17.7,
+    "interactions_per_post": 0.3
    },
    "type:email": {
     "posts": 4,
-    "views": 41,
+    "views": 42,
     "interactions": 3,
-    "views_per_post": 10.2,
+    "views_per_post": 10.5,
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 10,
-    "views": 55,
+    "posts": 11,
+    "views": 58,
     "interactions": 0,
-    "views_per_post": 5.5,
+    "views_per_post": 5.3,
     "interactions_per_post": 0.0
    },
    "type:tips": {
@@ -99,33 +106,32 @@
     "views_per_post": 2.5,
     "interactions_per_post": 0.5
    },
-   "type:news": {
-    "posts": 6,
-    "views": 10,
-    "interactions": 0,
-    "views_per_post": 1.7,
-    "interactions_per_post": 0.0
-   },
    "platform:facebook": {
-    "posts": 12,
+    "posts": 13,
     "views": 4,
-    "interactions": 2,
+    "interactions": 3,
     "views_per_post": 0.3,
-    "interactions_per_post": 0.17
+    "interactions_per_post": 0.23
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1343,
+    "views": 1356,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 117,
+    "views": 227,
     "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
     "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
+   },
+   {
+    "platform": "youtube",
+    "views": 152,
+    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
+    "link": "https://youtube.com/shorts/HPVI-yF7nuc"
    },
    {
     "platform": "instagram",
@@ -135,13 +141,7 @@
    },
    {
     "platform": "instagram",
-    "views": 31,
-    "text": "Free metal radio 24/7, metal news & Arizona shows 🤘 Where every Band and MetalHe",
-    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/"
-   },
-   {
-    "platform": "instagram",
-    "views": 30,
+    "views": 32,
     "text": "🌍 IS YOUR CITY ON IT? 🌍 HeavyMusix now lists metal shows in 315 cities across 40",
     "link": "https://www.instagram.com/reel/DhO-mY9NM3m/"
    }
@@ -193,7 +193,7 @@
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 5,
-   "youtube_views": 1348,
+   "youtube_views": 1571,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,

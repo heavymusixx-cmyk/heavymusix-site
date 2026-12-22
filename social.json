@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T07:28+00:00",
+ "updated": "2026-12-22T19:54+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 8
+   "posts": 9
   },
   "facebook": {
    "followers": 0,
@@ -14,8 +14,8 @@
   },
   "youtube": {
    "subscribers": 5,
-   "views": 1348,
-   "videos": 5
+   "views": 1571,
+   "videos": 6
   }
  },
  "errors": [
@@ -26,13 +26,70 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "HPVI-yF7nuc",
+   "when": "2026-12-22T15:45:31Z",
+   "kind": "short",
+   "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
+   "link": "https://youtube.com/shorts/HPVI-yF7nuc",
+   "privacy": "public",
+   "views": 152,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122103177669589764",
+   "when": "2026-12-22T15:45:00+0000",
+   "kind": "post",
+   "text": "🚨 METAL NEWS 🚨\n\nLeaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away\n\nLeaves' ",
+   "link": "https://www.facebook.com/reel/1180701341089467/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18067100036802799",
+   "when": "2026-12-22T15:44:25+0000",
+   "kind": "reels",
+   "text": "🚨 METAL NEWS 🚨\n\nLeaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away\n\nLeaves' ",
+   "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
+   "likes": 0,
+   "comments": 0,
+   "views": 7,
+   "reach": 6,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3895,
+   "ig_reels_video_view_total_time": 31161
+  },
+  {
+   "platform": "threads",
+   "id": "18114403793339797",
+   "when": "2026-12-22T15:43:44+0000",
+   "kind": "video",
+   "text": "🚨 METAL NEWS 🚨\n\nLeaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away\n\nLeaves' ",
+   "link": "https://www.threads.com/@heavymusix/post/DhQZtlUucuB",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "AxVFMUsXvbo",
    "when": "2026-12-22T02:28:46Z",
    "kind": "short",
    "text": "Is your city on it?: 315 cities",
    "link": "https://youtube.com/shorts/AxVFMUsXvbo",
    "privacy": "public",
-   "views": 6,
+   "views": 12,
    "likes": 0,
    "comments": 0
   },
@@ -59,13 +116,13 @@
    "link": "https://www.instagram.com/reel/DhO-mY9NM3m/",
    "likes": 1,
    "comments": 0,
-   "views": 30,
-   "reach": 23,
+   "views": 32,
+   "reach": 25,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4763,
-   "ig_reels_video_view_total_time": 128619
+   "ig_reels_avg_watch_time": 4433,
+   "ig_reels_video_view_total_time": 137449
   },
   {
    "platform": "threads",
@@ -117,8 +174,8 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 117,
-   "likes": 2,
+   "views": 227,
+   "likes": 3,
    "comments": 0
   },
   {
@@ -144,13 +201,13 @@
    "link": "https://www.instagram.com/reel/DhN0_gWAfB2/",
    "likes": 0,
    "comments": 0,
-   "views": 8,
-   "reach": 6,
+   "views": 9,
+   "reach": 7,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4142,
-   "ig_reels_video_view_total_time": 33137
+   "ig_reels_avg_watch_time": 3779,
+   "ig_reels_video_view_total_time": 34019
   },
   {
    "platform": "threads",
@@ -159,7 +216,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
    "link": "https://www.threads.com/@heavymusix/post/DhN042Uuhgy",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -174,7 +231,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 14,
+   "views": 17,
    "likes": 1,
    "comments": 0
   },
@@ -186,7 +243,7 @@
    "text": "Free weekly email: Join the family #Shorts",
    "link": "https://youtube.com/shorts/yrZ-Xl-wJC8",
    "privacy": "public",
-   "views": 6,
+   "views": 7,
    "likes": 1,
    "comments": 0
   },
@@ -288,7 +345,7 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1343,
+   "views": 1356,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 9,
