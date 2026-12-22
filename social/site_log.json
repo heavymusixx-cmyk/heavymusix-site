@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Stage lights and crowd back behind the top section (full on home, softer on other pages)",
+   "Sweep fixes: newsletter.html#join anchor now exists (531 links pointed to it), pop-out player page has a heading for screen readers, sign-up spam trap labeled"
+  ],
+  "why": "Owner: 'I like the crowd the lights background', 'Sweep site review fix test links'. Sweep: 1,531 pages link-checked twice, 33 pages opened at phone and computer size: no broken links, images, script errors or sideways scrolling left.",
+  "undo": "git revert the 'Stage lights back; sweep fixes' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Top link 'For bands' renamed 'Get heard' on every page (still goes to the For bands page)"
   ],
   "why": "Owner chose 'Get heard': 'Bands' next to 'For bands' was confusing.",

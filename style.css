@@ -1451,3 +1451,12 @@ nav.main .navgrp a:focus-visible{outline:2px solid var(--bone);outline-offset:2p
 .joinbtn:hover,.joinbtn:focus-visible{filter:brightness(1.15);outline:2px solid var(--bone);outline-offset:3px}
 .joinbtn[disabled]{opacity:.7;cursor:wait}
 @media (max-width:699px){nav.main .navgrp a,nav.main .navgrp a:link{padding:9px 0 !important;font-size:16px !important}nav.main .navh{margin-top:16px !important}}
+/* Stage lights and crowd back behind the top section (owner, Dec 22, 2026: "I like the crowd the lights background",
+   "Stage lights that you had"). Full strength on the home page, softer on inner pages so the words lead. */
+.hm-stage,.hm-stage.lite{display:block !important}
+section.hero{position:relative;isolation:isolate;overflow:hidden}
+section.hero>.wrap{position:relative;z-index:1}
+.hm-stage.lite i{opacity:.55}
+.hm-stage.lite b{opacity:.7}
+body.home section.hero.hm-hero{padding-bottom:110px !important}
+@media (max-width:640px){body.home section.hero.hm-hero{padding-bottom:64px !important}}
