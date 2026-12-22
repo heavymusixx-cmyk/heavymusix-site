@@ -531,6 +531,14 @@
     b.setAttribute('aria-label', 'HeavyMusix Radio: now playing');
     b.innerHTML = TICK_HTML('now-tick') + '<span class="hmx-sr hmx-live" aria-live="polite"></span>';
     attachBar(b);
+    /* Listen + Join under the scroll on every page (owner, Dec 22, 2026: "Add a play button on each page and a sign up
+       ... below the scroll ... in a nice professional placement"). Play uses the same data-playradio handler as everywhere. */
+    if (!POPOUT && !document.getElementById('hmx-acts')){
+      var a = document.createElement('div'); a.id = 'hmx-acts'; a.setAttribute('role', 'group'); a.setAttribute('aria-label', 'Listen or join');
+      a.innerHTML = '<button type="button" class="acts-play" data-playradio><span aria-hidden="true">&#9654;&#xFE0E;</span> Listen free</button>' +
+        '<a class="acts-join" href="newsletter.html#join">Join free</a>';
+      b.insertAdjacentElement('afterend', a);
+    }
     window.addEventListener('storage', function(e){ if (e.key === NOWKEY || e.key === ALIVE) refreshNow(); });
     setInterval(function(){ if (!mode){ refreshNow(); syncControls(); } }, 15000);   // pop-out closed or song changed there
     refreshNow(); syncControls();

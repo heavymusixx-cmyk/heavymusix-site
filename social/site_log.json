@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Every page except home: a red Listen free button and an outlined Join free button, centered right under the now-playing scroll (home already has its big Listen free)"
+  ],
+  "why": "Owner: 'Add a play button on each page and a sign up ... below the scroll ... in a nice professional placement'.",
+  "undo": "git revert the 'Listen + Join under the scroll' commit",
+  "check_next": "Jan 5: play_taps and join-sent vs the week before"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Email sign-up page: our own Style C form (one email box and a red Join free) replaces the email service's white form; 'Almost in! Check your email' shows in our style; the service's form opens below only if ours fails"
   ],
   "why": "Owner: 'I thought the sign up page was in our color and style not a white page', 'Can we not have our own template?' 'Yes'.",
