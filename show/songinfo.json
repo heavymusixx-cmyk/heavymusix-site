@@ -421,6 +421,11 @@
 "ok": true,
 "y": 1982
 },
+"55cSvf6AUz8": {
+"al": "Bloodstain",
+"ok": true,
+"y": 2026
+},
 "58duGFq6wEs": {
 "al": "Necropolis",
 "ok": true,
@@ -671,6 +676,11 @@
 "ok": true,
 "y": 2003
 },
+"9J-rdePg7Jg": {
+"al": "The Level Above Human",
+"ok": true,
+"y": 2018
+},
 "9MHW-fDabBA": {
 "al": "Everblack",
 "ok": true,
@@ -745,6 +755,11 @@
 "al": "Holy Diver",
 "ok": true,
 "y": 1983
+},
+"AESK_GmGa-4": {
+"al": "I Am Death",
+"ok": true,
+"y": 2024
 },
 "AEubT-bXc8c": {
 "al": "Energetic Disassembly",
@@ -927,9 +942,9 @@
 "y": 2004
 },
 "C_1QzcSNFBk": {
-"al": "Fear, Emptiness, Despair",
-"chk": "2026-12-22",
-"y": 1994
+"al": "Nazi Punks Fuck Off",
+"ok": true,
+"y": 1993
 },
 "C_1c8jqxUic": {
 "al": "Monolith of Inhumanity",
@@ -952,9 +967,9 @@
 "y": 1994
 },
 "CfNUr37878c": {
-"al": "Bloodstain",
+"al": "Lies Bleeding Through",
 "ok": true,
-"y": 2026
+"y": 2025
 },
 "Cgcm7OWQvg8": {
 "al": "Killers",
@@ -978,6 +993,11 @@
 "al": "Koloss",
 "ok": true,
 "y": 2012
+},
+"D4Q9M66uop4": {
+"al": "Banner of Supremacy",
+"ok": true,
+"y": 2025
 },
 "DAR2NKoIvK8": {
 "al": "Unscrew My Head",
@@ -1008,6 +1028,11 @@
 "al": "Make Them Beg for Death",
 "ok": true,
 "y": 2023
+},
+"Damvq3tgqhI": {
+"al": "Bloodstain",
+"ok": true,
+"y": 2026
 },
 "Djr7TmeLP6A": {
 "al": "Akeldama",
@@ -1656,7 +1681,7 @@
 },
 "NGD_5CvxBaw": {
 "al": "Vengeance Now",
-"chk": "2026-12-22",
+"ok": true,
 "y": 2026
 },
 "NGtzawgJJPk": {
@@ -1710,9 +1735,9 @@
 "y": 2007
 },
 "O88fT5gAg4U": {
-"al": "Bloodstain",
+"al": "Lies Bleeding Through",
 "ok": true,
-"y": 2026
+"y": 2025
 },
 "O9Mr2ov9nbc": {
 "al": "Duél",
@@ -2035,6 +2060,11 @@
 "ok": true,
 "y": 2025
 },
+"SrrBd-JRTko": {
+"al": "I Am Death",
+"ok": true,
+"y": 2024
+},
 "Sv2VuSZp0m4": {
 "al": "King of Everything",
 "ok": true,
@@ -2308,15 +2338,20 @@
 "ok": true,
 "y": 2011
 },
+"WXHkzVM6zds": {
+"al": "I Am Death",
+"ok": true,
+"y": 2024
+},
 "Wb9NRFBq_6M": {
 "al": "Unwelcome Guest",
 "ok": true,
 "y": 2026
 },
 "WcQoRrQcG7k": {
-"al": "Bloodstain",
+"al": "Banner of Supremacy",
 "ok": true,
-"y": 2026
+"y": 2025
 },
 "WdoXZf-FZyA": {
 "al": "Countdown to Extinction",
@@ -2432,6 +2467,11 @@
 "al": "Desolate",
 "ok": true,
 "y": 2021
+},
+"Y2Vy5fW005g": {
+"al": "I Am Death",
+"ok": true,
+"y": 2024
 },
 "Y9YmsilUiFg": {
 "al": "Urge to Kill",
@@ -2632,9 +2672,9 @@
 "y": 2027
 },
 "_SjDrTstAyQ": {
-"al": "As I Lay Dying",
-"chk": "2026-12-22",
-"y": 2027
+"al": "Relentless",
+"ok": true,
+"y": 2026
 },
 "_W_v8O49ooc": {
 "al": "From Hell I Rise",
@@ -3233,6 +3273,11 @@
 },
 "h2fDqSKk8Uc": {
 "miss": "2026-12-08"
+},
+"h7BsCFMBIXc": {
+"al": "The Black Crown",
+"ok": true,
+"y": 2011
 },
 "h7RjPu2VJ5o": {
 "al": "Reign Supreme",
@@ -4027,6 +4072,11 @@
 "ok": true,
 "y": 1998
 },
+"rCTxf3-kutk": {
+"al": "I Am Death",
+"ok": true,
+"y": 2024
+},
 "rDDqA4QR8Ck": {
 "al": "Time Is Up",
 "ok": true,
@@ -4230,6 +4280,11 @@
 "ok": true,
 "y": 2006
 },
+"tLC4-nhNi7U": {
+"al": "Bloodstain",
+"ok": true,
+"y": 2026
+},
 "tRPBmDtZmbY": {
 "al": "Dead in My Arms",
 "ok": true,
@@ -4286,7 +4341,9 @@
 "y": 2020
 },
 "u0ZMp3zDIzo": {
-"miss": "2026-12-22"
+"al": "Freedom Is Gone",
+"ok": true,
+"y": 2016
 },
 "u1lJV0W83LQ": {
 "al": "Heaven and Hell",

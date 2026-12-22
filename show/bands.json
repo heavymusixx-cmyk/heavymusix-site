@@ -416,7 +416,7 @@
   ],
   "country_checked": "2026-12-01",
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "official": "https://www.facebook.com/jobforacowboy",
   "official_ok": true,
   "lineups_checked": "2026-12-05"
@@ -801,32 +801,249 @@
   ],
   "tour": [
    {
+    "d": "2027-04-09",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dortmund, Germany",
+    "venue": "Junkyard",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Hamburg, Germany",
+    "venue": "Logo",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
+   },
+   {
+    "d": "2027-04-12",
+    "city": "Gothenburg, Sweden",
+    "venue": "Monument",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Oslo, Norway",
+    "venue": "John Dee",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Copenhagen, Denmark",
+    "venue": "Vega",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
     "d": "2027-04-16",
     "city": "Berlin, Germany",
-    "venue": "SO36"
+    "venue": "SO36",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets",
+     "https://www.mvp.de/berlin/veranstaltungen/revocation-20-years-of-torment-eu-uk-tour-berlin/"
+    ]
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Bielsko-Biała, Poland",
+    "venue": "RudeBoy Club",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Nuremberg, Germany",
+    "venue": "Der Hirsch",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Vienna, Austria",
+    "venue": "Arena Wien",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
    },
    {
     "d": "2027-04-21",
     "city": "Munich, Germany",
-    "venue": "Feierwerk Hansa 39"
+    "venue": "Feierwerk Hansa 39",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/",
+     "https://www.regioactive.de/defeated-sanity/tour-termine-tickets"
+    ]
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Aarau, Switzerland",
+    "venue": "Kiff",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Milan, Italy",
+    "venue": "Legend Club",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Lyon, France",
+    "venue": "La Rayonne",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
    },
    {
     "d": "2027-04-26",
     "city": "Barcelona, Spain",
-    "venue": "Sala Wolf"
+    "venue": "Sala Wolf",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
    },
    {
     "d": "2027-04-27",
     "city": "Madrid, Spain",
-    "venue": "Sala Revi Live"
+    "venue": "Revi Live",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Paris, France",
+    "venue": "La Machine du Moulin Rouge",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-04-30",
+    "city": "Hasselt, Belgium",
+    "venue": "Boostraat",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Amsterdam, Netherlands",
+    "venue": "Melkweg",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
    },
    {
     "d": "2027-05-03",
     "city": "London, UK",
-    "venue": "The Underworld"
+    "venue": "The Underworld",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-04",
+    "city": "Glasgow, UK",
+    "venue": "Slay",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-05",
+    "city": "Dublin, Ireland",
+    "venue": "Academy",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-06",
+    "city": "Manchester, UK",
+    "venue": "Rebellion",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Bristol, UK",
+    "venue": "The Fleece",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://lambgoat.com/bands/1354/revocation/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.revocationband.com/",
   "official_ok": true
@@ -10501,125 +10718,230 @@
    {
     "d": "2027-02-11",
     "city": "Washington, DC",
-    "venue": "Pearl Street Warehouse"
+    "venue": "Pearl Street Warehouse",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Baltimore, MD",
-    "venue": "Metro Baltimore"
+    "venue": "Metro Baltimore",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Philadelphia, PA",
-    "venue": "Ukie Club"
+    "venue": "Ukie Club",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Asbury Park, NJ",
-    "venue": "House of Independents"
+    "venue": "House of Independents",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Brooklyn, NY",
-    "venue": "Saint Vitus"
+    "venue": "Saint Vitus",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Cambridge, MA",
-    "venue": "Sonia"
+    "venue": "Sonia",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Toronto, Canada",
-    "venue": "Hard Luck Bar"
+    "venue": "Hard Luck Bar",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-20",
-    "city": "Pittsburgh, PA",
-    "venue": "Preserving Underground"
+    "city": "New Kensington, PA",
+    "venue": "Preserving Underground",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-21",
-    "city": "Cleveland, OH",
-    "venue": "Mahall's"
+    "city": "Lakewood, OH",
+    "venue": "Mahall's",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Detroit, MI",
-    "venue": "Catacombs @ TSDMAAC"
+    "venue": "Catacombs at TSDMAAC",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Chicago, IL",
-    "venue": "Cobra Lounge"
+    "venue": "Cobra Lounge",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Colorado Springs, CO",
-    "venue": "The Black Sheep"
+    "venue": "The Black Sheep",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "Salt Lake City, UT",
-    "venue": "Kilby Court"
+    "venue": "Kilby Court",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-01",
     "city": "Seattle, WA",
-    "venue": "Baba Yaga"
+    "venue": "Baba Yaga",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-02",
     "city": "Portland, OR",
-    "venue": "High Limit Room"
+    "venue": "High Limit Room",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-04",
     "city": "San Francisco, CA",
-    "venue": "Rickshaw Stop"
+    "venue": "Rickshaw Stop",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-06",
     "city": "San Diego, CA",
-    "venue": "Soda Bar"
+    "venue": "Soda Bar",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-07",
     "city": "Phoenix, AZ",
-    "venue": "The Rebel Lounge"
+    "venue": "The Rebel Lounge",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-09",
     "city": "Dallas, TX",
-    "venue": "Puzzles Deep Ellum"
+    "venue": "Puzzles Deep Ellum",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-10",
     "city": "Austin, TX",
-    "venue": "Brushy Street Commons"
+    "venue": "Brushy Street Commons",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Atlanta, GA",
-    "venue": "The Masquerade (Purgatory)"
+    "venue": "The Masquerade (Purgatory)",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Winter Park, FL",
-    "venue": "The Conduit"
+    "venue": "The Conduit",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-14",
     "city": "Tampa, FL",
-    "venue": "Orpheum"
+    "venue": "Orpheum",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-16",
     "city": "Durham, NC",
-    "venue": "Motorco Music Hall"
+    "venue": "Motorco Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-06-20",
+    "city": "Clisson, France",
+    "venue": "Hellfest (Altar stage)",
+    "src": [
+     "https://karlobag.eu/en/music/hellfest-2027-adds-27-acts-including-insomnium-cryptopsy-and-nekrogoblikon-acros-3r5hn/",
+     "https://www.themetalverse.net/hellfest-2027-lineup/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://cryptopsy.ca",
   "official_ok": true
@@ -10771,7 +11093,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.facebook.com/thefaceless",
   "official_ok": true,
@@ -15305,107 +15627,223 @@
   ],
   "tour": [
    {
-    "d": "2026-12-12",
-    "city": "Los Angeles, CA",
-    "venue": "The Belasco (For the Children)"
-   },
-   {
     "d": "2027-02-11",
     "city": "Washington, DC",
-    "venue": "Pearl Street Warehouse"
+    "venue": "Pearl Street Warehouse",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Baltimore, MD",
-    "venue": "Metro Baltimore"
+    "venue": "Metro Baltimore",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Philadelphia, PA",
-    "venue": "Ukie Club"
+    "venue": "Ukie Club",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Asbury Park, NJ",
-    "venue": "House of Independents"
+    "venue": "House of Independents",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Brooklyn, NY",
-    "venue": "Saint Vitus"
+    "venue": "Saint Vitus",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Cambridge, MA",
-    "venue": "Sonia"
+    "venue": "Sonia",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Toronto, Canada",
-    "venue": "Hard Luck Bar"
+    "venue": "Hard Luck Bar",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-20",
-    "city": "Pittsburgh, PA",
-    "venue": "Preserving Underground"
+    "city": "New Kensington, PA",
+    "venue": "Preserving Underground",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-21",
-    "city": "Cleveland, OH",
-    "venue": "Mahall's"
+    "city": "Lakewood, OH",
+    "venue": "Mahall's",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Detroit, MI",
-    "venue": "Catacombs @ TSDMAAC"
+    "venue": "Catacombs at TSDMAAC",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Chicago, IL",
-    "venue": "Cobra Lounge"
+    "venue": "Cobra Lounge",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Colorado Springs, CO",
-    "venue": "The Black Sheep"
+    "venue": "The Black Sheep",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Salt Lake City, UT",
+    "venue": "Kilby Court",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Seattle, WA",
+    "venue": "Baba Yaga",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-02",
     "city": "Portland, OR",
-    "venue": "High Limit Room"
+    "venue": "High Limit Room",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-03-04",
+    "city": "San Francisco, CA",
+    "venue": "Rickshaw Stop",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-06",
     "city": "San Diego, CA",
-    "venue": "Soda Bar"
+    "venue": "Soda Bar",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-07",
     "city": "Phoenix, AZ",
-    "venue": "The Rebel Lounge"
+    "venue": "The Rebel Lounge",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-09",
     "city": "Dallas, TX",
-    "venue": "Puzzles Deep Ellum"
+    "venue": "Puzzles Deep Ellum",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Austin, TX",
+    "venue": "Brushy Street Commons",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Atlanta, GA",
-    "venue": "The Masquerade (Purgatory)"
+    "venue": "The Masquerade (Purgatory)",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Winter Park, FL",
-    "venue": "The Conduit"
+    "venue": "The Conduit",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Tampa, FL",
+    "venue": "Orpheum",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    },
    {
     "d": "2027-03-16",
     "city": "Durham, NC",
-    "venue": "Motorco Music Hall"
+    "venue": "Motorco Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+    ]
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://dyingfetusband.com",
   "official_ok": true
@@ -17254,7 +17692,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.cattledecapitation.com",
   "official_ok": true
@@ -23738,7 +24176,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.vader.pl/",
   "official_ok": true
@@ -24866,25 +25304,41 @@
    {
     "d": "2027-03-10",
     "city": "Warsaw, Poland",
-    "venue": "Progresja"
+    "venue": "Progresja",
+    "src": [
+     "https://www.ebilet.pl/muzyka/hard-heavy/decapitated?partner=antyradio",
+     "https://concerts.hypebot.com/artist/d/12449-decapitated"
+    ]
    },
    {
     "d": "2027-03-11",
     "city": "Kraków, Poland",
-    "venue": "Klub Studio"
+    "venue": "Klub Studio",
+    "src": [
+     "https://www.ebilet.pl/muzyka/hard-heavy/decapitated?partner=antyradio",
+     "https://concerts.hypebot.com/artist/d/12449-decapitated"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Wrocław, Poland",
-    "venue": "Centrum Koncertowe A2"
+    "venue": "Centrum Koncertowe A2",
+    "src": [
+     "https://www.ebilet.pl/muzyka/hard-heavy/decapitated?partner=antyradio",
+     "https://concerts.hypebot.com/artist/d/12449-decapitated"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Gdańsk, Poland",
-    "venue": "B90"
+    "venue": "B90",
+    "src": [
+     "https://www.ebilet.pl/muzyka/hard-heavy/decapitated?partner=antyradio",
+     "https://concerts.hypebot.com/artist/d/12449-decapitated"
+    ]
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.decapitatedband.net",
   "official_ok": true
@@ -29355,14 +29809,224 @@
  },
  "suicide-silence": {
   "name": "Suicide Silence",
-  "city": "",
-  "region": "",
+  "city": "Riverside",
+  "region": "California",
   "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Suicide Silence came roaring out of Riverside, California, in 2002. Fronted by Mitch Lucker, they made their name with The Cleansing (2007), No Time to Bleed (2009) and The Black Crown (2011), stacking down-tuned riffs, savage breakdowns and pit-starting grooves into a punishing sound. After Lucker died in a motorcycle accident in 2012, Eddie Hermida of All Shall Perish took over the mic and made his debut on You Can't Stop Me in 2014. Guitarist Mark Heylmun and bassist Dan Kenny are still in the band. Their eighth album, Graceless, dropped on November 20, 2026.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "The Cleansing",
+    "y": 2007,
+    "rd": "2007-09-18",
+    "top": true,
+    "m": [
+     {
+      "n": "Mitch Lucker",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Bodkins",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Lopez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "No Time to Bleed",
+    "y": 2009,
+    "top": true,
+    "m": [
+     {
+      "n": "Mitch Lucker",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Lopez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Black Crown",
+    "y": 2011,
+    "rd": "2011-07-12",
+    "top": true,
+    "m": [
+     {
+      "n": "Mitch Lucker",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Lopez",
+      "r": "drums"
+     },
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Frank Mullen",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "You Can't Stop Me",
+    "y": 2014,
+    "rd": "2014-07-15",
+    "m": [
+     {
+      "n": "Hernan \"Eddie\" Hermida",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Lopez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Suicide Silence",
+    "y": 2017,
+    "rd": "2017-02-24",
+    "m": [
+     {
+      "n": "Hernan \"Eddie\" Hermida",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Alex Lopez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Become the Hunter",
+    "y": 2020,
+    "m": [
+     {
+      "n": "Hernan \"Eddie\" Hermida",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Ernie Iniguez",
+      "r": "drums (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Remember... You Must Die",
+    "y": 2023,
+    "rd": "2023-03-10",
+    "m": [
+     {
+      "n": "Hernan \"Eddie\" Hermida",
+      "r": "vocals"
+     },
+     {
+      "n": "Chris Garza",
+      "r": "guitar"
+     },
+     {
+      "n": "Mark Heylmun",
+      "r": "guitar"
+     },
+     {
+      "n": "Dan Kenny",
+      "r": "bass"
+     },
+     {
+      "n": "Ernie Iniguez",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Graceless",
+    "y": 2026,
+    "rd": "2026-11-20",
+    "m_tried": "2026-12-22"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "to-the-grave": {
   "name": "To The Grave",
@@ -38236,14 +38900,26 @@
  },
  "crucifyce": {
   "name": "Crucifyce",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Uberaba",
+  "region": "Minas Gerais",
+  "country": "Brazil",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Crucifyce come out of Uberaba in Brazil's Minas Gerais state, fronted by vocalist Tayssa. The band dropped its debut album Freedom Is Gone in 2016: twelve tracks of raw, aggressive underground metal, with titles in both English and Portuguese and the title track sitting near the end. Straight from the Brazilian underground, built to be played loud.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Freedom Is Gone",
+    "y": 2016,
+    "top": true,
+    "m_tried": "2026-12-22"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "guilt-trip": {
   "name": "Guilt Trip",
@@ -38282,68 +38958,2116 @@
  },
  "bloodstain": {
   "name": "Bloodstain",
-  "city": "",
+  "city": "Stockholm",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 15
+  "bio": "Bloodstain are a young Stockholm crew that got together in late 2023 and wasted zero time turning riffs into reputation. Their self-released EP I Am Death landed in 2024, and Entombed guitarist Alex Hellid soon stepped in to produce them through Threeman Recordings. Oskar Lindroos (vocals, guitar), Tobias Lindström (guitar), Jonathan Thyberg (bass) and Benjamin Norgren (drums) brought that fire to Sweden Rock Festival in 2025 and later to Hellfest. Their self-titled debut album hit on September 25, 2026, a fast, riff-driven blast of old-school thrash fury. Next up: opening for Kreator in Lund in June 2027.",
+  "songs": 15,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "I Am Death (EP)",
+    "y": 2024,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Bloodstain",
+    "y": 2026,
+    "rd": "2026-09-25",
+    "top": true,
+    "m": [
+     {
+      "n": "Oskar Lindroos",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tobias Lindström",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonathan Thyberg",
+      "r": "bass"
+     },
+     {
+      "n": "Benjamin Norgren",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-06-22",
+    "city": "Lund, Sweden",
+    "venue": "Mejeriet",
+    "src": [
+     "https://blabbermouth.net/news/kreator-announces-summer-krushers-2027-european-tour",
+     "https://karlobag.eu/en/music/kreator-announce-summer-krushers-2027-20-european-dates-major-festivals-and-gwar-rdqye/"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "primal-fear": {
   "name": "Primal Fear",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Esslingen",
+  "region": "Baden-Württemberg",
+  "country": "Germany",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Primal Fear came roaring out of the Esslingen district near Stuttgart in 1997, built around the steel-lunged voice of Ralf Scheepers and the bass and songwriting of Mat Sinner. The self-titled debut dropped in 1998, and records like Nuclear Fire, Black Sun and Devil's Ground made them one of Germany's most dependable heavy metal machines in the early 2000s. Swedish guitar ace Magnus Karlsson joined in 2008 and has shaped their attack ever since. After a 2024 lineup shake-up brought in guitarist Thalìa Bellazecca and drummer André Hilgers, they fired back with Domination in 2025, and their 16th studio album, Shadowriders, is due in April 2027. Expect sky-high screams, twin-guitar firepower and fist-in-the-air choruses built for big crowds.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Primal Fear",
+    "y": 1998,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Klaus Sperling",
+      "r": "drums"
+     },
+     {
+      "n": "Kai Hansen",
+      "r": "lead guitar (guest)"
+     },
+     {
+      "n": "Frank Rössler",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Jaws of Death",
+    "y": 1999,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Klaus Sperling",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Nuclear Fire",
+    "y": 2001,
+    "rd": "2001-01-29",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar"
+     },
+     {
+      "n": "Henny Wolter",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Klaus Sperling",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Black Sun",
+    "y": 2002,
+    "rd": "2002-04-24",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar"
+     },
+     {
+      "n": "Henny Wolter",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Klaus Sperling",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Devil's Ground",
+    "y": 2004,
+    "rd": "2004-02-23",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Seven Seals",
+    "y": 2005,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Matthias Ulmer",
+      "r": "keyboards, strings (guest)"
+     }
+    ]
+   },
+   {
+    "t": "New Religion",
+    "y": 2007,
+    "rd": "2007-09-21",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Stefan Leibing",
+      "r": "guitar"
+     },
+     {
+      "n": "Henny Wolter",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Simone Simons",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "lead guitar (guest)"
+     },
+     {
+      "n": "Matthias Ulmer",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "16.6 (Before the Devil Knows You're Dead)",
+    "y": 2009,
+    "rd": "2009-05-22",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Henny Wolter",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Dennis Ward",
+      "r": "backing vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Unbreakable",
+    "y": 2012,
+    "rd": "2012-01-20",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Erik Mårtensson",
+      "r": "backing vocals (guest)"
+     },
+     {
+      "n": "Oliver Hartmann",
+      "r": "backing vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Delivering the Black",
+    "y": 2014,
+    "rd": "2014-01-24",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Randy Black",
+      "r": "drums"
+     },
+     {
+      "n": "Liv Kristine",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Rulebreaker",
+    "y": 2016,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Francesco Jovino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Apocalypse",
+    "y": 2018,
+    "rd": "2018-08-10",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Francesco Jovino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Metal Commando",
+    "y": 2020,
+    "rd": "2020-07-24",
+    "top": true,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Michael Ehré",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Code Red",
+    "y": 2023,
+    "rd": "2023-09-01",
+    "top": true,
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Beyrodt",
+      "r": "guitar"
+     },
+     {
+      "n": "Tom Naumann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Michael Ehré",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Domination",
+    "y": 2025,
+    "rd": "2025-09-05",
+    "m": [
+     {
+      "n": "Ralf Scheepers",
+      "r": "vocals"
+     },
+     {
+      "n": "Magnus Karlsson",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Thalìa Bellazecca",
+      "r": "guitar"
+     },
+     {
+      "n": "Mat Sinner",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "André Hilgers",
+      "r": "drums"
+     },
+     {
+      "n": "Melissa Bonny",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-22",
+  "official": "https://www.primalfear.de/",
+  "official_ok": true
  },
  "as-i-lay-dying": {
   "name": "As I Lay Dying",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "San Diego",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "San Diego's As I Lay Dying took shape in 2000 around vocalist Tim Lambesis. Their Metal Blade run, from Frail Words Collapse (2003) through Shadows Are Security (2005) and An Ocean Between Us (2007), built the sound: crushing breakdowns, twin-guitar melody and harsh screams traded with soaring clean hooks. The classic five-piece of Lambesis, Nick Hipa, Phil Sgrosso, Josh Gilbert and Jordan Mancino returned with Shaped by Fire in 2019. After more lineup changes, Lambesis now leads the band with Chris Clancy, Bill Hudson, Don Vedda and Tim Yeung. Their self-titled ninth album is due February 5, 2027 on Napalm Records, so brace yourselves.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Beneath the Encasing of Ashes",
+    "y": 2001,
+    "rd": "2001-06-12",
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Evan White",
+      "r": "guitar"
+     },
+     {
+      "n": "Noah Chase",
+      "r": "bass"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Frail Words Collapse",
+    "y": 2003,
+    "rd": "2003-07-01",
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Shadows Are Security",
+    "y": 2005,
+    "rd": "2005-06-14",
+    "top": true,
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Nick Hipa",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Clint Norris",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "An Ocean Between Us",
+    "y": 2007,
+    "rd": "2007-08-21",
+    "top": true,
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Nick Hipa",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar"
+     },
+     {
+      "n": "Josh Gilbert",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Powerless Rise",
+    "y": 2010,
+    "rd": "2010-05-07",
+    "top": true,
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Nick Hipa",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar"
+     },
+     {
+      "n": "Josh Gilbert",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Awakened",
+    "y": 2012,
+    "rd": "2012-09-25",
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Nick Hipa",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar"
+     },
+     {
+      "n": "Josh Gilbert",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Shaped by Fire",
+    "y": 2019,
+    "rd": "2019-09-20",
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Nick Hipa",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar"
+     },
+     {
+      "n": "Josh Gilbert",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jordan Mancino",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Through Storms Ahead",
+    "y": 2024,
+    "rd": "2024-11-15",
+    "m": [
+     {
+      "n": "Tim Lambesis",
+      "r": "vocals"
+     },
+     {
+      "n": "Phil Sgrosso",
+      "r": "guitar"
+     },
+     {
+      "n": "Ken Susi",
+      "r": "guitar"
+     },
+     {
+      "n": "Ryan Neff",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Nick Pierce",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-04",
+    "city": "Indianapolis, IN",
+    "venue": "Deluxe",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Grand Rapids, MI",
+    "venue": "Elevation",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Joliet, IL",
+    "venue": "The Forge",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Milwaukee, WI",
+    "venue": "The Rave",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Ringle, WI",
+    "venue": "Q & Z Expo Center",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Belvidere, IL",
+    "venue": "Apollo Theater",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Detroit, MI",
+    "venue": "TSDMAAC",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Columbus, OH",
+    "venue": "The King of Clubs",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Waynesboro, VA",
+    "venue": "The Foundry",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://www.virginia.org/event/as-i-lay-dying-with-immortal-disfigurement/43378/amp/"
+    ]
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Leesburg, VA",
+    "venue": "Tally Ho",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Reading, PA",
+    "venue": "Reverb",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Baltimore, MD",
+    "venue": "Baltimore Soundstage",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://baltimore.org/event/as-i-lay-dying-with-immortal-disfigurement/"
+    ]
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Sayreville, NJ",
+    "venue": "Starland Ballroom",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-20",
+    "city": "New Haven, CT",
+    "venue": "Toad's Place",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Buffalo, NY",
+    "venue": "Electric City",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Cincinnati, OH",
+    "venue": "Bogarts",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Cleveland, OH",
+    "venue": "Globe Iron",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Cadillac, MI",
+    "venue": "The Venue",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-27",
+    "city": "McHenry, IL",
+    "venue": "The Vixen",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Oklahoma City, OK",
+    "venue": "Tower Theater",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Lubbock, TX",
+    "venue": "Jake's",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-04",
+    "city": "Las Vegas, NV",
+    "venue": "Backstage Bar & Billiards",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Los Angeles, CA",
+    "venue": "The Whisky",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Riverside, CA",
+    "venue": "Riverside Municipal Auditorium",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-07",
+    "city": "San Diego, CA",
+    "venue": "Observatory North",
+    "src": [
+     "https://noflashneeded.com/as-i-lay-dying-album-release-tour/",
+     "https://metalnewswire.com/as-i-lay-dying-announce-us-tour/"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "ingested": {
   "name": "Ingested",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Manchester",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Ingested crawled out of Manchester, England in 2006, and guitarist Sean Hynes and drummer Lyn Jeffs have been pounding away since day one. Their 2009 debut, Surpassing the Boundaries of Human Suffering, started a run of crushing records, with Jason Evans' guttural roar up front until 2024. Albums like The Level Above Human and Ashes Lie Still stack slam-heavy grooves on razor-tight, punishing riffs. Now on Metal Blade, they dropped The Tide of Death and Fractured Dreams in 2024 and Denigration in 2026, with Hynes and guitarist Andrew Virrueta taking over lead vocals. In 2027 they celebrate twenty years of destruction with a headlining run across Europe and the UK.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Surpassing the Boundaries of Human Suffering",
+    "y": 2009,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "The Surreption",
+    "y": 2011,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "The Architect of Extinction",
+    "y": 2015,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "The Level Above Human",
+    "y": 2018,
+    "rd": "2018-04-27",
+    "m": [
+     {
+      "n": "Jay Evans",
+      "r": "vocals"
+     },
+     {
+      "n": "Sean Hynes",
+      "r": "guitar"
+     },
+     {
+      "n": "Sam Yates",
+      "r": "guitar"
+     },
+     {
+      "n": "Brad Fuller",
+      "r": "bass"
+     },
+     {
+      "n": "Lyn Jeffs",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Where Only Gods May Tread",
+    "y": 2020,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "The Surreption II",
+    "y": 2021,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Ashes Lie Still",
+    "y": 2022,
+    "rd": "2022-11-04",
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "The Tide of Death and Fractured Dreams",
+    "y": 2024,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Denigration",
+    "y": 2026,
+    "rd": "2026-05-08",
+    "m": [
+     {
+      "n": "Sean Hynes",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Andrew Virrueta",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Thomas O'Malley",
+      "r": "bass"
+     },
+     {
+      "n": "Lyn Jeffs",
+      "r": "drums"
+     },
+     {
+      "n": "Skyler Conder",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Damonteal Harris",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "John Gallagher",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Kyle Medina",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-20",
+    "city": "Oberhausen, Germany",
+    "venue": "Kulttempel",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://lambgoat.com/tours/de/oberhausen/"
+    ]
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+    ]
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Munich, Germany",
+    "venue": "Backstage",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.in-muenchen.de/events/ingested.html"
+    ]
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Bristol, UK",
+    "venue": "The Fleece",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/bristol-events/the-fleece/ingested/7554304"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Manchester, UK",
+    "venue": "Rebellion",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/manchester-events/rebellion/ingested/7554248"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Glasgow, UK",
+    "venue": "Slay",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/glasgow-events/slay/ingested/7554492",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+    ]
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Newcastle, UK",
+    "venue": "Anarchy Brew Co",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/newcastle-upon-tyne-events/anarchy-brewery/ingested/7554253"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/nottingham-events/the-rescue-rooms/ingested/7554256"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Norwich, UK",
+    "venue": "The Waterfront",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.bandsintown.com/e/1040789490-ingested-at-the-waterfront"
+    ]
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Cambridge, UK",
+    "venue": "Mash",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/cambridge-events/mash/ingested/7554305"
+    ]
+   },
+   {
+    "d": "2027-02-14",
+    "city": "London, UK",
+    "venue": "The Underworld",
+    "src": [
+     "https://metalinjection.net/?p=689621",
+     "https://www.ents24.com/london-events/the-underworld/ingested/7554255",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+    ]
+   },
+   {
+    "d": "2027-05-14",
+    "city": "Milwaukee, WI",
+    "venue": "Milwaukee Metal Fest (The Rave/Eagles Club)",
+    "src": [
+     "https://therave.com/MetalFest",
+     "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "benighted": {
   "name": "Benighted",
-  "city": "",
+  "city": "Saint-Étienne",
   "region": "",
-  "country": "",
+  "country": "France",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Benighted erupted out of Saint-Étienne, France in May 1998, and vocalist Julien Truchan has fronted the onslaught ever since with his trademark pig squeals and unhinged shrieks. The band fuses death metal heaviness with grind speed and sudden, sick groove, and records like Icon, Asylum Cave and Carnivore Sublime made them a name far beyond France. Season of Mist has backed them since Asylum Cave in 2011, followed by Necrobreed, Obscene Repressed and 2024's Ekbom. Today Truchan rides with bassist Pierre Arnoux, guitarist Emmanuel Dalle and drummer Matthias Biechler. Expect a twisted horror film on fast-forward.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Benighted",
+    "y": 2000,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Psychose",
+    "y": 2002,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Insane Cephalic Production",
+    "y": 2003,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Identisick",
+    "y": 2006,
+    "m_tried": "2026-12-22"
+   },
+   {
+    "t": "Icon",
+    "y": 2007,
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Olivier Gabriel",
+      "r": "guitar"
+     },
+     {
+      "n": "Liem N'Guyen",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Lombard",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Asylum Cave",
+    "y": 2011,
+    "rd": "2011-03-21",
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Olivier Gabriel",
+      "r": "guitar"
+     },
+     {
+      "n": "Liem N'Guyen",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Lombard",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Foley",
+      "r": "drums"
+     },
+     {
+      "n": "Sven de Caluwé",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Mike Majewski",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Carnivore Sublime",
+    "y": 2014,
+    "rd": "2014-02-14",
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Olivier Gabriel",
+      "r": "guitar"
+     },
+     {
+      "n": "Adrien Guérin",
+      "r": "guitar"
+     },
+     {
+      "n": "Eric Lombard",
+      "r": "bass"
+     },
+     {
+      "n": "Kevin Foley",
+      "r": "drums"
+     },
+     {
+      "n": "Niklas Kvarforth",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Michael Kern",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Necrobreed",
+    "y": 2017,
+    "rd": "2017-02-17",
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Olivier Gabriel",
+      "r": "guitar"
+     },
+     {
+      "n": "Emmanuel Dalle",
+      "r": "guitar"
+     },
+     {
+      "n": "Pierre Arnoux",
+      "r": "bass"
+     },
+     {
+      "n": "Romain Goulon",
+      "r": "drums"
+     },
+     {
+      "n": "Trevor Strnad",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Asphodel",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Arno",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Obscene Repressed",
+    "y": 2020,
+    "rd": "2020-04-10",
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Emmanuel Dalle",
+      "r": "guitar"
+     },
+     {
+      "n": "Fabien \"Fack\" Desgardins",
+      "r": "guitar"
+     },
+     {
+      "n": "Pierre Arnoux",
+      "r": "bass"
+     },
+     {
+      "n": "Kévin Paradis",
+      "r": "drums"
+     },
+     {
+      "n": "Jamey Jasta",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Karsten \"Jagger\" Jäger",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Grimo",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Ekbom",
+    "y": 2024,
+    "rd": "2024-04-12",
+    "m": [
+     {
+      "n": "Julien Truchan",
+      "r": "vocals"
+     },
+     {
+      "n": "Emmanuel Dalle",
+      "r": "guitar"
+     },
+     {
+      "n": "Pierre Arnoux",
+      "r": "bass"
+     },
+     {
+      "n": "Kévin Paradis",
+      "r": "drums"
+     },
+     {
+      "n": "Oliver Rae Aleron",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Xavier",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-30",
+    "city": "Baltimore, MD",
+    "venue": "Maryland Deathfest",
+    "src": [
+     "https://season-of-mist.com/live",
+     "https://metalinjection.net/tour-dates/festivals/maryland-deathfest-2027-yob-exumer"
+    ]
+   },
+   {
+    "d": "2027-10-21",
+    "city": "Essen, Germany",
+    "venue": "Turock",
+    "src": [
+     "https://season-of-mist.com/live",
+     "https://www.regioactive.de/gutalax/tour-termine-tickets"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-22",
+  "official_tried": "2026-12-22"
  },
  "napalm-death": {
   "name": "Napalm Death",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Meriden",
+  "region": "West Midlands",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Napalm Death crawled out of Meriden, a village just outside Birmingham, England, in 1981 and helped invent the short, savage blast of noise the world came to call grindcore. Their 1987 debut Scum packed 28 tracks onto one record, cut by two different lineups with drummer Mick Harris the only man on both sides, and it still hits like a brick through a window. From Enslavement to Obliteration (1988) pushed the speed even further, with Shane Embury locking in on bass. Mark \"Barney\" Greenway took over the mic on Harmony Corruption (1990), and Danny Herrera has pounded the kit since Utopia Banished (1992). Sixteen studio albums deep, through Throes of Joy in the Jaws of Defeatism (2020), they're still loud, fast and furious.",
+  "songs": 1,
+  "country_checked": "2026-12-22",
+  "albums": [
+   {
+    "t": "Scum",
+    "y": 1987,
+    "rd": "1987-07-01",
+    "top": true,
+    "m": [
+     {
+      "n": "Nic Bullen",
+      "r": "vocals, bass (side A)"
+     },
+     {
+      "n": "Justin Broadrick",
+      "r": "guitar (side A)"
+     },
+     {
+      "n": "Lee Dorrian",
+      "r": "vocals (side B)"
+     },
+     {
+      "n": "Bill Steer",
+      "r": "guitar (side B)"
+     },
+     {
+      "n": "Jim Whiteley",
+      "r": "bass (side B)"
+     },
+     {
+      "n": "Mick Harris",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "From Enslavement to Obliteration",
+    "y": 1988,
+    "rd": "1988-09-16",
+    "top": true,
+    "m": [
+     {
+      "n": "Lee Dorrian",
+      "r": "vocals"
+     },
+     {
+      "n": "Bill Steer",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Mick Harris",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Harmony Corruption",
+    "y": 1990,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Mick Harris",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Utopia Banished",
+    "y": 1992,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Fear, Emptiness, Despair",
+    "y": 1994,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Diatribes",
+    "y": 1996,
+    "rd": "1996-01-26",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Inside the Torn Apart",
+    "y": 1997,
+    "rd": "1997-06-03",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Words from the Exit Wound",
+    "y": 1998,
+    "rd": "1998-10-26",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Enemy of the Music Business",
+    "y": 2000,
+    "rd": "2000-09-25",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Jesse Pintado",
+      "r": "guitar"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Order of the Leech",
+    "y": 2002,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Code Is Red...Long Live the Code",
+    "y": 2005,
+    "rd": "2005-04-25",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     },
+     {
+      "n": "Jello Biafra",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Jamey Jasta",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Jeff Walker",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Smear Campaign",
+    "y": 2006,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     },
+     {
+      "n": "Anneke van Giersbergen",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Time Waits for No Slave",
+    "y": 2009,
+    "rd": "2009-01-23",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Utilitarian",
+    "y": 2012,
+    "rd": "2012-02-27",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     },
+     {
+      "n": "John Zorn",
+      "r": "saxophone (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Apex Predator – Easy Meat",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Throes of Joy in the Jaws of Defeatism",
+    "y": 2020,
+    "rd": "2020-09-18",
+    "m": [
+     {
+      "n": "Mark \"Barney\" Greenway",
+      "r": "vocals"
+     },
+     {
+      "n": "Mitch Harris",
+      "r": "guitar"
+     },
+     {
+      "n": "Shane Embury",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Herrera",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-27",
+    "city": "Paris, France",
+    "venue": "L'Alhambra",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.electriceyerock.com/2026/10/napalm-death-bring-campaign-for-musical.html"
+    ]
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Uden, Netherlands",
+    "venue": "Culture Stage De Pul",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
+    ]
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Cologne, Germany",
+    "venue": "Essigfabrik",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Berlin, Germany",
+    "venue": "Astra Kulturhaus",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Wrocław, Poland",
+    "venue": "A2",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-02",
+    "city": "Munich, Germany",
+    "venue": "Backstage",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Budapest, Hungary",
+    "venue": "Dürer Kert",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
+    ]
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Vienna, Austria",
+    "venue": "Arena Wien",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Brno, Czech Republic",
+    "venue": "Fléda Club",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Dresden, Germany",
+    "venue": "Reithalle",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Saarbrücken, Germany",
+    "venue": "Garage",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Magdeburg, Germany",
+    "venue": "Factory",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Hamburg, Germany",
+    "venue": "Gruenspan",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-tickets/performer/10025"
+    ]
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Coesfeld, Germany",
+    "venue": "Fabrik",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.eventworld.com/napalm-death-coesfeld-tickets-13-02-2027/event/617640"
+    ]
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Seraing, Belgium",
+    "venue": "OM",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
+    ]
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Falmouth, UK",
+    "venue": "Princess Pavilion",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.ents24.com/falmouth-events/princess-pavilion-and-gyllyngdune-gardens/napalm-death/7551218"
+    ]
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Dublin, Ireland",
+    "venue": "The Academy",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://entertainment.ie/events/event/show-dublin/the-academy/napalm-death/all-44805/"
+    ]
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Liverpool, UK",
+    "venue": "O2 Academy Liverpool",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.ents24.com/liverpool-events/o2-academy-liverpool/napalm-death/7553301"
+    ]
+   },
+   {
+    "d": "2027-02-20",
+    "city": "London, UK",
+    "venue": "Electric Brixton",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
+     "https://www.ents24.com/london-events/electric-brixton/napalm-death/7551237"
+    ]
+   },
+   {
+    "d": "2027-06-04",
+    "city": "Hradec Králové, Czech Republic",
+    "venue": "Rock for People",
+    "src": [
+     "https://mad-tourbooking.de/artist/napalmdeath",
+     "https://metalinjection.net/tour-dates/festivals/rock-for-people-adds-iggy-pop-lorna-shore-converge-and-more-to-2027-lineup",
+     "https://www.festivalhopper.de/bands/karten/napalm-death.php"
+    ]
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Gdańsk, Poland",
+    "venue": "Mystic Festival",
+    "src": [
+     "https://mad-tourbooking.de/artist/napalmdeath",
+     "https://www.ebilet.pl/now/mystic-festival-i-skrajne-oblicza-ciezarow-oto-kolejne-zespoly-w-line-upie-na-2027-rok/"
+    ]
+   },
+   {
+    "d": "2027-06-18",
+    "city": "Clisson, France",
+    "venue": "Hellfest",
+    "src": [
+     "https://mad-tourbooking.de/artist/napalmdeath",
+     "https://www.festivalhopper.de/bands/karten/napalm-death.php"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-22",
+  "official": "https://napalmdeath.org/",
+  "official_ok": true
  }
 }
