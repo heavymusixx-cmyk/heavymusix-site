@@ -1973,7 +1973,7 @@ function renderLatest(el){
 }
 /* News page: search + category buttons, then every matching headline, newest first */
 function renderAll(el){
-  var tags = ["All"].concat(NEWS.map(function(n){return n.tag;}).filter(function(t,i,a){return a.indexOf(t)===i;}).filter(function(t){return NEWS.filter(function(n){return n.tag===t;}).length>2;}).sort(function(a,b){return (a==="Arizona")-(b==="Arizona");}));   // worldwide first: the Arizona (local) filter sits last (owner, Dec 21, 2026)
+  var tags = ["All"].concat(NEWS.map(function(n){return n.tag;}).filter(function(t,i,a){return a.indexOf(t)===i;}).sort(function(a,b){return (a==="Arizona")-(b==="Arizona");}));   // worldwide first: the Arizona (local) filter sits last (owner, Dec 21, 2026)
   el.innerHTML =
     '<div class="finder newsfind"><form class="hsearch" action="search.html" role="search">' +   // same search as the home page (owner, Dec 16, 2026)
     '<input id="nq" type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix" autocomplete="off">' +
@@ -2020,7 +2020,6 @@ function renderArticle(el){
   const more=NEWS.filter(x=>x!==n).slice(0,6);
   el.innerHTML=`
     <article class="post story">
-      <img class="storyart" src="${storyArt(n)}" alt="" width="800" height="400">
       <span class="tag">${esc(n.tag)}</span>
       <div class="date muted">${fmtDate(n.date)}</div>
       <h1>${esc(n.title)}</h1>

@@ -375,10 +375,10 @@ for i, n in enumerate(news):
     share_picture(f"og/{slug}.png", n["title"], f"heavymusix.com  ·  {n['tag']}  ·  {fmt_date(n['date'])}", force=OG_FORCE)
     body = f"""<section><div class="wrap">
     <article class="post story">
-      <img class="storyart" src="images/story/{STORY_ART.get(n['tag'], 'default')}.svg" alt="" width="800" height="400" decoding="async" fetchpriority="high">
       <span class="tag">{esc(n['tag'])}</span>
       <div class="date muted"><time datetime="{n['date']}">{fmt_date(n['date'])}</time> &middot; By <a href="about.html#heavy">Heavy</a> &middot; <a href="about.html#news-standards">How we write the news</a></div>
       <h1>{esc(n['title'])}</h1>
+      <img class="storyart" src="images/story/{STORY_ART.get(n['tag'], 'default')}.svg" alt="" width="800" height="400" decoding="async">
       {''.join(f'<div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(_band_ids[k]))}" data-label="{esc(bands[k]["name"])}">&#9654;&#xFE0E; Listen to {esc(bands[k]["name"])}</button></div>' for k in in_story[:1] if _band_ids.get(k))}
       {paras}
       <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this story</button><button type="button" class="sharebtn" data-follow aria-controls="hmx-follow" aria-expanded="false">Follow HeavyMusix</button></div>
@@ -485,16 +485,9 @@ def show_rows(lst):
     if not lst:
         return '<p class="muted">No metal shows on the calendar yet. Check back soon.</p>'
     return '<ul class="morenews">' + "".join(
-        f'<li class="srow has-day" data-date="{s["date"]}" data-city="{esc(s["city"])}">{date_stub(s["date"])}{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
+        f'<li class="srow" data-date="{s["date"]}" data-city="{esc(s["city"])}">{show_badge(s["date"])}<strong>{esc(s["bands"])}</strong><span class="wsrc">'
         f'{datetime.date.fromisoformat(s["date"]).strftime("%a, %b %-d")} &middot; {esc(s["venue"])}, {esc(s["city"])}{(" &middot; " + esc(VENUES[s["venue"]]["community"])) if VENUES.get(s["venue"], {}).get("community") else ""}</span>{age_html(s)}{venue_html(s["venue"], s)}</li>'
         for s in lst) + "</ul>"
-
-
-def date_stub(date):
-    """Ticket-stub date block on the left of every show row (design review, Dec 21, 2026): month, day, weekday
-    at a glance, like a gig calendar. Visual only (aria-hidden); the row's own text still says the full date."""
-    d = datetime.date.fromisoformat(date)
-    return f'<span class="sday" aria-hidden="true"><b>{d.strftime("%b")}</b><i>{d.day}</i><em>{d.strftime("%a")}</em></span>'
 
 
 def show_badge(date):
@@ -651,7 +644,7 @@ for key, b in bands.items():
     _tour = sorted([t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()], key=lambda t: t["d"])
     tour_html = ""
     if _tour:
-        _tli = [f'<li class="srow has-day">{date_stub(t["d"])}<strong>{esc(t.get("city") or t.get("venue") or "")}</strong><span class="wsrc">{esc(" · ".join(x for x in ((t.get("venue") if t.get("city") else ""), fmt_date(t["d"])) if x))}</span>{age_html(t, short=True)}'
+        _tli = [f'<li class="srow"><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span>{age_html(t, short=True)}'
                 f'{world_venue_html(t.get("venue", ""), t.get("city", ""), {"date": t["d"], "bands": b["name"]})}</li>' for t in _tour]
         # Weekly UX review (Dec 2, 2026): the next 5 dates show, plus any Arizona dates (our home fans), the rest one tap away.
         _az = [bool(re.search(r'(,\s*AZ\b|Arizona)', t.get("city") or "")) for t in _tour]

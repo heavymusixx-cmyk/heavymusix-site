@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Site look rolled back to how it was right after the quiz came off (Dec 21, 11:22 PM): no top links bar, no Play button on the scroll strip, Follow and the menu button as before, old type, old story art, old home page",
+   "One change kept on top: the real horns-hand logo in the header and footer"
+  ],
+  "why": "Owner: 'Put it back as it was after the metal person question was removed. One xtra change after, replace logo.' News, shows and band data added since stay.",
+  "undo": "git revert the 'Rollback' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Header, same on every page: the logo and slogan alone and centered on plain black, then one bar with Menu, Shows / News / Bands / For bands and Join free",
    "Home page: new 'Latest metal news' section with pictures (1 big story, 4 smaller) near the top; the Metal news tile it replaced is gone; more space between sections; calmer tiles",
    "Calmer pages: softer stage beams and crowd on inner pages, slimmer holiday garland, no ornament row above the footer"

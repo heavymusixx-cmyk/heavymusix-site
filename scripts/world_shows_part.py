@@ -128,7 +128,7 @@ W_PAGE_MIN = 3   # a city gets its own page once it has 3+ upcoming shows (thin 
 def _w_li(r):
     d = datetime.date.fromisoformat(r["d"])
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
-    return (f'<li class="srow has-day" data-date="{r["d"]}">{date_stub(r["d"])}{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
+    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
             f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}</li>')
 
 
@@ -140,7 +140,7 @@ def _w_run_li(rs):
     span = f'{a.strftime("%b %-d")} to {b.strftime("%b %-d, %Y")}'
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
     dates = "".join(f'<li>{datetime.date.fromisoformat(x["d"]).strftime("%a, %b %-d, %Y")}{age_html(x, short=True)}</li>' for x in rs)
-    return (f'<li class="srow has-day" data-date="{r["d"]}">{date_stub(r["d"])}{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
+    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
             f'{(" at " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}: {span}</span>'
             f'{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}<details class="wrun"><summary>All {len(rs)} dates</summary><ul>{dates}</ul></details></li>')
 
@@ -247,7 +247,7 @@ for _k, _c in W_CITY.items():
     if len(_c["rows"]) < W_PAGE_MIN:
         continue
     W_HAS_PAGE.add(_k)
-    _body = f"""<section class="hero cityhero"><div class="wrap">
+    _body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">Metal shows worldwide &middot; {esc(_c["country"])}</p>
   <h1>Metal shows in {esc(_c["show"])}</h1>
   <p class="lead">{len(_c["rows"])} upcoming metal shows in {esc(_c["name"])}, from bands on HeavyMusix Radio and checked listings. Always confirm with the venue before you go.</p>
@@ -285,7 +285,7 @@ for _cn in _w_order:
                      f'{len(W_COUNTRY[_cn])} cit{"ies" if len(W_COUNTRY[_cn]) != 1 else "y"}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
                      f'<div class="tile-body">{"".join(_cities)}<p class="tile-foot"><button type="button" class="btn ghost tile-close">Close</button></p></div></details>')
 
-W_BODY = f"""<section class="hero cityhero"><div class="wrap">
+W_BODY = f"""<section class="hero"><div class="wrap">
   <p class="kicker">The metal hub</p>
   <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
