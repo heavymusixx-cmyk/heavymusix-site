@@ -2,6 +2,16 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Radio: a first-time visitor's first song is now a famous one (Metallica, Iron Maiden, Slayer, Judas Priest, Dio, Megadeth, Lamb of God, Slipknot, Gojira or Exodus), then their normal mix. Before, it was any song at random. Nothing looks different; returning listeners carry on where they left off.",
+   "YouTube playlist: a famous song is moved to spot 1 after each daily reshuffle (rotator/top_song.py)"
+  ],
+  "why": "Owner: 'Yeah' to a heavy hitter on top of the playlist, and 'Do what is best' to famous first songs on the site.",
+  "undo": "git revert the 'First-time listeners start on a famous song' and 'Playlist: a famous song always opens' commits",
+  "check_next": "Jan 6 review: listen-start and listening hours"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Band pages and every show list in Style C: thin lines, plain band names, small spaced-out labels for age and Club info, quieter star button",
    "Listen free taps now counted by where they happen (home hero, under the scroll per page, the scroll, the menu) in the daily stats"
   ],

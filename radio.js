@@ -487,7 +487,7 @@
     if (POPOUT) return;
     var list = goodSongs(); if (!list.length) return;
     var p = savedPos();
-    if (p === null){ p = Math.floor(Math.random() * list.length) - 1; savePos(p); }   // new listener: pick their starting song now, so tapping plays exactly this one
+    if (p === null){ p = firstSpot() - 1; savePos(p); }   // new listener: pick their starting song now, so tapping plays exactly this one
     var L = list.length, id = list[((p + 1) % L + L) % L], nx = list[((p + 2) % L + L) % L];
     setTicker(songLine(id), songLine(nx) || bandOf(nx), false, SONGS[id] && SONGS[id].b);
   }
@@ -651,6 +651,29 @@
   }
   var orderCache = null;
   function goodSongs(){ if (!orderCache) orderCache = personalOrder(); return orderCache; }
+  /* A brand-new listener's first song is one nearly every metalhead knows (owner, Dec 22, 2026: "Do what is best");
+     it used to be any song at random. After it, their own mix carries on as before. Only songs already on the radio:
+     the opener trades places with the song at a random spot in their order, clear of its own band. */
+  var OPENERS = ['Z3LRHlUDClk','a_ITtP033RI','sYXz3vZvtL8','wBzFgGn8g2Y','Gy3BOmvLf2w','hVJ4rYjUgX4','4s1gBIVOTtk',
+    'ADu6Va8y3QU','bexwj3gTiBg','WdoXZf-FZyA','w6J8wVYEhfE','B2lmOei7qfk','zgychWIo6UA','sI_PQZvz5js'];   // Metallica, Maiden, Slayer, Priest, Dio, Megadeth, Lamb of God, Slipknot, Gojira, Exodus
+  function firstSpot(){
+    var list = goodSongs(), n = list.length; if (n < 2) return 0;
+    var far = function(v, at, skip){   // no song by the same band within GAP spots of `at`
+      var b = bandKey(v);
+      for (var d = -GAP; d <= GAP; d++){ var k = ((at + d) % n + n) % n; if (k !== at && k !== skip && bandKey(list[k]) === b) return false; }
+      return true;
+    };
+    var picks = shuffleArr(OPENERS.filter(function(v){ return list.indexOf(v) >= 0; })), r = 0;
+    for (var t = 0; picks.length && t < 200; t++){
+      var v = picks[t % picks.length], j = list.indexOf(v);
+      r = Math.floor(Math.random() * n);
+      if (r !== j && (!far(v, r, j) || !far(list[r], j, r))) continue;
+      list[j] = list[r]; list[r] = v;
+      try { localStorage.setItem(ORDER, JSON.stringify({ids: list, ver: ORDER_VER, made: Date.now()})); } catch (x) {}
+      return r;
+    }
+    return picks.length ? list.indexOf(picks[0]) : Math.floor(Math.random() * n);
+  }
   function savedPos(){ try { var p = JSON.parse(localStorage.getItem(POS) || 'null'); return p && typeof p.i === 'number' ? p.i : null; } catch (x) { return null; } }
   function savePos(i){ try { localStorage.setItem(POS, JSON.stringify({i: i, ts: Date.now()})); } catch (x) {} }
   function radioIndex(){ try { return chunkStart + Math.max(0, player.getPlaylistIndex()); } catch (x) { return chunkStart; } }
@@ -674,8 +697,8 @@
     catalogReady.then(function(){
       withPlayer(function(){
         var p = savedPos();
-        // New listener: start at a random spot. Returning listener: carry on from their place.
-        loadChunk(p !== null ? p + 1 : Math.floor(Math.random() * Math.max(1, goodSongs().length)));
+        // New listener: start on a famous song (firstSpot). Returning listener: carry on from their place.
+        loadChunk(p !== null ? p + 1 : firstSpot());
         setLabel(' · 24/7 playlist');
       });
     });
