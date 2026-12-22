@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Menu trimmed from 16 to 12 links: 'Metal shows worldwide' and 'Find a band' removed (same as Shows and Bands at the top); the three Arizona links became one 'Arizona home scene'; My shows first"
+  ],
+  "why": "Owner OK'd: menu should fit one phone screen.",
+  "undo": "git revert the 'Menu: 12 links' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Email sign-up: bigger email box, the optional 'City and country' box is back (saved to the list's CITY field), full-width Join free button",
    "Scroll shows the song's year again when it's been checked: 'Jinjer · Pisces (2016)'"
   ],
