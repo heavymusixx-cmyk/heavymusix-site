@@ -56,6 +56,10 @@ Judge every change by site visits and email sign-ups, not likes.
    id; kicker "Bands ask"), and the tip is the answer. Indie-artist educators on Instagram
    get 100K-800K views with this format. Every new tip in tips.js gets a question line too;
    questions only, the facts stay in tips.js. Real questions from comments can become new tips.
+   Series hooks to test (Dec 21, 2026, from indie-music creators with 118K-302K views): group
+   2-3 tips on one theme as "Part One / Part Two" ("Money bands leave on the table, Part One").
+   Curiosity is fine, but the hook must stay true: no "illegal", "secret" or "nobody tells you"
+   unless it's literally so. Keep whichever format gets more views and shares in social.json.
 4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
    evening slot.
 5. Report what changed and why in the daily email, owner's actions first.
