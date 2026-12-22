@@ -7,10 +7,10 @@ reason to click, and ends with the same site pitch. Some evenings are pure site 
 Weekly plan (Arizona time):
   every morning  today's top metal news (Arizona stories first)
   Mon evening    metal shows this week, worldwide
-  Tue evening    PROMO for fans: HeavyMusix Radio, free 24/7
-  Wed evening    Tip for bands (Band Survival Kit)
+  Tue evening    This day in metal history (radio promo only if there is none; Dec 22, 2026)
+  Wed evening    This day in metal history (band tip only if there is none; tips also run in the afternoons)
   Thu evening    This day in metal history
-  Fri evening    PROMO for bands: HeavyMusix is built for bands (submissions "opening soon" until the lawyer signs off)
+  Fri evening    This day in metal history, else PROMO for bands: HeavyMusix is built for bands (submissions "opening soon" until the lawyer signs off)
   Sat evening    This day in metal history, with a fan question
   Sun evening    PROMO: the free weekly HeavyMusix email (goes out Tuesday mornings)
 
@@ -124,21 +124,40 @@ def _short_head(t, n=70):
     return clip(t, n)
 
 
-HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Event": "On this day"}
+HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died": "Remembering", "Remembering": "Remembering", "Event": "On this day"}
 
 
-def _history(day, question=False):
-    hist = js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
+# Names nearly every metalhead knows, on top of the bands on the radio (used only to choose which moment to post).
+BIG_NAMES = ("Metallica", "Iron Maiden", "Judas Priest", "Black Sabbath", "Ozzy", "Slayer", "Megadeth", "Anthrax", "Motörhead", "Dio",
+             "Slipknot", "Korn", "Tool", "Rammstein", "Sepultura", "Mötley Crüe", "AC/DC", "Alice Cooper", "Guns N' Roses",
+             "System Of A Down", "Rage Against The Machine", "Faith No More", "Testament", "Exodus", "Lamb of God", "Gojira", "Mastodon",
+             "Kreator", "Destruction", "Opeth", "Cannibal Corpse", "Deftones", "Meshuggah", "Dream Theater", "Helloween", "Manowar", "Venom")
+
+
+def _hist_score(h, day):
+    """Which moment stops people (Dec 22, 2026): our one breakout Short was a famous band. Famous name first, then a round
+    anniversary, then an album or live moment over a birthday."""
+    text, years = h["text"], day.year - h["year"]
+    s = 4 if any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in BIG_NAMES) else 2 if h.get("band") else 0
+    s += 3 if years % 10 == 0 else 1 if years % 5 == 0 else 0
+    s += 1 if h.get("type") in ("Album", "Event") else 0
+    if h.get("type") in ("Died", "Remembering") or re.search(r"overdos|suicid|killed|murder|shot dead", text, re.I):
+        s -= 6   # never turn a tragedy into a hook when anything else is there
+    return s
+
+
+def _history(day, question=False, skip=""):
+    hist = [h for h in js("history.js", "HISTORY").get(day.strftime("%m-%d"), []) if not skip or clip(h["text"], 330) not in skip]
     if not hist:
         return None
-    h = sorted(hist, key=lambda x: x["year"])[day.toordinal() % len(hist)] if question else sorted(hist, key=lambda x: x["year"])[0]
-    died = h.get("type") == "Died"
+    h = max(hist, key=lambda x: (_hist_score(x, day), -x["year"]))
+    died = h.get("type") in ("Died", "Remembering")
     return {"kicker": HIST_KICK.get(h.get("type"), "On this day"), "big": str(h["year"]), "body": clip(h["text"], 230),
             "hook": "🕯️ TODAY IN METAL HISTORY" if died else "⚡ TODAY IN METAL HISTORY ⚡",
             "text": f"{h['year']}: {clip(h['text'], 330)}",
             "ask": ("Share a favorite memory below 🖤" if died else
                     ("Where were you when you first heard them? 👇" if question else "Did you know this one? 👇")),
-            "page": "today/", "more": f"{len(hist)} moments from today in metal history on heavymusix.com",
+            "page": "today/", "more": f"More moments from today in metal history on heavymusix.com",
             "tags": " ".join(band_tags(h["text"], 2)) + " " + TAGS + " #metalhistory"}
 
 
@@ -202,10 +221,10 @@ def _tip(day):
 
 
 PROMOS = {
-    "radio": {"kicker": "HeavyMusix Radio", "big": "Free 24/7",
-              "body": "Underground bands and the heavy hitters you love, nonstop. Free. No sign-up. Just press play.",
-              "hook": "🎧 FREE METAL RADIO, 24/7 🎧",
-              "text": "HeavyMusix Radio never stops: underground bands and the heavy hitters you love, all day, all night.\n\nFree. No sign-up. Just press play.",
+    "radio": {"kicker": "Tired of searching?", "big": "Metal in one place",
+              "body": "Tired of searching for metal? Heavy was too. Radio, shows and news, all in one place. Free. No sign-up.",
+              "hook": "🤘 TIRED OF SEARCHING FOR METAL? 🤘",
+              "text": "\"I love metal and got tired of searching for it, so I put it all in one place.\" Heavy, HeavyMusix\n\nRadio, shows near you and metal news. Free. No sign-up. Just press play.",
               "ask": "What should we crank next? 👇", "page": "", "more": "Press play at heavymusix.com",
               "tags": TAGS + " #metalradio #newmetal"},
     "bands": {"kicker": "Got a band?", "big": "Built for bands",
@@ -292,9 +311,13 @@ def plan(day, slot):
                  6: [lambda: _question(day)]}[wd]
         order += [lambda: dict(PROMOS["radio"])]
     else:
-        order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [lambda: dict(PROMOS["radio"])], 2: [lambda: _tip(day)],
-                 3: [lambda: _hub(day)], 4: [lambda: dict(PROMOS["bands"])],
-                 5: [lambda: _history(day, question=True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
+        # Dec 22, 2026: history gets ~270 views a post, promos 5-30, tips ~3, so Tue, Wed and Fri evenings lead with
+        # today's most famous moment too (never the one the morning post used); the promo or tip is only the fallback.
+        used = (plan(day, "morning") or {}).get("text", "")
+        hist = lambda q=False: _history(day, question=q, skip=used)
+        order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: dict(PROMOS["radio"])], 2: [hist, lambda: _tip(day)],
+                 3: [lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],
+                 5: [lambda: hist(True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
         order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
     for f in order:
         it = f()
