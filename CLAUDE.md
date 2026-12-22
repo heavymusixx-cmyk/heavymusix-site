@@ -1,5 +1,7 @@
 # HeavyMusix site: standing rules for anyone working here
 
+**Guest pitches on hold (owner, Dec 22, 2026: "I'm not ready to pitch").** No email, robot or task offers Heavy as a guest, interview, quote or call until he says he's ready. Pitch the site instead (see "hold" in social/media_outreach.json).
+
 The owner's public name is "Heavy". Never put his real name anywhere: site, code comments, commit messages.
 
 ## Site quality standard (always)
