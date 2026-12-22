@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Get heard page: the Band Survival Kit section now shows the drummer video card first (videos coming soon, what they teach), then the daily tips; its button says 'See the Band Survival Kit'",
+   "Band Survival Kit page: the drummer character beside the intro; 'Tell me when it starts' goes straight to the sign-up form"
+  ],
+  "why": "Owner: 'I went to get heard and click survival kit and video show not there'.",
+  "undo": "git revert the 'Survival Kit videos on Get heard' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Home: the Band Survival Kit card with the drummer character now sits inside For bands, reworded to say how it helps: 'Short, fun 3-minute videos that teach your band the business: booking shows, getting paid, selling merch, reading a contract and not getting ripped off.' The tips card is 'Daily band tips'."
   ],
   "why": "Owner: 'I like that character promoting videos just carry over and elaborate what it's for to help the band'.",

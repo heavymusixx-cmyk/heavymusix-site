@@ -1486,3 +1486,15 @@ body.home #hm-grid .hm-tiles a.showad{grid-column:auto;margin:10px 0;border:1px 
 body.home a.showad .showad-k{font:600 11px/1.3 var(--text);letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px}
 body.home a.showad .tile-live{line-height:1.45}
 body.home a.showad .tile-arrow{align-self:center !important;margin-left:auto}
+/* Band Survival Kit video card anywhere (home For bands, Get heard page) */
+a.showad{display:flex;align-items:stretch;gap:14px;padding:0 14px 0 8px;margin:10px 0 16px;overflow:hidden;text-decoration:none;color:var(--bone);border:1px solid var(--hair) !important;border-left:3px solid var(--blood-text) !important;background:radial-gradient(70% 120% at 0% 100%,rgba(var(--glow),.35),transparent),rgba(0,0,0,.35) !important}
+a.showad img{width:96px;height:auto;flex:none;align-self:flex-end;display:block}
+a.showad .tile-txt{padding:12px 0}
+a.showad .showad-k{display:block;color:var(--blood-text);font:600 11px/1.3 var(--text);letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px}
+a.showad .tile-live{white-space:normal;line-height:1.45}
+a.showad .tile-arrow{align-self:center;margin-left:auto}
+a.showad:hover,a.showad:focus-visible{border-color:var(--blood-text) !important}
+a.showad:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
+/* Band Survival Kit page: the drummer character beside the intro (owner, Dec 22, 2026) */
+.bsk-hero .bsk-char{float:right;width:min(240px,32vw);height:auto;margin:0 0 12px 24px;shape-outside:margin-box}
+@media (max-width:640px){.bsk-hero .bsk-char{float:none;display:block;width:120px;margin:0 auto 6px}}
