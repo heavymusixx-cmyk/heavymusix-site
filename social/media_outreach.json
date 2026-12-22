@@ -1,133 +1,194 @@
 {
- "hold": "GUEST PITCHES ON HOLD (Heavy, Dec 22, 2026: \"I'm not ready to pitch. I better start preparing\"): until he says he's ready, never offer Heavy as a guest, for an interview, a quote or a call, in any new pitch or follow-up. This overrides the scheduled task's wording and every 'Heavy as guest' angle below. Pitch the site only: the free show list, city pages, news links. If someone asks for Heavy, thank them, say he'll get back to them, promise no date, and flag it to him.",
- "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
- "sent": [
-  {
-   "date": "2026-12-21",
-   "outlet": "KAMP Student Radio (University of Arizona)",
-   "type": "college radio, Tucson",
-   "to": "gm@kamp.arizona.edu",
-   "source": "studentmedia.arizona.edu/kamp-radio (Email KAMP Radio)",
-   "angle": "Tucson city page (Iron Maidens 191 Toole Jan 31; Caskets/Nerv/Point North The Rock Mar 6) + Heavy as guest",
-   "subject": "Free Tucson metal shows list for KAMP listeners",
-   "status": "sent",
-   "follow_up_after": "2026-12-31",
-   "thread": "1a29a52afbc17d3b"
-  },
-  {
-   "date": "2026-12-21",
-   "outlet": "Blaze Radio (ASU)",
-   "type": "college radio, Phoenix/Tempe",
-   "to": "stationmanager@blazeradioonline.com",
-   "source": "blazeradioonline.com/page/contact-us (all media requests)",
-   "angle": "Arizona list + Tempe/Phoenix pages (Avatar Marquee May 15; Meshuggah Arizona Financial Theatre Apr 27), story idea, Heavy as guest",
-   "subject": "Free Arizona metal shows list (and a Valley story idea)",
-   "status": "sent",
-   "follow_up_after": "2026-12-31",
-   "thread": "1a29a52ae136cbac"
-  },
-  {
-   "date": "2026-12-21",
-   "outlet": "The Metalverse",
-   "type": "metal webzine (Pennsylvania)",
-   "to": "news@themetalverse.net",
-   "source": "themetalverse.net/contact-us (news tips and story ideas)",
-   "angle": "worldwide finder + Philadelphia/Pittsburgh pages; added to SOURCE_SITES",
-   "subject": "Free worldwide metal show finder, with Philadelphia and Pittsburgh pages",
-   "status": "sent",
-   "follow_up_after": "2026-12-31",
-   "thread": "1a29a52b1fa0e40d"
-  },
-  {
-   "date": "2026-12-20",
-   "outlet": "Phoenix New Times",
-   "type": "local press",
-   "to": "editorial@newtimes.com",
-   "source": "phoenixnewtimes.com Contact Us page (editorial tips and story ideas)",
-   "angle": "free guide to every Arizona metal show + worldwide finder",
-   "subject": "Free guide to every metal show in Arizona (Phoenix-made)",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
-  },
-  {
-   "date": "2026-12-20",
-   "outlet": "No Clean Singing",
-   "type": "metal blog (Seattle)",
-   "to": "islander@nocleansinging.com",
-   "source": "nocleansinging.com About page",
-   "angle": "Seattle city page (15 shows) + we credit and link them",
-   "subject": "Seattle metal shows, free list for your readers",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
-  },
-  {
-   "date": "2026-12-20",
-   "outlet": "Heavy Blog Is Heavy",
-   "type": "metal blog",
-   "to": "mail@heavyblogisheavy.com",
-   "source": "heavyblogisheavy.com/about (press releases and submissions)",
-   "angle": "worldwide show finder + we credit and link them",
-   "subject": "Free worldwide metal show finder (and a hat tip)",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
-  }
- ],
- "targets": [
-  {
-   "outlet": "Native Dave Talks",
-   "type": "podcast, Phoenix/Tucson metal scenes",
-   "contact": "mendozaraphael9@gmail.com (podcast's own Spreaker listing)",
-   "angle": "Heavy as a guest: free Arizona show list, local bands",
-   "notes": "Dec 21: Spreaker shows no active episodes; check the YouTube channel is active before pitching"
-  },
-  {
-   "outlet": "The Desert Vibe Podcast",
-   "type": "podcast, Arizona music scene",
-   "contact": "none found (Apple listing points to thedesertvibepodcast.com; site not reachable from here)",
-   "angle": "Arizona metal shows list; Heavy as a guest",
-   "notes": "hosts Walt Richardson and Glen Gardner; singer-songwriter leaning"
-  },
-  {
-   "outlet": "Sound Sisters Podcast",
-   "type": "podcast, Mesa, alternative/punk/metal",
-   "contact": "none found (Dec 21)",
-   "angle": "local scene, show list"
-  },
-  {
-   "outlet": "No Cover Phoenix",
-   "type": "local rock/metal magazine",
-   "contact": "none found (Dec 21)",
-   "angle": "show list partnership"
-  },
-  {
-   "outlet": "Metal Local Radio",
-   "type": "internet radio (metallocal.com)",
-   "contact": "none found (Dec 21)",
-   "angle": "cross-promo, unsigned bands"
-  },
-  {
-   "outlet": "The Cosmic Clash",
-   "type": "Austin music site (metal/hardcore live coverage)",
-   "contact": "only partnerships/booking emails and a general form on thecosmicclash.com/about-us; no tips address",
-   "angle": "Austin city page (15 shows)"
-  },
-  {
-   "outlet": "ATX Metal Podcast",
-   "type": "podcast, Austin metal scene (active Dec 2026)",
-   "contact": "none found (atxmp.transistor.fm not reachable from here)",
-   "angle": "Austin city page; Heavy as guest"
-  },
-  {
-   "outlet": "ZRockR Magazine",
-   "type": "Las Vegas rock/metal site",
-   "contact": "none found",
-   "angle": "Las Vegas city page (21 shows)"
-  }
- ],
- "not_a_fit": [
-  {
-   "outlet": "Ever-Metal",
-   "why": "contact page: no news postings or singles; takes albums, UK gigs, interviews only (checked Dec 20, 2026). Revisit when a HeavyMusix Radio band has an album out."
-  }
- ]
+  "hold": "GUEST PITCHES ON HOLD (Heavy, Dec 22, 2026: \"I'm not ready to pitch. I better start preparing\"): until he says he's ready, never offer Heavy as a guest, for an interview, a quote or a call, in any new pitch or follow-up. This overrides the scheduled task's wording and every 'Heavy as guest' angle below. Pitch the site only: the free show list, city pages, news links. If someone asks for Heavy, thank them, say he'll get back to them, promise no date, and flag it to him.",
+  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
+  "sent": [
+    {
+      "date": "2026-12-22",
+      "outlet": "The State Press (ASU)",
+      "type": "student paper, Tempe",
+      "to": "editor.statepress@gmail.com",
+      "source": "statepress.com/page/about (story ideas, tips)",
+      "angle": "Arizona list (54 shows) + Tempe page (Currents Marquee Mar 9; Avatar Marquee May 15) + Phoenix (Dying Fetus/Cryptopsy Rebel Lounge Mar 7); story idea, site only (guest hold)",
+      "subject": "Story idea: a free list of every metal show in Arizona, made in Phoenix",
+      "status": "sent",
+      "follow_up_after": "2027-01-01",
+      "thread": "1a29f73be823e6e5"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Westword",
+      "type": "alt-weekly, Denver (covers local metal)",
+      "to": "editorial@westword.com",
+      "source": "westword.com/about/contact (editorial tips, story ideas)",
+      "angle": "Denver page, 15 shows (ENTHEOS Summit Jan 31; Beyond Creation HQ Feb 22; Firewind/Powerglove HQ Mar 2); added to SOURCE_SITES",
+      "subject": "Free list of upcoming Denver metal shows for your readers",
+      "status": "sent",
+      "follow_up_after": "2027-01-01",
+      "thread": "1a29f740121f4d02"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Metal Insider",
+      "type": "metal news site",
+      "to": "tips@metalinsider.net",
+      "source": "metalinsider.net footer 'NEWS & TIPS'",
+      "angle": "worldwide finder; Chicago (WITTR Metro Jan 19) and New York (Beyond Creation LPR Mar 4) pages; already in SOURCE_SITES",
+      "subject": "Free worldwide metal show finder, by city",
+      "status": "sent",
+      "follow_up_after": "2027-01-01",
+      "thread": "1a29f74016df42a4"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Exclaim!",
+      "type": "Canadian music magazine (Toronto)",
+      "to": "tips@exclaim.ca",
+      "source": "exclaim.ca/contact (News Tips)",
+      "angle": "Toronto page, 13 shows (Testament Coca-Cola Coliseum Feb 12; Cryptopsy Hard Luck Feb 19) + Montreal (NERVOSA Foufounes Feb 26); added to SOURCE_SITES",
+      "subject": "Free list of upcoming metal shows in Toronto and Montreal",
+      "status": "sent",
+      "follow_up_after": "2027-01-01",
+      "thread": "1a29f740357ff1d5"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "KAMP Student Radio (University of Arizona)",
+      "type": "college radio, Tucson",
+      "to": "gm@kamp.arizona.edu",
+      "source": "studentmedia.arizona.edu/kamp-radio (Email KAMP Radio)",
+      "angle": "Tucson city page (Iron Maidens 191 Toole Jan 31; Caskets/Nerv/Point North The Rock Mar 6) + Heavy as guest",
+      "subject": "Free Tucson metal shows list for KAMP listeners",
+      "status": "sent",
+      "follow_up_after": "2026-12-31",
+      "thread": "1a29a52afbc17d3b"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "Blaze Radio (ASU)",
+      "type": "college radio, Phoenix/Tempe",
+      "to": "stationmanager@blazeradioonline.com",
+      "source": "blazeradioonline.com/page/contact-us (all media requests)",
+      "angle": "Arizona list + Tempe/Phoenix pages (Avatar Marquee May 15; Meshuggah Arizona Financial Theatre Apr 27), story idea, Heavy as guest",
+      "subject": "Free Arizona metal shows list (and a Valley story idea)",
+      "status": "sent",
+      "follow_up_after": "2026-12-31",
+      "thread": "1a29a52ae136cbac"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "The Metalverse",
+      "type": "metal webzine (Pennsylvania)",
+      "to": "news@themetalverse.net",
+      "source": "themetalverse.net/contact-us (news tips and story ideas)",
+      "angle": "worldwide finder + Philadelphia/Pittsburgh pages; added to SOURCE_SITES",
+      "subject": "Free worldwide metal show finder, with Philadelphia and Pittsburgh pages",
+      "status": "sent",
+      "follow_up_after": "2026-12-31",
+      "thread": "1a29a52b1fa0e40d"
+    },
+    {
+      "date": "2026-12-20",
+      "outlet": "Phoenix New Times",
+      "type": "local press",
+      "to": "editorial@newtimes.com",
+      "source": "phoenixnewtimes.com Contact Us page (editorial tips and story ideas)",
+      "angle": "free guide to every Arizona metal show + worldwide finder",
+      "subject": "Free guide to every metal show in Arizona (Phoenix-made)",
+      "status": "sent",
+      "follow_up_after": "2026-12-31"
+    },
+    {
+      "date": "2026-12-20",
+      "outlet": "No Clean Singing",
+      "type": "metal blog (Seattle)",
+      "to": "islander@nocleansinging.com",
+      "source": "nocleansinging.com About page",
+      "angle": "Seattle city page (15 shows) + we credit and link them",
+      "subject": "Seattle metal shows, free list for your readers",
+      "status": "sent",
+      "follow_up_after": "2026-12-31"
+    },
+    {
+      "date": "2026-12-20",
+      "outlet": "Heavy Blog Is Heavy",
+      "type": "metal blog",
+      "to": "mail@heavyblogisheavy.com",
+      "source": "heavyblogisheavy.com/about (press releases and submissions)",
+      "angle": "worldwide show finder + we credit and link them",
+      "subject": "Free worldwide metal show finder (and a hat tip)",
+      "status": "sent",
+      "follow_up_after": "2026-12-31"
+    }
+  ],
+  "targets": [
+    {
+      "outlet": "Native Dave Talks",
+      "type": "podcast, Phoenix/Tucson metal scenes",
+      "contact": "mendozaraphael9@gmail.com (podcast's own Spreaker listing)",
+      "angle": "Heavy as a guest: free Arizona show list, local bands",
+      "notes": "Dec 21: Spreaker shows no active episodes; check the YouTube channel is active before pitching"
+    },
+    {
+      "outlet": "The Desert Vibe Podcast",
+      "type": "podcast, Arizona music scene",
+      "contact": "none found (Apple listing points to thedesertvibepodcast.com; site not reachable from here)",
+      "angle": "Arizona metal shows list; Heavy as a guest",
+      "notes": "hosts Walt Richardson and Glen Gardner; singer-songwriter leaning"
+    },
+    {
+      "outlet": "Sound Sisters Podcast",
+      "type": "podcast, Mesa, alternative/punk/metal",
+      "contact": "none found (Dec 21)",
+      "angle": "local scene, show list"
+    },
+    {
+      "outlet": "No Cover Phoenix",
+      "type": "local rock/metal magazine",
+      "contact": "none found (Dec 21)",
+      "angle": "show list partnership"
+    },
+    {
+      "outlet": "Metal Local Radio",
+      "type": "internet radio (metallocal.com)",
+      "contact": "none found (Dec 21)",
+      "angle": "cross-promo, unsigned bands"
+    },
+    {
+      "outlet": "The Cosmic Clash",
+      "type": "Austin music site (metal/hardcore live coverage)",
+      "contact": "only partnerships/booking emails and a general form on thecosmicclash.com/about-us; no tips address",
+      "angle": "Austin city page (15 shows)"
+    },
+    {
+      "outlet": "ATX Metal Podcast",
+      "type": "podcast, Austin metal scene (active Dec 2026)",
+      "contact": "none found (atxmp.transistor.fm not reachable from here)",
+      "angle": "Austin city page; Heavy as guest"
+    },
+    {
+      "outlet": "ZRockR Magazine",
+      "type": "Las Vegas rock/metal site",
+      "contact": "none found",
+      "angle": "Las Vegas city page (21 shows)"
+    },
+    {
+      "outlet": "KTAR News (Phoenix concert calendar)",
+      "type": "Phoenix news radio/site, runs a Valley concert calendar",
+      "contact": "not checked yet (Dec 22)",
+      "angle": "Arizona metal shows list"
+    },
+    {
+      "outlet": "Exclaim! listings",
+      "type": "concert listings",
+      "contact": "listings@exclaim.ca (exclaim.ca/contact)",
+      "angle": "only if they take listings from non-promoters; no second email until the Dec 22 tip gets a reply or follow-up window ends",
+      "notes": "same outlet as Dec 22 send; don't double-contact"
+    }
+  ],
+  "not_a_fit": [
+    {
+      "outlet": "Ever-Metal",
+      "why": "contact page: no news postings or singles; takes albums, UK gigs, interviews only (checked Dec 20, 2026). Revisit when a HeavyMusix Radio band has an album out."
+    }
+  ]
 }

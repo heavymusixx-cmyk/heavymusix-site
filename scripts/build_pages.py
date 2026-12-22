@@ -345,6 +345,8 @@ SOURCE_SITES = {
     "Atom Splitter PR": "https://www.atomsplitterpr.com/", "International Judo Federation": "https://www.ijf.org/",
     "The Metalverse": "https://www.themetalverse.net/", "Metalverse": "https://www.themetalverse.net/",
     "Blaze Radio": "https://www.blazeradioonline.com/", "KAMP Student Radio": "https://studentmedia.arizona.edu/kamp-radio",
+    "The State Press": "https://www.statepress.com/", "State Press": "https://www.statepress.com/",
+    "Westword": "https://www.westword.com/", "Exclaim!": "https://exclaim.ca/", "Exclaim": "https://exclaim.ca/",
 }
 
 
