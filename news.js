@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-22",
+    tag: "News",
+    title: "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away",
+    text: [
+      "Leaves' Eyes have a new lead singer. The band introduced American vocalist Zoë Marie Federoff in a video on Sunday, December 20, calling her \"the new voice of Leaves' Eyes\" and thanking Finnish singer Elina Siirala, who is leaving after about ten years at the microphone.",
+      "Siirala joined in 2016 and sang on \"Sign Of The Dragonhead\" (2018), \"The Last Viking\" (2020) and \"Myths Of Fate\" (2024). In her goodbye she said it was time to pass the microphone on to a new voice, and she is moving on to a new project called Verevä.",
+      "Federoff is no stranger to big stages. She played keyboards and sang with Cradle Of Filth from 2022 until August 2025, appearing on \"The Screaming Of The Valkyries\", and she fronts her own band, Catalyst Crime. She says she bought her first Leaves' Eyes record at 13. The band has teased a song with both singers for 2027; no new album or tour dates are announced yet.",
+      "Source: Chaoszine, Metal Anarchy"
+    ]
+  },
+  {
     date: "2026-12-21",
     tag: "News",
     title: "Five Finger Death Punch's Zoltan Bathory becomes the first American ambassador for the International Judo Federation",

@@ -245,5 +245,11 @@ var HISTORY = {
     {year: 1964, type: "Born", text: "Peter \"Peavy\" Wagner is born in Herne, Germany. He founded Rage in 1984 and is the band's bassist and singer.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 1966, type: "Born", text: "Marcel \"Schmier\" Schirmer is born in Freiburg im Breisgau, Germany. He is a founding member of Destruction and its singer and bassist.", band: "", source: "Wikipedia, Famous Birthdays"},
     {year: 1984, type: "Event", text: "Autograph release \"Turn Up the Radio\", the lead single from their debut album \"Sign In Please\". It climbs to No. 29 on the Billboard Hot 100.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
+  ],
+  "12-23": [
+    {year: 1956, type: "Born", text: "Dave Murray is born in Edmonton, London. Iron Maiden's guitarist since 1978, he and Steve Harris are the only two members on every one of the band's studio albums.", band: "iron-maiden", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1977, type: "Born", text: "Jari Mäenpää is born in Helsinki, Finland. He sang and played guitar in Ensiferum from 1996 to 2004, then poured everything into his own band, Wintersun.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1987, type: "Event", text: "Mötley Crüe bassist Nikki Sixx overdoses on heroin and is declared dead before being revived. The night later shaped his book \"The Heroin Diaries\" and his band Sixx:A.M.", band: "", source: "I Love Heavy Metal Radio, Loudwire"},
+    {year: 2012, type: "Remembering", text: "Mike Scaccia, guitarist of Rigor Mortis and Ministry, is pronounced dead just after midnight at 47, after collapsing onstage at The Rail Club in Fort Worth, Texas, during Bruce Corbitt's 50th birthday show.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
   ]
 };
