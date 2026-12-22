@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Home: the Band Survival Kit card with the drummer character now sits inside For bands, reworded to say how it helps: 'Short, fun 3-minute videos that teach your band the business: booking shows, getting paid, selling merch, reading a contract and not getting ripped off.' The tips card is 'Daily band tips'."
+  ],
+  "why": "Owner: 'I like that character promoting videos just carry over and elaborate what it's for to help the band'.",
+  "undo": "git revert the 'Survival Kit card in For bands' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Home: 'Tips for bands' is now 'Band Survival Kit' inside For bands (videos coming soon + today's 3 tips); the separate video card under both groups is gone",
    "For bands page: the Survival Kit line said 'free checklists'; now says short videos (coming soon) and 3 free tips a day, which is what exists",
    "Join free panel heading says 'Join HeavyMusix, free' (was 'Follow HeavyMusix'), email row goes straight to the form",
