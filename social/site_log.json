@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Footer: the logo showed twice (the old text logo printed on top of the new logo picture); now only the logo picture shows"
+  ],
+  "why": "Owner: 'The bottom with logo is off like duplicate'",
+  "undo": "git revert the 'Footer: one logo' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "After joining, the message now names the email to look for and says to check Spam"
   ],
   "why": "Live test (Dec 22, 12:17 AM, our own address): the one-box form worked, but Gmail put the confirmation email in Spam. Two earlier test confirmations (Nov 25, Dec 15) reached the inbox.",

@@ -1428,3 +1428,6 @@ ul.morenews li>strong,ul.morenews li>strong a{font-size:18px;line-height:1.25}
   header.site .brand-tag{order:3;flex:1 0 100%;text-align:center;margin:2px 0 4px;font-size:min(12.5px,3.3vw) !important}
   header.site .topnav{order:4;margin-top:0}
 }
+/* Footer logo: show only the logo picture; the old text logo was printing on top of it (owner, Dec 22, 2026: "The bottom with logo is off like duplicate") */
+footer.site a.footlogo{font-size:0 !important;color:transparent;width:230px;margin:0 auto 10px}
+footer.site a.footlogo span{color:transparent}
