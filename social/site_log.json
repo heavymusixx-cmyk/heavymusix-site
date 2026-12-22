@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Menu in Style C: plain dark panel, thin lines, small spaced-out section names, plain links; the boxed quick buttons with icons are gone (they repeated the top links and the Listen button)"
+  ],
+  "why": "Owner: 'Can we do something with menu so it matches styles'.",
+  "undo": "git revert the 'Menu: Style C' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Under the scroll: Join free removed; Listen free is now one bigger button with a white play circle and '24/7 metal radio. No sign-up.', and it switches to 'Playing now / Tap to stop' while music plays",
    "Header Join free is now a solid red button"
   ],

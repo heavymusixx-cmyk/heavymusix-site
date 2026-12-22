@@ -1422,3 +1422,21 @@ body.home #hmx-acts{display:none}
 header.site .followbtn{height:42px !important;padding:0 18px !important;background:var(--blood) !important;color:#fff !important;text-decoration:none !important;border:0 !important}
 header.site .followbtn:hover,header.site .followbtn:focus-visible{filter:brightness(1.15);color:#fff !important}
 @media (max-width:699px){header.site .followbtn{height:40px !important;padding:0 14px !important;font-size:12px !important;letter-spacing:.12em !important}}
+/* Menu in Style C (owner, Dec 22, 2026: "Can we do something with menu so it matches styles"):
+   plain dark panel, hairlines, letter-spaced capitals, no boxed buttons or emoji. The quick buttons repeated the
+   page links and the Listen button already on every page, so they're hidden; "Why HeavyMusix?" is a plain link. */
+header.site nav.main,html[data-skin] header.site nav.main{background:var(--page,#050405) !important;background-image:none !important;border:1px solid var(--hair) !important;border-top:1px solid var(--bone) !important;box-shadow:0 24px 48px rgba(0,0,0,.6) !important;padding:20px 26px 24px !important}
+nav.main .navquick{display:none !important}
+nav.main .navfind{margin:0 0 18px}
+nav.main .navfind input{height:48px;padding:0 2px;border:0 !important;border-bottom:1px solid var(--bone) !important;background:transparent;font:17px var(--text)}
+nav.main .navfind input:focus-visible{outline:2px solid var(--bone);outline-offset:4px}
+nav.main .navfind button{height:48px;margin-left:12px;padding:0 20px;border:0 !important;background:var(--blood);font:700 12px/1 var(--text) !important;letter-spacing:.18em;text-transform:uppercase}
+nav.main .navwhy{margin:0 0 6px}
+nav.main a.navhot,nav.main a.navhot:hover,nav.main a.navhot.on{display:block;margin:0;padding:12px 0 !important;background:none !important;border:0 !important;border-bottom:1px solid var(--hair) !important;font:700 13px/1.2 var(--text) !important;letter-spacing:.2em !important;text-transform:uppercase;color:var(--blood-text) !important}
+nav.main a.navhot .hot-ico,nav.main a.navhot .hot-sub{display:none !important}
+nav.main .navh{margin:22px 0 4px !important;padding:0 !important;font:600 11px/1.2 var(--text) !important;letter-spacing:.24em !important;color:var(--bone-dim,#a8a296) !important}
+nav.main .navgrp a,nav.main .navgrp a:link{padding:11px 0 !important;border-bottom:1px solid var(--hair) !important;font:400 17px/1.25 var(--text) !important;letter-spacing:0 !important;text-transform:none !important;color:var(--bone) !important}
+nav.main .navgrp a:hover,nav.main .navgrp a:focus-visible,nav.main .navgrp a.on{color:var(--blood-text) !important}
+nav.main .navgrp a:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+@media (min-width:1001px){header.site nav.main{width:min(640px,calc(100vw - 80px)) !important;column-gap:40px !important}}
+@media (max-width:480px){nav.main .navfind button{padding:0 14px;margin-left:8px}nav.main .navfind input{font-size:16px}header.site nav.main{padding:16px 20px 20px !important}}
