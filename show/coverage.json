@@ -1,6 +1,6 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "missing_cities": [
   "Rio de Janeiro, Brazil",
   "Bergen, Norway",
@@ -16,7 +16,8 @@
   "Bangkok, Thailand",
   "Cape Town, South Africa",
   "Johannesburg, South Africa",
-  "Tel Aviv, Israel"
+  "Tel Aviv, Israel",
+  "Tilburg, Netherlands (013, Roadburn's host club)"
  ],
  "thin_countries": [
   "Finland (2 cities: metal's home turf; add Tampere, Turku, Oulu, Helsinki clubs)",
@@ -62,7 +63,52 @@
     "The Pearl (Palms)",
     "Griffin",
     "Copa Room (Tuscany Suites)"
-   ]
+   ],
+   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom)."
   }
- ]
+ ],
+ "clubs": {
+  "Dallas, TX": [
+   "Trees",
+   "The Echo Lounge & Music Hall",
+   "Puzzles Deep Ellum",
+   "Southside Ballroom",
+   "House of Blues Dallas",
+   "The Bomb Factory",
+   "AM/FM"
+  ],
+  "Houston, TX": [
+   "White Oak Music Hall",
+   "House of Blues Houston",
+   "Bayou Music Center",
+   "Warehouse Live"
+  ],
+  "San Antonio, TX": [
+   "The Aztec Theatre",
+   "The Rock Box",
+   "Vibes Event Center"
+  ],
+  "Portland, OR": [
+   "Hawthorne Theater",
+   "Roseland Theater",
+   "High Limit Room",
+   "Dante's"
+  ],
+  "Philadelphia, PA": [
+   "Brooklyn Bowl Philadelphia",
+   "Ukie Club",
+   "Franklin Music Hall",
+   "The Fillmore Philadelphia",
+   "Underground Arts",
+   "Kung Fu Necktie"
+  ],
+  "Boston, MA": [
+   "Paradise Rock Club",
+   "Big Night Live!",
+   "Roadrunner",
+   "House of Blues Boston",
+   "Middle East Downstairs",
+   "Sonia (Cambridge)"
+  ]
+ }
 }

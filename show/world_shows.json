@@ -68,6 +68,54 @@
    "ok": true
   },
   {
+   "d": "2027-01-28",
+   "bands": "The Cold Stares, ASG, Lo-Pan, Shun, Materializer",
+   "venue": "The Usual Place",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.eventbrite.com/e/1983056894554/",
+    "https://theobelisk.net/obelisk/2026/04/03/planet-desert-rock-weekend-vii-mothership-and-siena-root/"
+   ],
+   "ok": true,
+   "age": "21+"
+  },
+  {
+   "d": "2027-01-29",
+   "bands": "Mothership, Steak, Suplecs, Fostermother, Florist",
+   "venue": "The Usual Place",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.eventbrite.com/e/1983056894554/",
+    "https://theobelisk.net/obelisk/2026/04/03/planet-desert-rock-weekend-vii-mothership-and-siena-root/"
+   ],
+   "ok": true,
+   "age": "21+"
+  },
+  {
+   "d": "2027-01-30",
+   "bands": "Greenleaf, Sasquatch, Brimstone Coven, Droids Attack, Sundrifter, Pink Fuzz",
+   "venue": "The Usual Place",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.eventbrite.com/e/1983056894554/",
+    "https://theobelisk.net/obelisk/2026/04/03/planet-desert-rock-weekend-vii-mothership-and-siena-root/"
+   ],
+   "ok": true,
+   "age": "21+"
+  },
+  {
+   "d": "2027-01-31",
+   "bands": "REZN, Sergeant Thunderhoof, Howling Giant, Carson, Winds of Neptune",
+   "venue": "The Usual Place",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.eventbrite.com/e/1983056894554/",
+    "https://theobelisk.net/obelisk/2026/04/03/planet-desert-rock-weekend-vii-mothership-and-siena-root/"
+   ],
+   "ok": true,
+   "age": "21+"
+  },
+  {
    "d": "2027-02-03",
    "bands": "Wolves in the Throne Room, Spirit Possession, Stygian Bough",
    "venue": "Come and Take It Live",
@@ -101,6 +149,28 @@
    "ok": true
   },
   {
+   "d": "2027-02-13",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Ukie Club",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-16",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Saint Vitus",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-17",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Come and Take It Live",
@@ -108,6 +178,61 @@
    "src": [
     "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
     "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-17",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Sonia",
+   "city": "Cambridge, MA",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-19",
+   "bands": "Currents",
+   "venue": "House of Blues Boston",
+   "city": "Boston, MA",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-19",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Hard Luck Bar",
+   "city": "Toronto, ON",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-20",
+   "bands": "Currents",
+   "venue": "MTelus",
+   "city": "Montreal, QC",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-21",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Mahall's",
+   "city": "Lakewood, OH",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
    ],
    "ok": true
   },
@@ -123,6 +248,17 @@
    "ok": true
   },
   {
+   "d": "2027-02-21",
+   "bands": "Currents",
+   "venue": "HISTORY",
+   "city": "Toronto, ON",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-23",
    "bands": "Firewind, Powerglove",
    "venue": "Come and Take It Live",
@@ -130,6 +266,39 @@
    "src": [
     "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
     "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-23",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Catacombs at TSDMAAC",
+   "city": "Detroit, MI",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-24",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Cobra Lounge",
+   "city": "Chicago, IL",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-26",
+   "bands": "Uriah Heep",
+   "venue": "The Theater at Virgin Hotels",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://themusicuniverse.com/uriah-heep-announces-north-american-farewell-tour-dates/",
+    "https://www.axs.com/uk/venues/128070"
    ],
    "ok": true
   },
@@ -157,12 +326,12 @@
   },
   {
    "d": "2027-02-27",
-   "bands": "Currents, Stick To Your Guns, Dreamwake",
+   "bands": "Currents",
    "venue": "Riviera Theatre",
    "city": "Chicago, IL",
    "src": [
-    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more",
-    "https://concertfix.com/concerts/chicago-il+hard-rock-metal"
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
    ],
    "ok": true
   },
@@ -174,6 +343,17 @@
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
     "https://songkick.com/concerts/43438911-northlane-at-irving-plaza"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-01",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Baba Yaga",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
    ],
    "ok": true
   },
@@ -190,12 +370,23 @@
   },
   {
    "d": "2027-03-02",
-   "bands": "Currents, Vana, Stick to Your Guns, Dreamwake",
+   "bands": "Currents",
    "venue": "Summit Music Hall",
    "city": "Denver, CO",
    "src": [
-    "https://www.jambase.com/show/currents-summit-music-hall-20270302",
-    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour"
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-02",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "High Limit Room",
+   "city": "Portland, OR",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
    ],
    "ok": true
   },
@@ -222,6 +413,40 @@
    "ok": true
   },
   {
+   "d": "2027-03-04",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Rickshaw Stop",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "The Fillmore Detroit",
+   "city": "Detroit, MI",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
+   "bands": "Currents",
+   "venue": "Brooklyn Bowl Las Vegas",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more",
+    "https://www.ticketmaster.com/brooklyn-bowl-las-vegas-tickets-las-vegas/venue/189420"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-06",
    "bands": "Northlane, ALLT, Aviana, Reliqa",
    "venue": "House of Blues Chicago",
@@ -229,6 +454,28 @@
    "src": [
     "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Ramova Theatre",
+   "city": "Chicago, IL",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Firewind, Powerglove",
+   "venue": "1720",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
+    "https://metalconcertsla.com/"
    ],
    "ok": true
   },
@@ -245,12 +492,45 @@
   },
   {
    "d": "2027-03-06",
-   "bands": "Firewind, Powerglove",
-   "venue": "1720",
-   "city": "Los Angeles, CA",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Soda Bar",
+   "city": "San Diego, CA",
    "src": [
-    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
-    "https://metalconcertsla.com/"
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-07",
+   "bands": "Currents",
+   "venue": "Regency Ballroom",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Puzzles Deep Ellum",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Fillmore Auditorium",
+   "city": "Denver, CO",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
    ],
    "ok": true
   },
@@ -277,6 +557,72 @@
    "ok": true
   },
   {
+   "d": "2027-03-10",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "Brushy Street Commons",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "Dying Fetus, Cryptopsy, Gorgasm",
+   "venue": "The Masquerade (Purgatory)",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
+    "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "Currents",
+   "venue": "West River Park",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Brooklyn Bowl Philadelphia",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Roseland Theater",
+   "city": "Portland, OR",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "Currents",
+   "venue": "The Bomb Factory",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-13",
    "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
    "venue": "Summit Music Hall",
@@ -284,6 +630,28 @@
    "src": [
     "https://www.jambase.com/show/boundaries-summit-music-hall-20270313",
     "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Irving Plaza",
+   "city": "New York, NY",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Showbox SoDo",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
    ],
    "ok": true
   },
@@ -300,12 +668,45 @@
   },
   {
    "d": "2027-03-14",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Paradise Rock Club",
+   "city": "Boston, MA",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "House of Blues Chicago",
    "city": "Chicago, IL",
    "src": [
     "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
     "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
+   "bands": "Currents",
+   "venue": "House of Blues Houston",
+   "city": "Houston, TX",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Queen Elizabeth Theatre",
+   "city": "Vancouver, BC",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
    ],
    "ok": true
   },
@@ -321,6 +722,39 @@
    "ok": true
   },
   {
+   "d": "2027-03-16",
+   "bands": "The Plot In You",
+   "venue": "Mission Ballroom",
+   "city": "Denver, CO",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Beanfield Theatre",
+   "city": "Montreal, QC",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-17",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "The Wiltern",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-17",
    "bands": "Northlane, ALLT, Aviana, Reliqa",
    "venue": "Neptune Theatre",
@@ -328,6 +762,17 @@
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
     "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-17",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "The Opera House",
+   "city": "Toronto, ON",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
    ],
    "ok": true
   },
@@ -343,6 +788,62 @@
    "ok": true
   },
   {
+   "d": "2027-03-19",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Brooklyn Bowl Las Vegas",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/",
+    "https://www.ticketmaster.com/brooklyn-bowl-las-vegas-tickets-las-vegas/venue/189420"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-19",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Saint Andrew's Hall",
+   "city": "Detroit, MI",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
+   "bands": "The Plot In You",
+   "venue": "Hollywood Palladium",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-20",
    "bands": "Dayseeker, Fit For A King, Rain City Drive, Colorblind",
    "venue": "Terminal 5",
@@ -354,6 +855,40 @@
    "ok": true
   },
   {
+   "d": "2027-03-20",
+   "bands": "Currents",
+   "venue": "Franklin Music Hall",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
+    "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-21",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Concord Music Hall",
+   "city": "Chicago, IL",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-21",
+   "bands": "The Plot In You",
+   "venue": "The Theater at Virgin Hotels",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour",
+    "https://www.axs.com/uk/venues/128070"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-22",
    "bands": "Sevendust, SOiL, Drift Mothership",
    "venue": "Summit Music Hall",
@@ -361,6 +896,61 @@
    "src": [
     "https://www.jambase.com/show/sevendust-summit-music-hall-20270322",
     "https://blabbermouth.net/news/sevendust-to-celebrate-30th-anniversary-of-debut-album-with-u-s-headline-tour-in-march-april-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "city": "Austin, TX",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "Concord Music Hall",
+   "city": "Chicago, IL",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "Summit Music Hall",
+   "city": "Denver, CO",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "House of Blues Dallas",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
    "ok": true
   },
@@ -388,6 +978,28 @@
   },
   {
    "d": "2027-03-26",
+   "bands": "The Plot In You",
+   "venue": "The Bomb Factory",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-26",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-26",
    "bands": "Haken, Thank You Scientist, Einar Solberg",
    "venue": "Irving Plaza",
    "city": "New York, NY",
@@ -398,13 +1010,68 @@
    "ok": true
   },
   {
+   "d": "2027-03-26",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "Danforth Music Hall",
+   "city": "Toronto, ON",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-27",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "The Eastern",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-27",
    "bands": "The Plot In You",
    "venue": "United Heritage Hall",
    "city": "Austin, TX",
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
-    "https://www.ticketsmarter.com/e/the-plot-in-you-tickets-austin-3-27-2027-united-heritage-hall/3528141"
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-27",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-28",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "Big Night Live!",
+   "city": "Boston, MA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-28",
+   "bands": "The Plot In You",
+   "venue": "Bayou Music Center",
+   "city": "Houston, TX",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
    ],
    "ok": true
   },
@@ -414,8 +1081,107 @@
    "venue": "Warsaw",
    "city": "Brooklyn, NY",
    "src": [
-    "https://loudwire.com/power-trip-2027-tour-dates-north-america/",
-    "https://songkick.com/concerts/43549591-nails-at-warsaw"
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-30",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "The Echo Lounge & Music Hall",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-31",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-01",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "Brooklyn Bowl Philadelphia",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-02",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-02",
+   "bands": "The Plot In You",
+   "venue": "Franklin Music Hall",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-02",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "The Fillmore Philadelphia",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-03",
+   "bands": "thrown, Guilt Trip, Fromjoy",
+   "venue": "The Masquerade (Heaven)",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-03",
+   "bands": "The Plot In You",
+   "venue": "Roadrunner",
+   "city": "Boston, MA",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-03",
+   "bands": "Mötley Crüe",
+   "venue": "The Colosseum at Caesars Palace",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
    "ok": true
   },
@@ -432,12 +1198,78 @@
   },
   {
    "d": "2027-04-04",
+   "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "venue": "Brooklyn Steel",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+    "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-04",
    "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
    "venue": "Terminal 5",
    "city": "New York, NY",
    "src": [
     "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour",
     "https://songkick.com/concerts/43488177-plot-in-you-at-terminal-5"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-06",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "The Masquerade (Heaven)",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-07",
+   "bands": "The Plot In You",
+   "venue": "Rebel",
+   "city": "Toronto, ON",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "White Oak Music Hall (Downstairs)",
+   "city": "Houston, TX",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "Southside Ballroom",
+   "city": "Dallas, TX",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-11",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "The Aztec Theatre",
+   "city": "San Antonio, TX",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
    ],
    "ok": true
   },
@@ -469,8 +1301,41 @@
    "venue": "The Salt Shed",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
-    "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-15",
+   "bands": "Power Trip, Nails, Xibalba, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "Hollywood Palladium",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-16",
+   "bands": "The Plot In You",
+   "venue": "Masonic Temple Theatre",
+   "city": "Detroit, MI",
+   "src": [
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+    "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-19",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "Roseland Theater",
+   "city": "Portland, OR",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
    ],
    "ok": true
   },
@@ -487,5 +1352,5 @@
    "ok": true
   }
  ],
- "rotation": "Austin, TX"
+ "rotation": "Boston, MA"
 }
