@@ -2,6 +2,15 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Which metal band are you? rebuilt: 9 new questions (color, food, behavior, a metal band, other music and more); answers now really pick the band; result says why and names two more bands; Back button"
+  ],
+  "why": "Owner: 'The questions should be better. Like music color behavior food metal band other music.'",
+  "undo": "git revert the 'Quiz: better questions' commit",
+  "check_next": "quiz-start vs quiz-done, quiz-share and quiz-play counts"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Radio Show page: no longer says Show #1 is being recorded now",
    "Email page: removed old 'sign-ups open very soon' and 'the very first one' wording (the email is already going out)",
    "Checklist page: no longer credits an Episode 1 that isn't out",

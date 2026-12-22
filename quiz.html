@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/">
 <title>Which metal band are you? The HeavyMusix quiz</title>
-<meta name="description" content="Six quick questions, one band from HeavyMusix Radio that matches your metal soul. Free, fun, then crank it.">
+<meta name="description" content="Nine quick questions about your colors, your food, your habits and your music, and one band from HeavyMusix Radio that is so you. Free, fun, then crank it.">
 <link rel="canonical" href="https://heavymusix.com/quiz.html">
 <meta property="og:title" content="Which metal band are you? The HeavyMusix quiz">
-<meta property="og:description" content="Six quick questions. One band. Find yours, then crank it on HeavyMusix Radio.">
+<meta property="og:description" content="Color, food, behavior, other music. Nine quick questions, one band. Which one are you?">
 <link rel="alternate" type="application/rss+xml" title="HeavyMusix metal news" href="https://heavymusix.com/feed.xml">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
@@ -29,6 +29,12 @@
 .qz-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .qz-opts button{min-height:56px;padding:10px 14px;border:2px solid #777;background:#1a1a1a;color:#f4ecdc;font:600 17px/1.3 "Archivo",sans-serif;text-align:left;cursor:pointer}
 .qz-opts button:hover,.qz-opts button:focus-visible{border-color:#fff;background:#262626;outline:3px solid var(--bone);outline-offset:2px}
+.qz-opts button{display:flex;align-items:center;gap:12px}
+.qz-sw{flex:none;width:34px;height:34px;border:2px solid #fff;border-radius:50%}
+.qz-back{min-height:44px;margin:12px 0 0;padding:8px 12px;background:none;border:0;color:var(--bone);font:600 16px/1.2 "Archivo",sans-serif;cursor:pointer;text-decoration:underline}
+.qz-back:focus-visible{outline:3px solid var(--bone)}
+.qz-res .qz-why,.qz-res .qz-also{font-size:16px}
+.qz-res .qz-also a{color:#fff;text-decoration:underline}
 .qz-bar{height:8px;background:#222;margin:0 0 16px}.qz-bar span{display:block;height:100%;background:var(--blood);transition:width .3s}
 .qz-res{text-align:center;border:2px solid var(--bone);background:#111;padding:22px 16px;box-shadow:6px 6px 0 var(--blood)}
 .qz-res h2{font-family:"Pirata One",serif;font-size:34px;margin:4px 0 6px}
@@ -59,7 +65,7 @@
 <section class="hero"><div class="wrap">
   <p class="kicker">Fun for fans</p>
   <h1>Which metal band are you?</h1>
-  <p class="lede">Six quick questions. One band from HeavyMusix Radio that matches your metal soul. No sign-up, nothing saved.</p>
+  <p class="lede">Nine quick questions about your colors, your food, your habits and your music. Every answer counts. No sign-up, nothing saved.</p>
 </div></section>
 <section><div class="wrap">
   <div class="qz" id="qz" aria-live="polite">
@@ -76,66 +82,152 @@
 </div></footer>
 <script>
 (function(){
-  /* "Which metal band are you?" (owner approved, Dec 10, 2026). Six questions, each answer leans toward one of six
-     fan types; the result is a band from HeavyMusix Radio for that type, with Play and Share. Nothing is stored or sent.
-     Fan types are about the listener, never genre labels (no genre labels anywhere on HeavyMusix). */
-  var TYPES = {
-    riff:  {name: "The Riff Lord", line: "You live for the riff that makes the whole room nod at once. Heavy, steady, unstoppable.",
-            bands: ["pantera","lamb-of-god","gojira","machine-head","exhorder","down","mastodon","meshuggah"]},
-    speed: {name: "The Speed Demon", line: "Fast hands, fast feet, faster heart rate. The neighbors have stopped asking questions.",
-            bands: ["slayer","exodus","testament","megadeth","angelus-apatrida","havok","kreator","anthrax","municipal-waste"]},
-    old:   {name: "The Old-School Warrior", line: "Denim, leather and legends. You know every word and every scream, and you sing them all.",
-            bands: ["iron-maiden","judas-priest","dio","black-sabbath","ozzy-osbourne","accept","metallica"]},
-    pit:   {name: "The Pit Boss", line: "First one in, last one out, and you always help the fallen back up. Respect.",
-            bands: ["job-for-a-cowboy","the-black-dahlia-murder","cannibal-corpse","dying-fetus","whitechapel","hatebreed","vader","death"]},
-    sci:   {name: "The Mad Scientist", line: "Odd time signatures don't scare you. You count them for fun, probably out loud.",
-            bands: ["periphery","the-faceless","necrophagist","revocation","protest-the-hero","between-the-buried-and-me","cryptopsy","obscura","destrage","sikth"]},
-    storm: {name: "The Storm Bringer", line: "Beauty one second, a hurricane the next. You feel every song all the way down.",
-            bands: ["jinjer","spiritbox","trivium","amon-amarth","sepultura","otep","fear-factory","devildriver"]}
+  /* "Which metal band are you?" (owner approved, Dec 10, 2026; rebuilt Dec 21, 2026: "The questions should be better.
+     Like music color behavior food metal band other music."). Nine questions. Every answer adds to seven traits; every band has
+     its own mix of those traits; the closest band wins, so the answers really pick the band (before, it was random
+     inside a fan type). The band a fan picks in question 6 is never the result, so they always meet another one.
+     Traits are about the listener, never genre labels on bands. "Other music" is what the fan plays besides metal. Nothing is stored or sent.
+     Traits: h heavy, s speed, c classic, x fierce, t brainy, m deep, f fun. To add a band: key must be on the radio. */
+  var K = ["h","s","c","x","t","m","f"];
+  var B = {
+    "iron-maiden":   ["c9 s3 m4 t2", "You love a big story, you never miss a day, and you do everything at full gallop."],
+    "judas-priest":  ["c9 s4 h3 f1", "You walk in like you own the place. Leather is a personality, and it's yours."],
+    "dio":           ["c8 m7 f1", "Part wizard, part motivational speaker. You see the magic in everything."],
+    "black-sabbath": ["c7 h8 m3", "You don't rush for anybody. You showed up first and everyone else took notes."],
+    "ozzy-osbourne": ["c7 f7 m2", "Lovable chaos. Nobody knows what you'll do next, and nobody wants to miss it."],
+    "metallica":     ["c6 s6 h5 m3", "Everybody knows you, everybody has an opinion, and you still fill the room."],
+    "megadeth":      ["s7 t6 c5", "Sharp mind, sharper tongue. You never forget, and you use it as fuel."],
+    "slayer":        ["s8 x7 c3", "No small talk, no warm-up. You start at full speed and stay there."],
+    "exodus":        ["s7 f5 c4 x2", "You're the friend who says \"one more\" and means six. Loyal to the bone."],
+    "testament":     ["s6 h5 c5 t2", "The steady one. You outlast everybody and you just keep getting better."],
+    "anthrax":       ["s6 f8 c4", "Fast, friendly and a little ridiculous. You make everyone feel invited."],
+    "kreator":       ["s8 x5 m2 c2", "You've got strong opinions and the energy to back them up."],
+    "municipal-waste": ["f9 s7 x1", "You are the party. The furniture knows it, too."],
+    "angelus-apatrida": ["s8 c3 t3 h2", "All gas, all heart. You work harder than anyone and make it look like fun."],
+    "pantera":       ["h9 s3 f3 x2", "You've got swagger you can hear from the parking lot."],
+    "lamb-of-god":   ["h8 x5 s3 t2", "Hard shell, straight talk. People always know where they stand with you."],
+    "machine-head":  ["h7 m4 x3 s2", "You take a hit, get up, and turn it into something huge."],
+    "hatebreed":     ["h8 x4 f4", "You're everybody's hype person. You don't quit, and you don't let friends quit."],
+    "clutch":        ["f7 h6 c5 t1", "Coolest one in the room, with the strangest stories. Every one of them is good."],
+    "gojira":        ["h7 m7 t4", "Calm on the outside, a tidal wave underneath. You care about the big things."],
+    "mastodon":      ["h5 t6 m4 f3 c2", "Big imagination, bigger beard energy. Your daydreams have chapters."],
+    "meshuggah":     ["t8 h8 x3", "You're a machine with a sense of humor. People need a minute to figure you out."],
+    "periphery":     ["t8 m6 f3", "Perfectionist with a soft heart. You've got twelve projects open right now."],
+    "revocation":    ["t7 s7 x3", "Fast brain, fast hands. You finish the puzzle while others look for the edges."],
+    "necrophagist":  ["t9 x7 s3", "Precise, private, a bit of a legend. You do it once and you do it right."],
+    "opeth":         ["m8 t7 c3", "You're gentle, then you're thunder. Nobody has seen all your sides."],
+    "cannibal-corpse": ["x9 h4 f3 s2", "Scary at first sight, sweetheart in person. You love what you love, no apologies."],
+    "dying-fetus":   ["x8 h7 t3", "You're a wrecking ball with excellent timing."],
+    "the-black-dahlia-murder": ["x7 s6 m3 f4", "You're a horror movie nerd with a huge heart and zero brakes."],
+    "job-for-a-cowboy": ["x7 t6 m3", "People who think they know you are years behind. You keep changing the plan."],
+    "slipknot":      ["x6 h6 m5 f4", "You contain multitudes. At least nine of them, and they're all loud."],
+    "amon-amarth":   ["f6 c5 h5 m3", "You'd row the boat, share the feast, and sing the whole way home."],
+    "trivium":       ["m5 s5 t3 c4 h2", "Ambitious and all in. You practice when nobody's watching."],
+    "jinjer":        ["m7 h5 t5 x3", "Sweet one second, savage the next. Nobody sees the switch coming."],
+    "spiritbox":     ["m9 t4 h4", "You feel everything, and you turn it into something beautiful and heavy."],
+    "deftones":      ["m9 h4 f1", "Quiet, a little mysterious, always the one people wonder about."]
   };
+  /* Each answer: [what they see, traits, how the result says it back ("You ..."), color or band key] */
   var QS = [
-    {q: "Pick your morning fuel.", a: [["Black coffee, no nonsense", "old"], ["An energy drink. Make that two", "speed"], ["Whatever's left in the fridge", "pit"], ["A drink I invented myself", "sci"]]},
-    {q: "Where are you at the show?", a: [["Front row, against the rail", "storm"], ["In the pit. Obviously", "pit"], ["Up close, watching the guitarist's hands", "sci"], ["Right in the middle, headbanging", "riff"]]},
-    {q: "Your air instrument of choice?", a: [["Air guitar: the big slow riff", "riff"], ["Air drums: double kick, both feet", "speed"], ["Air vocals: the high note", "old"], ["Air everything at once", "storm"]]},
-    {q: "Your car's sound system is...", a: [["Bass so deep the mirrors shake", "riff"], ["Turned up until the dashboard rattles", "pit"], ["A tape deck. Still works", "old"], ["Tuned perfectly. I adjusted the EQ myself", "sci"]]},
-    {q: "Pick a spooky night out.", a: [["Midnight graveyard walk", "storm"], ["Haunted house, sprinting the whole way", "speed"], ["Horror movie marathon, the classics", "old"], ["Zombie fun run. I'm the zombie", "pit"]]},
-    {q: "What makes a song perfect?", a: [["A riff you can't shake", "riff"], ["Raw speed from start to finish", "speed"], ["Wild changes you didn't see coming", "sci"], ["A chorus that hits you in the chest", "storm"]]}
+    {q: "Pick your color.", a: [
+      ["Blood red", "x5 s4", "you picked blood red", "#b3121d"], ["Pitch black", "h5 x3", "you picked pitch black", "#000"],
+      ["Chrome silver", "c5 s2", "you picked chrome silver", "#c3c8cf"], ["Royal purple", "m4 c3", "you picked royal purple", "#6a35a8"],
+      ["Toxic green", "f5 s3", "you picked toxic green", "#58c322"], ["Deep ocean blue", "t4 m4", "you picked deep ocean blue", "#12507e"]]},
+    {q: "It's 1 a.m. and you're starving. What are you eating?", a: [
+      ["A steak, and nothing green near it", "h6 c1", "your 1 a.m. snack is a steak"], ["The hottest wings they make", "s5 x3", "you order the hottest wings they make"],
+      ["Cold pizza, standing at the fridge", "f6 c1", "you eat cold pizza at the fridge"], ["Sushi, every piece lined up", "t6", "you line up your sushi"],
+      ["The recipe my family always made", "m4 c4", "you still make the family recipe"], ["Everything left over, in one bowl", "x4 f3", "you put all the leftovers in one bowl"]]},
+    {q: "Somebody cuts in front of you in line. You...", a: [
+      ["Tell them, calmly, where the line starts", "h5 c2", "you told the line cutter where the line starts"], ["Make a joke so loud everyone laughs", "f6", "you roasted the line cutter"],
+      ["Say nothing. Think about it for a week", "m6", "you'd think about that line cutter for a week"], ["Already spotted a faster line", "s5 t2", "you'd already spotted a faster line"],
+      ["Stare until they move", "x6", "you stared until they moved"], ["Explain a better way to run the whole line", "t6", "you'd redesign the whole line"]]},
+    {q: "What do your friends count on you for?", a: [
+      ["Getting everybody home safe", "c4 h3", "you get everybody home safe"], ["Starting the good kind of trouble", "f5 s2", "you start the good kind of trouble"],
+      ["Listening when it gets rough", "m6", "you listen when it gets rough"], ["Fixing what nobody else can", "t6", "you fix what nobody else can"],
+      ["Saying what everybody's thinking", "x5 h2", "you say what everybody's thinking"], ["Being ready to go in two minutes", "s6", "you're ready in two minutes"]]},
+    {q: "A whole Saturday with no plans. Where do we find you?", a: [
+      ["In the garage, building or fixing something", "h4 t2 c1", "your Saturdays are for the garage"], ["Horror movies, curtains closed", "x5 m1", "you'd spend Saturday on horror movies"],
+      ["Digging through a record store", "c6", "you'd spend Saturday in a record store"], ["Learning something weirdly specific", "t6", "you learn weirdly specific things for fun"],
+      ["Somewhere quiet, far from everybody", "m6", "you head somewhere quiet"], ["At a cookout that got out of hand", "f5 h1", "your cookouts get out of hand"],
+      ["Moving: bike, board, trail, anything fast", "s6", "you can't sit still on a Saturday"]]},
+    {q: "One ticket. One band. Tonight. Who is it?", pick: 1, a: [
+      ["Iron Maiden", "c6 m1", "you'd grab the Iron Maiden ticket", "iron-maiden"], ["Slayer", "s5 x4", "you'd grab the Slayer ticket", "slayer"],
+      ["Lamb of God", "h6 x1", "you'd grab the Lamb of God ticket", "lamb-of-god"], ["Meshuggah", "t5 h3", "you'd grab the Meshuggah ticket", "meshuggah"],
+      ["Cannibal Corpse", "x7", "you'd grab the Cannibal Corpse ticket", "cannibal-corpse"], ["Jinjer", "m5 t2", "you'd grab the Jinjer ticket", "jinjer"],
+      ["Municipal Waste", "f6 s2", "you'd grab the Municipal Waste ticket", "municipal-waste"], ["Metallica", "c3 s2 h2", "you'd grab the Metallica ticket", "metallica"]]},
+    {q: "No metal allowed for one hour. What do you play?", a: [
+      ["Classical, the dramatic stuff", "m3 t3 c1", "you play classical when it's not metal"], ["Blues and old rock", "c5 h2", "you play blues and old rock when it's not metal"],
+      ["Punk", "s5 f3", "you play punk when it's not metal"], ["Hip-hop", "h4 f2", "you play hip-hop when it's not metal"],
+      ["Jazz or funk", "t5 f1", "you play jazz or funk when it's not metal"], ["Country or folk", "m3 c2 f2", "you play country or folk when it's not metal"],
+      ["Dark electronic", "x3 m3", "you play dark electronic when it's not metal"], ["I'll sit in silence, thanks", "x5 h2", "you'd take silence over anything but metal"]]},
+    {q: "The lights go down at the show. Where are you?", a: [
+      ["On the rail, singing every word", "c4 m3", "you sing every word from the rail"], ["In the pit before the first note", "x4 s4", "you're in the pit before the first note"],
+      ["Dead center, headbanging", "h6", "you headbang dead center"], ["Watching the drummer's feet", "t6", "you watch the drummer's feet"],
+      ["At the back, eyes closed", "m6", "you close your eyes at the back"], ["Making five new best friends", "f6", "you make five new friends at every show"]]},
+    {q: "What makes you hit repeat?", a: [
+      ["A riff that makes my face scrunch up", "h6", "a nasty riff gets you every time"], ["Speed. More speed", "s6", "you want more speed"],
+      ["A chorus the whole room can sing", "c4 f2", "you love a chorus the whole room can sing"], ["Something I can't figure out yet", "t6", "you replay what you can't figure out"],
+      ["It says what I couldn't", "m6", "you need a song that says what you couldn't"], ["It scares the neighbors", "x5 f1", "you like scaring the neighbors"]]}
   ];
-  var box = document.getElementById("qz"), i = 0, score = {}, CAT = null;
+  function vec(s){ var o = {}; s.split(" ").forEach(function(p){ o[p.charAt(0)] = +p.slice(1); }); return K.map(function(k){ return o[k] || 0; }); }
+  function center(v){ var m = v.reduce(function(a, b){ return a + b; }, 0) / K.length; v = v.map(function(x){ return x - m; }); var n = Math.sqrt(v.reduce(function(a, b){ return a + b * b; }, 0)) || 1; return v.map(function(x){ return x / n; }); }
+  function dot(a, b){ return a.reduce(function(t, x, i){ return t + x * b[i]; }, 0); }
+  /* picks = answer number for each question; ok = bands on the radio right now. Best match first. */
+  function rank(picks, ok){
+    var me = K.map(function(){ return 0; }), skip = "";
+    picks.forEach(function(p, i){ var a = QS[i].a[p]; if (QS[i].pick) skip = a[3]; vec(a[1]).forEach(function(x, j){ me[j] += x; }); });
+    me = center(me);
+    return Object.keys(B).filter(function(k){ return k !== skip && (!ok || ok[k]); }).map(function(k){ return {k: k, s: dot(me, center(vec(B[k][0])))}; }).sort(function(a, b){ return b.s - a.s; });
+  }
+  /* The three answers that pulled hardest toward this band, never the ticket question */
+  function reasons(picks, k){
+    var bv = center(vec(B[k][0]));
+    return picks.map(function(p, i){ return {t: QS[i].a[p][2], s: QS[i].pick ? -9 : dot(center(vec(QS[i].a[p][1])), bv)}; }).sort(function(a, b){ return b.s - a.s; }).slice(0, 3).map(function(x){ return x.t; });
+  }
+  if (typeof document === "undefined"){ module.exports = {QS: QS, B: B, rank: rank, reasons: reasons}; return; }
+  var box = document.getElementById("qz"), picks = [];
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
-  var cat = fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ CAT = c || []; return CAT; }).catch(function(){ CAT = []; return CAT; });
+  var cat = fetch("show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ return c || []; }).catch(function(){ return []; });
   function gc(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
-  function ask(){
-    var q = QS[i];
+  /* Keep the question (or result) in view just under the sticky header */
+  function show(){
+    var h = document.querySelector("header.site"), bar = h ? h.getBoundingClientRect() : null, now = document.getElementById("hmx-now"), nb = now ? now.getBoundingClientRect() : null;
+    var top = Math.max(bar && bar.top < 60 ? bar.bottom : 0, nb && nb.top < 200 ? nb.bottom : 0), y = box.getBoundingClientRect().top;
+    if (y < top + 8 || y > innerHeight * .45) window.scrollBy(0, y - top - 20);
+  }
+  function ask(focus){
+    var i = picks.length, q = QS[i];
     box.innerHTML = '<div class="qz-bar" aria-hidden="true"><span style="width:' + Math.round(i / QS.length * 100) + '%"></span></div>' +
       '<fieldset class="qz-q"><legend><span class="qz-step">Question ' + (i + 1) + ' of ' + QS.length + '</span>' + esc(q.q) + '</legend><div class="qz-opts">' +
-      q.a.map(function(a, k){ return '<button type="button" data-k="' + k + '">' + esc(a[0]) + '</button>'; }).join("") + '</div></fieldset>';
-    var first = box.querySelector("button"); if (first && i > 0) first.focus();
+      q.a.map(function(a, k){ return '<button type="button" data-k="' + k + '">' + (/^#/.test(a[3] || "") ? '<span class="qz-sw" aria-hidden="true" style="background:' + a[3] + '"></span>' : '') + '<span>' + esc(a[0]) + '</span></button>'; }).join("") +
+      '</div>' + (i ? '<button type="button" class="qz-back" data-back>&#8592; Back</button>' : '') + '</fieldset>';
+    if (focus){ box.querySelector("button").focus({preventScroll: true}); show(); }
   }
   box.addEventListener("click", function(e){
     var b = e.target.closest("button[data-k]");
-    if (b){ var t = QS[i].a[+b.dataset.k][1]; score[t] = (score[t] || 0) + 1; i++; if (i < QS.length) ask(); else result(); return; }
-    if (e.target.closest("[data-again]")){ i = 0; score = {}; ask(); box.querySelector("button").focus(); }
+    if (b){ if (!picks.length) gc("quiz-start"); picks.push(+b.dataset.k); if (picks.length < QS.length) ask(true); else result(); return; }
+    if (e.target.closest("[data-back]")){ picks.pop(); ask(true); return; }
+    if (e.target.closest("[data-again]")){ picks = []; ask(true); }
   });
   function result(){
-    var best = Object.keys(score).sort(function(a, b){ return score[b] - score[a] || Math.random() - .5; })[0], T = TYPES[best];
     gc("quiz-done");
     cat.then(function(c){
       var ids = {}, names = {};
       c.forEach(function(x){ if (x.b && x.v){ (ids[x.b] = ids[x.b] || []).push(x.v); names[x.b] = x.n; } });
-      var pool = T.bands.filter(function(k){ return ids[k]; }); if (!pool.length) pool = Object.keys(ids);
-      var k = pool[Math.floor(Math.random() * pool.length)], name = names[k] || k;
-      box.innerHTML = '<div class="qz-res" tabindex="-1"><p class="kicker">You are</p><h2>' + esc(T.name) + '</h2><p>' + esc(T.line) + '</p>' +
-        '<p>Your band:</p><p class="qz-band">' + esc(name) + '</p>' +
-        '<div class="qz-btns"><button type="button" data-play>&#9654;&#xFE0E; Play ' + esc(name) + '</button>' +
+      var r3 = rank(picks, c.length ? ids : null).slice(0, 3), k = r3[0].k, why = reasons(picks, k);
+      var nice = function(x){ return names[x] || x.replace(/-/g, " ").replace(/\b\w/g, function(l){ return l.toUpperCase(); }); }, name = nice(k);
+      box.innerHTML = '<div class="qz-res" tabindex="-1"><p class="kicker">You are</p><h2 class="qz-band">' + esc(name) + '</h2><p>' + esc(B[k][1]) + '</p>' +
+        '<p class="qz-why"><strong>How we knew:</strong> ' + esc(why[0] + ", " + why[1] + " and " + why[2]) + '.</p>' +
+        '<div class="qz-btns">' + (ids[k] ? '<button type="button" data-play>&#9654;&#xFE0E; Play ' + esc(name) + '</button>' : '') +
         '<button type="button" class="alt" data-share>&#10548;&#xFE0E; Share my result</button>' +
         '<a class="alt" href="bands/' + esc(k) + '.html">Meet the band</a>' +
-        '<button type="button" class="alt" data-again>&#8635;&#xFE0E; Take it again</button></div></div>';
-      var r = box.querySelector(".qz-res"); r.focus();
-      r.querySelector("[data-play]").addEventListener("click", function(){ gc("quiz-play"); if (window.hmxPlayBand) window.hmxPlayBand(ids[k].slice(), name); });
+        '<button type="button" class="alt" data-again>&#8635;&#xFE0E; Take it again</button></div>' +
+        '<p class="qz-also">Also in your blood: ' + r3.slice(1).map(function(x){ return '<a href="bands/' + esc(x.k) + '.html">' + esc(nice(x.k)) + '</a>'; }).join(" and ") + '</p></div>';
+      var r = box.querySelector(".qz-res"); r.focus({preventScroll: true}); show();
+      var pb = r.querySelector("[data-play]"); if (pb) pb.addEventListener("click", function(){ gc("quiz-play"); if (window.hmxPlayBand) window.hmxPlayBand(ids[k].slice(), name); });
       r.querySelector("[data-share]").addEventListener("click", function(){
         gc("quiz-share");
-        var text = "I'm " + T.name + " and my band is " + name + "! Which metal band are you?", url = location.origin + "/quiz.html";
+        var text = "I'm " + name + ". Which metal band are you?", url = location.origin + "/quiz.html";
         if (navigator.share){ navigator.share({title: "Which metal band are you?", text: text, url: url}).catch(function(){}); return; }
         var sb = this; try { navigator.clipboard.writeText(text + " " + url).then(function(){ sb.textContent = "Copied! Paste it to your friends"; }); } catch (x) {}
       });
