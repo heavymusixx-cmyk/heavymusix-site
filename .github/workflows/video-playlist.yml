@@ -1,0 +1,46 @@
+name: Official video playlist
+
+# Builds the unlisted "HeavyMusix Radio: Official Metal Videos" playlist from songs already on the radio
+# (owner, Dec 22, 2026). Never touches HeavyMusix Radio. Runs by hand or when rotator/video_playlist.py changes.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["rotator/video_playlist.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the YouTube tools
+        run: pip install --quiet google-api-python-client google-auth-oauthlib
+      - name: Sign in as HeavyMusix (from the YT_TOKEN secret)
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
+          printf '%s' "$YT_TOKEN" > rotator/token.json
+      - name: Build the video playlist
+        run: python rotator/video_playlist.py --apply
+      - name: Remove the sign-in file
+        if: always()
+        run: rm -f rotator/token.json rotator/client_secret.json
+      - name: Save the playlist's address
+        if: always()
+        run: |
+          [ -f rotator/video_playlist.txt ] || exit 0
+          git config user.name "HeavyMusix Playlist Bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add rotator/video_playlist.txt
+          git diff --cached --quiet || { git commit -m "Official video playlist"; git pull --rebase; git push; }
