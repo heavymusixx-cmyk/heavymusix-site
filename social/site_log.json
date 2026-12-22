@@ -2,6 +2,17 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "News stories: new original poster art across the top of every story, the news list and home news (6 pictures: news, tours, releases, Arizona, throwback, stage)",
+   "Story headlines in bold condensed type so long titles read in about 4 lines on a phone",
+   "Every show list: ticket-stub date block (month, day, weekday) on each show; band tour dates lead with the city"
+  ],
+  "why": "Design review: our biggest gap against the big metal sites is pictures (Dec 15 watch log). News stories, band pages and city pages are our most-opened page types after home. Is it worth it: good for fans (faster to scan), bands (their shows stand out) and us (looks like a real metal outlet); fits the dream; moves pages per visitor and time on news; all art is our own SVG, a few KB each, no speed cost.",
+  "undo": "git revert the 'Design: poster art for stories, ticket-stub show dates' commit (old art is in git; scripts/story_art.py redraws the new one)",
+  "check_next": "Jan 5: pages per visitor and news-story visits vs the week before"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Menu button moved to the top left, Follow to the right, on every page",
    "Header and menu buttons organized: red = do it now, black with a light edge = go or open; same shape and height"
   ],

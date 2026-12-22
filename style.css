@@ -1318,3 +1318,16 @@ nav.main .navquick .navplay,nav.main .navquick a{min-height:46px}nav.main .navfi
 /* Holiday art never sits on top of words */
 @media (min-width:900px){section.hero .wrap>*{position:relative;z-index:2}section.hero .wrap>p{max-width:min(70ch,68%)}}
 @media (min-width:900px){#signup-how{max-width:60ch}}
+/* Design review, Dec 21, 2026: story pages open with our own poster art across the top of the card, and long
+   headlines read faster in a bold condensed face (the logo, page titles and section heads keep the metal lettering). */
+article.post.story>img.storyart:first-child{width:calc(100% + 60px);max-width:none;margin:-30px -30px 22px;aspect-ratio:2/1;object-fit:cover;border-bottom:4px solid var(--blood-text)}
+.story h1{font-family:var(--text);font-weight:800;font-stretch:82%;font-size:clamp(30px,4.2vw,48px);line-height:1.08;letter-spacing:-.005em;text-wrap:balance;margin:10px 0 18px}
+/* Show rows: a ticket-stub date block (month, day, weekday) on the left, like a gig calendar. */
+ul.morenews li.srow.has-day{padding-left:78px;min-height:92px}
+.sday{position:absolute;left:0;top:12px;width:62px;display:flex;flex-direction:column;align-items:center;border:2px solid var(--blood-text);background:rgba(0,0,0,.5);line-height:1;padding:0 0 7px;text-align:center;pointer-events:none}
+.sday b{align-self:stretch;background:var(--blood);color:#fff;font:800 12px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;padding:5px 0 4px}
+.sday i{font:400 30px/1.05 var(--display);font-style:normal;color:var(--bone);margin-top:5px}
+.sday em{font:700 12px/1 var(--text);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--bone-dim)}
+@media (max-width:360px){ul.morenews li.srow.has-day{padding-left:66px}.sday{width:54px}.sday i{font-size:26px}}
+@media (min-width:700px){article.post.story>img.storyart:first-child{aspect-ratio:auto;height:clamp(240px,27vw,340px)}}
+main>section:first-child:has(>.wrap>article.post.story){padding-top:28px}

@@ -128,7 +128,7 @@ W_PAGE_MIN = 3   # a city gets its own page once it has 3+ upcoming shows (thin 
 def _w_li(r):
     d = datetime.date.fromisoformat(r["d"])
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
-    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
+    return (f'<li class="srow has-day" data-date="{r["d"]}">{date_stub(r["d"])}{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{d.strftime("%a, %b %-d, %Y")}'
             f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}</li>')
 
 
@@ -140,7 +140,7 @@ def _w_run_li(rs):
     span = f'{a.strftime("%b %-d")} to {b.strftime("%b %-d, %Y")}'
     who = f'<a href="bands/{esc(r["band"])}.html">{esc(r["bands"])}</a>' if r["band"] else esc(r["bands"])
     dates = "".join(f'<li>{datetime.date.fromisoformat(x["d"]).strftime("%a, %b %-d, %Y")}{age_html(x, short=True)}</li>' for x in rs)
-    return (f'<li class="srow" data-date="{r["d"]}">{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
+    return (f'<li class="srow has-day" data-date="{r["d"]}">{date_stub(r["d"])}{show_badge(r["d"])}<strong>{who}</strong><span class="wsrc">{len(rs)} nights'
             f'{(" at " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}: {span}</span>'
             f'{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}<details class="wrun"><summary>All {len(rs)} dates</summary><ul>{dates}</ul></details></li>')
 

@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-22",
+  "scores": {
+   "us": {
+    "first_impression": 6,
+    "phone_readability": 6,
+    "artwork_personality": 5,
+    "spacing_polish": 6,
+    "speed_to_music_or_shows": 9,
+    "note": "Before today's change. Art was flat clip-art; story headlines in Metal Mania ran 6 lines on a phone; show lists were plain text."
+   },
+   "us_after": {
+    "first_impression": 7,
+    "phone_readability": 7,
+    "artwork_personality": 7,
+    "spacing_polish": 7,
+    "speed_to_music_or_shows": 9
+   },
+   "competitors": "Not scored this run: no browser could reach Blabbermouth, Lambgoat or Songkick from here, and we never judge a look we didn't see. Last seen (Dec 15 watch log): Metal Injection leads with a big story and photos beside most headlines; we were weaker on pictures."
+  },
+  "gap": "Pictures. Big metal sites hit you with images; our story pages and news cards showed small flat clip-art, and show lists were walls of text.",
+  "changed": [
+   "Six new original poster-style story pictures (news, tours, releases, Arizona, throwback, stage) drawn in SVG by scripts/story_art.py, used on every story page, the news list and home news",
+   "Story pages: picture first, edge to edge across the top of the card; headline in bold condensed type, about 4 lines on a phone instead of 6",
+   "Every show list (city pages, Arizona shows, band tour dates): a ticket-stub date block (month, day, weekday); band tour rows now lead with the city"
+  ],
+  "next": "Score 3 competitors side by side when a browser can reach them; bring the same picture treatment to city pages (a city poster header) and the home page news cards; consider the condensed headline face on news-list cards."
+ }
+]

@@ -2020,6 +2020,7 @@ function renderArticle(el){
   const more=NEWS.filter(x=>x!==n).slice(0,6);
   el.innerHTML=`
     <article class="post story">
+      <img class="storyart" src="${storyArt(n)}" alt="" width="800" height="400">
       <span class="tag">${esc(n.tag)}</span>
       <div class="date muted">${fmtDate(n.date)}</div>
       <h1>${esc(n.title)}</h1>
