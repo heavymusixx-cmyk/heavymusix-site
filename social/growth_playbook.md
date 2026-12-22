@@ -83,6 +83,15 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
+Dec 22, 2026 (owner: "Are you ... adjusting based on what you learned with hooks and what people stop to see the attention getters?" Review with him on Jan 6, 2027):
+- **Do more of what stopped people.** Only one video broke out: Judas Priest "Live in London, recorded on this day in 2001" (1,343 of 1,486 YouTube views in 14 days). Its hook: a famous band's name and a big moment in the FIRST SECOND, plus the year. Every video's first frame and title now follow that: band name + "on this day" + year, no logo or label first.
+- **History is the lead format on YouTube, twice a day if there's a strong moment** (big-name band, round anniversary). News on YouTube only when it's a big band with real news (Soulfly tour: 117 views; ordinary news: under 2).
+- **Name it a series:** start every history Short's title with the band and end the on-screen card with "This day in metal, every day on HeavyMusix" so YouTube groups them and returning viewers recognise it.
+- **One ask per video, the same everywhere:** last 2 seconds say and show "Free metal radio 24/7 · heavymusix.com". Pin a comment with the link on each Short.
+- **Spend effort where views are:** Facebook (0.3 views/post) and Threads (5.5) get the same clip with no extra work; no hand-written queue posts for them until they show life. Effort goes to YouTube and Instagram Reels.
+- **Promo:** V9 (Dec 19) is the only promo. Make the next one in the history style (a famous moment first, then "hear it free 24/7 on HeavyMusix"), not a site-features promo, which got 5-30 views.
+- **Judge on Jan 6, 2027:** YouTube views per Short (target: median over 100), subscribers (target: 25+), site visitors from YouTube/Facebook (utm), radio listening hours (target: above 0), email sign-ups.
+
 Dec 21, 2026 (first real numbers, Dec 14-20; small sample, re-check Sunday):
 - **Views don't turn into visits yet.** ~1,550 post views in 14 days, ~30 site visitors a day. YouTube Shorts are ~85% of
   all views (one "On this day" history Short: 1,335) but sent 2 visitors on Dec 20. Fixed: the Short's first line now

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22",
+  "change": "Playbook 'This week': every video copies the Judas Priest hook (famous band + moment + year in the first second), history leads on YouTube as a named daily series, one same ask at the end of every video, effort moved off Facebook/Threads, next promo in the history style.",
+  "why": "14 days: the Judas Priest history Short = 1,343 of 1,486 YouTube views; news under 2 views; site promos 5-30; Facebook 0.3 views/post; 0 listening hours.",
+  "check_next": "Jan 6, 2027 review with Heavy: median views per Short, subscribers, visitors from social, listening hours, email sign-ups."
+ },
+ {
   "date": "2026-12-21",
   "change": "Fixed the auto-poster crash: the worldwide shows list gained a 4th field per show today, and social_plan.py's shows post expected 3, so the Mon Dec 21 evening post failed twice (5:41 PM and 7:41 PM runs). Read by position now; the evening post was re-run by hand. Queue post's city count updated 309 -> 315 (world-shows.js today).",
   "why": "A missed slot costs a day's reach on every platform; and 'We say only what's true' (the queued text had yesterday's count). Decision test: fix only, no cost.",
