@@ -2,6 +2,16 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "For bands: removed the Bloodline merch button and fold-out",
+   "About: removed the Bloodline section and mentions",
+   "Bloodline parked in CLAUDE.md so no robot puts it back"
+  ],
+  "why": "Owner: 'Remove and put aside'. No store, signed agreement or open submissions yet.",
+  "undo": "Restore the Bloodline blocks in submit.html and about.html from commit 9c23473"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Home, Got a band? card: opens with 'You make the music.' and says plainly we pick songs by the music alone, never for money (free, never exclusive stays)"
   ],
   "why": "Owner OK'd ('Yeah') after a promo-ad review: bands see Instagram ads that charge for growth or playlist spots; our honest edge is that we never charge to be heard. Worded so it promises no airplay (Heavy reviews every band first). Decision test: true, professional, good for bands, costs nothing, no money angle.",
