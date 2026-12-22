@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Email sign-up: bigger email box, the optional 'City and country' box is back (saved to the list's CITY field), full-width Join free button",
+   "Scroll shows the song's year again when it's been checked: 'Jinjer · Pisces (2016)'"
+  ],
+  "why": "Owner: 'the box for email was small', 'I thought we had a form for city state country?', 'no year of song on scroll?'",
+  "undo": "git revert the 'Sign-up v2 and song year' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Menu in Style C: plain dark panel, thin lines, small spaced-out section names, plain links; the boxed quick buttons with icons are gone (they repeated the top links and the Listen button)"
   ],
   "why": "Owner: 'Can we do something with menu so it matches styles'.",

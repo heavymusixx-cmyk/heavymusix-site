@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=156">
+<link rel="stylesheet" href="style.css?v=157">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -45,7 +45,10 @@
   <div id="signup" class="signup">
     <form class="joinform" id="joinform" method="post" novalidate>
       <label for="join-email">Your email</label>
-      <div class="joinrow"><input id="join-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com"><button type="submit">Join free</button></div>
+      <input class="joinin" id="join-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com">
+      <label for="join-city">City and country <span class="joinopt">(optional, so we can send you your local shows)</span></label>
+      <input class="joinin" id="join-city" type="text" name="CITY" autocomplete="address-level2" placeholder="Phoenix, USA">
+      <button type="submit" class="joinbtn">Join free</button>
       <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
       <p class="joinfine">Free, every Tuesday. Unsubscribe in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p>
       <p class="joinmsg" role="status" aria-live="polite"></p>
@@ -87,7 +90,7 @@
   var SIGNUP = "https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==";
   var f = document.getElementById("joinform"), box = document.getElementById("signup-box");
   if (!f) return;
-  var m = f.querySelector(".joinmsg"), b = f.querySelector("button"), inp = f.querySelector("#join-email");
+  var m = f.querySelector(".joinmsg"), b = f.querySelector(".joinbtn"), inp = f.querySelector("#join-email");
   function ev(p){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: p, title: p, event: true}); } catch (x) {} }
   function fallback(){
     ev("join-fallback/newsletter");
@@ -128,7 +131,7 @@
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="radio.js?v=90"></script>
+<script src="radio.js?v=91"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

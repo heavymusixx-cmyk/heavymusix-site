@@ -454,8 +454,9 @@
     id = songId(id);
     var s = SONGS[id], i = INFO[id] || {};
     var title = s ? s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim() : '';
-    var text = s ? s.n + ' \u00b7 ' + (title || s.t) : (fallback || '');   // owner, Dec 22, 2026 (Style C): just band and song, "Jinjer · Pisces"
+    var text = s ? s.n + ' \u00b7 ' + (title || s.t) : (fallback || '');   // owner, Dec 22, 2026 (Style C): band, song and year, "Jinjer · Pisces (2016)"
     if (!text) return '';
+    if (s && i.y && i.ok) text += ' (' + i.y + ')';   // year only once checked on a second source ("ok": true), same rule as band pages
     return text;
   }
   function bandOf(id){ var s = SONGS[songId(id)]; return s ? s.n : ''; }

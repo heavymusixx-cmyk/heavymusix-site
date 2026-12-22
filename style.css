@@ -1440,3 +1440,13 @@ nav.main .navgrp a:hover,nav.main .navgrp a:focus-visible,nav.main .navgrp a.on{
 nav.main .navgrp a:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
 @media (min-width:1001px){header.site nav.main{width:min(640px,calc(100vw - 80px)) !important;column-gap:40px !important}}
 @media (max-width:480px){nav.main .navfind button{padding:0 14px;margin-left:8px}nav.main .navfind input{font-size:16px}header.site nav.main{padding:16px 20px 20px !important}}
+/* Sign-up form v2 (owner, Dec 22, 2026: "the box for email was small", city and country back) */
+.joinform label{margin:18px 0 8px}
+.joinform label:first-child{margin-top:0}
+.joinopt{letter-spacing:.04em;text-transform:none;font-weight:400}
+.joinin{display:block;width:100%;box-sizing:border-box;height:58px;padding:0 16px;border:1px solid var(--bone);border-radius:0;background:rgba(0,0,0,.35);color:var(--bone);font:18px var(--text)}
+.joinin::placeholder{color:var(--bone-dim,#a8a296);opacity:1}
+.joinin:focus-visible{outline:2px solid var(--bone);outline-offset:3px;border-color:var(--blood-text)}
+.joinbtn{display:block;width:100%;height:58px;margin-top:18px;border:0;border-radius:0;background:var(--blood);color:#fff;font:700 15px/1 var(--text);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.joinbtn:hover,.joinbtn:focus-visible{filter:brightness(1.15);outline:2px solid var(--bone);outline-offset:3px}
+.joinbtn[disabled]{opacity:.7;cursor:wait}
