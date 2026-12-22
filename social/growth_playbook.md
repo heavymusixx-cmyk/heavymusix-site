@@ -83,6 +83,11 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
+Dec 22, 2026, owner's standing direction ("Just keep learning what's working with advertising and posting. What people say, the results ... I will eventually make my videos and I can do the video ads, but let's keep tracking"):
+- **Keep tracking, keep learning.** Every daily run and every weekly deep dive records what worked and what didn't, from the numbers AND from what people say (comments, replies, DMs, shares, what fans ask). Quote the real words that show what people care about (no names) in growth_log.json.
+- **Hold the big moves.** Our stats and Facebook are new; give the current plan time. Small, logged tweaks only until the Jan 6, 2027 review.
+- **Heavy's own videos are coming** (him on camera, and video ads made by him). When they start, track them separately from robot clips (post type "heavy"), and compare: real person vs robot card. Ads are money: Heavy decides every ad buy; we only report what organic posts teach about which hook, length and topic would make a good ad.
+
 Dec 22, 2026 (owner: "Are you ... adjusting based on what you learned with hooks and what people stop to see the attention getters?" Review with him on Jan 6, 2027):
 - **Do more of what stopped people.** Only one video broke out: Judas Priest "Live in London, recorded on this day in 2001" (1,343 of 1,486 YouTube views in 14 days). Its hook: a famous band's name and a big moment in the FIRST SECOND, plus the year. Every video's first frame and title now follow that: band name + "on this day" + year, no logo or label first.
 - **History is the lead format on YouTube, twice a day if there's a strong moment** (big-name band, round anniversary). News on YouTube only when it's a big band with real news (Soulfly tour: 117 views; ordinary news: under 2).
