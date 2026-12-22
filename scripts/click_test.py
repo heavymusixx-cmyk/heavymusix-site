@@ -95,7 +95,12 @@ def main():
             pg.wait_for_function("() => !document.getElementById('hmd')", timeout=15000)   # must always finish by itself
         except Exception:
             problems.append("The doors opening covers the home page and never finishes.")
-        links = pg.eval_on_selector_all("#mainnav a", "els => [...new Set(els.map(e => e.getAttribute('href')))]")
+        try:   # open the menu and test only the links a visitor can see (Style C hides the repeated quick buttons)
+            pg.click("button.navtoggle")
+            pg.wait_for_timeout(250)
+        except Exception:
+            problems.append("The menu button could not be tapped on the home page.")
+        links = pg.eval_on_selector_all("#mainnav a", "els => [...new Set(els.filter(e => e.getClientRects().length).map(e => e.getAttribute('href')))]")
         pg.close()
         if len(links) < 10:
             problems.append(f"The hamburger menu has only {len(links)} links.")
