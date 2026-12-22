@@ -1,0 +1,30 @@
+name: Remove the owner's test sign-ups (one-time)
+on:
+  workflow_dispatch:
+    inputs:
+      hashes: {description: "sha256 of lowercase emails to delete (no plain emails here: public repo)", required: true}
+permissions: {contents: read}
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete matching contacts (prints counts only, never addresses)
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          HASHES: ${{ inputs.hashes }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,urllib.request,urllib.parse
+          k=os.environ["BREVO_API_KEY"]; want=set(os.environ["HASHES"].split(","))
+          def call(method,url):
+              r=urllib.request.Request(url,method=method,headers={"api-key":k,"accept":"application/json"})
+              with urllib.request.urlopen(r) as x: b=x.read(); return json.loads(b) if b else {}
+          cs=call("GET","https://api.brevo.com/v3/contacts?limit=500").get("contacts",[])
+          print("contacts on file:",len(cs))
+          n=0
+          for c in cs:
+              e=(c.get("email") or "").strip().lower()
+              if hashlib.sha256(e.encode()).hexdigest() in want:
+                  call("DELETE","https://api.brevo.com/v3/contacts/"+urllib.parse.quote(e)); n+=1
+          print("deleted:",n,"of",len(want),"owner addresses; contacts left:",len(cs)-n)
+          PY
