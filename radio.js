@@ -1473,7 +1473,7 @@
     var play = function(n){ return function(){ ev(n); if (window.hmxPlayRadio) window.hmxPlayRadio(); }; };
     var bb = /\/bands\//.test(p) && document.querySelector('main [data-playband]'), nm = document.querySelector('main h1');
     if (bb && nm){ var name = nm.textContent.trim(); return {text: 'Don\u2019t just read about ' + name + '. Turn it up.', label: '\u25B6 Play ' + (name.length > 16 ? 'this band' : name), run: function(){ ev('play-tap/hook-band'); bb.click(); }}; }
-    if (/news|this-week-in-metal/.test(p)) return {text: 'Reading metal news in silence? That\u2019s just wrong.', label: '\u25B6 Play the radio', run: play('play-tap/hook')};
+    if (/news\.html|\/news\/|this-week-in-metal/.test(p)) return {text: 'Reading metal news in silence? That\u2019s just wrong.', label: '\u25B6 Play the radio', run: play('play-tap/hook')};
     if (/metal-shows|arizona/.test(p)) return {text: 'Warm up for the show. Free metal, 24/7.', label: '\u25B6 Play the radio', run: play('play-tap/hook')};
     if (/newsletter|submit|privacy|terms|ideas/.test(p)) return null;
     var Q = ['It\u2019s way too quiet in here.', 'Your neighbors are getting too comfortable.', 'One tap. No sign-up. All metal.'];
