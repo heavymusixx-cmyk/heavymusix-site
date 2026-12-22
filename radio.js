@@ -558,7 +558,8 @@
     if (sp && mode && player){ togglePlay(); setTimeout(syncControls, 250); return; }   // playing: stop; stopped: carry on
     var lv = sp || e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
-      if (!mode) gcEvent('play-tap/' + (sp ? 'strip' : lv.hasAttribute('data-playradio') ? 'topbar' : 'scroll'));
+      if (lv.closest('nav.main')){ var mt = document.querySelector('header.site.open .navtoggle'); if (mt) mt.click(); }   // Play radio in the menu: close the menu
+      if (!mode) gcEvent('play-tap/' + (sp ? 'strip' : lv.hasAttribute('data-playradio') ? 'menu' : 'scroll'));
       if (mode && player){   // already playing here: bring the player back to normal size and make sure it plays
         try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (x) {}
         var d = dock(); if (d){ d.classList.remove('min'); var f = d.querySelector('.now-btn'); if (f) f.focus(); }

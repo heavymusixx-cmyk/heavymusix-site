@@ -2,6 +2,18 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Every page: Shows, News, Bands and For bands are now visible links at the top (they replace the 'Free 24/7 metal radio' bar, which repeated the red Play button)",
+   "Menu: button says Menu, big Play radio button inside, duplicates out, fits one phone screen",
+   "News: newest story leads with a big picture, stories start higher, near-empty filters gone",
+   "Computers: holiday skulls no longer cover words"
+  ],
+  "why": "Owner: 'Fix the site and hamburger you believe based on research works... includes presentation... all music sites'. Usability studies: hidden menus get used less, visible links plus a labeled menu do better. Music sites use short one-word links and keep play in view.",
+  "undo": "git revert the 'Menu and look' commit",
+  "check_next": "Jan 4: pages per visitor, play_taps/menu, play_taps/strip"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Every page: red Play / Stop button at the left end of the now-playing strip, always in view while scrolling",
    "Play taps now counted by button (strip, top bar, scrolling text) in the daily stats"
   ],

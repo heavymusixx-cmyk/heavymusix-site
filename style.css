@@ -1270,3 +1270,32 @@ ul.morenews li.srow{position:relative}
 #hmx-now .hmx-stripplay:hover,#hmx-now .hmx-stripplay:focus-visible{background:#fff;color:#000;outline:3px solid #fff;outline-offset:-3px}
 #hmx-now .hmx-stripplay:focus-visible{outline-color:#b3121d}
 @media (max-width:600px){#hmx-now .hmx-stripplay{min-width:72px;padding:0 10px;font-size:14px}#hmx-now .hmx-who{padding:0 9px;font-size:13px}}
+/* Visible page links on every screen + shorter labeled menu (Dec 21, 2026) */
+.topnav{display:flex;justify-content:center;gap:4px;background:#000;border-bottom:1px solid var(--edge,#333)}
+.topnav a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;color:var(--bone);font:700 16px/1 var(--text);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.topnav a:hover,.topnav a:focus-visible{background:rgba(var(--glow),.28);border-bottom-color:var(--bone)}
+.topnav a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.topnav a.on{border-bottom-color:var(--blood-text)}
+.navtoggle{position:relative;gap:3px !important;justify-content:flex-start !important;padding-top:7px !important}
+.navtoggle span{height:3px !important;flex:none}
+.navtoggle b{position:absolute;left:0;right:0;bottom:4px;font:700 11px/1 var(--text);letter-spacing:.02em;text-align:center;color:var(--bone)}
+header.site.open .navtoggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+header.site.open .navtoggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav.main .navquick .navplay{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;border:2px solid #fff;border-radius:10px;background:#b3121d;color:#fff;font:400 18px/1 var(--ui);cursor:pointer;white-space:nowrap}
+nav.main .navquick .navplay:hover,nav.main .navquick .navplay:focus-visible{background:#fff;color:#000}
+@media (max-width:600px){.topnav{gap:0}.topnav a{flex:1;padding:0 4px;font-size:15px}
+nav.main .navgrp{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}nav.main .navgrp .navh{grid-column:1 / -1;margin:12px 0 0}}
+@media (min-width:900px){header.site.open nav.main{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){nav.main .navgrp a{font-size:17px !important;line-height:1.2 !important;padding:9px 4px !important;min-height:44px;display:flex;align-items:center}
+nav.main .navquick .navplay,nav.main .navquick a{min-height:46px}nav.main .navfind{margin-top:8px}}
+/* News page: the newest story leads with a big picture, and stories start on the first screen */
+.newswrap{padding-top:18px !important}
+#newslist article.post.has-art:first-child{grid-column:1/-1;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;padding-top:0 !important;padding-left:18px;padding-right:18px;overflow:hidden}
+#newslist article.post.has-art:first-child .post-art{grid-row:1;grid-column:1/-1;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:5/2;max-height:300px;object-fit:cover;margin:0 -18px 16px;border:0;border-bottom:3px solid var(--blood)}
+#newslist article.post.has-art:first-child>.tag{grid-column:1;margin:0}#newslist article.post.has-art:first-child>.date{grid-column:2;margin:0}
+#newslist article:first-child h2{font-size:clamp(27px,4.2vw,44px);line-height:1.12}
+#newslist .post h2 a{text-decoration:none}#newslist .post h2 a:hover,#newslist .post h2 a:focus-visible{text-decoration:underline}
+@media (max-width:600px){section.hero:has(+ .newswrap){padding-bottom:26px !important}.newsfind .tagbtns{margin-top:10px}}
+/* Holiday art never sits on top of words */
+@media (min-width:900px){section.hero .wrap>*{position:relative;z-index:2}section.hero .wrap>p{max-width:min(70ch,68%)}}
+@media (min-width:900px){#signup-how{max-width:60ch}}
