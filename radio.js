@@ -562,14 +562,17 @@
       setTimeout(function(){ var i = document.querySelector('header.site nav.main .navfind input'); if (i) i.focus(); }, 60);
       return;
     }
+    if (e.target.closest('.playcover') && !(mode && player)) gcEvent('play-tap/home-hero');
     if (e.target.closest('#hmx-actplay')){
+      if (!(mode && player)){ var pg = (location.pathname.split('/')[1] || 'home').replace(/\.html$/, ''); gcEvent('play-tap/under-scroll-' + pg); }   // which pages get people to press Play
       if (mode && player) togglePlay();
       else if (!POPOUT && popoutAlive()) tellPopout({cmd: 'show'}, function(){ window.hmxPlayRadio(); });
       else window.hmxPlayRadio();
       setTimeout(syncActs, 300); setTimeout(syncActs, 1500);
       return;
     }
-    var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
+    var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');
+    if (lv && !(mode && player)) gcEvent('play-tap/' + (lv.closest('#hmx-now') ? 'scroll' : lv.closest('nav.main') ? 'menu' : 'button'));   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
       if (mode && player){   // already playing here: bring the player back to normal size and make sure it plays
         try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (x) {}

@@ -1498,3 +1498,17 @@ a.showad:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
 /* Band Survival Kit page: the drummer character beside the intro (owner, Dec 22, 2026) */
 .bsk-hero .bsk-char{float:right;width:min(240px,32vw);height:auto;margin:0 0 12px 24px;shape-outside:margin-box}
 @media (max-width:640px){.bsk-hero .bsk-char{float:none;display:block;width:120px;margin:0 auto 6px}}
+/* Band pages and show lists in Style C (owner OK'd, Dec 22, 2026) */
+.bandposter{padding:30px 0 26px !important}
+.bandposter .kicker{background:none !important;padding:0 !important;display:block !important}
+.bandposter h1{font-size:clamp(46px,9vw,84px) !important}
+.bandposter .btns{gap:12px}
+ul.morenews li{border-bottom:1px solid var(--hair) !important;padding:14px 0 !important}
+ul.morenews li>strong,ul.morenews li>strong a{color:var(--bone) !important;font:700 16px/1.3 var(--text) !important;letter-spacing:.02em !important;text-transform:none !important}
+ul.morenews li>strong a:hover,ul.morenews li>strong a:focus-visible{color:var(--blood-text) !important}
+ul.morenews li .wsrc{color:var(--bone-dim)}
+.vdet>summary{border:0 !important;border-bottom:1px solid currentColor !important;border-radius:0 !important;padding:2px 0 !important;min-height:32px;font:600 11px/1.2 var(--text) !important;letter-spacing:.2em !important;text-transform:uppercase !important;color:var(--blood-text) !important}
+.sage{border-radius:0 !important;border:0 !important;padding:0 !important;margin:4px 14px 0 0 !important;font:600 11px/1.3 var(--text) !important;letter-spacing:.14em !important;text-transform:uppercase;color:var(--bone) !important}
+.sage.unk{color:var(--bone-dim) !important;font-style:normal !important}
+.sbadge{border:0 !important;padding:0 !important;background:none !important;color:var(--blood-text) !important;font:700 11px/1.2 var(--text) !important;letter-spacing:.2em !important}
+.ms-star{border:1px solid var(--hair) !important;background:transparent !important;width:44px !important;height:44px !important;font-size:20px !important}
