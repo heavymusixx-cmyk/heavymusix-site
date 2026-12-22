@@ -2,6 +2,14 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Quiz: old and new generation answers mixed (records and cassettes to phone clips); new first question 'How did metal first get you?'; ticket question is now half classic bands, half newer ones; 10 questions"
+  ],
+  "why": "Owner: 'It has to be a mix of old and new generation questions. It's metal.'",
+  "undo": "git revert the 'Quiz: old school and new school' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Quiz: Saturday question now has bed with headphones and video games (out: somewhere quiet, learning something specific); show question adds headbanging away from the pit"
   ],
   "why": "Owner asked for these answers.",

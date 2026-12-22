@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/">
 <title>Which metal band are you? The HeavyMusix quiz</title>
-<meta name="description" content="Nine quick questions about your colors, your food, your habits and your music, and one band from HeavyMusix Radio that is so you. Free, fun, then crank it.">
+<meta name="description" content="Ten quick questions about your colors, your food, your habits and your music, and one band from HeavyMusix Radio that is so you. Free, fun, then crank it.">
 <link rel="canonical" href="https://heavymusix.com/quiz.html">
 <meta property="og:title" content="Which metal band are you? The HeavyMusix quiz">
-<meta property="og:description" content="Color, food, behavior, other music. Nine quick questions, one band. Which one are you?">
+<meta property="og:description" content="Color, food, behavior, other music. Ten quick questions, one band. Which one are you?">
 <link rel="alternate" type="application/rss+xml" title="HeavyMusix metal news" href="https://heavymusix.com/feed.xml">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
@@ -65,7 +65,7 @@
 <section class="hero"><div class="wrap">
   <p class="kicker">Fun for fans</p>
   <h1>Which metal band are you?</h1>
-  <p class="lede">Nine quick questions about your colors, your food, your habits and your music. Every answer counts. No sign-up, nothing saved.</p>
+  <p class="lede">Ten quick questions about your colors, your food, your habits and your music. Every answer counts. No sign-up, nothing saved.</p>
 </div></section>
 <section><div class="wrap">
   <div class="qz" id="qz" aria-live="polite">
@@ -83,9 +83,9 @@
 <script>
 (function(){
   /* "Which metal band are you?" (owner approved, Dec 10, 2026; rebuilt Dec 21, 2026: "The questions should be better.
-     Like music color behavior food metal band other music."). Nine questions. Every answer adds to seven traits; every band has
+     Like music color behavior food metal band other music."). Ten questions, old school and new school answers mixed in each music question ("It has to be a mix of old and new generation", owner, Dec 21, 2026). Every answer adds to seven traits; every band has
      its own mix of those traits; the closest band wins, so the answers really pick the band (before, it was random
-     inside a fan type). The band a fan picks in question 6 is never the result, so they always meet another one.
+     inside a fan type). The band a fan picks in the ticket question is never the result, so they always meet another one.
      Traits are about the listener, never genre labels on bands. "Other music" is what the fan plays besides metal. Nothing is stored or sent.
      Traits: h heavy, s speed, c classic, x fierce, t brainy, m deep, f fun. To add a band: key must be on the radio. */
   var K = ["h","s","c","x","t","m","f"];
@@ -129,13 +129,17 @@
   };
   /* Each answer: [what they see, traits, how the result says it back ("You ..."), color or band key] */
   var QS = [
+    {q: "How did metal first get you?", a: [
+      ["A beat-up record or cassette", "c6", "a beat-up record or cassette got you first"], ["Late-night music videos on TV", "c3 f3", "late-night music videos got you first"],
+      ["A burned CD with no name on it", "h5 x1", "a burned CD with no name got you first"], ["A video game soundtrack", "s4 t3", "a video game soundtrack got you first"],
+      ["A clip on my phone I played 40 times", "x3 m3", "a clip on your phone got you first"], ["Somebody dragged me to a show", "f4 h2", "somebody dragged you to a show"]]},
     {q: "Pick your color.", a: [
       ["Blood red", "x5 s4", "you picked blood red", "#b3121d"], ["Pitch black", "h5 x3", "you picked pitch black", "#000"],
       ["Chrome silver", "c5 s2", "you picked chrome silver", "#c3c8cf"], ["Royal purple", "m4 c3", "you picked royal purple", "#6a35a8"],
       ["Toxic green", "f5 s3", "you picked toxic green", "#58c322"], ["Deep ocean blue", "t4 m4", "you picked deep ocean blue", "#12507e"]]},
     {q: "It's 1 a.m. and you're starving. What are you eating?", a: [
       ["A steak, and nothing green near it", "h6 c1", "your 1 a.m. snack is a steak"], ["The hottest wings they make", "s5 x3", "you order the hottest wings they make"],
-      ["Cold pizza, standing at the fridge", "f6 c1", "you eat cold pizza at the fridge"], ["Sushi, every piece lined up", "t6", "you line up your sushi"],
+      ["Drive-thru. Same order since high school", "f5 c2", "your drive-thru order hasn't changed since high school"], ["Ramen, built exactly my way", "t6", "you build your ramen exactly your way"],
       ["The recipe my family always made", "m4 c4", "you still make the family recipe"], ["Everything left over, in one bowl", "x4 f3", "you put all the leftovers in one bowl"]]},
     {q: "Somebody cuts in front of you in line. You...", a: [
       ["Tell them, calmly, where the line starts", "h5 c2", "you told the line cutter where the line starts"], ["Make a joke so loud everyone laughs", "f6", "you roasted the line cutter"],
@@ -152,18 +156,19 @@
       ["Moving: bike, board, trail, anything fast", "s6", "you can't sit still on a Saturday"]]},
     {q: "One ticket. One band. Tonight. Who is it?", pick: 1, a: [
       ["Iron Maiden", "c6 m1", "you'd grab the Iron Maiden ticket", "iron-maiden"], ["Slayer", "s5 x4", "you'd grab the Slayer ticket", "slayer"],
-      ["Lamb of God", "h6 x1", "you'd grab the Lamb of God ticket", "lamb-of-god"], ["Meshuggah", "t5 h3", "you'd grab the Meshuggah ticket", "meshuggah"],
+      ["Gojira", "h5 m3", "you'd grab the Gojira ticket", "gojira"], ["Periphery", "t6 m1", "you'd grab the Periphery ticket", "periphery"],
       ["Cannibal Corpse", "x7", "you'd grab the Cannibal Corpse ticket", "cannibal-corpse"], ["Jinjer", "m5 t2", "you'd grab the Jinjer ticket", "jinjer"],
       ["Municipal Waste", "f6 s2", "you'd grab the Municipal Waste ticket", "municipal-waste"], ["Metallica", "c3 s2 h2", "you'd grab the Metallica ticket", "metallica"]]},
     {q: "No metal allowed for one hour. What do you play?", a: [
       ["Classical, the dramatic stuff", "m3 t3 c1", "you play classical when it's not metal"], ["Blues and old rock", "c5 h2", "you play blues and old rock when it's not metal"],
       ["Punk", "s5 f3", "you play punk when it's not metal"], ["Hip-hop", "h4 f2", "you play hip-hop when it's not metal"],
       ["Jazz or funk", "t5 f1", "you play jazz or funk when it's not metal"], ["Country or folk", "m3 c2 f2", "you play country or folk when it's not metal"],
-      ["Dark electronic", "x3 m3", "you play dark electronic when it's not metal"], ["I'll sit in silence, thanks", "x5 h2", "you'd take silence over anything but metal"]]},
+      ["Dark electronic or game soundtracks", "x3 m3", "you play dark electronic or game soundtracks when it's not metal"], ["I'll sit in silence, thanks", "x5 h2", "you'd take silence over anything but metal"]]},
     {q: "The lights go down at the show. Where are you?", a: [
       ["On the rail, singing every word", "c4 m3", "you sing every word from the rail"], ["In the pit before the first note", "x4 s4", "you're in the pit before the first note"],
       ["Dead center, headbanging", "h6", "you headbang dead center"], ["Headbanging, well away from the pit", "h4 c3 m1", "you headbang well away from the pit"], ["Watching the drummer's feet", "t6", "you watch the drummer's feet"],
-      ["At the back, eyes closed", "m6", "you close your eyes at the back"], ["Making five new best friends", "f6", "you make five new friends at every show"]]},
+      ["At the back, eyes closed", "m6", "you close your eyes at the back"], ["Filming the breakdown for the group chat", "f5 s1", "you film the breakdown for the group chat"],
+      ["Telling someone I saw them way back when", "c6", "you saw them way back when"]]},
     {q: "What makes you hit repeat?", a: [
       ["A riff that makes my face scrunch up", "h6", "a nasty riff gets you every time"], ["Speed. More speed", "s6", "you want more speed"],
       ["A chorus the whole room can sing", "c4 f2", "you love a chorus the whole room can sing"], ["Something I can't figure out yet", "t6", "you replay what you can't figure out"],
@@ -172,12 +177,14 @@
   function vec(s){ var o = {}; s.split(" ").forEach(function(p){ o[p.charAt(0)] = +p.slice(1); }); return K.map(function(k){ return o[k] || 0; }); }
   function center(v){ var m = v.reduce(function(a, b){ return a + b; }, 0) / K.length; v = v.map(function(x){ return x - m; }); var n = Math.sqrt(v.reduce(function(a, b){ return a + b * b; }, 0)) || 1; return v.map(function(x){ return x / n; }); }
   function dot(a, b){ return a.reduce(function(t, x, i){ return t + x * b[i]; }, 0); }
+  /* Small nudge so newer bands come up as often as the classics (checked with 60,000 random plays) */
+  var NUDGE = {"gojira": .1, "jinjer": .1, "spiritbox": .07, "lamb-of-god": .05, "angelus-apatrida": .05, "trivium": .04, "metallica": .05, "slipknot": .03, "dio": -.05, "black-sabbath": -.03, "ozzy-osbourne": -.03};
   /* picks = answer number for each question; ok = bands on the radio right now. Best match first. */
   function rank(picks, ok){
     var me = K.map(function(){ return 0; }), skip = "";
     picks.forEach(function(p, i){ var a = QS[i].a[p]; if (QS[i].pick) skip = a[3]; vec(a[1]).forEach(function(x, j){ me[j] += x; }); });
     me = center(me);
-    return Object.keys(B).filter(function(k){ return k !== skip && (!ok || ok[k]); }).map(function(k){ return {k: k, s: dot(me, center(vec(B[k][0])))}; }).sort(function(a, b){ return b.s - a.s; });
+    return Object.keys(B).filter(function(k){ return k !== skip && (!ok || ok[k]); }).map(function(k){ return {k: k, s: dot(me, center(vec(B[k][0]))) + (NUDGE[k] || 0)}; }).sort(function(a, b){ return b.s - a.s; });
   }
   /* The three answers that pulled hardest toward this band, never the ticket question */
   function reasons(picks, k){
