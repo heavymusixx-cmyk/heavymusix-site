@@ -155,6 +155,8 @@
   "signup_clicks": 0,
   "signup_clicks_by_page": {},
   "follow_opens": 0,
+  "menu_opens": 0,
+  "play_taps": {},
   "follow_taps": {},
   "song_shares": 0,
   "top_referrers": [
@@ -198,11 +200,15 @@
   "top_countries": [
    {
     "name": "United States",
-    "visitors": 50
+    "visitors": 51
    },
    {
     "name": "Ireland",
     "visitors": 3
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
    }
   ]
  }
