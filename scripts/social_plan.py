@@ -151,7 +151,8 @@ def _shows(day):
         return None
     picks, seen = [], set()
     for c in cities:
-        for d, bands, venue in c[4]:
+        for s in c[4]:   # [date, bands, venue, {extras}]: extra fields may be added, so read by position
+            d, bands, venue = s[0], s[1], s[2]
             if day.isoformat() <= d < end:
                 picks.append((d, bands.split(",")[0].split(":")[0].strip(), venue, c[1], c[2]))
     if not picks:
@@ -283,7 +284,10 @@ def plan(day, slot):
         # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,
         # Fri bands, Sat history question, Sun email).
         # The worldwide shows post runs at most 3 times a week in all (here Tue; evenings Mon and Thu).
-        order = {0: [lambda: _tip(day)], 1: [lambda: _hub(day)], 2: [lambda: _question(day)],
+        # Tue: the hub only when Monday evening ran the shows list; if Monday fell back to the hub, ask fans instead
+        # (Dec 21, 2026: two near-identical hub posts within a day).
+        tue = [lambda: _hub(day)] if _shows(day - datetime.timedelta(days=1)) else [lambda: _question(day)]
+        order = {0: [lambda: _tip(day)], 1: tue, 2: [lambda: _question(day)],
                  3: [lambda: _tip(day)], 4: [lambda: _question(day)], 5: [lambda: _tip(day)],
                  6: [lambda: _question(day)]}[wd]
         order += [lambda: dict(PROMOS["radio"])]

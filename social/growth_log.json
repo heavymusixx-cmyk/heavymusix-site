@@ -1,50 +1,66 @@
 [
-  {
-    "date": "2026-12-21",
-    "change": "Top YouTube Short (Judas Priest, 1,336 views) retitled band-first ('Judas Priest: Live in London, recorded on this day in 2001') and its description given the 24/7 playlist link on top and 'metal shows in your city worldwide' (was 'Arizona shows').",
-    "why": "Matches the Dec 20 Shorts setup and the worldwide hub; the best-performing Short now sends viewers to the radio first. Decision test: true, professional, no cost.",
-    "undo": "Restore the old title 'On this day: 2001 #Shorts' in YouTube Studio."
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Facebook Reels: the Page now adds the site link as the first comment (tappable), 20 s after each Reel posts.",
-    "why": "Facebook is our #1 source of visitors, but links in Reel descriptions can't be tapped; publishers report link-in-first-comment keeps reach. Decision test: free, honest, no spam (one comment on our own post)",
-    "undo": "git revert the 'Facebook: link in first comment' commit",
-    "check_next": "facebook_link_comment in posted.json; Facebook referrals in visitors.json top_referrers"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Fan question posts Wed/Fri/Sun afternoons (replace promo posts); max-image-preview:large on all indexable pages for Google Discover; research-ranked growth plan added to the playbook. Note: the earlier Shorts-description link change helps little, since Shorts description links aren't clickable; the channel link and a weekly long video are the real route (next).",
-    "why": "Promos were our weakest posts; replies drive Threads/Facebook reach; Discover is ~13% of publisher referrals and needs large images. Decision test: free, honest, aimed at visits and sign-ups",
-    "undo": "git revert the 'Growth: fan questions, Discover images, ranked plan' commit",
-    "check_next": "replies on question posts vs promos (2 weeks); Discover in Search Console"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "YouTube Shorts: first line of every description now points to heavymusix.com (with tracking), the YouTube Music playlist moved lower. Growth playbook 'This week' filled with the first real numbers: history beats promos, real photos beat robot cards, Facebook shares send the most visitors, views aren't converting yet.",
-    "why": "Shorts are ~85% of our views but sent 2 visitors on Dec 20; plays on the YouTube playlist never count as HeavyMusix listeners, which the own-stream and label plans need. Reverses the Dec 20 playlist-on-top choice. Decision test: honest, free, aimed at visits, listeners and sign-ups; #7: our biggest audience was being handed to another site.",
-    "undo": "git revert the 'Growth: Shorts link to the site' commit",
-    "check_next": "top_referrers 'YouTube' count over the next 7 days vs 2/day"
-  },
-  {
-    "date": "2026-12-20",
-    "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
-    "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",
-    "numbers": "First read (Dec 21 04:00 UTC): 5 subscribers, 2 Shorts. 'On this day: 2001' (Judas Priest history, Dec 19 evening) 1,329 views, 16 likes, 1 comment. 'Free weekly email' promo (Dec 20 evening) 3 views after about 3 hours. Watch time is blank until the YouTube Analytics API is turned on in the Google Cloud project (owner action).",
-    "check_next": "One history Short is not a pattern yet. Watch the next history Shorts (Thu and Sat evenings) vs promo Shorts. If history keeps winning on YouTube by a wide margin, make the evening YouTube video a history/news one more nights a week."
-  },
-  {
-    "date": "2026-12-20",
-    "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
-    "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
-    "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
-    "check_next": "Dec 22-23: views, reach, avg watch time and replies/comments on the Dec 21 evening post vs Thursday's planned hub post (same content, old hook). Keep the question hook if it gets more views or any replies."
-  },
-  {
-    "date": "2026-12-20",
-    "change": "Checked official Instagram handles added to show/bands.json (ig + ig_ok) for Metallica, Megadeth, Gojira, Slayer, Judas Priest, Lamb of God (first 6; none were set before).",
-    "why": "Posts about these bands now @mention them on Instagram and Threads and can carry a collab invite, the cheapest way to reach other people's audiences.",
-    "numbers": "0 of 199 radio bands had a checked handle before today. Each handle seen linked on two separate music news/listing sites.",
-    "check_next": "Next posts naming these bands: confirm the @mention shows and whether collab invites are accepted. Continue with Iron Maiden, Mastodon, Trivium, Spiritbox (only one source found so far)."
-  }
+ {
+  "date": "2026-12-21",
+  "change": "Fixed the auto-poster crash: the worldwide shows list gained a 4th field per show today, and social_plan.py's shows post expected 3, so the Mon Dec 21 evening post failed twice (5:41 PM and 7:41 PM runs). Read by position now; the evening post was re-run by hand. Queue post's city count updated 309 -> 315 (world-shows.js today).",
+  "why": "A missed slot costs a day's reach on every platform; and 'We say only what's true' (the queued text had yesterday's count). Decision test: fix only, no cost.",
+  "numbers": "Runs 00:41 and 02:23 UTC Dec 22 both failed with 'too many values to unpack'.",
+  "check_next": "2026-12-21-evening in posted.json; next Monday's shows post builds.",
+  "undo": "git revert the 'Social: fix shows post crash' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Tuesday afternoon post: the worldwide hub post runs only when Monday evening ran the 'shows this week' list; when Monday fell back to the hub (as today, no checked shows in the next 7 days over the holidays), Tuesday afternoon asks fans a question instead.",
+  "why": "Otherwise Threads, Facebook and Bluesky got two near-identical hub posts within about 20 hours (never the same text twice in a row). Fan questions are the reply-driver for Threads/Facebook.",
+  "numbers": "Threads video posts 0-17 views each (Dec 19-21); Facebook Reels 0 views reported on every post so far.",
+  "check_next": "Replies on the Dec 22 afternoon question (Threads, Facebook) vs the Dec 21 afternoon tip post.",
+  "undo": "git revert the 'Social: fix shows post crash' commit (same commit)"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Top YouTube Short (Judas Priest, 1,336 views) retitled band-first ('Judas Priest: Live in London, recorded on this day in 2001') and its description given the 24/7 playlist link on top and 'metal shows in your city worldwide' (was 'Arizona shows').",
+  "why": "Matches the Dec 20 Shorts setup and the worldwide hub; the best-performing Short now sends viewers to the radio first. Decision test: true, professional, no cost.",
+  "undo": "Restore the old title 'On this day: 2001 #Shorts' in YouTube Studio."
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Facebook Reels: the Page now adds the site link as the first comment (tappable), 20 s after each Reel posts.",
+  "why": "Facebook is our #1 source of visitors, but links in Reel descriptions can't be tapped; publishers report link-in-first-comment keeps reach. Decision test: free, honest, no spam (one comment on our own post)",
+  "undo": "git revert the 'Facebook: link in first comment' commit",
+  "check_next": "facebook_link_comment in posted.json; Facebook referrals in visitors.json top_referrers"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Fan question posts Wed/Fri/Sun afternoons (replace promo posts); max-image-preview:large on all indexable pages for Google Discover; research-ranked growth plan added to the playbook. Note: the earlier Shorts-description link change helps little, since Shorts description links aren't clickable; the channel link and a weekly long video are the real route (next).",
+  "why": "Promos were our weakest posts; replies drive Threads/Facebook reach; Discover is ~13% of publisher referrals and needs large images. Decision test: free, honest, aimed at visits and sign-ups",
+  "undo": "git revert the 'Growth: fan questions, Discover images, ranked plan' commit",
+  "check_next": "replies on question posts vs promos (2 weeks); Discover in Search Console"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "YouTube Shorts: first line of every description now points to heavymusix.com (with tracking), the YouTube Music playlist moved lower. Growth playbook 'This week' filled with the first real numbers: history beats promos, real photos beat robot cards, Facebook shares send the most visitors, views aren't converting yet.",
+  "why": "Shorts are ~85% of our views but sent 2 visitors on Dec 20; plays on the YouTube playlist never count as HeavyMusix listeners, which the own-stream and label plans need. Reverses the Dec 20 playlist-on-top choice. Decision test: honest, free, aimed at visits, listeners and sign-ups; #7: our biggest audience was being handed to another site.",
+  "undo": "git revert the 'Growth: Shorts link to the site' commit",
+  "check_next": "top_referrers 'YouTube' count over the next 7 days vs 2/day"
+ },
+ {
+  "date": "2026-12-20",
+  "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
+  "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",
+  "numbers": "First read (Dec 21 04:00 UTC): 5 subscribers, 2 Shorts. 'On this day: 2001' (Judas Priest history, Dec 19 evening) 1,329 views, 16 likes, 1 comment. 'Free weekly email' promo (Dec 20 evening) 3 views after about 3 hours. Watch time is blank until the YouTube Analytics API is turned on in the Google Cloud project (owner action).",
+  "check_next": "One history Short is not a pattern yet. Watch the next history Shorts (Thu and Sat evenings) vs promo Shorts. If history keeps winning on YouTube by a wide margin, make the evening YouTube video a history/news one more nights a week."
+ },
+ {
+  "date": "2026-12-20",
+  "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
+  "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
+  "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
+  "check_next": "Dec 22-23: views, reach, avg watch time and replies/comments on the Dec 21 evening post vs Thursday's planned hub post (same content, old hook). Keep the question hook if it gets more views or any replies."
+ },
+ {
+  "date": "2026-12-20",
+  "change": "Checked official Instagram handles added to show/bands.json (ig + ig_ok) for Metallica, Megadeth, Gojira, Slayer, Judas Priest, Lamb of God (first 6; none were set before).",
+  "why": "Posts about these bands now @mention them on Instagram and Threads and can carry a collab invite, the cheapest way to reach other people's audiences.",
+  "numbers": "0 of 199 radio bands had a checked handle before today. Each handle seen linked on two separate music news/listing sites.",
+  "check_next": "Next posts naming these bands: confirm the @mention shows and whether collab invites are accepted. Continue with Iron Maiden, Mastodon, Trivium, Spiritbox (only one source found so far)."
+ }
 ]
