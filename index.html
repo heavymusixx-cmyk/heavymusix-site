@@ -19,14 +19,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=147">
+<link rel="stylesheet" href="style.css?v=149">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=15"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
-<body class="home">
+<body class="home v2">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
   <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div><nav class="topnav" aria-label="Main pages"><a href="metal-shows.html">Shows</a><a href="news.html">News</a><a href="bands.html">Bands</a><a href="submit.html">For bands</a></nav>
@@ -62,6 +62,10 @@
 </div></section>
 
 
+<section id="hm-latest" aria-labelledby="hm-latest-h"><div class="wrap">
+  <div class="v2-head"><h2 id="hm-latest-h">Latest metal news</h2><a class="v2-more" href="news.html">All news <span aria-hidden="true">&rarr;</span></a></div>
+  <div class="v2-news" id="v2-news"></div>
+</div></section>
 <section id="hm-grid"><div class="wrap">
   <div class="hm-who" id="for-metalheads"><h2>For MetalHeads</h2>
   <div class="hm-tiles">
@@ -73,16 +77,7 @@
     <p class="tile-foot"><a class="btn ghost" href="metal-shows.html">Shows worldwide</a> <a class="btn ghost" href="metal-shows.html#request-city">Request your city</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
   </details>
-  <details class="hm-tile" name="hmtile" id="t-news">
-   <summary><span class="tile-ico" aria-hidden="true">&#9998;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Metal news</span><span class="tile-live" id="live-t-news">Today&rsquo;s headlines</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
-   <div class="tile-body">
-    <div class="hm-news">
-     <div class="hm-lead" id="hm-lead"></div>
-     <div class="hm-heads"><h3>More headlines</h3><div id="latest"></div><a href="this-week-in-metal.html">This week in metal</a></div>
-    </div>
-    <p class="tile-foot"><a class="btn ghost" href="news.html">All news</a> <button type="button" class="btn ghost tile-close">Close</button></p>
-   </div>
-  </details>
+  
   <details class="hm-tile" name="hmtile" id="t-botd">
    <summary><span class="tile-ico" aria-hidden="true">&#9733;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Band of the day</span><span class="tile-live" id="live-t-botd">Today&rsquo;s unsigned pick</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
@@ -166,6 +161,9 @@
   if(hl){ hl.innerHTML='<ul class="hm-hl">'+N.slice(1,5).map(function(n){return '<li><span class="tag">'+esc(n.tag)+'</span><a href="'+storyUrl(n)+'">'+esc(n.title)+'</a></li>';}).join('')+'</ul>'; }
 })();
 </script>
+<script>(function(){var el=document.getElementById('v2-news'),N=window.NEWS||[];if(!el||!N.length)return;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+el.innerHTML=N.slice(0,5).map(function(n,i){return '<a class="v2-card'+(i?'':' v2-big')+'" href="'+storyUrl(n)+'"><img src="'+storyArt(n)+'" alt="" width="800" height="400"'+(i?' loading="lazy"':'')+'><span class="v2-txt"><span class="v2-meta">'+esc(n.tag)+' &middot; '+esc(fmtDate(n.date))+'</span><span class="v2-h">'+esc(n.title)+'</span>'+(i?'':'<span class="v2-sum">'+esc(n.text[0])+'</span>')+'</span></a>';}).join('');})();</script>
 <script src="history.js?v=1"></script>
 <script src="tips.js?v=8"></script><script>renderTipOfDay(document.getElementById("hometip"),true);(function(){var c=document.querySelectorAll('#hometip .tipday');for(var i=1;i<c.length;i++){var t=c[i],h3=t.querySelector('h3'),d=document.createElement('details');d.className='tipmore';var s=document.createElement('summary');s.textContent=h3?h3.textContent:'More';d.appendChild(s);Array.prototype.slice.call(t.querySelectorAll('p')).forEach(function(p){if(!p.classList.contains('tipcat'))d.appendChild(p);});t.replaceWith(d);}})()</script>
 <script>

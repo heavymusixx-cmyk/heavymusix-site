@@ -2,6 +2,17 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Header, same on every page: the logo and slogan alone and centered on plain black, then one bar with Menu, Shows / News / Bands / For bands and Join free",
+   "Home page: new 'Latest metal news' section with pictures (1 big story, 4 smaller) near the top; the Metal news tile it replaced is gone; more space between sections; calmer tiles",
+   "Calmer pages: softer stage beams and crowd on inner pages, slimmer holiday garland, no ornament row above the footer"
+  ],
+  "why": "Owner: 'too much on eyes and logo should be by itself', 'Hamburger on one page then links on top on another. Not consistent at all', 'The home page ... no spacing ... no thought in design organization presentation', 'I trust you will make it nicer'.",
+  "undo": "git revert the 'Design: calm header v3 and home page v2' commit",
+  "check_next": "Jan 5: news story opens from home, play_taps, join-tap"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Footer: the logo showed twice (the old text logo printed on top of the new logo picture); now only the logo picture shows"
   ],
   "why": "Owner: 'The bottom with logo is off like duplicate'",

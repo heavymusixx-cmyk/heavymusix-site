@@ -1431,3 +1431,88 @@ ul.morenews li>strong,ul.morenews li>strong a{font-size:18px;line-height:1.25}
 /* Footer logo: show only the logo picture; the old text logo was printing on top of it (owner, Dec 22, 2026: "The bottom with logo is off like duplicate") */
 footer.site a.footlogo{font-size:0 !important;color:transparent;width:230px;margin:0 auto 10px}
 footer.site a.footlogo span{color:transparent}
+/* ===== Home page v2 (owner, Dec 22, 2026: "The home page ... no spacing. It looks like just throw it up, no thought in design
+   organization presentation"). One idea per section, a clear heading row for each, pictures for the news, real breathing room.
+   Scoped to body.v2 so it can be previewed (preview/home-new.html) before it goes live. */
+body.v2 .hm-stage{display:none}
+body.v2 section.hero.hm-hero{padding:64px 0 72px !important}
+body.v2:not(.az) section.hero.hm-hero::before{background:url("images/art/band-stage.svg") 70% 60%/cover no-repeat,#000 !important;filter:none !important}
+body.v2:not(.az) section.hero.hm-hero::after{background:linear-gradient(90deg,rgba(5,4,5,.96) 0%,rgba(5,4,5,.88) 42%,rgba(5,4,5,.35) 80%,rgba(5,4,5,.5) 100%),linear-gradient(0deg,rgba(5,4,5,.9),transparent 30%) !important}
+body.v2 .hm-hero .wrap>*{max-width:620px}
+body.v2 .hm-hero h1.compact{font-size:clamp(34px,4.6vw,58px) !important;line-height:1.02;margin:0 0 24px}
+body.v2 .hm-hero .hsearch{margin-top:8px}
+@media (max-width:760px){body.v2 section.hero.hm-hero{padding:32px 0 36px !important}body.v2:not(.az) section.hero.hm-hero::after{background:linear-gradient(0deg,rgba(5,4,5,.95) 10%,rgba(5,4,5,.8) 60%,rgba(5,4,5,.7)) !important}}
+/* Section heading row: title left, one link right, a hairline under it */
+.v2-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 22px;padding-bottom:12px;border-bottom:1px solid var(--edge,#333)}
+.v2-head h2,body.v2 .hm-who>h2{margin:0;font-size:clamp(30px,3.6vw,42px);line-height:1}
+body.v2 .hm-who>h2{margin:0 0 22px;padding-bottom:12px;border-bottom:1px solid var(--edge,#333)}
+.v2-more{font:700 16px/1 var(--text);color:var(--bone);text-decoration:none;white-space:nowrap;padding:10px 0}
+.v2-more:hover,.v2-more:focus-visible{color:var(--blood-text);text-decoration:underline}
+/* Latest news: one big story and three smaller, each with its picture */
+body.v2 #hm-latest{padding:64px 0 16px}
+.v2-news{display:grid;gap:18px}
+.v2-card{display:flex;flex-direction:column;min-width:0;background:var(--ash2,#141216);border:1px solid var(--edge,#333);color:var(--bone);text-decoration:none;transition:border-color .15s,transform .15s}
+.v2-card img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-bottom:3px solid var(--blood-text)}
+.v2-txt{display:flex;flex-direction:column;gap:8px;padding:16px 18px 20px}
+.v2-meta{font:700 12px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--blood-text)}
+.v2-h{font:800 19px/1.2 var(--text);font-stretch:85%;text-wrap:balance}
+.v2-big .v2-h{font-size:clamp(24px,2.6vw,32px);line-height:1.1}
+.v2-sum{color:var(--bone-dim);font-size:16px;line-height:1.55}
+.v2-card:hover,.v2-card:focus-visible{border-color:var(--blood-text)}
+.v2-card:hover .v2-h,.v2-card:focus-visible .v2-h{text-decoration:underline;text-underline-offset:3px}
+.v2-card:focus-visible{outline:3px solid var(--blood-text);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.v2-card:hover{transform:translateY(-2px)}}
+.v2-card{background:rgba(0,0,0,.5)}
+.v2-card:not(.v2-big){display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch}
+.v2-card:not(.v2-big) img{width:100%;height:100%;aspect-ratio:auto;min-height:96px;border-bottom:0;border-right:3px solid var(--blood-text)}
+.v2-card:not(.v2-big) .v2-txt{justify-content:center;padding:12px 14px;gap:6px}
+.v2-card:not(.v2-big) .v2-h{font-size:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (min-width:800px){
+  .v2-news{grid-template-columns:1.5fr 1fr;grid-template-rows:auto auto auto auto 1fr;align-items:start}
+  .v2-big{grid-row:1/6}
+  .v2-card:not(.v2-big){grid-template-columns:150px minmax(0,1fr);min-height:120px}
+  .v2-card:not(.v2-big) .v2-h{font-size:17px}
+}
+/* The two groups: more room, calmer tiles */
+body.v2 #hm-grid{padding:56px 0 64px}
+body.v2 #hm-grid>.wrap{display:grid;gap:48px 40px}
+@media (min-width:900px){body.v2 #hm-grid>.wrap{grid-template-columns:1fr 1fr}body.v2 #hm-grid .showad{grid-column:1/-1}}
+body.v2 .hm-tiles{gap:12px;grid-template-columns:1fr}
+body.v2 .hm-tile{border-left-width:3px;background:rgba(0,0,0,.5)}
+body.v2 .hm-tile>summary,body.v2 a.hm-tile.hm-go{padding-block:16px}
+body.v2 #hm-grid .showad{margin-top:0}
+body.v2 .hm-join{padding:64px 0 72px;border-top:1px solid var(--edge,#333)}
+@media (max-width:760px){body.v2 #hm-latest{padding:40px 0 8px}body.v2 #hm-grid{padding:40px 0 48px}body.v2 #hm-grid>.wrap{gap:40px}body.v2 .hm-join{padding:48px 0 56px}}
+/* ===== Header v3 (owner, Dec 22, 2026: "too much on eyes and logo should be by itself", "Hamburger on one page then links
+   on top on another. Not consistent at all", "I trust you will make it nicer"). The same two calm rows on every page and
+   every screen: the logo and slogan alone and centered, then one bar with Menu, the four page links and Join free.
+   Plain black behind it, holiday garland kept but slimmer, no ornament row over the footer. */
+header.site,html[data-skin] header.site{position:relative !important;top:auto !important;background:#060506 !important;backdrop-filter:none;box-shadow:none !important;border-bottom:1px solid var(--edge,#2a262c)}
+header.site .wrap{display:flex !important;flex-wrap:wrap !important;align-items:center;justify-content:space-between;gap:0 10px !important;padding:0 16px !important;min-height:0 !important;max-width:1080px}
+header.site .brand,header.site .hdrbtns{display:contents !important}
+header.site .logo{order:0;flex:0 0 auto;margin:16px auto 0 !important;width:min(280px,64vw) !important}
+header.site .brand-tag{order:1;flex:1 0 100%;display:block !important;text-align:center !important;margin:6px 0 12px !important;font:600 13px/1.2 var(--text) !important;color:var(--bone-dim,#c4c1bb);white-space:normal !important;max-width:none !important}
+header.site .navtoggle{order:2;flex:none;width:46px !important;height:46px !important;margin:6px 0}
+header.site .topnav{order:3;flex:1 1 auto;display:flex;justify-content:center;gap:2px;margin:0 !important;padding:0;background:none !important;border:0 !important}
+header.site .topnav a{flex:0 1 auto;min-height:46px;padding:0 16px;font:700 16px/1 var(--text);border-bottom-width:3px}
+header.site .followbtn{order:4;flex:none;height:40px !important;margin:0 !important;padding:0 14px !important;font:700 15px/1 var(--text) !important}
+/* the bar: a hairline between the logo row and the links row */
+header.site .brand-tag{border-bottom:1px solid var(--edge,#2a262c);padding-bottom:12px;margin-bottom:0 !important}
+html[data-skin] header.site::after{height:14px !important;background-size:auto 14px !important;opacity:.85}
+html[data-skin] footer.site{background-image:none !important}
+@media (max-width:620px){
+  header.site .wrap{padding:0 10px !important;gap:0 6px !important}
+  header.site .logo{margin-top:12px !important}
+  header.site .brand-tag{font-size:12px !important;margin-top:4px !important;padding-bottom:10px}
+  header.site .navtoggle{width:42px !important;height:42px !important}
+  header.site .topnav a{padding:0 7px;font-size:14px;min-height:44px}
+  header.site .followbtn{height:38px !important;padding:0 10px !important;font-size:14px !important}
+}
+@media (max-width:370px){header.site .topnav a{padding:0 5px;font-size:13px}}
+header.site .topnav{flex:1 1 0;min-width:0}
+@media (max-width:620px){header.site .topnav{gap:0}header.site .topnav a{padding:0 5px}}
+/* Calmer stage on inner pages: softer beams and crowd so the words lead (owner: "too much on eyes") */
+.hm-stage.lite i{opacity:.4}
+.hm-stage.lite b{opacity:.55}
+.hm-stage.lite s{opacity:.5}
+html[data-skin] footer.site{padding-top:28px !important}
