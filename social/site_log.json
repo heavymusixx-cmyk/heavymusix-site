@@ -2,6 +2,17 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Terms page: new YouTube section (we use YouTube API Services; link to YouTube's Terms of Service, which visitors agree to; Google Privacy Policy link; not endorsed by YouTube)",
+   "Privacy page: fuller 'The music player' section with the same two links",
+   "Pop-out player: pauses when its window is minimized or hidden and resumes when it's back; wording no longer promises it plays after you leave"
+  ],
+  "why": "YouTube Developer Policies III.A.1, III.A.2 and III.I.9. Owner OK'd both fixes: 'Make it professional yes'.",
+  "undo": "git revert 'YouTube rules: terms and privacy links, pop-out pauses when minimized'",
+  "open": "For the music lawyer: is the main player in a background browser tab OK, the DJ show format, the 24/7 radio, licenses, sponsors."
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Radio: a first-time visitor's first song is now a famous one (Metallica, Iron Maiden, Slayer, Judas Priest, Dio, Megadeth, Lamb of God, Slipknot, Gojira or Exodus), then their normal mix. Before, it was any song at random. Nothing looks different; returning listeners carry on where they left off.",
    "YouTube playlist: a famous song is moved to spot 1 after each daily reshuffle (rotator/top_song.py)"
   ],

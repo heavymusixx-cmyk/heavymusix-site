@@ -164,8 +164,25 @@
     if (r) r.innerHTML = '<button class="playcover" type="button" onclick="startRadio()">' +
       '<span class="pc-kicker">Popped out</span>' +
       '<span class="pc-title">HeavyMusix <em>Radio</em></span>' +
-      '<span class="pc-cta">The radio is playing in its own window. Go anywhere on the web and it keeps rolling until you close it.</span></button>';
+      '<span class="pc-cta">The radio is playing in its own window. Keep that window open on your screen. If you minimize it, the music pauses.</span></button>';
   }
+
+  /* YouTube's developer policies don't allow playback from a window that is minimized or not on screen (owner, Dec 22,
+     2026: "Make it professional yes"). The pop-out pauses when it's hidden and picks up again when it's back. */
+  if (POPOUT) (function(){
+    var held = '';
+    document.addEventListener('visibilitychange', function(){
+      if (document.hidden){
+        held = '';
+        if (djPlaying()){ held = 'dj'; djAudio.pause(); }
+        else try { var s = player && player.getPlayerState(); if (s === 1 || s === 3){ held = 'yt'; player.pauseVideo(); } } catch (x) {}
+      } else if (held){
+        var h = held; held = '';
+        if (h === 'dj'){ var p = djAudio.play(); if (p && p.catch) p.catch(function(){}); }
+        else try { player.playVideo(); } catch (x) {}
+      }
+    });
+  })();
 
   function dock(){ return document.getElementById('hmx-dock'); }
   /* The player box counts as "on" only once the fan has pressed play (a warmed-up box waits off screen). */
@@ -249,7 +266,7 @@
       '<button type="button" class="now-btn now-off" data-act="off" aria-label="Turn the radio off" title="Off">&#10005;&#xFE0E;</button>' +
       '</div>' +
       /* Owner, Dec 4, 2026 (question 3, option 1): the YouTube Music app link lives under "More", not as its own button. */
-      '<div class="dock-more" id="hmx-more" hidden>' + (POPOUT ? '' : '<button type="button" class="dock-more-link dock-pop">&#10697;&#xFE0E; Pop out (tap once in the new window to start)</button><span class="dock-more-note">Keeps playing after you leave HeavyMusix. Browsers need one tap in a new window before it can play sound.</span>') + '<a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Best for the car: open it there and press Play, not Shuffle (YouTube\'s shuffle bunches bands together; our order keeps them spaced). Playing with the screen off needs YouTube Premium.</span></div>' +
+      '<div class="dock-more" id="hmx-more" hidden>' + (POPOUT ? '' : '<button type="button" class="dock-more-link dock-pop">&#10697;&#xFE0E; Pop out (tap once in the new window to start)</button><span class="dock-more-note">Plays in its own small window while that window is on your screen. Browsers need one tap in a new window before it can play sound.</span>') + '<a class="dock-more-link" href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">&#9835;&#xFE0E; Listen in the YouTube Music app &#8599;&#xFE0E;</a><span class="dock-more-note">Best for the car: open it there and press Play, not Shuffle (YouTube\'s shuffle bunches bands together; our order keeps them spaced). Playing with the screen off needs YouTube Premium.</span></div>' +
       '<div class="dock-video"><div id="hmx-yt"></div></div>';
     d.addEventListener('click', function(e){
       if (e.target.closest('.dock-pop')){ openPopout(); return; }
@@ -919,7 +936,7 @@
     if (r) r.innerHTML = '<button class="playcover" type="button" onclick="startRadio()">' +
       '<span class="pc-kicker">Playing in its own window</span>' +
       '<span class="pc-title">HeavyMusix <em>Radio</em></span>' +
-      '<span class="pc-cta">The radio opened in a small window. Browse anywhere on the web and it keeps rolling until you close it.</span></button>';
+      '<span class="pc-cta">The radio opened in a small window. Keep it open on your screen. If you minimize it, the music pauses.</span></button>';
     return true;
   }
   function runCmd(m){
