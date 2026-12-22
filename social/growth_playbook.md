@@ -44,6 +44,10 @@ Judge every change by site visits and email sign-ups, not likes.
 3. Every caption: one clear reason to tap through (listen free 24/7, Arizona shows this week,
    the band's page). Instagram: max 5 hashtags, specific first. Tag bands only with
    "ig_ok": true.
+   Radio hook (owner, Dec 21, 2026, "Great"): when a post or clip points to the radio, use
+   the home page promise "Free. No sign-up. Just press play." (in the caption or the end
+   card), so the post and the site say the same thing. For bands, the matching line is
+   "Get heard free. Never exclusive." Vary the rest of the wording so it never reads as spam.
 4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
    evening slot.
 5. Report what changed and why in the daily email, owner's actions first.
