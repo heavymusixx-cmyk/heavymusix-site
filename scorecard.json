@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 00:16 Arizona",
+ "updated": "2026-12-22 00:28 Arizona",
  "summary": {
   "visitors_last_7_days": 88,
   "listening_hours_last_7_days": 0,
@@ -34,7 +34,7 @@
     "now": 5
    },
    "youtube_views": {
-    "now": 1443
+    "now": 1348
    },
    "email_subscribers": {
     "now": 2
@@ -52,16 +52,16 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 5,
-    "views": 1491,
+    "views": 1486,
     "interactions": 22,
-    "views_per_post": 298.2,
+    "views_per_post": 297.2,
     "interactions_per_post": 4.4
    },
    "type:history": {
     "posts": 5,
-    "views": 1366,
+    "views": 1364,
     "interactions": 18,
-    "views_per_post": 273.2,
+    "views_per_post": 272.8,
     "interactions_per_post": 3.6
    },
    "platform:instagram": {
@@ -73,9 +73,9 @@
    },
    "type:shows": {
     "posts": 17,
-    "views": 300,
+    "views": 297,
     "interactions": 11,
-    "views_per_post": 17.6,
+    "views_per_post": 17.5,
     "interactions_per_post": 0.65
    },
    "type:email": {
@@ -117,13 +117,13 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1345,
+    "views": 1343,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 119,
+    "views": 117,
     "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
     "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
    },
@@ -193,7 +193,7 @@
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 5,
-   "youtube_views": 1443,
+   "youtube_views": 1348,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
