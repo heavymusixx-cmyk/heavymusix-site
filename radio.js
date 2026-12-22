@@ -540,7 +540,7 @@
   }
   document.addEventListener('click', function(e){
     if (!e.target.closest) return;
-    var lv = e.target.closest('#hmx-now .hmx-tick');   // a tap anywhere on the scroll plays the radio (or shows the player)
+    var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
       if (mode && player){   // already playing here: bring the player back to normal size and make sure it plays
         try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (x) {}

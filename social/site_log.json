@@ -2,6 +2,18 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Every page: the 'Work in progress' bar is now 'Free 24/7 metal radio. Press play.' and a tap starts the radio",
+   "Menu: Shop (coming soon) taken out until there is something to buy",
+   "For bands: Radio Show spot now says 'Once the show starts'; Handbook line removed",
+   "About: 'One day: shows and a label' line removed"
+  ],
+  "why": "Owner: 'Yes make the changes. Nice job'. Only promise what people can use now, and point every page at the radio.",
+  "undo": "git revert the 'Site: only promise what works now' commit",
+  "check_next": "Radio listeners from pages other than home"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "For bands: removed the Bloodline merch button and fold-out",
    "About: removed the Bloodline section and mentions",
    "Bloodline parked in CLAUDE.md so no robot puts it back"
