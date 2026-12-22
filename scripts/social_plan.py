@@ -182,6 +182,17 @@ def _tip(day):
     if not tips:
         return None
     t = tips[day.toordinal() * 3 % len(tips)]   # a different tip each day it is used
+    # Question first (owner, Dec 21, 2026): the band's real question is the hook, the tip is the answer.
+    try:
+        q = json.load(open("social/tip_questions.json")).get(t["id"], "")
+    except Exception:
+        q = ""
+    if q:
+        return {"kicker": "Bands ask", "big": clip(q, 70), "body": t["title"] + ". " + first_sentence(t["text"], 200),
+                "hook": "🎸 " + q, "text": f"{q}\n\nAnswer: {t['title']}.\n\n{clip(t['text'], 330)}",
+                "ask": "Bands: what's your question? Drop it below and we'll answer it 👇", "page": "series.html",
+                "more": "Three new free tips for bands every day on heavymusix.com",
+                "tags": TAGS + " #bandlife #musicbusiness #unsignedbands"}
     return {"kicker": "Tip for bands", "big": clip(t["title"], 60), "body": first_sentence(t["text"], 230),
             "hook": "🎸 TIP FOR BANDS 🎸", "text": f"Tip for bands: {t['title']}\n\n{clip(t['text'], 330)}",
             "ask": "Bands: what's the best advice you ever got? 👇", "page": "series.html",

@@ -51,6 +51,11 @@ Judge every change by site visits and email sign-ups, not likes.
    Same lines in video auto-posts (owner, Dec 21, 2026: "Could for video auto posts too"): the
    radio and Got a band? promos in scripts/social_plan.py carry them on screen and in the caption.
    Never promise a band airplay (Heavy reviews every band first). Vary the rest of the wording so it never reads as spam.
+   Question-first tips (owner, Dec 21, 2026: "do what you think is best"): tip posts and
+   videos open with the question a band would really ask (social/tip_questions.json, by tip
+   id; kicker "Bands ask"), and the tip is the answer. Indie-artist educators on Instagram
+   get 100K-800K views with this format. Every new tip in tips.js gets a question line too;
+   questions only, the facts stay in tips.js. Real questions from comments can become new tips.
 4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
    evening slot.
 5. Report what changed and why in the daily email, owner's actions first.
