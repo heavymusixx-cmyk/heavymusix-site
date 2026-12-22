@@ -556,6 +556,12 @@
   }
   document.addEventListener('click', function(e){
     if (!e.target.closest) return;
+    if (e.target.closest('.hdrsearch')){   // search icon beside Menu (owner OK'd, Dec 22, 2026): opens the menu with the cursor in search
+      var hs = document.querySelector('header.site'), tg = hs && hs.querySelector('.navtoggle');
+      if (hs && tg && !hs.classList.contains('open')) tg.click();
+      setTimeout(function(){ var i = document.querySelector('header.site nav.main .navfind input'); if (i) i.focus(); }, 60);
+      return;
+    }
     if (e.target.closest('#hmx-actplay')){
       if (mode && player) togglePlay();
       else if (!POPOUT && popoutAlive()) tellPopout({cmd: 'show'}, function(){ window.hmxPlayRadio(); });

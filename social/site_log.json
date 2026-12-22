@@ -2,6 +2,16 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "News page in Style C: filters are spaced capitals with an underline on the chosen one, 'Site' and 'Coming soon' filters removed, stories are calm rows with bone titles and small red labels; every label (Tours, News...) on the site lost its box",
+   "Search icon beside Menu on every page: opens the menu with the cursor in the search box",
+   "Two unused fonts no longer load on any page (faster)"
+  ],
+  "why": "Owner OK'd suggestions 1-3.",
+  "undo": "git revert the 'News Style C, search icon, fonts' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Stage lights and crowd back behind the top section (full on home, softer on other pages)",
    "Sweep fixes: newsletter.html#join anchor now exists (531 links pointed to it), pop-out player page has a heading for screen readers, sign-up spam trap labeled"
   ],

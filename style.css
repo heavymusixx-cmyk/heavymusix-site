@@ -1460,3 +1460,24 @@ section.hero>.wrap{position:relative;z-index:1}
 .hm-stage.lite b{opacity:.7}
 body.home section.hero.hm-hero{padding-bottom:110px !important}
 @media (max-width:640px){body.home section.hero.hm-hero{padding-bottom:64px !important}}
+/* Search icon beside Menu (owner OK'd, Dec 22, 2026) */
+header.site .hdrsearch{grid-area:menu;justify-self:start;margin-left:112px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:none;color:var(--bone);cursor:pointer}
+header.site .hdrsearch svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8}
+header.site .hdrsearch:hover,header.site .hdrsearch:focus-visible{color:var(--blood-text)}
+header.site .hdrsearch:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+@media (max-width:699px){header.site .hdrsearch{margin-left:96px}}
+/* News page in Style C (owner OK'd, Dec 22, 2026): filters as spaced capitals, stories as calm rows */
+.newsfind .tagbtns{gap:4px 22px;margin-top:18px;padding-bottom:4px;border-bottom:1px solid var(--hair)}
+.tagbtn{border:0 !important;border-bottom:2px solid transparent !important;background:none !important;color:var(--bone) !important;padding:10px 0 8px !important;font:600 12px/1 var(--text) !important;letter-spacing:.2em;text-transform:uppercase;min-height:44px}
+.tagbtn.on,.tagbtn:hover,.tagbtn:focus-visible{color:var(--blood-text) !important;border-bottom-color:currentColor !important}
+.newsfind .hsearch input{background:transparent;border:0;border-bottom:1px solid var(--bone);border-radius:0}
+.newsfind .hsearch button{border:0;border-radius:0;font:700 12px/1 var(--text);letter-spacing:.18em;text-transform:uppercase}
+#newslist article.post{padding:20px 0 !important;margin:0 !important}
+#newslist article.post .tag{border:0 !important;padding:0 !important;background:none !important;font:600 11px/1 var(--text) !important;letter-spacing:.2em !important;text-transform:uppercase !important;color:var(--blood-text) !important}
+#newslist article.post .date{font-size:13px;margin:6px 0 4px;color:var(--bone-dim)}
+#newslist article.post h2{margin:4px 0 8px;font-family:var(--display);font-size:clamp(22px,2.4vw,28px);line-height:1.15}
+#newslist article.post h2 a{color:var(--bone);text-decoration:none}
+#newslist article.post h2 a:hover,#newslist article.post h2 a:focus-visible{color:var(--blood-text);text-decoration:underline;text-underline-offset:4px}
+#newslist article.post p{color:var(--bone-dim);margin:0}
+#newslist article.post .post-art{border:0 !important}
+.tag{box-shadow:none !important;padding:0 !important;background:none !important;font:600 11px/1 var(--text) !important;letter-spacing:.2em !important;text-transform:uppercase !important;color:var(--blood-text) !important}
