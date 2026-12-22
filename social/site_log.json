@@ -2,6 +2,14 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Which metal band are you? quiz taken off the site: page, every menu, sitemap and the update list for the fan email; old links go to the home page"
+  ],
+  "why": "Owner said go: results missed twice, and it did not send people to the radio, shows or email.",
+  "undo": "git revert the 'Site: quiz removed' commit (last full version at 7d4ceade)"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Quiz: Deftones removed as a result"
   ],
   "why": "Owner: 'Remove it. I'm not a Deftones fan'",
