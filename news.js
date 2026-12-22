@@ -7,6 +7,29 @@
 var NEWS = [
   {
     date: "2026-12-22",
+    tag: "Releases",
+    title: "Manntra fire off \"Iron Storm\" video before their new album \"Wild Hunt\" lands on Christmas Day",
+    text: [
+      "Santa's sleigh is getting a battle escort. Croatian folk metal crew Manntra have dropped a video for \"Iron Storm\", the fourth and last single before their new album \"Wild Hunt\" arrives on Friday, December 25, via Napalm Records.",
+      "\"Iron Storm\" opens the album and will open their live sets too: a fast, pounding ride through history, from the barbarian raids on Rome to the birth of nations, with big riffs, driving drums and traditional sounds woven into the heavy parts.",
+      "The album has company: Fabienne Erni of Eluveitie sings on the title track, In Extremo join on \"Name The Liar\", Ambre Vourvahis of Xandria is on \"Zara\", and MetaKlapa bring traditional vocals to the Croatian-language \"Valovi\". The double-CD version adds a bonus live disc recorded at Wacken 2026.",
+      "Right after Christmas the band rejoin the Eisheilige Nacht tour with Subway To Sally for five more German shows, December 26 to 30, then play Pirates & Vikings Open Air (May 21) and Amphi Festival in Cologne (July 24). A 12-date \"Wild Hunt\" headline tour through Germany, Switzerland and Austria follows from November 2027 into January 2028.",
+      "Source: Atom Splitter PR, Chaoszine"
+    ]
+  },
+  {
+    date: "2026-12-22",
+    tag: "Releases",
+    title: "Leipzig trio blacktoothed share \"Dead Ends Meet\", the last single before \"Feral Bloom\" on January 15",
+    text: [
+      "German heavy hitters blacktoothed have one more for you before the album drops. \"Dead Ends Meet\" is out now with a visualizer, the final single ahead of their new album \"Feral Bloom\", due January 15, 2027, via Arising Empire.",
+      "It is one of the trio's most personal songs yet: crushing riffs and screams set against haunting clean melodies, about going numb, feeling like you don't belong anywhere, and wanting to feel something again. If that hits close to home, reach out to someone. The pit is a family, and so is this one.",
+      "The Leipzig band built their name with the albums \"JULI\" (2022) and \"Headway\" (2025), shared stages with Bad Omens, Polaris, The Ghost Inside, The Amity Affliction and Annisokay, and played Impericon Festival and Summer Breeze Open Air.",
+      "Source: Atom Splitter PR, Ghost Cult"
+    ]
+  },
+  {
+    date: "2026-12-22",
     tag: "News",
     title: "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away",
     text: [

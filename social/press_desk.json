@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-22",
+    "stories_added": [
+      {
+        "title": "Manntra fire off \"Iron Storm\" video before their new album \"Wild Hunt\" lands on Christmas Day",
+        "link": "https://heavymusix.com/news/2026-12-22-manntra-fire-off-iron-storm-video-before-their-new-album-wil.html",
+        "from": "Atom Splitter PR",
+        "checked": "Chaoszine (Dec 22) confirms album date Dec 25 via Napalm, fourth single/opener, guests, bonus Wacken live CD, Eisheilige Nacht dates, 2027 festivals and the 12-date 2027-28 headline tour; tour also listed on regioactive.de. Track count left out (release lists 10, Chaoszine says 11). Tour dates not added to world_shows.json (not yet on the band's own site; no posted ages); left for the world-shows task.",
+        "decision_test": "True, checked, real metal band and real musicians, no money or deal involved."
+      },
+      {
+        "title": "Leipzig trio blacktoothed share \"Dead Ends Meet\", the last single before \"Feral Bloom\" on January 15",
+        "link": "https://heavymusix.com/news/2026-12-22-leipzig-trio-blacktoothed-share-dead-ends-meet-the-last-sing.html",
+        "from": "Atom Splitter PR",
+        "checked": "Apple Music pre-release page (Jan 15, 2027, Arising Empire) and Ghost Cult (Leipzig trio, JULI 2022, Headway 2025, tour mates, festivals).",
+        "decision_test": "True, checked, rising band news fans can use; no money or deal involved."
+      }
+    ],
+    "skipped": [
+      {
+        "item": "Bandsintown year-in-review, YouTube, GitHub, vendor and legal emails",
+        "why": "Not press releases."
+      },
+      {
+        "item": "FAUN / Napalm Records (Dec 21)",
+        "why": "Already skipped Dec 21: folk ballad, not metal."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4 (Heavy Psych Sounds Booking, two emails incl. a Vienna venue correction)",
+        "why": "Not yet on the band's site or in independent press; retry tomorrow."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds: new album spring 2027, presale + first track Jan 13, early catalogue reissues (Heavy Psych Sounds Records)",
+        "why": "No second source yet (band channels or press); retry tomorrow."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: Atom Splitter PR was already thanked Dec 21 (one per sender per week)."
+    ]
+  },
+  {
     "date": "2026-12-21",
     "stories_added": [
       {
@@ -11,11 +54,19 @@
       }
     ],
     "skipped": [
-      {"item": "FAUN sign with Napalm Records, new single 'Winter' + 2027 US/Canada and Europe tours (Atom Splitter PR)", "why": "Medieval folk ballad, not metal; not a fit for a metal news story."},
-      {"item": "Press-list confirmations (Atom Splitter PR, Rajko Dolhar)", "why": "Not releases; already thanked by an earlier run."}
+      {
+        "item": "FAUN sign with Napalm Records, new single 'Winter' + 2027 US/Canada and Europe tours (Atom Splitter PR)",
+        "why": "Medieval folk ballad, not metal; not a fit for a metal news story."
+      },
+      {
+        "item": "Press-list confirmations (Atom Splitter PR, Rajko Dolhar)",
+        "why": "Not releases; already thanked by an earlier run."
+      }
     ],
     "waiting_for_confirmation": [],
     "needs_heavy": [],
-    "thank_yous": ["Atom Splitter PR (press@atomsplitterpr.com), Zoltan Bathory story"]
+    "thank_yous": [
+      "Atom Splitter PR (press@atomsplitterpr.com), Zoltan Bathory story"
+    ]
   }
 ]
