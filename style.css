@@ -877,6 +877,8 @@ body:not(.az) section.hero.ab-hero{min-height:0;padding-bottom:130px}
 .hm-mini .playcover .pc-tri{margin-left:4px;border-width:11px 0 11px 18px}
 .hm-playlabel{font:800 17px/1.2 var(--text);font-stretch:80%;letter-spacing:.02em}
 /* Car tip under the home player (owner, Dec 7, 2026: "listen in their cars or wherever"). */
+.hm-playlabel{cursor:pointer}
+.hm-playlabel small{display:block;margin-top:3px;font:600 13px/1.2 var(--text);font-stretch:100%;letter-spacing:0;color:var(--bone-dim)}
 .hm-cartip{margin:10px 0 0;font-size:15px;line-height:1.45;color:var(--bone-dim)}
 .hm-cartip a{color:var(--bone);text-underline-offset:3px}
 .hm-cartip a:focus-visible{outline:3px solid var(--blood-text);outline-offset:2px}

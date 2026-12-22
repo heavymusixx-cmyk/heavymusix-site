@@ -2,6 +2,16 @@
  {
   "date": "2026-12-21",
   "changed": [
+   "Home: the Play button now carries one plain promise under it ('Free. No sign-up. Just press play.'), and the words 'Play HeavyMusix Radio' start the radio too (before, only the round button did)",
+   "Home: the car tip is shorter (one line on computers, two on phones), so the Play button stands out more (style.css v137)"
+  ],
+  "why": "Owner shared a competitor's page on Dec 21 and liked the idea of one clear promise and one clear action up top ('Go do it', 'It passes our decision process'). Radio listeners were 0 on Dec 20 while the home page was our top page. Decision test: true (radio is free, no sign-up), professional, good for fans and bands, costs nothing, no money angle.",
+  "undo": "git revert the 'Site: one promise on the Play button' commit",
+  "check_next": "radio listeners and home page plays over the next 3 days"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
    "Home page downloads the 700 KB band list and the song list once instead of three times (Band of the day, Unsigned picks and the radio now share one copy; radio.js v80). Home page weight in testing: 3.3 MB down to 1.7 MB"
   ],
   "why": "Render check: index.html fetched show/bands.json and show/catalog.json 3 times each. The home page is our #1 page (8 of 28 visitors on Dec 20, most from Facebook on phones), so a lighter, faster first screen keeps more of them. Decision test: legal, professional, good for fans on slow phones and data plans, adds speed, no cost, no money angle.",
