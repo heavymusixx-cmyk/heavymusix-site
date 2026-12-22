@@ -47,7 +47,10 @@ Judge every change by site visits and email sign-ups, not likes.
    Radio hook (owner, Dec 21, 2026, "Great"): when a post or clip points to the radio, use
    the home page promise "Free. No sign-up. Just press play." (in the caption or the end
    card), so the post and the site say the same thing. For bands, the matching line is
-   "Get heard free. Never exclusive." Vary the rest of the wording so it never reads as spam.
+   "You make the music. We pick by the music alone, never for money. Free, never exclusive."
+   Same lines in video auto-posts (owner, Dec 21, 2026: "Could for video auto posts too"): the
+   radio and Got a band? promos in scripts/social_plan.py carry them on screen and in the caption.
+   Never promise a band airplay (Heavy reviews every band first). Vary the rest of the wording so it never reads as spam.
 4. Put the most shareable item of the day (history, a hidden-gem band, a big show) in the
    evening slot.
 5. Report what changed and why in the daily email, owner's actions first.
