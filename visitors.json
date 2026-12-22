@@ -211,5 +211,83 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "all_visitors": 13,
+  "heavymusix_visitors": 13,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 5
+   },
+   {
+    "path": "/metal-shows.html",
+    "title": "Metal shows near you, worldwide: 930 upcoming concerts | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/news/2026-12-21-soulfly-book-a-35-date-spring-2027-us-tour-with-nailbomb-and.html",
+    "title": "Soulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/series.html",
+    "title": "Band Survival Kit | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {},
+  "follow_taps": {},
+  "song_shares": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 6
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 2
+   },
+   {
+    "name": "Facebook",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 24
+   },
+   {
+    "name": "Ireland",
+    "visitors": 3
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
+   }
+  ]
  }
 ]
