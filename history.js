@@ -251,5 +251,11 @@ var HISTORY = {
     {year: 1977, type: "Born", text: "Jari Mäenpää is born in Helsinki, Finland. He sang and played guitar in Ensiferum from 1996 to 2004, then poured everything into his own band, Wintersun.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 1987, type: "Event", text: "Mötley Crüe bassist Nikki Sixx overdoses on heroin and is declared dead before being revived. The night later shaped his book \"The Heroin Diaries\" and his band Sixx:A.M.", band: "", source: "I Love Heavy Metal Radio, Loudwire"},
     {year: 2012, type: "Remembering", text: "Mike Scaccia, guitarist of Rigor Mortis and Ministry, is pronounced dead just after midnight at 47, after collapsing onstage at The Rail Club in Fort Worth, Texas, during Bruce Corbitt's 50th birthday show.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
+  ],
+  "12-24": [
+    {year: 1945, type: "Born", text: "Ian Fraser \"Lemmy\" Kilmister is born in Stoke-on-Trent, England, on Christmas Eve. He grew up partly in North Wales, then founded Motörhead and led it on bass and vocals until his death in 2015.", band: "", source: "I Love Heavy Metal Radio, Dictionary of Welsh Biography"},
+    {year: 1973, type: "Born", text: "Grutle Kjellson is born in Sveio, Norway. He co-founded Enslaved with guitarist Ivar Bjørnson in 1991 and has sung and played bass on every album since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1990, type: "Event", text: "Iron Maiden release \"Bring Your Daughter... to the Slaughter\" as a single in the UK. Despite a BBC Radio 1 ban, it enters the UK chart at No. 1 six days later, the band's only UK chart-topper.", band: "iron-maiden", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 2000, type: "Album", text: "Within Temptation release their second album, \"Mother Earth\", in the Netherlands. The rest of Europe got it in August 2001, and it became the Dutch band's breakthrough.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
   ]
 };

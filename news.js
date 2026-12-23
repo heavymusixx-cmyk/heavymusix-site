@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-23",
+    tag: "News",
+    title: "Wacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on June 19",
+    text: [
+      "Wacken Metal Battle USA, the contest that sends one unsigned, independent American metal band to play Wacken Open Air in Germany, has posted its 2027 battle schedule. The first rounds start in January in the Pacific Northwest: Portland at Dante's on January 16 and Seattle at the Funhouse on January 23.",
+      "From there the battles spread across the country. Southern California runs rounds at Stages (Orange County, LA and the Inland Empire) and in San Diego, Las Vegas gets a round at the Dive Bar on April 3, and the Southwest regional final is May 8 at Stages. Madison, Wisconsin, Tampa, Atlanta, New York and Wilmington, Delaware also host rounds, while the Bay Area and the Texas cities (Austin, Houston, Dallas and San Antonio) are still to be dated. There is no Arizona round on the schedule so far, so the closest stops for Arizona bands are Las Vegas and Southern California.",
+      "The regional winners meet in the national final on June 19 at The Brass Mug in Tampa, Florida, during Tampa Metal Meeting 2027. The winning band plays Wacken Open Air, July 28 to 31, 2027, with VIP camping and $1,000 toward flights to Germany, and goes up against the national champions from other countries.",
+      "Source: Metal Insider, Wacken Metal Battle USA"
+    ]
+  },
+  {
     date: "2026-12-22",
     tag: "Releases",
     title: "Manntra fire off \"Iron Storm\" video before their new album \"Wild Hunt\" lands on Christmas Day",
