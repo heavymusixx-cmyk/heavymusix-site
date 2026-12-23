@@ -815,7 +815,7 @@
     if (e.data === 1 && mode && mode.kind === 'radio') savePos(radioIndex());
     if (e.data === 1) nowPlaying();
     syncControls();
-    if (e.data === 1){ errors = 0; var r = document.querySelector('#hmx-dock .dock-resume'); if (r) r.remove(); }
+    if (e.data === 1){ errors = 0; tapHint(false); }
     if (e.data !== 0 || !mode) return;               // 0 = ended
     if (mode.kind === 'song'){ if (mode.then === 'radio') playRadio(); else startDefault(); return; }
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
@@ -868,35 +868,32 @@
   function forget(){ try { sessionStorage.removeItem(KEY); localStorage.removeItem(KEY); } catch (x) {} }
   setInterval(remember, 4000);
   window.addEventListener('pagehide', remember);
-  function showResume(){
-    var box = document.querySelector('#hmx-dock .dock-video'); if (!box || box.querySelector('.dock-resume')) return;
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'dock-resume'; b.innerHTML = '&#128266;&#xFE0E; Tap anywhere to start the radio';
-    b.addEventListener('click', function(){ autoMuted = true; soundOn(); try { player.playVideo(); } catch (x) {} b.remove(); });
-    box.appendChild(b);
+  /* When the phone won't let the music start by itself (iPhones above all: only a tap on YouTube's own video counts),
+     say so in plain words UNDER the video and leave the video free to tap. Never start muted: before Dec 23, 2026 the
+     player went silent here and hid the message, so fans pressed Listen free and heard nothing (owner: "No music played").
+     The line goes away by itself once a song plays with sound. */
+  function tapHint(on){
+    var d = dock(), h = d && d.querySelector('.dock-hint');
+    if (!on){ if (h) h.remove(); return; }
+    if (!d || h) return;
+    h = document.createElement('p'); h.className = 'dock-hint'; h.setAttribute('role', 'status');
+    h.innerHTML = '<b>Tap &#9654;&#xFE0E; on the video to start the music.</b> Still quiet? <a href="https://music.youtube.com/playlist?list=' + PL + '" target="_blank" rel="noopener">Open it in YouTube Music</a>';
+    d.appendChild(h);
+    gcEvent('play-blocked');
   }
-  /* Browsers only allow sound to start on its own right after a click on the SAME page. When they block it
-     (a new pop-out window, some phones), start the music muted, which is always allowed, and turn the sound on
-     at the fan's very next tap or key press anywhere. */
-  var autoMuted = false;
-  function soundOn(){
-    if (!autoMuted || !player) return;
-    autoMuted = false;
-    try { player.unMute(); player.playVideo(); } catch (x) {}
-    var b = document.querySelector('#hmx-dock .dock-resume'); if (b) b.remove();
-  }
-  ['pointerdown', 'keydown', 'touchstart'].forEach(function(ev){ document.addEventListener(ev, soundOn, true); });
   function checkStarted(){
     clearTimeout(checkStarted._t);
-    checkStarted._t = setTimeout(function(){
-      try {
-        var st = player.getPlayerState();
-        if (st === 1 || st === 3) return;
-        autoMuted = true;
-        player.mute(); player.playVideo();
-        showResume();
-      } catch (x) {}
-    }, 1800);
+    var tries = 0;
+    (function look(){
+      checkStarted._t = setTimeout(function(){
+        if (!mode || !player || djPlaying()) return;
+        var st = -1; try { st = player.getPlayerState(); } catch (x) {}
+        if (st === 1){ tapHint(false); return; }
+        if (st === 2) return;   // the fan paused it
+        if (st === 3 && tries++ < 2){ look(); return; }   // still loading: give it a moment
+        tapHint(true);
+      }, 2200);
+    })();
   }
   function resumeIfPlaying(){
     var st = null;

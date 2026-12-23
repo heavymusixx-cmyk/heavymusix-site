@@ -34,8 +34,11 @@ jobs:
         id: click
         continue-on-error: true
         run: |
+          set +e
           pip install --quiet playwright
-          python scripts/click_test.py https://heavymusix.com
+          python scripts/click_test.py https://heavymusix.com; a=$?
+          python scripts/build_pages.py > /dev/null; python scripts/radio_test.py .; r=$?   # does Listen free make sound (Dec 23, 2026)
+          exit $((a + r))
       - name: Open or update the alert
         if: steps.check.outcome == 'failure' || steps.click.outcome == 'failure'
         env:

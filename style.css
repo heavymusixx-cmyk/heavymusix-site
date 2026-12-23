@@ -199,8 +199,8 @@ ul.az-list a{color:inherit;font-weight:800;font-size:20px}
 @media (max-width:600px){.az-panel{padding:16px 18px}}
 
 /* Resume after refresh */
-#hmx-dock .dock-resume{position:absolute;inset:0;z-index:2;border:0;padding:12px;background:rgba(0,0,0,.82);color:#fff;font:800 24px/1.2 var(--text);cursor:pointer;text-wrap:balance}
-#hmx-dock .dock-resume:hover,#hmx-dock .dock-resume:focus-visible{background:rgba(var(--glow-deep),.9)}
+#hmx-dock .dock-hint{margin:0;padding:10px 12px;background:#0b0a0a;border-top:2px solid var(--blood);color:#fff;font:400 15px/1.35 var(--text)}
+#hmx-dock .dock-hint a{color:#fff;text-decoration:underline}
 
 /* Pop-out player window (player.html) */
 body.popout{margin:0;background:#000;overflow:hidden}
