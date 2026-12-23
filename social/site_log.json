@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Titles, headings and section names now use New Rocker (owner picked sample 3); logo and body text unchanged; sizes stay one step larger"
+  ],
+  "why": "Owner, Dec 22, 2026: '3'",
+  "undo": "delete the 'Title lettering' block at the end of style.css",
+  "check_next": ""
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Lettering put back to the original fonts and colors (the white/bold and clean-title change is undone)",
    "Everything one size larger: body text, small capital labels, menu, page links and titles; slogan stays on one line on phones"
   ],

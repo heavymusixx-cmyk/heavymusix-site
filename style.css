@@ -1281,7 +1281,7 @@ header.site .followbtn:hover,header.site .followbtn:focus-visible{background:#d1
 /* =====================================================================================================
    STYLE C, "Quiet and black" (owner, Dec 22, 2026: "Do style c", "I like the style go with it now and
    incorporate it into the site with skins"). Plain dark ground, hairlines instead of boxes, letter-spaced
-   capitals for everything you tap, Pirata One for titles, one red button per screen. The skins still set
+   capitals for everything you tap, New Rocker for titles (owner picked it Dec 22, 2026), one red button per screen. The skins still set
    the accent colors (--blood, --blood-text, --bone) and the holiday page tint (--page) and garland.
    Mockups: https://claude.ai/artifact/9ZjEc6pVc221U7AW4vLA9s (style C).
    ===================================================================================================== */
@@ -1552,3 +1552,8 @@ footer.site .footlinks a,footer.site .footlinks .linkbtn{font-size:13.5px}
   body.home .hm-hero h1.compact{font-size:36px !important}
 }
 @media (max-width:360px){header.site .topnav a{font-size:12.5px !important}}
+
+/* Title lettering (owner, Dec 22, 2026: picked "3" of three samples): New Rocker for every title, heading and section
+   name; still metal, easier to read. The logo and body text are unchanged. */
+:root,html[data-skin]{--display:"New Rocker","Pirata One",Georgia,serif !important}
+h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"New Rocker","Pirata One",Georgia,serif !important}
