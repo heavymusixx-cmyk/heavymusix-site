@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Readability: all text white and bolder; small capital labels bigger with less letter-spacing; titles, headings and tile names in a clean bold face (the metal lettering stays only in the logo)"
+  ],
+  "why": "Owner, Dec 22, 2026: 'Lettering just a little clearer ... Hurts to read', 'white bold', 'the wording is rough', 'Both'",
+  "undo": "delete the two 'Readability' and 'Titles in a clean bold face' blocks at the end of style.css",
+  "check_next": "Owner feedback"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "'Your city' on the shows page and the home 'Your metal shows' card is now a type-to-search box with a drop-down (same look as the site search): type a city, state or country, tap the city"
   ],
   "why": "Owner asked, Dec 22, 2026: 'Instead of pick your city, search like the others searches as drop down and type in'; 336 cities is too long to scroll",

@@ -1527,3 +1527,28 @@ ul.morenews li>strong a{text-decoration:none !important}
 .wpick label{display:block;margin-bottom:2px}
 .wpick .csearch{margin:4px 0 0;max-width:560px}
 .wpick .navsugg{max-width:560px;width:100%}
+
+/* Readability (owner, Dec 22, 2026: "Lettering just a little clearer on site ... Hurts to read", "white bold"):
+   text is white and bolder, small capital labels are bigger with less spacing, nothing is dim gray. Colors stay with the skins. */
+:root,html[data-skin]{--bone:#fbf8f1 !important;--bone-dim:#e9e4d8 !important}
+body{font-weight:500;color:var(--bone)}
+p,li,dd,td,.muted,.small,.hm-free,.joinfine,.navsugg button span,.navsugg a span{color:var(--bone-dim) !important;font-weight:500}
+h1,h2,h3{color:#fff !important}
+strong,b{font-weight:800}
+header.site .brand-tag{font-size:13px !important;font-weight:700 !important;letter-spacing:.08em !important;color:var(--bone-dim) !important}
+header.site .topnav a,header.site .navtoggle::after{font-size:14px !important;font-weight:800 !important;letter-spacing:.1em !important}
+.kicker{font-size:13px !important;font-weight:800 !important;letter-spacing:.12em !important}
+.hmx-tick .tick-label{font-size:12px !important;font-weight:800 !important;letter-spacing:.1em !important}
+#hmx-now .hmx-tick{font-weight:700}
+.btn,.hero .btn,body section:not(.hero) .btn,.joinrow button,.joinbtn,nav.main .navfind button,#hmx-acts .acts-txt b,.playcover.pc-c .pc-cta{font-weight:800 !important;letter-spacing:.1em !important}
+.tile-name,.go-tiles .tile-name,body.home .tile-name{font-weight:800 !important;letter-spacing:.08em !important}
+nav.main .navh,.joinform label{font-size:13px !important;font-weight:800 !important;letter-spacing:.12em !important;color:var(--bone-dim) !important}
+nav.main .navgrp a,nav.main .navgrp a:link{font-weight:600 !important;color:var(--bone) !important}
+footer.site .footlinks a,footer.site .footlinks .linkbtn{font-size:13px;font-weight:800;letter-spacing:.1em}
+@media (max-width:699px){header.site .brand-tag{font-size:11.5px !important;letter-spacing:.05em !important}header.site .topnav a{font-size:13px !important;letter-spacing:.06em !important}}
+@media (max-width:360px){header.site .topnav a{font-size:12px !important;letter-spacing:.03em !important}}
+/* Titles in a clean bold face (owner, Dec 22, 2026: "the wording is rough" ... "Both"): the jagged metal lettering stays only
+   in the logo artwork; every title, heading and tile name is clean, bold and white. */
+:root,html[data-skin]{--display:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif !important}
+h1,h2,h3,h4,.hm-tile summary,.tile-name{font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif !important;font-weight:800 !important;letter-spacing:-.01em;font-stretch:normal !important}
+h1{line-height:1.1 !important}
