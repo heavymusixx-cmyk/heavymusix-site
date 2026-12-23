@@ -1,0 +1,64 @@
+name: "Owner: add band's top songs"
+
+# Runs ONLY on Heavy's direct order (owner, Dec 23, 2026: "I'm overwriting right now ... Add to playlist and add to
+# the page"). Robots never add songs to HeavyMusix Radio on their own. Finds the band's most-played songs on YouTube
+# Music (from one of its songs already on the radio) and adds them to HeavyMusix Radio. Run once with apply off to
+# see the list, then with apply on. Each add costs 50 of YouTube's 10,000 daily units.
+on:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Video id of one of the band's songs already on the radio"
+        required: true
+      count:
+        description: "How many songs to add"
+        default: "5"
+      apply:
+        description: "Add them (true) or only list them (false)"
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi
+      - name: Sign in as HeavyMusix (from the YT_TOKEN secret)
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
+          printf '%s' "$YT_TOKEN" > rotator/token.json
+      - name: Find (and add) the band's top songs
+        env:
+          SEED: ${{ github.event.inputs.seed }}
+          COUNT: ${{ github.event.inputs.count }}
+          APPLY: ${{ github.event.inputs.apply }}
+        run: |
+          N=$(( ${COUNT:-5} > 15 ? 15 : ${COUNT:-5} ))
+          if [ "$APPLY" = "true" ]; then python rotator/owner_add.py --seed "$SEED" --count $N --apply
+          else python rotator/owner_add.py --seed "$SEED" --count $N; fi
+      - name: Remove the sign-in file
+        if: always()
+        run: rm -f rotator/token.json rotator/client_secret.json
+      - name: Save the log
+        if: always()
+        run: |
+          git config user.name "HeavyMusix Playlist Bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          [ -f rotator/owner_adds.json ] && git add rotator/owner_adds.json || true
+          if git diff --cached --quiet; then echo "Nothing to save."; else
+            git commit -m "Owner-ordered radio adds $(date -u '+%F')"
+            git pull --rebase
+            git push
+          fi
