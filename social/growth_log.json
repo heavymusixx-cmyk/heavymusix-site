@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-23",
+  "change": "New pitch in every auto-post caption, video end card, picture card, YouTube Short description, Facebook first comment, Bluesky card and the YouTube channel description: 'Tired of searching for metal? We put it all in one place' replaces 'Free metal radio 24/7'. Also: Dec 23 and 24 Iron Maiden posts link to the Iron Maiden page (it has a Listen button) instead of a history page; Dec 24 posts hand-written (Maiden's banned No. 1, Lemmy's Christmas Eve birthday); false band tags fixed ('until his death' tagged #Death).",
+  "why": "Heavy's own reason for building it (Dec 22). 'Free metal radio' alone competes with every music app; promos on it got 5-30 views. He asked Dec 23 whether the pitch was being updated everywhere.",
+  "undo": "git revert the 'Social: one-place pitch' commit",
+  "check_next": "Jan 6, 2027 review: visitors from YouTube/Instagram/Facebook (utm) and radio listeners vs Dec 9-22."
+ },
+ {
+  "date": "2026-12-23",
   "change": "Video end card (scripts/make_reel.py): 'Press play. It's free.' replaced with 'Tap our name, then the link'.",
   "why": "Heavy tapped 'Press play' at the end of the Wacken Reel and the video just paused: nothing inside a Reel or Short can be tapped. The end card now says what works. Decision test: fix, true, no cost.",
   "undo": "git revert the 'Fix: video end card' commit",

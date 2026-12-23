@@ -288,7 +288,7 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
             try:
                 time.sleep(20)
                 call(f"https://graph.facebook.com/v21.0/{reel_id}/comments",
-                     {"message": "👉 Tap here for the full story, plus free metal radio 24/7: " + item["link"], "access_token": ftok})
+                     {"message": "👉 Tap here for more, plus all your metal in one place (radio, news, shows): " + item["link"], "access_token": ftok})
                 results["facebook_link_comment"] = True
             except Exception as e:
                 results["facebook_link_comment_error"] = str(e)[:200]
@@ -323,7 +323,7 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
         tags = "#metal #HeavyMusix"
         tail = "\n\n🤘 heavymusix.com " + tags
         text = clip(item["hook"] + "\n\n" + item["text"], 300 - len(tail)) + tail
-        card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " Free metal radio 24/7 on HeavyMusix.", 300)}
+        card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " All your metal in one place: radio, news and shows.", 300)}
         if img:
             try:
                 with urllib.request.urlopen(img, timeout=30) as r:

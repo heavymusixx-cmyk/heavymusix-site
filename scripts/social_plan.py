@@ -20,7 +20,8 @@ Each link carries ?utm_source=<site> so the visitor report shows which site and 
 import datetime, json, os, re, subprocess
 
 SITE = "https://heavymusix.com/"
-PITCH = "🤘 Free 24/7 metal radio, metal news and metal shows in your city, worldwide, plus tips for bands. All free: heavymusix.com"
+# Pitch (Heavy's own reason for building it, Dec 22, 2026; used everywhere from Dec 23, 2026): one place, no more searching.
+PITCH = "🤘 Tired of searching for metal? We put it all in one place: 24/7 radio, metal news and metal shows in cities worldwide. Free: heavymusix.com"
 TAGS = "#metal #heavymetal #metalhead #metalnews #HeavyMusix"
 
 
@@ -41,6 +42,13 @@ def first_sentence(s, n=220):
 _BANDS = None
 
 
+def _named(name, text):
+    """One-word names must be written as a name: "until his death" is not the band Death (Dec 23, 2026)."""
+    if len(re.findall(r"[A-Za-z0-9]+", name)) != 1:
+        return True
+    return bool(re.search(r"(?<!\w)" + re.escape(name[:1].upper()) + r"(?i:" + re.escape(name[1:]) + r")(?!\w)", text))
+
+
 def band_tags(text, n=3):
     """Hashtags for the bands a post is about (#JudasPriest), so fans who follow those bands find it
     (owner, Dec 19, 2026: "get us noticed"). Only bands on HeavyMusix Radio, longest names first."""
@@ -54,6 +62,8 @@ def band_tags(text, n=3):
     for name in _BANDS:
         key = " " + re.sub(r"[^a-z0-9]+", " ", name.lower()).strip() + " "
         tag = "#" + re.sub(r"[^A-Za-z0-9]", "", name.title() if name.isupper() or name.islower() else name)
+        if not _named(name, text):
+            continue
         if len(key.strip()) >= 3 and len(tag) > 3 and key in low and tag not in out:
             out.append(tag); low = low.replace(key, " ")
         if len(out) >= n:
@@ -73,7 +83,7 @@ def band_mentions(text, n=3):
     out = []
     for b in sorted(bands, key=lambda b: len(b.get("name", "")), reverse=True):
         key = " " + re.sub(r"[^a-z0-9]+", " ", b.get("name", "").lower()).strip() + " "
-        if b.get("ig") and b.get("ig_ok") and len(key.strip()) >= 3 and key in low:
+        if b.get("ig") and b.get("ig_ok") and len(key.strip()) >= 3 and key in low and _named(b["name"], text):
             out.append("@" + b["ig"].lstrip("@")); low = low.replace(key, " ")
         if len(out) >= n:
             break

@@ -3,7 +3,7 @@
 
 12 seconds, 1080x1920, 30 fps. Stage lights that sway, the horns-hand logo with a pulsing red glow, the red kicker
 pops in, the big line (year or headline, Metal Mania) slides up, the checked fact fades in, then an end card:
-"FREE METAL RADIO 24/7" + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
+"ALL YOUR METAL. ONE PLACE." + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
 Content ID; see social/free_music.json) or silent when none is on hand. Credit goes in the caption.
 
     python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3 [START_SECONDS]]
@@ -124,8 +124,8 @@ def make(out, kicker, big, body, music=None, start=0.0):
     def endl(im):
         d = ImageDraw.Draw(im)
         d.rounded_rectangle([60, 560, W - 60, 1420], radius=40, fill=(0, 0, 0, 175))
-        d.text((W / 2, 700), "FREE METAL RADIO 24/7", font=C._font(C.BOLD, 54), fill=C.CREAM, anchor="mm")
-        d.text((W / 2, 790), "News  ·  Shows worldwide  ·  Tips for bands", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
+        d.text((W / 2, 700), "ALL YOUR METAL. ONE PLACE.", font=C._font(C.BOLD, 54), fill=C.CREAM, anchor="mm")
+        d.text((W / 2, 790), "Free 24/7 radio  ·  News  ·  Shows worldwide", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
         C._glow_text(im, (W / 2, 990), "HEAVYMUSIX.COM", C._font(C.METAL, 120), (255, 255, 255), C.RED, blur=16)
         d = ImageDraw.Draw(im)
         d.text((W / 2, 1180), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 40), fill=(214, 204, 192), anchor="mm")

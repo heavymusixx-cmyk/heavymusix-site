@@ -87,7 +87,7 @@ for i in range(FPS * SECS):
         im.paste(logo, ((W - logo.width) // 2, 520), logo)
         shadow_text(d, (W // 2, 900), "Full story", fm(110), BONE, anchor="mm")
         shadow_text(d, (W // 2, 1040), link, fb(int(58 + 8 * a)), HOT, anchor="mm")
-        d.text((W // 2, 1230), "Free metal radio 24/7", font=fb(52), fill=BONE, anchor="mm")
+        d.text((W // 2, 1230), "All your metal. One place. Free.", font=fb(52), fill=BONE, anchor="mm")
         shadow_text(d, (W // 2, 1420), "Where every Band", fm(84), HOT, anchor="mm")
         shadow_text(d, (W // 2, 1520), "and MetalHead belongs.", fm(84), HOT, anchor="mm")
     if t < 0.15:  # red flash on the first hit

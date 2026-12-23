@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-23",
+  "changed": [
+   "Home page headline now 'All your metal in one place. Radio, news and shows, free.' and the matching search/share description. Words only, no design change."
+  ],
+  "why": "Heavy, Dec 23, 2026, asked for the new pitch on the site and videos, then 'Fix update what needs to be done'. Number to move: radio play taps (0).",
+  "undo": "put back 'Metal radio, news and shows near you. Free, 24/7.' in index.html",
+  "check_next": "play_taps on Jan 6, 2027"
+ },
+ {
   "date": "2026-12-22",
   "changed": [
    "Titles, headings and section names now use New Rocker (owner picked sample 3); logo and body text unchanged; sizes stay one step larger"

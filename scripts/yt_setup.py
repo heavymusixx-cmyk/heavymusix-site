@@ -36,7 +36,7 @@ FRESH_DESC = (
     "on the full 24/7 playlist: HeavyMusix Radio: Metal 24/7, Worldwide.\n\n"
     "Real music only. Free metal radio, news and shows in your city worldwide: " + SITE)
 CHANNEL_DESC = (
-    "HeavyMusix: free metal radio 24/7, metal news from around the world, and metal shows in your city, worldwide. "
+    "Tired of searching for metal? HeavyMusix puts it all in one place: free 24/7 metal radio, metal news from around the world and metal shows in cities worldwide. "
     "Daily metal news and metal history Shorts, plus the HeavyMusix Radio playlist that never stops.\n\n"
     "Real music only (no AI music) and no hate. Where every Band and MetalHead belongs.\n\n"
     "Listen free and find your shows: " + SITE)
