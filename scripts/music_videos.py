@@ -1,7 +1,8 @@
 """HeavyMusix music videos: finds the official music video for each radio song.
 
-Owner, Dec 9, 2026: when a song has an official music video, heavymusix.com's radio plays the
-video instead of the audio-only upload. Site only: the YouTube Music playlist never changes.
+Owner, Dec 22, 2026: songs first. heavymusix.com's radio plays each song's own audio upload and uses
+the official music video found here only as a backup when the song won't play on the site
+(was videos-first since Dec 9). Site only: the YouTube Music playlist never changes.
 
 How it knows: YouTube Music pairs each song (audio upload) with its official video itself
 (the Song/Video switch in the YouTube Music app). This asks YouTube Music for that pairing with

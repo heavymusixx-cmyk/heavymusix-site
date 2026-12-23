@@ -2,6 +2,14 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Radio on heavymusix.com now plays each song itself (the same as the YouTube Music playlist). The official music video is only a backup, used when the song won't play on the site; if both fail, the song is skipped. Before, 465 of 981 songs played their music video."
+  ],
+  "why": "Owner: 'Yes' to songs only with the video as backup. Radio sound: no video intros, skits or different edits; less phone data; the scroll always matches the song. Nothing looks different.",
+  "undo": "git revert 'Fix: radio plays songs first, music video only as backup'"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Shows page: 5 city links (Dresden, Grand Rapids, Joliet, Reading, Saarbrucken) led to missing pages; the city pages and the matching world-shows.js are now published",
    "Page rebuild robot now also publishes metal-shows/, metal-shows.html and world-shows.js so new city pages can't go missing again"
   ],

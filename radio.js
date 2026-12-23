@@ -438,17 +438,18 @@
      continues where they left off and nothing repeats until the whole list has played. */
   var CHUNK = 50, POS = 'hmxRadioPos';
   var catalog = null, CAT = null, chunkStart = 0;
-  /* Official music videos (owner, Dec 9, 2026): when a song has an official video, heavymusix.com plays the
-     video instead of the audio-only upload. show/videos.json ({song id: {"mv": video id}}) is filled by the
-     "Music videos" robot from YouTube Music's own song/video pairing. Site only: the YouTube Music playlist
-     never changes. If a video won't play, that song falls back to its audio version. */
+  /* Songs first (owner, Dec 22, 2026: "Yes" to songs only, video as backup; replaces the Dec 9 videos-first rule):
+     heavymusix.com plays each song's own audio upload, like the YouTube Music playlist. The official music video
+     in show/videos.json ({song id: {"mv": video id}}, from the "Music videos" robot) plays only when the song
+     itself won't play here; if the video fails too, the song is skipped. */
   /* The home page already asked for the band and song lists (window.HMJ in index.html): reuse that download instead of fetching 700 KB again. */
   function shared(f){ return (window.HMJ && window.HMJ.has && window.HMJ.has(f)) ? window.HMJ(f) : fetch('show/' + f, {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }); }
-  var VIDS = {}, MVBAD = {}, MVOF = {};
+  var VIDS = {}, MVBAD = {}, MVOF = {}, AUDBAD = {};   // AUDBAD: songs whose own upload won't play here
   var videosReady = fetch('show/videos.json', {cache: 'no-cache'}).then(function(r){ return r.ok ? r.json() : {}; })
     .then(function(d){ d = d || {}; Object.keys(d).forEach(function(v){ if (d[v] && d[v].mv){ VIDS[v] = d[v].mv; MVOF[d[v].mv] = v; } }); })
     .catch(function(){});
-  function playId(v){ return (VIDS[v] && !MVBAD[VIDS[v]]) ? VIDS[v] : v; }
+  function playId(v){ return (AUDBAD[v] && VIDS[v] && !MVBAD[VIDS[v]]) ? VIDS[v] : v; }
+  function videoBackup(v){ return !!(VIDS[v] && !AUDBAD[v] && !MVBAD[VIDS[v]]); }   // song failed: is its official video still worth a try?
   function songId(id){ return MVOF[id] || id; }   // a video id back to its song id (song info, band, catalog)
   var catalogReady = Promise.all([shared('catalog.json'), videosReady])
     .then(function(a){ var c = a[0]; CAT = c || []; catalog = CAT.map(function(x){ return x.v; }).filter(Boolean); return catalog; })
@@ -828,16 +829,21 @@
     errors++;
     if (mode.kind === 'song'){
       var v = mode.v;
-      if (VIDS[v] && !MVBAD[VIDS[v]]){ MVBAD[VIDS[v]] = 1; errors--; withPlayer(function(){ player.loadVideoById(v); }); return; }   // official video won't play here: audio version
+      if (videoBackup(v)){ AUDBAD[v] = 1; errors--; withPlayer(function(){ player.loadVideoById(VIDS[v]); }); return; }   // the song won't play here: its official video instead
       BAD[v] = 1; cantPlay(v, mode.label);
       startDefault(); return;
     }
     if (errors > 10){ setLabel(' \u00b7 trouble loading, tap \u25c9 to try again'); errors = 0; return; }   // never skip forever
     try { var vd = player.getVideoData && player.getVideoData(); if (vd && vd.video_id){
-      if (MVOF[vd.video_id] && !MVBAD[vd.video_id] && mode.kind === 'radio'){   // official video won't play here: play the audio version instead
-        MVBAD[vd.video_id] = 1; errors--; loadChunk(radioIndex()); return;
+      var sid = songId(vd.video_id);
+      if (sid === vd.video_id && videoBackup(sid) && mode.kind !== 'song'){   // the song won't play here: try its official video
+        AUDBAD[sid] = 1; errors--;
+        if (mode.kind === 'radio'){ loadChunk(radioIndex()); return; }
+        if (mode.kind === 'episode'){ epStep(mode.k || 0); return; }
+        if (mode.kind === 'band' && mode.ids){ var bi = 0; try { bi = Math.max(0, player.getPlaylistIndex()); } catch (y) {} player.loadPlaylist(mode.ids.map(playId), bi); return; }
       }
-      BAD[vd.video_id] = 1; } } catch (x) {}
+      if (MVOF[vd.video_id]) MVBAD[vd.video_id] = 1;
+      BAD[vd.video_id] = 1; BAD[sid] = 1; } } catch (x) {}
     if (mode.kind === 'band' && atEpisodeEnd()){ startDefault(); return; }
     if (mode.kind === 'episode'){ setTimeout(function(){ epStep((mode.k || 0) + 1); }, 400); return; }
     if (mode.kind === 'radio' && atEpisodeEnd()){ nextChunk(); return; }
