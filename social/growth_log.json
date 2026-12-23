@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-22",
+  "change": "Thursday evening now leads with today's most famous metal-history moment; the worldwide hub/city post is only the fallback (it still runs Tue afternoon and Mon evening when there is no shows list). Playbook corrected: news Shorts with a known band in the title now do well on YouTube.",
+  "why": "YouTube is our reach; the hub/city Short got 12 views while news and history Shorts got 152-1,356. Decision test: free, true, aimed at reach that feeds visits.",
+  "numbers": "social.json Dec 22 19:54 UTC: 'Is your city on it?' Short 12 views (IG 32, Threads 2); Soulfly news Short 227; Leaves' Eyes news Short 152 after ~4 h; Judas Priest history 1,356; promos 7-17. visitors.json Dec 21: 13 visitors, YouTube the top referrer (6).",
+  "undo": "git revert the 'Social: Thursday evening history first' commit",
+  "check_next": "Dec 24 evening Short views vs the Dec 21 hub Short (12); YouTube referrals in visitors.json."
+ },
+ {
+  "date": "2026-12-22",
   "change": "Playbook 'This week': every video copies the Judas Priest hook (famous band + moment + year in the first second), history leads on YouTube as a named daily series, one same ask at the end of every video, effort moved off Facebook/Threads, next promo in the history style.",
   "why": "14 days: the Judas Priest history Short = 1,343 of 1,486 YouTube views; news under 2 views; site promos 5-30; Facebook 0.3 views/post; 0 listening hours.",
   "check_next": "Jan 6, 2027 review with Heavy: median views per Short, subscribers, visitors from social, listening hours, email sign-ups."

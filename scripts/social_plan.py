@@ -9,7 +9,7 @@ Weekly plan (Arizona time):
   Mon evening    metal shows this week, worldwide
   Tue evening    This day in metal history (radio promo only if there is none; Dec 22, 2026)
   Wed evening    This day in metal history (band tip only if there is none; tips also run in the afternoons)
-  Thu evening    This day in metal history
+  Thu evening    This day in metal history (worldwide hub only if there is none; Dec 22, 2026)
   Fri evening    This day in metal history, else PROMO for bands: HeavyMusix is built for bands (submissions "opening soon" until the lawyer signs off)
   Sat evening    This day in metal history, with a fan question
   Sun evening    PROMO: the free weekly HeavyMusix email (goes out Tuesday mornings)
@@ -313,10 +313,12 @@ def plan(day, slot):
     else:
         # Dec 22, 2026: history gets ~270 views a post, promos 5-30, tips ~3, so Tue, Wed and Fri evenings lead with
         # today's most famous moment too (never the one the morning post used); the promo or tip is only the fallback.
+        # Dec 22, 2026 (evening run): Thursday too; the hub/city post got 12 YouTube views vs 152-1,356 for news and
+        # history Shorts, so it is now Thursday's fallback (it still runs Monday when there's no shows list and Tue afternoon).
         used = (plan(day, "morning") or {}).get("text", "")
         hist = lambda q=False: _history(day, question=q, skip=used)
         order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: dict(PROMOS["radio"])], 2: [hist, lambda: _tip(day)],
-                 3: [lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],
+                 3: [hist, lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],
                  5: [lambda: hist(True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
         order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
     for f in order:
