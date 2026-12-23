@@ -71,6 +71,20 @@
  },
  {
   "date": "2026-12-26",
+  "slot": "morning",
+  "kicker": "New on HeavyMusix Radio",
+  "big": "Bloodstain",
+  "body": "Young Stockholm thrash crew, produced by Entombed's Alex Hellid. Opening for Kreator in Lund in June 2027.",
+  "hook": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡",
+  "text": "Bloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex Hellid soon stepped in to produce them. They've already played Sweden Rock and Hellfest, their self-titled debut album came out in 2026, and in June 2027 they open for Kreator in Lund. Disdained and more of their songs are on HeavyMusix Radio.",
+  "ask": "Who's the best new thrash band you've heard this year? 👇",
+  "tags": "#Bloodstain #thrashmetal #Sweden #HeavyMusix #metal",
+  "page": "bands/bloodstain.html",
+  "more": "Hear Bloodstain and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: Heavy saw @bloodstain.official reshare a Brazilian radio show's post about Disdained; bands reshare stations that feature them. Facts: bands.json bio (two sources), Kreator date in bands.json tour (Blabbermouth + one more). IG handle confirmed on ibanez.com artist page (Tobias Lindstrom) and the verified @bloodstain.official account posting the band's own Disdained video. Morning slot so the Instagram collab invite goes out."
+ },
+ {
+  "date": "2026-12-26",
   "slot": "evening",
   "kicker": "Metallica",
   "big": "Lars Ulrich turns 63",

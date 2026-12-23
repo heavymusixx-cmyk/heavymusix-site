@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-23",
+  "change": "Bloodstain: confirmed their Instagram (@bloodstain.official) and queued a Dec 26 morning post about them (Entombed's Alex Hellid producing, Kreator support date), so the post tags them and sends a collab invite.",
+  "why": "Heavy spotted @bloodstain.official resharing a Brazilian radio show's post about Disdained (a song on HeavyMusix Radio): bands reshare stations that feature them, the same pattern as Savage Lands. Decision test: checked facts from bands.json, free, good for band, fans and us.",
+  "numbers": "Baseline: Instagram 17 followers; Bloodstain page visitors before Dec 26.",
+  "undo": "Remove the 2026-12-26 morning Bloodstain entry from social/queue.json.",
+  "check_next": "Jan 2, 2027: Dec 26 post views vs. usual; did Bloodstain reshare or accept the collab?; Bloodstain page visitors."
+ },
+ {
+  "date": "2026-12-23",
   "change": "Band page emails (daily robot): up to 4 a day instead of 2; every note now also asks bands to tag @heavymusix on Instagram; picks bands with their own website contact page first, then well-known musicians who still answer their own email (like Savage Lands); bands with no public email are logged in band_notes.json no_email and skipped for 60 days.",
   "why": "Heavy, Dec 23: 'I think you contacting bands and such may work well', 'Do your thing to make us grow'. Savage Lands answered within minutes and asked what to repost; 1 reply from 7 notes so far. Bands sharing their page reaches exactly our listeners. Decision test: true facts from bios, free, no asks beyond a share, good for bands, fans and us; cost is a few robot minutes a day.",
   "numbers": "Baseline Dec 23: 7 band notes sent, 1 reply (Savage Lands); 104 visitors in 7 days; Instagram 17 followers; 0 sign-up taps.",
