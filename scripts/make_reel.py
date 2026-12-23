@@ -129,7 +129,8 @@ def make(out, kicker, big, body, music=None, start=0.0):
         C._glow_text(im, (W / 2, 990), "HEAVYMUSIX.COM", C._font(C.METAL, 120), (255, 255, 255), C.RED, blur=16)
         d = ImageDraw.Draw(im)
         d.text((W / 2, 1180), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 40), fill=(214, 204, 192), anchor="mm")
-        d.text((W / 2, 1300), "Press play. It's free.", font=C._font(C.METAL, 64), fill=C.RED, anchor="mm")
+        # A video can't hold a button: "Press play" here made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
+        d.text((W / 2, 1300), "Tap our name, then the link", font=C._font(C.METAL, 64), fill=C.RED, anchor="mm")
     end_l = _layer(endl)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]

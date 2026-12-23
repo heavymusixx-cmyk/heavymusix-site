@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-23",
+  "change": "Video end card (scripts/make_reel.py): 'Press play. It's free.' replaced with 'Tap our name, then the link'.",
+  "why": "Heavy tapped 'Press play' at the end of the Wacken Reel and the video just paused: nothing inside a Reel or Short can be tapped. The end card now says what works. Decision test: fix, true, no cost.",
+  "undo": "git revert the 'Fix: video end card' commit",
+  "check_next": "Visitors from Instagram and YouTube in visitors.json, Dec 24-30 vs Dec 17-23."
+ },
+ {
   "date": "2026-12-22",
   "change": "Thursday evening now leads with today's most famous metal-history moment; the worldwide hub/city post is only the fallback (it still runs Tue afternoon and Mon evening when there is no shows list). Playbook corrected: news Shorts with a known band in the title now do well on YouTube.",
   "why": "YouTube is our reach; the hub/city Short got 12 views while news and history Shorts got 152-1,356. Decision test: free, true, aimed at reach that feeds visits.",
