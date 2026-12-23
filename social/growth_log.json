@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-23",
+  "change": "Test: answered a band's 'which post should we repost?' (Savage Lands) by pointing them to their HeavyMusix band page and asking them to tag @heavymusix on Instagram so we can share it back.",
+  "why": "Heavy said yes (Dec 23). Decision test: free, true, good for the band (page about them), fans (one tap to the radio) and us (new audience); no promise of coverage, no deal.",
+  "numbers": "Baseline: /bands/savage-lands.html visitors before Dec 23.",
+  "undo": "Nothing to undo; stop asking bands to tag us if it doesn't help.",
+  "check_next": "Jan 6, 2027: visitors to /bands/savage-lands.html and any @heavymusix tag from Savage Lands. If it brings people in, end every band note with the same ask."
+ },
+ {
+  "date": "2026-12-23",
   "change": "Automatic history videos lead with the band's name instead of a bare year; Sunday evening is history pointing to the email page instead of an email promo; Dec 25, 26 and 31 evenings hand-written (Iron Maiden, Lars Ulrich, Scott Ian); forum pack and daily learning loop added to the playbook and daily report.",
   "why": "Heavy asked to keep learning and adjusting on posting and forums. Decision test: free, true (two sources each), aimed at our best format.",
   "numbers": "social.json Dec 23: known-band Shorts 76-1,365 views; Shorts about ourselves 7-29; email promo Short 7. 0 listeners, 88 visitors in 7 days.",
