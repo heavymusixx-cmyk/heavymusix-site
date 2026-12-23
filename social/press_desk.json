@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-23",
+    "run": "afternoon",
+    "stories_added": [],
+    "skipped": [
+      {
+        "item": "Giöbia vinyl represses of 'Magnifier' and 'Introducing Night Sound', presale (Heavy Psych Sounds Records, Dec 23)",
+        "why": "A product presale for old albums, not news for metal fans; we don't run sales pushes as stories."
+      },
+      {
+        "item": "eOne Music rock and metal list welcome, MNRK Heavy list confirmation and out-of-office reply",
+        "why": "Not press releases. Good news: both labels' press lists now include HeavyMusix."
+      },
+      {
+        "item": "Savage Lands reply asking which post to repost",
+        "why": "A band reply, not a press release. Left for the band notes and social tasks."
+      },
+      {
+        "item": "Bandsintown, GitHub, Search Console, vendor, legal and tax emails",
+        "why": "Not press releases."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Heavy Psych Sounds Fest Switzerland 2027, June 11-12, Sommercasino Basel and Caves du Manoir Martigny: Dead Meadow, Acid Mammoth, Mr. Bison, Firebreather, Witchthroat Serpent, more to come (Heavy Psych Sounds, Dec 23; corrected release says not to post the ticket link)",
+        "why": "No second source yet (bands, venues or press); retry tomorrow."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds: new album spring 2027, presale + first track Jan 13, remixed early albums (Heavy Psych Sounds, Dec 22)",
+        "why": "Only The Obelisk so far, and it reprints the label's release word for word (counts as the same source). Retry tomorrow for the band's own channels or independent press."
+      },
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4 (Heavy Psych Sounds Booking)",
+        "why": "Still not on the band's site, Bandsintown or independent press; retry tomorrow."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: no stories ran this run."
+    ]
+  },
+  {
     "date": "2026-12-22",
     "stories_added": [
       {
