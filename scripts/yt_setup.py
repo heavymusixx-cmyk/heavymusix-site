@@ -31,6 +31,9 @@ MAIN_DESC = (
     "Free metal news, metal shows in your city worldwide, band pages and tips for bands: " + SITE + "\n\n"
     "Where every Band and MetalHead belongs.")
 FRESH_TITLE = "HeavyMusix Radio: Fresh Adds"
+REVIEW_TITLE = "PRIVATE: Heavy's Review (New Songs)"   # must match rotator/add_songs.py
+REVIEW_DESC = ("PRIVATE, only Heavy sees this. New songs for Heavy to check, 3 a day. Add the keepers to the 24/7 "
+               "playlist (HeavyMusix Radio: Metal 24/7, Worldwide) by hand; delete the rest here. Each song is sent here only once.")
 FRESH_DESC = (
     "The 20 newest songs added to HeavyMusix Radio, one per band, updated every week. Hear them all, then keep going "
     "on the full 24/7 playlist: HeavyMusix Radio: Metal 24/7, Worldwide.\n\n"
@@ -177,6 +180,27 @@ def main():
                     report["done"].append(f"made {want}: {pl['snippet']['title']}")
     except Exception as e:
         report["errors"].append(f"make private: {str(e)[:200]}")
+
+    # 3c. Public vs private at a glance (owner, Dec 23, 2026: "Is there a way it can be organized as public and
+    # private?" after deleting songs from Fresh Adds by mistake). Heavy's review playlist (found by its id in
+    # rotator/review_playlist.txt, so add_songs.py keeps working) gets a title that starts with PRIVATE and stays
+    # private. Public playlists all start with "HeavyMusix Radio:".
+    try:
+        rid = open(os.path.join(ROOT, "rotator", "review_playlist.txt"), encoding="utf-8").read().strip()
+        if rid:
+            st = yt.playlists().list(part="snippet,status", id=rid).execute().get("items", [])
+            if st:
+                st = st[0]
+                if st["snippet"]["title"] != REVIEW_TITLE or st["status"].get("privacyStatus") != "private":
+                    if apply:
+                        yt.playlists().update(part="snippet,status", body={"id": rid,
+                            "snippet": {"title": REVIEW_TITLE, "description": REVIEW_DESC},
+                            "status": {"privacyStatus": "private"}}).execute()
+                    report["done"].append(f"review playlist renamed: {REVIEW_TITLE}")
+                else:
+                    report["done"].append("review playlist already labeled private")
+    except Exception as e:
+        report["errors"].append(f"review playlist label: {str(e)[:200]}")
 
     # 4. Channel home page sections (best effort).
     try:

@@ -83,7 +83,7 @@ HeavyMusix welcomes everyone with metal blood, so it never carries real hate. Ro
 
 ## New songs for review: 3 a day (owner, Dec 16, 2026: "Three songs a day to me would be great")
 
-The daily robot sends 3 queued songs a day to the private "HeavyMusix New Songs" review playlist. This replaces every older "5 a day" or "35 a week" wording, including in scheduled tasks. The Saturday song scout queues up to 21 songs a week (was 15) so the list doesn't run dry, keeping the same mix of sources; songs already queued count toward the 21. The quality bar, Real music only and No hate rules come first: fewer good songs beat filling all 21.
+The daily robot sends 3 queued songs a day to the private review playlist, "PRIVATE: Heavy's Review (New Songs)" (was "HeavyMusix New Songs"; renamed Dec 23, 2026 so Heavy can tell it apart: every public playlist starts with "HeavyMusix Radio:", and "HeavyMusix Radio: Fresh Adds" is robot-filled weekly, so he never edits it). This replaces every older "5 a day" or "35 a week" wording, including in scheduled tasks. The Saturday song scout queues up to 21 songs a week (was 15) so the list doesn't run dry, keeping the same mix of sources; songs already queued count toward the 21. The quality bar, Real music only and No hate rules come first: fewer good songs beat filling all 21.
 
 ## Brand lines (owner, Nov 26, 2026)
 
