@@ -3,6 +3,42 @@
   "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
   "sent": [
     {
+      "date": "2026-12-23",
+      "outlet": "Metal Injection",
+      "type": "metal news site (New York)",
+      "to": "submitnews@metalinjection.net",
+      "source": "metalinjection.net/contact-us (press releases and coverage requests)",
+      "angle": "worldwide finder (1,158 shows, 336 cities); New York (ENTHEOS Irving Plaza Jan 7) and London (Napalm Death Electric Brixton Feb 20) pages; credited in 18 of our stories; site only (guest hold)",
+      "subject": "Free metal show finder by city (New York, London and 334 more)",
+      "status": "sent",
+      "follow_up_after": "2027-01-02",
+      "thread": "1a2a49a535ac9cfa"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Lambgoat",
+      "type": "metal/hardcore news site",
+      "to": "info@lambgoat.com",
+      "source": "lambgoat.com/about/masthead ('corrections, news tips or anything else')",
+      "angle": "thank-you (credited in 27 of our stories, 2nd most) + Los Angeles page (Poison the Well Palladium Apr 2; Power Trip/Nails/Xibalba Palladium Apr 15); site only",
+      "subject": "A thank-you, and a free metal show finder for your readers",
+      "status": "sent",
+      "follow_up_after": "2027-01-02",
+      "thread": "1a2a49a535bc0148"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Tucson Weekly",
+      "type": "alt-weekly, Tucson",
+      "to": "Jmchugh@timeslocalmedia.com",
+      "source": "tucsonweekly.com staff/contact page (Joe McHugh, Editorial Supervisor; only editorial address listed)",
+      "angle": "Tucson page (Iron Maidens 191 Toole Jan 31; Gatta Morta Club Congress Feb 23; Caskets/Nerv/Point North The Rock Mar 6) + Arizona list (54 shows) + story idea; added to SOURCE_SITES; site only",
+      "subject": "Story idea: a free list of upcoming metal shows in Tucson",
+      "status": "sent",
+      "follow_up_after": "2027-01-02",
+      "thread": "1a2a49a557861d38"
+    },
+    {
       "date": "2026-12-22",
       "outlet": "The State Press (ASU)",
       "type": "student paper, Tempe",
@@ -174,7 +210,7 @@
     {
       "outlet": "KTAR News (Phoenix concert calendar)",
       "type": "Phoenix news radio/site, runs a Valley concert calendar",
-      "contact": "not checked yet (Dec 22)",
+      "contact": "none found (Dec 23: ktar.com/contact-us has only a web form; no tips or calendar email)",
       "angle": "Arizona metal shows list"
     },
     {
@@ -183,6 +219,24 @@
       "contact": "listings@exclaim.ca (exclaim.ca/contact)",
       "angle": "only if they take listings from non-promoters; no second email until the Dec 22 tip gets a reply or follow-up window ends",
       "notes": "same outlet as Dec 22 send; don't double-contact"
+    },
+    {
+      "outlet": "Las Vegas Weekly",
+      "type": "alt-weekly, Las Vegas",
+      "contact": "none found (Dec 23: about page lists only a contact form)",
+      "angle": "Las Vegas city page"
+    },
+    {
+      "outlet": "Decibel",
+      "type": "metal magazine (Philadelphia)",
+      "contact": "none found (Dec 23: about page lists only subs, orders, ads and wholesale addresses)",
+      "angle": "worldwide finder; credited in our stories"
+    },
+    {
+      "outlet": "Downtown Radio Tucson (KTDT 99.1)",
+      "type": "community radio, Tucson (indie/underground rock)",
+      "contact": "none found (Dec 23: about page points to a contact form)",
+      "angle": "Tucson page"
     }
   ],
   "not_a_fit": [
