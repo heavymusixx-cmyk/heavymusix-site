@@ -21,13 +21,14 @@ def main():
     ap.add_argument("--seed", required=True)
     ap.add_argument("--count", type=int, default=2)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--after", default="", help="put the band's No. 1 song right after this band's first song in the list")
     a = ap.parse_args()
     from ytmusicapi import YTMusic
     ym = YTMusic()
-    song = ym.get_song(a.seed)
-    vd = song.get("videoDetails", {})
-    channel, band = vd.get("channelId"), vd.get("author", "").replace(" - Topic", "")
-    print(f"Seed: {vd.get('title')} by {band} (channel {channel})")
+    seed = ym.get_watch_playlist(videoId=a.seed, limit=1)["tracks"][0]
+    art = [x for x in seed.get("artists", []) if x.get("id")][0]
+    channel, band = art["id"], art["name"]
+    print(f"Seed: {seed.get('title')} by {band} (artist {channel})")
     artist = ym.get_artist(channel)
     print(f"Artist page: {artist.get('name')}  subscribers: {artist.get('subscribers')}  monthly listeners: {artist.get('monthlyListeners')}")
     sec = artist.get("songs") or {}
@@ -54,6 +55,21 @@ def main():
             "playlistId": main_id, "resourceId": {"kind": "youtube#video", "videoId": s["videoId"]}}}).execute()
         added.append({"band": band, "song": s["title"], "videoId": s["videoId"]})
         print(f"ADDED to HeavyMusix Radio: {band} - {s['title']} ({s['videoId']})")
+    if a.after and songs and a.apply:
+        top = songs[0].get("videoId")
+        items = R.fetch_items(yt, main_id)
+        me = next((it for it in items if it["snippet"]["resourceId"].get("videoId") == top), None)
+        rest = [it for it in items if it is not me]
+        want = a.after.lower()
+        idx = next((i for i, it in enumerate(rest) if want in (it["snippet"].get("videoOwnerChannelTitle", "") + " " + it["snippet"].get("title", "")).lower()), None)
+        if me and idx is not None:
+            sn = me["snippet"]
+            yt.playlistItems().update(part="snippet", body={"id": me["id"], "snippet": {"playlistId": main_id,
+                "resourceId": sn["resourceId"], "position": idx + 1}}).execute()
+            after = rest[idx]["snippet"]
+            print(f"MOVED: {band} - {sn.get('title')} now plays right after {after.get('videoOwnerChannelTitle','')} - {after.get('title')} (spot {idx + 2})")
+        else:
+            print(f"Could not place the No. 1 song after {a.after} (song found: {bool(me)}, {a.after} found: {idx is not None})")
     if added:
         log = os.path.join(HERE, "owner_adds.json")
         hist = json.load(open(log, encoding="utf-8")) if os.path.exists(log) else []

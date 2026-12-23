@@ -13,6 +13,9 @@ on:
       count:
         description: "How many songs to add"
         default: "5"
+      after:
+        description: "Optional: put the band's No. 1 song right after this band's first song (e.g. Slayer)"
+        default: ""
       apply:
         description: "Add them (true) or only list them (false)"
         default: "false"
@@ -44,9 +47,10 @@ jobs:
           SEED: ${{ github.event.inputs.seed }}
           COUNT: ${{ github.event.inputs.count }}
           APPLY: ${{ github.event.inputs.apply }}
+          AFTER: ${{ github.event.inputs.after }}
         run: |
           N=$(( ${COUNT:-5} > 15 ? 15 : ${COUNT:-5} ))
-          if [ "$APPLY" = "true" ]; then python rotator/owner_add.py --seed "$SEED" --count $N --apply
+          if [ "$APPLY" = "true" ]; then python rotator/owner_add.py --seed "$SEED" --count $N --apply --after "$AFTER"
           else python rotator/owner_add.py --seed "$SEED" --count $N; fi
       - name: Remove the sign-in file
         if: always()
