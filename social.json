@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T19:54+00:00",
+ "updated": "2026-12-23T07:03+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 9
+   "posts": 10
   },
   "facebook": {
    "followers": 0,
@@ -13,9 +13,9 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 5,
+   "subscribers": 6,
    "views": 1571,
-   "videos": 6
+   "videos": 7
   }
  },
  "errors": [
@@ -26,14 +26,99 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "3VHKj-u2rgw",
+   "when": "2026-12-23T00:45:46Z",
+   "kind": "short",
+   "text": "Destruction: Schmier turns 60",
+   "link": "https://youtube.com/shorts/3VHKj-u2rgw",
+   "privacy": "public",
+   "views": 76,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122103545271589764",
+   "when": "2026-12-23T00:45:05+0000",
+   "kind": "post",
+   "text": "⚡ DESTRUCTION'S SCHMIER TURNS 60 TODAY ⚡\n\nMarcel \"Schmier\" Schirmer was born on December 22, 1966, in Freiburg im Breisgau, Germany. He is a",
+   "link": "https://www.facebook.com/reel/1234998945519358/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18093582785707200",
+   "when": "2026-12-23T00:44:44+0000",
+   "kind": "reels",
+   "text": "⚡ DESTRUCTION'S SCHMIER TURNS 60 TODAY ⚡\n\nMarcel \"Schmier\" Schirmer was born on December 22, 1966, in Freiburg im Breisgau, Germany. He is a",
+   "link": "https://www.instagram.com/reel/DhRXopjP0sP/",
+   "likes": 0,
+   "comments": 0,
+   "views": 20,
+   "reach": 16,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3258,
+   "ig_reels_video_view_total_time": 58658
+  },
+  {
+   "platform": "threads",
+   "id": "18040810448912780",
+   "when": "2026-12-23T00:43:41+0000",
+   "kind": "video",
+   "text": "⚡ DESTRUCTION'S SCHMIER TURNS 60 TODAY ⚡\n\nMarcel \"Schmier\" Schirmer was born on December 22, 1966, in Freiburg im Breisgau, Germany. He is a",
+   "link": "https://www.threads.com/@heavymusix/post/DhRXgfHBCjL",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122103415203589764",
+   "when": "2026-12-22T21:10:22+0000",
+   "kind": "post",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat song got you into metal? Be honest, we won't judge... much.\n\nDrop your answer below 👇\n\nCrank HeavyMusix Radio ",
+   "link": "https://www.facebook.com/reel/1476026420804823/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18142281589629457",
+   "when": "2026-12-22T21:09:56+0000",
+   "kind": "video",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat song got you into metal? Be honest, we won't judge... much.\n\nCrank HeavyMusix Radio while you think: free meta",
+   "link": "https://www.threads.com/@heavymusix/post/DhQ_Cx-NgX_",
+   "views": 12,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "HPVI-yF7nuc",
    "when": "2026-12-22T15:45:31Z",
    "kind": "short",
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 152,
-   "likes": 1,
+   "views": 309,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -59,13 +144,13 @@
    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
    "likes": 0,
    "comments": 0,
-   "views": 7,
-   "reach": 6,
+   "views": 14,
+   "reach": 9,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3895,
-   "ig_reels_video_view_total_time": 31161
+   "ig_reels_avg_watch_time": 4243,
+   "ig_reels_video_view_total_time": 50927
   },
   {
    "platform": "threads",
@@ -89,8 +174,8 @@
    "text": "Is your city on it?: 315 cities",
    "link": "https://youtube.com/shorts/AxVFMUsXvbo",
    "privacy": "public",
-   "views": 12,
-   "likes": 0,
+   "views": 21,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -116,13 +201,13 @@
    "link": "https://www.instagram.com/reel/DhO-mY9NM3m/",
    "likes": 1,
    "comments": 0,
-   "views": 32,
-   "reach": 25,
+   "views": 33,
+   "reach": 26,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4433,
-   "ig_reels_video_view_total_time": 137449
+   "ig_reels_avg_watch_time": 4309,
+   "ig_reels_video_view_total_time": 137900
   },
   {
    "platform": "threads",
@@ -174,8 +259,8 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 227,
-   "likes": 3,
+   "views": 281,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -231,9 +316,12 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 17,
+   "views": 29,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 21,
+   "avg_percent_watched": 74.61,
+   "subscribers_gained": 0
   },
   {
    "platform": "youtube",
@@ -245,7 +333,10 @@
    "privacy": "public",
    "views": 7,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 4,
+   "avg_percent_watched": 38.3,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -345,12 +436,12 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1356,
+   "views": 1365,
    "likes": 16,
    "comments": 2,
-   "avg_view_seconds": 9,
-   "avg_percent_watched": 74.55,
-   "subscribers_gained": 1
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 78.6,
+   "subscribers_gained": 3
   },
   {
    "platform": "facebook",

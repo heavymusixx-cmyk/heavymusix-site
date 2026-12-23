@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:54 Arizona",
+ "updated": "2026-12-23 00:03 Arizona",
  "summary": {
   "visitors_last_7_days": 88,
   "listening_hours_last_7_days": 0,
@@ -31,7 +31,7 @@
     "now": 0
    },
    "youtube_subscribers": {
-    "now": 5
+    "now": 6
    },
    "youtube_views": {
     "now": 1571
@@ -51,39 +51,39 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 6,
-    "views": 1771,
-    "interactions": 25,
-    "views_per_post": 295.2,
-    "interactions_per_post": 4.17
+    "posts": 7,
+    "views": 2088,
+    "interactions": 35,
+    "views_per_post": 298.3,
+    "interactions_per_post": 5.0
    },
    "type:history": {
     "posts": 5,
-    "views": 1377,
+    "views": 1386,
     "interactions": 18,
-    "views_per_post": 275.4,
+    "views_per_post": 277.2,
     "interactions_per_post": 3.6
+   },
+   "type:news": {
+    "posts": 16,
+    "views": 458,
+    "interactions": 13,
+    "views_per_post": 28.6,
+    "interactions_per_post": 0.81
    },
    "type:shows": {
     "posts": 17,
-    "views": 414,
-    "interactions": 12,
-    "views_per_post": 24.4,
-    "interactions_per_post": 0.71
+    "views": 481,
+    "interactions": 16,
+    "views_per_post": 28.3,
+    "interactions_per_post": 0.94
    },
    "platform:instagram": {
-    "posts": 8,
-    "views": 182,
+    "posts": 9,
+    "views": 210,
     "interactions": 9,
-    "views_per_post": 22.8,
-    "interactions_per_post": 1.12
-   },
-   "type:news": {
-    "posts": 10,
-    "views": 177,
-    "interactions": 3,
-    "views_per_post": 17.7,
-    "interactions_per_post": 0.3
+    "views_per_post": 23.3,
+    "interactions_per_post": 1.0
    },
    "type:email": {
     "posts": 4,
@@ -93,11 +93,11 @@
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 11,
-    "views": 58,
-    "interactions": 0,
-    "views_per_post": 5.3,
-    "interactions_per_post": 0.0
+    "posts": 13,
+    "views": 70,
+    "interactions": 2,
+    "views_per_post": 5.4,
+    "interactions_per_post": 0.15
    },
    "type:tips": {
     "posts": 2,
@@ -107,41 +107,41 @@
     "interactions_per_post": 0.5
    },
    "platform:facebook": {
-    "posts": 13,
+    "posts": 15,
     "views": 4,
-    "interactions": 3,
+    "interactions": 5,
     "views_per_post": 0.3,
-    "interactions_per_post": 0.23
+    "interactions_per_post": 0.33
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1356,
+    "views": 1365,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 227,
+    "views": 309,
+    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
+    "link": "https://youtube.com/shorts/HPVI-yF7nuc"
+   },
+   {
+    "platform": "youtube",
+    "views": 281,
     "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
     "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
    },
    {
     "platform": "youtube",
-    "views": 152,
-    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
-    "link": "https://youtube.com/shorts/HPVI-yF7nuc"
+    "views": 76,
+    "text": "Destruction: Schmier turns 60",
+    "link": "https://youtube.com/shorts/3VHKj-u2rgw"
    },
    {
     "platform": "instagram",
     "views": 33,
-    "text": "Where every Band and MetalHead belongs. 🤘 HeavyMusix: free metal radio 24/7, met",
-    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/"
-   },
-   {
-    "platform": "instagram",
-    "views": 32,
     "text": "🌍 IS YOUR CITY ON IT? 🌍 HeavyMusix now lists metal shows in 315 cities across 40",
     "link": "https://www.instagram.com/reel/DhO-mY9NM3m/"
    }
@@ -193,6 +193,23 @@
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 5,
+   "youtube_views": 1571,
+   "email_subscribers": 2,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-23",
+   "visitors_yesterday": 13,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 0,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 17,
+   "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 6,
    "youtube_views": 1571,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
