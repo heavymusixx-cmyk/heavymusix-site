@@ -96,8 +96,12 @@ def make(out, kicker, big, body):
     kf = _font(METAL, 46)
     kw = d.textlength(kicker.upper(), font=kf)
     ky = ly + logo.height + 70
-    d.rounded_rectangle([(W - kw) / 2 - 34, ky - 38, (W + kw) / 2 + 34, ky + 38], radius=38, fill=RED)
+    # A plain label with red rules, not a filled pill that looks like a button nobody can press (owner, Dec 23, 2026).
     d.text((W / 2, ky + 2), kicker.upper(), font=kf, fill=(255, 255, 255), anchor="mm")
+    for x0, x1 in (((W - kw) / 2 - 110, (W - kw) / 2 - 26), ((W + kw) / 2 + 26, (W + kw) / 2 + 110)):
+        if x0 > 20 and x1 < W - 20:
+            d.rectangle([x0, ky - 2, x1, ky + 3], fill=RED)
+    d.rectangle([(W - kw) / 2, ky + 34, (W + kw) / 2, ky + 39], fill=RED)
     # the big line: a year, or a short headline
     size = 260 if len(big) <= 5 else 120
     while size > 60:

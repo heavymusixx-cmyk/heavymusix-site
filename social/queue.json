@@ -43,6 +43,20 @@
  },
  {
   "date": "2026-12-25",
+  "slot": "morning",
+  "kicker": "Megadeth's drummer's band",
+  "big": "Savage Lands",
+  "body": "Saving the rainforest. Their music royalties protect forest in Costa Rica.",
+  "hook": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡",
+  "text": "Savage Lands is the project of Megadeth drummer Dirk Verbeuren and guitarist Sylvain Demercastel. It runs as a nonprofit that puts its music royalties into protecting rainforest in Costa Rica. Their 2025 debut, Army of the Trees, brought in guests like Alissa White-Gluz, Andreas Kisser and John Tardy. Now on HeavyMusix Radio.",
+  "ask": "Would you buy a record to save a forest? 👇",
+  "tags": "#SavageLands #Megadeth #metal #HeavyMusix #metalhead",
+  "page": "bands/savage-lands.html",
+  "more": "Hear Savage Lands and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: Heavy OK'd a Savage Lands clip after Sylvain asked what to repost. Our licensed daily-video music, not their song. Facts: bands.json bio (two sources). IG handle @savagelands_project confirmed on savagelands.org and season-of-mist.com. Dec 23: band name first (Heavy). Moved to Christmas morning (Dec 23) so Sylvain gets it sooner."
+ },
+ {
+  "date": "2026-12-25",
   "slot": "evening",
   "kicker": "Iron Maiden",
   "big": "Born on Christmas Day",
@@ -57,20 +71,6 @@
  },
  {
   "date": "2026-12-26",
-  "slot": "morning",
-  "kicker": "Megadeth's drummer's band",
-  "big": "Savage Lands",
-  "body": "Saving the rainforest. Their music royalties protect forest in Costa Rica.",
-  "hook": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡",
-  "text": "Savage Lands is the project of Megadeth drummer Dirk Verbeuren and guitarist Sylvain Demercastel. It runs as a nonprofit that puts its music royalties into protecting rainforest in Costa Rica. Their 2025 debut, Army of the Trees, brought in guests like Alissa White-Gluz, Andreas Kisser and John Tardy. Now on HeavyMusix Radio.",
-  "ask": "Would you buy a record to save a forest? 👇",
-  "tags": "#SavageLands #Megadeth #metal #HeavyMusix #metalhead",
-  "page": "bands/savage-lands.html",
-  "more": "Hear Savage Lands and the rest of your metal, free, on heavymusix.com",
-  "note": "Dec 23: Heavy OK'd a Savage Lands clip after Sylvain asked what to repost. Our licensed daily-video music, not their song. Facts: bands.json bio (two sources). IG handle @savagelands_project confirmed on savagelands.org and season-of-mist.com. Dec 23: band name first (Heavy)."
- },
- {
-  "date": "2026-12-26",
   "slot": "evening",
   "kicker": "Metallica",
   "big": "Lars Ulrich turns 63",
@@ -82,6 +82,20 @@
   "page": "bands/metallica.html",
   "more": "Hear Metallica and the rest of your metal, free, on heavymusix.com",
   "note": "Dec 23: famous band + birthday; replaces a promo fallback. Facts: Blabbermouth, American Songwriter, Lex (Denmark)."
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "evening",
+  "kicker": "Savage Lands",
+  "big": "One album. Metal's big names.",
+  "body": "Alissa White-Gluz, Andreas Kisser and John Tardy all guest on Army of the Trees, the debut of Megadeth drummer Dirk Verbeuren's band.",
+  "hook": "⚡ MEGADETH'S DRUMMER CALLED IN METAL'S BIG NAMES FOR ONE ALBUM ⚡",
+  "text": "Savage Lands, the band of Megadeth drummer Dirk Verbeuren and guitarist Sylvain Demercastel, brought in Alissa White-Gluz, Andreas Kisser and John Tardy as guests on their 2025 debut, Army of the Trees. The band puts its music royalties into protecting rainforest in Costa Rica. 11 of their songs are now on HeavyMusix Radio.",
+  "ask": "Which guest would you hit play for first? 👇",
+  "tags": "#SavageLands #Megadeth #metal #HeavyMusix #metalhead",
+  "page": "bands/savage-lands.html",
+  "more": "Hear Savage Lands and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: second Savage Lands angle so the story also goes out as a YouTube Short (evening slot). Facts: bands.json bio (two sources); 11 songs = owner_adds.json + Blind Architects."
  },
  {
   "date": "2026-12-31",

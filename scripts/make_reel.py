@@ -83,9 +83,14 @@ def make(out, kicker, big, body, music=None, start=0.0):
     ky = ly + logo.height + 110
 
     def kick(im):
+        # A plain label with red rules on each side, not a filled pill: the pill looked like a button, and
+        # tapping it only paused the video (owner, Dec 23, 2026: "it just stops the video ... we should remove").
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([(W - kw) / 2 - 40, ky - 44, (W + kw) / 2 + 40, ky + 44], radius=44, fill=C.RED)
         d.text((W / 2, ky + 2), kicker.upper(), font=kf, fill=(255, 255, 255), anchor="mm")
+        for x0, x1 in (((W - kw) / 2 - 130, (W - kw) / 2 - 30), ((W + kw) / 2 + 30, (W + kw) / 2 + 130)):
+            if x0 > 20 and x1 < W - 20:
+                d.rectangle([x0, ky - 2, x1, ky + 4], fill=C.RED)
+        d.rectangle([(W - kw) / 2, ky + 40, (W + kw) / 2, ky + 46], fill=C.RED)
     kick_l = _layer(kick)
     # big line
     size = 300 if len(big) <= 5 else 130

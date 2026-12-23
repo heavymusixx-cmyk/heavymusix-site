@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-23",
+  "change": "Savage Lands: 10 more songs on HeavyMusix Radio (Heavy's order; 11 total, Blind Architects after Slayer's Raining Blood), Reel moved to Christmas morning with 'Megadeth's drummer's band' first, plus a Dec 27 evening guest-list post so it also goes out as a YouTube Short. Clip and picture-card label is now plain text with red rules instead of a red pill that looked like a button (tapping it only paused the video).",
+  "why": "Heavy: post faster while the band is engaged; band name and Megadeth first grabs attention; a fake button that leads nowhere should go. Decision test: true facts (bands.json bio, two sources), our licensed music, good for band, fans and us.",
+  "numbers": "Baseline: Savage Lands page visitors before Dec 23; Instagram collab with @savagelands_project not yet offered.",
+  "undo": "Remove the two Savage Lands entries from social/queue.json; git revert the label commit for the pill.",
+  "check_next": "Jan 2, 2027: Dec 25 Reel and Dec 27 Short views vs. 76-309; collab accepted?; Savage Lands page visitors and plays."
+ },
+ {
+  "date": "2026-12-23",
   "change": "Test: answered a band's 'which post should we repost?' (Savage Lands) by pointing them to their HeavyMusix band page and asking them to tag @heavymusix on Instagram so we can share it back.",
   "why": "Heavy said yes (Dec 23). Decision test: free, true, good for the band (page about them), fans (one tap to the radio) and us (new audience); no promise of coverage, no deal.",
   "numbers": "Baseline: /bands/savage-lands.html visitors before Dec 23.",
