@@ -2,6 +2,16 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "Lettering put back to the original fonts and colors (the white/bold and clean-title change is undone)",
+   "Everything one size larger: body text, small capital labels, menu, page links and titles; slogan stays on one line on phones"
+  ],
+  "why": "Owner, Dec 22, 2026: 'Never mind put it back and larger words', 'Lettering I mean'",
+  "undo": "delete the 'Larger lettering' block at the end of style.css",
+  "check_next": "Owner feedback"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Readability: all text white and bolder; small capital labels bigger with less letter-spacing; titles, headings and tile names in a clean bold face (the metal lettering stays only in the logo)"
   ],
   "why": "Owner, Dec 22, 2026: 'Lettering just a little clearer ... Hurts to read', 'white bold', 'the wording is rough', 'Both'",
