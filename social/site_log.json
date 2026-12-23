@@ -2,6 +2,15 @@
  {
   "date": "2026-12-23",
   "changed": [
+   "FIX: the home page's red Listen free bar turned into an empty red circle once the player opened. It now keeps its shape and words: 'Listen free', or 'Playing. Tap to stop' while music plays."
+  ],
+  "why": "A broken-looking button is the last thing a new listener should see. Tested with stand-in players, one that blocks sound and one that doesn't.",
+  "undo": "git revert the 'Fix: Listen free bar' commit",
+  "check_next": "play_taps and listeners"
+ },
+ {
+  "date": "2026-12-23",
+  "changed": [
    "FIX: Listen free was silent on phones that block sound (iPhones above all). The player muted itself and removed its own 'tap' message. It never mutes now: if the phone blocks the start, a line under the video says 'Tap play on the video to start the music', with a YouTube Music link as backup, and the video can be tapped directly.",
    "Counts 'play-blocked' so we can see how often phones block the start."
   ],

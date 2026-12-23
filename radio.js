@@ -236,18 +236,12 @@
     addStage();
     var r = document.getElementById('radio');
     if (!r || POPOUT) return;
-    if (!liveDock()){
-      if (popoutAlive()) r.innerHTML = '<button class="playcover" type="button" onclick="startRadio()">' +
-        '<span class="pc-kicker">Popped out</span>' +
-        '<span class="pc-title">HeavyMusix <em>Radio</em></span>' +
-        '<span class="pc-cta">The radio is playing in its own window. Close that window to stop it.</span></button>';
-      return;
-    }
-    r.classList.add('cover');
-    r.innerHTML = '<button class="playcover" type="button" onclick="startRadio()">' +
-      '<span class="pc-kicker">Now playing</span>' +
-      '<span class="pc-title">HeavyMusix <em>Radio</em></span>' +
-      '<span class="pc-cta">The player is pinned to the corner of your screen. Keep browsing and the music keeps going.</span></button>';
+    /* One red bar with words in every state (Dec 23, 2026: it turned into an empty red circle once the player opened,
+       and never went back to Listen free after the radio was turned off). */
+    var out = !liveDock() && popoutAlive();
+    r.innerHTML = '<button class="playcover pc-c" type="button" onclick="' + (liveDock() ? "hmxAct('toggle')" : 'startRadio()') + '">' +
+      '<span class="pc-play"><span class="pc-tri"></span></span><span class="pc-cta">' + (out ? 'Playing in its own window' : 'Listen free') + '</span></button>';
+    syncActs();
   }
 
   function buildDock(warm){
@@ -399,6 +393,14 @@
   }
   window.hmxAct = act;
   function syncActs(){   // the Listen free button under the scroll shows Play or Stop (owner, Dec 22, 2026: "needs to be better")
+    var hb = document.querySelector('#radio .playcover.pc-c'), hs = -1;   // the home page's red bar: Listen free / Playing now, tap to stop
+    if (hb && liveDock()){
+      try { hs = player ? player.getPlayerState() : -1; } catch (x) {}
+      var hon = !!(mode && player && (hs === 1 || hs === 3)) || djPlaying(), hc = hb.querySelector('.pc-cta'), ht = hb.querySelector('.pc-play');
+      if (hc) hc.textContent = hon ? 'Playing. Tap to stop' : 'Listen free';
+      if (ht) ht.style.setProperty('display', hon ? 'none' : 'inline-flex', 'important');
+      hb.setAttribute('aria-label', hon ? 'Stop HeavyMusix Radio' : 'Play HeavyMusix Radio: free, no sign-up');
+    }
     var b = document.getElementById('hmx-actplay'); if (!b) return;
     var st = -1; try { st = player ? player.getPlayerState() : -1; } catch (x) {}
     var on = !!(mode && player && (st === 1 || st === 3));
