@@ -12,7 +12,7 @@ Weekly plan (Arizona time):
   Thu evening    This day in metal history (worldwide hub only if there is none; Dec 22, 2026)
   Fri evening    This day in metal history, else PROMO for bands: HeavyMusix is built for bands (submissions "opening soon" until the lawyer signs off)
   Sat evening    This day in metal history, with a fan question
-  Sun evening    PROMO: the free weekly HeavyMusix email (goes out Tuesday mornings)
+  Sun evening    This day in metal history, pointing to the free Tuesday email (email promo only if there is none; Dec 23, 2026)
 
 Facts come only from the site's own checked files (news.js, history.js, shows.js, tips.js). No genre labels.
 Each link carries ?utm_source=<site> so the visitor report shows which site and which kind of post brings people in.
@@ -162,7 +162,23 @@ def _history(day, question=False, skip=""):
         return None
     h = max(hist, key=lambda x: (_hist_score(x, day), -x["year"]))
     died = h.get("type") in ("Died", "Remembering")
-    return {"kicker": HIST_KICK.get(h.get("type"), "On this day"), "big": str(h["year"]), "body": clip(h["text"], 230),
+    # The famous name goes on screen in the first second, with the moment in big letters (Dec 23, 2026: automatic history
+    # videos opened on a bare year like "1956", while our breakout Short led with the band's name).
+    # Only a band the moment is really about counts: named in the first sentence, or a birthday tagged with its band.
+    first = first_sentence(h["text"]).rstrip(".")
+    star = next((n for n in BIG_NAMES if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", first)), "")
+    kick, big = HIST_KICK.get(h.get("type"), "On this day"), str(h["year"])
+    whole = first.count('"') % 2 == 0 and not re.search(r"\b(No|Inc|St|Jr|Mr|Dr|vs|feat)$", first)   # not cut at "No." or "Inc."
+    if not died and h.get("type") == "Born" and h.get("band"):
+        try:
+            name = json.load(open("show/bands.json", encoding="utf-8")).get(h["band"], {}).get("name", "")
+        except Exception:
+            name = ""
+        if name and whole and len(first) + len(name) <= 85:
+            kick, big = f"Born on this day, {h['year']}", first + ("" if name in first else f" ({name})")
+    elif not died and star:
+        kick, big = (f"{star}, {h['year']}", first) if whole and len(first) <= 90 else (f"{star}: on this day", str(h["year"]))
+    return {"kicker": kick, "big": big, "body": clip(h["text"], 230),
             "hook": "🕯️ TODAY IN METAL HISTORY" if died else "⚡ TODAY IN METAL HISTORY ⚡",
             "text": f"{h['year']}: {clip(h['text'], 330)}",
             "ask": ("Share a favorite memory below 🖤" if died else
@@ -304,6 +320,14 @@ def _question(day):
             "tags": TAGS + " #metalfamily #metalcommunity"}
 
 
+def _sunday(h):
+    """Sunday evening (Dec 23, 2026): the email promo alone got 7 YouTube views, history hundreds. So history is the
+    hook and the free Tuesday email is the reason to tap; the plain promo only runs when there's no history."""
+    if not h:
+        return dict(PROMOS["email"])
+    return dict(h, page="newsletter.html", more="Get the week's metal in one free email every Tuesday. Sign up on heavymusix.com")
+
+
 def plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
@@ -329,7 +353,7 @@ def plan(day, slot):
         hist = lambda q=False: _history(day, question=q, skip=used)
         order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: dict(PROMOS["radio"])], 2: [hist, lambda: _tip(day)],
                  3: [hist, lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],
-                 5: [lambda: hist(True)], 6: [lambda: dict(PROMOS["email"])]}[wd]
+                 5: [lambda: hist(True)], 6: [lambda: _sunday(hist())]}[wd]
         order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
     for f in order:
         it = f()

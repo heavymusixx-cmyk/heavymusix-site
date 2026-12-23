@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-22",
-  "slot": "evening",
-  "kicker": "Destruction",
-  "big": "Schmier turns 60",
-  "body": "Marcel \"Schmier\" Schirmer was born on this day in 1966. Founding member, singer and bassist of Destruction.",
-  "hook": "⚡ DESTRUCTION'S SCHMIER TURNS 60 TODAY ⚡",
-  "text": "Marcel \"Schmier\" Schirmer was born on December 22, 1966, in Freiburg im Breisgau, Germany. He is a founding member of Destruction and its singer and bassist.",
-  "ask": "Best Destruction song? Go. 👇",
-  "tags": "#Destruction #metal #HeavyMusix #metalhead #metalhistory",
-  "note": "Dec 22: famous band + round birthday instead of the radio promo (promos get 5-30 views). Fact: history.js 12-22.",
-  "page": "today/",
-  "more": "More moments from today in metal history on heavymusix.com"
- },
- {
   "date": "2026-12-23",
   "slot": "evening",
   "kicker": "Iron Maiden",
@@ -54,5 +40,47 @@
   "page": "today/",
   "more": "More moments from today in metal history on heavymusix.com",
   "note": "Dec 23: famous name + date. Fact: history.js 12-24."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "evening",
+  "kicker": "Iron Maiden",
+  "big": "Born on Christmas Day",
+  "body": "December 25, 1975. Steve Harris, 19, put together the first Iron Maiden. He is the only one from that lineup still in the band.",
+  "hook": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡",
+  "text": "Steve Harris formed Iron Maiden on December 25, 1975. He was 19. The first lineup was Harris, singer Paul Day, guitarists Dave Sullivan and Terry Rance, and drummer Ron Matthews. Harris is the only one still in the band.",
+  "ask": "Which Maiden album are you playing today? 👇",
+  "tags": "#IronMaiden #metal #HeavyMusix #metalhead #metalhistory",
+  "page": "bands/iron-maiden.html",
+  "more": "Hear Iron Maiden and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: famous band + Christmas; replaces the band promo fallback. Facts: Kerrang, Loudwire, Metal Forces."
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "evening",
+  "kicker": "Metallica",
+  "big": "Lars Ulrich turns 63",
+  "body": "Born on this day in 1963 in Gentofte, Denmark. He was raised to play tennis. He co-founded Metallica instead.",
+  "hook": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡",
+  "text": "Lars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ulrich. He moved to California in 1980 with tennis in mind. In 1981 he co-founded Metallica.",
+  "ask": "Best Lars drum track? Go. 👇",
+  "tags": "#Metallica #metal #HeavyMusix #metalhead #metalhistory",
+  "page": "bands/metallica.html",
+  "more": "Hear Metallica and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: famous band + birthday; replaces a promo fallback. Facts: Blabbermouth, American Songwriter, Lex (Denmark)."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "evening",
+  "kicker": "Anthrax",
+  "big": "Scott Ian: born on New Year's Eve",
+  "body": "December 31, 1963, Queens, New York. Co-founder and rhythm guitarist of Anthrax.",
+  "hook": "⚡ ANTHRAX'S SCOTT IAN WAS BORN ON NEW YEAR'S EVE ⚡",
+  "text": "Scott Ian was born on December 31, 1963, in Queens, New York. He co-founded Anthrax and has been its rhythm guitarist ever since.",
+  "ask": "Last metal song of 2026: what are you playing at midnight? 👇",
+  "tags": "#Anthrax #metal #HeavyMusix #metalhead #metalhistory",
+  "page": "bands/anthrax.html",
+  "more": "Hear Anthrax and the rest of your metal, free, on heavymusix.com",
+  "note": "Dec 23: famous band + New Year's Eve. Facts: Loudwire, Blabbermouth."
  }
 ]

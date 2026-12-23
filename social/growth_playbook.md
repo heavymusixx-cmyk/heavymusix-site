@@ -79,9 +79,34 @@ Judge every change by site visits and email sign-ups, not likes.
   ("Go live"): Instagram captions carry the "Comment METAL" line. If a DM fails, the robot answers
   the comment publicly with the bio link; the daily report must flag any "last_error"/"failed" in
   social/comment_dm.json so it gets fixed fast.
-- Reddit: owner decides whether to make an account.
 
 ## This week
+
+Dec 23, 2026 (Heavy: "Keep learning how to get people attention and get them to listen and sign up. Adjust and add to improve all the time on posting and forums"; "always learning and adjusting so we master this"):
+- **The learning loop, every day:** read the numbers -> name ONE thing that worked and ONE that didn't -> change one thing -> write it in growth_log.json with the number to check and the date to check it -> on that date keep it, fix it or undo it. No change without a number. The weekly growth deep dive now runs Wednesday and Saturday and does the outside research.
+- **What the numbers say now (social.json, Dec 23):** YouTube Shorts led by a known band: 76 to 1,365 views (Judas Priest 1,365, Leaves' Eyes 309, Soulfly 281, Destruction 76). Shorts about ourselves (radio, city list, email): 7 to 29. Instagram sits at 9-33 views whatever we post. Only a handful of Shorts so far: treat it as a strong hint, not proof.
+- **Changed today:** automatic history videos put the band's name on screen first (they opened on a bare year); Sunday evening leads with history and sends people to the email page (the email promo alone got 7 views); Christmas, Dec 26 and New Year's Eve are hand-written (Iron Maiden, Metallica, Anthrax) so a missed morning run can't leave us with promos.
+- **Keep history filled ahead:** the bank only had moments up to today's date. The daily manager keeps the next 7 evenings covered: any evening whose plan (`python3 scripts/social_plan.py <date>`) falls back to a promo gets a hand-written famous-band moment in queue.json (two independent sources).
+- **From view to visit is the weak step:** links in Shorts can't be tapped except YouTube's own "related video" link, which YouTube recommends using on every Short to send people to a longer video. We have no long video yet. The Radio Show (first test Sat Dec 26) should be that video; from then on every Short's related video points to it.
+
+## Forums (Dec 23, 2026)
+
+Robots never post, comment, vote or sign up on forums, groups or Reddit. Claude finds the thread and writes the words; Heavy reads it, changes it to sound like him, and posts it himself from u/HeavyMusix or his own account. Never pretend not to own the site: when HeavyMusix comes up, say "my site" or "I run it".
+
+**Forum pack, in every daily report (right after the band notes): "Forums, 5 minutes", at most 2 items:**
+1. One helpful or fun reply with NO link and no mention of HeavyMusix, on a live metal discussion: name the community, the thread or topic, and a 1-3 sentence starter.
+2. Only when there's a real fit, one share with a link, in a place whose own rules allow it that day. At most 1 in 10 of everything he posts, never the same text in two places, never two communities the same day.
+Before anything goes in the pack, check that community's rules again; if they can't be read, say so and give item 1 only. If a post gets removed or a mod complains, stop there and log it.
+
+Where (what search showed Dec 23, 2026; check rules live before each use):
+- r/phoenix: its weekly events thread welcomes sharing local music and small businesses. Best use: the week's checked Arizona metal shows, with the Arizona shows page. Only in weeks we have real shows.
+- r/MetalForTheMasses (discussion and favorites) and r/Metal (weekly recommendation threads): take part, no links.
+- r/MetalAsylum: self-promotion rules are mainly for bands; it has a monthly promotion thread with looser rules.
+- r/listentothis and r/Music: no self-promotion. Never post HeavyMusix there.
+- r/HeavyMusix (ours): post freely, but an empty room doesn't grow by itself; don't spend effort there yet.
+- Older boards (Metal Storm, Metal Music Archives, MetalForum, Hard Rock Forums): real metalheads, small. One introduction post each where they have an introductions section, once Heavy has time.
+- Station directories: need a direct audio stream. Ours plays through YouTube, so we don't qualify until we have our own licensed stream. Don't submit.
+Track it: every shared link carries ?ref=<place> (r-phoenix and so on), so visitors.json shows which places send people. After 10 posts, keep the 2 best places and drop the rest.
 
 Dec 22, 2026 (afternoon), the story to tell. Asked why he built HeavyMusix, Heavy said: "Love of metal one place so I don't have to search." He uses the site and playlist himself to see who's playing Phoenix.
 - **Lead with this, not "free 24/7 metal radio"** (people can hear metal anywhere): "I love metal and got tired of searching for it, so I put it all in one place." Shows, news and radio together is the reason to come.
