@@ -54,3 +54,23 @@ jobs:
         run: |
           for n in $(gh issue list --state open --search "Site health problem in:title" --json number -q '.[].number'); do
             gh issue close "$n" --comment "Fixed: the latest check passed."; done
+      # Results, not just "the robots ran" (Heavy, Dec 23, 2026): is anyone listening, did the posts go out, is
+      # tomorrow's post worth watching? Its own alert, opened once and closed when fixed, so it never piles up.
+      - name: Results check
+        id: results
+        continue-on-error: true
+        run: |
+          mkdir -p reports && git fetch -q --depth=1 origin reports
+          for f in visitors social; do git show FETCH_HEAD:$f.json > reports/$f.json; done
+          python scripts/results_check.py
+      - name: Results alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --state open --search "Results problem in:title" --json number -q '.[0].number')
+          if [ "${{ steps.results.outcome }}" = "failure" ] && [ -f results_report.md ]; then
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file results_report.md
+            else gh issue create --title "Results problem" --body-file results_report.md; fi
+          elif [ "${{ steps.results.outcome }}" = "success" ] && [ -n "$n" ]; then
+            gh issue close "$n" --comment "Fixed: the latest results check passed."
+          fi
