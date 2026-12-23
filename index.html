@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=167">
+<link rel="stylesheet" href="style.css?v=169">
 <script src="skin.js?v=7"></script>
 <script src="doors.js?v=15"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "HeavyMusix", "url": "https://heavymusix.com/", "potentialAction": {"@type": "SearchAction", "target": "https://heavymusix.com/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}, {"@type": "Organization", "name": "HeavyMusix", "url": "https://heavymusix.com/", "logo": "https://heavymusix.com/og/default.png", "email": "info@heavymusix.com", "sameAs": ["https://www.youtube.com/@HeavyMusix", "https://www.instagram.com/heavymusix/", "https://www.threads.com/@heavymusix", "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"]}]}</script>
@@ -70,7 +70,7 @@
   <details class="hm-tile" name="hmtile" id="t-local">
    <summary><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Your metal shows</span><span class="tile-live" id="live-t-local">Shows and news in your city, worldwide</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>
    <div class="tile-body">
-    <div class="wpick"><label for="hm-mycity">Your city</label><select id="hm-mycity"><option value="">Pick your city</option></select></div>
+    <div class="wpick"><label for="hm-mycity">Your city</label><select id="hm-mycity" data-citysearch><option value="">Pick your city</option></select></div>
     <div id="hm-local-out" aria-live="polite"><p class="muted">Pick your city to see its next metal shows and local metal news. We remember it on this device only.</p></div>
     <p class="tile-foot"><a class="btn ghost" href="metal-shows.html">Shows worldwide</a> <a class="btn ghost" href="metal-shows.html#request-city">Request your city</a> <button type="button" class="btn ghost tile-close">Close</button></p>
    </div>
@@ -279,7 +279,7 @@
   tile.addEventListener("toggle",function(){if(tile.open)load();});
   if(get()){if("requestIdleCallback"in window)requestIdleCallback(load);else setTimeout(load,1500);}
 })();</script>
-<script src="radio.js?v=97"></script>
+<script src="radio.js?v=98"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

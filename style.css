@@ -1516,3 +1516,14 @@ ul.morenews li.ms-row,ul.morenews li.srow:has(.ms-star){padding-right:58px !impo
 ul.morenews li>strong a{text-decoration:none !important}
 .vdet>summary{background:none !important;width:max-content}
 .vdet{margin-top:6px}
+
+/* City search (Dec 22, 2026): "Your city" is a type-to-search box with the same drop-down as the site search */
+.csearch{margin:8px 0 0}
+.navsugg button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--edge,#222);background:transparent;color:var(--bone);text-align:left;font:600 17px/1.25 var(--text);cursor:pointer;min-height:44px}
+.navsugg button span{font:14px/1.3 var(--text);color:var(--bone-dim,#cfc7b4)}
+.navsugg button:hover,.navsugg button:focus-visible{background:rgba(var(--glow),.2);outline:2px solid var(--blood-text);outline-offset:-2px}
+.navsugg p{margin:0;padding:10px 12px;color:var(--bone-dim,#cfc7b4)}
+.wpick{display:block !important}
+.wpick label{display:block;margin-bottom:2px}
+.wpick .csearch{margin:4px 0 0;max-width:560px}
+.wpick .navsugg{max-width:560px;width:100%}

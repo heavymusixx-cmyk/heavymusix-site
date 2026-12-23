@@ -1121,7 +1121,7 @@
       var target = hash && document.getElementById(hash.slice(1));
       if (target) openAround(target);
       if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
-      return runScripts(scripts).then(markHome);
+      return runScripts(scripts).then(function(){ markHome(); citySearch(); });
     }).catch(function(){ location.href = url; });
   }
 
@@ -1253,7 +1253,7 @@
   }
   /* One search everywhere (owner, Dec 16, 2026): the home page's search box, list and Enter key work the same on
      every page. Pages without the news get the newest headlines quietly, the first time a fan taps a search box. */
-  var SBOX = 'form.navfind input[type=search], form.hsearch input[type=search]', NEWSX = null, newsAsked = false;
+  var SBOX = 'form.navfind input[type=search], form.hsearch:not(.csearch) input[type=search]', NEWSX = null, newsAsked = false;
   function newsData(){ return (window.NEWS && window.storyUrl) ? {list: window.NEWS, url: window.storyUrl} : NEWSX; }
   function askNews(){
     if (newsAsked || newsData()) return; newsAsked = true;
@@ -1319,9 +1319,50 @@
     if (e.target.closest && e.target.closest('.navsugg a')){ var b = e.target.closest('.navsugg'); setTimeout(function(){ b.innerHTML = ''; var f = b.previousElementSibling; if (f && f.reset) f.reset(); }, 0); }
   });
 
+
+  /* City search (owner, Dec 22, 2026: "Instead of pick your city, search like the others searches as drop down and type in").
+     Any <select data-citysearch> becomes the site's search box: type a city, pick it from the drop-down. The select stays
+     (hidden) and still does the work, so the page's own "change" code is untouched. */
+  function citySearch(){
+    Array.prototype.slice.call(document.querySelectorAll('select[data-citysearch]:not([data-cs])')).forEach(function(sel){
+      sel.setAttribute('data-cs', '1');
+      var id = sel.id + '-q', lab = document.querySelector('label[for="' + sel.id + '"]');
+      var form = document.createElement('form'); form.className = 'hsearch csearch'; form.setAttribute('role', 'search');
+      form.innerHTML = '<input type="search" id="' + id + '" placeholder="Type your city" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="' + id + '-list"><button type="submit">Find</button>';
+      var box = document.createElement('div'); box.className = 'navsugg'; box.id = id + '-list'; box.setAttribute('role', 'listbox'); box.setAttribute('aria-label', 'Cities');
+      sel.parentNode.insertBefore(form, sel); sel.parentNode.insertBefore(box, sel.nextSibling); sel.hidden = true;
+      if (lab) lab.setAttribute('for', id);
+      var inp = form.querySelector('input');
+      function opts(){ var a = []; Array.prototype.slice.call(sel.options).forEach(function(o){ if (o.value) a.push({v: o.value, t: o.text.replace(/\s*\(\d+\)\s*$/, ''), n: (o.text.match(/\((\d+)\)\s*$/) || [])[1], g: o.parentNode.label || ''}); }); return a; }
+      function shown(){ var o = sel.options[sel.selectedIndex]; inp.value = o && o.value ? o.text.replace(/\s*\(\d+\)\s*$/, '') : ''; }
+      function list(){
+        var q = sFold(inp.value.trim()), hits = [];
+        if (q){ opts().forEach(function(c){ var t = sFold(c.t), g = sFold(c.g), w = t.indexOf(q) === 0 ? 0 : t.indexOf(' ' + q) > -1 ? 1 : t.indexOf(q) > -1 ? 2 : g.indexOf(q) > -1 ? 3 : 9; if (w < 9) hits.push({c: c, w: w}); });
+          hits.sort(function(a, b){ return a.w - b.w || a.c.t.localeCompare(b.c.t); }); }
+        box.innerHTML = !q ? '' : hits.length ? hits.slice(0, 8).map(function(h){ var c = h.c;
+            return '<button type="button" role="option" data-v="' + esc(c.v) + '"><strong>' + esc(c.t) + '</strong><span>' + esc(c.g.replace(/^United States: /, '')) + (c.n ? ' · ' + c.n + (c.n === '1' ? ' show' : ' shows') : '') + '</span></button>'; }).join('')
+          : '<p>No shows listed there yet. Try a city nearby, or request yours below.</p>';
+        inp.setAttribute('aria-expanded', box.innerHTML ? 'true' : 'false');
+      }
+      function pick(v){ sel.value = v; sel.dispatchEvent(new Event('change', {bubbles: true})); shown(); box.innerHTML = ''; inp.setAttribute('aria-expanded', 'false'); }
+      inp.addEventListener('input', list);
+      inp.addEventListener('focus', function(){ if (inp.value) inp.select(); });
+      inp.addEventListener('keydown', function(e){ if (e.key === 'Escape'){ box.innerHTML = ''; shown(); } if (e.key === 'ArrowDown'){ var b = box.querySelector('button'); if (b){ e.preventDefault(); b.focus(); } } });
+      box.addEventListener('keydown', function(e){ var b = e.target.closest('button'); if (!b) return;
+        if (e.key === 'ArrowDown' && b.nextElementSibling){ e.preventDefault(); b.nextElementSibling.focus(); }
+        if (e.key === 'ArrowUp'){ e.preventDefault(); (b.previousElementSibling || inp).focus(); } });
+      box.addEventListener('click', function(e){ var b = e.target.closest('button[data-v]'); if (b) pick(b.getAttribute('data-v')); });
+      form.addEventListener('submit', function(e){ e.preventDefault(); if (!inp.value.trim()){ pick(''); return; } list(); var b = box.querySelector('button[data-v]'); if (b) pick(b.getAttribute('data-v')); });
+      sel.addEventListener('change', shown);
+      try { new MutationObserver(function(){ if (document.activeElement !== inp) shown(); }).observe(sel, {childList: true, subtree: true}); } catch (x) {}
+      setTimeout(shown, 0); setTimeout(shown, 800);
+    });
+  }
+  window.hmxCitySearch = citySearch;
+
   function boot(){
     if (!POPOUT){
-      buildNowBar(); var resumed = resumeIfPlaying(); markHome(); sharedSong();
+      buildNowBar(); var resumed = resumeIfPlaying(); markHome(); sharedSong(); citySearch();
       if (!resumed){   // warm the player up quietly so the fan's first tap starts the music right away
         var warm = function(){ if (!dock() && !popoutAlive()) buildDock(true); };
         var idle = window.requestIdleCallback || function(f){ return setTimeout(f, 1); };

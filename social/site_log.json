@@ -2,6 +2,15 @@
  {
   "date": "2026-12-22",
   "changed": [
+   "'Your city' on the shows page and the home 'Your metal shows' card is now a type-to-search box with a drop-down (same look as the site search): type a city, state or country, tap the city"
+  ],
+  "why": "Owner asked, Dec 22, 2026: 'Instead of pick your city, search like the others searches as drop down and type in'; 336 cities is too long to scroll",
+  "undo": "remove data-citysearch from the two selects (index.html, scripts/world_shows_part.py)",
+  "check_next": "my-city/* events vs last week"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
    "Radio on heavymusix.com now plays each song itself (the same as the YouTube Music playlist). The official music video is only a backup, used when the song won't play on the site; if both fail, the song is skipped. Before, 465 of 981 songs played their music video."
   ],
   "why": "Owner: 'Yes' to songs only with the video as backup. Radio sound: no video intros, skits or different edits; less phone data; the scroll always matches the song. Nothing looks different.",

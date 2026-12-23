@@ -289,7 +289,7 @@ W_BODY = f"""<section class="hero"><div class="wrap">
   <p class="kicker">The metal hub</p>
   <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
-  <div class="wpick"><label for="mycity">Your city</label><select id="mycity"><option value="">Pick your city</option>{"".join(_opts)}</select></div>
+  <div class="wpick"><label for="mycity">Your city</label><select id="mycity" data-citysearch><option value="">Pick your city</option>{"".join(_opts)}</select></div>
   <p class="muted small">We remember your city on this device only. No account needed. Going to a show? Tap the &#9734;&#xFE0E; beside it and it lands in <a href="#my-shows">My shows</a> with a countdown.</p>
   <div class="mycity" id="mycity-out" hidden></div>
   <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters and venue directions.</p>
