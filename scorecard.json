@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:27 Arizona",
+ "updated": "2026-12-23 12:34 Arizona",
  "summary": {
   "visitors_last_7_days": 104,
   "listening_hours_last_7_days": 0,
@@ -31,7 +31,7 @@
     "now": 0
    },
    "youtube_subscribers": {
-    "now": 7
+    "now": 8
    },
    "youtube_views": {
     "now": 2244
@@ -52,10 +52,10 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 8,
-    "views": 2429,
-    "interactions": 45,
-    "views_per_post": 303.6,
-    "interactions_per_post": 5.62
+    "views": 2464,
+    "interactions": 47,
+    "views_per_post": 308.0,
+    "interactions_per_post": 5.88
    },
    "type:history": {
     "posts": 5,
@@ -66,30 +66,30 @@
    },
    "type:news": {
     "posts": 20,
-    "views": 790,
-    "interactions": 22,
-    "views_per_post": 39.5,
-    "interactions_per_post": 1.1
+    "views": 814,
+    "interactions": 24,
+    "views_per_post": 40.7,
+    "interactions_per_post": 1.2
    },
    "type:shows": {
     "posts": 17,
-    "views": 518,
+    "views": 530,
     "interactions": 18,
-    "views_per_post": 30.5,
+    "views_per_post": 31.2,
     "interactions_per_post": 1.06
    },
    "platform:instagram": {
     "posts": 10,
-    "views": 239,
+    "views": 241,
     "interactions": 9,
-    "views_per_post": 23.9,
+    "views_per_post": 24.1,
     "interactions_per_post": 0.9
    },
    "type:email": {
     "posts": 4,
-    "views": 42,
+    "views": 43,
     "interactions": 3,
-    "views_per_post": 10.5,
+    "views_per_post": 10.8,
     "interactions_per_post": 0.75
    },
    "platform:threads": {
@@ -129,21 +129,21 @@
    },
    {
     "platform": "youtube",
-    "views": 318,
+    "views": 330,
     "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
     "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
    },
    {
     "platform": "youtube",
-    "views": 235,
+    "views": 238,
     "text": "Destruction: Schmier turns 60",
     "link": "https://youtube.com/shorts/3VHKj-u2rgw"
    },
    {
-    "platform": "instagram",
-    "views": 36,
-    "text": "🚨 METAL NEWS 🚨 Leaves' Eyes name former Cradle Of Filth singer Zoë Marie Federof",
-    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/"
+    "platform": "youtube",
+    "views": 43,
+    "text": "Is your city on it?: 315 cities",
+    "link": "https://youtube.com/shorts/AxVFMUsXvbo"
    }
   ]
  },
@@ -209,7 +209,7 @@
    "instagram_followers": 17,
    "facebook_followers": 0,
    "threads_followers": 0,
-   "youtube_subscribers": 7,
+   "youtube_subscribers": 8,
    "youtube_views": 2244,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
