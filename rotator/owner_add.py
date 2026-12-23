@@ -45,7 +45,14 @@ def main():
     yt = R.youtube_client(scheduled=True)
     main_id = R.extract_id(open(R.LINK_FILE).read())
     have = {it.get("snippet", {}).get("resourceId", {}).get("videoId") for it in R.fetch_items(yt, main_id)}
-    picks = [s for s in songs if s.get("videoId") and s["videoId"] not in have][:a.count]
+    import re
+    base = lambda t: re.sub(r"\s*\((feat|ft)\.?[^)]*\)", "", t or "", flags=re.I).strip().lower()
+    seen = {base(s.get("title")) for s in songs if s.get("videoId") in have}
+    picks = []
+    for s in songs:   # one version of each song (a single and its album cut count as one)
+        if s.get("videoId") and s["videoId"] not in have and base(s.get("title")) not in seen:
+            picks.append(s); seen.add(base(s.get("title")))
+    picks = picks[:a.count]
     added = []
     for s in picks:
         if not a.apply:
