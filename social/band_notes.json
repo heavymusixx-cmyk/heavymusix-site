@@ -2,6 +2,14 @@
  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel.",
  "sent": [
   {
+   "band": "Savage Lands",
+   "slug": "savage-lands",
+   "channel": "email",
+   "to": "contact@savagelands.org",
+   "date": "2026-12-23",
+   "source": "savagelands.org/contact (the band's own nonprofit site, general contact)"
+  },
+  {
    "band": "Crisix",
    "slug": "crisix",
    "channel": "email",
@@ -162,6 +170,48 @@
    "band": "Psycroptic",
    "slug": "psycroptic",
    "checked": "2026-12-22",
+   "why": "No email on own site"
+  },
+  {
+   "band": "Terrifier",
+   "slug": "terrifier",
+   "checked": "2026-12-23",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Pest Control",
+   "slug": "pest-control",
+   "checked": "2026-12-23",
+   "why": "Bandcamp contact form only; own site is a merch store with no contact address"
+  },
+  {
+   "band": "Lowest Creature",
+   "slug": "lowest-creature",
+   "checked": "2026-12-23",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Aggression",
+   "slug": "aggression",
+   "checked": "2026-12-23",
+   "why": "Bandcamp contact form only; own site not reachable"
+  },
+  {
+   "band": "TORNADIC",
+   "slug": "tornadic",
+   "checked": "2026-12-23",
+   "why": "No band-published email found"
+  },
+  {
+   "band": "Castle Rat",
+   "slug": "castle-rat",
+   "checked": "2026-12-23",
+   "why": "Only a merch-store address (castlemarket@) published"
+  },
+  {
+   "band": "Baest",
+   "slug": "baest",
+   "checked": "2026-12-23",
    "why": "No email on own site"
   }
  ],
