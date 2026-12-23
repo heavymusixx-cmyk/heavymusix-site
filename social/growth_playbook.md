@@ -90,6 +90,17 @@ Dec 23, 2026 (Heavy: "Keep learning how to get people attention and get them to 
 - **Keep history filled ahead:** the bank only had moments up to today's date. The daily manager keeps the next 7 evenings covered: any evening whose plan (`python3 scripts/social_plan.py <date>`) falls back to a promo gets a hand-written famous-band moment in queue.json (two independent sources).
 - **From view to visit is the weak step:** links in Shorts can't be tapped except YouTube's own "related video" link, which YouTube recommends using on every Short to send people to a longer video. We have no long video yet. The Radio Show (first test Sat Dec 26) should be that video; from then on every Short's related video points to it.
 
+## When a band answers us, above all a big name or a popular band (owner, Dec 23, 2026: "add this process if other big names come around or popular bands")
+
+First run: Savage Lands (Megadeth drummer Dirk Verbeuren's band), Dec 23, 2026. Check how it did on Jan 2, 2027 (growth_log.json) and adjust this list.
+1. **Answer the same day,** in our email template, signed Heavy: point them to their HeavyMusix band page (it's about them, and the radio is one tap away) and ask them to tag @heavymusix so we can share it back. No promises of coverage, no deals. If they ask anything beyond "what should we share?", it goes to Heavy under "Needs you".
+2. **Fill their page:** one song looks thin. Ask Heavy in the daily report whether to add the band's most-played songs. Robots never add songs to the radio on their own. On his word, run "Owner: add band's top songs" (rotator/owner_add.py: dry run first, then apply; one version of each song), then the "Radio Show" workflow so the band page updates.
+3. **Check their official Instagram** on two sources (their own site plus their label or another) and set `ig` + `ig_ok` in show/bands.json, so posts tag them and offer a collab.
+4. **One clip, the biggest name first:** lead with the name people know (for Savage Lands, "Megadeth's drummer's band"), then the band, then the hook. Use the next free MORNING slot (it reaches Instagram, where the collab is); never bump a post tied to an anniversary. Our licensed video music only: their recording needs written OK from whoever owns it (often the label), and that is Heavy's call.
+5. **A second angle on an EVENING slot** within a few days, so it also goes out as a YouTube Short (our strongest platform).
+6. **Tell them once it's live, never before:** one short email with the links and the collab note (a one-time scheduled check that sends only if the post really went up). No second email for the second post.
+7. Log it in growth_log.json with the check date: post views vs. our usual, collab accepted?, band page visitors and plays.
+
 ## Forums (Dec 23, 2026)
 
 Robots never post, comment, vote or sign up on forums, groups or Reddit. Claude finds the thread and writes the words; Heavy reads it, changes it to sound like him, and posts it himself from u/HeavyMusix or his own account. Never pretend not to own the site: when HeavyMusix comes up, say "my site" or "I run it".
