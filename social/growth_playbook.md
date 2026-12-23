@@ -113,6 +113,7 @@ Before anything goes in the pack, check that community's rules again; if they ca
 
 Where (what search showed Dec 23, 2026; check rules live before each use):
 - r/phoenix: its weekly events thread welcomes sharing local music and small businesses. Best use: the week's checked Arizona metal shows, with the Arizona shows page. Only in weeks we have real shows.
+- Metal Threads (Threads community, about 63.5K members; @heavymusix joined Dec 23, 2026): busy talk threads (a "best of 2026" post had 68 replies) and "The band that got me into metal" cards. Take part as a fan: real picks, no links; Threads users barely click anyway.
 - r/MetalForTheMasses (discussion and favorites) and r/Metal (weekly recommendation threads): take part, no links.
 - r/MetalAsylum: self-promotion rules are mainly for bands; it has a monthly promotion thread with looser rules.
 - r/listentothis and r/Music: no self-promotion. Never post HeavyMusix there.
