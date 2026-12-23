@@ -82,13 +82,22 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
+Dec 23, 2026 (evening growth run; focus: turning visitors into listeners):
+- **The weakest step is visitor -> Play.** visitors.json Dec 20-22: 31, 13 and 19 visitors a day, but only ONE play tap in three days (Dec 22, under the scroll on the Arizona page), 0 listening hours and 0 sign-up clicks all week (scorecard: 104 visitors in 7 days). Getting people to the site works a little; getting them to press play doesn't yet.
+- **People land on what the post was about, not the home page:** YouTube viewers of the Leaves' Eyes Short went to that news story (3 visitors). A news story or the generic today/ page has no reason to press play.
+- **Message match** (Mailchimp and Leadpages landing-page guides): the page someone lands on should continue the exact thing they clicked, with one obvious next step. Radio-platform guides (Pro Radio, Zeno.fm; vendors, unsourced numbers) say the same: a clear Play button in the first seconds, music that keeps playing while people browse (we have it), and short clips that send people to listen live. Zeno.fm: 1,000 listeners usually takes 3-9 months of steady posting.
+- **YouTube is still the only channel with reach:** 8 Shorts, 2,464 views in 14 days (308 a Short); Instagram 24 a post, Threads 5, Facebook 0.2. Known-band Shorts win (Judas Priest 1,371, Leaves' Eyes 433, Soulfly 330, Destruction 238); the city-list Short 43.
+- **Changed today:** history posts about a band on our radio now link to that band's page (it has a Listen box that plays the band) instead of today/; 25 of the 40 days in the history bank now do. Tue Dec 29 evening (no history that day, would have been a promo) is hand-written: Cozy Powell (Black Sabbath, Rainbow) born Dec 29, 1947 (Louder, Songfacts). Health check no longer calls the afternoon post's missing Instagram a problem (afternoons skip Instagram on purpose).
+- **For the daily manager:** when you hand-write a post about a band on our radio, use its band page as `page` and end on "Hear <band> free on HeavyMusix Radio". The history bank is EMPTY from Dec 28 on (history.js): fill the evenings ahead (Wed Dec 30 is a tip now, Jan 1-2 have nothing), famous bands first, two sources each.
+- **Check Dec 30:** play taps per visitor (visitors.json play_taps / heavymusix_visitors) on days a history post linked a band page, vs 1 in ~50 (Dec 20-22).
+
 Dec 23, 2026 (Heavy: "Keep learning how to get people attention and get them to listen and sign up. Adjust and add to improve all the time on posting and forums"; "always learning and adjusting so we master this"):
 - **The learning loop, every day:** read the numbers -> name ONE thing that worked and ONE that didn't -> change one thing -> write it in growth_log.json with the number to check and the date to check it -> on that date keep it, fix it or undo it. No change without a number. The weekly growth deep dive (Wednesdays) does the outside research.
 - **Results come before tasks.** First thing every run: read any open GitHub issue titled "Results problem" (gh issue list) and fix its cause before anything else. "The robots ran" is not a result; people listening and signing up is. Never report a zero without saying what you tested and what you did about it.
 - **What the numbers say now (social.json, Dec 23):** YouTube Shorts led by a known band: 76 to 1,365 views (Judas Priest 1,365, Leaves' Eyes 309, Soulfly 281, Destruction 76). Shorts about ourselves (radio, city list, email): 7 to 29. Instagram sits at 9-33 views whatever we post. Only a handful of Shorts so far: treat it as a strong hint, not proof.
 - **Changed today:** automatic history videos put the band's name on screen first (they opened on a bare year); Sunday evening leads with history and sends people to the email page (the email promo alone got 7 views); Christmas, Dec 26 and New Year's Eve are hand-written (Iron Maiden, Metallica, Anthrax) so a missed morning run can't leave us with promos.
 - **Keep history filled ahead:** the bank only had moments up to today's date. The daily manager keeps the next 7 evenings covered: any evening whose plan (`python3 scripts/social_plan.py <date>`) falls back to a promo gets a hand-written famous-band moment in queue.json (two independent sources).
-- **From view to visit is the weak step:** links in Shorts can't be tapped except YouTube's own "related video" link, which YouTube recommends using on every Short to send people to a longer video. We have no long video yet. The Radio Show (first test Sat Dec 26) should be that video; from then on every Short's related video points to it.
+- **From view to visit is weak (corrected Dec 23 evening: visit -> Play is weaker still, see above):** links in Shorts can't be tapped except YouTube's own "related video" link, which YouTube recommends using on every Short to send people to a longer video. We have no long video yet. The Radio Show (first test Sat Dec 26) should be that video; from then on every Short's related video points to it.
 
 ## When a band answers us, above all a big name or a popular band (owner, Dec 23, 2026: "add this process if other big names come around or popular bands")
 
@@ -121,6 +130,7 @@ Where (what search showed Dec 23, 2026; check rules live before each use):
 - Older boards (Metal Storm, Metal Music Archives, MetalForum, Hard Rock Forums): real metalheads, small. One introduction post each where they have an introductions section, once Heavy has time.
 - Station directories: need a direct audio stream. Ours plays through YouTube, so we don't qualify until we have our own licensed stream. Don't submit.
 Track it: every shared link carries ?ref=<place> (r-phoenix and so on), so visitors.json shows which places send people. After 10 posts, keep the 2 best places and drop the rest.
+Sent so far: none (no ?ref= visits in visitors.json as of Dec 23, 2026; nothing posted yet).
 
 Dec 22, 2026 (afternoon), the story to tell. Asked why he built HeavyMusix, Heavy said: "Love of metal one place so I don't have to search." He uses the site and playlist himself to see who's playing Phoenix.
 - **Lead with this, not "free 24/7 metal radio"** (people can hear metal anywhere): "I love metal and got tired of searching for it, so I put it all in one place." Shows, news and radio together is the reason to come.
@@ -141,21 +151,10 @@ Dec 22, 2026 (owner: "Are you ... adjusting based on what you learned with hooks
 - **Promo:** V9 (Dec 19) is the only promo. Make the next one in the history style (a famous moment first, then "hear it free 24/7 on HeavyMusix"), not a site-features promo, which got 5-30 views.
 - **Judge on Jan 6, 2027:** YouTube views per Short (target: median over 100), subscribers (target: 25+), site visitors from YouTube/Facebook (utm), radio listening hours (target: above 0), email sign-ups.
 
-Dec 21, 2026 (first real numbers, Dec 14-20; small sample, re-check Sunday):
-- **Views don't turn into visits yet.** ~1,550 post views in 14 days, ~30 site visitors a day. YouTube Shorts are ~85% of
-  all views (one "On this day" history Short: 1,335) but sent 2 visitors on Dec 20. Fixed: the Short's first line now
-  points to heavymusix.com (it pointed to the YouTube playlist). Every video ends on one spoken/on-screen reason to visit.
-- **Facebook sends the most visitors** (10 of 31 on Dec 20) even with tiny post reach: shares from real people's
-  profiles work. Keep the site link in every Facebook post; Heavy sharing a post from his own profile is worth it.
-- **History wins, promos lose.** History posts: ~270 views each; news ~1; site promos 5-30. Lead with history and
-  "on this day" on YouTube and Instagram; fold the promo into a history/news post's last line instead of a promo post.
-- **Real people beat robot cards.** The Meet & Greet photo post was our best on Threads (55) and Instagram (49).
-  Ask Heavy for one real photo or 10-second phone clip a week (a show, a record, his setup); post it as is.
-- **Email:** sign-ups were 0 because the form sent people off-site and only the menu offered it. Fixed Dec 21: form in
-  a box on newsletter.html (radio keeps playing) and an email tile on all 541 story/band/history pages. Judge by
-  signup-click/* vs email_subscribers in the scorecard.
-- **Fan questions:** Wed, Fri and Sun afternoons (Threads, Facebook, Bluesky) now ask a real fan question
-  (QUESTIONS in scripts/social_plan.py) instead of a promo. Measure replies vs the old promos; keep or cut in 2 weeks.
+Dec 21, 2026 (first numbers, folded Dec 23; still true):
+- History beats promos everywhere; real people (Heavy's Meet & Greet photo) beat robot cards: ask Heavy for one real photo or 10-second clip a week.
+- Facebook sends visitors through real people's shares even with tiny reach: keep the site link (first comment) on every Facebook post.
+- Fan questions run Wed/Fri/Sun afternoons instead of promos; the email form sits on newsletter.html and on every story/band/history page.
 
 Research, Dec 21, 2026 (what works for small publishers, newsletters and creators in 2025-26; ranked; do in order):
 1. YouTube: Shorts links are NOT clickable (YouTube removed them, Aug 2023). Routes that work: the channel link next to

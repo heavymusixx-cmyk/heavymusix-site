@@ -156,6 +156,20 @@ def _hist_score(h, day):
     return s
 
 
+def _band_page(key, star=""):
+    """(path, name) of the band's HeavyMusix page when the band is on the radio and its page exists, else None."""
+    try:
+        bands = json.load(open("show/bands.json", encoding="utf-8"))
+    except Exception:
+        return None
+    # The famous name on screen comes first (it's what the viewer saw); else the band the moment is tagged with.
+    by_star = next((k for k, b in bands.items() if star and b.get("name", "").lower() == star.lower()), "")
+    for k in (by_star, key):
+        if k in bands and os.path.exists(f"bands/{k}.html"):
+            return f"bands/{k}.html", bands[k].get("name") or k
+    return None
+
+
 def _history(day, question=False, skip=""):
     hist = [h for h in js("history.js", "HISTORY").get(day.strftime("%m-%d"), []) if not skip or clip(h["text"], 330) not in skip]
     if not hist:
@@ -178,12 +192,19 @@ def _history(day, question=False, skip=""):
             kick, big = f"Born on this day, {h['year']}", first + ("" if name in first else f" ({name})")
     elif not died and star:
         kick, big = (f"{star}, {h['year']}", first) if whole and len(first) <= 90 else (f"{star}: on this day", str(h["year"]))
+    # Land on what the post was about (Dec 23, 2026 growth run): 16-19 visitors a day gave 1 Play tap, and history posts
+    # sent people to the generic today/ page. A band page has a Listen box playing that band, so when the moment's band
+    # is on HeavyMusix Radio the link goes there (as the hand-written Iron Maiden posts already do).
+    page, more = "today/", "More moments from today in metal history on heavymusix.com"
+    bp = _band_page(h.get("band", ""), star)
+    if bp:
+        page, more = bp[0], f"Hear {bp[1]} free on HeavyMusix Radio. Press play on heavymusix.com"
     return {"kicker": kick, "big": big, "body": clip(h["text"], 230),
             "hook": "🕯️ TODAY IN METAL HISTORY" if died else "⚡ TODAY IN METAL HISTORY ⚡",
             "text": f"{h['year']}: {clip(h['text'], 330)}",
             "ask": ("Share a favorite memory below 🖤" if died else
                     ("Where were you when you first heard them? 👇" if question else "Did you know this one? 👇")),
-            "page": "today/", "more": f"More moments from today in metal history on heavymusix.com",
+            "page": page, "more": more,
             "tags": " ".join(band_tags(h["text"], 2)) + " " + TAGS + " #metalhistory"}
 
 
