@@ -149,6 +149,16 @@
    "ok": true
   },
   {
+   "d": "2027-02-12",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Masquerade",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-13",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "Ukie Club",
@@ -171,13 +181,23 @@
    "ok": true
   },
   {
+   "d": "2027-02-16",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Bomb Factory",
+   "city": "Dallas, TX",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-17",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Come and Take It Live",
    "city": "Austin, TX",
    "src": [
-    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
-    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+    "https://beastinblack.com/tour",
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
    ],
    "ok": true
   },
@@ -242,8 +262,8 @@
    "venue": "The Belasco",
    "city": "Los Angeles, CA",
    "src": [
-    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
-    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+    "https://beastinblack.com/tour",
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
    ],
    "ok": true
   },
@@ -292,6 +312,16 @@
    "ok": true
   },
   {
+   "d": "2027-02-25",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "Roseland Theater",
+   "city": "Portland, OR",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-26",
    "bands": "Uriah Heep",
    "venue": "The Theater at Virgin Hotels",
@@ -308,8 +338,8 @@
    "venue": "El Corazon",
    "city": "Seattle, WA",
    "src": [
-    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
-    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+    "https://beastinblack.com/tour",
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
    ],
    "ok": true
   },
@@ -343,6 +373,16 @@
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
     "https://songkick.com/concerts/43438911-northlane-at-irving-plaza"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Pearl",
+   "city": "Vancouver, BC",
+   "src": [
+    "https://beastinblack.com/tour"
    ],
    "ok": true
   },
@@ -381,12 +421,32 @@
   },
   {
    "d": "2027-03-02",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Starlite Room",
+   "city": "Edmonton, AB",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-02",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "High Limit Room",
    "city": "Portland, OR",
    "src": [
     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-03",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "Palace Theatre",
+   "city": "Calgary, AB",
+   "src": [
+    "https://beastinblack.com/tour"
    ],
    "ok": true
   },
@@ -443,6 +503,16 @@
     "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
     "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more",
     "https://www.ticketmaster.com/brooklyn-bowl-las-vegas-tickets-las-vegas/venue/189420"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Park Theatre",
+   "city": "Winnipeg, MB",
+   "src": [
+    "https://beastinblack.com/tour"
    ],
    "ok": true
   },
@@ -509,6 +579,16 @@
    "src": [
     "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
     "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-08",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "Varsity Theater",
+   "city": "Minneapolis, MN",
+   "src": [
+    "https://beastinblack.com/tour"
    ],
    "ok": true
   },
@@ -591,12 +671,13 @@
   },
   {
    "d": "2027-03-12",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Brooklyn Bowl Philadelphia",
    "city": "Philadelphia, PA",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -635,12 +716,13 @@
   },
   {
    "d": "2027-03-13",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Irving Plaza",
    "city": "New York, NY",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -668,12 +750,13 @@
   },
   {
    "d": "2027-03-14",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Paradise Rock Club",
    "city": "Boston, MA",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -683,8 +766,19 @@
    "venue": "House of Blues Chicago",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
+    "https://beastinblack.com/tour",
     "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "3Arena",
+   "city": "Dublin, Ireland",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -707,6 +801,27 @@
    "src": [
     "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
     "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-15",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "House of Blues Cleveland",
+   "city": "Cleveland, OH",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "AFAS Live",
+   "city": "Amsterdam, Netherlands",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -734,12 +849,13 @@
   },
   {
    "d": "2027-03-16",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Beanfield Theatre",
    "city": "Montreal, QC",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -767,12 +883,24 @@
   },
   {
    "d": "2027-03-17",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "The Opera House",
    "city": "Toronto, ON",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-18",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "LKA Longhorn",
+   "city": "Stuttgart, Germany",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -811,13 +939,25 @@
    "ok": true
   },
   {
+   "d": "2027-03-19",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "L'Olympia",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-20",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Saint Andrew's Hall",
    "city": "Detroit, MI",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -867,12 +1007,24 @@
   },
   {
    "d": "2027-03-21",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Santana 27",
+   "city": "Bilbao, Spain",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-21",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Concord Music Hall",
    "city": "Chicago, IL",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -900,6 +1052,27 @@
    "ok": true
   },
   {
+   "d": "2027-03-22",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "La Riviera",
+   "city": "Madrid, Spain",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-22",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "The Opera House",
+   "city": "Toronto, ON",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-23",
    "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
    "venue": "Stubb's Waller Creek Amphitheater",
@@ -907,6 +1080,17 @@
    "src": [
     "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
     "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Razzmatazz",
+   "city": "Barcelona, Spain",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -923,12 +1107,13 @@
   },
   {
    "d": "2027-03-23",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Summit Music Hall",
    "city": "Denver, CO",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -956,6 +1141,16 @@
   },
   {
    "d": "2027-03-24",
+   "bands": "Beast in Black, Gloryhammer",
+   "venue": "MTelus",
+   "city": "Montreal, QC",
+   "src": [
+    "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
    "bands": "Týr, Dynazty, Dominum, Edge of Paradise",
    "venue": "El Corazon",
    "city": "Seattle, WA",
@@ -967,12 +1162,36 @@
   },
   {
    "d": "2027-03-25",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
+   "venue": "The Portal at AREA15",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.area15.com/entertainment/thrown",
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true,
+   "age": "18+"
+  },
+  {
+   "d": "2027-03-25",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Alcatraz",
+   "city": "Milan, Italy",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-25",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Irving Plaza",
    "city": "New York, NY",
    "src": [
-    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer",
-    "https://songkick.com/concerts/43487578-beast-in-black-at-irving-plaza"
+    "https://beastinblack.com/tour",
+    "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
    ],
    "ok": true
   },
@@ -1017,6 +1236,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-26",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Halle 622",
+   "city": "Zurich, Switzerland",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1088,12 +1318,35 @@
   },
   {
    "d": "2027-03-30",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "The Echo Lounge & Music Hall",
    "city": "Dallas, TX",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-30",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Große Freiheit 36",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-31",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Carlswerk Victoria",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1105,6 +1358,28 @@
    "src": [
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-31",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
+   "venue": "The Rock Box",
+   "city": "San Antonio, TX",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-01",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Huxleys Neue Welt",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1154,12 +1429,13 @@
   },
   {
    "d": "2027-04-03",
-   "bands": "thrown, Guilt Trip, Fromjoy",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "The Masquerade (Heaven)",
    "city": "Atlanta, GA",
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
-    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events"
+    "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
   },
@@ -1182,6 +1458,17 @@
    "src": [
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-03",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Tonhalle",
+   "city": "Munich, Germany",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1209,6 +1496,17 @@
   },
   {
    "d": "2027-04-04",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Barba Negra",
+   "city": "Budapest, Hungary",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-04",
    "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
    "venue": "Terminal 5",
    "city": "New York, NY",
@@ -1231,12 +1529,45 @@
   },
   {
    "d": "2027-04-07",
+   "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
+   "venue": "Globe Iron",
+   "city": "Cleveland, OH",
+   "src": [
+    "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+    "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-07",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Forum Karlín",
+   "city": "Prague, Czech Republic",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-07",
    "bands": "The Plot In You",
    "venue": "Rebel",
    "city": "Toronto, ON",
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
     "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "Ancienne Belgique",
+   "city": "Brussels, Belgium",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1259,6 +1590,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Anthrax, Kerry King, Sacred Reich",
+   "venue": "OVO Arena Wembley",
+   "city": "London, UK",
+   "src": [
+    "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
+    "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
   },
@@ -1352,5 +1694,5 @@
    "ok": true
   }
  ],
- "rotation": "Boston, MA"
+ "rotation": "Atlanta, GA"
 }

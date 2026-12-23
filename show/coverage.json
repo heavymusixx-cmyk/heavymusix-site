@@ -1,6 +1,6 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "missing_cities": [
   "Rio de Janeiro, Brazil",
   "Bergen, Norway",
@@ -17,7 +17,9 @@
   "Cape Town, South Africa",
   "Johannesburg, South Africa",
   "Tel Aviv, Israel",
-  "Tilburg, Netherlands (013, Roadburn's host club)"
+  "Tilburg, Netherlands (013, Roadburn's host club)",
+  "Katowice, Poland (Spodek, Maniac Festival host; metal tours route through Poland)",
+  "Padova, Italy (Hall: Anthrax, Kerry King, Sacred Reich Mar 27, 2027 lead; confirm venue name)"
  ],
  "thin_countries": [
   "Finland (2 cities: metal's home turf; add Tampere, Turku, Oulu, Helsinki clubs)",
@@ -64,7 +66,7 @@
     "Griffin",
     "Copa Room (Tuscany Suites)"
    ],
-   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom)."
+   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom). Dec 22, 2026: +1 checked (thrown, Guilt Trip, Psycho-Frame, Fromjoy, Mar 25 at The Portal at AREA15, 18+, on AREA15's own page plus press; Las Vegas now 18). Backstage Bar & Billiards' official ticket page is still stale, and no second source yet for As I Lay Dying Mar 4, Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26, Dopethrone Jan 13 or Life of Agony Mar 9. Next: Bizarre Bar, Swan Dive, Sinwave, Count's Vamp'd, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room own calendars."
   }
  ],
  "clubs": {
@@ -109,6 +111,15 @@
    "House of Blues Boston",
    "Middle East Downstairs",
    "Sonia (Cambridge)"
+  ],
+  "Atlanta, GA": [
+   "The Masquerade (Heaven, Hell, Purgatory)",
+   "The Eastern",
+   "Center Stage",
+   "The Loft",
+   "Terminal West",
+   "Variety Playhouse",
+   "The Earl"
   ]
  }
 }
