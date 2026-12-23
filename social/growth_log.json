@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-23",
+  "change": "Band page emails (daily robot): up to 4 a day instead of 2; every note now also asks bands to tag @heavymusix on Instagram; picks bands with their own website contact page first, then well-known musicians who still answer their own email (like Savage Lands); bands with no public email are logged in band_notes.json no_email and skipped for 60 days.",
+  "why": "Heavy, Dec 23: 'I think you contacting bands and such may work well', 'Do your thing to make us grow'. Savage Lands answered within minutes and asked what to repost; 1 reply from 7 notes so far. Bands sharing their page reaches exactly our listeners. Decision test: true facts from bios, free, no asks beyond a share, good for bands, fans and us; cost is a few robot minutes a day.",
+  "numbers": "Baseline Dec 23: 7 band notes sent, 1 reply (Savage Lands); 104 visitors in 7 days; Instagram 17 followers; 0 sign-up taps.",
+  "undo": "Set the 'HeavyMusix band page emails' scheduled task back to 2 a day and drop the tag line from its note.",
+  "check_next": "Jan 6, 2027: notes sent vs replies, any @heavymusix tags or shares, band page visitors from those bands, Instagram followers."
+ },
+ {
+  "date": "2026-12-23",
   "change": "Savage Lands: 10 more songs on HeavyMusix Radio (Heavy's order; 11 total, Blind Architects after Slayer's Raining Blood), Reel moved to Christmas morning with 'Megadeth's drummer's band' first, plus a Dec 27 evening guest-list post so it also goes out as a YouTube Short. Clip and picture-card label is now plain text with red rules instead of a red pill that looked like a button (tapping it only paused the video).",
   "why": "Heavy: post faster while the band is engaged; band name and Megadeth first grabs attention; a fake button that leads nowhere should go. Decision test: true facts (bands.json bio, two sources), our licensed music, good for band, fans and us.",
   "numbers": "Baseline: Savage Lands page visitors before Dec 23; Instagram collab with @savagelands_project not yet offered.",
