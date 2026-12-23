@@ -289,5 +289,122 @@
     "visitors": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "all_visitors": 19,
+  "heavymusix_visitors": 16,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 4
+   },
+   {
+    "path": "/news/2026-12-22-leaves-eyes-name-former-cradle-of-filth-singer-zo-marie-fede.html",
+    "title": "Leaves' Eyes name former Cradle Of Filth singer Zo\u00eb Marie Federoff as their new voice, as Elina Siirala steps away | HeavyMusix",
+    "visitors": 3
+   },
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/news/2026-11-19-on-this-day-in-metal-gamma-ray-release-land-of-the-free-ii-2.html",
+    "title": "On this day in metal: Gamma Ray release \"Land of the Free II\" (2007) | HeavyMusix",
+    "visitors": 1
+   },
+   {
+    "path": "/album-anniversaries.html",
+    "title": "Metal album anniversaries 2026: 74 albums hitting big birthdays | HeavyMusix",
+    "visitors": 1
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 1,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "under-scroll-arizona": 1
+  },
+  "follow_taps": {},
+  "song_shares": 1,
+  "top_referrers": [
+   {
+    "name": "heavymusix.com",
+    "visitors": 4
+   },
+   {
+    "name": "YouTube",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/news/2026-12-22-leaves-eyes-name-former-cradle-of-filth-singer-zo-marie-fede.html",
+    "visitors": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 1
+   },
+   {
+    "name": "www.youtube.com",
+    "visitors": 1
+   },
+   {
+    "name": "bluesky",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/news.html",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/bands.html",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/search.html",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 22
+   },
+   {
+    "name": "Czechia",
+    "visitors": 6
+   },
+   {
+    "name": "Brazil",
+    "visitors": 2
+   },
+   {
+    "name": "Ireland",
+    "visitors": 2
+   },
+   {
+    "name": "Portugal",
+    "visitors": 2
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
+   }
+  ]
  }
 ]

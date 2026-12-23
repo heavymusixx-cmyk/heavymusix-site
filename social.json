@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T07:03+00:00",
+ "updated": "2026-12-23T17:27+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 10
+   "posts": 11
   },
   "facebook": {
    "followers": 0,
@@ -13,9 +13,9 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 6,
-   "views": 1571,
-   "videos": 7
+   "subscribers": 7,
+   "views": 2244,
+   "videos": 8
   }
  },
  "errors": [
@@ -26,14 +26,71 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "zCyFYJ7V9rU",
+   "when": "2026-12-23T15:45:01Z",
+   "kind": "short",
+   "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
+   "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122104253409589764",
+   "when": "2026-12-23T15:44:20+0000",
+   "kind": "post",
+   "text": "🚨 METAL NEWS 🚨\n\nWacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on J",
+   "link": "https://www.facebook.com/reel/1558728986122244/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17903459094682167",
+   "when": "2026-12-23T15:43:50+0000",
+   "kind": "reels",
+   "text": "🚨 METAL NEWS 🚨\n\nWacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on J",
+   "link": "https://www.instagram.com/reel/DhS-g2vhBOq/",
+   "likes": 0,
+   "comments": 0,
+   "views": 7,
+   "reach": 3,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 10187,
+   "ig_reels_video_view_total_time": 40750
+  },
+  {
+   "platform": "threads",
+   "id": "18350476702257729",
+   "when": "2026-12-23T15:43:07+0000",
+   "kind": "video",
+   "text": "🚨 METAL NEWS 🚨\n\nWacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on J",
+   "link": "https://www.threads.com/@heavymusix/post/DhS-b-2q3R2",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "3VHKj-u2rgw",
    "when": "2026-12-23T00:45:46Z",
    "kind": "short",
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 76,
-   "likes": 6,
+   "views": 235,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -102,7 +159,7 @@
    "kind": "video",
    "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat song got you into metal? Be honest, we won't judge... much.\n\nCrank HeavyMusix Radio while you think: free meta",
    "link": "https://www.threads.com/@heavymusix/post/DhQ_Cx-NgX_",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -117,8 +174,8 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 309,
-   "likes": 0,
+   "views": 433,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -144,13 +201,13 @@
    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
    "likes": 0,
    "comments": 0,
-   "views": 14,
-   "reach": 9,
+   "views": 36,
+   "reach": 28,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4243,
-   "ig_reels_video_view_total_time": 50927
+   "ig_reels_avg_watch_time": 2193,
+   "ig_reels_video_view_total_time": 72398
   },
   {
    "platform": "threads",
@@ -159,7 +216,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nLeaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away\n\nLeaves' ",
    "link": "https://www.threads.com/@heavymusix/post/DhQZtlUucuB",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -174,8 +231,8 @@
    "text": "Is your city on it?: 315 cities",
    "link": "https://youtube.com/shorts/AxVFMUsXvbo",
    "privacy": "public",
-   "views": 21,
-   "likes": 1,
+   "views": 34,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -259,8 +316,8 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 281,
-   "likes": 7,
+   "views": 318,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -436,7 +493,7 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1365,
+   "views": 1371,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
