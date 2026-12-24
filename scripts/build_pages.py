@@ -348,6 +348,8 @@ SOURCE_SITES = {
     "The State Press": "https://www.statepress.com/", "State Press": "https://www.statepress.com/",
     "Westword": "https://www.westword.com/", "Exclaim!": "https://exclaim.ca/", "Exclaim": "https://exclaim.ca/",
     "Tucson Weekly": "https://www.tucsonweekly.com/",
+    "MetalTalk": "https://metaltalk.net/", "Illinois Entertainer": "https://illinoisentertainer.com/",
+    "The Lumberjack": "https://jackcentral.org/",
 }
 
 

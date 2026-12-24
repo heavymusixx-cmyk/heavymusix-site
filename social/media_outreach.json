@@ -3,6 +3,43 @@
   "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
   "sent": [
     {
+      "date": "2026-12-24",
+      "outlet": "MetalTalk",
+      "type": "metal news site (UK)",
+      "to": "editor@metaltalk.net",
+      "source": "https://metaltalk.net/contact.php (general enquiries, editor Steve Ritchie)",
+      "angle": "UK city pages: London (20 shows), Manchester, Glasgow and 6 more; worldwide finder; credit and link offer",
+      "subject": "A free UK metal gig finder (London, Manchester, Glasgow and more)",
+      "status": "sent",
+      "follow_up_after": "2027-01-03",
+      "thread_id": "1a2a9be9f41937c1"
+    },
+    {
+      "date": "2026-12-24",
+      "outlet": "Illinois Entertainer",
+      "type": "Chicago music magazine (Stage Buzz column, covers metal)",
+      "to": "service@illinoisentertainer.com",
+      "source": "https://illinoisentertainer.com/information/contact/ (press releases and calendar go here)",
+      "angle": "Chicago city page (19 shows): Wolves in the Throne Room at Metro Jan 19, Testament at The Salt Shed Feb 17, Cryptopsy at Cobra Lounge Feb 24",
+      "subject": "Free list of upcoming Chicago metal shows for your readers",
+      "status": "sent",
+      "follow_up_after": "2027-01-03",
+      "thread_id": "1a2a9be9fab555c7"
+    },
+    {
+      "date": "2026-12-24",
+      "outlet": "The Lumberjack (NAU)",
+      "type": "student paper, Flagstaff",
+      "to": "lumberjack@nau.edu",
+      "source": "https://in.nau.edu/school-communication/the-lumberjack/ (\"Have a story idea?\")",
+      "angle": "Arizona list (55 shows): Dopethrone/-(16)-/Armed for Apocalypse at Queen B Vinyl, Cottonwood Jan 22; Tesseract all-ages at Nile Theater Jan 22; free radio",
+      "subject": "Story idea: a free list of upcoming metal shows around Arizona",
+      "status": "sent",
+      "follow_up_after": "2027-01-03",
+      "thread_id": "1a2a9bea04cda90d",
+      "notes": "Semester break; follow-up after classes resume is fine"
+    },
+    {
       "date": "2026-12-23",
       "outlet": "Metal Injection",
       "type": "metal news site (New York)",
@@ -22,9 +59,10 @@
       "source": "lambgoat.com/about/masthead ('corrections, news tips or anything else')",
       "angle": "thank-you (credited in 27 of our stories, 2nd most) + Los Angeles page (Poison the Well Palladium Apr 2; Power Trip/Nails/Xibalba Palladium Apr 15); site only",
       "subject": "A thank-you, and a free metal show finder for your readers",
-      "status": "sent",
+      "status": "bounced",
       "follow_up_after": "2027-01-02",
-      "thread": "1a2a49a535bc0148"
+      "thread": "1a2a49a535bc0148",
+      "notes": "Dec 24: info@lambgoat.com forwards to zack@ and jp@lambgoat.com, and both bounced (address not found) on Dec 23, so the note likely never arrived. No other address Lambgoat publishes; don't resend unless a new published address turns up."
     },
     {
       "date": "2026-12-23",
@@ -237,12 +275,23 @@
       "type": "community radio, Tucson (indie/underground rock)",
       "contact": "none found (Dec 23: about page points to a contact form)",
       "angle": "Tucson page"
+    },
+    {
+      "outlet": "Valley of Steel",
+      "type": "metal blog, Pittsburgh",
+      "contact": "valleyofsteel.412@gmail.com (valleyofsteel.net/contact; for bands, labels, PR news)",
+      "angle": "Pittsburgh city page",
+      "notes": "Dec 24: no new posts since Oct 5, 2026; pitch only if it becomes active again"
     }
   ],
   "not_a_fit": [
     {
       "outlet": "Ever-Metal",
       "why": "contact page: no news postings or singles; takes albums, UK gigs, interviews only (checked Dec 20, 2026). Revisit when a HeavyMusix Radio band has an album out."
+    },
+    {
+      "outlet": "Daily Wildcat (UA)",
+      "why": "Dec 24: the only published editorial address (editor@dailywildcat.com) is for job-application questions; no tips address. Revisit if they publish one."
     }
   ]
 }
