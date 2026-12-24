@@ -4,9 +4,10 @@ HeavyMusix Radio: add the songs people stream most, automatically (Heavy, Dec 24
 adding the ones people are streaming most", after we found the radio had 4 Metallica songs and no Motorhead at all,
 while new listeners come in from posts about famous bands).
 
-Heavy, Dec 24, 2026 (later): "Keep the playlist in tack, the me to review if I like it or not, we start keeping a seperate
-playlist". So these songs go into their OWN private playlist, "PRIVATE: Heavy's Review (Big Hits)", never into
-HeavyMusix Radio. Heavy listens there and moves the keepers into the radio himself. It only picks:
+Heavy, Dec 24, 2026 (latest): "Heavy Musix Picks, the HM radio is both. The goal is to be the Metal hub, I can have
+my own picks of songs I like which, would be the radio shows." and "Right away", "Half and half". So these hits go
+straight onto the 24/7 HeavyMusix Radio playlist; everything else on it is Heavy's Picks, and the Radio Show is built
+from his Picks only (scripts/show.py skips "hit_added" songs). It only picks:
   1. SiriusXM Liquid Metal's most-heard songs of the week (rotator/scout_feed.json, filled Saturdays), and
   2. the most-played songs (YouTube Music's "top songs", ordered by plays) of the well-known bands in BIG_BANDS,
      the bands with the fewest songs on the radio first, at most one new song per band per day.
@@ -14,7 +15,7 @@ Never: a song or band Heavy removed (remove_queue.json), a song he already passe
 (add_queue.json history), anything already on the radio, Linkin Park (blocked by Heavy), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
 players; Heavy reviews every one later through the daily song check (Love/Good/OK/Maybe/Hate) and Hate takes it off.
 
-Every song sent is logged in add_queue.json with status "hits_sent", src "Auto: most streamed" and the date.
+Every song sent is logged in add_queue.json with status "hit_added", src "Auto: most streamed" and the date.
 Each add costs 50 of YouTube's daily units: the count goes to auto_added_today.txt and the reshuffle budget drops by it.
 
 Usage:  python rotator/auto_hits.py [--apply] [--max 15]   (15 a day since Dec 24, 2026: listeners asap)
@@ -30,7 +31,7 @@ REMOVE = os.path.join(HERE, "remove_queue.json")
 FEED = os.path.join(HERE, "scout_feed.json")
 COUNT = os.path.join(HERE, "auto_added_today.txt")
 SRC = "Auto: most streamed"
-PER_BAND_TARGET = 8          # stop adding a band's hits once it has this many songs on the radio
+PER_BAND_TARGET = 18          # stop adding a band's hits once it has this many songs on the radio
 SKIP = {norm(b) for b in ("Linkin Park",)}   # blocked by Heavy, Nov 24, 2026
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
@@ -102,11 +103,17 @@ def candidates(ym, radio, today):
             art = next((a for a in arts if norm(a.get("artist", "")) == norm(band)), None)
             if not art:
                 continue
-            songs = (ym.get_artist(art["browseId"]).get("songs") or {}).get("results", [])
+            sec = ym.get_artist(art["browseId"]).get("songs") or {}
+            songs = sec.get("results", [])
+            if sec.get("browseId"):   # the artist's full "top songs" list, most played first (the page shows only 5)
+                try:
+                    songs = ym.get_playlist(sec["browseId"], limit=25).get("tracks") or songs
+                except Exception:
+                    pass
         except Exception as e:
             print(f"   lookup problem for {band}: {str(e)[:120]}")
             continue
-        for s in songs[:10]:
+        for s in songs[:20]:
             if s.get("videoId"):
                 out.append({"band": band, "song": s.get("title", ""), "videoId": s["videoId"], "why": "top songs"})
         time.sleep(0.5)
@@ -139,9 +146,6 @@ def main():
         import playlist_rotator as R
         yt = R.youtube_client(scheduled=True)
         main_id = R.extract_id(open(R.LINK_FILE).read())
-        hits_id = hits_playlist(yt)
-        if not hits_id:
-            print('No Big Hits playlist; nothing sent.'); return
 
     added, bands_today, lm = 0, set(), 0
     LM_MAX = 4   # Liquid Metal's new hits: at most 4 a day, so the big bands' classics fill in fast (Dec 24, 2026)
@@ -163,19 +167,19 @@ def main():
                 continue
         entry = {"band": c["band"], "song": c["song"], "src": SRC, "why": c["why"], "videoId": vid, "date": today}
         if not a.apply:
-            print(f"   would send to Big Hits review: {c['band']} - {c['song']} ({c['why']})")
+            print(f"   would add to the radio: {c['band']} - {c['song']} ({c['why']})")
         else:
             try:
                 _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
-                    "playlistId": hits_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
+                    "playlistId": main_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
             except Exception as e:
                 print(f"   could not add {c['band']} - {c['song']}: {str(e)[:160]}")
                 if "quota" in str(e).lower():
                     break
                 continue
-            entry["status"] = "hits_sent"
+            entry["status"] = "hit_added"
             data["songs"].append(entry)
-            print(f"   sent to Big Hits review: {c['band']} - {c['song']} ({c['why']})")
+            print(f"   added to the radio: {c['band']} - {c['song']} ({c['why']})")
         on_radio |= {key, vid}
         bands_today.add(b)
         lm += c["why"].startswith("Liquid")

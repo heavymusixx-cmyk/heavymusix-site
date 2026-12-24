@@ -498,12 +498,21 @@ def main():
         moved = {x.get("v") for x in json.load(open(os.path.join("rotator", "roots_pending.json"), encoding="utf-8")).get("songs", [])}
     except (OSError, ValueError):
         moved = set()
-    swap_roots(eps, catalog, bands, state, rng, set(roots) | moved)
-    swap_long(eps, catalog, bands, rng)
+    # HeavyMusix Picks (Heavy, Dec 24, 2026: "I can have my own picks of songs I like which, would be the radio shows"):
+    # the 24/7 radio plays Heavy's picks AND the most-streamed hits the robot adds (rotator/auto_hits.py, status
+    # "hit_added" in add_queue.json); the Radio Show is built from his picks only.
+    try:
+        hits = {q.get("videoId") for q in json.load(open(os.path.join("rotator", "add_queue.json"), encoding="utf-8")).get("songs", [])
+                if q.get("status") == "hit_added"}
+    except (OSError, ValueError):
+        hits = set()
+    picks = [x for x in catalog if x["v"] not in hits] or catalog
+    swap_roots(eps, picks, bands, state, rng, set(roots) | moved)
+    swap_long(eps, picks, bands, rng)
     waiting = [e for e in eps if e["status"] != "live"]
     while len(waiting) < BUFFER:
         n = (eps[-1]["n"] + 1) if eps else 1
-        e = plan_episode(n, catalog, bands, state, rng)
+        e = plan_episode(n, picks, bands, state, rng)
         eps.append(e)
         waiting.append(e)
         print(f"Planned episode {n}")
