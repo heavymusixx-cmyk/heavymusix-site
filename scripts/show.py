@@ -506,7 +506,23 @@ def main():
                 if q.get("status") == "hit_added"}
     except (OSError, ValueError):
         hits = set()
-    picks = [x for x in catalog if x["v"] not in hits] or catalog
+    # Heavy, Dec 24, 2026 (later): "if I love, like that's my picks we use for the shows". His Picks = songs he rated
+    # Love or Good in the daily song check (rotator/song_check.json) plus songs he ordered added himself
+    # (rotator/owner_adds.json). Until there are 40 of those, the show also uses the rest of the radio minus the hits.
+    # Unsigned signed-up bands and the Roots song are added to every show by the steps below, as before.
+    try:
+        rated = json.load(open(os.path.join("rotator", "song_check.json"), encoding="utf-8")).get("ratings", {})
+        liked = {v for v, r in rated.items() if r.get("r") in ("love", "good")}
+    except (OSError, ValueError):
+        liked = set()
+    try:
+        liked |= {o.get("videoId") for o in json.load(open(os.path.join("rotator", "owner_adds.json"), encoding="utf-8"))}
+    except (OSError, ValueError):
+        pass
+    picks = [x for x in catalog if x["v"] in liked]
+    if len(picks) < 40:
+        picks = [x for x in catalog if x["v"] not in hits or x["v"] in liked] or catalog
+    print(f"Show songs: {len(picks)} ({len(liked)} of Heavy's Picks rated or added)")
     swap_roots(eps, picks, bands, state, rng, set(roots) | moved)
     swap_long(eps, picks, bands, rng)
     waiting = [e for e in eps if e["status"] != "live"]
