@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-24",
+  "changed": [
+   "radio.js (v101): the radio now also counts every 5 minutes of listening (anonymous event listen-5min/<n>), not just every full half hour",
+   "scripts/visitor_stats.py: listening hours use the 5-minute count when it's larger"
+  ],
+  "why": "Heavy's first goal (Dec 24, 2026): 100 radio listening hours a week. The old count only saw listens of 30+ minutes, so people who pressed Play (2 on Dec 23) showed as 0 hours. No change to how the site looks or works.",
+  "undo": "Delete the listen-5min line in radio.js trackListening() and the h5 lines in visitor_stats.py; bump radio.js ?v="
+ },
+ {
   "date": "2026-12-23",
   "changed": [
    "FIX (health check, issue #18): the afternoon post skips Instagram on purpose (owner, Dec 20, 2026), but the health check called it 'Instagram missed the latest post'. It now ignores Instagram for afternoon posts; every other platform is still checked."

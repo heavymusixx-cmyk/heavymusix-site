@@ -65,7 +65,11 @@ def main():
     # listen-30min/<n> = people who reached their n-th half hour. Hours / 24 = average listeners at any moment.
     evp = lambda h: str(h.get("path", "")).lstrip("/")
     row["listeners"] = sum(int(h.get("count", 0)) for h in ev if evp(h) == "listen-start")
-    row["listening_hours"] = round(0.5 * sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-30min/")), 1)
+    # Dec 24, 2026: listen-5min/<n> ticks (radio.js v101+) count short listens too; the larger of the two counts wins
+    # so days before the 5-minute tick still read the same.
+    h30 = 0.5 * sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-30min/"))
+    h5 = sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-5min/")) / 12.0
+    row["listening_hours"] = round(max(h30, h5), 1)
     row["avg_listeners_now"] = round(row["listening_hours"] / 24, 2)
     # Back office (owner, Dec 20, 2026): the steps from visitor to fan, counted with no cookies (radio.js).
     sumpre = lambda pre: sum(int(h.get("count", 0)) for h in ev if evp(h).startswith(pre))

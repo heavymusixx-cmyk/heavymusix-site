@@ -809,6 +809,8 @@
       try { if (!player || player.getPlayerState() !== 1) return; } catch (x) { return; }
       listenSecs += 15;
       if (listenSecs % 1800 === 0) gcEvent('listen-30min/' + (listenSecs / 1800));
+      // Dec 24, 2026 (Heavy's first goal: 100 listening hours a week): a 5-minute tick too, so short listens count.
+      if (listenSecs % 300 === 0) gcEvent('listen-5min/' + (listenSecs / 300));
     }, 15000);
   }
   function onState(e){
