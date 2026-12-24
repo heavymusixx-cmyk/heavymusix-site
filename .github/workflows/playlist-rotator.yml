@@ -76,7 +76,7 @@ jobs:
       - name: 'Send new songs to the HeavyMusix New Songs review playlist (up to 3 a day, each song only once; owner, Dec 16, 2026)'
         continue-on-error: true
         run: python rotator/add_songs.py --apply --max 3
-      - name: 'Add the songs people stream most: Liquid Metal most heard + big bands top songs (up to 15 a day, 4 of them Liquid Metal at most; Heavy, Dec 24, 2026)'
+      - name: 'Big Hits review list: most-streamed metal songs into the private Big Hits playlist for Heavy (up to 15 a day; never into HeavyMusix Radio; Heavy, Dec 24, 2026)'
         continue-on-error: true
         run: python rotator/auto_hits.py --apply --max 15
       - name: Remove duplicates once, then space bands 30+ songs apart (budget lowered by the changes above, to stay inside YouTube's daily limit; 130, was 180, leaves room for two Shorts a day, Dec 20, 2026)
@@ -97,7 +97,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Playlist Bot"
           git config user.email "playlist-bot@users.noreply.github.com"
-          git add rotator/rotator_memory.json rotator/add_queue.json rotator/roots_pending.json rotator/remove_queue.json rotator/removed_duplicates.json; [ -f rotator/roots_playlist.txt ] && git add rotator/roots_playlist.txt || true; [ -f rotator/review_playlist.txt ] && git add rotator/review_playlist.txt || true
+          [ -f rotator/hits_playlist.txt ] && git add rotator/hits_playlist.txt || true; git add rotator/rotator_memory.json rotator/add_queue.json rotator/roots_pending.json rotator/remove_queue.json rotator/removed_duplicates.json; [ -f rotator/roots_playlist.txt ] && git add rotator/roots_playlist.txt || true; [ -f rotator/review_playlist.txt ] && git add rotator/review_playlist.txt || true
           if git diff --cached --quiet; then
             echo "Nothing to save."
           else

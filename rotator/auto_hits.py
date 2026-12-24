@@ -4,7 +4,9 @@ HeavyMusix Radio: add the songs people stream most, automatically (Heavy, Dec 24
 adding the ones people are streaming most", after we found the radio had 4 Metallica songs and no Motorhead at all,
 while new listeners come in from posts about famous bands).
 
-This is the ONE robot allowed to add songs straight into HeavyMusix Radio. It only adds:
+Heavy, Dec 24, 2026 (later): "Keep the playlist in tack, the me to review if I like it or not, we start keeping a seperate
+playlist". So these songs go into their OWN private playlist, "PRIVATE: Heavy's Review (Big Hits)", never into
+HeavyMusix Radio. Heavy listens there and moves the keepers into the radio himself. It only picks:
   1. SiriusXM Liquid Metal's most-heard songs of the week (rotator/scout_feed.json, filled Saturdays), and
   2. the most-played songs (YouTube Music's "top songs", ordered by plays) of the well-known bands in BIG_BANDS,
      the bands with the fewest songs on the radio first, at most one new song per band per day.
@@ -12,7 +14,7 @@ Never: a song or band Heavy removed (remove_queue.json), a song he already passe
 (add_queue.json history), anything already on the radio, Linkin Park (blocked by Heavy), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
 players; Heavy reviews every one later through the daily song check (Love/Good/OK/Maybe/Hate) and Hate takes it off.
 
-Every add is logged in add_queue.json with status "auto_added", src "Auto: most streamed" and the date.
+Every song sent is logged in add_queue.json with status "hits_sent", src "Auto: most streamed" and the date.
 Each add costs 50 of YouTube's daily units: the count goes to auto_added_today.txt and the reshuffle budget drops by it.
 
 Usage:  python rotator/auto_hits.py [--apply] [--max 15]   (15 a day since Dec 24, 2026: listeners asap)
@@ -40,6 +42,33 @@ BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "
     "Fear Factory", "Children Of Bodom", "Nightwish", "Behemoth", "Cannibal Corpse", "Death", "King Diamond",
     "Mercyful Fate", "Venom", "Overkill", "Accept", "Saxon", "Pantera", "Down",   # Pantera and Down: Heavy, Dec 24, 2026
 ]
+
+HITS_FILE = os.path.join(HERE, "hits_playlist.txt")
+HITS_TITLE = "PRIVATE: Heavy's Review (Big Hits)"
+HITS_DESC = ("PRIVATE, only Heavy sees this. The most-streamed metal songs (big bands' top songs and SiriusXM Liquid Metal's "
+             "most heard) that aren't on HeavyMusix Radio yet. Move the keepers into the 24/7 playlist by hand; delete the rest here. "
+             "Each song is sent here only once.")
+
+
+def hits_playlist(yt):
+    """The private Big Hits review playlist: from hits_playlist.txt, else one with that title, else a new one."""
+    if os.path.exists(HITS_FILE) and open(HITS_FILE).read().strip():
+        return open(HITS_FILE).read().strip()
+    token = None
+    while True:
+        r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=token).execute()
+        for p in r.get("items", []):
+            if p["snippet"]["title"] == HITS_TITLE:
+                open(HITS_FILE, "w").write(p["id"] + "\n")
+                return p["id"]
+        token = r.get("nextPageToken")
+        if not token:
+            break
+    p = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": HITS_TITLE, "description": HITS_DESC},
+                                                          "status": {"privacyStatus": "private"}}).execute()
+    open(HITS_FILE, "w").write(p["id"] + "\n")
+    print(f"   created private playlist \"{HITS_TITLE}\": https://www.youtube.com/playlist?list={p['id']}")
+    return p["id"]
 
 
 def load(path, default):
@@ -105,11 +134,14 @@ def main():
     ym = YTMusic()
     import add_songs
     search = add_songs.ytmusic_search()
-    yt = main_id = None
+    yt = main_id = hits_id = None
     if a.apply:
         import playlist_rotator as R
         yt = R.youtube_client(scheduled=True)
         main_id = R.extract_id(open(R.LINK_FILE).read())
+        hits_id = hits_playlist(yt)
+        if not hits_id:
+            print('No Big Hits playlist; nothing sent.'); return
 
     added, bands_today, lm = 0, set(), 0
     LM_MAX = 4   # Liquid Metal's new hits: at most 4 a day, so the big bands' classics fill in fast (Dec 24, 2026)
@@ -131,19 +163,19 @@ def main():
                 continue
         entry = {"band": c["band"], "song": c["song"], "src": SRC, "why": c["why"], "videoId": vid, "date": today}
         if not a.apply:
-            print(f"   would add to the radio: {c['band']} - {c['song']} ({c['why']})")
+            print(f"   would send to Big Hits review: {c['band']} - {c['song']} ({c['why']})")
         else:
             try:
                 _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
-                    "playlistId": main_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
+                    "playlistId": hits_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
             except Exception as e:
                 print(f"   could not add {c['band']} - {c['song']}: {str(e)[:160]}")
                 if "quota" in str(e).lower():
                     break
                 continue
-            entry["status"] = "auto_added"
+            entry["status"] = "hits_sent"
             data["songs"].append(entry)
-            print(f"   added to the radio: {c['band']} - {c['song']} ({c['why']})")
+            print(f"   sent to Big Hits review: {c['band']} - {c['song']} ({c['why']})")
         on_radio |= {key, vid}
         bands_today.add(b)
         lm += c["why"].startswith("Liquid")

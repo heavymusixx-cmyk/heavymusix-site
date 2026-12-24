@@ -22,7 +22,7 @@ REVIEW_FILE = os.path.join(HERE, "review_playlist.txt")
 REVIEW_TITLE = "PRIVATE: Heavy's Review (New Songs)"   # was "HeavyMusix New Songs"; renamed Dec 23, 2026 (scripts/yt_setup.py)
 REVIEW_DESC = ("PRIVATE, only Heavy sees this. New songs for Heavy to check, 3 a day. Add the keepers to the 24/7 "
                "playlist (HeavyMusix Radio: Metal 24/7, Worldwide) by hand; delete the rest here. Each song is sent here only once.")
-SENT = ("sent", "added", "already_there", "pull_back")   # statuses that mean this song was already handled once
+SENT = ("sent", "added", "already_there", "pull_back", "hits_sent")   # statuses that mean this song was already handled once
 QUEUE = os.path.join(HERE, "add_queue.json")
 COUNT = os.path.join(HERE, "added_today.txt")
 sys.path.insert(0, HERE)
