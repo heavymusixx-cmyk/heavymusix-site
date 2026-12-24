@@ -420,10 +420,16 @@ def main():
                       if q.get("videoId") and q.get("band")}
         except (OSError, ValueError):
             queued = {}
+        try:   # the owner's view names the real channel ("Jinjer - Topic") where the public view says "Release"
+            own_ch = {o["v"]: o.get("c", "") for o in json.load(open(os.path.join("rotator", "playlist_items.json"), encoding="utf-8")).get("songs", [])}
+        except (OSError, ValueError, KeyError, TypeError):
+            own_ch = {}
         for x in raw:
             name = band_for(x["t"], x["c"])
             if name in PLACEHOLDERS:
-                name = queued.get(x["v"], name)
+                name = queued.get(x["v"]) or name
+            if name in PLACEHOLDERS and own_ch.get(x["v"]) and band_for(x["t"], own_ch[x["v"]]) not in PLACEHOLDERS:
+                name = band_for(x["t"], own_ch[x["v"]])
             if x["v"] in off_vids or name.lower() in off_bands:
                 continue
             entry = {"v": x["v"], "t": clean_song(x["t"], name), "n": name, "b": slug(name)}
