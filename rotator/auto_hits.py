@@ -15,7 +15,7 @@ players; Heavy reviews every one later through the daily song check (Love/Good/O
 Every add is logged in add_queue.json with status "auto_added", src "Auto: most streamed" and the date.
 Each add costs 50 of YouTube's daily units: the count goes to auto_added_today.txt and the reshuffle budget drops by it.
 
-Usage:  python rotator/auto_hits.py [--apply] [--max 8]
+Usage:  python rotator/auto_hits.py [--apply] [--max 15]   (15 a day since Dec 24, 2026: listeners asap)
 """
 import argparse, datetime, json, os, sys, time
 
@@ -87,7 +87,7 @@ def candidates(ym, radio, today):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--max", type=int, default=8)
+    ap.add_argument("--max", type=int, default=15)
     a = ap.parse_args()
     open(COUNT, "w").write("0")
     today = datetime.date.today().isoformat()
@@ -111,11 +111,14 @@ def main():
         yt = R.youtube_client(scheduled=True)
         main_id = R.extract_id(open(R.LINK_FILE).read())
 
-    added, bands_today = 0, set()
+    added, bands_today, lm = 0, set(), 0
+    LM_MAX = 4   # Liquid Metal's new hits: at most 4 a day, so the big bands' classics fill in fast (Dec 24, 2026)
     for c in candidates(ym, radio, today):
         if added >= a.max:
             break
         b = norm(first_band(c["band"]))
+        if c["why"].startswith("Liquid") and lm >= LM_MAX:
+            continue
         key = b + "|" + norm(c["song"])
         if b in blocked_bands or b in roots or b in bands_today:
             continue
@@ -143,6 +146,7 @@ def main():
             print(f"   added to the radio: {c['band']} - {c['song']} ({c['why']})")
         on_radio |= {key, vid}
         bands_today.add(b)
+        lm += c["why"].startswith("Liquid")
         added += 1
     if a.apply:
         open(COUNT, "w").write(str(added))
