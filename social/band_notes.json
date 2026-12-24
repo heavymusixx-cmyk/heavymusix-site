@@ -2,6 +2,22 @@
  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel.",
  "sent": [
   {
+   "band": "Beyond Creation",
+   "slug": "beyond-creation",
+   "channel": "email",
+   "to": "beyondcreationofficial@gmail.com",
+   "date": "2026-12-24",
+   "source": "beyondcreationofficial.com/booking (band's own address, Simon Girard)"
+  },
+  {
+   "band": "F.K.Ü.",
+   "slug": "f-k-ü",
+   "channel": "email",
+   "to": "contact@moshoholics.com",
+   "date": "2026-12-24",
+   "source": "moshoholics.com/contact.php (listed as the band's own address)"
+  },
+  {
    "band": "Bloodstain",
    "slug": "bloodstain",
    "channel": "instagram",
@@ -221,6 +237,54 @@
    "slug": "baest",
    "checked": "2026-12-23",
    "why": "No email on own site"
+  },
+  {
+   "band": "Mental Cruelty",
+   "slug": "mental-cruelty",
+   "checked": "2026-12-24",
+   "why": "Own site lists only management, booking agent and PR addresses"
+  },
+  {
+   "band": "Inception",
+   "slug": "inception",
+   "checked": "2026-12-24",
+   "why": "Bandcamp contact form only; no own site"
+  },
+  {
+   "band": "Cryptopsy",
+   "slug": "cryptopsy",
+   "checked": "2026-12-24",
+   "why": "Bandcamp contact form only; own site not reachable from here"
+  },
+  {
+   "band": "Otep",
+   "slug": "otep",
+   "checked": "2026-12-24",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Hannes Grossmann",
+   "slug": "hannes-grossmann",
+   "checked": "2026-12-24",
+   "why": "Bandcamp contact form only; own site not reachable from here"
+  },
+  {
+   "band": "Feared",
+   "slug": "feared",
+   "checked": "2026-12-24",
+   "why": "Only a merch-shop contact page"
+  },
+  {
+   "band": "Necrot",
+   "slug": "necrot",
+   "checked": "2026-12-24",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Justifications",
+   "slug": "justifications",
+   "checked": "2026-12-24",
+   "why": "Only a booking agent found"
   }
  ],
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first."
