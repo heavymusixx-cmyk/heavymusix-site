@@ -76,12 +76,16 @@ jobs:
       - name: 'Send new songs to the HeavyMusix New Songs review playlist (up to 3 a day, each song only once; owner, Dec 16, 2026)'
         continue-on-error: true
         run: python rotator/add_songs.py --apply --max 3
+      - name: 'Add the songs people stream most: Liquid Metal most heard + big bands top songs (up to 8 a day; Heavy, Dec 24, 2026)'
+        continue-on-error: true
+        run: python rotator/auto_hits.py --apply --max 8
       - name: Remove duplicates once, then space bands 30+ songs apart (budget lowered by the changes above, to stay inside YouTube's daily limit; 130, was 180, leaves room for two Shorts a day, Dec 20, 2026)
         run: |
           ADDED=$(cat rotator/added_today.txt 2>/dev/null || echo 0)
           ROOTS=$(cat rotator/roots_moved_today.txt 2>/dev/null || echo 0)
           REMOVED=$(cat rotator/removed_today.txt 2>/dev/null || echo 0)
-          python rotator/playlist_rotator.py --apply --scheduled --budget $((130 - ADDED - ROOTS - REMOVED))
+          AUTO=$(cat rotator/auto_added_today.txt 2>/dev/null || echo 0)
+          python rotator/playlist_rotator.py --apply --scheduled --budget $((130 - ADDED - ROOTS - REMOVED - AUTO))
       - name: A famous song opens the playlist (one move; owner, Dec 22, 2026)
         continue-on-error: true
         run: python rotator/top_song.py --apply

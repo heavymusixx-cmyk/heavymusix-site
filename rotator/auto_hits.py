@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""
+HeavyMusix Radio: add the songs people stream most, automatically (Heavy, Dec 24, 2026: "Can you start automatically
+adding the ones people are streaming most", after we found the radio had 4 Metallica songs and no Motorhead at all,
+while new listeners come in from posts about famous bands).
+
+This is the ONE robot allowed to add songs straight into HeavyMusix Radio. It only adds:
+  1. SiriusXM Liquid Metal's most-heard songs of the week (rotator/scout_feed.json, filled Saturdays), and
+  2. the most-played songs (YouTube Music's "top songs", ordered by plays) of the well-known bands in BIG_BANDS,
+     the bands with the fewest songs on the radio first, at most one new song per band per day.
+Never: a song or band Heavy removed (remove_queue.json), a song he already passed on in his review playlist
+(add_queue.json history), anything already on the radio, Pantera or Down (Phil Anselmo is never featured; Heavy
+adds those himself), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
+players; Heavy reviews every one later through the daily song check (Love/Good/OK/Maybe/Hate) and Hate takes it off.
+
+Every add is logged in add_queue.json with status "auto_added", src "Auto: most streamed" and the date.
+Each add costs 50 of YouTube's daily units: the count goes to auto_added_today.txt and the reshuffle budget drops by it.
+
+Usage:  python rotator/auto_hits.py [--apply] [--max 8]
+"""
+import argparse, datetime, json, os, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from add_songs import norm, first_band, roots_bands, _retry  # same matching rules as the review robot
+
+QUEUE = os.path.join(HERE, "add_queue.json")
+REMOVE = os.path.join(HERE, "remove_queue.json")
+FEED = os.path.join(HERE, "scout_feed.json")
+COUNT = os.path.join(HERE, "auto_added_today.txt")
+SRC = "Auto: most streamed"
+PER_BAND_TARGET = 8          # stop adding a band's hits once it has this many songs on the radio
+SKIP = {norm(b) for b in ("Pantera", "Down", "Linkin Park")}
+
+BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
+    "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",
+    "Anthrax", "Dio", "System Of A Down", "Slipknot", "Tool", "Korn", "Rammstein", "Ghost", "Avenged Sevenfold",
+    "Disturbed", "Five Finger Death Punch", "Lamb of God", "Gojira", "Mastodon", "Sepultura", "Machine Head",
+    "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Rob Zombie", "White Zombie", "Deftones",
+    "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth", "Ministry",
+    "Fear Factory", "Children Of Bodom", "Nightwish", "Behemoth", "Cannibal Corpse", "Death", "King Diamond",
+    "Mercyful Fate", "Venom", "Overkill", "Accept", "Saxon",
+]
+
+
+def load(path, default):
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def radio_songs():
+    """(band, title, videoId) for every song on HeavyMusix Radio, from the site's catalog (no YouTube units)."""
+    cat = load(os.path.join(HERE, "..", "show", "catalog.json"), [])
+    cat = cat if isinstance(cat, list) else list(cat.values())
+    return [(c.get("n", ""), c.get("t", ""), c.get("v", "")) for c in cat]
+
+
+def candidates(ym, radio, today):
+    """Liquid Metal's most-heard first, then the big bands' top songs, fewest-on-radio bands first."""
+    per_band = {}
+    for b, _, _ in radio:
+        per_band[norm(b)] = per_band.get(norm(b), 0) + 1
+    out = []
+    for s in (load(FEED, {}).get("liquid_metal") or {}).get("songs", [])[:15]:
+        out.append({"band": s["band"], "song": s["song"], "why": "Liquid Metal most heard"})
+    order = sorted(BIG_BANDS, key=lambda b: per_band.get(norm(b), 0))
+    for band in order:
+        if per_band.get(norm(band), 0) >= PER_BAND_TARGET:
+            continue
+        try:
+            arts = ym.search(band, filter="artists", limit=3)
+            art = next((a for a in arts if norm(a.get("artist", "")) == norm(band)), None)
+            if not art:
+                continue
+            songs = (ym.get_artist(art["browseId"]).get("songs") or {}).get("results", [])
+        except Exception as e:
+            print(f"   lookup problem for {band}: {str(e)[:120]}")
+            continue
+        for s in songs[:10]:
+            if s.get("videoId"):
+                out.append({"band": band, "song": s.get("title", ""), "videoId": s["videoId"], "why": "top songs"})
+        time.sleep(0.5)
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--max", type=int, default=8)
+    a = ap.parse_args()
+    open(COUNT, "w").write("0")
+    today = datetime.date.today().isoformat()
+    data = load(QUEUE, {"songs": []})
+    rq = load(REMOVE, {"songs": [], "blocked_bands": []})
+    radio = radio_songs()
+    on_radio = {v for _, _, v in radio} | {norm(first_band(b)) + "|" + norm(t) for b, t, _ in radio}
+    blocked_bands = {norm(x["band"]) for x in rq.get("blocked_bands", [])} | SKIP
+    removed = {x.get("v") for x in rq.get("songs", [])} | {norm(first_band(x["band"])) + "|" + norm(x["song"]) for x in rq.get("songs", [])}
+    passed = {norm(first_band(q["band"])) + "|" + norm(q["song"]) for q in data["songs"]}   # anything robots handled before
+    passed |= {q.get("videoId") for q in data["songs"] if q.get("videoId")}
+    roots = roots_bands()
+
+    from ytmusicapi import YTMusic
+    ym = YTMusic()
+    import add_songs
+    search = add_songs.ytmusic_search()
+    yt = main_id = None
+    if a.apply:
+        import playlist_rotator as R
+        yt = R.youtube_client(scheduled=True)
+        main_id = R.extract_id(open(R.LINK_FILE).read())
+
+    added, bands_today = 0, set()
+    for c in candidates(ym, radio, today):
+        if added >= a.max:
+            break
+        b = norm(first_band(c["band"]))
+        key = b + "|" + norm(c["song"])
+        if b in blocked_bands or b in roots or b in bands_today:
+            continue
+        if key in on_radio or key in removed or key in passed or (c.get("videoId") and c["videoId"] in (on_radio | removed | passed)):
+            continue
+        vid = c.get("videoId")
+        if not vid:
+            vid, _ = add_songs.find_video(search, c["band"], c["song"])
+            if not vid or vid in on_radio or vid in removed or vid in passed:
+                continue
+        entry = {"band": c["band"], "song": c["song"], "src": SRC, "why": c["why"], "videoId": vid, "date": today}
+        if not a.apply:
+            print(f"   would add to the radio: {c['band']} - {c['song']} ({c['why']})")
+        else:
+            try:
+                _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
+                    "playlistId": main_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
+            except Exception as e:
+                print(f"   could not add {c['band']} - {c['song']}: {str(e)[:160]}")
+                if "quota" in str(e).lower():
+                    break
+                continue
+            entry["status"] = "auto_added"
+            data["songs"].append(entry)
+            print(f"   added to the radio: {c['band']} - {c['song']} ({c['why']})")
+        on_radio |= {key, vid}
+        bands_today.add(b)
+        added += 1
+    if a.apply:
+        open(COUNT, "w").write(str(added))
+        json.dump(data, open(QUEUE, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(f"{'Added' if a.apply else 'Would add'} {added} song(s) today.")
+
+
+if __name__ == "__main__":
+    main()

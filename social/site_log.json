@@ -2,6 +2,14 @@
  {
   "date": "2026-12-24",
   "changed": [
+   "rotator/auto_hits.py: up to 8 songs a day added straight to HeavyMusix Radio from SiriusXM Liquid Metal's most-heard list and big bands' most-played songs (Motorhead, Metallica, System Of A Down, Slipknot, Tool, Korn, Rammstein, Ghost and more); reshuffle budget lowered by the same count"
+  ],
+  "why": "Heavy, Dec 24, 2026: 'Can you start automatically adding the ones people are streaming most'. The radio had 4 Metallica songs and no Motorhead, SOAD, Tool, Korn, Rammstein or Ghost, while new visitors come from posts about famous bands. Number to move: listening hours (goal 100 a week).",
+  "undo": "Delete the 'Add the songs people stream most' step in .github/workflows/playlist-rotator.yml; songs already added come off through remove_queue.json or Heavy's song check"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
    "News stories: the 'Listen to <band>' button now sits right under the headline, above the story picture, so on phones it shows in the first screen (was about 160px further down, below the fold)."
   ],
   "why": "Heavy asked to fix visit-to-Play and said 'You decide' (Dec 24, 2026). Only the order changed; same button, same look.",
