@@ -410,5 +410,130 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "all_visitors": 33,
+  "heavymusix_visitors": 29,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 6
+   },
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 6
+   },
+   {
+    "path": "/bands/savage-lands.html",
+    "title": "Savage Lands: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/bands/iron-maiden.html",
+    "title": "Iron Maiden: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 3
+   },
+   {
+    "path": "/bands/bloodstain.html",
+    "title": "Bloodstain: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 2,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "home-hero": 2
+  },
+  "follow_taps": {},
+  "song_shares": 0,
+  "top_referrers": [
+   {
+    "name": "(direct or unknown)",
+    "visitors": 5
+   },
+   {
+    "name": "YouTube",
+    "visitors": 4
+   },
+   {
+    "name": "l.instagram.com",
+    "visitors": 4
+   },
+   {
+    "name": "Google",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com",
+    "visitors": 2
+   },
+   {
+    "name": "band-analepsy",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/news/2026-12-23-wacken-metal-battle-usa-sets-its-2027-rounds-unsigned-bands-.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/savage-lands.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/iron-maiden.html",
+    "visitors": 2
+   },
+   {
+    "name": "duckduckgo.com",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 25
+   },
+   {
+    "name": "Costa Rica",
+    "visitors": 9
+   },
+   {
+    "name": "Czechia",
+    "visitors": 6
+   },
+   {
+    "name": "France",
+    "visitors": 3
+   },
+   {
+    "name": "Brazil",
+    "visitors": 2
+   },
+   {
+    "name": "Portugal",
+    "visitors": 2
+   },
+   {
+    "name": "India",
+    "visitors": 1
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
+   }
+  ]
  }
 ]

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T07:17+00:00",
+ "updated": "2026-12-24T19:31+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 12
+   "posts": 15
   },
   "facebook": {
    "followers": 0,
@@ -13,9 +13,9 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 8,
-   "views": 2244,
-   "videos": 9
+   "subscribers": 9,
+   "views": 4094,
+   "videos": 11
   }
  },
  "errors": [
@@ -26,14 +26,187 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "b9-OAEGTrUE",
+   "when": "2026-12-24T17:15:32Z",
+   "kind": "short",
+   "text": "From the HeavyMusix family: Happy birthday, Lemmy",
+   "link": "https://youtube.com/shorts/b9-OAEGTrUE",
+   "privacy": "public",
+   "views": 537,
+   "likes": 21,
+   "comments": 1
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122105305023589764",
+   "when": "2026-12-24T17:14:53+0000",
+   "kind": "post",
+   "text": "🖤 HAPPY BIRTHDAY, LEMMY 🖤\n\nLemmy Kilmister was born on Christmas Eve, 1945. He would have turned 81 today.\n\nHe lived for the music and gave ",
+   "link": "https://www.facebook.com/reel/1033569482582041/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18358611451284289",
+   "when": "2026-12-24T17:14:32+0000",
+   "kind": "reels",
+   "text": "🖤 HAPPY BIRTHDAY, LEMMY 🖤\n\nLemmy Kilmister was born on Christmas Eve, 1945. He would have turned 81 today.\n\nHe lived for the music and gave ",
+   "link": "https://www.instagram.com/reel/DhVtsOdJt3V/",
+   "likes": 1,
+   "comments": 0,
+   "views": 6,
+   "reach": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 16253,
+   "ig_reels_video_view_total_time": 48761
+  },
+  {
+   "platform": "threads",
+   "id": "17918200506582979",
+   "when": "2026-12-24T17:13:51+0000",
+   "kind": "video",
+   "text": "🖤 HAPPY BIRTHDAY, LEMMY 🖤\n\nLemmy Kilmister was born on Christmas Eve, 1945. He would have turned 81 today.\n\nHe lived for the music and gave ",
+   "link": "https://www.threads.com/@heavymusix/post/DhVtnkEhfGe",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18116007092237331",
+   "when": "2026-12-24T17:11:19+0000",
+   "kind": "reels",
+   "text": "🤘 HAPPY BIRTHDAY, LEMMY 🤘\n\nLemmy Kilmister was born on December 24, 1945. He would have turned 81 today. From all of us in the HeavyMusix fa",
+   "link": "https://www.instagram.com/reel/DhVtV0MxwrW/",
+   "likes": 1,
+   "comments": 0,
+   "views": 7,
+   "reach": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 18097,
+   "ig_reels_video_view_total_time": 90485
+  },
+  {
+   "platform": "threads",
+   "id": "18137391619694167",
+   "when": "2026-12-24T17:10:51+0000",
+   "kind": "video",
+   "text": "🤘 HAPPY BIRTHDAY, LEMMY 🤘\n\nLemmy Kilmister was born on December 24, 1945. He would have turned 81 today. From all of us in the HeavyMusix fa",
+   "link": "https://www.threads.com/@heavymusix/post/DhVtRcxNpsi",
+   "views": 7,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122105296551589764",
+   "when": "2026-12-24T17:04:53+0000",
+   "kind": "post",
+   "text": "⚡ LEMMY WAS BORN ON CHRISTMAS EVE ⚡\n\nIan Fraser \"Lemmy\" Kilmister was born on December 24, 1945, in Stoke-on-Trent, England. He founded Motö",
+   "link": "https://www.facebook.com/reel/1968603147633311/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "17980926018179209",
+   "when": "2026-12-24T17:04:27+0000",
+   "kind": "video",
+   "text": "⚡ LEMMY WAS BORN ON CHRISTMAS EVE ⚡\n\nIan Fraser \"Lemmy\" Kilmister was born on December 24, 1945, in Stoke-on-Trent, England. He founded Motö",
+   "link": "https://www.threads.com/@heavymusix/post/DhVsipLK64X",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "23SH-_W7srE",
+   "when": "2026-12-24T15:45:36Z",
+   "kind": "short",
+   "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+   "link": "https://youtube.com/shorts/23SH-_W7srE",
+   "privacy": "public",
+   "views": 790,
+   "likes": 12,
+   "comments": 1
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122105235333589764",
+   "when": "2026-12-24T15:44:59+0000",
+   "kind": "post",
+   "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
+   "link": "https://www.facebook.com/reel/1217337791211535/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18200803588401650",
+   "when": "2026-12-24T15:44:24+0000",
+   "kind": "reels",
+   "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
+   "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
+   "likes": 4,
+   "comments": 0,
+   "views": 107,
+   "reach": 93,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 2966,
+   "ig_reels_video_view_total_time": 284803
+  },
+  {
+   "platform": "threads",
+   "id": "18151605838585507",
+   "when": "2026-12-24T15:43:31+0000",
+   "kind": "video",
+   "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
+   "link": "https://www.threads.com/@heavymusix/post/DhVjR8YM9RG",
+   "views": 10,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "sfZyQb060Uw",
    "when": "2026-12-24T00:45:15Z",
    "kind": "short",
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1207,
-   "likes": 38,
+   "views": 1259,
+   "likes": 39,
    "comments": 2
   },
   {
@@ -59,13 +232,13 @@
    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/",
    "likes": 4,
    "comments": 0,
-   "views": 120,
-   "reach": 106,
+   "views": 124,
+   "reach": 108,
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 3696,
-   "ig_reels_video_view_total_time": 399209
+   "ig_reels_avg_watch_time": 3728,
+   "ig_reels_video_view_total_time": 413838
   },
   {
    "platform": "threads",
@@ -131,7 +304,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 44,
+   "views": 52,
    "likes": 4,
    "comments": 0
   },
@@ -158,13 +331,13 @@
    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/",
    "likes": 0,
    "comments": 0,
-   "views": 11,
-   "reach": 5,
+   "views": 78,
+   "reach": 69,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6183,
-   "ig_reels_video_view_total_time": 49464
+   "ig_reels_avg_watch_time": 1539,
+   "ig_reels_video_view_total_time": 110813
   },
   {
    "platform": "threads",
@@ -188,8 +361,8 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 346,
-   "likes": 13,
+   "views": 392,
+   "likes": 14,
    "comments": 0
   },
   {
@@ -273,7 +446,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 610,
+   "views": 651,
    "likes": 2,
    "comments": 1
   },
@@ -478,7 +651,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 29,
+   "views": 31,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 18,
@@ -598,7 +771,7 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1375,
+   "views": 1376,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
@@ -732,8 +905,8 @@
    "link": "https://www.instagram.com/p/DhJb3atGP0P/",
    "likes": 0,
    "comments": 0,
-   "views": 13,
-   "reach": 7,
+   "views": 14,
+   "reach": 8,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
