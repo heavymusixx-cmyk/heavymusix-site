@@ -253,7 +253,8 @@ function renderTipOfDay(el, compact){
       '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
       (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
   }).join('') + '</div>' +
-    '';   // home page card already has its own "The Band Survival Kit" button (Dec 2, 2026)
+    // Why HeavyMusix (Heavy, Dec 24, 2026: "When we do the ed shows and tips we also use this as why heavy m is your place")
+    '<p class="muted tipsrc">Free from HeavyMusix: bands never pay to be heard here, and we\'ll always show you the fair way.</p>';
 }
 
 /* Email sign-up gift (owner, Nov 30, 2026): band-kit.html shows every tip, grouped by topic.

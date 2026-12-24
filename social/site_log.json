@@ -2,6 +2,16 @@
  {
   "date": "2026-12-24",
   "changed": [
+   "Daily tips (home and series pages) end with: 'Free from HeavyMusix: bands never pay to be heard here, and we'll always show you the fair way.'",
+   "Band Survival Kit end card adds: 'Bands never pay to be heard on HeavyMusix.' (new episodes; Heavy approves each before release)",
+   "Club info panels show 'Merch: Bands keep 100% of their merch' for fair venues once confirmed"
+  ],
+  "why": "Heavy asked (Dec 24, 2026): use the fair-to-bands message in the education videos and tips as why HeavyMusix is the band's place; fair venues help bands get paid.",
+  "undo": "Remove the tipsrc line in tips.js renderTipOfDay (bump tips.js ?v=), the GOLD line in scripts/series_episode.py end card, and the merch lines in venues.js/build_pages.py/world_shows_part.py"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
    "rotator/auto_hits.py: up to 8 songs a day added straight to HeavyMusix Radio from SiriusXM Liquid Metal's most-heard list and big bands' most-played songs (Motorhead, Metallica, System Of A Down, Slipknot, Tool, Korn, Rammstein, Ghost and more); reshuffle budget lowered by the same count"
   ],
   "why": "Heavy, Dec 24, 2026: 'Can you start automatically adding the ones people are streaming most'. The radio had 4 Metallica songs and no Motorhead, SOAD, Tool, Korn, Rammstein or Ghost, while new visitors come from posts about famous bands. Number to move: listening hours (goal 100 a week).",

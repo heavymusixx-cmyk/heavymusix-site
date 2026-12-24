@@ -222,6 +222,8 @@ def render(ep, talk, audio, out):
             d.text((W // 2, 1100), f"Episode {ep['n']}", font=font(52), fill=GOLD, anchor="mm")
             d.text((W // 2, 1250), "More free tips:", font=font(48), fill=BONE, anchor="mm")
             d.text((W // 2, 1330), "heavymusix.com/series", font=font(int(50 + 8 * a)), fill=HOT, anchor="mm")
+            # Why HeavyMusix (Heavy, Dec 24, 2026): every lesson says it
+            d.text((W // 2, 1440), "Bands never pay to be heard on HeavyMusix.", font=font(36), fill=GOLD, anchor="mm")
             d.text((W // 2, 1560), "General education, not legal or tax advice.", font=font(30), fill=BONE, anchor="mm")
             d.text((W // 2, 1610), "Host voice: Heavy, with AI.", font=font(30), fill=BONE, anchor="mm")
         d.rectangle([0, H - 14, int(W * (t / secs)), H], fill=HOT)
