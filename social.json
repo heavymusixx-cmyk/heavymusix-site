@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:34+00:00",
+ "updated": "2026-12-24T07:17+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 11
+   "posts": 12
   },
   "facebook": {
    "followers": 0,
@@ -15,7 +15,7 @@
   "youtube": {
    "subscribers": 8,
    "views": 2244,
-   "videos": 8
+   "videos": 9
   }
  },
  "errors": [
@@ -26,14 +26,113 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "sfZyQb060Uw",
+   "when": "2026-12-24T00:45:15Z",
+   "kind": "short",
+   "text": "Iron Maiden: Dave Murray turns 70",
+   "link": "https://youtube.com/shorts/sfZyQb060Uw",
+   "privacy": "public",
+   "views": 1207,
+   "likes": 38,
+   "comments": 2
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122104614909589764",
+   "when": "2026-12-24T00:44:35+0000",
+   "kind": "post",
+   "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡\n\nDave Murray was born on December 23, 1956, in Edmonton, London. He and Steve Harris are the on",
+   "link": "https://www.facebook.com/reel/1171649485774526/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18079767545750250",
+   "when": "2026-12-24T00:44:10+0000",
+   "kind": "reels",
+   "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡\n\nDave Murray was born on December 23, 1956, in Edmonton, London. He and Steve Harris are the on",
+   "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/",
+   "likes": 4,
+   "comments": 0,
+   "views": 120,
+   "reach": 106,
+   "shares": 1,
+   "saved": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 3696,
+   "ig_reels_video_view_total_time": 399209
+  },
+  {
+   "platform": "threads",
+   "id": "17924891418533048",
+   "when": "2026-12-24T00:43:28+0000",
+   "kind": "video",
+   "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡\n\nDave Murray was born on December 23, 1956, in Edmonton, London. He and Steve Harris are the on",
+   "link": "https://www.threads.com/@heavymusix/post/DhT8R1eBF2Q",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18041434883889715",
+   "when": "2026-12-23T23:55:44+0000",
+   "kind": "text_post",
+   "text": "",
+   "link": "https://www.threads.com/@heavymusix/post/DhT23t0ma78",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122104501107589764",
+   "when": "2026-12-23T20:56:09+0000",
+   "kind": "post",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nBest band you saw live this year? Tell us the city too.\n\nDrop your answer below 👇\n\nCrank HeavyMusix Radio while you",
+   "link": "https://www.facebook.com/reel/4567545573558358/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18108330602643664",
+   "when": "2026-12-23T20:55:40+0000",
+   "kind": "video",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nBest band you saw live this year? Tell us the city too.\n\nCrank HeavyMusix Radio while you think: free metal 24/7 at",
+   "link": "https://www.threads.com/@heavymusix/post/DhTiNNqOvxR",
+   "views": 19,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "zCyFYJ7V9rU",
    "when": "2026-12-23T15:45:01Z",
    "kind": "short",
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 12,
-   "likes": 1,
+   "views": 44,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -59,13 +158,13 @@
    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/",
    "likes": 0,
    "comments": 0,
-   "views": 8,
-   "reach": 3,
+   "views": 11,
+   "reach": 5,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8450,
-   "ig_reels_video_view_total_time": 42254
+   "ig_reels_avg_watch_time": 6183,
+   "ig_reels_video_view_total_time": 49464
   },
   {
    "platform": "threads",
@@ -89,8 +188,8 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 238,
-   "likes": 12,
+   "views": 346,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -116,13 +215,13 @@
    "link": "https://www.instagram.com/reel/DhRXopjP0sP/",
    "likes": 0,
    "comments": 0,
-   "views": 21,
-   "reach": 16,
+   "views": 22,
+   "reach": 17,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3167,
-   "ig_reels_video_view_total_time": 60175
+   "ig_reels_avg_watch_time": 3034,
+   "ig_reels_video_view_total_time": 60680
   },
   {
    "platform": "threads",
@@ -174,7 +273,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 433,
+   "views": 610,
    "likes": 2,
    "comments": 1
   },
@@ -201,13 +300,13 @@
    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
    "likes": 0,
    "comments": 0,
-   "views": 36,
-   "reach": 28,
+   "views": 37,
+   "reach": 29,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2193,
-   "ig_reels_video_view_total_time": 72398
+   "ig_reels_avg_watch_time": 2141,
+   "ig_reels_video_view_total_time": 72816
   },
   {
    "platform": "threads",
@@ -231,9 +330,12 @@
    "text": "Is your city on it?: 315 cities",
    "link": "https://youtube.com/shorts/AxVFMUsXvbo",
    "privacy": "public",
-   "views": 43,
+   "views": 55,
    "likes": 2,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 4,
+   "avg_percent_watched": 31.540000000000003,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -316,9 +418,12 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 330,
+   "views": 331,
    "likes": 9,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 13,
+   "avg_percent_watched": 107.17000000000002,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -358,7 +463,7 @@
    "kind": "video",
    "text": "🚨 METAL NEWS 🚨\n\nSoulfly book a 35-date spring 2027 US tour with Nailbomb and Incite, plus Rockville, Milwaukee Metal Fest and Sonic Temple\n\n",
    "link": "https://www.threads.com/@heavymusix/post/DhN042Uuhgy",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -376,8 +481,8 @@
    "views": 29,
    "likes": 1,
    "comments": 0,
-   "avg_view_seconds": 21,
-   "avg_percent_watched": 74.61,
+   "avg_view_seconds": 18,
+   "avg_percent_watched": 63.71,
    "subscribers_gained": 0
   },
   {
@@ -391,8 +496,8 @@
    "views": 8,
    "likes": 1,
    "comments": 0,
-   "avg_view_seconds": 4,
-   "avg_percent_watched": 38.3,
+   "avg_view_seconds": 6,
+   "avg_percent_watched": 52.2,
    "subscribers_gained": 0
   },
   {
@@ -493,11 +598,11 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1371,
+   "views": 1375,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 78.6,
+   "avg_percent_watched": 78.78,
    "subscribers_gained": 3
   },
   {
@@ -523,13 +628,13 @@
    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
    "likes": 3,
    "comments": 0,
-   "views": 31,
-   "reach": 25,
+   "views": 32,
+   "reach": 26,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 8359,
-   "ig_reels_video_view_total_time": 217335
+   "ig_reels_avg_watch_time": 8058,
+   "ig_reels_video_view_total_time": 217575
   },
   {
    "platform": "threads",
@@ -627,8 +732,8 @@
    "link": "https://www.instagram.com/p/DhJb3atGP0P/",
    "likes": 0,
    "comments": 0,
-   "views": 12,
-   "reach": 6,
+   "views": 13,
+   "reach": 7,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,

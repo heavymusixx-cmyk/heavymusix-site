@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 12:34 Arizona",
+ "updated": "2026-12-24 00:17 Arizona",
  "summary": {
   "visitors_last_7_days": 104,
   "listening_hours_last_7_days": 0,
@@ -51,39 +51,46 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 8,
-    "views": 2464,
-    "interactions": 47,
-    "views_per_post": 308.0,
-    "interactions_per_post": 5.88
+    "posts": 9,
+    "views": 4005,
+    "interactions": 91,
+    "views_per_post": 445.0,
+    "interactions_per_post": 10.11
    },
    "type:history": {
     "posts": 5,
-    "views": 1392,
+    "views": 1397,
     "interactions": 18,
-    "views_per_post": 278.4,
+    "views_per_post": 279.4,
     "interactions_per_post": 3.6
    },
    "type:news": {
-    "posts": 20,
-    "views": 814,
-    "interactions": 24,
-    "views_per_post": 40.7,
-    "interactions_per_post": 1.2
+    "posts": 26,
+    "views": 2478,
+    "interactions": 75,
+    "views_per_post": 95.3,
+    "interactions_per_post": 2.88
+   },
+   "platform:instagram": {
+    "posts": 11,
+    "views": 368,
+    "interactions": 14,
+    "views_per_post": 33.5,
+    "interactions_per_post": 1.27
    },
    "type:shows": {
     "posts": 17,
-    "views": 530,
+    "views": 533,
     "interactions": 18,
-    "views_per_post": 31.2,
+    "views_per_post": 31.4,
     "interactions_per_post": 1.06
    },
-   "platform:instagram": {
-    "posts": 10,
-    "views": 241,
-    "interactions": 9,
-    "views_per_post": 24.1,
-    "interactions_per_post": 0.9
+   "type:promo": {
+    "posts": 1,
+    "views": 19,
+    "interactions": 0,
+    "views_per_post": 19.0,
+    "interactions_per_post": 0.0
    },
    "type:email": {
     "posts": 4,
@@ -93,11 +100,11 @@
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 14,
-    "views": 75,
+    "posts": 17,
+    "views": 98,
     "interactions": 2,
-    "views_per_post": 5.4,
-    "interactions_per_post": 0.14
+    "views_per_post": 5.8,
+    "interactions_per_post": 0.12
    },
    "type:tips": {
     "posts": 2,
@@ -107,43 +114,43 @@
     "interactions_per_post": 0.5
    },
    "platform:facebook": {
-    "posts": 16,
+    "posts": 18,
     "views": 4,
-    "interactions": 6,
+    "interactions": 8,
     "views_per_post": 0.2,
-    "interactions_per_post": 0.38
+    "interactions_per_post": 0.44
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1371,
+    "views": 1375,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 433,
+    "views": 1207,
+    "text": "Iron Maiden: Dave Murray turns 70",
+    "link": "https://youtube.com/shorts/sfZyQb060Uw"
+   },
+   {
+    "platform": "youtube",
+    "views": 610,
     "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
     "link": "https://youtube.com/shorts/HPVI-yF7nuc"
    },
    {
     "platform": "youtube",
-    "views": 330,
-    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
-    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
-   },
-   {
-    "platform": "youtube",
-    "views": 238,
+    "views": 346,
     "text": "Destruction: Schmier turns 60",
     "link": "https://youtube.com/shorts/3VHKj-u2rgw"
    },
    {
     "platform": "youtube",
-    "views": 43,
-    "text": "Is your city on it?: 315 cities",
-    "link": "https://youtube.com/shorts/AxVFMUsXvbo"
+    "views": 331,
+    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
+    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ"
    }
   ]
  },
@@ -201,6 +208,23 @@
   },
   {
    "date": "2026-12-23",
+   "visitors_yesterday": 16,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 1,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 17,
+   "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 8,
+   "youtube_views": 2244,
+   "email_subscribers": 2,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 1
+  },
+  {
+   "date": "2026-12-24",
    "visitors_yesterday": 16,
    "azmusix_visitors_yesterday": 0,
    "listeners_yesterday": 1,
