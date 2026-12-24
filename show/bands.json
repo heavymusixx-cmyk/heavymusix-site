@@ -3552,7 +3552,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -6443,14 +6443,8 @@
     "m_tried": "2026-12-05"
    }
   ],
-  "tour": [
-   {
-    "d": "2027-05-14",
-    "city": "Columbus, OH",
-    "venue": "Historic Crew Stadium (Sonic Temple)"
-   }
-  ],
-  "tour_checked": "2026-12-01",
+  "tour": [],
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official": "https://otepsaves.me",
   "official_ok": true
@@ -7495,32 +7489,12 @@
   ],
   "tour": [
    {
-    "d": "2026-12-02",
-    "city": "Berlin, Germany",
-    "venue": "Kesselhaus"
-   },
-   {
-    "d": "2026-12-05",
-    "city": "Pratteln, Switzerland",
-    "venue": "Z7"
-   },
-   {
-    "d": "2026-12-06",
-    "city": "Munich, Germany",
-    "venue": "Backstage Werk"
-   },
-   {
-    "d": "2026-12-13",
-    "city": "Hamburg, Germany",
-    "venue": "Fabrik"
-   },
-   {
-    "d": "2026-12-18",
-    "city": "West Hollywood, CA",
-    "venue": "Whisky a Go Go"
+    "d": "2027-06-18",
+    "city": "Clisson, France",
+    "venue": "Hellfest"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -11475,8 +11449,134 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour": [
+   {
+    "d": "2027-03-20",
+    "city": "Lawrence, KS",
+    "venue": "Granada Theater"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "St. Louis, MO",
+    "venue": "The Pageant"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Chicago, IL",
+    "venue": "Concord Music Hall"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Pontiac, MI",
+    "venue": "The Crofoot Ballroom"
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Lakewood, OH",
+    "venue": "The Roxy"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Toronto, Canada",
+    "venue": "Danforth Music Hall"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Boston, MA",
+    "venue": "Big Night Live!"
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Brooklyn, NY",
+    "venue": "Warsaw"
+   },
+   {
+    "d": "2027-04-01",
+    "city": "Philadelphia, PA",
+    "venue": "Brooklyn Bowl Philadelphia"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Baltimore, MD",
+    "venue": "Nevermore Hall"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Richmond, VA",
+    "venue": "The National"
+   },
+   {
+    "d": "2027-04-05",
+    "city": "Asheville, NC",
+    "venue": "The Orange Peel"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven Stage)"
+   },
+   {
+    "d": "2027-04-08",
+    "city": "New Orleans, LA",
+    "venue": "The Joy Theater"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Houston, TX",
+    "venue": "White Oak Music Hall (Downstairs)"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dallas, TX",
+    "venue": "Southside Ballroom"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "San Antonio, TX",
+    "venue": "The Aztec Theatre"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Mesa, AZ",
+    "venue": "The Nile"
+   },
+   {
+    "d": "2027-04-15",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Berkeley, CA",
+    "venue": "The UC Theatre"
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Portland, OR",
+    "venue": "Roseland Theater"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Seattle, WA",
+    "venue": "The Showbox"
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Boise, ID",
+    "venue": "Treefort Music Hall"
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Salt Lake City, UT",
+    "venue": "Metro Music Hall"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Denver, CO",
+    "venue": "Summit Theater"
+   }
+  ],
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official": "https://powertripsl.bandcamp.com/",
   "official_ok": true
@@ -12807,17 +12907,12 @@
   ],
   "tour": [
    {
-    "d": "2026-12-03",
-    "city": "Vancouver, Canada",
-    "venue": "The Pearl"
-   },
-   {
-    "d": "2026-12-04",
-    "city": "Victoria, Canada",
-    "venue": "Wicket"
+    "d": "2027-05-15",
+    "city": "Milwaukee, WI",
+    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official": "https://www.protestthehero.ca/",
   "official_ok": true
@@ -15726,7 +15821,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -26461,7 +26556,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -28889,8 +28984,134 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour": [
+   {
+    "d": "2027-03-20",
+    "city": "Lawrence, KS",
+    "venue": "Granada Theater"
+   },
+   {
+    "d": "2027-03-21",
+    "city": "St. Louis, MO",
+    "venue": "The Pageant"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Chicago, IL",
+    "venue": "Concord Music Hall"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Pontiac, MI",
+    "venue": "The Crofoot Ballroom"
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Lakewood, OH",
+    "venue": "The Roxy"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Toronto, Canada",
+    "venue": "Danforth Music Hall"
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Boston, MA",
+    "venue": "Big Night Live!"
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Brooklyn, NY",
+    "venue": "Warsaw"
+   },
+   {
+    "d": "2027-04-01",
+    "city": "Philadelphia, PA",
+    "venue": "Brooklyn Bowl Philadelphia"
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Baltimore, MD",
+    "venue": "Nevermore Hall"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Richmond, VA",
+    "venue": "The National"
+   },
+   {
+    "d": "2027-04-05",
+    "city": "Asheville, NC",
+    "venue": "The Orange Peel"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven Stage)"
+   },
+   {
+    "d": "2027-04-08",
+    "city": "New Orleans, LA",
+    "venue": "The Joy Theater"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Houston, TX",
+    "venue": "White Oak Music Hall (Downstairs)"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dallas, TX",
+    "venue": "Southside Ballroom"
+   },
+   {
+    "d": "2027-04-11",
+    "city": "San Antonio, TX",
+    "venue": "The Aztec Theatre"
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Mesa, AZ",
+    "venue": "The Nile"
+   },
+   {
+    "d": "2027-04-15",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium"
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Berkeley, CA",
+    "venue": "The UC Theatre"
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Portland, OR",
+    "venue": "Roseland Theater"
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Seattle, WA",
+    "venue": "The Showbox"
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Boise, ID",
+    "venue": "Treefort Music Hall"
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Salt Lake City, UT",
+    "venue": "Metro Music Hall"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Denver, CO",
+    "venue": "Summit Theater"
+   }
+  ],
+  "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -38707,7 +38928,7 @@
   "name": "Execution",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -38718,17 +38939,19 @@
     "t": "Without Remorse (EP)",
     "y": 2025,
     "rd": "2025-03-02",
-    "top": true
+    "top": true,
+    "m_tried": "2026-12-24"
    },
    {
-    "t": "It's About Murder (EP)",
+    "t": "It's About Murder... (EP)",
     "y": 2025,
-    "rd": "2025-12-02"
+    "m_tried": "2026-12-24"
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-20",
-  "official_tried": "2026-12-20"
+  "tour_checked": "2026-12-24",
+  "official_tried": "2026-12-24",
+  "country_checked": "2026-12-24"
  },
  "immolation": {
   "name": "Immolation",
@@ -41480,101 +41703,1096 @@
  },
  "memoriam": {
   "name": "Memoriam",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Birmingham",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Memoriam rose out of Birmingham, England in 2016, built by old friends who refused to let the riffs die. Former Bolt Thrower frontman Karl Willetts brings the roar, with Frank Healy on bass and Scott Fairfax on guitar. Their 2017 debut For the Fallen kicked off a war-themed trilogy completed by The Silent Vigil and Requiem for Mankind, before To the End and Rise to Power kept the tanks rolling. Expect crushing mid-paced grooves, battlefield-sized riffs and Willetts' unmistakable bark. Endgame, due January 2027, is billed as their final album, so crank it while the guns are still firing!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "For the Fallen",
+    "y": 2017,
+    "rd": "2017-03-24",
+    "top": true,
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Whale",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Silent Vigil",
+    "y": 2018,
+    "rd": "2018-03-23",
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Whale",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Requiem for Mankind",
+    "y": 2019,
+    "rd": "2019-06-21",
+    "top": true,
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Andy Whale",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "To the End",
+    "y": 2021,
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Spikey T. Smith",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Rise to Power",
+    "y": 2023,
+    "rd": "2023-02-03",
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Spikey T. Smith",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Endgame",
+    "y": 2027,
+    "rd": "2027-01-29",
+    "m": [
+     {
+      "n": "Karl Willetts",
+      "r": "vocals"
+     },
+     {
+      "n": "Scott Fairfax",
+      "r": "guitar"
+     },
+     {
+      "n": "Frank Healy",
+      "r": "bass"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official_tried": "2026-12-24"
  },
  "khemmis": {
   "name": "Khemmis",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Denver",
+  "region": "Colorado",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Khemmis crawled out of Denver, Colorado in 2012 and have been hauling massive, soaring riffs ever since. Guitarists and singers Phil Pendergast and Ben Hutcherson trade clean, mournful melodies and harsh roars over Zach Coleman's drums, with David Small now holding down the bass. The 2015 debut Absolution turned heads, and 2016's Hunted made them underground heroes, with Desolation and Deceiver raising the bar again. Their self-titled fifth album landed in June 2026 on Nuclear Blast. Think slow-motion doom weight fused with twin-guitar heavy metal glory: big hooks, big sorrow, bigger riffs. Lighters up, heads down!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Absolution",
+    "y": 2015,
+    "rd": "2015-07-07",
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Hunted",
+    "y": 2016,
+    "top": true,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Desolation",
+    "y": 2018,
+    "top": true,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Deceiver",
+    "y": 2021,
+    "rd": "2021-11-19",
+    "m": [
+     {
+      "n": "Phil Pendergast",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Ben Hutcherson",
+      "r": "guitar, vocals, bass"
+     },
+     {
+      "n": "Zach Coleman",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Khemmis",
+    "y": 2026,
+    "rd": "2026-06-12",
+    "m_tried": "2026-12-24"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official": "https://khemmisdoom.com",
+  "official_ok": true
  },
  "harlott": {
   "name": "Harlott",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Melbourne",
+  "region": "Victoria",
+  "country": "Australia",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Harlott started when four teenagers from Melbourne's eastern suburbs got together to blast thrash at a high school show, and legend says they picked the name because it would look killer on a black shirt. Frontman and guitarist Andrew Hudson leads the charge today, with Tom Richards on bass. After self-releasing the debut Origin in 2013, they fired off Proliferation, Extinction and Detritus of the Final Age. Their 2026 Metal Blade album Exsequiis ended a six-year wait with razor-fast riffs, sharp lyrics and pure circle-pit fuel. Lace up the high-tops, Melbourne is thrashing!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Origin",
+    "y": 2013,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Proliferation",
+    "y": 2015,
+    "top": true,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Extinction",
+    "y": 2017,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Detritus of the Final Age",
+    "y": 2020,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Exsequiis",
+    "y": 2026,
+    "rd": "2026-09-11",
+    "m_tried": "2026-12-24"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official": "https://www.facebook.com/HarlottOfficial",
+  "official_ok": true
  },
  "pestilence": {
   "name": "Pestilence",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Enschede",
+  "region": "Overijssel",
+  "country": "Netherlands",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Pestilence crawled out of Enschede in the Netherlands in 1986 and grew into one of Europe's most important extreme metal pioneers. Guitarist and singer Patrick Mameli has been the one constant through every era, steering the band from raw, rabid thrash-fueled death on Malleus Maleficarum and Consuming Impulse to the mind-bending, jazz-tinged twists of Testimony of the Ancients and Spheres. The early records featured Martin van Drunen's savage howl, and later lineups pulled in heavy hitters like bassists Tony Choy and Jeroen Paul Thesseling. After a long silence the band roared back in 2008 and hasn't stopped since, adding Resurrection Macabre, Doctrine, Obsideo, Hadeon and Exitivm. Expect razor-sharp riffs, alien-sounding solos and a cold, clinical punch that still sounds like the future.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Malleus Maleficarum",
+    "y": 1988,
+    "m": [
+     {
+      "n": "Martin van Drunen",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Patrick Mameli",
+      "r": "guitar"
+     },
+     {
+      "n": "Randy Meinhard",
+      "r": "guitar"
+     },
+     {
+      "n": "Marco Foddis",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Consuming Impulse",
+    "y": 1989,
+    "top": true,
+    "m": [
+     {
+      "n": "Martin van Drunen",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Patrick Mameli",
+      "r": "guitar"
+     },
+     {
+      "n": "Patrick Uterwijk",
+      "r": "guitar"
+     },
+     {
+      "n": "Marco Foddis",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Testimony of the Ancients",
+    "y": 1991,
+    "top": true,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Patrick Uterwijk",
+      "r": "guitar"
+     },
+     {
+      "n": "Tony Choy",
+      "r": "bass"
+     },
+     {
+      "n": "Marco Foddis",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Spheres",
+    "y": 1993,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Patrick Uterwijk",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeroen Paul Thesseling",
+      "r": "bass"
+     },
+     {
+      "n": "Marco Foddis",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Resurrection Macabre",
+    "y": 2009,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Tony Choy",
+      "r": "bass"
+     },
+     {
+      "n": "Peter Wildoer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Doctrine",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Patrick Uterwijk",
+      "r": "guitar"
+     },
+     {
+      "n": "Jeroen Paul Thesseling",
+      "r": "bass"
+     },
+     {
+      "n": "Yuma van Eekelen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Obsideo",
+    "y": 2013,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Patrick Uterwijk",
+      "r": "guitar"
+     },
+     {
+      "n": "George Maier",
+      "r": "bass"
+     },
+     {
+      "n": "David Haley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hadeon",
+    "y": 2018,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Santiago Dobles",
+      "r": "guitar"
+     },
+     {
+      "n": "Tilen Hudrap",
+      "r": "bass"
+     },
+     {
+      "n": "Septimiu Hărșan",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Exitivm",
+    "y": 2021,
+    "m": [
+     {
+      "n": "Patrick Mameli",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Rutger van Noordenburg",
+      "r": "guitar"
+     },
+     {
+      "n": "Joost van der Graaf",
+      "r": "bass"
+     },
+     {
+      "n": "Michiel van der Plicht",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Portals",
+    "y": 2026,
+    "m_tried": "2026-12-24"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-22",
+    "city": "Dresden, Germany",
+    "venue": "Club Puschkin"
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Lisbon, Portugal",
+    "venue": "República da Música"
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Porto, Portugal",
+    "venue": "Mouco"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Munich, Germany",
+    "venue": "Feierwerk"
+   }
+  ],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official_tried": "2026-12-24"
  },
  "sylosis": {
   "name": "Sylosis",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Reading",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Sylosis blasted out of Reading, England in 2000, and guitarist Josh Middleton has been the beating heart of the band from day one. After signing with Nuclear Blast they dropped the acclaimed debut Conclusion of an Age in 2008, then Middleton grabbed the mic himself for Edge of the Earth, a sprawling beast stuffed with monster riffs and soaring leads. Monolith, Dormant Heart and Cycle of Suffering kept the pressure on, even as Middleton also stepped up for Architects. A Sign of Things to Come and The New Flesh prove the fire is hotter than ever. Fast thrashing picking, crushing grooves and genuinely catchy melodies make every Sylosis record a neck-wrecking workout.",
+  "songs": 2,
+  "albums": [
+   {
+    "t": "Conclusion of an Age",
+    "y": 2008,
+    "rd": "2008-10-24",
+    "top": true,
+    "m": [
+     {
+      "n": "Jamie Graham",
+      "r": "vocals"
+     },
+     {
+      "n": "Josh Middleton",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Carl Parnell",
+      "r": "bass"
+     },
+     {
+      "n": "Rob Callard",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Edge of the Earth",
+    "y": 2011,
+    "top": true,
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Carl Parnell",
+      "r": "bass"
+     },
+     {
+      "n": "Rob Callard",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Monolith",
+    "y": 2012,
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Carl Parnell",
+      "r": "bass"
+     },
+     {
+      "n": "Rob Callard",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Dormant Heart",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Carl Parnell",
+      "r": "bass"
+     },
+     {
+      "n": "Rob Callard",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Cycle of Suffering",
+    "y": 2020,
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Conor Marshall",
+      "r": "bass"
+     },
+     {
+      "n": "Ali Richardson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "A Sign of Things to Come",
+    "y": 2023,
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alex Bailey",
+      "r": "guitar"
+     },
+     {
+      "n": "Conor Marshall",
+      "r": "bass"
+     },
+     {
+      "n": "Ali Richardson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The New Flesh",
+    "y": 2026,
+    "rd": "2026-02-20",
+    "m": [
+     {
+      "n": "Josh Middleton",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Conor Marshall",
+      "r": "guitar"
+     },
+     {
+      "n": "Ben Thomas",
+      "r": "bass"
+     },
+     {
+      "n": "Ali Richardson",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-22",
+    "city": "Leipzig, Germany",
+    "venue": "Hellraiser"
+   },
+   {
+    "d": "2027-01-23",
+    "city": "Frankfurt, Germany",
+    "venue": "Batschkapp"
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix"
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Dublin, Ireland",
+    "venue": "The Academy"
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Glasgow, UK",
+    "venue": "SWG3 Galvanizers"
+   },
+   {
+    "d": "2027-01-29",
+    "city": "London, UK",
+    "venue": "Electric Ballroom"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Manchester, UK",
+    "venue": "O2 Ritz"
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Bristol, UK",
+    "venue": "O2 Academy"
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Birmingham, UK",
+    "venue": "XOYO"
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Paris, France",
+    "venue": "Trabendo"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Madrid, Spain",
+    "venue": "Sala Lab/Wagon"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Barcelona, Spain",
+    "venue": "Razzmatazz 2"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Lyon, France",
+    "venue": "Rayonne"
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Milan, Italy",
+    "venue": "Magazzini Generali"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pratteln, Switzerland",
+    "venue": "Z7 Konzertfabrik"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Cologne, Germany",
+    "venue": "Live Music Hall"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Hamburg, Germany",
+    "venue": "Große Freiheit 36"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Utrecht, Netherlands",
+    "venue": "TivoliVredenburg Ronda"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Prague, Czech Republic",
+    "venue": "Roxy"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Vienna, Austria",
+    "venue": "Arena"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Munich, Germany",
+    "venue": "Backstage"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Berlin, Germany",
+    "venue": "Metropol"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Copenhagen, Denmark",
+    "venue": "Amager Bio"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Oslo, Norway",
+    "venue": "Rockefeller"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Stockholm, Sweden",
+    "venue": "Fållan"
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Tampere, Finland",
+    "venue": "Tavara-asema"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Helsinki, Finland",
+    "venue": "Ääniwalli"
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Tallinn, Estonia",
+    "venue": "Helitehas"
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Riga, Latvia",
+    "venue": "Spelet"
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   }
+  ],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official_tried": "2026-12-24"
  },
  "synestia": {
   "name": "Synestia",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Minneapolis",
+  "region": "Minnesota",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Synestia rose up in fall 2020, when Minnesota guitarist and composer Sam Melchior teamed with Finnish vocalist Ville Hokkanen of Espoo to build something huge, dark and cinematic. The Ashes EP opened the gates in 2021, and the 2022 full-length Maleficium went all in, with drums by Bryce Butler, orchestration help from Francesco Ferrini and a parade of guest screamers. Collaborations like The Poetic Edda with Disembodied Tyrant kept the mythic vibe rolling, and in 2025 the project turned into a full Minneapolis band with Ryan Vail on vocals for the Premonitions EP. Think choirs, strings and horns colliding with bottomless breakdowns and guttural roars: pure end-of-the-world fuel.",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Ashes (EP)",
+    "y": 2021,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Maleficium",
+    "y": 2022,
+    "rd": "2022-12-02",
+    "top": true,
+    "m": [
+     {
+      "n": "Ville Hokkanen",
+      "r": "vocals"
+     },
+     {
+      "n": "Sam Melchior",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Bryce Butler",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Alan Grnja",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "The Poetic Edda (EP)",
+    "y": 2024,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Premonitions (EP)",
+    "y": 2025,
+    "m_tried": "2026-12-24"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official": "https://synestia.bandcamp.com",
+  "official_ok": true
  },
  "doomsday": {
   "name": "Doomsday",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Oakland",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Doomsday crawled out of Oakland, California in 2018, built by Bay Area lifers from the local metal and hardcore underground. They sharpened their teeth on the Depictions of Chaos EP in 2022, then teamed up with Creator-Destructor Records for a self-titled 2023 EP that kicks off with the bruiser 'Blood Tactics.' In March 2025 they finally dropped their debut full-length, Never Known Peace: ten tracks of whiplash riffs, gang-shout fury and pit-starting breakdowns. This is crossover the way it should be: fast, mean, and built to turn any room into a circle pit. Stretch first, MetalHeads!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Depictions of Chaos (EP)",
+    "y": 2022,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Doomsday (EP)",
+    "y": 2023,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Never Known Peace",
+    "y": 2025,
+    "rd": "2025-03-28",
+    "top": true,
+    "m_tried": "2026-12-24"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official": "https://doomsdaycahc.bandcamp.com",
+  "official_ok": true
  },
  "pitiful-reign": {
   "name": "Pitiful Reign",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Pitiful Reign are a thrash crew out of England who came roaring out of the UK underground in the mid-2000s. While still unsigned they landed a 2006 slot at Bloodstock Open Air and got voted third-best unsigned band in the UK by Terrorizer readers. After the self-released debut Toxic Choke (2006), they hooked up with Italy's Punishment 18 Records for Visual Violence in 2008, produced by bass legend Steve DiGiorgio with Juan Urteaga and wrapped in Ed Repka cover art. Expect razor-fast Bay Area-style riffing, goofy horror-gore song titles and pure neck-snapping fun. Thrash, zombies and a sore neck guaranteed!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "24 Litre Killer (EP)",
+    "y": 2005,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Toxic Choke",
+    "y": 2006,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "D.I.V.E. (EP)",
+    "y": 2007,
+    "rd": "2007-06-22",
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Visual Violence",
+    "y": 2008,
+    "rd": "2008-09-30",
+    "top": true,
+    "m": [
+     {
+      "n": "Josh Callis-Smith",
+      "r": "vocals"
+     },
+     {
+      "n": "Alan Pashby",
+      "r": "guitar"
+     },
+     {
+      "n": "Neville Britton",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Walker",
+      "r": "bass"
+     },
+     {
+      "n": "Tom Small",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official_tried": "2026-12-24"
  },
  "fulci": {
   "name": "Fulci",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Caserta",
+  "region": "Campania",
+  "country": "Italy",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Fulci rose from the grave in Caserta, Italy in 2013, naming themselves after horror maestro Lucio Fulci and scoring every riff like a blood-soaked video nasty. The core of vocalist Fiore Stravino, guitarist Dome Diego and bassist Klem Diglio broke out internationally with 2019's Tropical Sun, a zombie-island gorefest the underground went nuts for. Exhumed Information followed in 2021, then the band signed to 20 Buck Spin for 2024's Duck Face Killings, a slasher-flick salute to The New York Ripper with Ando Ferraiuolo and Edoardo Nicoloso now on board. Gurgling vocals, groovy grinding riffs and synth-drenched horror vibes: pure splatter cinema for your speakers. Grab the popcorn and a mop!",
+  "songs": 1,
+  "albums": [
+   {
+    "t": "Opening the Hell Gates",
+    "y": 2015,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Tropical Sun",
+    "y": 2019,
+    "rd": "2019-05-31",
+    "top": true,
+    "m": [
+     {
+      "n": "Fiore",
+      "r": "vocals"
+     },
+     {
+      "n": "Dome",
+      "r": "guitar"
+     },
+     {
+      "n": "Klem",
+      "r": "bass"
+     }
+    ]
+   },
+   {
+    "t": "Exhumed Information",
+    "y": 2021,
+    "m_tried": "2026-12-24"
+   },
+   {
+    "t": "Duck Face Killings",
+    "y": 2024,
+    "rd": "2024-08-09",
+    "top": true,
+    "m": [
+     {
+      "n": "Fiore Stravino",
+      "r": "vocals"
+     },
+     {
+      "n": "Dome Diego",
+      "r": "guitar"
+     },
+     {
+      "n": "Ando Ferraiuolo",
+      "r": "guitar"
+     },
+     {
+      "n": "Klem Diglio",
+      "r": "bass"
+     },
+     {
+      "n": "Edoardo Nicoloso",
+      "r": "drums"
+     },
+     {
+      "n": "Lord Goat",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "TV-Crimes",
+      "r": "keyboards (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-06",
+    "city": "Seattle, WA",
+    "venue": "Neumos (Northwest Terror Fest)"
+   },
+   {
+    "d": "2027-08-05",
+    "city": "Kortrijk, Belgium",
+    "venue": "Sportcampus Lange Munte (Alcatraz Festival)"
+   },
+   {
+    "d": "2027-08-05",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Catton Park (Bloodstock Open Air)"
+   },
+   {
+    "d": "2027-08-12",
+    "city": "Sulingen, Germany",
+    "venue": "Festivalgelände Im Langen Lande (Reload Festival)"
+   },
+   {
+    "d": "2027-08-13",
+    "city": "Eindhoven, Netherlands",
+    "venue": "IJssportcentrum (Dynamo Metalfest)"
+   }
+  ],
+  "tour_checked": "2026-12-24",
+  "country_checked": "2026-12-24",
+  "official": "https://www.facebook.com/fulciband",
+  "official_ok": true
  }
 }
