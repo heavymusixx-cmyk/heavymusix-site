@@ -2,8 +2,7 @@
 
 Every robot that posts, captions, makes videos or reads social stats follows this file.
 The weekly growth deep dive rewrites the "This week" section. Everything here stays inside
-CLAUDE.md's rules (real music only, no hate, no genre labels, never "exclusive", Phil Anselmo
-never featured, outreach messages shown to the owner first).
+CLAUDE.md's rules (real music only, no hate, no genre labels, never "exclusive", outreach messages shown to the owner first).
 
 Goal, in order: people listening on heavymusix.com, email sign-ups, then followers.
 Judge every change by site visits and email sign-ups, not likes.
