@@ -82,6 +82,13 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## This week
 
+Dec 24, 2026 (Heavy: "That's the first goal. Adjust plan to get there"): **FIRST GOAL: 100 radio listening hours a week, held for a month.** It unlocks the rest (our own licensed stream, Radio Show sponsors, label later; Road to Launch, "First goal"). Until we reach it, every robot works for this one number:
+- **One ask: press Play.** Every post, Short, caption, band note and the fan email ends on listening ("Hear <band> free, 24/7, on HeavyMusix Radio"), linking the band's page (it has a Listen box) or the home page. Follow and email asks come second, never instead.
+- **Measure it right:** from Dec 25 the radio counts every 5 minutes of listening (radio.js v101, `listen-5min/<n>`), so short listens show up; before that only full half hours counted. Read `listening_hours` in visitors.json daily; the weekly report shows the 7-day total against the goal.
+- **Steps on the way:** 10 hours a week, then 25, 50, 100. Name the step we're on in every daily report.
+- **Never pay or reward for listening or views** (no points, prizes or giveaways tied to plays): YouTube's fake engagement policy bans content that exists to reward people for views, and the radio plays through YouTube. Giveaways wait for our own stream, real merch and attorney-approved rules.
+- **Check Jan 7, 2027:** if listening hours stay under 10 a week by Jan 7, 2027 while visitors grow, the problem is the site's path to Play: say so in the daily report (design changes are Heavy's call under the freeze; the Dec 24 ideas in social/design_ideas.json).
+
 Dec 23, 2026 (evening growth run; focus: turning visitors into listeners):
 - **The weakest step is visitor -> Play.** visitors.json Dec 20-22: 31, 13 and 19 visitors a day, but only ONE play tap in three days (Dec 22, under the scroll on the Arizona page), 0 listening hours and 0 sign-up clicks all week (scorecard: 104 visitors in 7 days). Getting people to the site works a little; getting them to press play doesn't yet.
 - **People land on what the post was about, not the home page:** YouTube viewers of the Leaves' Eyes Short went to that news story (3 visitors). A news story or the generic today/ page has no reason to press play.
