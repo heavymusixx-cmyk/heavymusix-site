@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-24",
+  "idea": "Make the player's Share button say what it does: a labeled \"Share with a MetalHead\" button instead of the bare arrow icon, so fans notice they can send the song playing to a friend (the friend gets \"A MetalHead sent you a song\" with a Play button).",
+  "research": "Heavy, Dec 24, 2026: \"Share with your friends METALHEADS? I'm just trying to figure out how.\" The share feature exists (radio.js shareSong, counted as share-song / share-open / share-play) but was used once in 7 days (Dec 22); it's an unlabeled arrow icon in the player bar. Nielsen Norman Group: icons without text labels are often not understood; a visible text label makes the action clear (https://www.nngroup.com/articles/icon-usability/). Friend referrals bring the most loyal listeners, and every share lands someone straight on a Play button.",
+  "changes": "radio.js player bar (one button's text), style.css for that button",
+  "number": "song shares per week and share-play; check 14 days after",
+  "status": "for discussion with Heavy"
+ },
+ {
+  "date": "2026-12-24",
   "idea": "Send sign-ups to a real landing page with a sample issue: every 'Sign up free' link from news stories, band pages and social posts goes to newsletter.html, and newsletter.html shows a short sample of last Tuesday's email (3 headlines, 3 shows, 1 band tip) above the one-box form.",
   "research": "Our numbers: 133 visitors and 0 sign-up clicks in the last 7 days; 2 email subscribers; newsletter.html is already the 3rd most-opened page (6 visits this week) even though little links to it. Omnisend's signup-form data: dedicated landing pages convert about 6.5% on average (7-9% on phones), pop-ups 3.8%, forms embedded in a page about 0.1-0.2% (https://www.omnisend.com/blog/best-signup-forms-conversions/). Nielsen Norman Group's newsletter usability studies: people subscribe when they can see exactly what they'll get and how often, and a sample issue is the clearest way to show it (https://www.nngroup.com/articles/e-mail-newsletters-usability/).",
   "changes": "newsletter.html (adds a sample issue block); the sign-up link target in story and band page footers; social post links. No new form fields: still the one-box form.",
