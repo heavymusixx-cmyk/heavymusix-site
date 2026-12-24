@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-24",
  "internal_broken_fixed": [],
  "dead_removed": [],
  "checked_ok": 46,
@@ -87,5 +87,7 @@
   "https://www.threads.com/@heavymusix",
   "https://www.trivium.org",
   "https://www.vader.pl/"
- ]
+ ],
+ "internal_note": "1628 pages: every internal link, picture and #anchor in .html and links built in .js resolve (2 false alarms: a code comment and a link built from tip topics).",
+ "external_note": "Band official sites couldn't be reached from this run's network; none removed. Re-check next week."
 }

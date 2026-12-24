@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-24",
+  "scores": {
+   "us": {
+    "first_impression": 7,
+    "phone_readability": 8,
+    "artwork_personality": 7,
+    "spacing_polish": 8,
+    "speed_to_music_or_shows": 9,
+    "note": "Style C under the design freeze. Home, submit, newsletter, a band page, a news story and metal-shows checked at 390px and 1280px: no sideways scroll, no broken images, no script errors, accessibility scan (axe, WCAG 2.2 AA) clean on all 12 views; radio test passes."
+   },
+   "competitors": "Not scored: no browser here could load Blabbermouth, Lambgoat, Metal Injection or the others today. We don't judge a look we couldn't see."
+  },
+  "gap": "Not a look problem this week: the weak numbers are sign-ups (0 clicks in 7 days) and listening hours (0). Ideas saved for Heavy aim at those.",
+  "changed": [],
+  "next": "Score competitors side by side when a browser can reach them; discuss the landing-page sign-up and 'Use my location' ideas with Heavy."
+ },
+ {
   "date": "2026-12-22",
   "scores": {
    "us": {
