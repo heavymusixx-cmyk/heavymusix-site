@@ -257,5 +257,11 @@ var HISTORY = {
     {year: 1973, type: "Born", text: "Grutle Kjellson is born in Sveio, Norway. He co-founded Enslaved with guitarist Ivar Bjørnson in 1991 and has sung and played bass on every album since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 1990, type: "Event", text: "Iron Maiden release \"Bring Your Daughter... to the Slaughter\" as a single in the UK. Despite a BBC Radio 1 ban, it enters the UK chart at No. 1 six days later, the band's only UK chart-topper.", band: "iron-maiden", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 2000, type: "Album", text: "Within Temptation release their second album, \"Mother Earth\", in the Netherlands. The rest of Europe got it in August 2001, and it became the Dutch band's breakthrough.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"}
+  ],
+  "12-25": [
+    {year: 1975, type: "Formed", text: "Iron Maiden are formed on Christmas Day by bassist Steve Harris in Leyton, East London. He took the name from a film version of \"The Man in the Iron Mask\".", band: "iron-maiden", source: "This Day In Metal, I Love Heavy Metal Radio"},
+    {year: 1976, type: "Born", text: "Tuomas Holopainen is born in Kitee, Finland. He founded Nightwish in 1996 and has been its keyboardist and main songwriter ever since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1985, type: "Event", text: "King Diamond release \"No Presents for Christmas\" as a single, the first release under the singer's own name. It was recorded in Copenhagen during the \"Fatal Portrait\" sessions, with \"Charon\" on the B-side.", band: "", source: "I Love Heavy Metal Radio, Todestrieb"},
+    {year: 1989, type: "Album", text: "Pestilence release their second album, \"Consuming Impulse\", through Roadrunner Records. The Dutch band recorded it at Music Lab in Berlin with producer Harris Johns, and Europe got it on January 9, 1990.", band: "pestilence", source: "I Love Heavy Metal Radio, Wikipedia"}
   ]
 };

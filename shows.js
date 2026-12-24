@@ -88,6 +88,7 @@ var SHOWS = [
   {date:"2027-05-15", bands:"Megadeth, Anthrax, Kerry King", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
   {date:"2027-05-15", bands:"Avatar, The Barbarians of California", venue:"Marquee Theatre", city:"Tempe"},
   {date:"2027-05-19", bands:"Powerman 5000, Aesthetic Perfection", venue:"Marquee Theatre", city:"Tempe"},
+  {date:"2027-05-29", bands:"In This Moment", venue:"Rialto Theatre", city:"Tucson", src:["https://www.livenation.com/venue/KovZpZAdlFaA/rialto-theatre-tucson-events", "https://lambgoat.com/tours/us/az/tucson/"]},
   {date:"2027-06-13", bands:"A Perfect Circle, The Cult", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
   {date:"2027-06-16", bands:"Papa Roach, Ice Nine Kills, Ninth Key", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
   {date:"2027-08-18", bands:"Slipknot, Bring Me The Horizon, Motionless In White", venue:"Chase Field", city:"Phoenix"}

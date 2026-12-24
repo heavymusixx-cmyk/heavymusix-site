@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-24",
+    tag: "News",
+    title: "Dream Theater aim to release their 17th album in September 2027, just before a 30-date European arena tour",
+    text: [
+      "Dream Theater are in the studio recording their 17th album, and singer James LaBrie says the plan is to release it in September 2027. He told Poland's Teraz Rock it was too early to describe how the new songs sound, but said the band is thrilled with where the record is going and the chemistry in the room is strong.",
+      "It follows 2025's \"Parasomnia\", the first Dream Theater album since drummer Mike Portnoy came back to the band. The timing sets the new record up just ahead of their \"An Evening With Dream Theater\" arena tour of Europe, about 30 shows in 24 countries that opens October 6, 2027 at the 3Arena in Dublin, hits London's O2 Arena on October 8 and ends November 21 at the Movistar Arena in Madrid.",
+      "Before any of that, the band's live album and concert film \"Living The Dream: Live In Santiago\" arrives on February 26, 2027 through InsideOutMusic.",
+      "Source: Blabbermouth, Louder (Teraz Rock interview)"
+    ]
+  },
+  {
     date: "2026-12-23",
     tag: "News",
     title: "Wacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on June 19",
