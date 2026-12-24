@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:31+00:00",
+ "updated": "2026-12-24T20:22+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
@@ -32,8 +32,8 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 537,
-   "likes": 21,
+   "views": 795,
+   "likes": 33,
    "comments": 1
   },
   {
@@ -64,8 +64,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 16253,
-   "ig_reels_video_view_total_time": 48761
+   "ig_reels_avg_watch_time": 18931,
+   "ig_reels_video_view_total_time": 56795
   },
   {
    "platform": "threads",
@@ -90,13 +90,13 @@
    "link": "https://www.instagram.com/reel/DhVtV0MxwrW/",
    "likes": 1,
    "comments": 0,
-   "views": 7,
+   "views": 8,
    "reach": 2,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 18097,
-   "ig_reels_video_view_total_time": 90485
+   "ig_reels_avg_watch_time": 15210,
+   "ig_reels_video_view_total_time": 91262
   },
   {
    "platform": "threads",
@@ -148,8 +148,8 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 790,
-   "likes": 12,
+   "views": 911,
+   "likes": 13,
    "comments": 1
   },
   {
@@ -175,13 +175,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 107,
-   "reach": 93,
+   "views": 111,
+   "reach": 97,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2966,
-   "ig_reels_video_view_total_time": 284803
+   "ig_reels_avg_watch_time": 2913,
+   "ig_reels_video_view_total_time": 291373
   },
   {
    "platform": "threads",
@@ -304,8 +304,8 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 52,
-   "likes": 4,
+   "views": 58,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -361,9 +361,12 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 392,
-   "likes": 14,
-   "comments": 0
+   "views": 421,
+   "likes": 15,
+   "comments": 0,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 84.64,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -446,9 +449,12 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 651,
+   "views": 659,
    "likes": 2,
-   "comments": 1
+   "comments": 1,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 81.05,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -506,8 +512,8 @@
    "views": 55,
    "likes": 2,
    "comments": 0,
-   "avg_view_seconds": 4,
-   "avg_percent_watched": 31.540000000000003,
+   "avg_view_seconds": 8,
+   "avg_percent_watched": 62.06,
    "subscribers_gained": 0
   },
   {
@@ -594,8 +600,8 @@
    "views": 331,
    "likes": 9,
    "comments": 0,
-   "avg_view_seconds": 13,
-   "avg_percent_watched": 107.17000000000002,
+   "avg_view_seconds": 12,
+   "avg_percent_watched": 96.18,
    "subscribers_gained": 0
   },
   {
@@ -654,9 +660,9 @@
    "views": 31,
    "likes": 1,
    "comments": 0,
-   "avg_view_seconds": 18,
-   "avg_percent_watched": 63.71,
-   "subscribers_gained": 0
+   "avg_view_seconds": 17,
+   "avg_percent_watched": 60.31999999999999,
+   "subscribers_gained": 1
   },
   {
    "platform": "youtube",
@@ -775,7 +781,7 @@
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 78.78,
+   "avg_percent_watched": 79.1,
    "subscribers_gained": 3
   },
   {
