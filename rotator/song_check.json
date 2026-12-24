@@ -1,5 +1,28 @@
 {
  "_about": "Heavy's daily song check of HeavyMusix Radio (owner, Dec 23, 2026: \"You and I review like we do new songs but from main radio playlist you send three and come up how I feel questions for ones that I love hate ok good and maybe. Maybe are the vault cut vote\"). The 'HeavyMusix radio song check' scheduled task emails Heavy 3 songs a day from the 24/7 playlist and records his answers here. love/good/ok = stays; hate = Heavy's call to take it off (goes to remove_queue.json as pending); maybe = goes to the Vault or Cut fan vote, then vault = stays, cut = comes off. asked: songs sent, newest first. ratings: video id -> {band, song, r, date}.",
- "asked": [],
- "ratings": {}
+ "asked": [
+  {
+   "v": "fMWIC7LMsKU",
+   "band": "Black Sabbath",
+   "song": "Children of the Sea",
+   "date": "2026-12-24",
+   "n": 1
+  },
+  {
+   "v": "YrApyckJTJI",
+   "band": "Angelus Apatrida",
+   "song": "Blood on the Snow",
+   "date": "2026-12-24",
+   "n": 2
+  },
+  {
+   "v": "bhrg62OPoMY",
+   "band": "Ekulu",
+   "song": "Proven Wrong",
+   "date": "2026-12-24",
+   "n": 3
+  }
+ ],
+ "ratings": {},
+ "vault_vote": []
 }
