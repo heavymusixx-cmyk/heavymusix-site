@@ -12,7 +12,7 @@ AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "evening")
 key = f"{now.date().isoformat()}-{slot}"
-if slot not in ("morning", "evening"):
+if slot not in ("morning", "evening", "special"):   # "special": an extra post the owner asks for by hand
     print("Shorts go up with the morning and evening posts only."); sys.exit(0)
 raw = os.environ.get("YT_TOKEN", "").strip()
 if not raw:
