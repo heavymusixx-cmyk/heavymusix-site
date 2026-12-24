@@ -13,7 +13,12 @@ on:
     - cron: "41 17 * * *"   # 10:41 AM Arizona
     - cron: "41 2 * * *"    # 7:41 PM Arizona
     - cron: "41 21 * * *"   # 2:41 PM Arizona (afternoon backup)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Post a slot now (morning, afternoon or evening); empty = by the time of day"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -48,14 +53,16 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_SERVER_ID: ${{ secrets.DISCORD_SERVER_ID }}
-        run: python3 scripts/autopost.py
+          SLOT: ${{ inputs.slot }}
+        run: python3 scripts/autopost.py $SLOT
       - name: YouTube Shorts (morning and evening videos; owner Dec 19 and Dec 20, 2026)
         continue-on-error: true
         env:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          SLOT: ${{ inputs.slot }}
         run: |
           pip install --quiet google-api-python-client google-auth
-          python3 scripts/yt_short.py
+          python3 scripts/yt_short.py $SLOT
       - name: Remember what was posted
         if: always()
         run: |
