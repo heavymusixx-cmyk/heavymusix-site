@@ -2,6 +2,14 @@
  {
   "date": "2026-12-24",
   "changed": [
+   "News stories: the 'Listen to <band>' button now sits right under the headline, above the story picture, so on phones it shows in the first screen (was about 160px further down, below the fold)."
+  ],
+  "why": "Heavy asked to fix visit-to-Play and said 'You decide' (Dec 24, 2026). Only the order changed; same button, same look.",
+  "undo": "In scripts/build_pages.py story template, move the playband <div class=\"btns\"> line back below the <img class=\"storyart\"> line and rebuild"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
    "radio.js (v101): the radio now also counts every 5 minutes of listening (anonymous event listen-5min/<n>), not just every full half hour",
    "scripts/visitor_stats.py: listening hours use the 5-minute count when it's larger"
   ],
