@@ -2,7 +2,7 @@
 
 **Guest pitches on hold (owner, Dec 22, 2026: "I'm not ready to pitch").** No email, robot or task offers Heavy as a guest, interview, quote or call until he says he's ready. Pitch the site instead (see "hold" in social/media_outreach.json).
 
-**Outdated line in older task instructions (Heavy, Dec 24, 2026):** some scheduled tasks still say "Phil Anselmo never featured" or "no Pantera/Down spotlight". That rule is gone: follow "Pantera and Down" below, which treats them and Phil Anselmo like any other band.
+**Outdated line in older task instructions (Heavy, Dec 24, 2026):** some scheduled tasks still say "Phil Anselmo never featured" or "no Pantera/Down spotlight". Follow "Pantera and Down" below instead: both bands play and get covered like any other band, but no content is about Phil himself.
 
 The owner's public name is "Heavy". Never put his real name anywhere: site, code comments, commit messages.
 
@@ -81,7 +81,7 @@ No AI-generated music anywhere on HeavyMusix: not in HeavyMusix Radio, the Radio
 
 HeavyMusix welcomes everyone with metal blood, so it never carries real hate. Robots never queue, feature, write up or build a page for a band tied to racism or hate: NSBM (National Socialist black metal) and other neo-Nazi or white-power bands, bands on known NSBM or hate-scene labels and distros, bands whose lyrics, names, logos or artwork push racism, Nazi symbols or violence against people for their race, religion, ethnicity or who they are, or bands whose members are shown by reliable sources to be active in hate groups. If one is found, flag it to the owner (clear evidence or only a suspicion) and he decides; never pull a band on your own. **Allowed:** anti-religion, satanic, occult, gore and shock themes (criticizing or shocking religion is metal tradition, not hate). Jokes and site copy never mock anyone for race, religion, ethnicity, sex or disability.
 
-**Pantera and Down (Heavy, Dec 24, 2026: "add pantera and down. Phil story is ignored. Not true of his intentions"; replaces the Dec 14 rule).** Both are on HeavyMusix Radio like any other band, the auto-add robot includes them, and Phil Anselmo may be featured like any other artist (talk breaks, clips, news). The 2016 incident is not brought up in our copy, and we make no claims about it either way (We say only what's true).
+**Pantera and Down (Heavy, Dec 24, 2026: "add pantera and down. Phil story is ignored. Not true of his intentions" and "Don't talk about phil directly"; replaces the Dec 14 rule).** Both bands are on HeavyMusix Radio like any other band, the auto-add robot includes them, and their songs, band pages, news and history run normally, about the BANDS. Never make content about Phil Anselmo himself: no spotlights, talk breaks, clips or posts centered on him. The 2016 incident is never brought up, and we make no claims about it either way.
 
 ## New songs for review: 3 a day (owner, Dec 16, 2026: "Three songs a day to me would be great")
 
