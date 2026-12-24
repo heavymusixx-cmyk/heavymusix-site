@@ -314,7 +314,7 @@ def _w_vinfo(r):
     out = {"w": place}
     if v and v.get("address"):
         out["a"] = (f'{v["address"]}, {v["city"]}, AZ {v.get("zip", "")}'.strip() if place.endswith(", AZ") else v["address"])
-        for k, kk in (("phone", "p"), ("kids", "k"), ("community", "c")):
+        for k, kk in (("phone", "p"), ("kids", "k"), ("community", "c"), ("merch", "m")):
             if v.get(k):
                 out[kk] = v[k]
     if r.get("age"):

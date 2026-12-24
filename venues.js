@@ -5,6 +5,8 @@
   Key = the venue name exactly as written in shows.js. Phone "" = the venue publishes none we could confirm.
   community = the tribal nation whose land the venue is on (owner, Dec 9, 2026): shows stay under the nearest city
   fans know, with the community's official name shown beside it. Casino and resort venues on tribal land added Dec 10, 2026.
+  merch = "Bands keep 100% of their merch" ONLY when confirmed on two sources: the venue's own stated policy, or a no-merch-cut
+  pledge list (UMAW Raise the Bar, Live Nation's US clubs policy) plus one more (Heavy, Dec 24, 2026: fair venues help bands get paid).
   kids = the venue's own age rules for younger fans (owner, Dec 20, 2026: age limits help fans plan), from the venue's own site
   or its official ticket seller, checked Dec 20, 2026 (Nile: theniletheater.com; Marquee: marqueetheatreaz.com/faq; Van Buren:
   its Ticketmaster venue page; Crescent: crescentphx.com/faq). A show's own age limit ("age" in shows.js) always wins.
@@ -48,7 +50,8 @@ function venueDetails(name, show){
   // Address, phone and Directions sit behind one tap (owner, Dec 1, 2026: shorter pages)
   return '<details class="vdet"><summary>Club info</summary><span class="vname">' + e(name) + '</span><span class="vaddr">' + e(full.trim()) + '</span>' +
     (v.community ? '<span class="vaddr vcomm">On ' + e(v.community) + ' land</span>' : '') +
-    (v.kids ? '<span class="vaddr vkids">Ages: ' + e(v.kids) + '</span>' : '') + '<span class="vlinks">' +
+    (v.kids ? '<span class="vaddr vkids">Ages: ' + e(v.kids) + '</span>' : '') +
+    (v.merch ? '<span class="vaddr vkids">Merch: ' + e(v.merch) + '</span>' : '') + '<span class="vlinks">' +
     (v.phone ? '<a class="vcall" href="tel:+1' + v.phone.replace(/\D/g, "") + '" aria-label="Call ' + e(name) + ' at ' + e(v.phone) + '">&#9742;&#xFE0E; ' + e(v.phone) + '</a>' : '') +
     '<a class="vdir" href="' + maps + '" target="_blank" rel="noopener" aria-label="Directions to ' + e(name) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>' + cal +
     '</span></details>';
@@ -67,6 +70,7 @@ function clubInfo(venue, bands, date, info){
   return '<details class="vdet"><summary>Club info</summary><span class="vname">' + e(venue) + '</span><span class="vaddr">' + e(info.a || info.w || "") + '</span>' +
     (info.c ? '<span class="vaddr vcomm">On ' + e(info.c) + ' land</span>' : '') +
     (info.k ? '<span class="vaddr vkids">Ages: ' + e(info.k) + '</span>' : '') +
+    (info.m ? '<span class="vaddr vkids">Merch: ' + e(info.m) + '</span>' : '') +
     (info.a ? '' : '<span class="vaddr vnote">We haven\'t checked this club\'s address and phone yet. The map finds it for you.</span>') +
     '<span class="vlinks">' + (info.p ? '<a class="vcall" href="tel:' + e(String(info.p).replace(/[^0-9+]/g, "").replace(/^(\d{10})$/, "+1$1")) + '" aria-label="Call ' + e(venue) + ' at ' + e(info.p) + '">&#9742;&#xFE0E; ' + e(info.p) + '</a>' : '') +
     '<a class="vdir" href="' + dir + '" target="_blank" rel="noopener" aria-label="' + (info.a ? 'Directions to ' : 'Find ') + e(venue) + ' (opens Google Maps in a new tab)">&#10148;&#xFE0E; ' + (info.a ? 'Directions' : 'Map') + '</a>' + cal + '</span></details>';

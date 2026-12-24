@@ -529,6 +529,7 @@ def venue_html(name, show=None):
             if v.get("phone") else "")
     comm = f'<span class="vaddr vcomm">On {esc(v["community"])} land</span>' if v.get("community") else ""
     comm += f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
+    comm += f'<span class="vaddr vkids">Merch: {esc(v["merch"])}</span>' if v.get("merch") else ""   # Fair venue (Dec 24, 2026)
     return (f'<details class="vdet"><summary>Club info</summary><span class="vname">{esc(name)}</span><span class="vaddr">{esc(full)}</span>{comm}<span class="vlinks">{call}'
             f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(name)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
 
@@ -553,6 +554,7 @@ def world_venue_html(venue, place, show):
         call = (f'<a class="vcall" href="tel:{esc(re.sub(r"[^0-9+]", "", v["phone"]))}" aria-label="Call {esc(venue)} at {esc(v["phone"])}">&#9742;&#xFE0E; {esc(v["phone"])}</a>'
                 if v.get("phone") else "")
         kids = f'<span class="vaddr vkids">Ages: {esc(v["kids"])}</span>' if v.get("kids") else ""
+        kids += f'<span class="vaddr vkids">Merch: {esc(v["merch"])}</span>' if v.get("merch") else ""   # Fair venue (Dec 24, 2026)
         return (f'<details class="vdet"><summary>Club info</summary><span class="vname">{esc(venue)}</span><span class="vaddr">{esc(full)}</span>{kids}<span class="vlinks">{call}'
                 f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Directions to {esc(venue)} (opens Google Maps in a new tab)">&#10148;&#xFE0E; Directions</a>{cal}</span></details>')
     maps = "https://www.google.com/maps/search/?api=1&query=" + quote(f"{venue}, {place}", safe="")
