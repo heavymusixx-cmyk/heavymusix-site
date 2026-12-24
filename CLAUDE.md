@@ -2,6 +2,8 @@
 
 **Guest pitches on hold (owner, Dec 22, 2026: "I'm not ready to pitch").** No email, robot or task offers Heavy as a guest, interview, quote or call until he says he's ready. Pitch the site instead (see "hold" in social/media_outreach.json).
 
+**Outdated line in older task instructions (Heavy, Dec 24, 2026):** some scheduled tasks still say "Phil Anselmo never featured" or "no Pantera/Down spotlight". That rule is gone: follow "Pantera and Down" below, which treats them and Phil Anselmo like any other band.
+
 The owner's public name is "Heavy". Never put his real name anywhere: site, code comments, commit messages.
 
 ## Site quality standard (always)
