@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-24",
+    "run": "midday",
+    "stories_added": [],
+    "skipped": [
+      {
+        "item": "Etsy, Reddit, LegalShield, Bandsintown, Search Console, bounce notices, mailing-service receipts and the tax-pro thread",
+        "why": "Not press releases. No new label or PR releases arrived since the Dec 23 afternoon run (Christmas Eve)."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Heavy Psych Sounds Fest Switzerland 2027, June 11-12, Basel and Martigny (Heavy Psych Sounds, Dec 23)",
+        "why": "Basel's tourism calendar lists the fest on the 11th and 12th, but the page cuts off before the month, year and lineup, and the Martigny venue page still shows an older edition. Not enough for a second source yet; retry tomorrow."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds, new album spring 2027 (Heavy Psych Sounds, Dec 22)",
+        "why": "Still nothing on the band's own channels or in independent press; retry tomorrow."
+      },
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4 (Heavy Psych Sounds Booking)",
+        "why": "Still not on the band's site or in independent press; retry tomorrow."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: no stories ran this run."
+    ]
+  },
+  {
     "date": "2026-12-23",
     "run": "afternoon",
     "stories_added": [],
