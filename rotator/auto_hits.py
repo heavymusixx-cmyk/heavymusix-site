@@ -9,8 +9,7 @@ This is the ONE robot allowed to add songs straight into HeavyMusix Radio. It on
   2. the most-played songs (YouTube Music's "top songs", ordered by plays) of the well-known bands in BIG_BANDS,
      the bands with the fewest songs on the radio first, at most one new song per band per day.
 Never: a song or band Heavy removed (remove_queue.json), a song he already passed on in his review playlist
-(add_queue.json history), anything already on the radio, Pantera or Down (Phil Anselmo is never featured; Heavy
-adds those himself), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
+(add_queue.json history), anything already on the radio, Linkin Park (blocked by Heavy), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
 players; Heavy reviews every one later through the daily song check (Love/Good/OK/Maybe/Hate) and Hate takes it off.
 
 Every add is logged in add_queue.json with status "auto_added", src "Auto: most streamed" and the date.
@@ -30,7 +29,7 @@ FEED = os.path.join(HERE, "scout_feed.json")
 COUNT = os.path.join(HERE, "auto_added_today.txt")
 SRC = "Auto: most streamed"
 PER_BAND_TARGET = 8          # stop adding a band's hits once it has this many songs on the radio
-SKIP = {norm(b) for b in ("Pantera", "Down", "Linkin Park")}
+SKIP = {norm(b) for b in ("Linkin Park",)}   # blocked by Heavy, Nov 24, 2026
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",
@@ -39,7 +38,7 @@ BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "
     "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Rob Zombie", "White Zombie", "Deftones",
     "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth", "Ministry",
     "Fear Factory", "Children Of Bodom", "Nightwish", "Behemoth", "Cannibal Corpse", "Death", "King Diamond",
-    "Mercyful Fate", "Venom", "Overkill", "Accept", "Saxon",
+    "Mercyful Fate", "Venom", "Overkill", "Accept", "Saxon", "Pantera", "Down",   # Pantera and Down: Heavy, Dec 24, 2026
 ]
 
 
