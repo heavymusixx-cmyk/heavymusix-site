@@ -9105,7 +9105,9 @@
   "tour_checked": "2026-12-02",
   "country_checked": "2026-12-02",
   "official": "https://www.blacksabbath.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "blacksabbath",
+  "ig_ok": true
  },
  "angelus-apatrida": {
   "name": "Angelus Apatrida",
@@ -24316,7 +24318,9 @@
   "country_checked": "2026-12-02",
   "official": "https://www.ironmaiden.com",
   "official_ok": true,
-  "lineups_checked": "2026-12-05"
+  "lineups_checked": "2026-12-05",
+  "ig": "ironmaiden",
+  "ig_ok": true
  },
  "vader": {
   "name": "Vader",

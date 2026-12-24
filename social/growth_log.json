@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-23",
+  "change": "Band tags: Iron Maiden (@ironmaiden) and Black Sabbath (@blacksabbath) added to show/bands.json with ig_ok, so the Dec 24 and Dec 25 Iron Maiden posts and the Dec 29 Cozy Powell / Black Sabbath post @mention the band on Instagram.",
+  "why": "Tagged posts can be seen and reshared by the band's own followers; we have 3 big-name posts in the next week about these bands. Each handle confirmed on two independent sources (Iron Maiden: rockcelebrities.net and melodicmag.com, both linking/citing @ironmaiden posts; Black Sabbath: iheart.com and gigwise.com embeds from @blacksabbath). Decision test: true, free, good for bands, fans and us.",
+  "numbers": "Instagram 17 followers; Instagram Reels 8-36 views each Dec 21-23.",
+  "undo": "Remove ig/ig_ok from iron-maiden and black-sabbath in show/bands.json.",
+  "check_next": "Dec 30: views and reach of the Dec 24/25 Iron Maiden Reels vs the Dec 21-23 Reel average (about 23 views)."
+ },
+ {
+  "date": "2026-12-23",
   "change": "History posts about a band on HeavyMusix Radio now link to that band's page (Listen box plays the band) instead of today/ (scripts/social_plan.py _band_page). Tue Dec 29 evening hand-written in queue.json: Cozy Powell (Black Sabbath, Rainbow) born Dec 29, 1947, linking to the Black Sabbath page; it would have fallen back to the radio promo. Health check: the afternoon post's missing Instagram is no longer reported as a problem (afternoons skip Instagram on purpose); closes the false alarm in issue #18.",
   "why": "Weakest step is visitor -> Play: 63 visitors Dec 20-22 gave 1 play tap, 0 listening hours, 0 sign-up clicks. People land on the page the post was about (Leaves' Eyes story: 3 YouTube visitors), so that page must offer the music (message match: Mailchimp, Leadpages; radio guides: Pro Radio, Zeno.fm). Decision test: free, true, good for bands (their page), fans (one tap to their music) and us (listeners). Facts: Louder and Songfacts.",
   "numbers": "Baseline Dec 20-22: play_taps 1 per ~63 visitors; listening hours 0; history posts 278 views each (scorecard 14 days).",
