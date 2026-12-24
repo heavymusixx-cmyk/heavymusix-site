@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-24",
+  "change": "Weekly long YouTube video 'This week in metal' (scripts/yt_weekly.py): Sunday evenings, instead of that evening's Short, the week's news and history clips are stitched into one landscape video whose description has a clickable link to every band page and story.",
+  "why": "Heavy's first goal (100 radio listening hours a week). YouTube is our biggest reach (~500 views a Short) but Shorts links aren't clickable; long-video description links are, and Shorts can point to the long video with YouTube's related-video link (YouTube Creator blog). Decision test: legal (our own clips, credited CC music), free, aims at listeners.",
+  "number": "visitors from utm_campaign=weekly and play taps on the pages it links",
+  "check": "2027-01-10",
+  "undo": "Delete the Sunday branch at the top of scripts/yt_short.py"
+ },
+ {
   "date": "2026-12-23",
   "change": "Band tags: Iron Maiden (@ironmaiden) and Black Sabbath (@blacksabbath) added to show/bands.json with ig_ok, so the Dec 24 and Dec 25 Iron Maiden posts and the Dec 29 Cozy Powell / Black Sabbath post @mention the band on Instagram.",
   "why": "Tagged posts can be seen and reshared by the band's own followers; we have 3 big-name posts in the next week about these bands. Each handle confirmed on two independent sources (Iron Maiden: rockcelebrities.net and melodicmag.com, both linking/citing @ironmaiden posts; Black Sabbath: iheart.com and gigwise.com embeds from @blacksabbath). Decision test: true, free, good for bands, fans and us.",

@@ -17,6 +17,12 @@ if slot not in ("morning", "evening", "special"):   # "special": an extra post t
 raw = os.environ.get("YT_TOKEN", "").strip()
 if not raw:
     print("No YT_TOKEN; skipping Shorts."); sys.exit(0)
+if slot == "evening" and now.weekday() == 6:
+    # Dec 24, 2026 (first goal: 100 listening hours a week): Sunday evening uploads the weekly long "This week in metal"
+    # video instead of a Short. Its description links are clickable (Shorts' aren't), and it uses the same daily upload
+    # allowance as the Short it replaces. The evening post still goes out everywhere else.
+    import subprocess
+    sys.exit(subprocess.call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "yt_weekly.py")]))
 posted = json.load(open("social/posted.json", encoding="utf-8")) if os.path.exists("social/posted.json") else {}
 entry = posted.get(key, {})
 video = f"social/cards/{key}.mp4"
