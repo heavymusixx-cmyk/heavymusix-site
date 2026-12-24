@@ -1,10 +1,10 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "missing_cities": [
-  "Rio de Janeiro, Brazil",
-  "Bergen, Norway",
-  "Reykjavík, Iceland",
+  "Rio de Janeiro, Brazil (Dec 23, 2026: 1 checked show, System of a Down + Faith No More at Maracanã Jan 15; leads: Hellripper Jan 14 at Experience Music, Alcest Feb 19 at Teatro Rival, Angra Apr 30 at Vivo Rio, just past 120 days)",
+  "Bergen, Norway (Dec 23, 2026: no metal shows in the next 120 days; Harakiri for the Sky Apr 28 at Kulturhuset and Beyond The Gates Jul 28-31 at Grieghallen come later)",
+  "Reykjavík, Iceland (Dec 23, 2026: no touring metal shows found in the next 120 days; Gaukurinn hosts the local scene)",
   "Rome, Italy",
   "Athens, Greece",
   "Istanbul, Turkey",
@@ -19,7 +19,8 @@
   "Tel Aviv, Israel",
   "Tilburg, Netherlands (013, Roadburn's host club)",
   "Katowice, Poland (Spodek, Maniac Festival host; metal tours route through Poland)",
-  "Padova, Italy (Hall: Anthrax, Kerry King, Sacred Reich Mar 27, 2027 lead; confirm venue name)"
+  "Padova, Italy (Hall: Anthrax, Kerry King, Sacred Reich Mar 27, 2027 lead; confirm venue name)",
+  "Birmingham, UK (birthplace of heavy metal; O2 Institute, The Asylum and Hare & Hounds host touring metal bands)"
  ],
  "thin_countries": [
   "Finland (2 cities: metal's home turf; add Tampere, Turku, Oulu, Helsinki clubs)",
@@ -66,7 +67,7 @@
     "Griffin",
     "Copa Room (Tuscany Suites)"
    ],
-   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom). Dec 22, 2026: +1 checked (thrown, Guilt Trip, Psycho-Frame, Fromjoy, Mar 25 at The Portal at AREA15, 18+, on AREA15's own page plus press; Las Vegas now 18). Backstage Bar & Billiards' official ticket page is still stale, and no second source yet for As I Lay Dying Mar 4, Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26, Dopethrone Jan 13 or Life of Agony Mar 9. Next: Bizarre Bar, Swan Dive, Sinwave, Count's Vamp'd, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room own calendars."
+   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom). Dec 22, 2026: +1 checked (thrown, Guilt Trip, Psycho-Frame, Fromjoy, Mar 25 at The Portal at AREA15, 18+, on AREA15's own page plus press; Las Vegas now 18). Backstage Bar & Billiards' official ticket page is still stale, and no second source yet for As I Lay Dying Mar 4, Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26, Dopethrone Jan 13 or Life of Agony Mar 9. Next: Bizarre Bar, Swan Dive, Sinwave, Count's Vamp'd, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room own calendars. Dec 23, 2026: +2 checked (Dopethrone, Conjurer, Armed For Apocalypse Jan 13 at The Usual Place, on Lambgoat plus The Mosh Network; Life of Agony with Murphy's Law Mar 9 at Swan Dive, on the band's own site, which settles the Swan Dive vs Sinwave question; Las Vegas now 20). Mötley Crüe 'Mar 3' on an aggregator is wrong: the band's residency is Mar 19-Apr 3 only. As I Lay Dying's own events page lists nothing yet, so Mar 4 at Backstage stays out. Bizarre Bar and Count's Vamp'd show no listed upcoming touring shows. Swan Dive's two sites give different addresses (1301 vs 1412 S Main St): club info left out until settled. Still to check: Sinwave, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room, Backstage Bar & Billiards' own calendar; leads without a second source: Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26 (Golden Nugget), The Body Mar 7 (Swan Dive)."
   }
  ],
  "clubs": {
@@ -120,6 +121,43 @@
    "Terminal West",
    "Variety Playhouse",
    "The Earl"
+  ],
+  "Las Vegas, NV": [
+   "The Usual Place",
+   "Swan Dive",
+   "Bizarre Bar",
+   "Backstage Bar & Billiards",
+   "Sinwave",
+   "Count's Vamp'd",
+   "Fremont Country Club",
+   "House of Blues Las Vegas",
+   "Brooklyn Bowl Las Vegas",
+   "The Portal at AREA15",
+   "The Theater at Virgin Hotels",
+   "24 Oxford",
+   "PH Live",
+   "BleauLive Theater at Fontainebleau",
+   "The Pearl",
+   "Griffin",
+   "Copa Room"
+  ],
+  "Rio de Janeiro, Brazil": [
+   "Circo Voador",
+   "Sacadura 154",
+   "Teatro Rival",
+   "Vivo Rio",
+   "Qualistage",
+   "Experience Music"
+  ],
+  "Bergen, Norway": [
+   "USF Verftet",
+   "Kulturhuset i Bergen",
+   "Hulen",
+   "Grieghallen (Beyond The Gates)"
+  ],
+  "Reykjavík, Iceland": [
+   "Gaukurinn",
+   "Harpa (Silfurberg)"
   ]
  }
 }

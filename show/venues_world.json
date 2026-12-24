@@ -35,5 +35,40 @@
    "https://huxleysneuewelt.de/en/?p=6341",
    "https://www.berlin.de/en/tickets/search/venues/huxleys-neue-welt-04aba3bd-d3df-4723-974d-2190d632b3ec/"
   ]
+ },
+ "Summit Music Hall | Denver, CO": {
+  "address": "1902 Blake St, Denver, CO 80202",
+  "phone": "(303) 487-0111",
+  "src": [
+   "https://www.summitdenver.com/accessibility",
+   "https://startpage.mapquest.com/us/colorado/summit-music-hall-613437790",
+   "https://concerts.consequence.net/venues/summit-music-hall"
+  ]
+ },
+ "The Wiltern | Los Angeles, CA": {
+  "address": "3790 Wilshire Blvd, Los Angeles, CA 90010",
+  "phone": "(213) 388-1400",
+  "kids": "Guests of any age, including children, need a ticket.",
+  "src": [
+   "https://www.wiltern.com/visit",
+   "https://www.mapquest.com/us/california/the-wiltern-10746724"
+  ]
+ },
+ "Irving Plaza | New York, NY": {
+  "address": "17 Irving Place, New York, NY 10003",
+  "phone": "(212) 777-6800",
+  "kids": "Age limits vary by show and are posted on the venue's calendar; a show with no age limit listed is all ages. Everyone 3 and older needs a ticket, and the venue asks that children wear ear protection.",
+  "src": [
+   "https://www.irvingplaza.com/visit",
+   "https://www.timeout.com/newyork/music/venues/irving-plaza"
+  ]
+ },
+ "The Colosseum at Caesars Palace | Las Vegas, NV": {
+  "address": "3570 Las Vegas Blvd South, Las Vegas, NV 89109",
+  "kids": "The venue lists itself as all ages.",
+  "src": [
+   "https://www.caesars.com/caesars-palace/shows/the-colosseum",
+   "https://en.wikipedia.com/wiki/Colosseum_at_Caesars_Palace"
+  ]
  }
 }

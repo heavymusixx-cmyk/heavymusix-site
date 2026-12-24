@@ -8,7 +8,7 @@
    "city": "Seattle, WA",
    "src": [
     "https://www.showboxpresents.com/events/detail/1191992",
-    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+    "https://lambgoat.com/news/55009/high-on-fire-announce-fallwinter-shows/comments/"
    ],
    "ok": true
   },
@@ -19,29 +19,95 @@
    "city": "Los Angeles, CA",
    "src": [
     "https://blabbermouth.net/news/neurosis-announces-new-2026-and-2027-tour-dates-in-support-of-first-new-album-in-a-decade",
-    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+    "https://concerts.consequence.net/articles/neurosis-2026-2027-us-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-02",
+   "bands": "Conjurer, Armed For Apocalypse",
+   "venue": "Substation",
+   "city": "Seattle, WA",
+   "src": [
+    "https://themosh.net/conjurer-2027-us-tour-armed-for-apocalypse/",
+    "https://chaoszine.net/conjurer-announce-us-headline-shows-armed-for-apocalypse/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-09",
+   "bands": "Dopethrone, Conjurer, Armed For Apocalypse",
+   "venue": "The Ritz",
+   "city": "San Jose, CA",
+   "src": [
+    "https://lambgoat.com/news/55453/dopethrone-announce-2027-us-tour-with-conjurer--16--and-armed-for-apocalypse",
+    "https://themosh.net/conjurer-2027-us-tour-armed-for-apocalypse/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-13",
+   "bands": "Dopethrone, Conjurer, Armed For Apocalypse",
+   "venue": "The Usual Place",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://lambgoat.com/news/55453/dopethrone-announce-2027-us-tour-with-conjurer--16--and-armed-for-apocalypse",
+    "https://themosh.net/conjurer-2027-us-tour-armed-for-apocalypse/"
    ],
    "ok": true
   },
   {
    "d": "2027-01-15",
-   "bands": "Obituary, Horrendous",
+   "bands": "Obituary, Horrendous, Westnyle",
    "venue": "Saint Vitus",
    "city": "Brooklyn, NY",
    "src": [
-    "https://season-of-mist.com/live",
-    "https://songkick.com/concerts/43537887-obituary-at-saint-vitus-bar"
+    "https://www.season-of-mist.com/news/horrendous-2026-12-16/",
+    "https://chaoszine.net/obituary-expand-brooklyn-residency-with-additional-show/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-15",
+   "bands": "Dopethrone, Conjurer, -(16)-",
+   "venue": "Zebulon",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://lambgoat.com/news/55453/dopethrone-announce-2027-us-tour-with-conjurer--16--and-armed-for-apocalypse",
+    "https://themosh.net/conjurer-2027-us-tour-armed-for-apocalypse/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-15",
+   "bands": "System of a Down, Faith No More",
+   "venue": "Estádio do Maracanã",
+   "city": "Rio de Janeiro, Brazil",
+   "src": [
+    "https://riotimesonline.com/system-of-a-down-and-faith-no-more-in-rio-2027-maracana-ticket-guide",
+    "https://ncnews.com.br/?p=34439"
    ],
    "ok": true
   },
   {
    "d": "2027-01-16",
-   "bands": "Obituary, Horrendous",
+   "bands": "Obituary, Horrendous, High Command",
    "venue": "Saint Vitus",
    "city": "Brooklyn, NY",
    "src": [
-    "https://season-of-mist.com/live",
-    "https://songkick.com/concerts/43537888-obituary-at-saint-vitus-bar"
+    "https://www.season-of-mist.com/news/horrendous-2026-12-16/",
+    "https://chaoszine.net/obituary-expand-brooklyn-residency-with-additional-show/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-17",
+   "bands": "Dopethrone, -(16)-, Armed For Apocalypse",
+   "venue": "Soda Bar",
+   "city": "San Diego, CA",
+   "src": [
+    "https://lambgoat.com/news/55453/dopethrone-announce-2027-us-tour-with-conjurer--16--and-armed-for-apocalypse",
+    "https://metalanarchy.com/2026/10/14/dopethrone-announce-2027-u-s-tour-with-conjurer-16-and-armed-for-apocalypse/"
    ],
    "ok": true
   },
@@ -51,8 +117,8 @@
    "venue": "Metro",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
-    "https://lambgoat.com/news/55210"
+    "https://lambgoat.com/news/55210",
+    "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
    ],
    "ok": true
   },
@@ -291,6 +357,17 @@
   },
   {
    "d": "2027-02-23",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "Cornerstone",
+   "city": "Berkeley, CA",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-23",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "Catacombs at TSDMAAC",
    "city": "Detroit, MI",
@@ -312,6 +389,17 @@
    "ok": true
   },
   {
+   "d": "2027-02-24",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "The Ritz",
+   "city": "San Jose, CA",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-25",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Roseland Theater",
@@ -329,6 +417,17 @@
    "src": [
     "https://themusicuniverse.com/uriah-heep-announces-north-american-farewell-tour-dates/",
     "https://www.axs.com/uk/venues/128070"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-26",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "Star Theater",
+   "city": "Portland, OR",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
    ],
    "ok": true
   },
@@ -383,6 +482,17 @@
    "city": "Vancouver, BC",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-28",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "Airport Tavern",
+   "city": "Tacoma, WA",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
    ],
    "ok": true
   },
@@ -540,6 +650,17 @@
   },
   {
    "d": "2027-03-06",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "The Federal",
+   "city": "Denver, CO",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
    "bands": "Firewind, Powerglove",
    "venue": "1720",
    "city": "Los Angeles, CA",
@@ -622,6 +743,17 @@
    "src": [
     "https://www.jambase.com/show/northlane-summit-music-hall-20270309",
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Life of Agony, Murphy's Law",
+   "venue": "Swan Dive",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://www.lifeofagony.com/",
+    "https://metalinjection.net/tour-dates/life-of-agony-us-tour-dates-2027"
    ],
    "ok": true
   },
@@ -936,7 +1068,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-19",
@@ -970,7 +1103,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-20",
@@ -1137,7 +1271,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-24",
@@ -1215,7 +1350,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-26",
@@ -1281,7 +1417,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-28",
@@ -1359,7 +1496,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-03-31",
@@ -1403,7 +1541,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-04-02",
@@ -1459,7 +1598,8 @@
     "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
     "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
    ],
-   "ok": true
+   "ok": true,
+   "age": "All ages"
   },
   {
    "d": "2027-04-03",
