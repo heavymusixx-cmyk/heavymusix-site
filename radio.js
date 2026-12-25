@@ -183,6 +183,23 @@
       }
     });
   })();
+  /* Phones pause YouTube when the fan locks the screen or switches apps, but Heavy's talk breaks (our own audio) kept
+     going, so the show ran ahead and then stalled on the next song (Heavy, Dec 25, 2026: "Does show end too? Can we sync
+     the two?"). Now the talk break pauses with the page and both pick up together when the fan comes back. */
+  if (!POPOUT) (function(){
+    var held = false;
+    document.addEventListener('visibilitychange', function(){
+      if (!isPhone()) return;
+      if (document.hidden){
+        held = false;
+        if (djPlaying()){ held = true; djAudio.pause(); }
+        return;
+      }
+      if (held){ held = false; var p = djAudio.play(); if (p && p.catch) p.catch(function(){}); return; }
+      // A talk break that ended while the page was hidden leaves the next song cued: start it now.
+      try { if (mode && mode.kind === 'episode' && !djPlaying() && player && player.getPlayerState() === 5){ player.playVideo(); checkStarted(); } } catch (x) {}
+    });
+  })();
 
   function dock(){ return document.getElementById('hmx-dock'); }
   /* The player box counts as "on" only once the fan has pressed play (a warmed-up box waits off screen). */

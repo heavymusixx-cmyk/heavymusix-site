@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-25",
+  "changed": [
+   "radio.js v102: on phones, Heavy's Radio Show talk breaks now pause when the screen locks or the fan switches apps (YouTube already pauses there) and pick up together with the songs when the fan comes back; a song left waiting after a talk break starts on return."
+  ],
+  "why": "Heavy asked (Dec 25, 2026): 'if someone scrolled away music stops. Does show end too? Can we sync the two?' Fix, not design. Ready for when the first episode goes live (all 5 still need voice).",
+  "undo": "Remove the 'if (!POPOUT)' visibilitychange block after the pop-out one in radio.js and bump ?v=."
+ },
+ {
   "date": "2026-12-24",
   "changed": [
    "Daily tips (home and series pages) end with: 'Free from HeavyMusix: bands never pay to be heard here, and we'll always show you the fair way.'",
