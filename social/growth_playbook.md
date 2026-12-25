@@ -14,6 +14,16 @@ Judge every change by site visits and email sign-ups, not likes.
   "on this day" history, a band most people haven't heard, an Arizona show worth going to.
 - **Original content only.** Accounts that mostly repost get pushed less. No other app's
   watermark on any video. Our own logo is fine.
+- **"Weird but true" metal life, once a week (Heavy's sister's idea, Dec 24, 2026; Claude's call).**
+  Fans DM-share odd, human stories about metal musicians (example: a Slayer singer raising
+  cattle on a Texas ranch). Make our OWN card instead of reposting a fan page: the fact in our
+  words, checked on two independent sources (fan pages and meme accounts never count), our own
+  art (no band photos), source named in the caption, and a real question ("Which metal musician
+  would you trust with your farm?"). About the band or musician's life, never gossip, health,
+  money trouble or anything that mocks them; never about Phil Anselmo. Fan-page posts may be
+  shared to our Story now and then (credited), never to the grid. Never repost other shops'
+  merch ads: that's free ad space for someone else (Decision test 7). Check sends and site
+  visits after 4 weeks; keep, fix or drop.
 - **The first second decides it.** Every platform shows a new video to a small test group
   first and stops pushing it if they swipe away. Hook on screen in the first ~0.5 s
   (make_reel.py and make_clip_hook.py already do this). Keep Reels/Shorts 15-30 s.
