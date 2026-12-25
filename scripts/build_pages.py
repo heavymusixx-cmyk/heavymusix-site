@@ -350,6 +350,7 @@ SOURCE_SITES = {
     "Tucson Weekly": "https://www.tucsonweekly.com/",
     "MetalTalk": "https://metaltalk.net/", "Illinois Entertainer": "https://illinoisentertainer.com/",
     "The Lumberjack": "https://jackcentral.org/",
+    "Mesa Legend": "https://mesalegend.com/",
 }
 
 
