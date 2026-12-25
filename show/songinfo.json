@@ -142,6 +142,11 @@
 "ok": true,
 "y": 2012
 },
+"1EBGWHbXAVM": {
+"al": "Empire of the Obscene",
+"ok": true,
+"y": 2008
+},
 "1J5sSE7rcmY": {
 "al": "Gallery of Suicide",
 "ok": true,
@@ -259,6 +264,11 @@
 "al": "Make Them Beg for Death",
 "chk": "2026-12-22",
 "y": 2023
+},
+"2y3IKTl0FgE": {
+"al": "Army of the Trees",
+"chk": "2026-12-25",
+"y": 2025
 },
 "32-Mkm2mDDk": {
 "al": "Chaos of Forms",
@@ -450,11 +460,6 @@
 "al": "Necropolis",
 "ok": true,
 "y": 2009
-},
-"5CSx0o7qAHs": {
-"al": "Onset of Putrefaction",
-"ok": true,
-"y": 1999
 },
 "5Masd5QqItM": {
 "al": "Exhibit B: The Human Condition",
@@ -665,6 +670,11 @@
 "al": "Ritual",
 "ok": true,
 "y": 2011
+},
+"8FTouNVWE20": {
+"al": "Aura of Decay",
+"ok": true,
+"y": 2026
 },
 "8JZonhoy7z4": {
 "al": "Moon Healer",
@@ -1024,6 +1034,11 @@
 "ok": true,
 "y": 2012
 },
+"D1ew46kp67g": {
+"al": "To Serve Man",
+"ok": true,
+"y": 2002
+},
 "D4Q9M66uop4": {
 "al": "Banner of Supremacy",
 "ok": true,
@@ -1273,6 +1288,9 @@
 "ok": true,
 "y": 2019
 },
+"G8vZqa_MS9A": {
+"miss": "2026-12-25"
+},
 "GCageMb_ZcU": {
 "al": "Planetary Duality",
 "ok": true,
@@ -1287,6 +1305,9 @@
 "al": "Reinventing the Steel",
 "ok": true,
 "y": 2000
+},
+"GLPlEUsgjJU": {
+"miss": "2026-12-25"
 },
 "Ge7gxWxisOc": {
 "al": "Epitaph",
@@ -1484,6 +1505,11 @@
 "ok": true,
 "y": 2023
 },
+"JKmmGegan64": {
+"al": "The Sickness",
+"chk": "2026-12-25",
+"y": 2000
+},
 "JLbkqGtvrhs": {
 "al": "Are You Kidding Me? No.",
 "ok": true,
@@ -1573,6 +1599,11 @@
 "al": "SO MUCH. too much.",
 "ok": true,
 "y": 2022
+},
+"KfMjQaKdxHU": {
+"al": "Aftermath",
+"ok": true,
+"y": 2023
 },
 "KoyZWThUnvc": {
 "al": "Extol",
@@ -1781,6 +1812,11 @@
 "al": "The Last Will and Testament",
 "ok": true,
 "y": 2024
+},
+"NfRvbpu1JNY": {
+"al": "XXXIII",
+"chk": "2026-12-25",
+"y": 2025
 },
 "NuiiLDuyq7o": {
 "al": "Slave Machine",
@@ -2257,6 +2293,11 @@
 "al": "Reign in Blood",
 "ok": true,
 "y": 1986
+},
+"TpLKNGM9vXM": {
+"al": "Got Your Six",
+"ok": true,
+"y": 2015
 },
 "Tv5yV_fFFbA": {
 "al": "Make Them Beg for Death",
@@ -2872,6 +2913,11 @@
 "ok": true,
 "y": 2014
 },
+"a38YHhzgHG8": {
+"al": "Extol",
+"ok": true,
+"y": 2013
+},
 "aAydVbloBLc": {
 "al": "Titans of Creation",
 "chk": "2026-12-09",
@@ -2897,6 +2943,11 @@
 "ok": true,
 "y": 1986
 },
+"ai2ATbYT3dE": {
+"al": "The Blueprint Dives",
+"ok": true,
+"y": 2005
+},
 "as1j4UbGHAo": {
 "al": "Megadeth",
 "ok": true,
@@ -2906,11 +2957,6 @@
 "al": "No Place for Disgrace",
 "ok": true,
 "y": 1988
-},
-"b0Qn3xsiML0": {
-"al": "Inhale. Do Not Breathe",
-"ok": true,
-"y": 2012
 },
 "b0hyL0aQg7c": {
 "al": "Wolverine Blues",
@@ -2992,6 +3038,11 @@
 "chk": "2026-12-10",
 "y": 2004
 },
+"c9Shom9OAls": {
+"al": "Oceanborn",
+"ok": true,
+"y": 1998
+},
 "cA7tB7TdJK8": {
 "al": "Clear",
 "chk": "2026-12-09",
@@ -3071,6 +3122,11 @@
 "al": "Quiescence",
 "ok": true,
 "y": 2022
+},
+"dKWfA9LCCOg": {
+"al": "Armored Bards",
+"ok": true,
+"y": 2010
 },
 "dLA4KLhe-e0": {
 "al": "Periphery II: This Time It’s Personal",
@@ -3221,6 +3277,9 @@
 "al": "Solitude in Madness",
 "ok": true,
 "y": 2020
+},
+"eZJkwjsEcRo": {
+"miss": "2026-12-25"
 },
 "ea5CNoYjiYY": {
 "al": "Blood Dynasty",
@@ -3455,6 +3514,11 @@
 "ok": true,
 "y": 1990
 },
+"hEuHDYPjIW0": {
+"al": "Mass Extinction (demo)",
+"ok": true,
+"y": 2020
+},
 "hG264kpxUsA": {
 "miss": "2026-12-09"
 },
@@ -3478,6 +3542,9 @@
 "ok": true,
 "y": 2012
 },
+"hVyciKFeT0o": {
+"miss": "2026-12-25"
+},
 "h_Pt0q2JWWk": {
 "al": "Echoes of the Soul",
 "ok": true,
@@ -3487,11 +3554,6 @@
 "al": "Micro",
 "ok": true,
 "y": 2019
-},
-"hpZCP4AOINE": {
-"al": "New Gods, New Masters",
-"ok": true,
-"y": 2025
 },
 "hv4lKJ0pdTg": {
 "al": "Fire Down Under",
@@ -3908,11 +3970,6 @@
 "ok": true,
 "y": 1999
 },
-"mVnvgCw1ELQ": {
-"al": "Moon Healer",
-"ok": true,
-"y": 2023
-},
 "mW7XuIpYTtc": {
 "al": "Akróasis",
 "ok": true,
@@ -4138,11 +4195,6 @@
 "ok": true,
 "y": 2023
 },
-"prWkwH-exz4": {
-"al": "Netherheaven",
-"ok": true,
-"y": 2022
-},
 "pvgR0yZpLrE": {
 "al": "Koloss",
 "ok": true,
@@ -4348,9 +4400,6 @@
 "ok": true,
 "y": 1989
 },
-"sONL6QUMR9E": {
-"miss": "2026-12-06"
-},
 "sRol89KtQ4s": {
 "al": "Escapegoat",
 "ok": true,
@@ -4430,11 +4479,6 @@
 "al": "Reign Supreme",
 "ok": true,
 "y": 2012
-},
-"t04LQ1wl6hk": {
-"al": "Moon Healer",
-"ok": true,
-"y": 2024
 },
 "t0KUzIZggIs": {
 "al": "Immutable",
@@ -4611,6 +4655,11 @@
 "ok": true,
 "y": 1995
 },
+"uukDRhlGhXI": {
+"al": "Army of the Trees",
+"ok": true,
+"y": 2025
+},
 "v0L0SCtOZKg": {
 "al": "Aura of Decay",
 "ok": true,
@@ -4693,6 +4742,11 @@
 "al": "Cloud Factory",
 "ok": true,
 "y": 2014
+},
+"w06chT1lEDs": {
+"al": "Army of the Trees",
+"ok": true,
+"y": 2025
 },
 "w5Q2EoR6Mtg": {
 "al": "Peace in Place",
@@ -4912,9 +4966,6 @@
 "ok": true,
 "y": 2015
 },
-"ysmRIgM9sko": {
-"miss": "2026-12-21"
-},
 "zD1jK3n7XI4": {
 "al": "The Book of Suffering: Tome II",
 "ok": true,
@@ -4950,6 +5001,11 @@
 "ok": true,
 "y": 2005
 },
+"zXDn0me5IvM": {
+"al": "Lowest Form",
+"chk": "2026-12-25",
+"y": 2027
+},
 "z_Ma8V_bH5k": {
 "al": "Aura of Decay",
 "ok": true,
@@ -4964,6 +5020,11 @@
 "al": "Magma",
 "ok": true,
 "y": 2016
+},
+"zhPx9QdzNpA": {
+"al": "ΚΕΦΑΛΗΞΘ",
+"chk": "2026-12-25",
+"y": 1992
 },
 "zhasTtlEoLs": {
 "al": "I Don't Trust Tomorrow (single)",
