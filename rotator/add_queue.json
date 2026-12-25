@@ -1268,9 +1268,145 @@
   {
    "band": "Praetor",
    "song": "The Spiral of Addiction",
-   "status": "queued",
+   "status": "already_there",
    "src": "Heavy's request, Dec 24, 2026 (saw their Spiral of Addiction tour story on Instagram). Lead single of their May 2, 2025 album; real band (Luxembourg/France, touring), no AI or hate flags found",
-   "week": "2026-12-20"
+   "week": "2026-12-20",
+   "videoId": "NCh-j4J3wms"
+  },
+  {
+   "band": "Motörhead",
+   "song": "Ace of Spades",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "wQchKv6OSQA",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "System Of A Down",
+   "song": "Chop Suey!",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "MlcJQYON2Go",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Tool",
+   "song": "Sober",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "DhMv5WVOli4",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Korn",
+   "song": "Freak On a Leash",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "ihgc5LQbjg8",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Rammstein",
+   "song": "Sonne (Single Version)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "NfRvbpu1JNY",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ghost",
+   "song": "Mary On A Cross",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "seJ83vfHoIU",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Avenged Sevenfold",
+   "song": "Dear God",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "53IHdiCabSc",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Disturbed",
+   "song": "Down with the Sickness",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "JKmmGegan64",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Five Finger Death Punch",
+   "song": "Wash It All Away",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "TpLKNGM9vXM",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Killswitch Engage",
+   "song": "My Curse",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "B4vTwppAfDg",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Rob Zombie",
+   "song": "Dragula",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "SOctyXxCm-4",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "White Zombie",
+   "song": "Thunder Kiss '65",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "_7CdugjjDfc",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ministry",
+   "song": "N.W.O.",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "zhPx9QdzNpA",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Children Of Bodom",
+   "song": "Are You Dead Yet?",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "VgZ9x76LrUs",
+   "date": "2026-12-25",
+   "status": "hit_added"
+  },
+  {
+   "band": "Nightwish",
+   "song": "Sleeping Sun",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "c9Shom9OAls",
+   "date": "2026-12-25",
+   "status": "hit_added"
   }
  ]
 }
