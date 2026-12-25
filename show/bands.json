@@ -1155,7 +1155,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -1384,11 +1384,6 @@
   ],
   "tour": [
    {
-    "d": "2026-12-12",
-    "city": "London, UK",
-    "venue": "The Dome"
-   },
-   {
     "d": "2027-03-02",
     "city": "Greenville, SC",
     "venue": "Radio Room"
@@ -1412,6 +1407,11 @@
     "d": "2027-03-07",
     "city": "Austin, TX",
     "venue": "Come and Take It Live"
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Albuquerque, NM",
+    "venue": "Sunshine Theater"
    },
    {
     "d": "2027-03-10",
@@ -1441,7 +1441,7 @@
    {
     "d": "2027-03-17",
     "city": "Roseville, CA",
-    "venue": "Goldfield Trading Post"
+    "venue": "Goldfield Roseville"
    },
    {
     "d": "2027-03-18",
@@ -1455,13 +1455,18 @@
    },
    {
     "d": "2027-03-20",
-    "city": "Los Angeles, CA",
+    "city": "West Hollywood, CA",
     "venue": "Whisky a Go Go"
    },
    {
     "d": "2027-03-21",
     "city": "San Diego, CA",
     "venue": "House of Blues"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Denver, CO",
+    "venue": "Oriental Theater"
    },
    {
     "d": "2027-03-25",
@@ -1476,12 +1481,17 @@
    {
     "d": "2027-03-27",
     "city": "Milwaukee, WI",
-    "venue": "The Rave"
+    "venue": "The Rave / Eagles Club"
    },
    {
     "d": "2027-03-28",
     "city": "Joliet, IL",
     "venue": "The Forge"
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Flint, MI",
+    "venue": "The Machine Shop"
    },
    {
     "d": "2027-03-31",
@@ -1515,7 +1525,7 @@
    },
    {
     "d": "2027-04-09",
-    "city": "Pittsburgh, PA",
+    "city": "New Kensington, PA",
     "venue": "Preserving Underground"
    },
    {
@@ -1529,7 +1539,7 @@
     "venue": "Tally Ho Theater"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://nile-official.com",
   "official_ok": true
@@ -3117,7 +3127,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -20034,6 +20044,16 @@
     "venue": "Colos-Saal"
    },
    {
+    "d": "2027-01-21",
+    "city": "Utrecht, Netherlands",
+    "venue": "TivoliVredenburg"
+   },
+   {
+    "d": "2027-01-22",
+    "city": "Dresden, Germany",
+    "venue": "Club Puschkin"
+   },
+   {
     "d": "2027-01-23",
     "city": "Dortmund, Germany",
     "venue": "Junkyard"
@@ -20044,6 +20064,16 @@
     "venue": "Lido"
    },
    {
+    "d": "2027-01-25",
+    "city": "Warsaw, Poland",
+    "venue": "Proxima"
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Ostrava, Czech Republic",
+    "venue": "Barrák Music Club"
+   },
+   {
     "d": "2027-01-27",
     "city": "Vienna, Austria",
     "venue": "Szene"
@@ -20052,6 +20082,131 @@
     "d": "2027-01-28",
     "city": "Salzburg, Austria",
     "venue": "Rockhouse"
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Frauenfeld, Switzerland",
+    "venue": "Eisenwerk"
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Geneva, Switzerland",
+    "venue": "Usine"
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Treviso, Italy",
+    "venue": "New Age"
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Rome, Italy",
+    "venue": "Orion"
+   },
+   {
+    "d": "2027-02-02",
+    "city": "Milan, Italy",
+    "venue": "Legend Club"
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Grenoble, France",
+    "venue": "L'Ilyade"
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Montpellier, France",
+    "venue": "Victoire 2"
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Barcelona, Spain",
+    "venue": "Wolf"
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Madrid, Spain",
+    "venue": "Revi Live"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Seville, Spain",
+    "venue": "Sala Custom"
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Lisbon, Portugal",
+    "venue": "República da Música"
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Porto, Portugal",
+    "venue": "Mouco"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pamplona, Spain",
+    "venue": "Totem"
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Toulouse, France",
+    "venue": "Le Rex"
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Angers, France",
+    "venue": "Le Chabada"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Paris, France",
+    "venue": "Petit Bain"
+   },
+   {
+    "d": "2027-02-15",
+    "city": "Southampton, UK",
+    "venue": "The Engine Rooms"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Birmingham, UK",
+    "venue": "O2 Institute"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Dublin, Ireland",
+    "venue": "Opium"
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Glasgow, UK",
+    "venue": "Slay"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Manchester, UK",
+    "venue": "Rebellion"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "London, UK",
+    "venue": "The Underworld"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Kortrijk, Belgium",
+    "venue": "DVG Club"
+   },
+   {
+    "d": "2027-02-22",
+    "city": "Nancy, France",
+    "venue": "L'Autre Canal"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Leeuwarden, Netherlands",
+    "venue": "Neushoorn"
    },
    {
     "d": "2027-02-24",
@@ -20074,7 +20229,7 @@
     "venue": "Feierwerk"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.realmofobscura.com/",
   "official_ok": true
@@ -22333,7 +22488,7 @@
     "venue": "Progresja"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://whitechapelband.com",
   "official_ok": true
@@ -23397,7 +23552,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.municipalwaste.net",
   "official_ok": true
@@ -24866,14 +25021,8 @@
     ]
    }
   ],
-  "tour": [
-   {
-    "d": "2027-01-08",
-    "city": "Zurich, Switzerland",
-    "venue": "Dynamo (Meh Suff! Winter-Festival)"
-   }
-  ],
-  "tour_checked": "2026-12-01",
+  "tour": [],
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.the-haunted.com",
   "official_ok": true
@@ -27758,7 +27907,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.facebook.com/sikthofficial",
   "official_ok": true
@@ -42799,155 +42948,3254 @@
   "name": "Praetor",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Luxembourg",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 15
+  "bio": "Praetor came together in Luxembourg in 2019, four friends from both sides of the French border with one mission: fast, sharp, old-school thrash. Their self-titled debut landed in February 2023 and pulled straight from the Bay Area playbook, all whiplash riffs, gang shouts and short, punchy songs. The Spiral of Addiction followed in May 2025, adding more melody and groove while digging into the grip of addiction, and they launched it with a release show at Rockhal in Esch-sur-Alzette. Since then they have hit stages from Portugal to the Czech Republic, proving a small country can still start a big pit.",
+  "songs": 15,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Praetor",
+    "y": 2023,
+    "rd": "2023-02-24",
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "The Spiral of Addiction",
+    "y": 2025,
+    "rd": "2025-05-02",
+    "m_tried": "2026-12-25"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official_tried": "2026-12-25"
  },
  "motörhead": {
   "name": "Motörhead",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "London",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Motörhead roared out of London in 1975 and never once turned the volume down. Founder Lemmy, with guitarist \"Fast\" Eddie Clarke and drummer Phil \"Philthy Animal\" Taylor, became the classic trio behind Overkill, Bomber and Ace of Spades, records that welded biker grit, punk speed and pure rock and roll into one loud, filthy roar. Lineups shifted through the 1980s, then Lemmy, guitarist Phil Campbell and drummer Mikkey Dee locked in as a trio for twenty more years of no-frills albums and relentless touring. Their last album, Bad Magic, landed in 2015, and the band ended that year. Every fast, loud band since owes them a drink.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Motörhead",
+    "y": 1977,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "\"Fast\" Eddie Clarke",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Overkill",
+    "y": 1979,
+    "top": true,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "\"Fast\" Eddie Clarke",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Bomber",
+    "y": 1979,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "\"Fast\" Eddie Clarke",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Ace of Spades",
+    "y": 1980,
+    "top": true,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "\"Fast\" Eddie Clarke",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Iron Fist",
+    "y": 1982,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "\"Fast\" Eddie Clarke",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Another Perfect Day",
+    "y": 1983,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Brian Robertson",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Orgasmatron",
+    "y": 1986,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Gill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Rock 'n' Roll",
+    "y": 1987,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "1916",
+    "y": 1991,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "March ör Die",
+    "y": 1992,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Tommy Aldridge",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Phil \"Philthy Animal\" Taylor",
+      "r": "drums, one track"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums, one track"
+     }
+    ]
+   },
+   {
+    "t": "Bastards",
+    "y": 1993,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Sacrifice",
+    "y": 1995,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Würzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Overnight Sensation",
+    "y": 1996,
+    "rd": "1996-10-15",
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Snake Bite Love",
+    "y": 1998,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "We Are Motörhead",
+    "y": 2000,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hammered",
+    "y": 2002,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Inferno",
+    "y": 2004,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Kiss of Death",
+    "y": 2006,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Motörizer",
+    "y": 2008,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Wörld Is Yours",
+    "y": 2010,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Aftershock",
+    "y": 2013,
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Bad Magic",
+    "y": 2015,
+    "rd": "2015-08-28",
+    "m": [
+     {
+      "n": "Lemmy",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Phil Campbell",
+      "r": "guitar"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official": "https://imotorhead.com",
+  "official_ok": true
  },
  "system-of-a-down": {
   "name": "System Of A Down",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Glendale",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "System of a Down formed in Glendale, California in 1994, when Serj Tankian and Daron Malakian brought in Shavo Odadjian on bass; John Dolmayan took over the drums in 1997. Four Armenian-American musicians with a lot to say, they made their name with a self-titled debut in 1998, then exploded with Toxicity in 2001, which went straight to number one in the US. Steal This Album! followed in 2002, and the twin albums Mezmerize and Hypnotize both landed in 2005. Their sound swings from machine-gun riffs to Armenian folk melodies to outright madness in seconds, with sharp political lyrics and Serj's wild vocal range. Few bands can make a stadium sing and mosh at the same time like they do.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "System of a Down",
+    "y": 1998,
+    "rd": "1998-06-30",
+    "m": [
+     {
+      "n": "Serj Tankian",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Daron Malakian",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Shavo Odadjian",
+      "r": "bass"
+     },
+     {
+      "n": "John Dolmayan",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Toxicity",
+    "y": 2001,
+    "rd": "2001-09-04",
+    "top": true,
+    "m": [
+     {
+      "n": "Serj Tankian",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Daron Malakian",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Shavo Odadjian",
+      "r": "bass"
+     },
+     {
+      "n": "John Dolmayan",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Steal This Album!",
+    "y": 2002,
+    "rd": "2002-11-26",
+    "m": [
+     {
+      "n": "Serj Tankian",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Daron Malakian",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Shavo Odadjian",
+      "r": "bass"
+     },
+     {
+      "n": "John Dolmayan",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Mezmerize",
+    "y": 2005,
+    "rd": "2005-05-17",
+    "top": true,
+    "m": [
+     {
+      "n": "Serj Tankian",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Daron Malakian",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Shavo Odadjian",
+      "r": "bass"
+     },
+     {
+      "n": "John Dolmayan",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hypnotize",
+    "y": 2005,
+    "rd": "2005-11-22",
+    "m": [
+     {
+      "n": "Serj Tankian",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Daron Malakian",
+      "r": "guitar, vocals"
+     },
+     {
+      "n": "Shavo Odadjian",
+      "r": "bass"
+     },
+     {
+      "n": "John Dolmayan",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-15",
+    "city": "Rio de Janeiro, Brazil",
+    "venue": "Maracanã Stadium"
+   },
+   {
+    "d": "2027-01-22",
+    "city": "Sydney, Australia",
+    "venue": "Accor Stadium"
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Melbourne, Australia",
+    "venue": "Marvel Stadium"
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Brisbane, Australia",
+    "venue": "Suncorp Stadium"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Wellington, New Zealand",
+    "venue": "Hnry Stadium"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Pasadena, CA",
+    "venue": "Rose Bowl"
+   },
+   {
+    "d": "2027-06-06",
+    "city": "Pasadena, CA",
+    "venue": "Rose Bowl"
+   },
+   {
+    "d": "2027-06-10",
+    "city": "Pasadena, CA",
+    "venue": "Rose Bowl"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Pasadena, CA",
+    "venue": "Rose Bowl"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official_tried": "2026-12-25"
  },
  "tool": {
   "name": "TOOL",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Tool rose out of Los Angeles in 1990, built around singer Maynard James Keenan, guitarist Adam Jones and drummer Danny Carey, with Justin Chancellor taking over bass in 1995. The Undertow album in 1993 cracked the door open with heavy, brooding anthems like \"Sober,\" and Ænima in 1996 kicked it off the hinges. Lateralus in 2001 and 10,000 Days in 2006 pushed their sound into long, hypnotic epics full of odd time signatures, crushing grooves and tribal drumming. After thirteen years of waiting, Fear Inoculum arrived in 2019 and proved the patience was worth it. Few bands make heavy music feel this mind-bending and this physical at the same time.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Undertow",
+    "y": 1993,
+    "rd": "1993-04-06",
+    "m": [
+     {
+      "n": "Maynard James Keenan",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul D'Amour",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Carey",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Ænima",
+    "y": 1996,
+    "top": true,
+    "m": [
+     {
+      "n": "Maynard James Keenan",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Chancellor",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Carey",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Lateralus",
+    "y": 2001,
+    "rd": "2001-05-15",
+    "top": true,
+    "m": [
+     {
+      "n": "Maynard James Keenan",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Chancellor",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Carey",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "10,000 Days",
+    "y": 2006,
+    "rd": "2006-05-02",
+    "m": [
+     {
+      "n": "Maynard James Keenan",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Chancellor",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Carey",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Fear Inoculum",
+    "y": 2019,
+    "rd": "2019-08-30",
+    "m": [
+     {
+      "n": "Maynard James Keenan",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Jones",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Chancellor",
+      "r": "bass"
+     },
+     {
+      "n": "Danny Carey",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official": "https://www.toolband.com",
+  "official_ok": true
  },
  "korn": {
   "name": "KoRn",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Bakersfield",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Korn crawled out of Bakersfield, California in 1993 and rewired heavy music for a whole generation. Jonathan Davis brought raw, wounded vocals, while Munky and Head tuned their guitars down into the mud and Fieldy slapped a bass that clanked like a machine shop. Their 1994 debut lit the fuse, and Follow the Leader and Issues turned them into arena giants, with \"Freak on a Leash\" becoming an anthem. Head left in 2005 and came home in 2013, and Ray Luzier has pounded the drums since 2007. Three decades on, that bouncing, bottom-heavy groove still hits like a sledgehammer to the chest.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Korn",
+    "y": 1994,
+    "top": true,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Life Is Peachy",
+    "y": 1996,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Follow the Leader",
+    "y": 1998,
+    "rd": "1998-08-18",
+    "top": true,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Issues",
+    "y": 1999,
+    "top": true,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Untouchables",
+    "y": 2002,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Take a Look in the Mirror",
+    "y": 2003,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "See You on the Other Side",
+    "y": 2005,
+    "rd": "2005-12-06",
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "David Silveria",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Untitled",
+    "y": 2007,
+    "rd": "2007-07-31",
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals, drums"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Terry Bozzio",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Brooks Wackerman",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Zac Baird",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Korn III: Remember Who You Are",
+    "y": 2010,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Path of Totality",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Paradigm Shift",
+    "y": 2013,
+    "rd": "2013-10-08",
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Serenity of Suffering",
+    "y": 2016,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Nothing",
+    "y": 2019,
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Requiem",
+    "y": 2022,
+    "rd": "2022-02-04",
+    "m": [
+     {
+      "n": "Jonathan Davis",
+      "r": "vocals"
+     },
+     {
+      "n": "James \"Munky\" Shaffer",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian \"Head\" Welch",
+      "r": "guitar"
+     },
+     {
+      "n": "Reginald \"Fieldy\" Arvizu",
+      "r": "bass"
+     },
+     {
+      "n": "Ray Luzier",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-06",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville, Daytona International Speedway"
+   },
+   {
+    "d": "2027-05-14",
+    "city": "Ocean City, MD",
+    "venue": "Boardwalk Rock festival"
+   },
+   {
+    "d": "2027-05-16",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple Art + Music Festival, Historic Crew Stadium"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://kornofficial.com",
+  "official_ok": true
  },
  "rammstein": {
   "name": "Rammstein",
-  "city": "",
+  "city": "Berlin",
   "region": "",
-  "country": "",
+  "country": "Germany",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Rammstein came together in Berlin in 1994, six East German musicians who have never changed their lineup since. Till Lindemann's booming baritone rides over the twin guitars of Richard Kruspe and Paul Landers, locked to Oliver Riedel's bass, Christoph Schneider's drums and Flake Lorenz's cold, clanking keyboards. Herzeleid set the template in 1995, Sehnsucht carried them far beyond Germany, and Mutter, home of \"Sonne\", made them a stadium force. Their songs march like heavy machinery, sung in German and built for mass sing-alongs. Live, they are famous for towering walls of fire and pyro that turn every show into a spectacle.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Herzeleid",
+    "y": 1995,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Sehnsucht",
+    "y": 1997,
+    "top": true,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Mutter",
+    "y": 2001,
+    "top": true,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Reise, Reise",
+    "y": 2004,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Rosenrot",
+    "y": 2005,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Liebe ist für alle da",
+    "y": 2009,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Rammstein",
+    "y": 2019,
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   },
+   {
+    "t": "Zeit",
+    "y": 2022,
+    "rd": "2022-04-29",
+    "m": [
+     {
+      "n": "Till Lindemann",
+      "r": "vocals"
+     },
+     {
+      "n": "Richard Kruspe",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Landers",
+      "r": "guitar"
+     },
+     {
+      "n": "Oliver Riedel",
+      "r": "bass"
+     },
+     {
+      "n": "Christoph Schneider",
+      "r": "drums"
+     },
+     {
+      "n": "Christian \"Flake\" Lorenz",
+      "r": "keyboards"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official": "https://www.rammstein.de",
+  "official_ok": true
  },
  "ghost": {
   "name": "Ghost",
-  "city": "",
+  "city": "Linköping",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Ghost rose from Linköping, Sweden in 2006, the creation of songwriter and frontman Tobias Forge, backed on stage by masked, nameless musicians. Opus Eponymous introduced their mix of crushing riffs, church-organ grandeur and big, catchy hooks in 2010. Meliora brought a Grammy for \"Cirice\", and Prequelle and Impera pushed them into arenas around the world. In 2025 Skeletá went straight to number one on the US Billboard 200. Every era comes with a new papal character, and the live rituals are pure theater: smoke, robes and thousands of fans singing every word back at the altar.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Opus Eponymous",
+    "y": 2010,
+    "rd": "2010-10-18",
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Infestissumam",
+    "y": 2013,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Meliora",
+    "y": 2015,
+    "rd": "2015-08-21",
+    "top": true,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Prequelle",
+    "y": 2018,
+    "rd": "2018-06-01",
+    "top": true,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Impera",
+    "y": 2022,
+    "rd": "2022-03-11",
+    "top": true,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Skeletá",
+    "y": 2025,
+    "rd": "2025-04-25",
+    "m_tried": "2026-12-25"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official": "https://ghost-official.com",
+  "official_ok": true
  },
  "avenged-sevenfold": {
   "name": "Avenged Sevenfold",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Huntington Beach",
+  "region": "California",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Avenged Sevenfold came roaring out of Huntington Beach, California, in 1999, started by singer M. Shadows, guitarist Zacky Vengeance and drummer The Rev. Lead guitarist Synyster Gates and bassist Johnny Christ soon locked in the classic five. Waking the Fallen and City of Evil turned the Orange County kids into arena contenders, trading raw screams for soaring melodies, twin-guitar harmonies and huge, theatrical songs. After the loss of The Rev, Mike Portnoy sat behind the kit for Nightmare, and Brooks Wackerman later took the throne for The Stage and the wild, ambitious Life Is But a Dream... Big hooks, shredding solos and fearless swings at new sounds: that is why A7X keeps packing rooms worldwide.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Sounding the Seventh Trumpet",
+    "y": 2001,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Sane",
+      "r": "bass, piano"
+     },
+     {
+      "n": "The Rev",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Waking the Fallen",
+    "y": 2003,
+    "rd": "2003-08-26",
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "The Rev",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "City of Evil",
+    "y": 2005,
+    "top": true,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "The Rev",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Avenged Sevenfold",
+    "y": 2007,
+    "rd": "2007-10-30",
+    "top": true,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "The Rev",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Nightmare",
+    "y": 2010,
+    "top": true,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Portnoy",
+      "r": "drums (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Hail to the King",
+    "y": 2013,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "Arin Ilejay",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Stage",
+    "y": 2016,
+    "rd": "2016-10-28",
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "Brooks Wackerman",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Life Is But a Dream...",
+    "y": 2023,
+    "m": [
+     {
+      "n": "M. Shadows",
+      "r": "vocals"
+     },
+     {
+      "n": "Synyster Gates",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Zacky Vengeance",
+      "r": "rhythm guitar"
+     },
+     {
+      "n": "Johnny Christ",
+      "r": "bass"
+     },
+     {
+      "n": "Brooks Wackerman",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-07",
+    "city": "San José, Costa Rica",
+    "venue": "Parque Viva"
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Lima, Peru",
+    "venue": "Costa 21"
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Quito, Ecuador",
+    "venue": "Coliseo General Rumiñahui"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Guadalajara, Mexico",
+    "venue": "Estadio Panamericano"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://avengedsevenfold.com",
+  "official_ok": true
  },
  "disturbed": {
   "name": "Disturbed",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Disturbed grew out of Chicago, where guitarist Dan Donegan, drummer Mike Wengren and bassist Steve Kmak first played as Brawl in the mid-1990s. Singer David Draiman joined in 1996, the name changed to Disturbed, and the South Side grind paid off fast. Their 2000 debut The Sickness, led by the stomping, staccato monster \"Down with the Sickness\", made them one of the biggest heavy bands of the new century. Bassist John Moyer came aboard in 2004, and Ten Thousand Fists, Indestructible, Asylum, Immortalized, Evolution and Divisive kept the run going. Razor-tight rhythms, chant-along choruses and a voice that bites: Disturbed hits like a sledgehammer with a hook.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "The Sickness",
+    "y": 2000,
+    "rd": "2000-03-07",
+    "top": true,
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Kmak",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Believe",
+    "y": 2002,
+    "rd": "2002-09-17",
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Kmak",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Ten Thousand Fists",
+    "y": 2005,
+    "top": true,
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Indestructible",
+    "y": 2008,
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Asylum",
+    "y": 2010,
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Immortalized",
+    "y": 2015,
+    "rd": "2015-08-21",
+    "top": true,
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Evolution",
+    "y": 2018,
+    "rd": "2018-10-19",
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Divisive",
+    "y": 2022,
+    "rd": "2022-11-18",
+    "m": [
+     {
+      "n": "David Draiman",
+      "r": "vocals"
+     },
+     {
+      "n": "Dan Donegan",
+      "r": "guitar"
+     },
+     {
+      "n": "John Moyer",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Wengren",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-22",
+    "city": "Auckland, New Zealand",
+    "venue": "Spark Arena"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Christchurch, New Zealand",
+    "venue": "Wolfbrook Arena"
+   },
+   {
+    "d": "2027-04-28",
+    "city": "Brisbane, Australia",
+    "venue": "Brisbane Entertainment Centre"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Sydney, Australia",
+    "venue": "Afterpay Arena"
+   },
+   {
+    "d": "2027-05-03",
+    "city": "Adelaide, Australia",
+    "venue": "Adelaide Entertainment Centre"
+   },
+   {
+    "d": "2027-05-05",
+    "city": "Melbourne, Australia",
+    "venue": "Rod Laver Arena"
+   },
+   {
+    "d": "2027-05-09",
+    "city": "Perth, Australia",
+    "venue": "RAC Arena"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://disturbed1.com",
+  "official_ok": true
  },
  "five-finger-death-punch": {
   "name": "Five Finger Death Punch",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Las Vegas",
+  "region": "Nevada",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Five Finger Death Punch was born in Las Vegas in 2005, when guitarist Zoltan Bathory teamed up with drummer Jeremy Spencer and brought in singer Ivan Moody. The 2007 debut The Way of the Fist landed like a knockout blow, and War Is the Answer and American Capitalist pushed them into arenas. Guitarist Jason Hook and bassist Chris Kael sharpened the attack, and the two-part The Wrong Side of Heaven and the Righteous Side of Hell, Got Your Six and And Justice for None kept the hits coming. Drummer Charlie Engen and lead guitarist Andy James joined later, and in 2026 the band dropped its tenth album, Legacy, and launched a 20th anniversary world tour. Thick grooves, fist-pumping choruses and pure Vegas swagger.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "The Way of the Fist",
+    "y": 2007,
+    "rd": "2007-07-31",
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Darrell Roberts",
+      "r": "guitar"
+     },
+     {
+      "n": "Matt Snell",
+      "r": "bass"
+     },
+     {
+      "n": "Jeremy Spencer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "War Is the Answer",
+    "y": 2009,
+    "rd": "2009-09-22",
+    "top": true,
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Hook",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Matt Snell",
+      "r": "bass"
+     },
+     {
+      "n": "Jeremy Spencer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "American Capitalist",
+    "y": 2011,
+    "rd": "2011-10-11",
+    "top": true,
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Hook",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Chris Kael",
+      "r": "bass"
+     },
+     {
+      "n": "Jeremy Spencer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Wrong Side of Heaven and the Righteous Side of Hell, Volume 1",
+    "y": 2013,
+    "rd": "2013-07-30",
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "The Wrong Side of Heaven and the Righteous Side of Hell, Volume 2",
+    "y": 2013,
+    "rd": "2013-11-19",
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Hook",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Chris Kael",
+      "r": "bass"
+     },
+     {
+      "n": "Jeremy Spencer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Got Your Six",
+    "y": 2015,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "And Justice for None",
+    "y": 2018,
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Hook",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Chris Kael",
+      "r": "bass"
+     },
+     {
+      "n": "Jeremy Spencer",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "F8",
+    "y": 2020,
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Jason Hook",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Chris Kael",
+      "r": "bass"
+     },
+     {
+      "n": "Charlie Engen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "AfterLife",
+    "y": 2022,
+    "rd": "2022-08-19",
+    "m": [
+     {
+      "n": "Ivan Moody",
+      "r": "vocals"
+     },
+     {
+      "n": "Zoltan Bathory",
+      "r": "guitar"
+     },
+     {
+      "n": "Andy James",
+      "r": "lead guitar"
+     },
+     {
+      "n": "Chris Kael",
+      "r": "bass"
+     },
+     {
+      "n": "Charlie Engen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Legacy",
+    "y": 2026,
+    "rd": "2026-07-31",
+    "m_tried": "2026-12-25"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-01-16",
+    "city": "Manchester, UK",
+    "venue": "AO Arena"
+   },
+   {
+    "d": "2027-01-17",
+    "city": "Glasgow, UK",
+    "venue": "OVO Hydro"
+   },
+   {
+    "d": "2027-01-19",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena"
+   },
+   {
+    "d": "2027-01-22",
+    "city": "Birmingham, UK",
+    "venue": "BP Pulse Arena"
+   },
+   {
+    "d": "2027-01-23",
+    "city": "London, UK",
+    "venue": "The O2"
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Düsseldorf, Germany",
+    "venue": "PSD Bank Dome"
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Hamburg, Germany",
+    "venue": "Barclays Arena"
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Łódź, Poland",
+    "venue": "Atlas Arena"
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Prague, Czech Republic",
+    "venue": "O2 Arena"
+   },
+   {
+    "d": "2027-02-02",
+    "city": "Munich, Germany",
+    "venue": "Olympiahalle"
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Stuttgart, Germany",
+    "venue": "Hanns-Martin-Schleyer-Halle"
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Amsterdam, Netherlands",
+    "venue": "AFAS Live"
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Brussels, Belgium",
+    "venue": "Vorst Nationaal"
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Paris, France",
+    "venue": "Accor Arena"
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Zurich, Switzerland",
+    "venue": "Hallenstadion"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Vienna, Austria",
+    "venue": "Wiener Stadthalle"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Berlin, Germany",
+    "venue": "Uber Arena"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Copenhagen, Denmark",
+    "venue": "Royal Arena"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Oslo, Norway",
+    "venue": "Unity Arena"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Stockholm, Sweden",
+    "venue": "Avicii Arena"
+   },
+   {
+    "d": "2027-02-22",
+    "city": "Helsinki, Finland",
+    "venue": "Veikkaus Arena"
+   },
+   {
+    "d": "2027-07-17",
+    "city": "Athens, Greece",
+    "venue": "Release Athens"
+   },
+   {
+    "d": "2027-07-20",
+    "city": "Istanbul, Turkey",
+    "venue": "KüçükÇiftlik Park"
+   },
+   {
+    "d": "2027-07-22",
+    "city": "Plovdiv, Bulgaria",
+    "venue": "Hills of Rock Festival"
+   },
+   {
+    "d": "2027-07-24",
+    "city": "Sibiu, Romania",
+    "venue": "ARTmania Festival"
+   },
+   {
+    "d": "2027-07-25",
+    "city": "Budapest, Hungary",
+    "venue": "Budapest Arena"
+   },
+   {
+    "d": "2027-07-27",
+    "city": "Pula, Croatia",
+    "venue": "Pula Arena"
+   },
+   {
+    "d": "2027-07-28",
+    "city": "Graz, Austria",
+    "venue": "Messe Graz"
+   },
+   {
+    "d": "2027-07-30",
+    "city": "Leipzig, Germany",
+    "venue": "Quarterback Immobilien Arena"
+   },
+   {
+    "d": "2027-07-31",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://fivefingerdeathpunch.com",
+  "official_ok": true
  },
  "killswitch-engage": {
   "name": "Killswitch Engage",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Westfield",
+  "region": "Massachusetts",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Killswitch Engage came together in Westfield, Massachusetts, in 1999, when bassist Mike D'Antonio, guitarist Joel Stroetzel and Adam Dutkiewicz, then behind the drums, teamed up with singer Jesse Leach. Their 2002 album Alive or Just Breathing put them on the map, and with Howard Jones taking over the mic, The End of Heartache and As Daylight Dies turned them into one of the biggest names in modern metal. Drummer Justin Foley has pounded the kit since 2003, and Leach came home in 2012 for Disarm the Descent. The formula still hits like a freight train: crushing riffs and roared verses that break open into huge, soaring choruses you can't help but sing along to. Their ninth album, This Consequence, landed in 2025.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Killswitch Engage",
+    "y": 2000,
+    "rd": "2000-07-04",
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Alive or Just Breathing",
+    "y": 2002,
+    "rd": "2002-05-21",
+    "top": true,
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, drums"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     }
+    ]
+   },
+   {
+    "t": "The End of Heartache",
+    "y": 2004,
+    "top": true,
+    "m": [
+     {
+      "n": "Howard Jones",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "As Daylight Dies",
+    "y": 2006,
+    "rd": "2006-11-21",
+    "top": true,
+    "m": [
+     {
+      "n": "Howard Jones",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Killswitch Engage",
+    "y": 2009,
+    "rd": "2009-06-30",
+    "m": [
+     {
+      "n": "Howard Jones",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Disarm the Descent",
+    "y": 2013,
+    "rd": "2013-04-02",
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Incarnate",
+    "y": 2016,
+    "rd": "2016-03-11",
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Atonement",
+    "y": 2019,
+    "rd": "2019-08-16",
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "This Consequence",
+    "y": 2025,
+    "rd": "2025-02-21",
+    "m": [
+     {
+      "n": "Jesse Leach",
+      "r": "vocals"
+     },
+     {
+      "n": "Adam Dutkiewicz",
+      "r": "guitar, backing vocals"
+     },
+     {
+      "n": "Joel Stroetzel",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike D'Antonio",
+      "r": "bass"
+     },
+     {
+      "n": "Justin Foley",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-29",
+    "city": "Leeds, UK",
+    "venue": "Slam Dunk Festival"
+   },
+   {
+    "d": "2027-05-30",
+    "city": "Hatfield, UK",
+    "venue": "Slam Dunk Festival"
+   },
+   {
+    "d": "2027-06-01",
+    "city": "Wiesbaden, Germany",
+    "venue": "Schlachthof"
+   },
+   {
+    "d": "2027-06-02",
+    "city": "Hradec Králové, Czech Republic",
+    "venue": "Rock for People"
+   },
+   {
+    "d": "2027-06-04",
+    "city": "Nürburg, Germany",
+    "venue": "Rock am Ring"
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Maastricht, Netherlands",
+    "venue": "South of Heaven"
+   },
+   {
+    "d": "2027-06-06",
+    "city": "Nuremberg, Germany",
+    "venue": "Rock im Park"
+   },
+   {
+    "d": "2027-06-08",
+    "city": "Aarhus, Denmark",
+    "venue": "Train"
+   },
+   {
+    "d": "2027-06-09",
+    "city": "Sölvesborg, Sweden",
+    "venue": "Sweden Rock Festival"
+   },
+   {
+    "d": "2027-06-11",
+    "city": "Gdańsk, Poland",
+    "venue": "Mystic Festival"
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Nickelsdorf, Austria",
+    "venue": "Nova Rock"
+   },
+   {
+    "d": "2027-06-13",
+    "city": "Munich, Germany",
+    "venue": "Kesselhaus"
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Dessel, Belgium",
+    "venue": "Graspop Metal Meeting"
+   },
+   {
+    "d": "2027-06-18",
+    "city": "Clisson, France",
+    "venue": "Hellfest"
+   },
+   {
+    "d": "2027-07-31",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://www.killswitchengage.com",
+  "official_ok": true
  },
  "rob-zombie": {
   "name": "Rob Zombie",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Haverhill",
+  "region": "Massachusetts",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Born in Haverhill, Massachusetts, Rob Zombie went solo after fronting White Zombie and hit the ground running with Hellbilly Deluxe in 1998. \"Dragula\" fused industrial stomp, horror-movie samples and hot-rod groove into a monster-sized sound, and the album went multi-platinum. The Sinister Urge kept the creature feature rolling in 2001, and later records with guitarist John 5 dug deeper into gnarly, fuzzed-out riffing. In February 2026 he released his eighth solo album, The Great Satan, with guitarist Mike Riggs and bassist Blasko back in the band. Every Zombie show is a full-on haunted carnival.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Hellbilly Deluxe",
+    "y": 1998,
+    "rd": "1998-08-25",
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Riggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Blasko",
+      "r": "bass"
+     },
+     {
+      "n": "John Tempesta",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Sinister Urge",
+    "y": 2001,
+    "rd": "2001-11-13",
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Riggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Blasko",
+      "r": "bass"
+     },
+     {
+      "n": "John Tempesta",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Educated Horses",
+    "y": 2006,
+    "rd": "2006-03-28",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "John 5",
+      "r": "guitar"
+     },
+     {
+      "n": "Blasko",
+      "r": "bass"
+     },
+     {
+      "n": "Tommy Clufetos",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hellbilly Deluxe 2",
+    "y": 2010,
+    "rd": "2010-02-02",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "John 5",
+      "r": "guitar"
+     },
+     {
+      "n": "Piggy D.",
+      "r": "bass"
+     },
+     {
+      "n": "Tommy Clufetos",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Venomous Rat Regeneration Vendor",
+    "y": 2013,
+    "rd": "2013-04-23",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "John 5",
+      "r": "guitar"
+     },
+     {
+      "n": "Piggy D.",
+      "r": "bass"
+     },
+     {
+      "n": "Ginger Fish",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Electric Warlock Acid Witch Satanic Orgy Celebration Dispenser",
+    "y": 2016,
+    "rd": "2016-04-29",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "John 5",
+      "r": "guitar"
+     },
+     {
+      "n": "Piggy D.",
+      "r": "bass"
+     },
+     {
+      "n": "Ginger Fish",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Lunar Injection Kool Aid Eclipse Conspiracy",
+    "y": 2021,
+    "rd": "2021-03-12",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "John 5",
+      "r": "guitar"
+     },
+     {
+      "n": "Piggy D.",
+      "r": "bass"
+     },
+     {
+      "n": "Ginger Fish",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Great Satan",
+    "y": 2026,
+    "rd": "2026-02-27",
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Mike Riggs",
+      "r": "guitar"
+     },
+     {
+      "n": "Blasko",
+      "r": "bass"
+     },
+     {
+      "n": "Ginger Fish",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-07-10",
+    "city": "Milton Keynes, UK",
+    "venue": "The National Bowl"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official": "https://www.robzombie.com",
+  "official_ok": true
  },
  "white-zombie": {
   "name": "White Zombie",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "New York",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "White Zombie crawled out of New York City's Lower East Side noise scene in 1985, led by Rob Zombie and bassist Sean Yseult. Early records like Soul-Crusher and Make Them Die Slowly were raw, grinding and strange, but once guitarist Jay Yuenger joined, the groove kicked in hard. La Sexorcisto: Devil Music Volume One (1992) turned B-movie horror, hot-rod swagger and monster riffs into a party, and \"Thunder Kiss '65\" became an MTV staple. With John Tempesta on drums, Astro-Creep: 2000 (1995) cranked it even louder and went top ten in the US. The band split in 1998, leaving behind some of the grooviest, spookiest metal of the decade.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Soul-Crusher",
+    "y": 1987,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Sean Yseult",
+      "r": "bass"
+     },
+     {
+      "n": "Tom Guay",
+      "r": "guitar"
+     },
+     {
+      "n": "Ivan de Prume",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Make Them Die Slowly",
+    "y": 1989,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Sean Yseult",
+      "r": "bass"
+     },
+     {
+      "n": "John Ricci",
+      "r": "guitar"
+     },
+     {
+      "n": "Ivan de Prume",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "La Sexorcisto: Devil Music Volume One",
+    "y": 1992,
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Sean Yseult",
+      "r": "bass"
+     },
+     {
+      "n": "Jay Yuenger",
+      "r": "guitar"
+     },
+     {
+      "n": "Ivan de Prume",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Astro-Creep: 2000",
+    "y": 1995,
+    "rd": "1995-04-11",
+    "top": true,
+    "m": [
+     {
+      "n": "Rob Zombie",
+      "r": "vocals"
+     },
+     {
+      "n": "Sean Yseult",
+      "r": "bass"
+     },
+     {
+      "n": "Jay Yuenger",
+      "r": "guitar"
+     },
+     {
+      "n": "John Tempesta",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official_tried": "2026-12-25"
  },
  "ministry": {
   "name": "Ministry",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Ministry rose out of Chicago in 1981, founded by Al Jourgensen, and few bands have ever changed shape so dramatically. After a synth-driven start on With Sympathy, Jourgensen and longtime bassist and co-producer Paul Barker bolted guitars onto pounding machines, and The Land of Rape and Honey and The Mind Is a Terrible Thing to Taste became blueprints for industrial metal. Psalm 69 in 1992, with \"Jesus Built My Hotrod\" and \"N.W.O.\", took that sound to the masses. The attack is pure sensory overload: buzzsaw riffs, sampled voices, relentless drum machines and furious political bite. Ministry released what it calls its final album, Hate to Go (Take Out or Delivery), in October 2026, and its farewell run ends at the Kia Forum on October 30, 2027.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "With Sympathy",
+    "y": 1983,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Twitch",
+    "y": 1986,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "The Land of Rape and Honey",
+    "y": 1988,
+    "top": true,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "The Mind Is a Terrible Thing to Taste",
+    "y": 1989,
+    "top": true,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Psalm 69: The Way to Succeed and the Way to Suck Eggs",
+    "y": 1992,
+    "top": true,
+    "m": [
+     {
+      "n": "Al Jourgensen",
+      "r": "vocals, guitar, keyboards"
+     },
+     {
+      "n": "Paul Barker",
+      "r": "bass"
+     },
+     {
+      "n": "Mike Scaccia",
+      "r": "guitar"
+     },
+     {
+      "n": "Bill Rieflin",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Filth Pig",
+    "y": 1996,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Dark Side of the Spoon",
+    "y": 1999,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Animositisomina",
+    "y": 2003,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Houses of the Molé",
+    "y": 2004,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Rio Grande Blood",
+    "y": 2006,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "The Last Sucker",
+    "y": 2007,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Relapse",
+    "y": 2012,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "From Beer to Eternity",
+    "y": 2013,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "AmeriKKKant",
+    "y": 2018,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Moral Hygiene",
+    "y": 2021,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Hopiumforthemasses",
+    "y": 2024,
+    "m_tried": "2026-12-25"
+   },
+   {
+    "t": "Hate to Go (Take Out or Delivery)",
+    "y": 2026,
+    "rd": "2026-10-30",
+    "m_tried": "2026-12-25"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-04-02",
+    "city": "Utrecht, Netherlands",
+    "venue": "Ronda"
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Saarbrücken, Germany",
+    "venue": "Garage"
+   },
+   {
+    "d": "2027-04-04",
+    "city": "Brussels, Belgium",
+    "venue": "Ancienne Belgique"
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Manchester, UK",
+    "venue": "O2 Victoria Warehouse"
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Dublin, Ireland",
+    "venue": "3Olympia"
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Nottingham, UK",
+    "venue": "Rock City"
+   },
+   {
+    "d": "2027-04-10",
+    "city": "London, UK",
+    "venue": "Troxy"
+   },
+   {
+    "d": "2027-04-12",
+    "city": "Paris, France",
+    "venue": "Bataclan"
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Madrid, Spain",
+    "venue": "La Riviera"
+   },
+   {
+    "d": "2027-04-15",
+    "city": "Barcelona, Spain",
+    "venue": "Paral·lel"
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Lausanne, Switzerland",
+    "venue": "Docks"
+   },
+   {
+    "d": "2027-04-18",
+    "city": "Munich, Germany",
+    "venue": "Tonhalle"
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer"
+   },
+   {
+    "d": "2027-04-21",
+    "city": "Prague, Czech Republic",
+    "venue": "Forum Karlín"
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja"
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Berlin, Germany",
+    "venue": "Columbiahalle"
+   },
+   {
+    "d": "2027-04-25",
+    "city": "Hamburg, Germany",
+    "venue": "Grosse Freiheit 36"
+   },
+   {
+    "d": "2027-04-26",
+    "city": "Copenhagen, Denmark",
+    "venue": "Amager Bio"
+   },
+   {
+    "d": "2027-04-27",
+    "city": "Oslo, Norway",
+    "venue": "Rockefeller"
+   },
+   {
+    "d": "2027-04-29",
+    "city": "Stockholm, Sweden",
+    "venue": "Fållan"
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Helsinki, Finland",
+    "venue": "House of Culture"
+   },
+   {
+    "d": "2027-10-30",
+    "city": "Inglewood, CA",
+    "venue": "Kia Forum"
+   }
+  ],
+  "tour_checked": "2026-12-25",
+  "official_tried": "2026-12-25"
  },
  "cobofficial": {
   "name": "cobofficial",
@@ -42962,13 +46210,273 @@
  },
  "nightwish": {
   "name": "Nightwish",
-  "city": "",
+  "city": "Kitee",
   "region": "",
-  "country": "",
+  "country": "Finland",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Nightwish began in 1996 in the small Finnish town of Kitee, born from keyboardist and songwriter Tuomas Holopainen's campfire idea, with guitarist Emppu Vuorinen and the operatic voice of Tarja Turunen. Oceanborn and Wishmaster built them a devoted following, and Once took that grand sound worldwide. Anette Olzon fronted Dark Passion Play and Imaginaerum, Floor Jansen led Endless Forms Most Beautiful, Human. :II: Nature. and Yesterwynde, and Troy Donockley's pipes and drummer Kai Hahto's power became part of the core. The music is huge by design: orchestras, choirs and folk melodies crashing into heavy guitars and cinematic storytelling. After parting ways with Jansen in October 2026, the band says it heads into the studio in 2027.",
+  "songs": 1,
+  "country_checked": "2026-12-25",
+  "albums": [
+   {
+    "t": "Angels Fall First",
+    "y": 1997,
+    "m": [
+     {
+      "n": "Tarja Turunen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards, vocals"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar, bass"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Oceanborn",
+    "y": 1998,
+    "top": true,
+    "m": [
+     {
+      "n": "Tarja Turunen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Sami Vänskä",
+      "r": "bass"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Wishmaster",
+    "y": 2000,
+    "m": [
+     {
+      "n": "Tarja Turunen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Sami Vänskä",
+      "r": "bass"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Century Child",
+    "y": 2002,
+    "m": [
+     {
+      "n": "Tarja Turunen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Once",
+    "y": 2004,
+    "top": true,
+    "m": [
+     {
+      "n": "Tarja Turunen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Dark Passion Play",
+    "y": 2007,
+    "m": [
+     {
+      "n": "Anette Olzon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     },
+     {
+      "n": "Troy Donockley",
+      "r": "uilleann pipes, whistles (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Imaginaerum",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Anette Olzon",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Jukka Nevalainen",
+      "r": "drums"
+     },
+     {
+      "n": "Troy Donockley",
+      "r": "uilleann pipes, whistles (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Endless Forms Most Beautiful",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Floor Jansen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Troy Donockley",
+      "r": "uilleann pipes, whistles, vocals"
+     },
+     {
+      "n": "Kai Hahto",
+      "r": "drums (session)"
+     }
+    ]
+   },
+   {
+    "t": "Human. :II: Nature.",
+    "y": 2020,
+    "m": [
+     {
+      "n": "Floor Jansen",
+      "r": "vocals"
+     },
+     {
+      "n": "Tuomas Holopainen",
+      "r": "keyboards"
+     },
+     {
+      "n": "Emppu Vuorinen",
+      "r": "guitar"
+     },
+     {
+      "n": "Marko Hietala",
+      "r": "bass, vocals"
+     },
+     {
+      "n": "Troy Donockley",
+      "r": "uilleann pipes, whistles, vocals"
+     },
+     {
+      "n": "Kai Hahto",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Yesterwynde",
+    "y": 2024,
+    "m_tried": "2026-12-25"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-25",
+  "official": "https://www.nightwish.com",
+  "official_ok": true
  }
 }
