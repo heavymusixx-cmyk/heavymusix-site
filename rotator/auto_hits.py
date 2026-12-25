@@ -13,7 +13,7 @@ from his Picks only (scripts/show.py skips "hit_added" songs). It only picks:
      the bands with the fewest songs on the radio first, at most one new song per band per day.
 Never: a song or band Heavy removed (remove_queue.json), a song he already passed on in his review playlist
 (add_queue.json history), anything already on the radio, Linkin Park (blocked by Heavy), classical/jazz. Real music only and No hate: BIG_BANDS are long-established bands of real
-players; Heavy reviews every one later through the daily song check (Love/Good/OK/Maybe/Hate) and Hate takes it off.
+players; Heavy can ask to take any one off (the daily song check was stopped Dec 25, 2026).
 
 Every song sent is logged in add_queue.json with status "hit_added", src "Auto: most streamed" and the date.
 Each add costs 50 of YouTube's daily units: the count goes to auto_added_today.txt and the reshuffle budget drops by it.
