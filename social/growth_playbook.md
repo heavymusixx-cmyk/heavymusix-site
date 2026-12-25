@@ -14,9 +14,11 @@ Judge every change by site visits and email sign-ups, not likes.
   "on this day" history, a band most people haven't heard, an Arizona show worth going to.
 - **Original content only.** Accounts that mostly repost get pushed less. No other app's
   watermark on any video. Our own logo is fine.
-- **"Weird but true" metal life, once a week (Heavy's sister's idea, Dec 24, 2026; Claude's call).**
-  Fans DM-share odd, human stories about metal musicians (example: a Slayer singer raising
-  cattle on a Texas ranch). Make our OWN card instead of reposting a fan page: the fact in our
+- **"Weird but true" metal life and true short metal stories, once a week each (Heavy's sister's
+  idea, Dec 24, 2026; Heavy added "And true short metal stories").** Fans DM-share odd, human
+  stories about metal musicians (example: a Slayer singer raising cattle on a Texas ranch) and
+  short true stories (how a famous song or band name came about, a legendary show, a band's
+  hard road before the break), told in 4-6 short lines or a 20-30 s Reel. Make our OWN card instead of reposting a fan page: the fact in our
   words, checked on two independent sources (fan pages and meme accounts never count), our own
   art (no band photos), source named in the caption, and a real question ("Which metal musician
   would you trust with your farm?"). About the band or musician's life, never gossip, health,
