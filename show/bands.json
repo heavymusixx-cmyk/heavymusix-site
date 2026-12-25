@@ -278,7 +278,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Job For A Cowboy are Glendale, Arizona's own. Jonny Davy and four friends, all still teenagers, started the band in December 2003, and their 2005 EP Doom spread fast enough online to put them on Metal Blade. The 2007 debut Genesis landed on the Billboard 200, and Ruination, Demonocracy and Sun Eater pushed them from raw, breakdown-heavy beginnings into sharp, technical death metal. After going quiet for close to a decade, they came back in 2024 with Moon Healer, a twisting, cosmic record that critics praised across the board. Davy, the last founding member, is still out front. Arizona heavy, worldwide reach.",
-  "songs": 43,
+  "songs": 41,
   "albums": [
    {
     "t": "Genesis",
@@ -575,7 +575,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Revocation are Boston's technical-thrash-meets-death-metal machine. Guitarist and singer Dave Davidson started out in a band called Cryptic Warning, which became Revocation in 2006. Existence Is Futile and Chaos of Forms on Relapse turned heads with riffs that twist and snap like live wire. After moving to Metal Blade they kept raising the bar with Deathless, Great Is Our Sin and The Outer Ones. New Gods, New Masters in 2025 brought in guests like Travis Ryan, Jonny Davy and Gorguts' Luc Lemay. Twenty years in, Davidson's fretwork still makes guitarists wince.",
-  "songs": 38,
+  "songs": 37,
   "albums": [
    {
     "t": "Empire of the Obscene",
@@ -1543,7 +1543,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Jinjer came roaring out of Ukraine's Donetsk region at the end of the 2000s and turned into one of the most talked-about heavy bands on the planet. Frontwoman Tatiana Shmayluk is the hook: she flips from a crushing, guttural roar to a clean, soulful croon in the same breath. The 2016 album King of Everything and its song \"Pisces\" lit the fuse, with that clip spreading like wildfire online. Macro, Wallflowers and the 2025 album Duél kept the grooves twisting, the bass slapping and the riffs heavy. Expect odd rhythms, sudden turns and a live show that hits like a freight train.",
-  "songs": 58,
+  "songs": 57,
   "albums": [
    {
     "t": "Cloud Factory",
@@ -3514,7 +3514,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Necrophagist were the work of German guitarist and singer Muhammed Suiçmez, who started the band in 1992. Their 1999 debut Onset of Putrefaction was practically a one-man record, with Suiçmez handling vocals, guitars, bass and programmed drums himself. Relapse released Epitaph in 2004, and its neoclassical solos and brutally exact riffing became a blueprint for a whole generation of technical death metal players. A long-teased third album never appeared, the band went quiet after 2010, and it is now considered finished. Two albums, endless influence.",
-  "songs": 19,
+  "songs": 18,
   "albums": [
    {
     "t": "Onset of Putrefaction",
@@ -3953,7 +3953,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Sepultura came roaring out of Belo Horizonte, Minas Gerais, in 1984, with brothers Max and Igor Cavalera at the core of the early lineup alongside bassist Paulo Jr. Beneath the Remains in 1989 and Arise in 1991 put a Brazilian band at the front of the world's fastest, angriest metal. Chaos A.D. and Roots then slowed the tempo and dug in, mixing pounding Brazilian percussion into crushing riffs. With Derrick Green on the mic from Against onward and Andreas Kisser on lead guitar, they cut 15 studio albums through Quadra in 2020, then played their final show in Sao Paulo on November 7, 2026.",
-  "songs": 5,
+  "songs": 4,
   "albums": [
    {
     "t": "Morbid Visions",
@@ -10008,7 +10008,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Megadeth came out of Los Angeles in 1983, born from Dave Mustaine's fury after Metallica fired him that year. Peace Sells... but Who's Buying? in 1986 sharpened the attack, and 1990's Rust in Peace turned twin-guitar shred into a blueprint players still chase. Countdown to Extinction in 1992 went platinum and dragged their tight, snarling riffs into the mainstream. Through endless lineup changes, Mustaine's bite never dulled, and the band finally took home a Grammy in 2017 for the song \"Dystopia.\" In January 2026 they dropped a self-titled album billed as their last, and they're out on a farewell run.",
-  "songs": 35,
+  "songs": 34,
   "albums": [
    {
     "t": "Killing Is My Business… and Business Is Good!",
@@ -41927,7 +41927,7 @@
   "unsigned": false,
   "links": {},
   "bio": "Harlott started when four teenagers from Melbourne's eastern suburbs got together to blast thrash at a high school show, and legend says they picked the name because it would look killer on a black shirt. Frontman and guitarist Andrew Hudson leads the charge today, with Tom Richards on bass. After self-releasing the debut Origin in 2013, they fired off Proliferation, Extinction and Detritus of the Final Age. Their 2026 Metal Blade album Exsequiis ended a six-year wait with razor-fast riffs, sharp lyrics and pure circle-pit fuel. Lace up the high-tops, Melbourne is thrashing!",
-  "songs": 1,
+  "songs": 2,
   "albums": [
    {
     "t": "Origin",
@@ -42794,5 +42794,181 @@
   "country_checked": "2026-12-24",
   "official": "https://www.facebook.com/fulciband",
   "official_ok": true
+ },
+ "praetor": {
+  "name": "Praetor",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 15
+ },
+ "motörhead": {
+  "name": "Motörhead",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "system-of-a-down": {
+  "name": "System Of A Down",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "tool": {
+  "name": "TOOL",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "korn": {
+  "name": "KoRn",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "rammstein": {
+  "name": "Rammstein",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "ghost": {
+  "name": "Ghost",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "avenged-sevenfold": {
+  "name": "Avenged Sevenfold",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "disturbed": {
+  "name": "Disturbed",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "five-finger-death-punch": {
+  "name": "Five Finger Death Punch",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "killswitch-engage": {
+  "name": "Killswitch Engage",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "rob-zombie": {
+  "name": "Rob Zombie",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "white-zombie": {
+  "name": "White Zombie",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "ministry": {
+  "name": "Ministry",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "cobofficial": {
+  "name": "cobofficial",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
+ },
+ "nightwish": {
+  "name": "Nightwish",
+  "city": "",
+  "region": "",
+  "country": "",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1
  }
 }
