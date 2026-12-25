@@ -91,6 +91,24 @@ Judge every change by site visits and email sign-ups, not likes.
   the comment publicly with the bio link; the daily report must flag any "last_error"/"failed" in
   social/comment_dm.json so it gets fixed fast.
 
+## Review schedule: when we look, when we decide (Heavy, Dec 25, 2026: "We have to have stat review and analysis of site and adjust. You come up with a real review schedule that make sense for decisions")
+
+One number decides: **people who press play** (listeners and listening hours), then email sign-ups, then followers. Views only count when they bring people to heavymusix.com.
+
+| When | Who | What it may do |
+| --- | --- | --- |
+| Daily | site caretaker, social manager | WATCH and FIX only: broken things, alarms (0 listeners 2 days running while people visit = radio broken). No strategy changes on one day's numbers. |
+| Wed and Sat | growth deep dive | TACTICS: hooks, titles, post mix, queue. One change per number, each with a check date. |
+| Sunday evening | back office, then the weekly decision review | DECIDE: the week's 5 numbers vs last week, keep / fix / stop on every test whose check date came, at most 3 decisions, one note to Heavy (his weekly planning time). |
+| 1st Sunday of the month | weekly decision review, monthly part | STRATEGY: platforms, big features, money readiness; 4-week trends only. |
+
+Decision rules:
+- Wait for enough data: a post or hook 3 days, a site or player change 7 days, a test 14 days, dropping or adding a platform 30 days.
+- One change per number at a time, written in growth_log.json with the number it should move and its check date.
+- Too little data to tell = say so and wait; never call a winner on tiny numbers (under about 30 visitors or 10 plays).
+- Keep what moved the number, fix once what didn't, then fold it in or stop it.
+- Design, money, deals and radio songs stay Heavy's: the review recommends, he decides.
+
 ## This week
 
 Dec 24, 2026 (Heavy: "That's the first goal. Adjust plan to get there"): **FIRST GOAL: 100 radio listening hours a week, held for a month.** It unlocks the rest (our own licensed stream, Radio Show sponsors, label later; Road to Launch, "First goal"). Until we reach it, every robot works for this one number:
