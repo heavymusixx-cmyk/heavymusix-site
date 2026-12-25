@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T20:22+00:00",
+ "updated": "2026-12-25T07:36+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 15
+   "posts": 16
   },
   "facebook": {
    "followers": 0,
@@ -13,9 +13,9 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 9,
-   "views": 4094,
-   "videos": 11
+   "subscribers": 10,
+   "views": 6716,
+   "videos": 12
   }
  },
  "errors": [
@@ -26,14 +26,71 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "L88liKKt7j4",
+   "when": "2026-12-24T20:45:36Z",
+   "kind": "short",
+   "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
+   "link": "https://youtube.com/shorts/L88liKKt7j4",
+   "privacy": "public",
+   "views": 53,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122105442435589764",
+   "when": "2026-12-24T20:45:03+0000",
+   "kind": "post",
+   "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
+   "link": "https://www.facebook.com/reel/1789359195471769/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18051308882835260",
+   "when": "2026-12-24T20:44:40+0000",
+   "kind": "reels",
+   "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
+   "link": "https://www.instagram.com/reel/DhWFvLINwQ_/",
+   "likes": 0,
+   "comments": 0,
+   "views": 21,
+   "reach": 9,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3385,
+   "ig_reels_video_view_total_time": 47402
+  },
+  {
+   "platform": "threads",
+   "id": "18094490309254905",
+   "when": "2026-12-24T20:43:58+0000",
+   "kind": "video",
+   "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
+   "link": "https://www.threads.com/@heavymusix/post/DhWFqdjNaCP",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "b9-OAEGTrUE",
    "when": "2026-12-24T17:15:32Z",
    "kind": "short",
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 795,
-   "likes": 33,
+   "views": 1270,
+   "likes": 35,
    "comments": 1
   },
   {
@@ -59,13 +116,13 @@
    "link": "https://www.instagram.com/reel/DhVtsOdJt3V/",
    "likes": 1,
    "comments": 0,
-   "views": 6,
-   "reach": 2,
+   "views": 16,
+   "reach": 4,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 18931,
-   "ig_reels_video_view_total_time": 56795
+   "ig_reels_avg_watch_time": 8227,
+   "ig_reels_video_view_total_time": 65823
   },
   {
    "platform": "threads",
@@ -90,13 +147,13 @@
    "link": "https://www.instagram.com/reel/DhVtV0MxwrW/",
    "likes": 1,
    "comments": 0,
-   "views": 8,
-   "reach": 2,
+   "views": 16,
+   "reach": 3,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 15210,
-   "ig_reels_video_view_total_time": 91262
+   "ig_reels_avg_watch_time": 10163,
+   "ig_reels_video_view_total_time": 101633
   },
   {
    "platform": "threads",
@@ -148,8 +205,8 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 911,
-   "likes": 13,
+   "views": 1238,
+   "likes": 14,
    "comments": 1
   },
   {
@@ -175,13 +232,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 111,
-   "reach": 97,
+   "views": 119,
+   "reach": 103,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2913,
-   "ig_reels_video_view_total_time": 291373
+   "ig_reels_avg_watch_time": 2866,
+   "ig_reels_video_view_total_time": 315368
   },
   {
    "platform": "threads",
@@ -205,7 +262,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1259,
+   "views": 1296,
    "likes": 39,
    "comments": 2
   },
@@ -232,13 +289,13 @@
    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/",
    "likes": 4,
    "comments": 0,
-   "views": 124,
-   "reach": 108,
+   "views": 127,
+   "reach": 109,
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 3728,
-   "ig_reels_video_view_total_time": 413838
+   "ig_reels_avg_watch_time": 3734,
+   "ig_reels_video_view_total_time": 425770
   },
   {
    "platform": "threads",
@@ -304,7 +361,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 58,
+   "views": 97,
    "likes": 5,
    "comments": 0
   },
@@ -331,13 +388,13 @@
    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/",
    "likes": 0,
    "comments": 0,
-   "views": 78,
+   "views": 80,
    "reach": 69,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1539,
-   "ig_reels_video_view_total_time": 110813
+   "ig_reels_avg_watch_time": 1580,
+   "ig_reels_video_view_total_time": 116936
   },
   {
    "platform": "threads",
@@ -361,7 +418,7 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 421,
+   "views": 485,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 11,
@@ -391,13 +448,13 @@
    "link": "https://www.instagram.com/reel/DhRXopjP0sP/",
    "likes": 0,
    "comments": 0,
-   "views": 22,
+   "views": 24,
    "reach": 17,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3034,
-   "ig_reels_video_view_total_time": 60680
+   "ig_reels_avg_watch_time": 2974,
+   "ig_reels_video_view_total_time": 65444
   },
   {
    "platform": "threads",
@@ -449,7 +506,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 659,
+   "views": 675,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -479,13 +536,13 @@
    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
    "likes": 0,
    "comments": 0,
-   "views": 37,
+   "views": 38,
    "reach": 29,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2141,
-   "ig_reels_video_view_total_time": 72816
+   "ig_reels_avg_watch_time": 2134,
+   "ig_reels_video_view_total_time": 74711
   },
   {
    "platform": "threads",
@@ -539,13 +596,13 @@
    "link": "https://www.instagram.com/reel/DhO-mY9NM3m/",
    "likes": 1,
    "comments": 0,
-   "views": 33,
+   "views": 34,
    "reach": 26,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4510,
-   "ig_reels_video_view_total_time": 148850
+   "ig_reels_avg_watch_time": 4399,
+   "ig_reels_video_view_total_time": 149588
   },
   {
    "platform": "threads",
@@ -627,13 +684,13 @@
    "link": "https://www.instagram.com/reel/DhN0_gWAfB2/",
    "likes": 0,
    "comments": 0,
-   "views": 9,
+   "views": 10,
    "reach": 7,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3779,
-   "ig_reels_video_view_total_time": 34019
+   "ig_reels_avg_watch_time": 3452,
+   "ig_reels_video_view_total_time": 34520
   },
   {
    "platform": "threads",
@@ -657,7 +714,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 31,
+   "views": 33,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 17,
@@ -702,13 +759,13 @@
    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/",
    "likes": 1,
    "comments": 1,
-   "views": 29,
+   "views": 31,
    "reach": 24,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6299,
-   "ig_reels_video_view_total_time": 163774
+   "ig_reels_avg_watch_time": 6194,
+   "ig_reels_video_view_total_time": 167256
   },
   {
    "platform": "threads",
@@ -781,8 +838,8 @@
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 79.1,
-   "subscribers_gained": 3
+   "avg_percent_watched": 79.14,
+   "subscribers_gained": 4
   },
   {
    "platform": "facebook",

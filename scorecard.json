@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 13:22 Arizona",
+ "updated": "2026-12-25 00:36 Arizona",
  "summary": {
-  "visitors_last_7_days": 133,
+  "visitors_last_7_days": 122,
   "listening_hours_last_7_days": 0,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
@@ -31,10 +31,10 @@
     "now": 0
    },
    "youtube_subscribers": {
-    "now": 9
+    "now": 10
    },
    "youtube_views": {
-    "now": 4094
+    "now": 6716
    },
    "email_subscribers": {
     "now": 2
@@ -51,11 +51,11 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 11,
-    "views": 5904,
-    "interactions": 143,
-    "views_per_post": 536.7,
-    "interactions_per_post": 13.0
+    "posts": 12,
+    "views": 6917,
+    "interactions": 150,
+    "views_per_post": 576.4,
+    "interactions_per_post": 12.5
    },
    "type:history": {
     "posts": 5,
@@ -65,24 +65,24 @@
     "interactions_per_post": 3.6
    },
    "type:news": {
-    "posts": 38,
-    "views": 4592,
-    "interactions": 136,
-    "views_per_post": 120.8,
-    "interactions_per_post": 3.58
+    "posts": 42,
+    "views": 5661,
+    "interactions": 144,
+    "views_per_post": 134.8,
+    "interactions_per_post": 3.43
    },
    "platform:instagram": {
-    "posts": 14,
-    "views": 565,
+    "posts": 15,
+    "views": 624,
     "interactions": 20,
-    "views_per_post": 40.4,
-    "interactions_per_post": 1.43
+    "views_per_post": 41.6,
+    "interactions_per_post": 1.33
    },
    "type:shows": {
     "posts": 17,
-    "views": 535,
+    "views": 539,
     "interactions": 18,
-    "views_per_post": 31.5,
+    "views_per_post": 31.7,
     "interactions_per_post": 1.06
    },
    "type:promo": {
@@ -94,17 +94,17 @@
    },
    "type:email": {
     "posts": 4,
-    "views": 43,
+    "views": 45,
     "interactions": 3,
-    "views_per_post": 10.8,
+    "views_per_post": 11.2,
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 21,
-    "views": 120,
+    "posts": 22,
+    "views": 123,
     "interactions": 2,
-    "views_per_post": 5.7,
-    "interactions_per_post": 0.1
+    "views_per_post": 5.6,
+    "interactions_per_post": 0.09
    },
    "type:tips": {
     "posts": 2,
@@ -114,11 +114,11 @@
     "interactions_per_post": 0.5
    },
    "platform:facebook": {
-    "posts": 21,
+    "posts": 22,
     "views": 4,
-    "interactions": 11,
+    "interactions": 12,
     "views_per_post": 0.2,
-    "interactions_per_post": 0.52
+    "interactions_per_post": 0.55
    }
   },
   "top_posts_last_14_days": [
@@ -130,25 +130,25 @@
    },
    {
     "platform": "youtube",
-    "views": 1259,
+    "views": 1296,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
    {
     "platform": "youtube",
-    "views": 911,
-    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
-    "link": "https://youtube.com/shorts/23SH-_W7srE"
-   },
-   {
-    "platform": "youtube",
-    "views": 795,
+    "views": 1270,
     "text": "From the HeavyMusix family: Happy birthday, Lemmy",
     "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
    {
     "platform": "youtube",
-    "views": 659,
+    "views": 1238,
+    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+    "link": "https://youtube.com/shorts/23SH-_W7srE"
+   },
+   {
+    "platform": "youtube",
+    "views": 675,
     "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
     "link": "https://youtube.com/shorts/HPVI-yF7nuc"
    }
@@ -235,6 +235,23 @@
    "threads_followers": 0,
    "youtube_subscribers": 9,
    "youtube_views": 4094,
+   "email_subscribers": 2,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-25",
+   "visitors_yesterday": 29,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 2,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 17,
+   "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 10,
+   "youtube_views": 6716,
    "email_subscribers": 2,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
