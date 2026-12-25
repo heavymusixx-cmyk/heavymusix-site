@@ -129,7 +129,7 @@
    "city": "Brooklyn, NY",
    "src": [
     "https://lambgoat.com/news/55210",
-    "https://songkick.com/concerts/43453876-wolves-in-the-throne-room-at-brooklyn-monarch"
+    "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
    ],
    "ok": true
   },
@@ -188,7 +188,7 @@
    "city": "Austin, TX",
    "src": [
     "https://lambgoat.com/news/55210",
-    "https://songkick.com/metro-areas/9179-us-austin/genre/metal"
+    "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
    ],
    "ok": true
   },
@@ -199,7 +199,7 @@
    "city": "Los Angeles, CA",
    "src": [
     "https://lambgoat.com/news/55210",
-    "https://songkick.com/metro-areas/17835-us-los-angeles-la/genre/metal"
+    "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
    ],
    "ok": true
   },
@@ -210,7 +210,7 @@
    "city": "Seattle, WA",
    "src": [
     "https://lambgoat.com/news/55210",
-    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+    "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
    ],
    "ok": true
   },
@@ -448,8 +448,8 @@
    "venue": "Reggies",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
-    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove"
+    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove",
+    "https://do312.com/events/2027/2/27/firewind-powerglove-tickets"
    ],
    "ok": true
   },
@@ -595,6 +595,17 @@
   },
   {
    "d": "2027-03-05",
+   "bands": "Up the Hammers XXI: Cirith Ungol, Sumerlands, The Rods, Century, Lunar Shadow, Phantom, Firmament",
+   "venue": "Gagarin 205",
+   "city": "Athens, Greece",
+   "src": [
+    "https://www.ticketservices.gr/event/up-the-hammers-xxi/?lang=en",
+    "https://www.theblackplanet.org/up-the-hammers-2027-preview/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
    "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
    "venue": "The Fillmore Detroit",
    "city": "Detroit, MI",
@@ -623,6 +634,17 @@
    "city": "Winnipeg, MB",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Up the Hammers XXI: Armored Saint, Pagan Altar, Saracen, Metal Inquisitor, Overlorde, Astaroth, Wildhunt",
+   "venue": "Gagarin 205",
+   "city": "Athens, Greece",
+   "src": [
+    "https://www.ticketservices.gr/event/up-the-hammers-xxi/?lang=en",
+    "https://www.theblackplanet.org/up-the-hammers-2027-preview/"
    ],
    "ok": true
   },
@@ -759,6 +781,17 @@
   },
   {
    "d": "2027-03-09",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "The Dome",
+   "city": "London, UK",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
    "bands": "Haken, Thank You Scientist",
    "venue": "The Regent Theater",
    "city": "Los Angeles, CA",
@@ -798,6 +831,17 @@
    "src": [
     "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
     "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Shoko",
+   "city": "Madrid, Spain",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -877,6 +921,17 @@
    "src": [
     "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
     "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-14",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Razzmatazz 2",
+   "city": "Barcelona, Spain",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -988,6 +1043,17 @@
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "La Machine du Moulin Rouge",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -1141,6 +1207,17 @@
   },
   {
    "d": "2027-03-21",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Kesselhaus",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-21",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Santana 27",
    "city": "Bilbao, Spain",
@@ -1252,6 +1329,17 @@
    "ok": true
   },
   {
+   "d": "2027-03-23",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Backstage Werk",
+   "city": "Munich, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-24",
    "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
    "venue": "House of Blues Dallas",
@@ -1327,6 +1415,17 @@
    "src": [
     "https://beastinblack.com/tour",
     "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-25",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Simm City",
+   "city": "Vienna, Austria",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -1478,6 +1577,17 @@
   },
   {
    "d": "2027-03-31",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Gagarin 205",
+   "city": "Athens, Greece",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-31",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Carlswerk Victoria",
    "city": "Cologne, Germany",
@@ -1586,6 +1696,17 @@
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
     "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-03",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Barba Negra",
+   "city": "Budapest, Hungary",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -1701,6 +1822,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-07",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Progresja",
+   "city": "Warsaw, Poland",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-09",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Ancienne Belgique",
@@ -1746,6 +1878,17 @@
   },
   {
    "d": "2027-04-11",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Amager Bio",
+   "city": "Copenhagen, Denmark",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-11",
    "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
    "venue": "The Aztec Theatre",
    "city": "San Antonio, TX",
@@ -1767,6 +1910,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-13",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Kulturhuset Stadsteatern",
+   "city": "Stockholm, Sweden",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-14",
    "bands": "Elder, Blackwater Holylight",
    "venue": "Metro",
@@ -1778,6 +1932,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-14",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Vulkan Arena",
+   "city": "Oslo, Norway",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-15",
    "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
    "venue": "The Salt Shed",
@@ -1785,6 +1950,17 @@
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
     "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-15",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Filmstudion",
+   "city": "Gothenburg, Sweden",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -1807,6 +1983,28 @@
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
     "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-16",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Gruenspan",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-17",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Carlswerk Victoria",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -1834,5 +2032,5 @@
    "ok": true
   }
  ],
- "rotation": "Atlanta, GA"
+ "rotation": "Athens, Greece"
 }
