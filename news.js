@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-25",
+    tag: "Tours",
+    title: "TesseracT drummer Jay Postones says each member expects to take home about $34 a show on the band's January US tour",
+    text: [
+      "TesseracT drummer Jay Postones has laid out the money behind a modern metal tour, and it is a sobering read. In a December 19 post on his Substack, he says each member of the band expects to take home about $34 a show on their upcoming North American run, once every forecast cost is paid. That figure already counts show fees, the band's own merch sales estimates and pre-show VIP packages, and it only holds if nothing unexpected goes wrong.",
+      "Postones says touring costs have roughly doubled since the pandemic, with some crew day rates going from about $250 to $500, while visas, carnet paperwork for moving gear across borders, bus hire, fuel and food have all gone up and show fees have not kept pace. Merch, usually a band's lifeline, is getting squeezed too: he says selling shirts at a European festival in summer 2026 actually lost the band money. To make the tour work, TesseracT cut back their stage production and are traveling with just a lighting engineer, a sound engineer, a tour manager and a bus driver.",
+      "The tour, roughly the band's 15th in the US and the start of a new music campaign, opens January 7 in New York and ends January 31 in Denver, with Entheos and Sunborn on the bill. It stops at Mesa's Nile Theater on January 22. His ask to fans is simple: if you don't have a ticket yet, buy one for yourself and a friend.",
+      "Source: Blabbermouth, Lambgoat, Live Nation"
+    ]
+  },
+  {
     date: "2026-12-24",
     tag: "News",
     title: "Dream Theater aim to release their 17th album in September 2027, just before a 30-date European arena tour",

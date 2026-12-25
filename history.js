@@ -263,5 +263,11 @@ var HISTORY = {
     {year: 1976, type: "Born", text: "Tuomas Holopainen is born in Kitee, Finland. He founded Nightwish in 1996 and has been its keyboardist and main songwriter ever since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 1985, type: "Event", text: "King Diamond release \"No Presents for Christmas\" as a single, the first release under the singer's own name. It was recorded in Copenhagen during the \"Fatal Portrait\" sessions, with \"Charon\" on the B-side.", band: "", source: "I Love Heavy Metal Radio, Todestrieb"},
     {year: 1989, type: "Album", text: "Pestilence release their second album, \"Consuming Impulse\", through Roadrunner Records. The Dutch band recorded it at Music Lab in Berlin with producer Harris Johns, and Europe got it on January 9, 1990.", band: "pestilence", source: "I Love Heavy Metal Radio, Wikipedia"}
+  ],
+  "12-26": [
+    {year: 1963, type: "Born", text: "Lars Ulrich is born in Gentofte, Denmark. He went on to co-found Metallica and become one of the most famous drummers in metal.", band: "metallica", source: "American Songwriter, Wikipedia"},
+    {year: 1968, type: "Event", text: "Led Zeppelin play their first show in North America, opening for Vanilla Fudge at the Auditorium Arena in Denver. It kicks off their first North American tour.", band: "", source: "Colorado Public Radio, Q105"},
+    {year: 1981, type: "Event", text: "AC/DC's \"For Those About to Rock We Salute You\" hits No. 1 on the Billboard 200, the band's first US chart-topping album.", band: "", source: "Metal Odyssey, Q105"},
+    {year: 1983, type: "Event", text: "KISS open the North American leg of their \"Lick It Up\" tour at the Omni in Atlanta.", band: "", source: "Metal Odyssey, Wikipedia"}
   ]
 };
