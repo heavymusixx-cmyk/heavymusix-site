@@ -93,7 +93,7 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## Review schedule: when we look, when we decide (Heavy, Dec 25, 2026: "We have to have stat review and analysis of site and adjust. You come up with a real review schedule that make sense for decisions")
 
-One number decides: **people who press play** (listeners and listening hours), then email sign-ups, then followers. Views only count when they bring people to heavymusix.com.
+One number decides: **people pressing play on HeavyMusix Radio** (listeners and listening hours; Heavy agreed Dec 25, 2026), then email sign-ups, then followers. Views only count when they bring people to the radio at heavymusix.com.
 
 | When | Who | What it may do |
 | --- | --- | --- |
