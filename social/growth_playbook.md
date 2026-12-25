@@ -109,6 +109,14 @@ Decision rules:
 - Keep what moved the number, fix once what didn't, then fold it in or stop it.
 - Design, money, deals and radio songs stay Heavy's: the review recommends, he decides.
 
+Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decisions at the right times. Not too early or late give time to grow"):
+- **Build now, no data needed:** Radio Show #1 (Heavy records after Christmas), then the same show time every week with shout-outs and requests; a weekly story video in Heavy's voice (no songs) as the related video on every Short, once he's ready. These are the product, not tests.
+- **Jan 3, 2027 (first monthly review):** first read of the 5-minute listening counts and the Dec 23 iPhone sound fix. Report only; no platform calls yet.
+- **Jan 7, 2027:** the path to Play. If visitors keep growing and listening stays under 10 hours a week, recommend play-button design options to Heavy (design freeze). The fans' email gift waits for this call too: no reason to push sign-ups before people listen.
+- **Jan 24, 2027 (30 days):** Instagram, Facebook and Threads: keep, cut back or drop, by visits and plays they sent, not views.
+- **4 weeks after Show #1 and the weekly video start:** keep, fix or change the show time, the format and the Shorts-to-video mix.
+- **100 listening hours a week, held a month:** only then our own stream and sponsors (plan A).
+
 ## This week
 
 Dec 24, 2026 (Heavy: "That's the first goal. Adjust plan to get there"): **FIRST GOAL: 100 radio listening hours a week, held for a month.** It unlocks the rest (our own licensed stream, Radio Show sponsors, label later; Road to Launch, "First goal"). Until we reach it, every robot works for this one number:
