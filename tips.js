@@ -227,7 +227,23 @@ var TIPS = [
    text:"Some public libraries run recording studios that cardholders can book free or at a low rate, with good mics, interfaces and recording software. Expect limits, like a few hours a month, and bring your own drive, since files can be wiped after each session. Use those hours for demos and vocal takes, and save paid studio time for the parts that need it.",
    src:"Chattanooga Public Library, Brooklyn Public Library, Westport Library"},
   {id:"b15", cat:"shows", added:"2026-12-18", title:"Don't overplay your hometown",
-   text:"If local fans can see you every weekend, they skip this one and plan to catch the next. Space out your hometown shows, play nearby towns in between, and make each local date feel like an event with a strong bill and a new song or new merch. Bookers notice when your draw grows instead of thinning out."}
+   text:"If local fans can see you every weekend, they skip this one and plan to catch the next. Space out your hometown shows, play nearby towns in between, and make each local date feel like an event with a strong bill and a new song or new merch. Bookers notice when your draw grows instead of thinning out."},
+
+  {id:"m15", cat:"make", added:"2026-12-25", title:"Know what you really keep on every shirt",
+   text:"Before you set a price, add up the true cost of one shirt: the blank, the printing, screen setup spread over the run, and shipping. Then take off card fees and any venue cut. For example, a shirt that costs $9 and sells for $25 with a 20% venue cut keeps about $11 before card fees, not $16. Price from that number, not the tag."},
+  {id:"b16", cat:"shows", added:"2026-12-25", title:"Book rooms that let you keep 100% of merch",
+   text:"Some venues take no merch cut at all. Live Nation said in 2023 that its US clubs would stop taking a share of artists' merch sales, and in the UK the Featured Artists Coalition keeps a directory of 100% Venues. Fill tour gaps with rooms like these, and still get \"no merch cut\" in the show deal, since policies can change.",
+   src:"Music Business Worldwide, NME, Complete Music Update"},
+  {id:"t15", cat:"tour", added:"2026-12-25", title:"Find your break-even before you say yes",
+   text:"Add up the whole run first: van, gas, food, places to sleep, crew pay and any agent cut. Subtract the guarantees you're sure of. Divide what's left by what you keep per shirt (after costs and venue cuts) to see how many you must sell. If that number is bigger than your crowd can buy, rework the route or say no."},
+  {id:"s15", cat:"save", added:"2026-12-25", title:"Playing Canada? Stop the 15% holdback",
+   text:"When a Canadian promoter pays a band from outside Canada, it normally holds back 15% of the fee for the tax agency. A US band that earns CA$15,000 or less in Canada that year can usually give the payer Form R105-S before the show or any deposit, and nothing is held back. Ask a tax pro what applies to your band.",
+   src:"Canada Revenue Agency (Regulation 105; Form R105-S), Taxpage (Canadian tax lawyers)"},
+  {id:"t16", cat:"tour", added:"2026-12-25", title:"A carnet covers your gear, not your merch",
+   text:"An ATA carnet lets instruments and other professional gear cross borders without paying duties, and one carnet usually works for many trips for 12 months. It does not cover anything you plan to sell, so shirts and records for the merch table need their own customs entry and may owe duty. Plan both before you pack.",
+   src:"U.S. Customs and Border Protection (ATA carnet FAQs), USCIB"},
+  {id:"r14", cat:"run", added:"2026-12-25", title:"Make touring and a day job work together",
+   text:"Most bands tour with jobs at home. Put tour dates on the shared calendar months out and ask for time off as soon as a date is confirmed, not the week before. Keep a list of who covers whose shifts. Build income that doesn't need you on the road, like online merch and fan memberships, so the band still earns between runs."},
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
