@@ -535,5 +535,123 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "all_visitors": 21,
+  "heavymusix_visitors": 17,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 9
+   },
+   {
+    "path": "/bands/savage-lands.html",
+    "title": "Savage Lands: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/f-k-%C3%BC.html",
+    "title": "F.K.\u00dc.: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 1
+   },
+   {
+    "path": "/metal-shows/vancouver-canada.html",
+    "title": "Metal shows in Vancouver: upcoming concerts | HeavyMusix",
+    "visitors": 1
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 2,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "under-scroll-bands": 1,
+   "home-hero": 1
+  },
+  "follow_taps": {},
+  "song_shares": 0,
+  "top_referrers": [
+   {
+    "name": "(direct or unknown)",
+    "visitors": 10
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 4
+   },
+   {
+    "name": "YouTube",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com/index.html",
+    "visitors": 2
+   },
+   {
+    "name": "facebook.com",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/bands.html",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 28
+   },
+   {
+    "name": "Canada",
+    "visitors": 3
+   },
+   {
+    "name": "France",
+    "visitors": 3
+   },
+   {
+    "name": "Australia",
+    "visitors": 2
+   },
+   {
+    "name": "Costa Rica",
+    "visitors": 2
+   },
+   {
+    "name": "Sweden",
+    "visitors": 2
+   },
+   {
+    "name": "Germany",
+    "visitors": 1
+   },
+   {
+    "name": "Spain",
+    "visitors": 1
+   },
+   {
+    "name": "India",
+    "visitors": 1
+   },
+   {
+    "name": "Japan",
+    "visitors": 1
+   }
+  ]
  }
 ]

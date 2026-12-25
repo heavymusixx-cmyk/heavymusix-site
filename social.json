@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T07:36+00:00",
+ "updated": "2026-12-25T19:18+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 16
+   "posts": 17
   },
   "facebook": {
    "followers": 0,
@@ -26,14 +26,71 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "btX-Ml70IJM",
+   "when": "2026-12-25T15:45:42Z",
+   "kind": "short",
+   "text": "Megadeth's drummer's band: Savage Lands",
+   "link": "https://youtube.com/shorts/btX-Ml70IJM",
+   "privacy": "public",
+   "views": 340,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122106245325589764",
+   "when": "2026-12-25T15:45:06+0000",
+   "kind": "post",
+   "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
+   "link": "https://www.facebook.com/reel/1501228712101228/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18089243585374157",
+   "when": "2026-12-25T15:44:26+0000",
+   "kind": "reels",
+   "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
+   "link": "https://www.instagram.com/reel/DhYILEXgzEZ/",
+   "likes": 1,
+   "comments": 0,
+   "views": 13,
+   "reach": 5,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5902,
+   "ig_reels_video_view_total_time": 35412
+  },
+  {
+   "platform": "threads",
+   "id": "18424152358081429",
+   "when": "2026-12-25T15:43:13+0000",
+   "kind": "video",
+   "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
+   "link": "https://www.threads.com/@heavymusix/post/DhYICa7O_fH",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "L88liKKt7j4",
    "when": "2026-12-24T20:45:36Z",
    "kind": "short",
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 53,
-   "likes": 4,
+   "views": 92,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -57,15 +114,15 @@
    "kind": "reels",
    "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
    "link": "https://www.instagram.com/reel/DhWFvLINwQ_/",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "views": 21,
-   "reach": 9,
+   "views": 26,
+   "reach": 12,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3385,
-   "ig_reels_video_view_total_time": 47402
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3540,
+   "ig_reels_video_view_total_time": 74358
   },
   {
    "platform": "threads",
@@ -89,8 +146,8 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1270,
-   "likes": 35,
+   "views": 1299,
+   "likes": 37,
    "comments": 1
   },
   {
@@ -116,13 +173,13 @@
    "link": "https://www.instagram.com/reel/DhVtsOdJt3V/",
    "likes": 1,
    "comments": 0,
-   "views": 16,
-   "reach": 4,
+   "views": 17,
+   "reach": 5,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 8227,
-   "ig_reels_video_view_total_time": 65823
+   "ig_reels_avg_watch_time": 7505,
+   "ig_reels_video_view_total_time": 67552
   },
   {
    "platform": "threads",
@@ -205,7 +262,7 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1238,
+   "views": 1296,
    "likes": 14,
    "comments": 1
   },
@@ -232,13 +289,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 119,
-   "reach": 103,
+   "views": 121,
+   "reach": 105,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2866,
-   "ig_reels_video_view_total_time": 315368
+   "ig_reels_avg_watch_time": 2831,
+   "ig_reels_video_view_total_time": 317168
   },
   {
    "platform": "threads",
@@ -262,7 +319,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1296,
+   "views": 1305,
    "likes": 39,
    "comments": 2
   },
@@ -289,13 +346,13 @@
    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/",
    "likes": 4,
    "comments": 0,
-   "views": 127,
+   "views": 128,
    "reach": 109,
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 3734,
-   "ig_reels_video_view_total_time": 425770
+   "ig_reels_avg_watch_time": 3740,
+   "ig_reels_video_view_total_time": 430179
   },
   {
    "platform": "threads",
@@ -361,8 +418,8 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 97,
-   "likes": 5,
+   "views": 122,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -418,7 +475,7 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 485,
+   "views": 482,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 11,
@@ -506,7 +563,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 675,
+   "views": 683,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -654,8 +711,8 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 331,
-   "likes": 9,
+   "views": 333,
+   "likes": 10,
    "comments": 0,
    "avg_view_seconds": 12,
    "avg_percent_watched": 96.18,
@@ -759,13 +816,13 @@
    "link": "https://www.instagram.com/reel/DhMN_oSuqB3/",
    "likes": 1,
    "comments": 1,
-   "views": 31,
-   "reach": 24,
+   "views": 32,
+   "reach": 25,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6194,
-   "ig_reels_video_view_total_time": 167256
+   "ig_reels_avg_watch_time": 6009,
+   "ig_reels_video_view_total_time": 168277
   },
   {
    "platform": "threads",
@@ -834,7 +891,7 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1376,
+   "views": 1380,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
@@ -968,8 +1025,8 @@
    "link": "https://www.instagram.com/p/DhJb3atGP0P/",
    "likes": 0,
    "comments": 0,
-   "views": 14,
-   "reach": 8,
+   "views": 15,
+   "reach": 9,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,

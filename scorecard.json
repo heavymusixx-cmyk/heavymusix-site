@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25 00:36 Arizona",
+ "updated": "2026-12-25 12:18 Arizona",
  "summary": {
-  "visitors_last_7_days": 122,
+  "visitors_last_7_days": 139,
   "listening_hours_last_7_days": 0,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 29
+    "now": 17
    },
    "azmusix_visitors_yesterday": {
     "now": 0
@@ -51,39 +51,39 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 12,
-    "views": 6917,
-    "interactions": 150,
-    "views_per_post": 576.4,
-    "interactions_per_post": 12.5
+    "posts": 13,
+    "views": 7428,
+    "interactions": 161,
+    "views_per_post": 571.4,
+    "interactions_per_post": 12.38
    },
    "type:history": {
     "posts": 5,
-    "views": 1399,
+    "views": 1404,
     "interactions": 18,
-    "views_per_post": 279.8,
+    "views_per_post": 280.8,
     "interactions_per_post": 3.6
    },
    "type:news": {
-    "posts": 42,
-    "views": 5661,
-    "interactions": 144,
-    "views_per_post": 134.8,
-    "interactions_per_post": 3.43
+    "posts": 46,
+    "views": 6192,
+    "interactions": 157,
+    "views_per_post": 134.6,
+    "interactions_per_post": 3.41
    },
    "platform:instagram": {
-    "posts": 15,
-    "views": 624,
-    "interactions": 20,
-    "views_per_post": 41.6,
-    "interactions_per_post": 1.33
+    "posts": 16,
+    "views": 648,
+    "interactions": 22,
+    "views_per_post": 40.5,
+    "interactions_per_post": 1.38
    },
    "type:shows": {
     "posts": 17,
-    "views": 539,
-    "interactions": 18,
-    "views_per_post": 31.7,
-    "interactions_per_post": 1.06
+    "views": 541,
+    "interactions": 19,
+    "views_per_post": 31.8,
+    "interactions_per_post": 1.12
    },
    "type:promo": {
     "posts": 1,
@@ -94,16 +94,16 @@
    },
    "type:email": {
     "posts": 4,
-    "views": 45,
+    "views": 46,
     "interactions": 3,
-    "views_per_post": 11.2,
+    "views_per_post": 11.5,
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 22,
-    "views": 123,
+    "posts": 23,
+    "views": 127,
     "interactions": 2,
-    "views_per_post": 5.6,
+    "views_per_post": 5.5,
     "interactions_per_post": 0.09
    },
    "type:tips": {
@@ -114,41 +114,41 @@
     "interactions_per_post": 0.5
    },
    "platform:facebook": {
-    "posts": 22,
+    "posts": 23,
     "views": 4,
-    "interactions": 12,
+    "interactions": 13,
     "views_per_post": 0.2,
-    "interactions_per_post": 0.55
+    "interactions_per_post": 0.57
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1376,
+    "views": 1380,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 1296,
+    "views": 1305,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
    {
     "platform": "youtube",
-    "views": 1270,
+    "views": 1299,
     "text": "From the HeavyMusix family: Happy birthday, Lemmy",
     "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
    {
     "platform": "youtube",
-    "views": 1238,
+    "views": 1296,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
    {
     "platform": "youtube",
-    "views": 675,
+    "views": 683,
     "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
     "link": "https://youtube.com/shorts/HPVI-yF7nuc"
    }
@@ -242,7 +242,7 @@
   },
   {
    "date": "2026-12-25",
-   "visitors_yesterday": 29,
+   "visitors_yesterday": 17,
    "azmusix_visitors_yesterday": 0,
    "listeners_yesterday": 2,
    "listening_hours_yesterday": 0.0,
