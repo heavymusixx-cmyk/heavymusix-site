@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 11:02 Arizona",
+ "updated": "2026-12-26 11:22 Arizona",
  "summary": {
   "visitors_last_7_days": 136,
   "listening_hours_last_7_days": 0,
@@ -52,9 +52,9 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 15,
-    "views": 9332,
+    "views": 9327,
     "interactions": 186,
-    "views_per_post": 622.1,
+    "views_per_post": 621.8,
     "interactions_per_post": 12.4
    },
    "type:history": {
@@ -66,16 +66,16 @@
    },
    "type:news": {
     "posts": 55,
-    "views": 8254,
+    "views": 8285,
     "interactions": 193,
-    "views_per_post": 150.1,
+    "views_per_post": 150.6,
     "interactions_per_post": 3.51
    },
    "platform:instagram": {
     "posts": 18,
-    "views": 796,
+    "views": 831,
     "interactions": 31,
-    "views_per_post": 44.2,
+    "views_per_post": 46.2,
     "interactions_per_post": 1.72
    },
    "type:shows": {
@@ -101,7 +101,7 @@
    },
    "platform:threads": {
     "posts": 26,
-    "views": 158,
+    "views": 159,
     "interactions": 2,
     "views_per_post": 6.1,
     "interactions_per_post": 0.08
@@ -130,7 +130,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1367,
+    "views": 1371,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
@@ -142,13 +142,13 @@
    },
    {
     "platform": "youtube",
-    "views": 1340,
+    "views": 1341,
     "text": "From the HeavyMusix family: Happy birthday, Lemmy",
     "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
    {
     "platform": "youtube",
-    "views": 1053,
+    "views": 1052,
     "text": "Iron Maiden: Born on Christmas Day",
     "link": "https://youtube.com/shorts/e2MJ7jzo5Jc"
    }
