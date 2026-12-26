@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-26",
+  "change": "FOUND: the public cannot see our robot's Facebook posts. The hand-made Dec 19 posts open for a stranger; the robot posts say 'This content isn't available'. Health check now warns when any platform has 8+ posts and 0 views in 7 days.",
+  "why": "Likely cause: the Meta app 'HeavyMusix Auto Post' is still in Development mode, where only people with a role on the app see its posts. Meta says old posts become visible after the switch to Live. Needs Heavy's Facebook sign-in once.",
+  "numbers": "Facebook: 27 posts, 4 views, all on hand-made ones",
+  "check_next": "Right after the switch: open a robot post signed out; then views 7 days later",
+  "undo": "n/a"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Bluesky posts now carry #metalsky and #HeavyMetal",
+  "why": "The biggest metal feed there only collects posts with 'metalsky' in them; ours never had it, so only our 3 followers could come across them",
+  "numbers": "3 followers, 0-1 likes a post",
+  "check_next": "Jan 9, 2027: likes and followers on Bluesky",
+  "undo": "tags line in scripts/autopost.py, Bluesky block"
+ },
+ {
+  "date": "2026-12-26",
   "change": "heavymusix.com/join (short email address) now in Instagram and TikTok email posts, every YouTube Short's description and our YouTube channel description",
   "why": "links there can't be tapped, and no post had ever used the short address",
   "numbers": "0 real email fans, 0 sign-up taps in 7 days",

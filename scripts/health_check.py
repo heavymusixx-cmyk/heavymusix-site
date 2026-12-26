@@ -240,6 +240,21 @@ try:
 except (FileNotFoundError, ValueError) as e:
     notes.append(f"social/posted.json could not be read ({e}).")
 
+# 9c. Can anyone SEE the posts? (Dec 26, 2026: every Facebook robot post had 0 views for a week because the public
+# could not open them, and Facebook still told us "published".) The newest 8 posts with 0 views between them = a problem.
+try:
+    _seen = {}
+    for x in sorted(json.load(open("reports/social.json", encoding="utf-8")).get("posts", []), key=lambda x: x.get("when", ""), reverse=True):
+        v = [x[k] for k in ("views", "post_media_view", "post_video_views") if isinstance(x.get(k), (int, float))]
+        if v:
+            _seen.setdefault(x["platform"], []).append(max(v))
+    for plat, v in sorted(_seen.items()):
+        if len(v) >= 8 and sum(v[:8]) == 0:
+            problems.append(f"{plat}: the newest 8 posts have 0 views in total. Open the newest one in a browser that is NOT signed in: "
+                            "if it says the content isn't available, the public can't see our posts (Facebook: the posting app must be switched to Live).")
+except (FileNotFoundError, ValueError):
+    notes.append("Post views not available here, so the 'can anyone see it' check was skipped.")
+
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",

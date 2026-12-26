@@ -1,0 +1,17 @@
+name: Bluesky profile
+# Sets our own Bluesky banner and bio (scripts/bsky_profile.py). Never posts, follows or messages anyone.
+on:
+  workflow_dispatch: {}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install --quiet pillow
+      - run: python -c "from PIL import Image, ImageOps; ImageOps.fit(Image.open('images/brand/youtube-banner-horns.png').convert('RGB'), (1500, 500)).save('/tmp/bsky-banner.jpg', quality=88)"
+      - run: python scripts/bsky_profile.py
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}

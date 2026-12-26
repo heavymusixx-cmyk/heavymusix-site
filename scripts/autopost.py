@@ -322,8 +322,9 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
                         {"identifier": os.environ["BLUESKY_HANDLE"].strip().lstrip("@"),
                          "password": os.environ["BLUESKY_APP_PASSWORD"].strip()})
         auth = {"Authorization": "Bearer " + ses["accessJwt"]}
-        tags = " ".join(t for t in item.get("tags", "").split() if t.startswith("#"))[:60]
-        tags = "#metal #HeavyMusix"
+        # Dec 26, 2026: Bluesky's metal feeds only pick up certain words. "Metalsky" (the biggest) takes #metalsky,
+        # "Metal Community" takes #HeavyMetal, and two others take the horns emoji already in the line below.
+        tags = "#metalsky #HeavyMetal #HeavyMusix"
         tail = "\n\n🤘 heavymusix.com " + tags
         text = clip(item["hook"] + "\n\n" + item["text"], 300 - len(tail)) + tail
         card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " All your metal in one place: radio, news and shows.", 300)}
