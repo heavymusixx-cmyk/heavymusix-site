@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:58+00:00",
+ "updated": "2026-12-26T19:34+00:00",
  "accounts": {
   "instagram": {
    "followers": 18,
@@ -15,7 +15,9 @@
   "youtube": {
    "subscribers": 10,
    "views": 8191,
-   "videos": 15
+   "videos": 15,
+   "radio_playlist_views": 10,
+   "radio_on_home_page": true
   }
  },
  "errors": [
@@ -45,7 +47,7 @@
    "kind": "image",
    "text": "💀 GOT OFFERED A DEAL? CHECK IT FIRST\n\nPut the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not leg",
    "link": "https://www.threads.com/@heavymusix/post/DhbBFLOlHjH",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -60,7 +62,7 @@
    "text": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://youtube.com/shorts/C9gQfUuVSeA",
    "privacy": "public",
-   "views": 72,
+   "views": 78,
    "likes": 1,
    "comments": 0
   },
@@ -85,15 +87,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 2,
+   "likes": 5,
    "comments": 0,
-   "views": 104,
-   "reach": 70,
+   "views": 163,
+   "reach": 130,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 4183,
-   "ig_reels_video_view_total_time": 280291
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 4256,
+   "ig_reels_video_view_total_time": 549143
   },
   {
    "platform": "threads",
@@ -117,7 +119,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1052,
+   "views": 1053,
    "likes": 15,
    "comments": 0
   },
@@ -144,7 +146,7 @@
    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
    "likes": 7,
    "comments": 0,
-   "views": 121,
+   "views": 124,
    "reach": 105,
    "shares": 0,
    "saved": 0,
@@ -316,7 +318,7 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1341,
+   "views": 1347,
    "likes": 39,
    "comments": 1
   },
@@ -459,7 +461,7 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 122,
+   "views": 123,
    "reach": 106,
    "shares": 0,
    "saved": 0,
@@ -739,7 +741,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 694,
+   "views": 696,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
