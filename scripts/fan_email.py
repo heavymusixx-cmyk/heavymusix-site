@@ -150,7 +150,12 @@ def build(today):
 {FOOTER}
 <tr><td style="padding:14px 22px 20px;border-top:1px solid #333;font:13px/1.5 Arial,sans-serif;color:#b9b0a2">You get this because you signed up at heavymusix.com. Want out? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, or just reply &ldquo;unsubscribe.&rdquo; You&rsquo;re always welcome back.<br>HeavyMusix &middot; 2345 E Thomas Rd Ste 100 #520 &middot; Phoenix, AZ 85016 &middot; USA</td></tr>
 </table></div>"""
-    lead_title = lead[0]["title"] if lead else "This week in metal"
+    # The best-known band leads the subject (Dec 26, 2026): Dec 22 went out as "Manntra fire off...", while our own numbers
+    # say famous names get opened. Falls back to the top story.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from social_plan import BIG_NAMES
+    known = [n for n in lead if n.get("tag") != "Throwback" and any(re.search(r"(?<!\w)" + re.escape(b) + r"(?!\w)", n["title"][:70]) for b in BIG_NAMES)]
+    lead_title = (known or lead)[0]["title"] if lead else "This week in metal"
     # Worldwide first (owner, Dec 20-21, 2026: "we are world wide"): the subject leads with the week's top story;
     # the email opens with "Find your metal shows" for every city, and Arizona (our home scene) follows the stories.
     head = lead_title.split(", plus ")[0].split(" plus ")[0]
@@ -200,6 +205,9 @@ def main():
     if not key:
         print("BREVO_API_KEY is not set yet; the weekly fan email is waiting for the owner's Brevo key.")
         return
+    now = dt.datetime.now(AZ)
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (now.weekday() == 1 and now.hour >= 6):
+        print(f"Too early or not Tuesday ({now:%a %H:%M} Arizona); the next timer sends it."); return
     if count < 3:
         print("Fewer than 3 stories this week; skipping the email.")
         return
@@ -212,6 +220,12 @@ def main():
         if not lst.get("uniqueSubscribers") and not lst.get("totalSubscribers"):
             print("The fan list has no subscribers yet; nothing sent.")
             return
+        if not announce:   # never twice in a week (Dec 15, 2026: a second run sent the same email again)
+            since = today - dt.timedelta(days=5)
+            for c in call("GET", "/emailCampaigns?type=classic&limit=50&sort=desc&excludeHtmlContent=true", key).get("campaigns", []):
+                m = re.match(r"Weekly fan email (\d{4}-\d{2}-\d{2})$", c.get("name", ""))
+                if m and dt.date.fromisoformat(m.group(1)) > since and c.get("status") != "draft":
+                    print(f"This week's email already went out ({m.group(1)}); not sending it twice."); return
         camp = call("POST", "/emailCampaigns", key, {
             "name": (f"Announcement {aid}" if announce else f"Weekly fan email {today.isoformat()}"),
             "subject": subject,

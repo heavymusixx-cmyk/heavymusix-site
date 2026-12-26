@@ -2,6 +2,15 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "Join free now opens with the email box itself (one field, one button) above the social links, on every page; it used to list links off our site with the form a page away. Steps counted as join-start/panel, signup-click/panel, join-sent/panel.",
+   "FIX: the weekly fan email can't go out twice in a week (Dec 15 did) and has several Tuesday-morning starts (Dec 22 went out at 1:50 PM). Its subject leads with the best-known band."
+  ],
+  "why": "Heavy, Dec 26: 'Always a yes to get growth and listeners' and 'do what has to be done to get ... email list'. Number to move: join-sent and email subscribers (0 real fans on Dec 26). Check Jan 9, 2027.",
+  "undo": "git revert the 'Join free: email box in the panel' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "Band pages (225): the top red button now plays that band ('Play Iron Maiden: 16 songs, free. No sign-up.') instead of the general radio; the page's own Play button shows while something is playing. Counted as play-tap/band-top.",
    "FIX: the Listen button vanished on every page after the first once the radio had been started. It now stays. radio_test.py checks both."
   ],

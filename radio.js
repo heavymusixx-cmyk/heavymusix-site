@@ -23,6 +23,34 @@
     {k: 'x', name: 'X', note: '@HeavyMusix', href: '', icon: 'M5 4l14 16M19 4L5 20'},
     {k: 'discord', name: 'Discord', note: 'Coming soon', href: '', icon: 'M4 5h16v10H9l-5 4z'}
   ];
+  /* Email box inside the Join free panel (Dec 26, 2026; Heavy: "do what has to be done to get ... email list"). Tapping Join free
+     used to show a menu of links off our site, with the email form one more tap and page away: 2 fans, 0 sign-up taps in a week.
+     Sends only the email address to the same confirm-by-email list as newsletter.html; if that fails, the full page opens. */
+  var SIGNUP = 'https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==';
+  var JOINBOX = '<form class="joinform panjoin" method="post" novalidate><label for="pj-email">The week in metal, one free email</label>' +
+    '<input class="joinin" id="pj-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com">' +
+    '<button type="submit" class="joinbtn">Join free</button>' +
+    '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +
+    '<p class="joinfine">Every Tuesday: big stories and shows near you. Leave in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p>' +
+    '<p class="joinmsg" role="status" aria-live="polite"></p></form>';
+  document.addEventListener('focusin', function(e){
+    var f = e.target.closest && e.target.closest('input.joinin') && e.target.closest('.panjoin');
+    if (f && f.dataset.s === '1'){ f.dataset.s = '2'; gcEvent('join-start/panel'); }
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target.closest && e.target.closest('.panjoin'); if (!f) return;
+    e.preventDefault();
+    var i = f.querySelector('.joinin'), b = f.querySelector('.joinbtn'), m = f.querySelector('.joinmsg');
+    if (!i.value || !i.checkValidity()){ m.textContent = 'Type your email address, like you@email.com.'; i.focus(); return; }
+    gcEvent('signup-click/panel'); b.disabled = true; m.textContent = 'One second\u2026';
+    fetch(SIGNUP + '?isAjax=1', {method: 'POST', body: new FormData(f)}).then(function(r){ return r.json(); }).then(function(j){
+      if (j && j.success){
+        gcEvent('join-sent/panel');
+        var li = f.parentNode; li.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
+        li.firstChild.focus();
+      } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
+    }).catch(function(){ gcEvent('join-fallback/panel'); location.href = '/newsletter.html#join'; });
+  });
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){
     var h = hdr(); if (!h) return null;
@@ -36,6 +64,7 @@
     p.innerHTML = '<p class="followh" id="hmx-follow-h">Join HeavyMusix, free</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
       var inner = svg(f.icon) + '<span><strong>' + f.name + '</strong><small>' + f.note + '</small></span>';
       if (!f.href) return '<li class="f-' + f.k + ' is-soon"><span class="frow" aria-disabled="true">' + inner + '</span></li>';
+      if (f.k === 'email') return '<li class="f-email f-join">' + JOINBOX + '</li>';   // the email box itself, not a link to another page
       var out = /^https?:/.test(f.href);
       return '<li class="f-' + f.k + '"><a class="frow" href="' + f.href + '"' + (out ? ' target="_blank" rel="noopener" aria-label="' + f.name + ' ' + f.note + ' (opens a new tab)"' : '') + '>' + inner + (out ? '<span class="fout" aria-hidden="true">&#8599;</span>' : '') + '</a></li>';
     }).join('') +
@@ -76,7 +105,9 @@
     h.classList.add('following'); p.hidden = false;
     setBtns('[data-follow]', true);
     if (from && !h.contains(from)) window.scrollTo(0, 0);   // opened from a button lower on the page: show the panel under the banner
-    var first = p.querySelector('a,button'); if (first) first.focus({preventScroll: true});
+    var pj = p.querySelector('.panjoin');   // computers: cursor in the email box; phones: no surprise keyboard
+    var first = (pj && window.matchMedia('(hover: hover)').matches && pj.querySelector('.joinin')) || p.querySelector('button,a'); if (first) first.focus({preventScroll: true});
+    if (pj && !pj.dataset.s) pj.dataset.s = '1';
   }
   /* Club info on tap (owner, Dec 20, 2026: "Pick a city bands show up click the date and band or vice versa and club data
      comes up"): tapping anywhere on a show row (date, band or club name) opens or closes that show's Club info panel.
@@ -106,7 +137,7 @@
     var f = e.target.closest('[data-follow]');
     if (f){ e.preventDefault(); h.classList.contains('following') && h.contains(f) ? closeMenus(false) : openFollow(f); return; }
     if (!h.classList.contains('open') && !h.classList.contains('following')) return;
-    if (e.target.closest('nav.main a, .followpanel a, .followpanel button') || !e.target.closest('header.site')) closeMenus(false);
+    if (e.target.closest('nav.main a, .followpanel a, .followpanel button:not(.joinbtn)') || !e.target.closest('header.site')) closeMenus(false);
   });
   document.addEventListener('keydown', function(e){
     var h = hdr();

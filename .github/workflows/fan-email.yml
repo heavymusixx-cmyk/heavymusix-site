@@ -2,7 +2,14 @@ name: Weekly fan email
 
 on:
   schedule:
-    - cron: "13 15 * * 2"    # Tuesdays 8:13 AM Arizona time (owner, Dec 13, 2026: fans plan for shows)
+    # Tuesday morning, Arizona (owner, Dec 13, 2026: fans plan for shows). GitHub starts timers hours late (Dec 22 went out at
+    # 1:50 PM), so several starts: the first one after 6 AM sends, the rest see it already went out and do nothing.
+    - cron: "17 10 * * 2"
+    - cron: "17 12 * * 2"
+    - cron: "17 13 * * 2"
+    - cron: "17 14 * * 2"
+    - cron: "17 16 * * 2"
+    - cron: "17 19 * * 2"
   workflow_dispatch:
     inputs:
       announce:
@@ -12,6 +19,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: fan-email
+  cancel-in-progress: false
 
 jobs:
   send:
