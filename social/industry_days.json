@@ -1,0 +1,61 @@
+{
+ "_about": "Birthdays and anniversaries of the people behind metal (radio hosts, label founders, TV), plus Jinjer, Heavy's favorite band (Heavy, Dec 26, 2026). The post is in social/queue.json. Once it is live, the daily media outreach task sends ONE short friendly note with the post's link, as one of its 4 a day, only to an address the person, band or label publishes, then fills 'sent'. Pitch nothing: no guest spots, no interview asks. One note per person per year. A date goes in only when two independent sources agree or the person's own page says it; birthday websites copy each other and are often wrong.",
+ "days": [
+  {
+   "who": "Metal Blade Records (Brian Slagel), 45 years in 2027",
+   "post": "2027-01-07",
+   "to": "",
+   "to_find": "Metal Blade's published press contact",
+   "sent": ""
+  },
+  {
+   "who": "Jinjer: Micro anniversary",
+   "post": "2027-01-11",
+   "to": "allen@godownbelieving.com",
+   "source": "https://jinjer-metal.com/contacts (management)",
+   "cc_no": "Don't write to booking or the label",
+   "sent": "",
+   "note": "Subject: Micro turned 8 today. Text: Hi Allen, I run HeavyMusix, a free metal radio and news site, and Jinjer is my favorite band. I met them at the Las Vegas meet and greet in July and gave them my card. Micro came out eight years ago today, so we made a short post about it: <link>. We also keep a Jinjer page with their songs to play free: https://heavymusix.com/bands/jinjer.html. If they like it, a share with @heavymusix tagged would make my year, and I'd share it right back. Thanks for looking after them. Heavy"
+  },
+  {
+   "who": "Jinjer: Eugene Abdukhanov's birthday",
+   "post": "2027-03-06",
+   "to": "",
+   "sent": "no email: Jinjer's management gets one note a year (Jan 11)"
+  },
+  {
+   "who": "Jinjer: Tatiana Shmayluk's birthday",
+   "post": "2027-03-15",
+   "to": "",
+   "sent": "no email: same reason"
+  },
+  {
+   "who": "Riki Rachtman",
+   "post": "2027-06-15",
+   "to": "",
+   "to_find": "address on his own site",
+   "sent": ""
+  },
+  {
+   "who": "Eddie Trunk",
+   "post": "2027-08-08",
+   "to": "",
+   "to_find": "contact on eddietrunk.com",
+   "sent": ""
+  }
+ ],
+ "not_confirmed": [
+  {
+   "who": "Brian Slagel birthday",
+   "why": "sources say Feb 14 and Feb 17, 1961"
+  },
+  {
+   "who": "Full Metal Jackie birthday",
+   "why": "only one source (Jan 18, 1982), and that year can't be right: LA Weekly says she graduated from Seton Hall in 1998"
+  },
+  {
+   "who": "Jose Mangin birthday",
+   "why": "sources say Apr 12, 1977 and Apr 13, 1978. Post and note both wait for Heavy's word."
+  }
+ ]
+}

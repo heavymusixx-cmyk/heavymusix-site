@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "New series: people behind metal, plus Jinjer. Six posts queued (Metal Blade Jan 7, Jinjer Jan 11, Mar 6, Mar 15, Riki Rachtman Jun 15, Eddie Trunk Aug 8), with one friendly note to each once the post is live.",
+  "why": "Heavy's idea. Our 5 best Shorts (1,053-1,386 views) are all famous names tied to a date. Industry names are less known, so the first one leads with Metallica.",
+  "undo": "Delete the entries in social/queue.json and social/industry_days.json",
+  "check_next": "2027-01-14: views of the Metal Blade and Jinjer Shorts against 1,000; replies or shares from the two notes"
+ },
+ {
+  "date": "2026-12-26",
   "change": "First longer story video for YouTube: 'He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.' (4 minutes, our own drawings and on-screen words, licensed music, no voice). New: scripts/yt_story.py, scripts/stories/, workflow 'YouTube story video'.",
   "why": "Shorts get views but not subscribers (10 from 8,191 views). A creator Heavy sent shows 10.7M views and 1.1M watch hours (about 6 minutes a view): long videos, not Shorts. On YouTube, 'The Band That Invented Heavy Metal' has 605K views and 'Before Metallica, There Was Exodus' 133K in 8 months.",
   "undo": "Delete or hide the video in YouTube Studio; the robot never uploads the same story twice.",
