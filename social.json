@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T07:09+00:00",
+ "updated": "2026-12-26T18:02+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 18
+   "posts": 19
   },
   "facebook": {
    "followers": 0,
@@ -14,8 +14,8 @@
   },
   "youtube": {
    "subscribers": 10,
-   "views": 7694,
-   "videos": 14
+   "views": 8191,
+   "videos": 15
   }
  },
  "errors": [
@@ -26,14 +26,71 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "C9gQfUuVSeA",
+   "when": "2026-12-26T15:45:15Z",
+   "kind": "short",
+   "text": "New on HeavyMusix Radio: Bloodstain",
+   "link": "https://youtube.com/shorts/C9gQfUuVSeA",
+   "privacy": "public",
+   "views": 48,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107239639589764",
+   "when": "2026-12-26T15:44:38+0000",
+   "kind": "post",
+   "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
+   "link": "https://www.facebook.com/reel/2673796263034293/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "18518614006096944",
+   "when": "2026-12-26T15:44:04+0000",
+   "kind": "reels",
+   "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
+   "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
+   "likes": 2,
+   "comments": 0,
+   "views": 9,
+   "reach": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 7328,
+   "ig_reels_video_view_total_time": 21985
+  },
+  {
+   "platform": "threads",
+   "id": "17961517038298340",
+   "when": "2026-12-26T15:43:24+0000",
+   "kind": "video",
+   "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
+   "link": "https://www.threads.com/@heavymusix/post/Dhas25fTh5b",
+   "views": 6,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "e2MJ7jzo5Jc",
    "when": "2026-12-26T00:42:40Z",
    "kind": "short",
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1005,
-   "likes": 13,
+   "views": 1053,
+   "likes": 15,
    "comments": 0
   },
   {
@@ -59,13 +116,13 @@
    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
    "likes": 7,
    "comments": 0,
-   "views": 116,
-   "reach": 100,
+   "views": 121,
+   "reach": 105,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 3507,
-   "ig_reels_video_view_total_time": 371787
+   "ig_reels_avg_watch_time": 3639,
+   "ig_reels_video_view_total_time": 407646
   },
   {
    "platform": "threads",
@@ -102,7 +159,7 @@
    "kind": "video",
    "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat's on repeat for you this week?\n\nCrank HeavyMusix Radio while you think: free metal 24/7 at heavymusix.com\n👉 ht",
    "link": "https://www.threads.com/@heavymusix/post/DhYrWskzUsj",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -117,7 +174,7 @@
    "text": "Megadeth's drummer's band: Savage Lands",
    "link": "https://youtube.com/shorts/btX-Ml70IJM",
    "privacy": "public",
-   "views": 799,
+   "views": 875,
    "likes": 4,
    "comments": 0
   },
@@ -144,13 +201,13 @@
    "link": "https://www.instagram.com/reel/DhYILEXgzEZ/",
    "likes": 1,
    "comments": 0,
-   "views": 26,
-   "reach": 15,
+   "views": 27,
+   "reach": 16,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3949,
-   "ig_reels_video_view_total_time": 71099
+   "ig_reels_avg_watch_time": 3774,
+   "ig_reels_video_view_total_time": 71717
   },
   {
    "platform": "threads",
@@ -159,7 +216,7 @@
    "kind": "video",
    "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
    "link": "https://www.threads.com/@heavymusix/post/DhYICa7O_fH",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -174,8 +231,8 @@
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 147,
-   "likes": 8,
+   "views": 173,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -231,7 +288,7 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1330,
+   "views": 1340,
    "likes": 39,
    "comments": 1
   },
@@ -347,7 +404,7 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1347,
+   "views": 1356,
    "likes": 14,
    "comments": 1
   },
@@ -404,8 +461,8 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1331,
-   "likes": 41,
+   "views": 1367,
+   "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
    "avg_percent_watched": 88.66,
@@ -506,7 +563,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 129,
+   "views": 130,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 7,
@@ -566,7 +623,7 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 483,
+   "views": 484,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 10,
@@ -654,7 +711,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 688,
+   "views": 696,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
