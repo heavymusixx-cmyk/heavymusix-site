@@ -22,21 +22,22 @@ sys.path.insert(0, os.path.join(ROOT, "rotator"))
 import playlist_rotator as R
 
 SITE = "https://heavymusix.com"
-MAIN_TITLE = "HeavyMusix Radio: Metal 24/7, Worldwide"
-MAIN_DESC = (
-    "HeavyMusix Radio: free metal, 24/7. Heavy hitters and new bands from around the world, all in one playlist, "
-    "with new songs added every week.\n\n"
-    "Press Play, not Shuffle: our order keeps bands spaced out so you hear a different band every song.\n\n"
+MAIN_TITLE = "HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist"
+MAIN_DESC = (   # Dec 26, 2026: first lines say what people search for, and only name bands that are on the playlist
+    "The best metal songs in one free playlist that never stops: Metallica, Slayer, Slipknot, Pantera, Megadeth, Gojira and hundreds more. "
+    "Over 1,000 songs, a new running order every day, new songs added all the time.\n\n"
+    "Save this playlist so it's there next time. Press Play, not Shuffle: our order keeps bands spaced out so you hear a "
+    "different band every song.\n\n"
+    "Free metal radio, news and shows in your city: " + SITE + "\n\n"
     "Real music only: every song is written and played by real people. No AI music, no hate.\n\n"
-    "Free metal news, metal shows in your city worldwide, band pages and tips for bands: " + SITE + "\n\n"
-    "Where every Band and MetalHead belongs.")
+    "HeavyMusix: where every Band and MetalHead belongs.")
 FRESH_TITLE = "HeavyMusix Radio: Fresh Adds"
 REVIEW_TITLE = "PRIVATE: Heavy's Review (New Songs)"   # must match rotator/add_songs.py
 REVIEW_DESC = ("PRIVATE, only Heavy sees this. New songs for Heavy to check, 3 a day. Add the keepers to the 24/7 "
-               "playlist (HeavyMusix Radio: Metal 24/7, Worldwide) by hand; delete the rest here. Each song is sent here only once.")
+               "playlist (HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist) by hand; delete the rest here. Each song is sent here only once.")
 FRESH_DESC = (
     "The 20 newest songs added to HeavyMusix Radio, one per band, updated every week. Hear them all, then keep going "
-    "on the full 24/7 playlist: HeavyMusix Radio: Metal 24/7, Worldwide.\n\n"
+    "on the full 24/7 playlist: HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist.\n\n"
     "Real music only. Free metal radio, news and shows in your city worldwide: " + SITE)
 CHANNEL_DESC = (
     "Tired of searching for metal? HeavyMusix puts it all in one place: free 24/7 metal radio, metal news from around the world and metal shows in cities worldwide. "
@@ -119,6 +120,8 @@ def main():
             report["done"].append("24/7 playlist already set")
     except Exception as e:
         report["errors"].append(f"24/7 playlist: {str(e)[:200]}")
+    if "--main" in sys.argv:   # only the 24/7 playlist's name and description (51 units; the rest can cost 2,000)
+        print(json.dumps(report, indent=1)); sys.exit(1 if report["errors"] else 0)
 
     # 2. Channel description and keywords.
     chan_id = None

@@ -8,7 +8,7 @@ on:
     - cron: "10 7 * * 6"   # Fri 11:10 PM Pacific / Arizona: after the day's reshuffle and Short, before YouTube's quota resets
   workflow_dispatch:
     inputs:
-      what: {description: "all, home (channel home page only) or look (home page, change nothing)", default: "all"}
+      what: {description: "all, main (24/7 playlist name and description only), home (channel home page only) or look (home page, change nothing)", default: "all"}
 
 permissions:
   contents: write
@@ -37,6 +37,7 @@ jobs:
         run: |
           case "${{ inputs.what }}" in
             look) python scripts/yt_setup.py --home ;;
+            main) python scripts/yt_setup.py --main --apply ;;
             home) python scripts/yt_setup.py --home --apply ;;
             *) python scripts/yt_setup.py --apply ;;
           esac

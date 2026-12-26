@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "The 24/7 playlist is now called 'HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist' (was 'HeavyMusix Radio: Metal 24/7, Worldwide') and its description opens with the famous bands on it and 'save this playlist'.",
+  "why": "The playlists that win a YouTube search for heavy metal playlists use those searched words in the name and name famous bands first; ours had none of them and was not in the results we saw",
+  "numbers": "Before: 4,740 playlist views, not in the results seen for 'heavy metal playlist'",
+  "check_next": "Jan 9, 2027: playlist views (from 4,740) and whether it shows up for 'best metal playlist'",
+  "undo": "Put the old title and description back in scripts/yt_setup.py and run YouTube setup with what=main"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Every video now opens with the band's name and the hook, big, on the very first frame. Our logo waits small under the words and only fills the screen on the end card. Starts with the 1:41 PM AC/DC Short.",
   "why": "The first frame was our logo on an empty red screen and the band's name was the smallest line. Instagram Reels were watched about 3-4 of 12 seconds; guides agree the first frame decides whether people swipe.",
   "numbers": "Before: Instagram average watch 2.8-4.3 s on the four best Reels (123-165 views); YouTube known-band Shorts 1,053-1,386 views",

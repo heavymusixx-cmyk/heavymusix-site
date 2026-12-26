@@ -46,7 +46,7 @@ def main():
         tok = r.get("nextPageToken")
         if not tok:
             break
-    info = {}
+    info, region = {}, {}
     ids = [x["v"] for x in rows if x["v"]]
     for i in range(0, len(ids), 50):
         for v in yt.videos().list(part="status,contentDetails", id=",".join(ids[i:i + 50])).execute().get("items", []):
@@ -55,6 +55,7 @@ def main():
             info[v["id"]] = {"privacy": st.get("privacyStatus", ""), "embeddable": st.get("embeddable", False),
                              "age": (cd.get("contentRating") or {}).get("ytRating") == "ytAgeRestricted",
                              "us_ok": "US" not in rr.get("blocked", []) and ("allowed" not in rr or "US" in rr["allowed"])}
+            region[v["id"]] = rr
     for x in rows:
         x.update(info.get(x["v"], {"gone": True}))
     # playable on heavymusix.com: still there, not private, allowed on other sites, not age-locked, plays in the US
@@ -65,6 +66,11 @@ def main():
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=0, ensure_ascii=False)
     print(f"Playlist as the owner sees it: {len(rows)} songs, {sum(x['site_ok'] for x in rows)} can play on the site.")
+    # can fans outside the US play it? (Dec 26, 2026: a signed-out browser on a foreign or data-center server saw no songs)
+    for cc in ("US", "CA", "GB", "IE", "DE", "FR", "SE", "FI", "CZ", "PT", "ES", "BR", "MX", "CR", "AU", "JP", "IN"):
+        n = sum(1 for x in rows if x["v"] in region and cc not in region[x["v"]].get("blocked", [])
+                and ("allowed" not in region[x["v"]] or cc in region[x["v"]]["allowed"]))
+        print(f"   Plays in {cc}: {n} of {len(rows)}")
     for x in rows:
         if not x["site_ok"]:
             why = ("removed" if x.get("gone") else "private" if x.get("privacy") == "private" else
