@@ -78,6 +78,5 @@ jobs:
           git add rotator/signin_check.json; [ -f rotator/playlist_items.json ] && git add rotator/playlist_items.json || true
           if git diff --cached --quiet; then echo "Nothing to save."; else
             git commit -m "YouTube sign-in check $(date -u '+%F %H:%M')"
-            git pull --rebase
-            git push
+            for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; [ "$i" = 5 ] && exit 1; sleep $((i*7)); done
           fi

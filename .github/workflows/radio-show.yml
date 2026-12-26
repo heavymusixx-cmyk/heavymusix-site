@@ -62,6 +62,6 @@ jobs:
               git diff --cached --quiet && { echo "Nothing new."; exit 0; }
               git commit -m "Radio Show: update $(date -u '+%F %H:%M')"
             fi
-            git push
+            git push || for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; [ "$i" = 5 ] && exit 1; sleep $((i*7)); done
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           fi

@@ -2,6 +2,16 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "13 robots now try their save up to 5 times when another robot saves at the same second",
+   "The on-time helper starts all six daily posts, not just two",
+   "CLAUDE.md: one list of today's settings that wins over older wording in the scheduled tasks"
+  ],
+  "why": "The headlines robot failed at 2:07 PM because it tried once; the 1:41 PM post started late. Heavy: make sure the bots are updated and working.",
+  "undo": "Revert this commit; set the 'daily posts on time' task back to 8:41 and 17:41"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "FIX: Google showed about 11 of our 620 pages (no band page, no city show page). The page list now carries true change dates (show/lastmod.json) instead of 'today' for 436 pages every day.",
    "New full lists with plain links: bands-a-z.html (every band) and news-archive.html (every story by month), linked from the Bands and News pages.",
    "City show pages: title now 'Metal Concerts in <City> <year>: <N> Metal Shows', the words people search; every site above us had the year.",

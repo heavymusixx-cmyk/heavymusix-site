@@ -4,6 +4,21 @@
 
 **Outdated line in older task instructions (Heavy, Dec 24, 2026):** some scheduled tasks still say "Phil Anselmo never featured" or "no Pantera/Down spotlight". Follow "Pantera and Down" below instead: both bands play and get covered like any other band, but no content is about Phil himself.
 
+## Every task: today's settings, these win over older numbers in your instructions (Dec 26, 2026)
+
+Scheduled tasks were written at different times. Where your own instructions say something older, use this:
+
+- **Posts:** six a day (8:41 AM, 11:41 AM, 1:41, 3:41, 5:41 and 8:41 PM Arizona), not two. TikTok goes out through Buffer (the "TikTok refill" task); Heavy posts nothing by hand, so no more "TikTok pack" chores for him.
+- **Band page notes:** up to 8 a day by email (not 4), sent without asking. Read "retry" in social/band_notes.json first. The weekend kit and the social manager check social/band_notes.json before naming a band, so nobody is written to twice.
+- **Media notes:** up to 4 a day, plus up to 3 venues a day anywhere in the world.
+- **Listings:** at least one new free place a day (social/places.json).
+- **Guest pitches:** on hold until Heavy says he is ready. Pitch the site.
+- **Pantera and Down:** play and are covered like any band; no content about Phil himself.
+- **Radio song check:** stopped. Don't send it or list it as his job.
+- **Never end a report with "say go" on growth work.** Do it, then tell him. Only his list waits: money, contracts, offers, partnerships, new accounts, songs and bands on the radio, a new look.
+- **Saving to GitHub:** another robot can save at the same second. Always pull and try again, up to 5 times (the headlines robot failed on Dec 26 because it tried once).
+- **"Metal"** in a new chat means: open START HERE in Road to Launch and start with "Where we left off".
+
 The owner's public name is "Heavy". Never put his real name anywhere: site, code comments, commit messages.
 
 ## Site quality standard (always)
