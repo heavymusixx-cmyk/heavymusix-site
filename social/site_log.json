@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-26",
+  "changed": [
+   "FIX: taps on a band page's Play button are now counted (play-tap/band-page, radio.js v103). Posts send fans to band pages, so the busiest path was missing from play_taps.",
+   "FIX: visitors.json now carries play_blocked (someone pressed Play and the phone wanted a second tap); radio.js sent it since Dec 23 but the report dropped it."
+  ],
+  "why": "Heavy, Dec 26: 'Do what has to be done to get views listeners and email list.' We can't fix visitor -> listener while blind to its main step. No change to the look.",
+  "undo": "git revert the 'Fix: count band page plays' commit"
+ },
+ {
   "date": "2026-12-25",
   "changed": [
    "radio.js v102: on phones, Heavy's Radio Show talk breaks now pause when the screen locks or the fan switches apps (YouTube already pauses there) and pick up together with the songs when the fan comes back; a song left waiting after a talk break starts on return."

@@ -1059,6 +1059,7 @@
     var b = e.target.closest && e.target.closest('[data-playband]');
     if (!b) return;
     e.preventDefault();
+    if (!(mode && player)) gcEvent('play-tap/band-page');   // Dec 26, 2026: Play on a band page (where our posts send fans) was never counted
     window.hmxPlayBand(String(b.getAttribute('data-playband') || '').split(',').filter(Boolean), b.getAttribute('data-label') || '');
   });
   window.hmxPlayRadio = function(){

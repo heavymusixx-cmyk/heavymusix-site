@@ -79,6 +79,7 @@ def main():
     row["join_steps"] = {evp(h): int(h.get("count", 0)) for h in ev if evp(h).startswith(("join-start/", "join-sent/", "join-fallback/", "join-tap/"))}
     row["menu_opens"] = sumpre("menu-open")
     row["play_taps"] = {evp(h)[9:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("play-tap/")}   # which play button gets used
+    row["play_blocked"] = sumpre("play-blocked")   # Dec 26, 2026: pressed Play but the phone wanted a second tap
     row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
     row["song_shares"] = sumpre("share-song")
 

@@ -145,7 +145,8 @@ def build(items):
 
 
 def describe(items, span, stamps):
-    lines = [f"🤘 Hear it all free, 24/7, no sign-up: {SITE}?{UTM}", "",
+    lines = [f"🤘 Hear it all free, 24/7, no sign-up: {SITE}?{UTM}",
+             f"📬 Get the week in metal and shows near you, one free email every Tuesday: {SITE}newsletter.html?{UTM}", "",
              f"This week in metal on HeavyMusix ({span}): every moment, with a link to hear that band free.", ""]
     for it, s in zip(items, stamps):
         lines.append(f"{int(s) // 60}:{int(s) % 60:02d} {it['what']}\n👉 {it['link']}")

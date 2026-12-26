@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Weekly YouTube video: its description now has a tappable link to the free Tuesday email, right under the radio link.",
+  "why": "Heavy, Dec 26: views, listeners and email list. Long-video links can be tapped, Shorts links can't, and the email had no link there. 2 email fans, 0 sign-up taps in 7 days.",
+  "number": "visitors to newsletter.html from utm_campaign=weekly, and signup_clicks",
+  "check": "2027-01-10",
+  "undo": "Remove the 📬 line in describe(), scripts/yt_weekly.py"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Seven true famous-band stories hand-written for Dec 27-Jan 2 (Judas Priest, Lemmy, Slayer, Iron Maiden, Black Sabbath, Dio, Metallica); three run as third Shorts. They fill slots that would have been tips, shows lists or promos, because the history bank had nothing from Dec 28.",
   "why": "Heavy, Dec 26: 'Explain why we don't post more', 'Get it done'. Supply of famous-band stories, not YouTube, was the limit: true stories don't need an anniversary, so we no longer run out. Part of the third-Short test, same number. Decision test: two sources each, free, good for bands and fans; each ends on hearing the band on our radio.",
   "number": "average views of these story Shorts vs birthday/anniversary Shorts (1,005-1,380)",
