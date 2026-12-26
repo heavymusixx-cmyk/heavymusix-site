@@ -36,21 +36,27 @@ def w_slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-W_ROWS, _w_seen = [], set()
+W_ROWS, _w_seen = [], {}
 
 
 def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     p = world_place(city_txt)
     if not p or d < TODAY.isoformat():
         return
-    k = (d, (venue or "").lower().strip())
-    if venue and k in _w_seen:
-        return
-    _w_seen.add(k)
     name, region, country = p
+    # Same night, same city, same club = one show, even when one source writes "The Rebel Lounge" and another "Rebel Lounge"
+    # (Dec 26, 2026). The fuller bill wins. The city is part of the check, so House of Blues in two cities stays two shows.
+    k = (d, name.lower(), region, re.sub(r"^the\s+|[^\w]+", "", (venue or "").lower().strip()))
+    old = _w_seen.get(k) if venue else None
+    if old:
+        if len(bill) > len(old["bands"]) and old["bands"].lower() in bill.lower():
+            old["bands"], old["band"] = bill, ""
+        old["age"] = old["age"] or age
+        return
     W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
                    "key": w_slug(name + ("-" + region if region else "") + ("" if region else "-" + country)),
                    "show": name + (", " + region if region else ""), "band": band_key, "age": age})
+    _w_seen[k] = W_ROWS[-1]
 
 
 for _s in shows:                                             # Arizona (full bills, already checked daily)
