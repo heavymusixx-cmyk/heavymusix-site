@@ -15,7 +15,7 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "ask Heavy"
   },
   {
    "band": "Nuclear Remains",
@@ -81,7 +81,7 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "ask Heavy"
   },
   {
    "band": "Nuclear Remains",
@@ -389,7 +389,8 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "77.5K",
-   "status": "waiting"
+   "status": "held",
+   "held_why": "same song already comes in by Suicide Silence"
   },
   {
    "band": "Rings of Saturn",
@@ -895,7 +896,8 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "held",
+   "held_why": "can't confirm these are the band's songs"
   },
   {
    "band": "TORNADIC",
@@ -906,7 +908,8 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "held",
+   "held_why": "can't confirm these are the band's songs"
   },
   {
    "band": "TORNADIC",
@@ -917,7 +920,8 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "held",
+   "held_why": "can't confirm these are the band's songs"
   },
   {
    "band": "TORNADIC",
@@ -928,7 +932,8 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
+   "status": "held",
+   "held_why": "can't confirm these are the band's songs"
   },
   {
    "band": "Avenged Sevenfold",
@@ -1346,17 +1351,6 @@
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",
-   "status": "waiting"
-  },
-  {
-   "band": "Arch Enemy",
-   "song": "The Eagle Flies Alone (edit)",
-   "videoId": "x5AcHMlaQv0",
-   "area": "Everyone else",
-   "place": 1,
-   "why": "top song on YouTube Music",
-   "plays": "",
-   "listeners": "1.14M",
    "status": "waiting"
   },
   {
@@ -3671,17 +3665,6 @@
   },
   {
    "band": "Killswitch Engage",
-   "song": "The End of Heartache (Alternate Version)",
-   "videoId": "5bSf_k7GLMY",
-   "area": "Everyone else",
-   "place": 3,
-   "why": "top song on YouTube Music",
-   "plays": "",
-   "listeners": "1.99M",
-   "status": "waiting"
-  },
-  {
-   "band": "Killswitch Engage",
    "song": "Holy Diver",
    "videoId": "sFxLbPG09xI",
    "area": "Everyone else",
@@ -4155,17 +4138,6 @@
   },
   {
    "band": "Ministry",
-   "song": "Just One Fix (W.S.B. / 12\" Edit)",
-   "videoId": "iZBrJEZZtKQ",
-   "area": "Everyone else",
-   "place": 3,
-   "why": "top song on YouTube Music",
-   "plays": "",
-   "listeners": "479K",
-   "status": "waiting"
-  },
-  {
-   "band": "Ministry",
    "song": "Everyday Is Like Halloween",
    "videoId": "0QUTn0P6Pss",
    "area": "Everyone else",
@@ -4599,17 +4571,6 @@
    "videoId": "xVcMpaeMLk8",
    "area": "Everyone else",
    "place": 4,
-   "why": "top song on YouTube Music",
-   "plays": "",
-   "listeners": "634K",
-   "status": "waiting"
-  },
-  {
-   "band": "Opeth",
-   "song": "Ending Credits",
-   "videoId": "0GKqRI9RxE0",
-   "area": "Everyone else",
-   "place": 5,
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "634K",
@@ -8790,17 +8751,6 @@
    "videoId": "TVmCbMM_en8",
    "area": "Everyone else",
    "place": 3,
-   "why": "top song on YouTube Music",
-   "plays": "",
-   "listeners": "",
-   "status": "waiting"
-  },
-  {
-   "band": "Revocation",
-   "song": "Dyers Eve (Bonus Track)",
-   "videoId": "MobVwStq-G0",
-   "area": "Everyone else",
-   "place": 4,
    "why": "top song on YouTube Music",
    "plays": "",
    "listeners": "",

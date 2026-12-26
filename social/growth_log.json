@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Bands on the radio get their biggest missing songs: 789 ready, up to 35 a day, Arizona first, then Bay Area, LA, everyone else. Big-band hits stay at 15 a day. Two curiosity posts queued (Jan 5, Jan 9).",
+  "why": "Heavy's order. People press Play for songs they know.",
+  "undo": "Remove the fill_tops step in playlist-rotator.yml; delete the two queue entries",
+  "check_next": "2027-01-09: 24/7 playlist views (4,740 on Dec 26) and site listeners; 2027-01-16: curiosity posts vs. band-name posts"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Series 'The people who built metal': five more posts queued every other Thursday, Jan 21 to Mar 18 (Megaforce, Neal Kay, Monte Conner, Earache, Nuclear Blast), each opening with the famous band, one note to each once live.",
   "why": "Heavy's idea. Famous-band Shorts get 1,053-1,386 views, so the band opens and the pioneer is the answer.",
   "undo": "Delete those dates in social/queue.json and social/industry_days.json",

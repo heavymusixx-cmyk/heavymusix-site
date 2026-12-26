@@ -142,6 +142,9 @@ def main():
     removed = {x.get("v") for x in rq.get("songs", [])} | {norm(first_band(x["band"])) + "|" + norm(x["song"]) for x in rq.get("songs", [])}
     passed = {norm(first_band(q["band"])) + "|" + norm(q["song"]) for q in data["songs"]}   # anything robots handled before
     passed |= {q.get("videoId") for q in data["songs"] if q.get("videoId")}
+    for x in load(os.path.join(HERE, "top_fill.json"), {}).get("songs", []):   # added by fill_tops.py, maybe minutes ago
+        if x.get("status") == "added":
+            on_radio |= {x.get("videoId"), norm(first_band(x["band"])) + "|" + norm(x["song"])}
     roots = roots_bands()
 
     from ytmusicapi import YTMusic

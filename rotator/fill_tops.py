@@ -23,7 +23,7 @@ OUT, COUNT = os.path.join(HERE, "top_fill.json"), os.path.join(HERE, "top_fill_t
 TOP, TOP_AZ = 5, 10
 BAY = {"san francisco bay area", "san francisco", "oakland", "berkeley", "richmond", "concord"}
 LA = {"los angeles", "huntington park", "glendale", "oxnard", "orange county", "huntington beach", "riverside"}
-NOT = re.compile(r"\b(live|demo|remix|remixed|instrumental|acoustic|karaoke|commentary|interlude|intro|medley|re-?recorded|sped up|slowed)\b", re.I)
+NOT = re.compile(r"\b(live|demo|remix|remixed|instrumental|acoustic|karaoke|commentary|interlude|intro|medley|re-?recorded|sped up|slowed|alternate|alternative version|edit|bonus track|credits)\b", re.I)
 
 
 def load(*p, default=None):
@@ -139,10 +139,14 @@ def add(n, apply):
     import playlist_rotator as R
     yt, main_id = R.youtube_client(scheduled=True), R.extract_id(open(R.LINK_FILE).read())
     have = {it.get("snippet", {}).get("resourceId", {}).get("videoId") for it in R.fetch_items(yt, main_id)}
+    # Another robot may have added the same song today in another version (auto_hits, or Heavy himself).
+    cat = load("..", "show", "catalog.json", default=[])
+    names = {(norm(c["n"]), base(c["t"])) for c in (cat if isinstance(cat, list) else cat.values())}
+    names |= {(norm(first_band(q["band"])), base(q["song"])) for q in load("add_queue.json")["songs"] if q.get("status") == "hit_added"}
     done = 0
     try:
         for x in todo:
-            if x["videoId"] in have:
+            if x["videoId"] in have or (norm(x["band"]), base(x["song"])) in names:
                 x["status"] = "added"; continue
             try:
                 _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": main_id,
