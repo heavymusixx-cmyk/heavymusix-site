@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T18:22+00:00",
+ "updated": "2026-12-26T18:52+00:00",
  "accounts": {
   "instagram": {
-   "followers": 17,
+   "followers": 18,
    "posts": 19
   },
   "facebook": {
@@ -25,6 +25,34 @@
  ],
  "posts": [
   {
+   "platform": "facebook",
+   "id": "1501072919761452_122107302375589764",
+   "when": "2026-12-26T18:40:14+0000",
+   "kind": "post",
+   "text": "💀 GOT OFFERED A DEAL? CHECK IT FIRST\n\nPut the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not leg",
+   "link": "https://www.facebook.com/122100552981589764/posts/122107302375589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18348072076278607",
+   "when": "2026-12-26T18:40:11+0000",
+   "kind": "image",
+   "text": "💀 GOT OFFERED A DEAL? CHECK IT FIRST\n\nPut the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not leg",
+   "link": "https://www.threads.com/@heavymusix/post/DhbBFLOlHjH",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
    "platform": "youtube",
    "id": "C9gQfUuVSeA",
    "when": "2026-12-26T15:45:15Z",
@@ -32,7 +60,7 @@
    "text": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://youtube.com/shorts/C9gQfUuVSeA",
    "privacy": "public",
-   "views": 42,
+   "views": 71,
    "likes": 1,
    "comments": 0
   },
@@ -59,13 +87,13 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 2,
    "comments": 0,
-   "views": 44,
-   "reach": 9,
+   "views": 92,
+   "reach": 70,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6123,
-   "ig_reels_video_view_total_time": 55108
+   "ig_reels_avg_watch_time": 4183,
+   "ig_reels_video_view_total_time": 280291
   },
   {
    "platform": "threads",
@@ -89,7 +117,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1052,
+   "views": 1053,
    "likes": 15,
    "comments": 0
   },
@@ -231,7 +259,7 @@
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 172,
+   "views": 181,
    "likes": 10,
    "comments": 0
   },
@@ -288,7 +316,7 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1341,
+   "views": 1347,
    "likes": 39,
    "comments": 1
   },
@@ -461,7 +489,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1371,
+   "views": 1386,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
@@ -711,7 +739,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 694,
+   "views": 696,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
