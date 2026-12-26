@@ -252,7 +252,7 @@ Avoid: link posts on Threads, a link sticker on every Story, pop-ups on arrival,
 ## Posting rhythm (owner, Dec 20, 2026: "post as much as possible ... so we don't look desperate, spamming")
 - Threads, Facebook, Bluesky (and Discord once it opens): 6 a day since Dec 26, 2026 (Heavy: "why are you not just blasting every few hours? Sending site promos on rotations"): 8:41 AM news, 11:41 site promo (7 in rotation, each one specific reason), 1:41 PM afternoon post, 3:41 a band to press play on, 5:41 famous-band story, 8:41 fan question or a second promo. Check Jan 9, 2027: total visitors from Threads, Facebook and Bluesky a day, not views per post. If total visitors don't rise, go back to 3.
 - Instagram: 2 a day (morning and evening), plus the collab invite on Reels. More feed posts a day cut reach per post there.
-- YouTube Shorts: morning and evening videos, plus a third at 1:41 PM when it leads with a famous band. TikTok: 1-2 a day, scheduled from Heavy's Chrome after his yes.
+- YouTube Shorts: morning and evening videos, plus a third at 1:41 PM when it leads with a famous band. TikTok: 1-2 a day through Buffer's free plan (Heavy connected it Dec 26, 2026; 10 posts can wait at once). The "TikTok refill (Buffer)" task tops it up Wed and Sat and reads the results. Only TikTok is in Buffer; everything else posts from our own robots, so nothing goes out twice.
 - Never the same kind of post twice in one day; the worldwide shows post at most 3 times a week. If reach per post drops for two weeks after a change, cut back.
 
 ## Growth deep dive (Dec 20, 2026; owner: "deep deep dive, do everything possible to grow")
