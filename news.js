@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-26",
+    tag: "News",
+    title: "In Flames tease new music for spring 2027, after wrapping their 15th album with Howard Benson",
+    text: [
+      "In Flames are getting ready to break their silence. The Gothenburg band posted a short studio teaser on Instagram this week, full of soundboards, amps, microphones and the band at work, ending on three words: \"In Flames Spring 2027\". The band haven't said yet whether it is a single, an EP or the full album.",
+      "The timing fits. In Flames finished recording their 15th studio album in Los Angeles back in March with producer Howard Benson, who has worked with them since 2016. It will follow \"Foregone\", released in February 2023 on Nuclear Blast. Title, label and release date are still under wraps.",
+      "The road is already booked. In Flames co-headline a 26-date European and UK arena tour with Trivium from March 29 in Dublin, with Paleface Swiss and Vola on every date. Then they play at home: they headline the second night of Göteborg Brinner at Gothenburg's Frihamnen on July 1, the day after Judas Priest top the bill.",
+      "Source: Lambgoat, Metal Injection, Blabbermouth"
+    ]
+  },
+  {
     date: "2026-12-25",
     tag: "Tours",
     title: "TesseracT drummer Jay Postones says each member expects to take home about $34 a show on the band's January US tour",

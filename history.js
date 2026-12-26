@@ -269,5 +269,11 @@ var HISTORY = {
     {year: 1968, type: "Event", text: "Led Zeppelin play their first show in North America, opening for Vanilla Fudge at the Auditorium Arena in Denver. It kicks off their first North American tour.", band: "", source: "Colorado Public Radio, Q105"},
     {year: 1981, type: "Event", text: "AC/DC's \"For Those About to Rock We Salute You\" hits No. 1 on the Billboard 200, the band's first US chart-topping album.", band: "", source: "Metal Odyssey, Q105"},
     {year: 1983, type: "Event", text: "KISS open the North American leg of their \"Lick It Up\" tour at the Omni in Atlanta.", band: "", source: "Metal Odyssey, Wikipedia"}
+  ],
+  "12-27": [
+    {year: 1944, type: "Born", text: "Mick Jones is born in Portsmouth, England. The guitarist went on to found Foreigner in 1976.", band: "", source: "WRAT, Songfacts"},
+    {year: 1969, type: "Event", text: "\"Led Zeppelin II\" begins its run at No. 1 on the Billboard 200. It went on to spend seven weeks there in all, ahead of The Beatles and The Rolling Stones that Christmas.", band: "", source: "WRAT, iHeartRadio"},
+    {year: 1975, type: "Event", text: "Queen score their first No. 1 album in the UK with \"A Night at the Opera\".", band: "", source: "WRAT, iHeartRadio"},
+    {year: 1985, type: "Event", text: "Metallica finish recording their third album, \"Master of Puppets\". It became one of the most important metal albums ever made.", band: "metallica", source: "WRAT, iHeartRadio"}
   ]
 };
