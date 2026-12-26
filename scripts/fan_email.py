@@ -217,7 +217,7 @@ def main():
         if not lst:
             print(f'No Brevo list named "{LIST_NAME}" yet; nothing sent.')
             return
-        if not lst.get("uniqueSubscribers") and not lst.get("totalSubscribers"):
+        if not (lst["uniqueSubscribers"] if lst.get("uniqueSubscribers") is not None else lst.get("totalSubscribers")):   # people who left do not count
             print("The fan list has no subscribers yet; nothing sent.")
             return
         if not announce:   # never twice in a week (Dec 15, 2026: a second run sent the same email again)

@@ -44,7 +44,10 @@ def email_subscribers():
         print("email list:", str(e)[:120])
         return None
     lst = next((l for l in lists if l.get("name", "").strip().lower() == LIST_NAME.lower()), None)
-    return (lst.get("uniqueSubscribers") or lst.get("totalSubscribers") or 0) if lst else 0
+    if not lst:
+        return 0
+    n = lst.get("uniqueSubscribers")   # people who still get the email; the total also counts those who left
+    return n if n is not None else (lst.get("totalSubscribers") or 0)
 
 
 def post_type(text):
