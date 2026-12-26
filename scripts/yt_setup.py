@@ -60,16 +60,19 @@ def home_sections(yt, main_id, fresh_id, apply, report):
         st = yt.playlists().list(part="snippet,status,contentDetails", id=",".join(p for p in (main_id, fresh_id) if p)).execute().get("items", [])
         report["home_playlists"] = [[p["id"], p["snippet"]["title"], p["status"]["privacyStatus"], p["contentDetails"]["itemCount"]] for p in st]
         want = [p for p in (main_id, fresh_id) if any(x["id"] == p and x["status"]["privacyStatus"] == "public" for x in st)]
-        for pos, pid in enumerate(want):
-            mine = [s for s in secs if s.get("contentDetails", {}).get("playlists", []) == [pid]]
-            if mine and mine[0]["snippet"].get("position") == pos:
-                continue
+        # A row that shows a playlist's SONGS never appeared on the public page (seen Dec 26, 2026: saved at spot 1, missing on the
+        # page). A row of PLAYLISTS shows our own cover with our own title, so one tap starts the radio.
+        good = [s for s in secs if s.get("contentDetails", {}).get("playlists", []) == want and s["snippet"].get("position") == 0
+                and s["snippet"].get("type", "").lower() == "multipleplaylists"]
+        if want and not good:
             if apply:
-                for s in mine:
-                    yt.channelSections().delete(id=s["id"]).execute()
+                for s in secs:
+                    if set(s.get("contentDetails", {}).get("playlists", [])) & set(want):   # only our own old radio rows
+                        yt.channelSections().delete(id=s["id"]).execute()
                 yt.channelSections().insert(part="snippet,contentDetails", body={
-                    "snippet": {"type": "singlePlaylist", "position": pos}, "contentDetails": {"playlists": [pid]}}).execute()
-            report["done"].append(f"home page: {pid} at spot {pos + 1}")
+                    "snippet": {"type": "multiplePlaylists", "position": 0, "title": "\u25b6 Listen now: free metal radio, 24/7"},
+                    "contentDetails": {"playlists": want}}).execute()
+            report["done"].append("home page: radio row at the top")
         if apply:
             secs = yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
             report["home_after"] = [[s["snippet"].get("type"), s["snippet"].get("position"), s.get("contentDetails", {}).get("playlists", [])] for s in secs]
