@@ -349,6 +349,40 @@ def _sunday(h):
     return dict(h, page="newsletter.html", more="Get the week's metal in one free email every Tuesday. Sign up on heavymusix.com")
 
 
+def _queued(day, slot):
+    """The hand-written entry for this day and slot in social/queue.json, or None."""
+    try:
+        q = json.load(open("social/queue.json", encoding="utf-8"))
+    except Exception:
+        return None
+    return next((e for e in q if e.get("date") == day.isoformat() and e.get("slot") == slot), None)
+
+
+def _names_in(text):
+    return {n for n in BIG_NAMES if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text)}
+
+
+def _famous_extra(day):
+    """Third Short of the day (Dec 26, 2026; owner: "Why are we not posting more"): a famous band's moment from today that
+    the morning and evening posts don't cover. Shorts led by a famous band get about 1,000-1,350 views each, even three in
+    one day (Dec 24); the rest get 8-690. No famous moment left = None, so the usual question or tip runs and YouTube is skipped."""
+    if _queued(day, "afternoon"):
+        return None
+    taken = ""
+    for slot in ("morning", "evening"):
+        it = _queued(day, slot) or plan(day, slot) or {}
+        taken += " " + " ".join(str(it.get(k, "")) for k in ("kicker", "big", "body", "hook", "text"))
+    used = _names_in(taken)
+    all_hist = js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
+    good = [h for h in all_hist if h.get("type") not in ("Died", "Remembering") and _hist_score(h, day) >= 4
+            and _names_in(first_sentence(h["text"])) and not (_names_in(h["text"]) & used)]
+    if not good:
+        return None
+    best = max(good, key=lambda x: (_hist_score(x, day), -x["year"]))
+    it = _history(day, skip=" ".join(clip(h["text"], 330) for h in all_hist if h is not best))
+    return dict(it, third_short=True) if it else None
+
+
 def plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
@@ -364,7 +398,7 @@ def plan(day, slot):
         order = {0: [lambda: _tip(day)], 1: tue, 2: [lambda: _question(day)],
                  3: [lambda: _tip(day)], 4: [lambda: _question(day)], 5: [lambda: _tip(day)],
                  6: [lambda: _question(day)]}[wd]
-        order += [lambda: dict(PROMOS["radio"])]
+        order = [lambda: _famous_extra(day)] + order + [lambda: dict(PROMOS["radio"])]
     else:
         # Dec 22, 2026: history gets ~270 views a post, promos 5-30, tips ~3, so Tue, Wed and Fri evenings lead with
         # today's most famous moment too (never the one the morning post used); the promo or tip is only the fallback.

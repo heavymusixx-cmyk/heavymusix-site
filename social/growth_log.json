@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-26",
+  "change": "Third YouTube Short on days with a famous band's history moment the morning and evening posts don't cover (1:41 PM; scripts/social_plan.py _famous_extra, yt_short.py). Other afternoons keep the question or tip and stay off YouTube. First one: AC/DC, Dec 26.",
+  "why": "Heavy, Dec 26: 'Why are we not posting more'. Shorts led by Iron Maiden, Motörhead or Judas Priest got 1,005-1,380 views each; Dec 24 had three Shorts and both famous ones passed 1,300. The rest got 8-875. YouTube's upload limit is not the constraint. Decision test: checked facts, free, good for bands and fans; no filler added.",
+  "number": "views on third Shorts, and YouTube visitors a day in visitors.json (baseline Dec 20-25: 2-7 a day)",
+  "check": "2027-01-09",
+  "undo": "git revert this commit"
+ },
+ {
   "date": "2026-12-24",
   "change": "Weekly long YouTube video 'This week in metal' (scripts/yt_weekly.py): Sunday evenings, instead of that evening's Short, the week's news and history clips are stitched into one landscape video whose description has a clickable link to every band page and story.",
   "why": "Heavy's first goal (100 radio listening hours a week). YouTube is our biggest reach (~500 views a Short) but Shorts links aren't clickable; long-video description links are, and Shorts can point to the long video with YouTube's related-video link (YouTube Creator blog). Decision test: legal (our own clips, credited CC music), free, aims at listeners.",

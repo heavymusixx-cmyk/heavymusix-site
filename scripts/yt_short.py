@@ -1,7 +1,8 @@
 """Posts the day's HeavyMusix video to YouTube Shorts on the @HeavyMusix channel (owner, Dec 19, 2026: "YouTube Shorts").
 Runs after scripts/autopost.py in the Auto-post workflow. Morning and evening slots: two Shorts a day (owner, Dec 20, 2026:
 "Should we do more?"; Shorts are our best reach). The playlist reshuffle's daily budget was trimmed (180 -> 130 changes)
-so both uploads fit inside YouTube's daily allowance, which the playlist robots share. Afternoon slot never uploads. Uses the same video autopost.py made
+so both uploads fit inside YouTube's daily allowance, which the playlist robots share. Afternoon: a third Short only when
+it is a famous band's moment (Dec 26, 2026, social_plan._famous_extra); questions and tips stay off YouTube. Uses the same video autopost.py made
 (social/cards/<date>-<slot>.mp4) and its music credit, and remembers the upload in social/posted.json.
 Sign-in: the YT_TOKEN secret (the HeavyMusix Google account, "youtube" permission, which includes uploads).
 Note: YouTube keeps uploads from unaudited API projects private. If YouTube locks the Short as private, that is
@@ -10,10 +11,10 @@ import datetime, json, os, sys
 
 AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
-slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "evening")
+slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "afternoon" if now.hour < 17 else "evening")
 key = f"{now.date().isoformat()}-{slot}"
-if slot not in ("morning", "evening", "special"):   # "special": an extra post the owner asks for by hand
-    print("Shorts go up with the morning and evening posts only."); sys.exit(0)
+if slot not in ("morning", "afternoon", "evening", "special"):   # "special": an extra post the owner asks for by hand
+    print("No Short for this slot."); sys.exit(0)
 raw = os.environ.get("YT_TOKEN", "").strip()
 if not raw:
     print("No YT_TOKEN; skipping Shorts."); sys.exit(0)
@@ -36,7 +37,9 @@ import social_plan
 item = social_plan.plan(now.date(), slot)
 for q in (json.load(open("social/queue.json")) if os.path.exists("social/queue.json") else []):
     if q.get("date") == now.date().isoformat() and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "third_short") and v})
+if slot == "afternoon" and not item.get("third_short"):   # hand-written afternoon posts opt in with "third_short": true
+    print("Afternoon post is not a famous-band moment; no third Short today."); sys.exit(0)
 credit = ""
 if os.path.exists(video + ".json"):
     credit = json.load(open(video + ".json")).get("credit", "")

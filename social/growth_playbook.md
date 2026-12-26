@@ -122,6 +122,8 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 
 ## This week
 
+Dec 26, 2026 (Heavy: "Why are we not posting more"): **a third Short, only for a famous band.** The 1:41 PM post also goes to YouTube when today has a famous band's moment the other two posts don't use (automatic; a hand-written afternoon queue entry opts in with `"third_short": true`). No filler Shorts: more posts only when the band's name can carry them. Lead with the name plus a surprising fact, never a bare year. Check Jan 9, 2027.
+
 Dec 24, 2026 (Heavy: "That's the first goal. Adjust plan to get there"): **FIRST GOAL: 100 radio listening hours a week, held for a month.** It unlocks the rest (our own licensed stream, Radio Show sponsors, label later; Road to Launch, "First goal"). Until we reach it, every robot works for this one number:
 - **One ask: press Play.** Every post, Short, caption, band note and the fan email ends on listening ("Hear <band> free, 24/7, on HeavyMusix Radio"), linking the band's page (it has a Listen box) or the home page. Follow and email asks come second, never instead.
 - **Measure it right:** from Dec 25 the radio counts every 5 minutes of listening (radio.js v101, `listen-5min/<n>`), so short listens show up; before that only full half hours counted. Read `listening_hours` in visitors.json daily; the weekly report shows the 7-day total against the goal.
