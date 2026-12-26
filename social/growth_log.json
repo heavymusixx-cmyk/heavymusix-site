@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Posts no longer favor hard rock names (AC/DC, Guns N' Roses, Mötley Crüe, Alice Cooper, Rage Against The Machine, Faith No More).",
+  "why": "Heavy: AC/DC is not metal. None of the six is on our radio, so a viewer who came could not hear them.",
+  "undo": "Put the names back in BIG_NAMES in scripts/social_plan.py",
+  "check_next": "2027-01-09"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Band page notes doubled to up to 8 a day; bands with only label, PR or booking contacts are back in play.",
   "why": "A band sharing its page is the one outreach that has worked (Savage Lands, 1 of 16)",
   "numbers": "16 written, 1 shared, 170 left",

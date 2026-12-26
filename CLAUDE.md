@@ -17,6 +17,8 @@ Scheduled tasks were written at different times. Where your own instructions say
 - **Radio song check:** stopped. Don't send it or list it as his job.
 - **Never end a report with "say go" on growth work.** Do it, then tell him. Only his list waits: money, contracts, offers, partnerships, new accounts, songs and bands on the radio, a new look.
 - **Saving to GitHub:** another robot can save at the same second. Always pull and try again, up to 5 times (the headlines robot failed on Dec 26 because it tried once).
+- **Fix errors all the time (Heavy, Dec 26, 2026: "These errors you must fix all the time").** The robot check runs four times a day (5:47 AM, 10:47 AM, 2:47 PM, 9:47 PM Arizona). Any task or chat that finds a failed robot fixes the cause, looks for the same weak spot in the other robots, reruns it and confirms it passed before moving on.
+- **Posts are about metal bands (Heavy, Dec 26, 2026: "AC/DC is not metal why are we posting?").** No posts built around hard rock names such as AC/DC, Guns N' Roses, Mötley Crüe or Alice Cooper, however famous. Prefer bands that are on HeavyMusix Radio, so a viewer who comes can press Play and hear them.
 - **"Metal"** in a new chat means: open START HERE in Road to Launch and start with "Where we left off".
 
 The owner's public name is "Heavy". Never put his real name anywhere: site, code comments, commit messages.

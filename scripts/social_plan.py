@@ -138,9 +138,10 @@ HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died"
 
 
 # Names nearly every metalhead knows, on top of the bands on the radio (used only to choose which moment to post).
+# Metal only (Heavy, Dec 26, 2026: "AC/DC is not metal"): no hard rock names we don't play on the radio.
 BIG_NAMES = ("Metallica", "Iron Maiden", "Judas Priest", "Black Sabbath", "Ozzy", "Slayer", "Megadeth", "Anthrax", "Motörhead", "Dio",
-             "Slipknot", "Korn", "Tool", "Rammstein", "Sepultura", "Mötley Crüe", "AC/DC", "Alice Cooper", "Guns N' Roses",
-             "System Of A Down", "Rage Against The Machine", "Faith No More", "Testament", "Exodus", "Lamb of God", "Gojira", "Mastodon",
+             "Slipknot", "Korn", "Tool", "Rammstein", "Sepultura", 
+             "System Of A Down", "Testament", "Exodus", "Lamb of God", "Gojira", "Mastodon",
              "Kreator", "Destruction", "Opeth", "Cannibal Corpse", "Deftones", "Meshuggah", "Dream Theater", "Helloween", "Manowar", "Venom")
 
 
