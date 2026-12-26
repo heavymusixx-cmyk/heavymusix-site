@@ -2093,8 +2093,8 @@
 },
 "Ptuum_z2xeI": {
 "al": "Fatal Portrait",
-"chk": "2026-12-26",
-"y": 1985
+"ok": true,
+"y": 1986
 },
 "PzRVVw7QjvY": {
 "al": "Duél",
@@ -2316,6 +2316,11 @@
 "ok": true,
 "y": 2014
 },
+"SnIkJAtcO8k": {
+"al": "Destiny",
+"ok": true,
+"y": 1988
+},
 "SprY9eL8ZPg": {
 "al": "Para Bellum",
 "ok": true,
@@ -2500,7 +2505,9 @@
 "y": 2017
 },
 "VHbA56wLVQU": {
-"miss": "2026-12-26"
+"al": "Trashed, Lost & Strungout",
+"ok": true,
+"y": 2004
 },
 "VHvmvR7MbAk": {
 "al": "Nightbringers",
@@ -2551,6 +2558,11 @@
 "al": "Worship Music",
 "ok": true,
 "y": 2011
+},
+"VgZ9x76LrUs": {
+"al": "Are You Dead Yet?",
+"ok": true,
+"y": 2005
 },
 "VoQQfszPn9k": {
 "al": "Time Is Up",
@@ -2961,7 +2973,9 @@
 "y": 2026
 },
 "_GqxPfxObrc": {
-"miss": "2026-12-23"
+"al": "The Ghost of a Future Dead",
+"ok": true,
+"y": 2026
 },
 "_JkK0IlEDB4": {
 "al": "Symbolic",
@@ -4754,6 +4768,11 @@
 "ok": true,
 "y": 2023
 },
+"tjbMJUEPUUs": {
+"al": "Black Metal",
+"ok": true,
+"y": 1982
+},
 "tl_kMbxWNjw": {
 "al": "Epitaph",
 "ok": true,
@@ -5129,6 +5148,11 @@
 "al": "The Great Southern Trendkill",
 "ok": true,
 "y": 1996
+},
+"xvtBz3pnXD0": {
+"al": "Melissa",
+"ok": true,
+"y": 1983
 },
 "y-szvsPABsI": {
 "al": "King of Everything",

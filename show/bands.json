@@ -10443,12 +10443,12 @@
    {
     "d": "2027-02-24",
     "city": "Tokyo, Japan",
-    "venue": "Budokan"
+    "venue": "Nippon Budokan"
    },
    {
     "d": "2027-02-25",
     "city": "Tokyo, Japan",
-    "venue": "Budokan"
+    "venue": "Nippon Budokan"
    },
    {
     "d": "2027-03-09",
@@ -10483,7 +10483,7 @@
    {
     "d": "2027-03-18",
     "city": "Birmingham, UK",
-    "venue": "bp pulse LIVE"
+    "venue": "BP Pulse Live"
    },
    {
     "d": "2027-03-19",
@@ -10493,7 +10493,7 @@
    {
     "d": "2027-03-21",
     "city": "Paris, France",
-    "venue": "Zénith Paris - La Villette"
+    "venue": "Zenith Paris - La Villette"
    },
    {
     "d": "2027-03-23",
@@ -10507,7 +10507,7 @@
    },
    {
     "d": "2027-03-25",
-    "city": "Düsseldorf, Germany",
+    "city": "Dusseldorf, Germany",
     "venue": "Mitsubishi Electric Halle"
    },
    {
@@ -10523,7 +10523,7 @@
    {
     "d": "2027-03-30",
     "city": "Hamburg, Germany",
-    "venue": "Sporthalle Hamburg"
+    "venue": "Sporthalle"
    },
    {
     "d": "2027-04-01",
@@ -10532,7 +10532,7 @@
    },
    {
     "d": "2027-04-02",
-    "city": "Kraków, Poland",
+    "city": "Krakow, Poland",
     "venue": "Tauron Arena"
    },
    {
@@ -10557,7 +10557,7 @@
    },
    {
     "d": "2027-04-10",
-    "city": "Barcelona, Spain",
+    "city": "Badalona, Spain",
     "venue": "Olimpic Arena"
    },
    {
@@ -10587,7 +10587,7 @@
    },
    {
     "d": "2027-05-19",
-    "city": "Los Angeles, CA",
+    "city": "Inglewood, CA",
     "venue": "Kia Forum"
    },
    {
@@ -10622,7 +10622,7 @@
    },
    {
     "d": "2027-05-31",
-    "city": "Riverside, MO",
+    "city": "Kansas City, MO",
     "venue": "Morton Amphitheater"
    },
    {
@@ -10636,7 +10636,7 @@
     "venue": "Pine Knob Music Theatre"
    }
   ],
-  "tour_checked": "2026-12-02",
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-02",
   "official": "https://www.megadeth.com/",
   "official_ok": true,
@@ -17656,12 +17656,12 @@
    {
     "d": "2027-01-29",
     "city": "Vienna, Austria",
-    "venue": "Flex Club"
+    "venue": "Flex"
    },
    {
     "d": "2027-01-30",
     "city": "Salzburg, Austria",
-    "venue": "Rock House"
+    "venue": "Rockhouse"
    },
    {
     "d": "2027-01-31",
@@ -17729,7 +17729,7 @@
     "venue": "Substage"
    }
   ],
-  "tour_checked": "2026-12-02",
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-02",
   "official": "https://www.tbdmofficial.com",
   "official_ok": true,
@@ -21000,12 +21000,162 @@
   ],
   "tour": [
    {
+    "d": "2027-04-29",
+    "city": "Boston, MA",
+    "venue": "MGM Music Hall at Fenway"
+   },
+   {
+    "d": "2027-04-30",
+    "city": "Atlantic City, NJ",
+    "venue": "Ovation Hall"
+   },
+   {
+    "d": "2027-05-02",
+    "city": "Uncasville, CT",
+    "venue": "Mohegan Sun Arena"
+   },
+   {
+    "d": "2027-05-04",
+    "city": "Youngstown, OH",
+    "venue": "Covelli Center"
+   },
+   {
+    "d": "2027-05-05",
+    "city": "Johnstown, PA",
+    "venue": "1st Summit Arena"
+   },
+   {
+    "d": "2027-05-07",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville"
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Cherokee, NC",
+    "venue": "Harrah's Cherokee Casino Resort Event Center"
+   },
+   {
+    "d": "2027-05-10",
+    "city": "St. Louis, MO",
+    "venue": "Saint Louis Music Park"
+   },
+   {
+    "d": "2027-05-11",
+    "city": "Cincinnati, OH",
+    "venue": "PNC Pavilion"
+   },
+   {
+    "d": "2027-05-13",
+    "city": "Indianapolis, IN",
+    "venue": "Everwise Amphitheater at White River State Park"
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Charlotte, NC",
+    "venue": "Truliant Amphitheater"
+   },
+   {
+    "d": "2027-05-16",
+    "city": "Ocean City, MD",
+    "venue": "Boardwalk Rock"
+   },
+   {
+    "d": "2027-05-18",
+    "city": "Pikeville, KY",
+    "venue": "Appalachian Wireless Arena"
+   },
+   {
+    "d": "2027-05-19",
+    "city": "Saginaw, MI",
+    "venue": "Dow Events Center"
+   },
+   {
+    "d": "2027-05-21",
+    "city": "Toledo, OH",
+    "venue": "Huntington Center"
+   },
+   {
+    "d": "2027-05-23",
+    "city": "Moline, IL",
+    "venue": "Vibrant Arena"
+   },
+   {
+    "d": "2027-05-25",
+    "city": "Waukee, IA",
+    "venue": "Vibrant Music Hall"
+   },
+   {
+    "d": "2027-05-27",
+    "city": "Salt Lake City, UT",
+    "venue": "Maverick Center"
+   },
+   {
+    "d": "2027-05-28",
+    "city": "Reno, NV",
+    "venue": "Reno Events Center"
+   },
+   {
+    "d": "2027-05-30",
+    "city": "Las Vegas, NV",
+    "venue": "Fontainebleau"
+   },
+   {
+    "d": "2027-06-22",
+    "city": "Groningen, Netherlands",
+    "venue": "Martinihal"
+   },
+   {
+    "d": "2027-06-24",
+    "city": "Copenhagen, Denmark",
+    "venue": "Copenhell"
+   },
+   {
+    "d": "2027-06-30",
+    "city": "Gothenburg, Sweden",
+    "venue": "Gothenburg Burning"
+   },
+   {
+    "d": "2027-07-01",
+    "city": "Uppsala, Sweden",
+    "venue": "Botanical Garden"
+   },
+   {
     "d": "2027-07-03",
     "city": "Helsinki, Finland",
-    "venue": "Tuska Festival, Suvilahti"
+    "venue": "Tuska Festival"
+   },
+   {
+    "d": "2027-07-06",
+    "city": "Riga, Latvia",
+    "venue": "Wondersala"
+   },
+   {
+    "d": "2027-07-08",
+    "city": "Gliwice, Poland",
+    "venue": "PreZero Arena Gliwice"
+   },
+   {
+    "d": "2027-07-10",
+    "city": "Sperken, Austria",
+    "venue": "Burg Clam"
+   },
+   {
+    "d": "2027-07-11",
+    "city": "Vizovice, Czech Republic",
+    "venue": "Masters of Rock"
+   },
+   {
+    "d": "2027-07-14",
+    "city": "Markopoulo, Greece",
+    "venue": "Release Athens"
+   },
+   {
+    "d": "2027-07-17",
+    "city": "Istanbul, Turkey",
+    "venue": "KucukCiftlik Park"
    }
   ],
-  "tour_checked": "2026-12-02",
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-02",
   "official": "https://judaspriest.com/",
   "official_ok": true,
@@ -23345,29 +23495,8 @@
     ]
    }
   ],
-  "tour": [
-   {
-    "d": "2026-12-05",
-    "city": "Bogota, Colombia",
-    "venue": "Vive Claro"
-   },
-   {
-    "d": "2026-12-10",
-    "city": "Santiago, Chile",
-    "venue": "Estadio Santa Laura"
-   },
-   {
-    "d": "2026-12-14",
-    "city": "Buenos Aires, Argentina",
-    "venue": "Movistar Arena"
-   },
-   {
-    "d": "2026-12-17",
-    "city": "Sao Paulo, Brazil",
-    "venue": "Allianz Parque"
-   }
-  ],
-  "tour_checked": "2026-12-02",
+  "tour": [],
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-02",
   "official": "https://www.slayer.net",
   "official_ok": true,
@@ -23922,6 +24051,11 @@
   ],
   "tour": [
    {
+    "d": "2027-03-18",
+    "city": "Houston, TX",
+    "venue": "Hell's Heroes"
+   },
+   {
     "d": "2027-03-19",
     "city": "Austin, TX",
     "venue": "Come and Take It Live"
@@ -23934,12 +24068,17 @@
    {
     "d": "2027-03-23",
     "city": "Greenville, SC",
-    "venue": "Radio Room"
+    "venue": "The Radio Room"
    },
    {
     "d": "2027-03-25",
     "city": "Leesburg, VA",
     "venue": "Tally Ho Theater"
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Ridgefield, CT",
+    "venue": "The Ridgefield Playhouse"
    },
    {
     "d": "2027-03-27",
@@ -23967,6 +24106,11 @@
     "venue": "The Machine Shop"
    },
    {
+    "d": "2027-04-03",
+    "city": "St. Charles, IL",
+    "venue": "Arcada Theatre"
+   },
+   {
     "d": "2027-04-04",
     "city": "Green Bay, WI",
     "venue": "EPIC Event Center"
@@ -23984,10 +24128,10 @@
    {
     "d": "2027-05-07",
     "city": "Daytona Beach, FL",
-    "venue": "Welcome to Rockville (Daytona International Speedway)"
+    "venue": "Welcome to Rockville"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-01",
   "official": "https://www.metalchurchofficial.com/",
   "official_ok": true
@@ -25189,17 +25333,12 @@
   ],
   "tour": [
    {
-    "d": "2027-03-11",
-    "city": "Manchester, UK",
-    "venue": "Albert Hall"
-   },
-   {
     "d": "2027-05-07",
     "city": "Daytona Beach, FL",
-    "venue": "Welcome to Rockville (Daytona International Speedway)"
+    "venue": "Welcome to Rockville"
    }
   ],
-  "tour_checked": "2026-12-01",
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-08",
   "official": "https://www.facebook.com/kittiepage",
   "official_ok": true
@@ -25335,8 +25474,24 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-01",
+  "tour": [
+   {
+    "d": "2027-07-28",
+    "city": "Wacken, Germany",
+    "venue": "Wacken Open Air"
+   },
+   {
+    "d": "2027-08-04",
+    "city": "Jaromer, Czech Republic",
+    "venue": "Brutal Assault"
+   },
+   {
+    "d": "2027-08-12",
+    "city": "Sulingen, Germany",
+    "venue": "Reload Festival"
+   }
+  ],
+  "tour_checked": "2026-12-26",
   "country_checked": "2026-12-01",
   "official": "https://www.facebook.com/makethemsufferau",
   "official_ok": true
@@ -26246,7 +26401,7 @@
    {
     "d": "2027-03-12",
     "city": "Melbourne, Australia",
-    "venue": "Forum Melbourne"
+    "venue": "Forum"
    },
    {
     "d": "2027-03-13",
@@ -26364,7 +26519,7 @@
     "venue": "OVO Arena Wembley"
    }
   ],
-  "tour_checked": "2026-12-02",
+  "tour_checked": "2026-12-26",
   "official": "https://periphery.net/",
   "official_ok": true
  },
@@ -39463,14 +39618,132 @@
  },
  "at-the-gates": {
   "name": "At the Gates",
-  "city": "",
+  "city": "Gothenburg",
   "region": "",
-  "country": "",
+  "country": "Sweden",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "At the Gates rose out of Gothenburg, Sweden in 1990, built from the ashes of Grotesque, and became one of the bands that defined that city's melodic death metal sound. Tomas Lindberg's raw, ragged howl rode a storm of twin guitars from the Björler brothers' songs, with Adrian Erlandsson hammering behind them. The early Peaceville records got stranger and darker, then 1995's Slaughter of the Soul hit like a wrecking ball: fast, tight, catchy and vicious. The band split in 1996, came back years later and kept making records into the 2020s. Lindberg died of cancer in September 2025, and The Ghost of a Future Dead (2026) carries his final vocals.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "The Red in the Sky Is Ours",
+    "y": 1992,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "With Fear I Kiss the Burning Darkness",
+    "y": 1993,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Terminal Spirit Disease",
+    "y": 1994,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Slaughter of the Soul",
+    "y": 1995,
+    "rd": "1995-11-14",
+    "top": true,
+    "m": [
+     {
+      "n": "Tomas Lindberg",
+      "r": "vocals"
+     },
+     {
+      "n": "Anders Björler",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Larsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonas Björler",
+      "r": "bass"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar (guest)"
+     }
+    ]
+   },
+   {
+    "t": "At War with Reality",
+    "y": 2014,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "To Drink from the Night Itself",
+    "y": 2018,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "The Nightmare of Being",
+    "y": 2021,
+    "rd": "2021-07-02",
+    "m": [
+     {
+      "n": "Tomas Lindberg",
+      "r": "vocals"
+     },
+     {
+      "n": "Martin Larsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonas Stålhammar",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonas Björler",
+      "r": "bass, keyboards"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Ghost of a Future Dead",
+    "y": 2026,
+    "rd": "2026-04-24",
+    "m": [
+     {
+      "n": "Tomas Lindberg",
+      "r": "vocals"
+     },
+     {
+      "n": "Anders Björler",
+      "r": "guitar"
+     },
+     {
+      "n": "Martin Larsson",
+      "r": "guitar"
+     },
+     {
+      "n": "Jonas Björler",
+      "r": "bass"
+     },
+     {
+      "n": "Adrian Erlandsson",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-26",
+  "official": "https://atthegates.se",
+  "official_ok": true
  },
  "narcotic-wasteland": {
   "name": "Narcotic Wasteland",
@@ -46199,14 +46472,281 @@
  },
  "children-of-bodom": {
   "name": "Children of Bodom",
-  "city": "",
+  "city": "Espoo",
   "region": "",
-  "country": "",
+  "country": "Finland",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 2
+  "bio": "Children of Bodom came out of Espoo, Finland, starting life in 1993 as Inearthed before naming themselves after a notorious lakeside murder case. Guitarist and singer Alexi Laiho led the charge with drummer Jaska Raatikainen, bassist Henkka Seppala and keyboard player Janne Wirman, and the guitar-versus-keys duels became their trademark. Hatebreeder, Follow the Reaper and Hate Crew Deathroll made them a major name far beyond Finland, and Are You Dead Yet? pushed the sound harder and leaner. Shredding solos, snarled vocals and neoclassical flash, all at full speed. The band split after a final Helsinki show in 2019, and Laiho died in 2020.",
+  "songs": 2,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Something Wild",
+    "y": 1997,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alexander Kuoppala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hatebreeder",
+    "y": 1999,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alexander Kuoppala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Follow the Reaper",
+    "y": 2000,
+    "rd": "2000-10-30",
+    "top": true,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alexander Kuoppala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hate Crew Deathroll",
+    "y": 2003,
+    "top": true,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Alexander Kuoppala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Are You Dead Yet?",
+    "y": 2005,
+    "top": true,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Roope Latvala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Blooddrunk",
+    "y": 2008,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Roope Latvala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Relentless Reckless Forever",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Roope Latvala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Halo of Blood",
+    "y": 2013,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Roope Latvala",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "I Worship Chaos",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hexed",
+    "y": 2019,
+    "m": [
+     {
+      "n": "Alexi Laiho",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Daniel Freyberg",
+      "r": "guitar"
+     },
+     {
+      "n": "Henkka Seppälä",
+      "r": "bass"
+     },
+     {
+      "n": "Janne Wirman",
+      "r": "keyboards"
+     },
+     {
+      "n": "Jaska Raatikainen",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-26",
+  "official": "https://www.cobhc.com",
+  "official_ok": true
  },
  "nightwish": {
   "name": "Nightwish",
@@ -46481,57 +47021,1920 @@
  },
  "behemoth": {
   "name": "Behemoth",
-  "city": "",
+  "city": "Gdansk",
   "region": "",
-  "country": "",
+  "country": "Poland",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Behemoth crawled out of Gdansk, Poland, in 1991, with Nergal leading the charge from the very first demos. Drummer Inferno joined in time for Pandemonic Incantations, and with bassist Orion and guitarist Seth the band grew into one of the most feared live acts in extreme metal. Demigod and Evangelion turned their sound into a wall of blasting drums, choirs and huge riffs, and The Satanist (2014) is the record many fans point to as their masterpiece. Their songs feel like black rituals played at war speed: precise, theatrical and crushing. After the Fall 2026 tour, Nergal said the band would step off the stage for at least a year.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Sventevith (Storming Near the Baltic)",
+    "y": 1995,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Grom",
+    "y": 1996,
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Baal Ravenlock",
+      "r": "drums"
+     },
+     {
+      "n": "Les",
+      "r": "bass"
+     },
+     {
+      "n": "Piotr Weltrowski",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Celina",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Pandemonic Incantations",
+    "y": 1998,
+    "rd": "1998-03-02",
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Mefisto",
+      "r": "bass"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Piotr Weltrowski",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Satanica",
+    "y": 1999,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Thelema.6",
+    "y": 2000,
+    "rd": "2000-11-27",
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Havoc",
+      "r": "guitar"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Novy",
+      "r": "bass (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Zos Kia Cultus (Here and Beyond)",
+    "y": 2002,
+    "rd": "2002-10-28",
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Havoc",
+      "r": "guitar"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Novy",
+      "r": "bass (guest)"
+     },
+     {
+      "n": "U.Reck",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Demigod",
+    "y": 2004,
+    "rd": "2004-10-25",
+    "top": true,
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Orion",
+      "r": "bass"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Seth",
+      "r": "guitar (guest)"
+     }
+    ]
+   },
+   {
+    "t": "The Apostasy",
+    "y": 2007,
+    "rd": "2007-07-02",
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Orion",
+      "r": "bass"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Seth",
+      "r": "guitar (guest)"
+     },
+     {
+      "n": "Warrel Dane",
+      "r": "vocals (guest)"
+     },
+     {
+      "n": "Leszek Mozdzer",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Evangelion",
+    "y": 2009,
+    "rd": "2009-08-07",
+    "top": true,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "The Satanist",
+    "y": 2014,
+    "rd": "2014-02-03",
+    "top": true,
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Orion",
+      "r": "bass"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     },
+     {
+      "n": "Seth",
+      "r": "guitar (guest)"
+     }
+    ]
+   },
+   {
+    "t": "I Loved You at Your Darkest",
+    "y": 2018,
+    "rd": "2018-10-05",
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Opvs Contra Natvram",
+    "y": 2022,
+    "rd": "2022-09-16",
+    "m": [
+     {
+      "n": "Nergal",
+      "r": "vocals, guitar"
+     },
+     {
+      "n": "Seth",
+      "r": "guitar"
+     },
+     {
+      "n": "Orion",
+      "r": "bass"
+     },
+     {
+      "n": "Inferno",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Shit ov God",
+    "y": 2025,
+    "rd": "2025-05-09",
+    "m_tried": "2026-12-26"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-26",
+  "official": "https://www.behemoth.pl",
+  "official_ok": true
  },
  "king-diamond": {
   "name": "King Diamond",
-  "city": "",
+  "city": "Copenhagen",
   "region": "",
-  "country": "",
+  "country": "Denmark",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "King Diamond rose out of Copenhagen in 1985, right after Mercyful Fate fell apart, with the man himself leading the charge in corpse paint and that spine-chilling falsetto. Guitarist Andy LaRocque has stood beside him the whole way, the only other constant in a long line of players. The 1986 debut Fatal Portrait set the tone, then Abigail in 1987 told one full horror story from start to finish, and Them followed in 1988 with a haunted house and a murderous grandma. Nearly every album since is a concept record, played like a horror movie with twin guitars. The current band adds Mike Wead on guitar, Matt Thompson on drums and Pontus Egberg on bass.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Fatal Portrait",
+    "y": 1986,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Denner",
+      "r": "guitar"
+     },
+     {
+      "n": "Timi Hansen",
+      "r": "bass"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Abigail",
+    "y": 1987,
+    "top": true,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Denner",
+      "r": "guitar"
+     },
+     {
+      "n": "Timi Hansen",
+      "r": "bass"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     },
+     {
+      "n": "Roberto Falcao",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Them",
+    "y": 1988,
+    "top": true,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Blakk",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Conspiracy",
+    "y": 1989,
+    "rd": "1989-08-21",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Blakk",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Mikkey Dee",
+      "r": "drums (guest)"
+     },
+     {
+      "n": "Roberto Falcao",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "The Eye",
+    "y": 1990,
+    "rd": "1990-10-30",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Pete Blakk",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Snowy Shaw",
+      "r": "drums"
+     },
+     {
+      "n": "Roberto Falcao",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "The Spider's Lullabye",
+    "y": 1995,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Herb Simonsen",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Estes",
+      "r": "bass"
+     },
+     {
+      "n": "Darrin Anthony",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Graveyard",
+    "y": 1996,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Herb Simonsen",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Estes",
+      "r": "bass"
+     },
+     {
+      "n": "Darrin Anthony",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Voodoo",
+    "y": 1998,
+    "rd": "1998-02-24",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Herb Simonsen",
+      "r": "guitar"
+     },
+     {
+      "n": "Chris Estes",
+      "r": "bass"
+     },
+     {
+      "n": "John Luke Hebert",
+      "r": "drums"
+     },
+     {
+      "n": "Dimebag Darrell",
+      "r": "guitar (guest)"
+     }
+    ]
+   },
+   {
+    "t": "House of God",
+    "y": 2000,
+    "rd": "2000-06-20",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar"
+     },
+     {
+      "n": "Glen Drover",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul David Harbour",
+      "r": "bass"
+     },
+     {
+      "n": "John Luke Hebert",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Abigail II: The Revenge",
+    "y": 2002,
+    "rd": "2002-01-29",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Mike Wead",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Thompson",
+      "r": "drums"
+     },
+     {
+      "n": "Kol Marshall",
+      "r": "keyboards (guest)"
+     },
+     {
+      "n": "Alyssa Biesenberger",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "The Puppet Master",
+    "y": 2003,
+    "rd": "2003-10-21",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Mike Wead",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Thompson",
+      "r": "drums"
+     },
+     {
+      "n": "Livia Zita",
+      "r": "vocals (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Give Me Your Soul...Please",
+    "y": 2007,
+    "rd": "2007-06-26",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Andy LaRocque",
+      "r": "guitar, keyboards"
+     },
+     {
+      "n": "Mike Wead",
+      "r": "guitar"
+     },
+     {
+      "n": "Hal Patino",
+      "r": "bass"
+     },
+     {
+      "n": "Matt Thompson",
+      "r": "drums"
+     },
+     {
+      "n": "Livia Zita",
+      "r": "vocals (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-26",
+  "official": "https://www.kingdiamondcoven.com",
+  "official_ok": true
  },
  "mercyful-fate": {
   "name": "Mercyful Fate",
-  "city": "",
+  "city": "Copenhagen",
   "region": "",
-  "country": "",
+  "country": "Denmark",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Mercyful Fate came together in Copenhagen in 1981, when King Diamond and guitarist Hank Shermann teamed up, soon joined by guitarist Michael Denner, bassist Timi Hansen and drummer Kim Ruzz. Melissa in 1983 and Don't Break the Oath in 1984 laid down a blueprint of twin-guitar riffs, long twisting songs, occult lyrics and King's wild falsetto that countless bands still chase. The band split in 1985, came back in the early 90s and made five more albums through 9 in 1999. They returned to the stage in recent years and are set to headline Bloodstock in 2027. The current lineup is King Diamond, Shermann, Mike Wead, Joey Vera and Bjarne T. Holm.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Melissa",
+    "y": 1983,
+    "top": true,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Hank Shermann",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Denner",
+      "r": "guitar"
+     },
+     {
+      "n": "Timi Hansen",
+      "r": "bass"
+     },
+     {
+      "n": "Kim Ruzz",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Don't Break the Oath",
+    "y": 1984,
+    "rd": "1984-09-07",
+    "top": true,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "In the Shadows",
+    "y": 1993,
+    "m_tried": "2026-12-26"
+   },
+   {
+    "t": "Time",
+    "y": 1994,
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Hank Shermann",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Denner",
+      "r": "guitar"
+     },
+     {
+      "n": "Sharlee D'Angelo",
+      "r": "bass"
+     },
+     {
+      "n": "Snowy Shaw",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Into the Unknown",
+    "y": 1996,
+    "rd": "1996-08-20",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals, keyboards"
+     },
+     {
+      "n": "Hank Shermann",
+      "r": "guitar"
+     },
+     {
+      "n": "Michael Denner",
+      "r": "guitar"
+     },
+     {
+      "n": "Sharlee D'Angelo",
+      "r": "bass"
+     },
+     {
+      "n": "Bjarne T. Holm",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Dead Again",
+    "y": 1998,
+    "rd": "1998-06-09",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Hank Shermann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Wead",
+      "r": "guitar"
+     },
+     {
+      "n": "Sharlee D'Angelo",
+      "r": "bass"
+     },
+     {
+      "n": "Bjarne T. Holm",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "9",
+    "y": 1999,
+    "rd": "1999-06-15",
+    "m": [
+     {
+      "n": "King Diamond",
+      "r": "vocals"
+     },
+     {
+      "n": "Hank Shermann",
+      "r": "guitar"
+     },
+     {
+      "n": "Mike Wead",
+      "r": "guitar"
+     },
+     {
+      "n": "Sharlee D'Angelo",
+      "r": "bass"
+     },
+     {
+      "n": "Bjarne T. Holm",
+      "r": "drums"
+     },
+     {
+      "n": "Kol Marshall",
+      "r": "keyboards (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-08-06",
+    "city": "Catton Park, UK",
+    "venue": "Bloodstock Open Air"
+   },
+   {
+    "d": "2027-08-11",
+    "city": "Villena, Spain",
+    "venue": "Leyendas del Rock"
+   }
+  ],
+  "tour_checked": "2026-12-26",
+  "official": "https://mercyfulfatecoven.com",
+  "official_ok": true
  },
  "venom": {
-  "name": "venom",
-  "city": "",
-  "region": "",
-  "country": "",
+  "name": "Venom",
+  "city": "Newcastle upon Tyne",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Venom came together in Newcastle upon Tyne, England, in the late 1970s and took the Venom name in 1979. Cronos on bass and vocals, Mantas on guitar and Abaddon on drums made Welcome to Hell (1981) and Black Metal (1982), raw, loud and soaked in satanic swagger, and that second album gave a whole style of metal its name. Lineups changed many times over the decades, with Cronos leading the band again from 1995 alongside guitarist Rage and drummer Dante from 2009. Their 16th album, Into Oblivion, arrived in May 2026. Cronos died in October 2026, but the noise he made with Venom still shakes every extreme metal stage on the planet.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Welcome to Hell",
+    "y": 1981,
+    "top": true,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Black Metal",
+    "y": 1982,
+    "rd": "1982-11-01",
+    "top": true,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "At War with Satan",
+    "y": 1984,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Possessed",
+    "y": 1985,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Calm Before the Storm",
+    "y": 1987,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mike Hickey",
+      "r": "guitar"
+     },
+     {
+      "n": "Jim Clare",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Prime Evil",
+    "y": 1989,
+    "m": [
+     {
+      "n": "Tony Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Al Barnes",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Temples of Ice",
+    "y": 1991,
+    "m": [
+     {
+      "n": "Tony Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Al Barnes",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Waste Lands",
+    "y": 1992,
+    "m": [
+     {
+      "n": "Tony Dolan",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve White",
+      "r": "guitar"
+     },
+     {
+      "n": "V.X.S.",
+      "r": "keyboards"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Cast in Stone",
+    "y": 1997,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Abaddon",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Resurrection",
+    "y": 2000,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mantas",
+      "r": "guitar"
+     },
+     {
+      "n": "Antton",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Metal Black",
+    "y": 2006,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Mykvs",
+      "r": "guitar"
+     },
+     {
+      "n": "Antton",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hell",
+    "y": 2008,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rage",
+      "r": "guitar"
+     },
+     {
+      "n": "Antton",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Fallen Angels",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rage",
+      "r": "guitar"
+     },
+     {
+      "n": "Dante",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "From the Very Depths",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rage",
+      "r": "guitar"
+     },
+     {
+      "n": "Dante",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Storm the Gates",
+    "y": 2018,
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rage",
+      "r": "guitar"
+     },
+     {
+      "n": "Dante",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Into Oblivion",
+    "y": 2026,
+    "rd": "2026-05-01",
+    "m": [
+     {
+      "n": "Cronos",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Rage",
+      "r": "guitar"
+     },
+     {
+      "n": "Dante",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-26",
+  "official_tried": "2026-12-26"
  },
  "saxon": {
   "name": "Saxon",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Barnsley",
+  "region": "England",
+  "country": "UK",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Saxon roared out of Barnsley, Yorkshire in the mid-1970s, part of the gang that kicked off the New Wave of British Heavy Metal. Singer Biff Byford has fronted the band from day one, with guitarist Paul Quinn beside him for decades. Wheels of Steel, Strong Arm of the Law and Denim and Leather landed in a two-year rush and set the template: big riffs, road-warrior anthems and choruses built for a packed hall. The lineup has shifted over the years, but the engine never stopped, and the band keeps cutting new records and touring with a giant eagle rig over the stage. Pure, no-nonsense British steel.",
+  "songs": 1,
+  "country_checked": "2026-12-26",
+  "albums": [
+   {
+    "t": "Saxon",
+    "y": 1979,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Gill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Wheels of Steel",
+    "y": 1980,
+    "top": true,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Gill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Strong Arm of the Law",
+    "y": 1980,
+    "top": true,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Gill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Denim and Leather",
+    "y": 1981,
+    "top": true,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Pete Gill",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Power & the Glory",
+    "y": 1983,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Crusader",
+    "y": 1984,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Innocence Is No Excuse",
+    "y": 1985,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Steve Dawson",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Rock the Nations",
+    "y": 1986,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals, bass"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     },
+     {
+      "n": "Elton John",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Destiny",
+    "y": 1988,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Johnson",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Durham",
+      "r": "drums"
+     },
+     {
+      "n": "Stephen Laws Clifford",
+      "r": "keyboards (guest)"
+     }
+    ]
+   },
+   {
+    "t": "Solid Ball of Rock",
+    "y": 1990,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Forever Free",
+    "y": 1992,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Dogs of War",
+    "y": 1995,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Graham Oliver",
+      "r": "guitar"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Unleash the Beast",
+    "y": 1997,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Metalhead",
+    "y": 1999,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Fritz Randow",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Killing Ground",
+    "y": 2001,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Fritz Randow",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Lionheart",
+    "y": 2004,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Jörg Michael",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "The Inner Sanctum",
+    "y": 2007,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Into the Labyrinth",
+    "y": 2009,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Call to Arms",
+    "y": 2011,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Sacrifice",
+    "y": 2013,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Battering Ram",
+    "y": 2015,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Thunderbolt",
+    "y": 2018,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Carpe Diem",
+    "y": 2022,
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Paul Quinn",
+      "r": "guitar"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Hell, Fire and Damnation",
+    "y": 2024,
+    "rd": "2024-01-19",
+    "m": [
+     {
+      "n": "Biff Byford",
+      "r": "vocals"
+     },
+     {
+      "n": "Doug Scarratt",
+      "r": "guitar"
+     },
+     {
+      "n": "Brian Tatler",
+      "r": "guitar"
+     },
+     {
+      "n": "Nibbs Carter",
+      "r": "bass"
+     },
+     {
+      "n": "Nigel Glockler",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-02-13",
+    "city": "Wolverhampton, UK",
+    "venue": "Civic Hall"
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Glasgow, UK",
+    "venue": "O2 Academy"
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Belfast, UK",
+    "venue": "Telegraph Building"
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Dublin, Ireland",
+    "venue": "3Olympia Theatre"
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Manchester, UK",
+    "venue": "O2 Apollo"
+   },
+   {
+    "d": "2027-02-20",
+    "city": "Newcastle, UK",
+    "venue": "O2 City Hall"
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Sheffield, UK",
+    "venue": "City Hall"
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Cardiff, UK",
+    "venue": "The Great Hall"
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Bristol, UK",
+    "venue": "Beacon"
+   },
+   {
+    "d": "2027-02-25",
+    "city": "Southampton, UK",
+    "venue": "O2 Guildhall"
+   },
+   {
+    "d": "2027-02-27",
+    "city": "London, UK",
+    "venue": "Eventim Apollo"
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Brussels, Belgium",
+    "venue": "Ancienne Belgique"
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Hamburg, Germany",
+    "venue": "Grosse Freiheit 36"
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Copenhagen, Denmark",
+    "venue": "Amager Bio"
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Helsinki, Finland",
+    "venue": "House of Culture"
+   },
+   {
+    "d": "2027-03-08",
+    "city": "Oslo, Norway",
+    "venue": "Sentrum Scene"
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Erfurt, Germany",
+    "venue": "Central Club"
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Prague, Czech Republic",
+    "venue": "Archa+"
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra"
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Nuremberg, Germany",
+    "venue": "Löwensaal"
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Stuttgart, Germany",
+    "venue": "Im Wizemann"
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Zurich, Switzerland",
+    "venue": "Volkshaus"
+   },
+   {
+    "d": "2027-03-18",
+    "city": "Milan, Italy",
+    "venue": "Alcatraz"
+   },
+   {
+    "d": "2027-03-19",
+    "city": "Florence, Italy",
+    "venue": "Viper Theatre"
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Munich, Germany",
+    "venue": "Kesselhaus"
+   },
+   {
+    "d": "2027-03-22",
+    "city": "Berlin, Germany",
+    "venue": "Huxleys Neue Welt"
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Cologne, Germany",
+    "venue": "E-Werk"
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Tilburg, Netherlands",
+    "venue": "013 Poppodium"
+   }
+  ],
+  "tour_checked": "2026-12-26",
+  "official": "https://www.saxon747.com",
+  "official_ok": true
  }
 }
