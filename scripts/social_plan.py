@@ -332,8 +332,14 @@ QUESTIONS = [
 ]
 
 
-def _question(day):
-    big, text = QUESTIONS[(day.toordinal() // 7 * 3 + day.weekday()) % len(QUESTIONS)]
+def _question(day, night=False):
+    pick = lambda d: (d.toordinal() // 7 * 3 + d.weekday()) % len(QUESTIONS)
+    i = pick(day)
+    if night:   # never one the afternoon posts ask within 5 days; nights walk through the list one at a time
+        near = {pick(day + datetime.timedelta(days=k)) for k in range(-5, 6) if (day + datetime.timedelta(days=k)).weekday() in (2, 4, 6)}
+        free = [j for j in range(len(QUESTIONS)) if j not in near]
+        i = free[day.toordinal() % len(free)]
+    big, text = QUESTIONS[i]
     return {"kicker": "MetalHeads, tell us", "big": big, "body": text,
             "hook": "🤘 METALHEADS, TELL US 🤘", "text": text,
             "ask": "Drop your answer below 👇", "page": "",
@@ -347,6 +353,88 @@ def _sunday(h):
     if not h:
         return dict(PROMOS["email"])
     return dict(h, page="newsletter.html", more="Get the week's metal in one free email every Tuesday. Sign up on heavymusix.com")
+
+
+# ---------- Six posts a day (Heavy, Dec 26, 2026: "why are you not just blasting every few hours? Sending site promos on
+# rotations"). Threads, Facebook and Bluesky get a post every 2-3 hours from 8:41 AM to 8:41 PM Arizona. The three new ones are
+# picture posts: 11:41 AM a site promo with one specific reason, 3:41 PM a band to hear, 8:41 PM a fan question or another promo.
+# Instagram stays at 2 a day and YouTube at 2-3: our promos got 8-55 views there and famous-band stories 1,000+.
+SLOT_STARTS = [(8, 0, "morning"), (11, 30, "midday"), (13, 0, "afternoon"), (15, 30, "matinee"), (17, 0, "evening"), (20, 30, "night")]
+EXTRA_SLOTS = ("midday", "matinee", "night")
+
+
+def slot_now(now):
+    """The slot a timed start belongs to: the latest one whose time has come."""
+    due = [s for h, m, s in SLOT_STARTS if (now.hour, now.minute) >= (h, m)]
+    return due[-1] if due else "morning"
+
+
+def _site_promos():
+    w = _world_numbers()
+    n = len([f for f in os.listdir("bands") if f.endswith(".html")]) if os.path.isdir("bands") else 0
+    out = [dict(PROMOS["radio"])]
+    if w:
+        out.append({"kicker": "Never miss a show", "big": "Is your band coming to town?",
+            "body": f"Metal shows in {w[0]} cities across {w[1]} countries. Pick your city once and it's always first.",
+            "hook": "🎟️ EVER FIND OUT ABOUT A SHOW THE DAY AFTER?", "text": f"Never again. HeavyMusix lists metal shows in {w[0]} cities across {w[1]} countries. Pick yours once and it's always first. Free, no sign-up.",
+            "ask": "What show did you miss that still hurts? 👇", "page": "metal-shows.html", "more": "Find your city on heavymusix.com", "tags": TAGS + " #metalshows #livemusic"})
+    out.append({"kicker": "One free email", "big": "The week in metal, in 2 minutes",
+            "body": "The biggest stories and the shows coming up. Every Tuesday. Leave in one click.",
+            "hook": "📬 TOO MUCH METAL NEWS TO KEEP UP WITH?", "text": "Get the week in one free email: the biggest stories and the shows coming up. Every Tuesday morning. One click to leave, and we never share your address.",
+            "ask": "What do you want more of: news or shows? 👇", "page": "newsletter.html", "more": "Join free on heavymusix.com", "tags": TAGS + " #metalhead"})
+    out.append({"kicker": "Your metal birthday", "big": "Which metal albums came out the year you were born?",
+            "body": "Type in your birthday, see the albums, then press play. Nothing is saved.",
+            "hook": "🎂 WHICH METAL ALBUMS CAME OUT THE YEAR YOU WERE BORN?", "text": "Type in your birthday and find out, then press play on them. Free, no sign-up, and your birthday never leaves your phone.",
+            "ask": "What album did you get? 👇", "page": "birthday.html", "more": "Find yours on heavymusix.com", "tags": TAGS + " #metalhistory"})
+    out.append({"kicker": "In a band?", "big": "Every tip we've posted. Free.",
+            "body": "Booking, money, merch and deals, in one place you can print. It comes with the free Tuesday email.",
+            "hook": "🎸 IN A BAND? THIS ONE'S FOR YOU", "text": "The whole Band Survival Kit: every booking, money, merch and deal tip we've posted, in one place you can print. It comes with the free Tuesday email.",
+            "ask": "What's the hardest part of running a band? 👇", "page": "newsletter.html", "more": "Get it free on heavymusix.com", "tags": TAGS + " #bandlife #unsignedbands"})
+    if n:
+        out.append({"kicker": "Find your band", "big": f"{n} metal bands, one press each",
+            "body": "Every band has a page: songs, albums in order, tour dates when they're touring. Press play, free.",
+            "hook": f"🤘 {n} METAL BANDS. ONE PRESS EACH.", "text": f"{n} bands on HeavyMusix, each with its own page: their songs, albums in order, and tour dates when they're touring. Press play and hear them. Free, no sign-up.",
+            "ask": "Which band do you look up first? 👇", "page": "bands.html", "more": "Find your band on heavymusix.com", "tags": TAGS})
+    out.append({"kicker": "Before you sign", "big": "Is that band deal fair?",
+            "body": "Put in the numbers and see who really gets paid. Free calculator, nothing saved.",
+            "hook": "💀 GOT OFFERED A DEAL? CHECK IT FIRST", "text": "Put the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not legal advice.",
+            "ask": "Worst deal you ever heard of? No names. 👇", "page": "fair-deal.html", "more": "Free on heavymusix.com", "tags": TAGS + " #bandlife #musicbusiness"})
+    return out
+
+
+def _promo(day, offset=0):
+    p = _site_promos()
+    return p[(day.toordinal() + offset) % len(p)]
+
+
+def _hear(day):
+    """A band on the radio to press play on: a famous one and a lesser-known one on alternate days, never the same twice until
+    all have had a turn. Picked by rotation only, never by any deal."""
+    import hashlib
+    try:
+        bands = json.load(open("show/bands.json", encoding="utf-8"))
+    except Exception:
+        return None
+    ok = []
+    for k, b in bands.items():
+        if not b.get("bio") or "Anselmo" in b["bio"] or not os.path.exists(f"bands/{k}.html"):
+            continue
+        m = re.search(r'data-playband="([^"]+)"', open(f"bands/{k}.html", encoding="utf-8").read())
+        songs = len(m.group(1).split(",")) if m else 0
+        if songs >= 2:
+            ok.append((k, b, songs))
+    ok.sort(key=lambda x: hashlib.md5(x[0].encode()).hexdigest())
+    big = [x for x in ok if x[1]["name"] in BIG_NAMES]
+    rest = [x for x in ok if x[1]["name"] not in BIG_NAMES]
+    pool = (big if day.toordinal() % 2 else rest) or ok
+    if not pool:
+        return None
+    k, b, songs = pool[day.toordinal() // 2 % len(pool)]
+    line = first_sentence(b["bio"])
+    from urllib.parse import quote
+    return {"kicker": "Press play", "big": b["name"], "body": clip(line, 200), "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
+            "text": clip(line, 300), "ask": "Best song of theirs? 👇", "page": f"bands/{quote(k)}.html",
+            "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS}
 
 
 def _queued(day, slot):
@@ -386,7 +474,13 @@ def _famous_extra(day):
 def plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
-    if slot == "morning":
+    if slot == "midday":
+        order = [lambda: _promo(day)]
+    elif slot == "matinee":
+        order = [lambda: _hear(day), lambda: _promo(day, 2)]
+    elif slot == "night":   # a question on the days the afternoon post isn't one (Wed, Fri, Sun), else a second, different promo
+        order = [lambda: _promo(day, 3)] if wd in (2, 4, 6) else [lambda: _question(day, night=True)]
+    elif slot == "morning":
         order = [lambda: _news(day), lambda: _history(day)]
     elif slot == "afternoon":
         # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,

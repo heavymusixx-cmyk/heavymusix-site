@@ -14,7 +14,9 @@ SITE = "https://heavymusix.com/"
 AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 today = now.date().isoformat()
-slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "afternoon" if now.hour < 17 else "evening")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+import social_plan
+slot = sys.argv[1] if len(sys.argv) > 1 else social_plan.slot_now(now)
 # GitHub's timers can start hours late: a timed start only posts inside its windows (morning 8 AM-1 PM, afternoon
 # 1-5 PM, evening after 5 PM Arizona), so an evening start that arrives before dawn doesn't send the morning story early.
 # Starts by hand always go ahead.
@@ -60,7 +62,8 @@ posted = load("social/posted.json", {})
 done = posted.get(key, {})
 # Afternoon slot (owner, Dec 20, 2026: "post as much as possible" without looking spammy): a third post only where
 # more posts a day help (Threads, Facebook, Bluesky, Discord). Instagram stays at 2 a day and TikTok is posted by hand.
-SKIP = {"instagram", "tiktok"} if slot == "afternoon" else set()
+EXTRA = slot in social_plan.EXTRA_SLOTS   # the three added Dec 26, 2026: picture posts, no video
+SKIP = {"instagram", "tiktok"} if slot == "afternoon" or EXTRA else set()
 
 
 def call(url, data):
@@ -106,7 +109,7 @@ try:
         import shutil
         shutil.copyfile(item["video"], reel_path)
         json.dump({"credit": item.get("music_credit", "")}, open(reel_path + ".json", "w"))
-    if not os.path.exists(card_path) or not os.path.exists(reel_path):
+    if not os.path.exists(card_path) or not (EXTRA or os.path.exists(reel_path)):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
         # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
         # "video": true in social/free_music.json, rotating through their heaviest 12-second parts.
@@ -114,7 +117,7 @@ try:
             import make_reel
             tracks = [t for t in load("social/free_music.json", {}).get("tracks", []) if t.get("video") and t.get("file") and os.path.exists(t["file"])]
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
-            if parts and not item.get("video"):   # a queued promo video already sits at reel_path
+            if parts and not item.get("video") and not EXTRA:   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
                 make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st)
                 item["music_credit"] = t["credit"]

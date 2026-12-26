@@ -88,7 +88,7 @@ def week_items():
     start = day - datetime.timedelta(days=6)
     out = []
     for k in sorted(posted):
-        m = re.match(r"(\d{4}-\d{2}-\d{2})-(morning|evening|special)$", k)
+        m = re.match(r"(\d{4}-\d{2}-\d{2})-(morning|afternoon|evening|special)$", k)
         if not m or not (start <= datetime.date.fromisoformat(m.group(1)) <= day):
             continue
         e, video = posted[k], os.path.join(ROOT, "social", "cards", f"{k}.mp4")

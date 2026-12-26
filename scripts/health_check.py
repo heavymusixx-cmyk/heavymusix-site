@@ -223,14 +223,14 @@ except FileNotFoundError:
 try:
     posted = json.load(open("social/posted.json", encoding="utf-8"))
     # Date first, then slot in day order ("morning" sorts after "evening" as plain text).
-    _slot = {"morning": 0, "midday": 1, "afternoon": 2, "evening": 3}
+    _slot = {"morning": 0, "midday": 1, "afternoon": 2, "matinee": 3, "evening": 4, "night": 5}
     keys = sorted(posted, key=lambda k: (k[:10], _slot.get(k[11:], 9)))[-6:]
     if keys:
         plats = ("facebook", "instagram", "threads", "bluesky", "discord")
         recent = {p for k in keys for p in plats if p in posted[k]}
         missed = sorted(p for p in recent if p not in posted[keys[-1]])
         # The afternoon post never goes to Instagram (owner, Dec 20, 2026: autopost.yml), so that is no miss.
-        if keys[-1].endswith("-afternoon") and "instagram" in missed:
+        if keys[-1].endswith(("-afternoon", "-midday", "-matinee", "-night")) and "instagram" in missed:
             missed.remove("instagram")
         if missed:
             problems.append(f"Auto-post: {', '.join(missed)} missed the latest post ({keys[-1]}) but posted in the days before. "

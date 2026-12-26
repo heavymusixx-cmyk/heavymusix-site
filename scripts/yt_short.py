@@ -8,10 +8,11 @@ Sign-in: the YT_TOKEN secret (the HeavyMusix Google account, "youtube" permissio
 Note: YouTube keeps uploads from unaudited API projects private. If YouTube locks the Short as private, that is
 recorded as "youtube_note" so the daily social review can tell Heavy (the fix is YouTube's free API audit form)."""
 import datetime, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
-slot = sys.argv[1] if len(sys.argv) > 1 else ("morning" if now.hour < 13 else "afternoon" if now.hour < 17 else "evening")
+slot = sys.argv[1] if len(sys.argv) > 1 else __import__("social_plan").slot_now(now)
 key = f"{now.date().isoformat()}-{slot}"
 if slot not in ("morning", "afternoon", "evening", "special"):   # "special": an extra post the owner asks for by hand
     print("No Short for this slot."); sys.exit(0)

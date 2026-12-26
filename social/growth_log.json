@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Six posts a day (was three) on Threads, Facebook and Bluesky, every 2-3 hours from 8:41 AM to 8:41 PM. New: a rotating site promo, 'Press play: <band>' (famous and lesser-known on alternate days, by rotation only), and a night question or promo. Promos sell one reason each (your town's shows, the 2-minute email, the band tip kit, your metal birthday, find your band, Fair Deal), not 'join our email'. Instagram stays at 2 and YouTube at 2-3. Weekly video now includes the third Shorts.",
+  "why": "Heavy, Dec 26: post every few hours with promos in rotation. Most 2026 guides say 1-3 a day on Threads and 1-2 on Facebook, so this is above the usual; with 0 followers there we have little to lose and it is easy to undo. Newsletter guides agree a specific reason beats 'sign up for my newsletter'. Baseline: Facebook 4 views from 25 posts, Threads 150 from 25.",
+  "number": "visitors a day from Threads, Facebook and Bluesky (visitors.json top_referrers), then signup_clicks and play_taps",
+  "check": "2027-01-09",
+  "undo": "Remove the 18:41, 22:41 and 03:41 UTC lines from .github/workflows/autopost.yml"
+ },
+ {
+  "date": "2026-12-26",
   "change": "New Short/Reel format (scripts/make_reel.py): the hook shows alone, facts arrive one sentence at a time, heavymusix.com stays small on screen throughout, and the end card about us is 1.7 s instead of 3.4. The seven stories for Dec 27-Jan 2 now tease in the title and answer in the video.",
   "why": "Heavy, Dec 26: 'you are not learning adjusting and doing'. Our own numbers: Shorts were watched 10-11 of 12 s on average, close to where the end card came up; that is a hint, not proof. Fliki's faceless-channel test: pictures changing every 2-4 s held people better than 5-7 s. YouTube search Dec 26, metal story Shorts from the last 2 days: 'This Drummer Saved Metallica!' 30K, 'The Metal Band That Inspired METALLICA' 20K: the title holds back the answer. Replaces the look test planned for after Jan 9.",
   "number": "average % watched (social.json) vs 77-89% on birthday Shorts before; views are the third-Short test's number",

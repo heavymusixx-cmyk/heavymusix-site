@@ -1,12 +1,15 @@
 name: Auto-post to HeavyMusix accounts
 
 # Posts to HeavyMusix's OWN Threads, Instagram and Facebook Page only (never groups).
-# Off until the account secrets are added (see the Daily Playbook). Twice a day:
+# Six posts a day (Heavy, Dec 26, 2026):
 # 8:41 AM Arizona = today's lead story, 1:41 PM = afternoon post (not Instagram), 5:41 PM = the evening post.
 on:
   schedule:
     - cron: "41 15 * * *"
     - cron: "41 0 * * *"
+    - cron: "41 18 * * *"    # 11:41 AM Arizona: site promo (Heavy, Dec 26, 2026: post every few hours, promos in rotation)
+    - cron: "41 22 * * *"    # 3:41 PM Arizona: a band to hear
+    - cron: "41 3 * * *"     # 8:41 PM Arizona: fan question or promo
     - cron: "41 20 * * *"   # 1:41 PM Arizona: afternoon post (Threads, Facebook, Bluesky; owner, Dec 20, 2026)
     # Backups: GitHub sometimes skips or delays a start (the Dec 15 evening post was missed). Each post goes out
     # only once (social/posted.json), so these do nothing when the post is already up.
