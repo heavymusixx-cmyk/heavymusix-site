@@ -2,6 +2,20 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "YouTube 'related video' link on Shorts",
+   "kind": "tool",
+   "status": "needs account (Heavy)",
+   "date": "2026-12-26",
+   "note": "The only link a Shorts viewer can tap. It is set in YouTube Studio, so Heavy signs in once in the cloud browser; then point the best known-band Shorts at the newest long 'This week in metal' video. Best open item. Reminder set for Sun Dec 27, 7:30 PM."
+  },
+  {
+   "place": "Microsoft Clarity (free heatmaps and visit recordings)",
+   "kind": "tool",
+   "status": "no",
+   "date": "2026-12-26",
+   "note": "Free, but needs a new account, cookie consent and a privacy page change, and 14-29 visitors a day is too few to learn from. Look again at 200+ visitors a day."
+  },
+  {
    "place": "FeedSpot: 100 Best Metal Music Blogs",
    "kind": "list",
    "status": "submitted",
