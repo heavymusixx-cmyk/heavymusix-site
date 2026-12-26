@@ -180,7 +180,9 @@ RADIO_PL = "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
 yt_acc = accounts.setdefault("youtube", {})
 try:
     re_, h = _page("https://www.youtube.com/playlist?list=" + RADIO_PL)
-    m = re_.search(r'"([\d,]+) views"', h)
+    # the playlist's own line reads "1,092 videos" then "4,740 views"; other view counts on the page belong to single videos
+    m = re_.search(r'"[\d,]+ videos"(?:(?!"[\d,]+ videos").){0,1500}?"([\d,]+) views"', h, re_.S)
+    print("radio page counts:", re_.findall(r'.{0,60}"[\d,.KM]+ (?:views|videos)".{0,20}', h)[:8])
     if m:
         yt_acc["radio_playlist_views"] = int(m.group(1).replace(",", ""))
     else:
