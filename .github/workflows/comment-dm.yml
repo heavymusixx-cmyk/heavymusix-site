@@ -31,6 +31,8 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841476290685506' }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}            # read comments only
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}  # read replies only
         run: python3 scripts/comment_inbox.py both
       - name: Remember who got a DM
         run: |

@@ -14,6 +14,10 @@ site's checked facts, links only to heavymusix.com. Anything rude, legal, about 
 answered here: it goes to the owner in the daily report.
 Needs on the Page key: instagram_basic, instagram_manage_comments; for Facebook, pages_read_user_content and
 pages_manage_engagement. A missing permission is recorded in "last_error" and nothing is posted.
+
+YouTube and Threads (Heavy, Dec 25, 2026: "Can you monitor comments so I know to respond"): READ ONLY here, with
+YT_TOKEN and THREADS_TOKEN. They land in the same inbox; Heavy answers them in the app, the robot never does.
+A comment HeavyMusix already answered in the app, on any platform, drops out of the inbox by itself.
 """
 import datetime
 import json
@@ -51,6 +55,73 @@ def api(path, data=None):
         raise RuntimeError(f"{err.get('code', e.code)}: {err.get('message', '')}"[:300])
 
 
+def fetch(url, headers=None, data=None):
+    """GET (or form POST) JSON; the error text never includes the address, which can hold a key."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers or {}), timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            err = json.load(e).get("error", {})
+            msg = err.get("message", "") if isinstance(err, dict) else str(err)
+        except Exception:
+            msg = ""
+        raise RuntimeError(f"{e.code}: {msg}"[:300])
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        raise RuntimeError(type(e).__name__)
+
+
+def when(ts):
+    return datetime.datetime.fromisoformat(re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", ts.replace("Z", "+00:00")))
+
+
+def collect_youtube(items, answered, cutoff):
+    tk = json.loads(os.environ["YT_TOKEN"])
+    at = fetch(tk.get("token_uri", "https://oauth2.googleapis.com/token"), data=urllib.parse.urlencode({
+        "client_id": tk["client_id"], "client_secret": tk["client_secret"],
+        "refresh_token": tk["refresh_token"], "grant_type": "refresh_token"}).encode())["access_token"]
+
+    def yt(path, **q):
+        return fetch("https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(q),
+                     {"Authorization": "Bearer " + at})
+    me = yt("channels", part="id", mine="true")["items"][0]["id"]
+    for t in yt("commentThreads", part="snippet,replies", allThreadsRelatedToChannelId=me,
+                order="time", maxResults=50).get("items", []):
+        top, c = t["snippet"]["topLevelComment"], t["snippet"]["topLevelComment"]["snippet"]
+        ours = lambda x: (x.get("authorChannelId") or {}).get("value") == me
+        if ours(c):
+            continue
+        if any(ours(x["snippet"]) for x in (t.get("replies") or {}).get("comments", [])):
+            answered.add(top["id"])
+            continue
+        if when(c["publishedAt"]) < cutoff:
+            continue
+        vid = t["snippet"].get("videoId", "")
+        items.setdefault(top["id"], {"platform": "youtube", "user": c.get("authorDisplayName", ""),
+                                     "text": (c.get("textOriginal") or c.get("textDisplay") or "")[:500],
+                                     "ts": c["publishedAt"], "post": "",
+                                     "link": f"https://www.youtube.com/watch?v={vid}&lc={top['id']}"})
+
+
+def collect_threads(items, answered, cutoff):
+    tok = os.environ["THREADS_TOKEN"].strip().strip('"')
+
+    def th(path, **q):
+        return fetch("https://graph.threads.net/v1.0/" + path + "?" + urllib.parse.urlencode({**q, "access_token": tok}))
+    for p in th("me/threads", fields="id,text,permalink", limit=25).get("data", []):
+        got = th(f"{p['id']}/conversation", fields="id,text,username,timestamp,permalink,replied_to", limit=50).get("data", [])
+        done = {(c.get("replied_to") or {}).get("id") for c in got if (c.get("username") or "").lower() in OWN}
+        for c in got:
+            if (c.get("username") or "").lower() in OWN:
+                continue
+            if c["id"] in done:
+                answered.add(c["id"])
+            elif when(c["timestamp"]) >= cutoff:
+                items.setdefault(c["id"], {"platform": "threads", "user": c.get("username", ""),
+                                           "text": (c.get("text") or "")[:500], "ts": c["timestamp"],
+                                           "post": (p.get("text") or "")[:140], "link": c.get("permalink") or p.get("permalink", "")})
+
+
 def load(path, default):
     try:
         with open(path) as f:
@@ -66,16 +137,19 @@ def is_metal_keyword(text):
 def collect(box):
     now = datetime.datetime.now(datetime.timezone.utc)
     cutoff = now - datetime.timedelta(days=7)
-    items, errors = box.setdefault("items", {}), []
+    items, errors, answered = box.setdefault("items", {}), [], set()
     ig = os.getenv("IG_USER_ID")
     if ig:
         try:
             for m in api(f"{ig}/media?fields=id,caption,permalink,comments_count&limit=25").get("data", []):
                 if not m.get("comments_count"):
                     continue
-                for c in api(f"{m['id']}/comments?fields=id,text,timestamp,username&limit=50").get("data", []):
+                for c in api(f"{m['id']}/comments?fields=id,text,timestamp,username,replies{{username}}&limit=50").get("data", []):
                     ts = datetime.datetime.strptime(c["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
                     user = (c.get("username") or "").lower()
+                    if any((x.get("username") or "").lower() in OWN for x in (c.get("replies") or {}).get("data", [])):
+                        answered.add(c["id"])
+                        continue
                     if ts < cutoff or user in OWN or c["id"] in box["replied"] or is_metal_keyword(c.get("text")):
                         continue
                     items.setdefault(c["id"], {"platform": "instagram", "user": c.get("username", ""),
@@ -86,11 +160,14 @@ def collect(box):
     try:
         page = api("me?fields=id,name")
         posts = api(f"{page['id']}/posts?fields=id,message,permalink_url,created_time,"
-                    "comments.limit(50){id,message,from,created_time}&limit=15").get("data", [])
+                    "comments.limit(50){id,message,from,created_time,comments.limit(25){from}}&limit=15").get("data", [])
         for p in posts:
             for c in (p.get("comments") or {}).get("data", []):
                 ts = datetime.datetime.strptime(c["created_time"], "%Y-%m-%dT%H:%M:%S%z")
                 who = (c.get("from") or {})
+                if any((x.get("from") or {}).get("id") == page["id"] for x in (c.get("comments") or {}).get("data", [])):
+                    answered.add(c["id"])
+                    continue
                 if ts < cutoff or who.get("id") == page["id"] or c["id"] in box["replied"]:
                     continue
                 items.setdefault(c["id"], {"platform": "facebook", "user": who.get("name", ""),
@@ -98,9 +175,15 @@ def collect(box):
                                            "post": (p.get("message") or "")[:140], "link": p.get("permalink_url", "")})
     except RuntimeError as e:
         errors.append(f"facebook: {e}")
+    for name, key, job in (("youtube", "YT_TOKEN", collect_youtube), ("threads", "THREADS_TOKEN", collect_threads)):
+        if os.getenv(key, "").strip():
+            try:
+                job(items, answered, cutoff)
+            except (RuntimeError, KeyError, IndexError, ValueError) as e:
+                errors.append(f"{name}: {e if isinstance(e, RuntimeError) else type(e).__name__}")
     # forget unanswered comments older than 7 days (platforms stop showing them in the feed)
     box["items"] = {k: v for k, v in items.items()
-                    if datetime.datetime.strptime(v["ts"], "%Y-%m-%dT%H:%M:%S%z") >= cutoff}
+                    if k not in answered and when(v["ts"]) >= cutoff}
     return errors
 
 
@@ -110,6 +193,9 @@ def send(box):
     for q in queue:
         cid, msg = q.get("id"), (q.get("message") or "").strip()
         if not cid or not msg or cid in box["replied"]:
+            continue
+        if q.get("platform") not in ("instagram", "facebook"):
+            errors.append(f"skipped {cid}: Heavy answers {q.get('platform')} in the app")
             continue
         links = re.findall(r"https?://\S+", msg)
         if sent >= MAX_SEND or any("heavymusix.com" not in u for u in links):
