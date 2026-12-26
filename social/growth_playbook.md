@@ -50,6 +50,9 @@ Judge every change by site visits and email sign-ups, not likes.
 
 1. Reply to every new comment on Instagram, Facebook and Threads, like a real person:
    short, warm, varied wording, no links pasted in replies, never the same reply twice in a row.
+   Heavy, Dec 25, 2026: "Can you monitor comments so I know to respond": the "HeavyMusix comment alerts" task
+   sends each new comment to his phone with a suggested reply. YouTube and Threads replies are his, by hand:
+   never queue those. Instagram and Facebook comments he hasn't answered by the evening run get the usual reply.
 2. Read social.json (reports branch): note which post had the best views, sends/shares and
    average watch time; make tomorrow's posts more like the winners and drop what flops.
 3. Every caption: one clear reason to tap through (listen free 24/7, Arizona shows this week,
