@@ -44,7 +44,12 @@ Judge every change by site visits and email sign-ups, not likes.
   Filling checked Instagram handles for radio bands (2 sources) is a daily job until all are done.
 - **Reddit:** at most 1 post in 10 about HeavyMusix; r/Metal is strict. Only with the
   owner's OK, from a real account, following each subreddit's rules. Never spam.
-- **Trial Reels** (test a Reel on non-followers first) open at 1,000 followers. Use them then.
+- **Trial Reels** (shown only to people who don't follow us) open at 200 followers for a business or
+  creator account like ours (1,000 is for personal accounts; corrected Dec 26, 2026; we had 17). The day we
+  pass 200, post them ourselves for free through Meta's API (`trial_params`, graduation_strategy
+  SS_PERFORMANCE, media_type REELS), re-edits of our best Reels with a new opening, 1 a day, never plain copies.
+  Don't pay for Buzzfy ($19-39 a month): it does this same thing, and some reviewers report
+  Instagram warnings or blocks for duplicate content.
 
 ## Daily habits for the social manager
 
