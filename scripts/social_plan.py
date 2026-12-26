@@ -431,11 +431,17 @@ def _hear(day, famous=False):
     # 3:41 PM one so the same band never runs twice in a day.
     n = day.toordinal()
     is_big = famous or n % 3 != 2
+    if famous:
+        big = [x for x in big if x[2] >= 4] or big     # "2 songs" is a weak promise for a famous name
     pool = (big if is_big else rest) or ok
     if not pool:
         return None
-    turn = n - n // 3 if is_big else n // 3
-    k, b, songs = pool[(turn + (len(pool) // 2 if famous else 0)) % len(pool)]
+    if famous:      # one step a day (it used to repeat the same band two mornings running), skipping the 3:41 PM bands around it
+        import datetime as _dt
+        near = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in (-1, 0, 1)}
+        k, b, songs = next((pool[(n + i) % len(pool)] for i in (0, 5, 9, 2, 7) if pool[(n + i) % len(pool)][1]["name"] not in near), pool[n % len(pool)])
+    else:
+        k, b, songs = pool[(n - n // 3 if is_big else n // 3) % len(pool)]
     line = first_sentence(b["bio"])
     from urllib.parse import quote
     return {"kicker": b["name"], "big": f"{songs} songs. Free. Press play.", "body": "On HeavyMusix Radio, all day and all night. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",

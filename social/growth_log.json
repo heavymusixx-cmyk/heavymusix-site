@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-26",
+  "change": "New: metal workout playlist, playable at heavymusix.com/gym and as a public YouTube playlist, made only from songs already on the radio. Posts Dec 31 (3:41 or afternoon slot, video) and Mon Jan 4 evening.",
+  "why": "People search for metal workout playlists and gyms fill up in January; a private person's list is first in that YouTube search, so it can be won",
+  "numbers": "Before: 0 plays, 0 page visits; site listeners 0-2 a day",
+  "check_next": "Jan 9, 2027: gym.html visitors and YouTube playlist views (site plays from this page count under play-tap/band-top with the band pages, so judge by visits). Nothing moved = change the name once, then fold it in",
+  "undo": "Delete gym.html block in build_pages.py, show/gym.json, the two queue entries, and set the YouTube playlist private",
+  "test": "Two hooks: Dec 31 plain offer ('40 heavy songs for the gym. Free.') vs Jan 4 tease ('Your gym's music is too soft. Fix it.'). Compare views and watch time; the winner's style leads the next promo hooks."
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Fixed: 'press play' mornings no longer repeat a band (Black Sabbath was set for Dec 29 and 30). 60 days checked, no repeats within 3 days; famous bands need 4+ songs.",
+  "why": "Heavy: no duplication",
+  "numbers": "n/a",
+  "check_next": "none",
+  "undo": "git revert"
+ },
+ {
+  "date": "2026-12-26",
   "change": "The 24/7 playlist is now called 'HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist' (was 'HeavyMusix Radio: Metal 24/7, Worldwide') and its description opens with the famous bands on it and 'save this playlist'.",
   "why": "The playlists that win a YouTube search for heavy metal playlists use those searched words in the name and name famous bands first; ours had none of them and was not in the results we saw",
   "numbers": "Before: 4,740 playlist views, not in the results seen for 'heavy metal playlist'. Checked signed out from a US computer: the songs show. YouTube's own data, Dec 26: 1,074 of 1,092 play in the US, 971 to 1,048 in 16 other countries. A cloud browser that says 'No videos in this playlist yet' is being refused itself; confirm with the Public view screenshots workflow before treating it as a fault.",

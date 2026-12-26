@@ -1054,6 +1054,28 @@ if True:
     if uns:
         pages.append(("unsigned-picks.html", TODAY.isoformat()))
 
+# ---------------------------------------------------------------- metal workout playlist (heavymusix.com/gym)
+# Dec 26, 2026: a landing page for the January gym posts; plays in our own player. Same look as a band page. Not in the menu.
+if os.path.exists("show/gym.json"):
+    _gym = json.load(open("show/gym.json", encoding="utf-8"))["songs"]
+    _gym = [s for s in _gym if s["v"] not in UNPLAYABLE]
+    _li = "".join(f'<li><button type="button" class="playbtn" data-v="{esc(s["v"])}" data-label="{esc(s["b"])} – {esc(s["t"])}" aria-label="Play {esc(s["b"])} – {esc(s["t"])}">&#9654;&#xFE0E; Play</button>'
+                  f'<span class="sinfo"><strong>{esc(s["t"])}</strong> <span class="muted">{esc(s["b"])}</span></span></li>' for s in _gym)
+    _gb = list(dict.fromkeys(s["b"] for s in _gym))
+    page("gym.html", f"Metal workout songs: {len(_gym)} heavy songs for the gym, free | HeavyMusix",
+         cut(f"Free metal workout playlist: {', '.join(_gb[:6])} and more. {len(_gym)} songs, no sign-up. Just press play.", 158),
+         f"""<section class="hero"><div class="wrap">
+  <div class="bandposter"><p class="kicker">On HeavyMusix Radio</p>
+  <h1>Metal workout</h1>
+  <p class="lead">{len(_gym)} heavy songs for the gym. Free. No sign-up. Just press play.</p>
+  <div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in _gym))}" data-label="Metal workout">&#9654;&#xFE0E; Play all {len(_gym)} songs</button></div></div>
+  <p>{esc(", ".join(_gb[:9]))} and more, picked to lift, run and train to.</p>
+  <details class="listenbox"><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> See all {len(_gym)} songs</summary>
+  <ul class="songs">{_li}</ul></details>
+  <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this playlist</button></div>
+</div></section>""")
+    pages.append(("gym.html", TODAY.isoformat()))
+
 # ---------------------------------------------------------------- song share cards
 # Owner, Dec 10, 2026: a shared song link shows the band and song in the text-message preview.
 # s/<song id>.html carries the preview (song title + the band's share picture) and forwards to /?song=<id>,
