@@ -518,6 +518,10 @@ def link(item, source):
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
     where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
+    # Links in these captions can't be tapped, so an email post gives an address short enough to type (Heavy, Dec 26, 2026:
+    # "How do we build to get email and get to the site? Do we add the different links").
+    if source in ("instagram", "tiktok") and item.get("page", "").startswith("newsletter"):
+        where = "📬 Free weekly email: heavymusix.com/join\n" + where
     tags = ig_tags(item["tags"]) if source == "instagram" else item["tags"].strip()
     if source in ("instagram", "threads"):
         m = band_mentions(item.get("text", ""))

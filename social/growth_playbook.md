@@ -135,6 +135,11 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 - **100 listening hours a week, held a month:** only then our own stream and sponsors (plan A).
 
 ## This week
+- **Links: one job per post (Heavy asked, Dec 26, 2026).** A band story links to that band's page (Play is on top); a news post to the story;
+  a shows post to the shows page; an email post to the sign-up. Never a pile of links in one post. Where links can't be tapped
+  (Instagram, TikTok, YouTube Shorts) use words people can type: heavymusix.com, and **heavymusix.com/join** for the email.
+- **Spotify: not now.** Our robots would need an app whose owner pays for Spotify Premium, and plays there don't bring people to our site
+  or email. Look again once YouTube listening grows, or if fans ask for it.
 - **The radio was missing from our YouTube page (Dec 26, 2026).** Shorts get the views, but a viewer who tapped our name saw a promo
   and more Shorts, never the radio. YouTube had saved a row that never showed, and the robot reported "done". Now "Listen now: free metal
   radio, 24/7" sits right under the trailer. The playlist had 4,740 views that day (Heavy's own plays included; how many is unknown).

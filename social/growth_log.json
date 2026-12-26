@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "heavymusix.com/join (short email address) now in Instagram and TikTok email posts, every YouTube Short's description and our YouTube channel description",
+  "why": "links there can't be tapped, and no post had ever used the short address",
+  "numbers": "0 real email fans, 0 sign-up taps in 7 days",
+  "check_next": "Jan 9, 2027: join-start, join-sent and email subscribers",
+  "undo": "git revert 'Email: use heavymusix.com/join'"
+ },
+ {
+  "date": "2026-12-26",
   "change": "The radio is now on our YouTube home page, right under the trailer ('Listen now: free metal radio, 24/7'). Videos end with 'Tap our name to listen free'. Radio playlist views are counted daily.",
   "why": "Shorts bring about 9,000 views but people who tapped our name never saw the radio",
   "numbers": "Radio playlist: 4,740 views on Dec 26 (Heavy's own plays included)",

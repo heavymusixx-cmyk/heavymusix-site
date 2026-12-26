@@ -74,7 +74,7 @@ RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6
 # YouTube playlist instead of our site (where listeners, sign-ups and shows are counted). First line = the site now.
 SITE = "https://heavymusix.com/?utm_source=youtube&utm_medium=short&utm_campaign=autopost"
 desc = (f"🤘 All your metal in one place: free 24/7 radio, news and shows: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
-        f"{social_plan.PITCH}\nAlso on YouTube Music: {RADIO}\n\n{credit}\n\n{item['tags']}").strip()
+        f"{social_plan.PITCH}\n📬 The week in metal, one free email: heavymusix.com/join\nAlso on YouTube Music: {RADIO}\n\n{credit}\n\n{item['tags']}").strip()
 
 try:
     from google.oauth2.credentials import Credentials

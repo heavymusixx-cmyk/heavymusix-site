@@ -42,7 +42,8 @@ CHANNEL_DESC = (
     "Tired of searching for metal? HeavyMusix puts it all in one place: free 24/7 metal radio, metal news from around the world and metal shows in cities worldwide. "
     "Daily metal news and metal history Shorts, plus the HeavyMusix Radio playlist that never stops.\n\n"
     "Real music only (no AI music) and no hate. Where every Band and MetalHead belongs.\n\n"
-    "Listen free and find your shows: " + SITE)
+    "Listen free and find your shows: " + SITE + "\n"
+    "The week in metal, one free email every Tuesday: " + SITE + "/join")
 KEYWORDS = 'HeavyMusix "metal radio" "metal news" "metal shows" "heavy metal" MetalHead "metal history" "new metal"'
 FRESH_N = 20
 # Heavy's personal playlists kept off the public channel (owner, Dec 20, 2026: "make it private").
@@ -248,6 +249,15 @@ def home_only(apply):
     main_id = R.extract_id(open(R.LINK_FILE).read())
     report = {"done": [], "errors": []}
     home_sections(yt, main_id, old.get("fresh_playlist", "").split("list=")[-1], apply, report)
+    try:   # the channel's own words, so a change here doesn't wait for Friday
+        c = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+        ch = c["brandingSettings"]["channel"]
+        if apply and ch.get("description") != CHANNEL_DESC:
+            ch.update({"description": CHANNEL_DESC, "keywords": KEYWORDS})
+            yt.channels().update(part="brandingSettings", body={"id": c["id"], "brandingSettings": {"channel": ch}}).execute()
+            report["done"].append("channel description updated")
+    except Exception as e:
+        report["errors"].append(f"channel description: {str(e)[:200]}")
     print(json.dumps(report, indent=1))
     old["home_page"] = report
     if apply:
