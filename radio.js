@@ -409,6 +409,9 @@
     if (cmd === 'off') turnOff();
   }
   window.hmxAct = act;
+  /* On a band page the top button plays THAT band (Heavy OK'd, Dec 26, 2026: "Do it"): our posts send fans here for the band,
+     and the first red button used to play the general radio. The page's own Play button shows again while something plays. */
+  function bandHere(){ return document.querySelector('.bandposter [data-playband]'); }
   function syncActs(){   // the Listen free button under the scroll shows Play or Stop (owner, Dec 22, 2026: "needs to be better")
     var hb = document.querySelector('#radio .playcover.pc-c'), hs = -1;   // the home page's red bar: Listen free / Playing now, tap to stop
     if (hb && liveDock()){
@@ -422,9 +425,12 @@
     var st = -1; try { st = player ? player.getPlayerState() : -1; } catch (x) {}
     var on = !!(mode && player && (st === 1 || st === 3));
     b.classList.toggle('on', on);
-    b.querySelector('b').textContent = on ? 'Playing now' : 'Listen free';
-    b.querySelector('small').textContent = on ? 'Tap to stop' : '24/7 metal radio. No sign-up.';
-    b.setAttribute('aria-label', on ? 'Stop HeavyMusix Radio' : 'Play HeavyMusix Radio, free');
+    var bp = bandHere(), bn = bp ? bp.getAttribute('data-label') : '', nn = bp ? bp.getAttribute('data-playband').split(',').filter(Boolean).length : 0;
+    var idle1 = bp ? 'Play ' + bn : 'Listen free', idle2 = bp ? nn + (nn === 1 ? ' song' : ' songs') + ', free. No sign-up.' : '24/7 metal radio. No sign-up.';
+    if (bp) bp.style.display = on ? '' : 'none';
+    b.querySelector('b').textContent = on ? 'Playing now' : idle1;
+    b.querySelector('small').textContent = on ? 'Tap to stop' : idle2;
+    b.setAttribute('aria-label', on ? 'Stop HeavyMusix Radio' : bp ? 'Play ' + bn + ': ' + idle2 : 'Play HeavyMusix Radio, free');
   }
   function syncControls(){
     syncActs();
@@ -601,8 +607,10 @@
     }
     if (e.target.closest('.playcover') && !(mode && player)) gcEvent('play-tap/home-hero');
     if (e.target.closest('#hmx-actplay')){
-      if (!(mode && player)){ var pg = (location.pathname.split('/')[1] || 'home').replace(/\.html$/, ''); gcEvent('play-tap/under-scroll-' + pg); }   // which pages get people to press Play
+      if (!(mode && player)){ var pg = (location.pathname.split('/')[1] || 'home').replace(/\.html$/, ''); gcEvent(bandHere() ? 'play-tap/band-top' : 'play-tap/under-scroll-' + pg); }   // which pages get people to press Play
+      var bh = bandHere();
       if (mode && player) togglePlay();
+      else if (bh) window.hmxPlayBand(bh.getAttribute('data-playband').split(',').filter(Boolean), bh.getAttribute('data-label') || '');
       else if (!POPOUT && popoutAlive()) tellPopout({cmd: 'show'}, function(){ window.hmxPlayRadio(); });
       else window.hmxPlayRadio();
       setTimeout(syncActs, 300); setTimeout(syncActs, 1500);
@@ -1126,6 +1134,7 @@
       Array.prototype.slice.call(document.head.querySelectorAll('style')).forEach(function(s){ s.remove(); });
       Array.prototype.slice.call(doc.head.querySelectorAll('style')).forEach(function(s){ document.head.appendChild(document.importNode(s, true)); });
       var nb = document.getElementById('hmx-now'); if (nb) nb.remove();
+      var na = document.getElementById('hmx-acts'); if (na) na.remove();   // the Listen button moves along with the scroll (it vanished on the second page once the radio had been started; found Dec 26, 2026)
       Array.prototype.slice.call(document.body.childNodes).forEach(function(n){ if (n !== d && n !== nb) n.remove(); });
       var scripts = [];
       Array.prototype.slice.call(doc.body.childNodes).forEach(function(n){
@@ -1134,6 +1143,7 @@
         document.body.insertBefore(document.importNode(n, true), d);
       });
       if (nb) attachBar(nb);
+      if (nb && na) nb.insertAdjacentElement('afterend', na); syncActs();
       if (push) history.pushState({hmx: 1}, '', url);
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: location.pathname + location.search, title: document.title}); } catch(e){}
       var hash = new URL(url, location.href).hash;

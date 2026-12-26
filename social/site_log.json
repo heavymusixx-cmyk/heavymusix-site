@@ -2,6 +2,15 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "Band pages (225): the top red button now plays that band ('Play Iron Maiden: 16 songs, free. No sign-up.') instead of the general radio; the page's own Play button shows while something is playing. Counted as play-tap/band-top.",
+   "FIX: the Listen button vanished on every page after the first once the radio had been started. It now stays. radio_test.py checks both."
+  ],
+  "why": "Heavy OK'd the picture, Dec 26: 'Do it', 'Make this work'. Posts send fans to band pages for one band; about 1 in 25 visitors presses Play. Number to move: play_taps per visitor (4% Dec 20-25). Check Jan 9, 2027.",
+  "undo": "git revert the 'Band pages: top button plays the band' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "FIX: taps on a band page's Play button are now counted (play-tap/band-page, radio.js v103). Posts send fans to band pages, so the busiest path was missing from play_taps.",
    "FIX: visitors.json now carries play_blocked (someone pressed Play and the phone wanted a second tap); radio.js sent it since Dec 23 but the report dropped it."
   ],

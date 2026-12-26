@@ -15,7 +15,7 @@ window.YT={Player:PL}})()"""
 with P() as p:
   b=p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'),args=['--no-sandbox'])
   for kind in ('block','ok'):
-    for path,sel in(('index.html','.playcover'),('news.html','#hmx-actplay'),('bands/iron-maiden.html','.playband')):
+    for path,sel in(('index.html','.playcover'),('news.html','#hmx-actplay'),('bands/iron-maiden.html','#hmx-actplay')):
       c=b.new_context(**p.devices['iPhone 13'],reduced_motion='reduce'); g=c.new_page(); er=[]; g.on('pageerror',lambda e:er.append(str(e)[:150]))
       g.route('**/*',lambda r:r.continue_() if '127.0.0.1' in r.request.url else r.abort()); g.add_init_script(FAKE%kind)
       g.goto(f'http://127.0.0.1:{port}/{path}',wait_until='domcontentloaded'); g.wait_for_timeout(3500)
@@ -32,6 +32,13 @@ with P() as p:
       if path=='index.html':   # the big button must stay a wide bar with words once the player is open (it became an empty red circle, Dec 23, 2026)
         b1=g.evaluate("()=>{const b=document.querySelector('#radio .playcover'),r=b&&b.getBoundingClientRect(),t=b&&b.querySelector('.pc-cta'),q=t&&t.getBoundingClientRect();return b?{w:r.width,t:q?q.width:0,x:t?t.innerText.trim():''}:{w:0,t:0,x:''}}")
         if b1['w']<200 or b1['t']<40 or not b1['x']: bad.append('index.html: the Listen free button lost its words after pressing play')
+      if kind=='ok' and path.startswith('bands/'):   # the Listen button must still be there after moving to another page with the radio on (Dec 26, 2026)
+        ids=g.evaluate("()=>(document.querySelector('.bandposter [data-playband]')||{dataset:{playband:''}}).dataset.playband.split(',')")
+        if not set(g.evaluate("()=>__p.l||[]"))<=set(ids): bad.append(f'{path}: the top Play button does not play this band')
+        g.evaluate("()=>[...document.querySelectorAll('a')].find(a=>(a.getAttribute('href')||'').endsWith('news.html')).click()"); g.wait_for_timeout(3000)
+        if not g.evaluate("()=>!!document.querySelector('#hmx-actplay')"): bad.append('the Listen button disappears on the next page once the radio is on')
+        g.evaluate("()=>__p.set(2)"); g.wait_for_timeout(1500)
+        if 'maiden' in (g.evaluate("()=>(document.querySelector('#hmx-actplay')||{}).innerText||''")).lower(): bad.append('the Listen button keeps the last band name on other pages')
       if er: bad.append(f'{path}: script error {er[0]}')
       c.close()
   b.close()
