@@ -39,6 +39,11 @@
 "ok": true,
 "y": 2008
 },
+"-lHo2IIll2I": {
+"al": "Army of the Trees",
+"ok": true,
+"y": 2025
+},
 "00paLybdCak": {
 "al": "Killers",
 "ok": true,
@@ -491,6 +496,11 @@
 "chk": "2026-12-19",
 "y": 2003
 },
+"5XBGWGMLoWM": {
+"al": "Meliora",
+"chk": "2026-12-26",
+"y": 2016
+},
 "5_s4TQdhNl0": {
 "al": "Sevas Tra",
 "ok": true,
@@ -720,6 +730,11 @@
 "al": "Duél",
 "ok": true,
 "y": 2025
+},
+"9-QLKomGM0U": {
+"al": "Aura of Decay",
+"ok": true,
+"y": 2026
 },
 "950wnDB4eWw": {
 "al": "Immutable",
@@ -955,6 +970,11 @@
 "al": "Screams From Beneath the Surface",
 "ok": true,
 "y": 2026
+},
+"Bz_ncqjY8i8": {
+"al": "Empire of the Obscene",
+"ok": true,
+"y": 2008
 },
 "C-uRoO8ihJg": {
 "al": "Sun Eater",
@@ -1466,6 +1486,11 @@
 "ok": true,
 "y": 2014
 },
+"IT-U9cfcmkI": {
+"al": "The Level Above Human",
+"ok": true,
+"y": 2018
+},
 "IWXtbqElLLU": {
 "al": "Resolution",
 "ok": true,
@@ -1792,6 +1817,11 @@
 "ok": true,
 "y": 2026
 },
+"MpqI_vlvju0": {
+"al": "War of Attrition",
+"chk": "2026-12-26",
+"y": 2006
+},
 "MrmAyUXu-Cg": {
 "al": "Æthra",
 "ok": true,
@@ -2023,6 +2053,9 @@
 "ok": true,
 "y": 2013
 },
+"POFDKbogFO8": {
+"miss": "2026-12-26"
+},
 "POLrpeXdUKI": {
 "al": "Anticult",
 "ok": true,
@@ -2053,6 +2086,11 @@
 "ok": true,
 "y": 1999
 },
+"Ptuum_z2xeI": {
+"al": "Fatal Portrait",
+"chk": "2026-12-26",
+"y": 1985
+},
 "PzRVVw7QjvY": {
 "al": "Duél",
 "ok": true,
@@ -2062,6 +2100,11 @@
 "al": "Sacrilegious Pain",
 "ok": true,
 "y": 2019
+},
+"Q1hzdcbjxn4": {
+"al": "The Satanist",
+"ok": true,
+"y": 2014
 },
 "Q4ZyD_CJEqY": {
 "al": "2025 Promo",
@@ -2092,6 +2135,11 @@
 "al": "Nihility",
 "ok": true,
 "y": 2002
+},
+"Qf1FHLjoRRc": {
+"al": "See You on the Other Side",
+"ok": true,
+"y": 2005
 },
 "Qj1MYQZgFMU": {
 "al": "De Profundis",
@@ -2440,6 +2488,9 @@
 "al": "Anticult",
 "ok": true,
 "y": 2017
+},
+"VHbA56wLVQU": {
+"miss": "2026-12-26"
 },
 "VHvmvR7MbAk": {
 "al": "Nightbringers",
@@ -3497,6 +3548,11 @@
 "chk": "2026-12-09",
 "y": 2027
 },
+"gBnalcSi138": {
+"al": "Ænima",
+"ok": true,
+"y": 1996
+},
 "gCGYfG-Zggg": {
 "al": "Immutable",
 "ok": true,
@@ -3908,6 +3964,16 @@
 "ok": true,
 "y": 2023
 },
+"kiw_VxQ2oXo": {
+"al": "Sehnsucht",
+"ok": true,
+"y": 1997
+},
+"kpAg3_o23Xg": {
+"al": "Slave Machine",
+"ok": true,
+"y": 2026
+},
 "kpdCnBR5y6c": {
 "al": "Revelations",
 "ok": true,
@@ -4077,6 +4143,11 @@
 "al": "Onset of Putrefaction",
 "ok": true,
 "y": 1999
+},
+"mUEsqQpact0": {
+"al": "Toxicity",
+"ok": true,
+"y": 2001
 },
 "mW7XuIpYTtc": {
 "al": "Akróasis",
@@ -4912,7 +4983,7 @@
 "y": 2026
 },
 "wLBGnDUg7t8": {
-"miss": "2026-11-24"
+"miss": "2026-12-26"
 },
 "wQchKv6OSQA": {
 "al": "Ace of Spades",
