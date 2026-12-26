@@ -1,0 +1,59 @@
+{
+ "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
+ "places": [
+  {
+   "place": "FeedSpot: 100 Best Metal Music Blogs",
+   "kind": "list",
+   "status": "submitted",
+   "date": "2026-12-26",
+   "check_on": "2027-01-09",
+   "note": "Free form sent (news page). Then asked $14.25 a month to be featured: not bought, advice is don't. Page shows 79K total views."
+  },
+  {
+   "place": "rockmagazine.net Friends Worldwide (Germany)",
+   "kind": "list",
+   "status": "submitted",
+   "date": "2026-12-26",
+   "check_on": "2027-01-05",
+   "note": "Asks readers to suggest sites; no US site on it. Emailed info@rockmagazine.net, ref=rockmag."
+  },
+  {
+   "place": "Curlie: Heavy Metal directory",
+   "kind": "directory",
+   "status": "next",
+   "note": "Free. Check whether it still takes sites and needs an account."
+  },
+  {
+   "place": "Radio directories and apps (TuneIn, Radio Garden, radio.net, Radio Browser, Streema, Online Radio Box)",
+   "kind": "app",
+   "status": "needs stream",
+   "note": "They need a direct audio stream. We play through YouTube, so we can't join until we have our own station. Bring back near 100 listening hours a week."
+  },
+  {
+   "place": "Google and Bing search",
+   "kind": "search",
+   "status": "done",
+   "note": "Sitemap, news sitemap and instant alerts to Bing run by themselves."
+  },
+  {
+   "place": "YouTube playlist search",
+   "kind": "search",
+   "status": "done",
+   "date": "2026-12-26",
+   "check_on": "2027-01-09",
+   "note": "24/7 playlist renamed with searched words; gym playlist added."
+  },
+  {
+   "place": "Reddit",
+   "kind": "community",
+   "status": "no",
+   "note": "Robots blocked. Heavy only, with words written for him."
+  },
+  {
+   "place": "The Corroseum links page",
+   "kind": "list",
+   "status": "no",
+   "note": "No way to ask for a listing."
+  }
+ ]
+}

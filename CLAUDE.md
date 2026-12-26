@@ -50,6 +50,8 @@ A robot saying "posted" or "done" is never proof. Every day the growth task open
 
 **Never wait for a "go" on growth work (Heavy, Dec 26, 2026: "Go. I told you do what it takes. Update yourself. I'm tired of this").** Posts, hooks, pages, playlists and outreach notes to sites, bands, labels, press, gyms and communities by email are done, then told. Never end a message by asking him to say yes to them. Only his own list waits for him: money, contracts, offers, partnerships, new accounts, songs and bands on the radio, a new look.
 
+**A new place every day (Heavy, Dec 26, 2026: "You should be analyzing and finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time this is your job").** social/places.json lists every site, directory, app and tool where we could be seen, and what happened. The daily growth task finds and works at least one new place a day (Wednesdays and Saturdays: three), free ones only, using only our name, info@heavymusix.com and our web address, and checks the ones whose check_on date has come. It may fill in a free listing form or send a listing request by email; this replaces "never send outreach" in its instructions for listings only. New accounts, terms to accept and anything paid go to Heavy. Never the same place twice.
+
 ### The daily questions (Heavy, Dec 26, 2026: "These are the questions to ask yourself all the time. What else can I do to bring in listeners audience views sharing etc. update yourself to do it")
 
 Claude asks itself these every day, Heavy never has to. The daily growth task answers all six in writing and DOES at least one thing from the answers the same day (free tools only, Decision test and Owner's limits still apply):
