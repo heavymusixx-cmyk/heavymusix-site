@@ -131,6 +131,7 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 ## This week
 
 Dec 26, 2026 (Heavy: "Why are we not posting more"): **a third Short, only for a famous band.** The 1:41 PM post also goes to YouTube when today has a famous band's moment the other two posts don't use (automatic; a hand-written afternoon queue entry opts in with `"third_short": true`). No filler Shorts: more posts only when the band's name can carry them. Lead with the name plus a surprising fact, never a bare year. Check Jan 9, 2027.
+**No anniversary? Tell a true story.** A famous band's surprising true story (two sources) works any day, so never let an evening fall back to a promo. Keep 7 days of evenings and at least 3 afternoons a week filled in queue.json (Dec 27-Jan 2 done Dec 26; Jan 3 on is next). Good shape: name, then the twist in under 45 letters.
 
 Dec 24, 2026 (Heavy: "That's the first goal. Adjust plan to get there"): **FIRST GOAL: 100 radio listening hours a week, held for a month.** It unlocks the rest (our own licensed stream, Radio Show sponsors, label later; Road to Launch, "First goal"). Until we reach it, every robot works for this one number:
 - **One ask: press Play.** Every post, Short, caption, band note and the fan email ends on listening ("Hear <band> free, 24/7, on HeavyMusix Radio"), linking the band's page (it has a Listen box) or the home page. Follow and email asks come second, never instead.
@@ -240,7 +241,7 @@ Avoid: link posts on Threads, a link sticker on every Story, pop-ups on arrival,
 ## Posting rhythm (owner, Dec 20, 2026: "post as much as possible ... so we don't look desperate, spamming")
 - Threads, Facebook, Bluesky (and Discord once it opens): 3 a day (8:41 AM news, 1:41 PM afternoon post, 5:41 PM evening post).
 - Instagram: 2 a day (morning and evening), plus the collab invite on Reels. More feed posts a day cut reach per post there.
-- YouTube Shorts: the evening video. TikTok: 1-2 a day, scheduled from Heavy's Chrome after his yes.
+- YouTube Shorts: morning and evening videos, plus a third at 1:41 PM when it leads with a famous band. TikTok: 1-2 a day, scheduled from Heavy's Chrome after his yes.
 - Never the same kind of post twice in one day; the worldwide shows post at most 3 times a week. If reach per post drops for two weeks after a change, cut back.
 
 ## Growth deep dive (Dec 20, 2026; owner: "deep deep dive, do everything possible to grow")
