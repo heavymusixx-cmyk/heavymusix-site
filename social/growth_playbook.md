@@ -94,6 +94,12 @@ Judge every change by site visits and email sign-ups, not likes.
   the comment publicly with the bio link; the daily report must flag any "last_error"/"failed" in
   social/comment_dm.json so it gets fixed fast.
 
+## Research is Claude's job (Heavy, Dec 26, 2026: "Who am I researching and providing when you can do this yourself")
+
+- **Never ask Heavy for a number, screenshot or link we can get ourselves.** Short views, watch time and subscribers are in social.json, visitors and plays in visitors.json (reports branch), and the public channel page is open to read. Ask him only for what truly needs his hands or his yes.
+- **Bring him findings, not homework.** When he sends an idea, check it, use what fits, then tell him what was done.
+- **The Wed/Sat deep dive adds focus (f): video ideas and tools.** Each run, before the other research, look at which recent Shorts are winning for 3 metal or music channels (first second, title, length, topic) and at new creator tools or methods worth using. Copy the method, never their words, art or clips. Try at most one, logged in growth_log.json with its number and check date. Never install a stranger's skill or tool pack. Dec 26: Heavy found a "12 YouTube skills" post before we did; this is so we find them first.
+
 ## Review schedule: when we look, when we decide (Heavy, Dec 25, 2026: "We have to have stat review and analysis of site and adjust. You come up with a real review schedule that make sense for decisions")
 
 One number decides: **people pressing play on HeavyMusix Radio** (listeners and listening hours; Heavy agreed Dec 25, 2026), then email sign-ups, then followers. Views only count when they bring people to the radio at heavymusix.com.
