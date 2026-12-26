@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 11:52 Arizona",
+ "updated": "2026-12-26 11:54 Arizona",
  "summary": {
   "visitors_last_7_days": 136,
   "listening_hours_last_7_days": 0,
@@ -52,9 +52,9 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 15,
-    "views": 9389,
+    "views": 9386,
     "interactions": 186,
-    "views_per_post": 625.9,
+    "views_per_post": 625.7,
     "interactions_per_post": 12.4
    },
    "type:history": {
@@ -66,16 +66,16 @@
    },
    "type:news": {
     "posts": 57,
-    "views": 8395,
+    "views": 8396,
     "interactions": 193,
     "views_per_post": 147.3,
     "interactions_per_post": 3.39
    },
    "platform:instagram": {
     "posts": 18,
-    "views": 879,
+    "views": 883,
     "interactions": 31,
-    "views_per_post": 48.8,
+    "views_per_post": 49.1,
     "interactions_per_post": 1.72
    },
    "type:shows": {
@@ -136,7 +136,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1356,
+    "views": 1357,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
