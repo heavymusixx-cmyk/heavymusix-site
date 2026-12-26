@@ -6,7 +6,8 @@
   "numbers": "Before: 0 plays, 0 page visits; site listeners 0-2 a day",
   "check_next": "Jan 9, 2027: gym.html visitors and YouTube playlist views (site plays from this page count under play-tap/band-top with the band pages, so judge by visits). Nothing moved = change the name once, then fold it in",
   "undo": "Delete gym.html block in build_pages.py, show/gym.json, the two queue entries, and set the YouTube playlist private",
-  "test": "Two hooks: Dec 31 plain offer ('40 heavy songs for the gym. Free.') vs Jan 4 tease ('Your gym's music is too soft. Fix it.'). Compare views and watch time; the winner's style leads the next promo hooks."
+  "test": "Two hooks: Dec 31 plain offer ('40 heavy songs for the gym. Free.') vs Jan 4 tease ('Your gym's music is too soft. Fix it.'). Compare views and watch time; the winner's style leads the next promo hooks.",
+  "status": "YouTube playlist https://www.youtube.com/playlist?list=PLV76MN0a1bMU: 20 of 40 songs in on Dec 26 (YouTube's daily limit). The rest go in by themselves at 1:40 AM Arizona, Dec 27; the daily growth job checks that it has 40."
  },
  {
   "date": "2026-12-26",

@@ -6,6 +6,7 @@ name: YouTube setup
 on:
   schedule:
     - cron: "10 7 * * 6"   # Fri 11:10 PM Pacific / Arizona: after the day's reshuffle and Short, before YouTube's quota resets
+    - cron: "40 8 27,28 12 *"   # Dec 27-28, 2026 only: finish the gym playlist right after YouTube's daily limit resets
   workflow_dispatch:
     inputs:
       what: {description: "all, main (24/7 playlist name and description only), gym (metal workout playlist), home (channel home page only) or look (home page, change nothing)", default: "all"}
@@ -35,7 +36,7 @@ jobs:
           printf '%s' "$YT_TOKEN" > rotator/token.json
       - name: Set up YouTube
         run: |
-          case "${{ inputs.what }}" in
+          case "${{ github.event.schedule == '40 8 27,28 12 *' && 'gym' || inputs.what }}" in
             look) python scripts/yt_setup.py --home ;;
             main) python scripts/yt_setup.py --main --apply ;;
             gym) python scripts/yt_gym.py ;;
@@ -51,7 +52,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix"
           git config user.email "heavymusixx@gmail.com"
-          git add social/youtube_setup.json 2>/dev/null || true
+          git add social/youtube_setup.json show/gym.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nothing to save."; else
             git commit -m "YouTube setup $(date -u '+%F')"
             git pull --rebase
