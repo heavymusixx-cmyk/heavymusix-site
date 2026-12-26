@@ -135,6 +135,11 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 - **100 listening hours a week, held a month:** only then our own stream and sponsors (plan A).
 
 ## This week
+- **The radio was missing from our YouTube page (Dec 26, 2026).** Shorts get the views, but a viewer who tapped our name saw a promo
+  and more Shorts, never the radio. YouTube had saved a row that never showed, and the robot reported "done". Now "Listen now: free metal
+  radio, 24/7" sits right under the trailer. The playlist had 4,740 views that day (Heavy's own plays included; how many is unknown).
+  Tracked daily as youtube_radio_views in scorecard.json. **Always count listening in both places: our site AND this playlist.**
+  Check Jan 2 and Jan 9: views gained per day. **Lesson: open the real page and look; never trust "done" from a robot.**
 - **Being found on Google (Dec 26, 2026).** A search for site:heavymusix.com showed about 11 of our 620 pages: no band page and
   no city show page. Causes: the page list dated 436 pages "today" every day (Google ignores dates it can't trust), Bands and
   News had no plain links, city titles had no year, city pages never went to Bing. All fixed (site_log). Google takes days to
@@ -220,7 +225,7 @@ Dec 22, 2026 (owner: "Are you ... adjusting based on what you learned with hooks
 - **Do more of what stopped people.** Only one video broke out: Judas Priest "Live in London, recorded on this day in 2001" (1,343 of 1,486 YouTube views in 14 days). Its hook: a famous band's name and a big moment in the FIRST SECOND, plus the year. Every video's first frame and title now follow that: band name + "on this day" + year, no logo or label first.
 - **History is the lead format on YouTube, twice a day if there's a strong moment** (big-name band, round anniversary). News on YouTube works when a known band leads the title (Dec 22 numbers: Soulfly tour 227 views, Leaves' Eyes new singer 152 in its first 4 hours); site promos and the city/hub post stay lowest (7-17), so evenings lead with history and the hub is only a fallback.
 - **Name it a series:** start every history Short's title with the band and end the on-screen card with "This day in metal, every day on HeavyMusix" so YouTube groups them and returning viewers recognise it.
-- **One ask per video, the same everywhere:** the end card shows "All your metal. One place." + heavymusix.com + "Tap our name, then the link" (changed Dec 23, 2026; was "Free metal radio 24/7"). Pin a comment with the link on each Short.
+- **One ask per video, the same everywhere:** the end card shows "All your metal. One place." + heavymusix.com + "Tap our name to listen free" (Dec 26, 2026: our YouTube page now has the radio near the top; before that "Tap our name, then the link", Dec 23, 2026; was "Free metal radio 24/7"). Pin a comment with the link on each Short.
 - **Spend effort where views are:** Facebook (0.3 views/post) and Threads (5.5) get the same clip with no extra work; no hand-written queue posts for them until they show life. Effort goes to YouTube and Instagram Reels.
 - **Promo:** V9 (Dec 19) is the only promo. Make the next one in the history style (a famous moment first, then "hear it free 24/7 on HeavyMusix"), not a site-features promo, which got 5-30 views.
 - **Judge on Jan 6, 2027:** YouTube views per Short (target: median over 100), subscribers (target: 25+), site visitors from YouTube/Facebook (utm), radio listening hours (target: above 0), email sign-ups.

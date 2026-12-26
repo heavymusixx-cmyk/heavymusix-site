@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "The radio is now on our YouTube home page, right under the trailer ('Listen now: free metal radio, 24/7'). Videos end with 'Tap our name to listen free'. Radio playlist views are counted daily.",
+  "why": "Shorts bring about 9,000 views but people who tapped our name never saw the radio",
+  "numbers": "Radio playlist: 4,740 views on Dec 26 (Heavy's own plays included)",
+  "check_next": "Jan 2 and Jan 9, 2027: youtube_radio_views gained per day",
+  "undo": "remove the row in YouTube Studio, Customization; git revert the end card line"
+ },
+ {
+  "date": "2026-12-26",
   "change": "TikTok posts through Buffer (free): 10 famous-band stories scheduled Dec 26 to Jan 2, and a Wed/Sat task refills it and reads the results. The Sunday 'post these by hand' email is off.",
   "why": "Heavy: 'Use Buffer for this'. TikTok had 4 videos, the last on Dec 20, because it waited for his login.",
   "numbers": "Dec 26: 0 followers, 0 likes, 4 videos; Buffer reports 0 views on all 4 (one shows 2.4 minutes watched, so its count may be incomplete)",

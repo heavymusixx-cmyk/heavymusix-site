@@ -166,6 +166,33 @@ if YT:
     except Exception as e:
         errors.append("youtube: " + str(e)[:150])
 
+# HeavyMusix Radio on YouTube (Dec 26, 2026): plays there never reach our site's listener count, so we were calling it "0 listeners"
+# while the playlist showed 4,740 views. Read from the public pages, the way a fan sees them. Also: is the radio on the channel's home page?
+def _page(url):
+    import re
+    r = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
+                                             "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(r, timeout=30) as x:
+        return re, x.read().decode("utf-8", "replace")
+
+
+RADIO_PL = "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+yt_acc = accounts.setdefault("youtube", {})
+try:
+    re_, h = _page("https://www.youtube.com/playlist?list=" + RADIO_PL)
+    m = re_.search(r'"([\d,]+) views"', h)
+    if m:
+        yt_acc["radio_playlist_views"] = int(m.group(1).replace(",", ""))
+    else:
+        errors.append("youtube radio: no view count on the playlist page")
+    re_, h = _page("https://www.youtube.com/channel/UCDtu6AFy6USA0pGjMvJ-3EQ")
+    if "HeavyMusix" in h and "/shorts/" in h:
+        yt_acc["radio_on_home_page"] = RADIO_PL in h
+        if RADIO_PL not in h:
+            errors.append("youtube: the radio is missing from the channel's home page (run the YouTube setup workflow with what=home)")
+except Exception as e:
+    errors.append("youtube radio: " + str(e)[:150])
+
 out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
        "accounts": accounts, "errors": errors, "posts": sorted(posts, key=lambda p: p.get("when") or "", reverse=True)}
 json.dump(out, open(OUT, "w"), indent=1, ensure_ascii=False)
