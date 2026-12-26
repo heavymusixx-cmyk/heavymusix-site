@@ -10,7 +10,7 @@ Builds real, search-friendly pages from the site's data files:
 
 Never edit the generated files by hand; edit news.js, shows.js or show/*.json instead.
 """
-import datetime, html, json, os, re, shutil, subprocess
+import datetime, html, json, os, re, shutil, subprocess, hashlib
 from email.utils import format_datetime
 from urllib.parse import quote
 
@@ -1107,11 +1107,72 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "world_shows_
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
         "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "birthday.html", "privacy.html", "terms.html", "newsletter.html"]
+
+# Full lists with plain links (Dec 26, 2026): the Bands and News pages fill in by script, so search engines found no links to our
+# band pages and stories. Google showed about 11 of our 620 pages, and no band or city page.
+def _az_page(path, kicker, title, h1, lead, desc, groups, nav, back):
+    jump = " ".join(f'<a class="azj" href="{path}#g-{w_slug(g)}">{esc(g)}</a>' for g, _ in groups)
+    secs = "".join(f'<h2 id="g-{w_slug(g)}">{esc(g)}</h2><ul class="azl">' + "".join(f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in items) + "</ul>"
+                   for g, items in groups)
+    body = f"""<style>.azj{{display:inline-flex;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:0 .5rem}}
+.azl{{list-style:none;margin:0 0 1.4rem;padding:0;columns:16rem;column-gap:2rem}}.azl li{{break-inside:avoid}}.azl a{{display:block;padding:.6rem 0;line-height:1.35}}</style>
+<section class="hero"><div class="wrap"><p class="kicker">{kicker}</p><h1>{h1}</h1><p class="lead">{lead}</p></div></section>
+<section><div class="wrap"><nav aria-label="Jump to">{jump}</nav>{secs}{go_tiles([back])}</div></section>"""
+    page(path, title, cut(desc, 158), body, nav=nav, ld=crumbs((h1, path)), gotband=False)
+    pages.append((path, TODAY.isoformat()))
+
+
+_bn = sorted(((bands[p[6:-5]]["name"], p) for p, _ in pages if p.startswith("bands/") and p[6:-5] in bands), key=lambda x: x[0].lower())
+_bg = {}
+for _n, _p in _bn:
+    _bg.setdefault(_n[0].upper() if _n[0].isascii() and _n[0].isalpha() else "0-9 and more", []).append((_n, _p))
+_az_page("bands-a-z.html", "Find a band", f"All {len(_bn)} Metal Bands on HeavyMusix Radio, A to Z | HeavyMusix", "Every band, A to Z",
+         f"All {len(_bn)} bands with a page on HeavyMusix: bio, albums and songs you can play free.",
+         f"All {len(_bn)} metal bands on HeavyMusix Radio, A to Z. Each has its own page with a bio, albums and songs you can play free.",
+         sorted(_bg.items()), "bands.html", ("bands.html", "Search bands", "&#129304;&#xFE0E;"))
+_ng = {}
+for _x in sorted(news, key=lambda n: n["date"], reverse=True):
+    _ng.setdefault(datetime.date.fromisoformat(_x["date"]).strftime("%B %Y"), []).append((_x["title"], f"news/{slug_of(_x)}.html"))
+_az_page("news-archive.html", "HeavyMusix News", "Metal News Archive: Every Story by Month | HeavyMusix", "Every metal news story",
+         f"All {len(news)} HeavyMusix stories, newest first.", f"Every metal news story from HeavyMusix by month: new albums, tours, festivals, lineup changes and metal history. {len(news)} stories.",
+         list(_ng.items()), "news.html", ("news.html", "Latest metal news", "&#9733;&#xFE0E;"))
+
 urls = [(p, TODAY.isoformat()) for p in MAIN] + pages
+
+
+# True "last changed" dates (Dec 26, 2026): the list used to say most pages changed today, every day, and Google ignores dates it
+# can't trust. show/lastmod.json keeps a fingerprint of each page's own words and links; the date moves only when those change.
+# A page we have no true date for yet goes out with no date.
+def _finger(path):
+    try:
+        h = open(path or "index.html", encoding="utf-8").read()
+    except OSError:
+        return ""
+    m = re.search(r"<main.*?</main>", h, re.S)
+    h = re.sub(r"<(script|style)\b.*?</\1>", "", m.group(0) if m else h, flags=re.S)
+    h = re.sub(r'<a\b[^>]*href="([^"?]*)[^>]*>', r" \1 ", h)
+    return hashlib.sha1(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).encode()).hexdigest()[:12]
+
+
+try:
+    _seen = json.load(open("show/lastmod.json", encoding="utf-8"))
+except (OSError, ValueError):
+    _seen = {}
+_mods, _dated = {}, []
+for p, d in urls:
+    if d == TODAY.isoformat():
+        f_, old = _finger(p), _seen.get(p)
+        d = old[1] if old and old[0] == f_ else d
+        if not _seen:
+            d = d if p.startswith("metal-shows") or p in ("bands-a-z.html", "news-archive.html") else ""
+        _mods[p] = [f_, d]
+    _dated.append((p, d))
+urls = _dated
+json.dump(_mods, open("show/lastmod.json", "w", encoding="utf-8"), indent=0, sort_keys=True)
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     for p, d in urls:
-        f.write(f"  <url><loc>{esc(SITE + quote(p))}</loc><lastmod>{d}</lastmod></url>\n")
+        f.write(f"  <url><loc>{esc(SITE + quote(p))}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n")
     f.write("</urlset>\n")
 
 recent = [n for n in news if (TODAY - datetime.date.fromisoformat(n["date"])).days <= 2]

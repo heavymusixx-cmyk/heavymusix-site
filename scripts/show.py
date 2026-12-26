@@ -44,6 +44,7 @@ ALIASES = {
     "POWER TRIP": "Power Trip", "MELVINS": "Melvins", "BATTLECROSS": "Battlecross",
     "GOROD": "Gorod", "DOWN": "Down", "BAEST": "Baest", "SpiritWorldProphet": "SpiritWorld",
     "POISON THE WELL (OFFICIAL)": "Poison the Well", "shadowsfallvideos": "Shadows Fall",
+    "atthegatesofficial": "At the Gates", "cobofficial": "Children of Bodom",
 }
 # YouTube files some songs under a placeholder channel instead of the band: take the band from the add queue
 PLACEHOLDERS = {"Release", "Various Artists"}

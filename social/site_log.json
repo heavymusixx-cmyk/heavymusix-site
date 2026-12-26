@@ -2,6 +2,18 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "FIX: Google showed about 11 of our 620 pages (no band page, no city show page). The page list now carries true change dates (show/lastmod.json) instead of 'today' for 436 pages every day.",
+   "New full lists with plain links: bands-a-z.html (every band) and news-archive.html (every story by month), linked from the Bands and News pages.",
+   "City show pages: title now 'Metal Concerts in <City> <year>: <N> Metal Shows', the words people search; every site above us had the year.",
+   "City show pages are now sent to Bing's instant list too (they never were); every page goes once.",
+   "At the Gates and Children of Bodom were listed under their YouTube usernames; names and pages fixed."
+  ],
+  "why": "Heavy, Dec 26: 'do everything it takes to grow listeners email views bands'. Search brings people who are already looking. Number to move: pages Google shows (site:heavymusix.com, about 11 on Dec 26) and visitors from Google/Bing (4 of about 100 a week). Check Jan 9 and Jan 23, 2027.",
+  "undo": "git revert the 'Search: true dates' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "Join free now opens with the email box itself (one field, one button) above the social links, on every page; it used to list links off our site with the form a page away. Steps counted as join-start/panel, signup-click/panel, join-sent/panel.",
    "FIX: the weekly fan email can't go out twice in a week (Dec 15 did) and has several Tuesday-morning starts (Dec 22 went out at 1:50 PM). Its subject leads with the best-known band."
   ],

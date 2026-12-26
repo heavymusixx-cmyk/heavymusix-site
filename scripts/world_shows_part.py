@@ -260,7 +260,8 @@ for _k, _c in W_CITY.items():
     for _r in _c["rows"][:50]:
         _ld.append({"@context": "https://schema.org", **tour_event(_r["bands"], {"d": _r["d"], "venue": _r["venue"], "city": _r["show"] + ("" if _r["region"] else ", " + _r["country"])})})
     _ld.append(crumbs(("Metal shows worldwide", "metal-shows.html"), (f"Metal shows in {_c['show']}", f"metal-shows/{_k}.html")))
-    page(f"metal-shows/{_k}.html", f"Metal shows in {_c['show']}: upcoming concerts | HeavyMusix",
+    _yr = sorted({r["d"][:4] for r in _c["rows"]})   # people search "metal concerts in phoenix 2027"; every site above us has the year (Dec 26, 2026)
+    page(f"metal-shows/{_k}.html", f"Metal Concerts in {_c['show']} {'-'.join(_yr[:1] + _yr[1:][-1:])}: {len(_c['rows'])} Metal Shows | HeavyMusix",
          cut(f"Upcoming metal concerts in {_c['show']}: {', '.join(r['bands'] for r in _c['rows'][:4])} and more. Free, updated daily.", 158),
          W_CSS + _body, nav="metal-shows.html", ld=_ld)
     pages.append((f"metal-shows/{_k}.html", TODAY.isoformat()))
