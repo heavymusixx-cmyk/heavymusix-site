@@ -75,7 +75,7 @@ def when(ts):
     return datetime.datetime.fromisoformat(re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", ts.replace("Z", "+00:00")))
 
 
-def collect_youtube(items, answered, cutoff):
+def collect_youtube(items, answered, cutoff, box):
     tk = json.loads(os.environ["YT_TOKEN"])
     at = fetch(tk.get("token_uri", "https://oauth2.googleapis.com/token"), data=urllib.parse.urlencode({
         "client_id": tk["client_id"], "client_secret": tk["client_secret"],
@@ -84,9 +84,32 @@ def collect_youtube(items, answered, cutoff):
     def yt(path, **q):
         return fetch("https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(q),
                      {"Authorization": "Bearer " + at})
-    me = yt("channels", part="id", mine="true")["items"][0]["id"]
-    for t in yt("commentThreads", part="snippet,replies", allThreadsRelatedToChannelId=me,
-                order="time", maxResults=50).get("items", []):
+    ch = yt("channels", part="id,contentDetails", mine="true")["items"][0]
+    me = ch["id"]
+    try:
+        threads = yt("commentThreads", part="snippet,replies", allThreadsRelatedToChannelId=me,
+                     order="time", maxResults=50).get("items", [])
+    except RuntimeError as e:
+        if "scope" not in str(e):
+            raise
+        # The sign-in may not read comment text (needs the youtube.force-ssl permission), but it can count comments:
+        # a Short whose count went up gets one "go look" line, with the link.
+        box["youtube_mode"] = "counts only: the YouTube sign-in can't read comment text"
+        up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+        ids = [i["contentDetails"]["videoId"] for i in
+               yt("playlistItems", part="contentDetails", playlistId=up, maxResults=50).get("items", [])]
+        seen = box.setdefault("youtube_counts", {})
+        for v in (yt("videos", part="snippet,statistics", id=",".join(ids)).get("items", []) if ids else []):
+            n, old = int(v["statistics"].get("commentCount", 0)), seen.get(v["id"], 0)
+            if n > old:
+                items[f"yt-{v['id']}"] = {"platform": "youtube", "user": "", "new": n - old, "ts":
+                                          datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                          "text": "", "post": v["snippet"].get("title", "")[:140],
+                                          "link": f"https://www.youtube.com/watch?v={v['id']}"}
+            seen[v["id"]] = n
+        return
+    box.pop("youtube_mode", None)
+    for t in threads:
         top, c = t["snippet"]["topLevelComment"], t["snippet"]["topLevelComment"]["snippet"]
         ours = lambda x: (x.get("authorChannelId") or {}).get("value") == me
         if ours(c):
@@ -103,7 +126,7 @@ def collect_youtube(items, answered, cutoff):
                                      "link": f"https://www.youtube.com/watch?v={vid}&lc={top['id']}"})
 
 
-def collect_threads(items, answered, cutoff):
+def collect_threads(items, answered, cutoff, box):
     tok = os.environ["THREADS_TOKEN"].strip().strip('"')
 
     def th(path, **q):
@@ -178,7 +201,7 @@ def collect(box):
     for name, key, job in (("youtube", "YT_TOKEN", collect_youtube), ("threads", "THREADS_TOKEN", collect_threads)):
         if os.getenv(key, "").strip():
             try:
-                job(items, answered, cutoff)
+                job(items, answered, cutoff, box)
             except (RuntimeError, KeyError, IndexError, ValueError) as e:
                 errors.append(f"{name}: {e if isinstance(e, RuntimeError) else type(e).__name__}")
     # forget unanswered comments older than 7 days (platforms stop showing them in the feed)
