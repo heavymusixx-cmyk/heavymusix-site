@@ -269,7 +269,7 @@
   "note": "Dec 26 true metal story. Facts: Aviation Week, NME, Pollstar."
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slot": "afternoon",
   "kicker": "Black Sabbath",
   "big": "How long did their first album take?",
@@ -280,7 +280,7 @@
   "page": "bands/black-sabbath.html",
   "more": "Hear Black Sabbath free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#BlackSabbath #metal #HeavyMusix #metalhead #metalhistory",
-  "note": "Dec 26 true metal story. Facts: Louder, Official Charts, Ultimate Classic Rock (exact day disputed, so left out).",
+  "note": "Dec 26 true metal story. Facts: Louder, Official Charts, Ultimate Classic Rock (exact day disputed, so left out). Moved from Jan 1 to Jan 2 (Dec 26 growth run): Cozy Powell's Dec 29 post also links Black Sabbath.",
   "third_short": true
  },
  {
@@ -598,5 +598,19 @@
   "more": "Hear Black Sabbath free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#BlackSabbath #Paranoid #metal #HeavyMusix #metalhead #metalhistory",
   "note": "Curiosity test for fans, Dec 26, 2026: 'this' in the headline, answer in the body. Facts: American Songwriter, Wikipedia (Paranoid album)."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "night",
+  "kicker": "Metal Hammer's song of 2026",
+  "big": "No. 1 is Anthrax. Hear it free.",
+  "body": "Anthrax's The Edge Of Perfection topped Metal Hammer's 20 best metal songs of 2026. It's on HeavyMusix Radio, with 121 more songs from this year.",
+  "hook": "🔥 METAL HAMMER'S NO. 1 SONG OF 2026? ANTHRAX 🔥",
+  "text": "Metal Hammer put Anthrax's The Edge Of Perfection at No. 1 on its 20 best metal songs of 2026. Mastodon, Lamb Of God, Trivium and Bring Me The Horizon from that list are on HeavyMusix Radio too, with 122 songs from 2026 in all. Free, no sign-up.",
+  "ask": "Your song of the year? 👇",
+  "page": "metal-2026.html",
+  "more": "Press play on 2026: heavymusix.com/metal-2026.html",
+  "tags": "#metal #heavymetal #newmetal #metal2026 #HeavyMusix",
+  "note": "Dec 26 growth run: year-end lists are out; replaces the night Fair Deal promo. Source: Metal Hammer Awards 2026, 20 best metal songs (loudersound.com, Dec 22, 2026; the list's own publisher). 5 of its top 20 are on our radio (catalog.json). Song count from the page build."
  }
 ]

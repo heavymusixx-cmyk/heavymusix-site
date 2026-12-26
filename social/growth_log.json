@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Press-play picker (social_plan._hear) skips any band a hand-written queue.json post covers within 3 days, and the famous-band morning never repeats within 3 days (worked out in date order from Dec 20). Black Sabbath's first-album story moved Jan 1 -> Jan 2 afternoon (Cozy Powell's Dec 29 post links Black Sabbath too). 14 days checked: no band repeated within 3 days.",
+  "why": "The 7-day check found Anthrax and Metallica twice in one day (Dec 31, Jan 2), Judas Priest and Black Sabbath two days apart, and Meshuggah two mornings running. Heavy: no duplication. Also 10x faster (bands read once).",
+  "numbers": "n/a (quality fix)",
+  "check_next": "none",
+  "undo": "git revert the 'Growth:' commit of Dec 26 evening"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New page heavymusix.com/metal-2026.html: every song on HeavyMusix Radio with a checked 2026 year (122 songs, 68 bands), one Play for all, famous bands first, one band at a time. Dec 30 night post (Threads, Facebook, Bluesky) leads with Metal Hammer's No. 1 song of 2026 (Anthrax), which is on our radio.",
+  "why": "Year-end lists are out (Metal Hammer Dec 22, Loudwire, Revolver) and people want to hear the year's songs; 5 of Metal Hammer's top 20 are on our radio. Yesterday: 14 visitors, 10 on the home page, 0 play taps. Decision test: songs already on the radio, facts from the list's own publisher, free, no new look (gym.html's design).",
+  "numbers": "Before: page new, 0 visits; site play taps 0 on Dec 25",
+  "check_next": "2027-01-09: visits to metal-2026.html and play taps there (band-top/playband events); under 10 visits = fold it into the weekly email instead",
+  "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html; remove the 2026-12-30 night entry in social/queue.json"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Bands on the radio get their biggest missing songs: 789 ready, up to 35 a day, Arizona first, then Bay Area, LA, everyone else. Big-band hits stay at 15 a day. Two curiosity posts queued (Jan 5, Jan 9).",
   "why": "Heavy's order. People press Play for songs they know.",
   "undo": "Remove the fill_tops step in playlist-rotator.yml; delete the two queue entries",

@@ -1077,6 +1077,50 @@ if os.path.exists("show/gym.json"):
 </div></section>""")
     pages.append(("gym.html", TODAY.isoformat()))
 
+# ---------------------------------------------------------------- metal of the year (heavymusix.com/metal-2026.html)
+# Dec 26, 2026 (growth run): every year-end list (Metal Hammer, Loudwire, Revolver) is out and people want to hear the year's
+# songs. This page plays every song on HeavyMusix Radio whose release year is checked (songinfo "ok") as this year, one band
+# at a time so no band hogs the top, famous names first. Songs already on the radio only. Same look as gym.html; not in the menu.
+def _year_page(yr):
+    try:
+        from social_plan import BIG_NAMES as _big
+    except Exception:
+        _big = ()
+    _cat = load_json("show/catalog.json", [])
+    _si = load_json("show/songinfo.json", {})
+    rows = [s for s in _cat if _si.get(s["v"], {}).get("ok") and _si[s["v"]].get("y") == yr and s["v"] not in UNPLAYABLE]
+    if len(rows) < 20:
+        return
+    byb = {}
+    for s in rows:
+        byb.setdefault(s["n"], []).append(s)
+    order = sorted(byb, key=lambda n: (n not in _big, -len(byb[n]), n.lower()))
+    songs = []
+    while any(byb.values()):
+        for n in order:
+            if byb[n]:
+                songs.append(byb[n].pop(0))
+    names = list(dict.fromkeys(s["n"] for s in songs))
+    li = "".join(f'<li><button type="button" class="playbtn" data-v="{esc(s["v"])}" data-label="{esc(s["n"])} – {esc(s["t"])}" aria-label="Play {esc(s["n"])} – {esc(s["t"])}">&#9654;&#xFE0E; Play</button>'
+                 f'<span class="sinfo"><strong>{esc(s["t"])}</strong> <span class="muted">{esc(s["n"])}</span></span></li>' for s in songs)
+    fn = f"metal-{yr}.html"
+    page(fn, f"New metal of {yr}: {len(songs)} songs from {', '.join(names[:3])} and more, free | HeavyMusix",
+         cut(f"Hear {yr}'s new metal free: {', '.join(names[:6])} and more. {len(songs)} songs from {len(names)} bands, no sign-up. Just press play.", 158),
+         f"""<section class="hero"><div class="wrap">
+  <div class="bandposter"><p class="kicker">On HeavyMusix Radio</p>
+  <h1>New metal of {yr}</h1>
+  <p class="lead">{len(songs)} songs that came out in {yr}, from {len(names)} bands. Free. No sign-up. Just press play.</p>
+  <div class="btns"><button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs))}" data-label="New metal of {yr}">&#9654;&#xFE0E; Play all {len(songs)} songs</button></div></div>
+  <p>{esc(", ".join(names[:12]))} and more. Read the year-end lists, then hear the songs here.</p>
+  <details class="listenbox"><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> See all {len(songs)} songs</summary>
+  <ul class="songs">{li}</ul></details>
+  <div class="sharebar"><button type="button" class="sharebtn" data-share>Share this page</button></div>
+</div></section>""")
+    pages.append((fn, TODAY.isoformat()))
+
+
+_year_page(2026)
+
 # ---------------------------------------------------------------- song share cards
 # Owner, Dec 10, 2026: a shared song link shows the band and song in the text-message preview.
 # s/<song id>.html carries the preview (song title + the band's share picture) and forwards to /?song=<id>,

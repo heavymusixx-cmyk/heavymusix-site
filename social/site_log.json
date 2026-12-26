@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "metal-2026.html: new page, every radio song with a checked 2026 year, one Play for all (built by _year_page in scripts/build_pages.py, gym.html's design, not in the menu)"
+  ],
+  "why": "Growth exception: gets visitors to press Play while year-end lists are everywhere. Good for fans (hear the year in one press), bands (their new songs heard), us (plays). Number: visits and play taps on the page, from 0, check Jan 9, 2027.",
+  "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "band-kit.html: new part 'Agencies that book metal', our own list of 8, each checked on its own site (show/agencies.json)",
    "newsletter.html: the band bullet now mentions the list",
    "2 new band tips: when you are ready for an agent (b17), never pay one up front (b18)"

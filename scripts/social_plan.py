@@ -410,39 +410,70 @@ def _promo(day, offset=0):
     return p[(day.toordinal() + offset) % len(p)]
 
 
+_HEAR_OK = None
+_HEAR_MEMO = {}
+_HEAR_EPOCH = datetime.date(2026, 12, 20)
+
+
+def _hear_pool():
+    """Radio bands with a bio and 2+ songs on their page, in a fixed shuffled order (read once per run)."""
+    global _HEAR_OK
+    if _HEAR_OK is None:
+        import hashlib
+        try:
+            bands = json.load(open("show/bands.json", encoding="utf-8"))
+        except Exception:
+            bands = {}
+        ok = []
+        for k, b in bands.items():
+            if not b.get("bio") or "Anselmo" in b["bio"] or not os.path.exists(f"bands/{k}.html"):
+                continue
+            m = re.search(r'data-playband="([^"]+)"', open(f"bands/{k}.html", encoding="utf-8").read())
+            songs = len(m.group(1).split(",")) if m else 0
+            if songs >= 2:
+                ok.append((k, b, songs))
+        ok.sort(key=lambda x: hashlib.md5(x[0].encode()).hexdigest())
+        _HEAR_OK = ok
+    return _HEAR_OK
+
+
 def _hear(day, famous=False):
     """A band on the radio to press play on: a famous one and a lesser-known one on alternate days, never the same twice until
     all have had a turn. Picked by rotation only, never by any deal."""
-    import hashlib
-    try:
-        bands = json.load(open("show/bands.json", encoding="utf-8"))
-    except Exception:
-        return None
-    ok = []
-    for k, b in bands.items():
-        if not b.get("bio") or "Anselmo" in b["bio"] or not os.path.exists(f"bands/{k}.html"):
-            continue
-        m = re.search(r'data-playband="([^"]+)"', open(f"bands/{k}.html", encoding="utf-8").read())
-        songs = len(m.group(1).split(",")) if m else 0
-        if songs >= 2:
-            ok.append((k, b, songs))
-    ok.sort(key=lambda x: hashlib.md5(x[0].encode()).hexdigest())
+    key = (day, famous)
+    if key not in _HEAR_MEMO:
+        _HEAR_MEMO[key] = _hear_pick(day, famous)
+    return _HEAR_MEMO[key]
+
+
+def _hear_pick(day, famous):
+    ok = _hear_pool()
     big = [x for x in ok if x[1]["name"] in BIG_NAMES]
     rest = [x for x in ok if x[1]["name"] not in BIG_NAMES]
     # Dec 26, 2026: about two days in three are a famous band (known-band Shorts get about 1,000+ views, others 80-700).
-    # famous=True is the spare for a morning or evening with no story: always a famous band, half the list away from the
-    # 3:41 PM one so the same band never runs twice in a day.
+    # famous=True is the spare for a morning or evening with no story: always a famous band, never one of the 3:41 PM
+    # bands 3 days either side, nor one this slot used in the 3 days before.
     n = day.toordinal()
     is_big = famous or n % 3 != 2
     if famous:
         big = [x for x in big if x[2] >= 4] or big     # "2 songs" is a weak promise for a famous name
     pool = (big if is_big else rest) or ok
+    # Dec 26, 2026 (growth run): skip bands that a hand-written queue.json post covers within 3 days either side
+    # (Anthrax and Metallica were set to run twice on one day, Black Sabbath and Judas Priest two days apart).
+    busy = _queue_bands(day)
+    pool = [x for x in pool if x[0] not in busy and x[1]["name"] not in busy] or pool
     if not pool:
         return None
-    if famous:      # one step a day (it used to repeat the same band two mornings running), skipping the 3:41 PM bands around it
+    if famous:
         import datetime as _dt
-        near = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in (-1, 0, 1)}
-        k, b, songs = next((pool[(n + i) % len(pool)] for i in (0, 5, 9, 2, 7) if pool[(n + i) % len(pool)][1]["name"] not in near), pool[n % len(pool)])
+        near = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in range(-3, 4)}
+        # Earlier mornings are worked out in date order from a fixed start, so every run agrees on them.
+        d = max(_HEAR_EPOCH, day - _dt.timedelta(days=60))
+        while d < day - _dt.timedelta(days=3):
+            _hear(d, famous=True); d += _dt.timedelta(days=1)
+        near |= {(_hear(day - _dt.timedelta(days=i), famous=True) or {}).get("kicker") for i in (1, 2, 3)
+                 if day - _dt.timedelta(days=i) >= _HEAR_EPOCH}
+        k, b, songs = next((pool[(n + i) % len(pool)] for i in range(len(pool)) if pool[(n + i) % len(pool)][1]["name"] not in near), pool[n % len(pool)])
     else:
         k, b, songs = pool[(n - n // 3 if is_big else n // 3) % len(pool)]
     line = first_sentence(b["bio"])
@@ -451,6 +482,25 @@ def _hear(day, famous=False):
             "text": clip(line, 300), "ask": "Best song of theirs? 👇", "page": f"bands/{quote(k)}.html",
             "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS,
             "yt_title": f"{b['name']}: {songs} songs, free, press play", "third_short": b["name"] in BIG_NAMES}
+
+
+def _queue_bands(day, days=3):
+    """Band page slugs and famous names used by hand-written queue.json posts within `days` of this day."""
+    from urllib.parse import unquote
+    try:
+        q = json.load(open("social/queue.json", encoding="utf-8"))
+    except Exception:
+        return set()
+    lo, hi = (day - datetime.timedelta(days=days)).isoformat(), (day + datetime.timedelta(days=days)).isoformat()
+    out = set()
+    for e in q:
+        if not (lo <= e.get("date", "") <= hi):
+            continue
+        m = re.match(r"bands/(.+)\.html", e.get("page", ""))
+        if m:
+            out.add(unquote(m.group(1)))
+        out |= _names_in(" ".join(str(e.get(k, "")) for k in ("kicker", "big", "yt_title")))
+    return out
 
 
 def _queued(day, slot):
