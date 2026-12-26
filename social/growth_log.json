@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "The 'today' link in history posts opens the top of the home page, where Listen free is, instead of jumping halfway down past it.",
+  "why": "Visitors come but don't press Play (0-2 listeners a day); the AC/DC post sent people past the button",
+  "numbers": "Before: 0-2 listeners a day, 2 home-hero play taps on the best day",
+  "check_next": "Jan 9, 2027: play-tap/home-hero per day",
+  "undo": "Put #tihist back in today/index.html"
+ },
+ {
+  "date": "2026-12-26",
   "change": "First post made to be sent to one friend: Disturbed's Sound of Silence, 'For the friend who says metal is just screaming' (Jan 3 afternoon, video). Two gym outreach notes sent with ?ref=mw and ?ref=ddm.",
   "why": "Only 1 song share in 7 days; Instagram and Facebook push what people send to each other",
   "numbers": "Before: 1 share in 7 days",
