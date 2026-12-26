@@ -6,7 +6,9 @@ name: YouTube setup
 on:
   schedule:
     - cron: "10 7 * * 6"   # Fri 11:10 PM Pacific / Arizona: after the day's reshuffle and Short, before YouTube's quota resets
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      what: {description: "all, home (channel home page only) or look (home page, change nothing)", default: "all"}
 
 permissions:
   contents: write
@@ -32,7 +34,12 @@ jobs:
           if [ -z "$YT_TOKEN" ]; then echo "The YT_TOKEN secret is missing."; exit 1; fi
           printf '%s' "$YT_TOKEN" > rotator/token.json
       - name: Set up YouTube
-        run: python scripts/yt_setup.py --apply
+        run: |
+          case "${{ inputs.what }}" in
+            look) python scripts/yt_setup.py --home ;;
+            home) python scripts/yt_setup.py --home --apply ;;
+            *) python scripts/yt_setup.py --apply ;;
+          esac
       - name: Remove the sign-in file
         if: always()
         run: rm -f rotator/token.json rotator/client_secret.json

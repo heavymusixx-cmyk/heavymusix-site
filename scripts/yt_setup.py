@@ -50,6 +50,33 @@ MAKE_PRIVATE = []
 RESTORE_PUBLIC = []   # one-time list; emptied after use so Heavy controls his own playlists
 
 
+def home_sections(yt, main_id, fresh_id, apply, report):
+    """The radio first on the channel's home page (Dec 26, 2026: people who tapped our name from a Short saw a promo and more
+    Shorts, never the radio; the old check only asked whether a section existed anywhere, not where or whether it could show)."""
+    try:
+        secs = yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
+        report["home_before"] = [[s["snippet"].get("type"), s["snippet"].get("position"), s["snippet"].get("title", ""),
+                                  s.get("contentDetails", {}).get("playlists", [])] for s in secs]
+        st = yt.playlists().list(part="snippet,status,contentDetails", id=",".join(p for p in (main_id, fresh_id) if p)).execute().get("items", [])
+        report["home_playlists"] = [[p["id"], p["snippet"]["title"], p["status"]["privacyStatus"], p["contentDetails"]["itemCount"]] for p in st]
+        want = [p for p in (main_id, fresh_id) if any(x["id"] == p and x["status"]["privacyStatus"] == "public" for x in st)]
+        for pos, pid in enumerate(want):
+            mine = [s for s in secs if s.get("contentDetails", {}).get("playlists", []) == [pid]]
+            if mine and mine[0]["snippet"].get("position") == pos:
+                continue
+            if apply:
+                for s in mine:
+                    yt.channelSections().delete(id=s["id"]).execute()
+                yt.channelSections().insert(part="snippet,contentDetails", body={
+                    "snippet": {"type": "singlePlaylist", "position": pos}, "contentDetails": {"playlists": [pid]}}).execute()
+            report["done"].append(f"home page: {pid} at spot {pos + 1}")
+        if apply:
+            secs = yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
+            report["home_after"] = [[s["snippet"].get("type"), s["snippet"].get("position"), s.get("contentDetails", {}).get("playlists", [])] for s in secs]
+    except Exception as e:
+        report["errors"].append(f"home page: {str(e)[:300]}")
+
+
 def fresh_songs():
     data = json.load(open(os.path.join(ROOT, "rotator", "playlist_items.json"), encoding="utf-8"))
     cat = {c["v"]: c for c in json.load(open(os.path.join(ROOT, "show", "catalog.json"), encoding="utf-8"))}
@@ -202,19 +229,8 @@ def main():
     except Exception as e:
         report["errors"].append(f"review playlist label: {str(e)[:200]}")
 
-    # 4. Channel home page sections (best effort).
-    try:
-        secs = yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", [])
-        shown = {pid for s in secs for pid in s.get("contentDetails", {}).get("playlists", [])}
-        for pos, pid in enumerate([main_id, fresh_id]):
-            if pid and pid not in shown:
-                if apply:
-                    yt.channelSections().insert(part="snippet,contentDetails", body={
-                        "snippet": {"type": "singlePlaylist", "position": pos},
-                        "contentDetails": {"playlists": [pid]}}).execute()
-                report["done"].append(f"home page section added for {pid}")
-    except Exception as e:
-        report["errors"].append(f"home page sections (YouTube may not allow this through the API; set by hand): {str(e)[:160]}")
+    # 4. Channel home page.
+    home_sections(yt, main_id, fresh_id, apply, report)
 
     report["main_playlist"] = f"https://music.youtube.com/playlist?list={main_id}"
     print(json.dumps(report, indent=1))
@@ -222,5 +238,18 @@ def main():
         json.dump(report, open(os.path.join(ROOT, "social", "youtube_setup.json"), "w"), indent=1)
 
 
+def home_only(apply):
+    """Just the channel's home page: about 100 units, so it can run any time without touching the day's uploads."""
+    yt = R.youtube_client(scheduled=True)
+    old = json.load(open(os.path.join(ROOT, "social", "youtube_setup.json"), encoding="utf-8"))
+    main_id = R.extract_id(open(R.LINK_FILE).read())
+    report = {"done": [], "errors": []}
+    home_sections(yt, main_id, old.get("fresh_playlist", "").split("list=")[-1], apply, report)
+    print(json.dumps(report, indent=1))
+    old["home_page"] = report
+    if apply:
+        json.dump(old, open(os.path.join(ROOT, "social", "youtube_setup.json"), "w"), indent=1)
+
+
 if __name__ == "__main__":
-    main()
+    home_only("--apply" in sys.argv) if "--home" in sys.argv else main()
