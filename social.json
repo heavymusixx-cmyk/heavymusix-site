@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T19:18+00:00",
+ "updated": "2026-12-26T07:09+00:00",
  "accounts": {
   "instagram": {
    "followers": 17,
-   "posts": 17
+   "posts": 18
   },
   "facebook": {
    "followers": 0,
@@ -14,8 +14,8 @@
   },
   "youtube": {
    "subscribers": 10,
-   "views": 6716,
-   "videos": 12
+   "views": 7694,
+   "videos": 14
   }
  },
  "errors": [
@@ -26,14 +26,99 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "e2MJ7jzo5Jc",
+   "when": "2026-12-26T00:42:40Z",
+   "kind": "short",
+   "text": "Iron Maiden: Born on Christmas Day",
+   "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
+   "privacy": "public",
+   "views": 1005,
+   "likes": 13,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122106660027589764",
+   "when": "2026-12-26T00:35:53+0000",
+   "kind": "post",
+   "text": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡\n\nSteve Harris formed Iron Maiden on December 25, 1975. He was 19. The first lineup was Harris, sin",
+   "link": "https://www.facebook.com/122100552981589764/posts/122106660027589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17997288882097598",
+   "when": "2026-12-26T00:35:43+0000",
+   "kind": "reels",
+   "text": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡\n\nSteve Harris formed Iron Maiden on December 25, 1975. He was 19. The first lineup was Harris, sin",
+   "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
+   "likes": 7,
+   "comments": 0,
+   "views": 116,
+   "reach": 100,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 3507,
+   "ig_reels_video_view_total_time": 371787
+  },
+  {
+   "platform": "threads",
+   "id": "17907414399410817",
+   "when": "2026-12-26T00:35:03+0000",
+   "kind": "video",
+   "text": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡\n\nSteve Harris formed Iron Maiden on December 25, 1975. He was 19. The first lineup was Harris, sin",
+   "link": "https://www.threads.com/@heavymusix/post/DhZE51HJeie",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122106489891589764",
+   "when": "2026-12-25T20:52:16+0000",
+   "kind": "post",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat's on repeat for you this week?\n\nDrop your answer below 👇\n\nCrank HeavyMusix Radio while you think: free metal 2",
+   "link": "https://www.facebook.com/reel/1844469773492176/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18001323879111587",
+   "when": "2026-12-25T20:51:48+0000",
+   "kind": "video",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat's on repeat for you this week?\n\nCrank HeavyMusix Radio while you think: free metal 24/7 at heavymusix.com\n👉 ht",
+   "link": "https://www.threads.com/@heavymusix/post/DhYrWskzUsj",
+   "views": 19,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "btX-Ml70IJM",
    "when": "2026-12-25T15:45:42Z",
    "kind": "short",
    "text": "Megadeth's drummer's band: Savage Lands",
    "link": "https://youtube.com/shorts/btX-Ml70IJM",
    "privacy": "public",
-   "views": 340,
-   "likes": 3,
+   "views": 799,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -59,13 +144,13 @@
    "link": "https://www.instagram.com/reel/DhYILEXgzEZ/",
    "likes": 1,
    "comments": 0,
-   "views": 13,
-   "reach": 5,
+   "views": 26,
+   "reach": 15,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5902,
-   "ig_reels_video_view_total_time": 35412
+   "ig_reels_avg_watch_time": 3949,
+   "ig_reels_video_view_total_time": 71099
   },
   {
    "platform": "threads",
@@ -89,7 +174,7 @@
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 92,
+   "views": 147,
    "likes": 8,
    "comments": 0
   },
@@ -116,13 +201,13 @@
    "link": "https://www.instagram.com/reel/DhWFvLINwQ_/",
    "likes": 1,
    "comments": 0,
-   "views": 26,
-   "reach": 12,
+   "views": 27,
+   "reach": 13,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3540,
-   "ig_reels_video_view_total_time": 74358
+   "ig_reels_avg_watch_time": 3403,
+   "ig_reels_video_view_total_time": 74872
   },
   {
    "platform": "threads",
@@ -146,8 +231,8 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1299,
-   "likes": 37,
+   "views": 1330,
+   "likes": 39,
    "comments": 1
   },
   {
@@ -262,7 +347,7 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1296,
+   "views": 1347,
    "likes": 14,
    "comments": 1
   },
@@ -289,13 +374,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 121,
-   "reach": 105,
+   "views": 122,
+   "reach": 106,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2831,
-   "ig_reels_video_view_total_time": 317168
+   "ig_reels_avg_watch_time": 2836,
+   "ig_reels_video_view_total_time": 320505
   },
   {
    "platform": "threads",
@@ -319,9 +404,12 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1305,
-   "likes": 39,
-   "comments": 2
+   "views": 1331,
+   "likes": 41,
+   "comments": 2,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 88.66,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -418,9 +506,12 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 122,
+   "views": 129,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 7,
+   "avg_percent_watched": 61.1,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -475,12 +566,12 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 482,
+   "views": 483,
    "likes": 15,
    "comments": 0,
-   "avg_view_seconds": 11,
-   "avg_percent_watched": 84.64,
-   "subscribers_gained": 0
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 77.52,
+   "subscribers_gained": 2
   },
   {
    "platform": "facebook",
@@ -563,12 +654,12 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 683,
+   "views": 688,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 81.05,
-   "subscribers_gained": 0
+   "avg_percent_watched": 79.96,
+   "subscribers_gained": 1
   },
   {
    "platform": "facebook",
@@ -593,13 +684,13 @@
    "link": "https://www.instagram.com/reel/DhQZyVgMXe3/",
    "likes": 0,
    "comments": 0,
-   "views": 38,
-   "reach": 29,
+   "views": 40,
+   "reach": 30,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2134,
-   "ig_reels_video_view_total_time": 74711
+   "ig_reels_avg_watch_time": 2180,
+   "ig_reels_video_view_total_time": 78513
   },
   {
    "platform": "threads",
@@ -626,8 +717,8 @@
    "views": 55,
    "likes": 2,
    "comments": 0,
-   "avg_view_seconds": 8,
-   "avg_percent_watched": 62.06,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 79.49,
    "subscribers_gained": 0
   },
   {
@@ -714,8 +805,8 @@
    "views": 333,
    "likes": 10,
    "comments": 0,
-   "avg_view_seconds": 12,
-   "avg_percent_watched": 96.18,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 90.55,
    "subscribers_gained": 0
   },
   {
@@ -771,7 +862,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 33,
+   "views": 34,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 17,
@@ -895,7 +986,7 @@
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 79.14,
+   "avg_percent_watched": 79.17,
    "subscribers_gained": 4
   },
   {

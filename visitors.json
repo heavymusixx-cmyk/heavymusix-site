@@ -653,5 +653,86 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "all_visitors": 14,
+  "heavymusix_visitors": 14,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 10
+   },
+   {
+    "path": "/bands/savage-lands.html",
+    "title": "Savage Lands: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {},
+  "follow_taps": {},
+  "song_shares": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 4
+   },
+   {
+    "name": "heavymusix.com/bands/savage-lands.html",
+    "visitors": 2
+   },
+   {
+    "name": "youtube\\u0026utm_medium=short\\u0026utm_campaign=autopost",
+    "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 13
+   },
+   {
+    "name": "Sweden",
+    "visitors": 2
+   },
+   {
+    "name": "Germany",
+    "visitors": 1
+   },
+   {
+    "name": "Spain",
+    "visitors": 1
+   },
+   {
+    "name": "Japan",
+    "visitors": 1
+   }
+  ]
  }
 ]
