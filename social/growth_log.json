@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "First longer story video for YouTube: 'He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.' (4 minutes, our own drawings and on-screen words, licensed music, no voice). New: scripts/yt_story.py, scripts/stories/, workflow 'YouTube story video'.",
+  "why": "Shorts get views but not subscribers (10 from 8,191 views). A creator Heavy sent shows 10.7M views and 1.1M watch hours (about 6 minutes a view): long videos, not Shorts. On YouTube, 'The Band That Invented Heavy Metal' has 605K views and 'Before Metallica, There Was Exodus' 133K in 8 months.",
+  "undo": "Delete or hide the video in YouTube Studio; the robot never uploads the same story twice.",
+  "check_next": "2027-01-09: subscribers gained (from 10), views, average minutes watched. Under 100 views or under 1 minute watched = wait for Heavy's voice before making another"
+ },
+ {
+  "date": "2026-12-26",
   "change": "New radio hook for Jan 6 evening: 'No classic rock. No hair bands. Just heavy.' Rage Against The Machine and Faith No More are blocked from the radio again.",
   "why": "Heavy's own rule says what makes us different in one line; our promos so far get 8 to 55 views, so they need a stronger hook.",
   "undo": "Delete the 2027-01-06 evening entry in social/queue.json; edit SKIP in rotator/auto_hits.py",
