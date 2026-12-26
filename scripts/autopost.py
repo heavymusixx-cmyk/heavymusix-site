@@ -262,7 +262,7 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
     try:   # a Page token speaks for the Page itself, so "me" works when FB_PAGE_ID isn't set
         page = (os.getenv("FB_PAGE_ID") or "").strip() or "me"
         ftok = os.environ["META_PAGE_TOKEN"]
-        fcap = social_plan.caption(item, "facebook") + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
+        fcap = social_plan.caption(item, "facebook_reel") + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
         reel_id = None
         # Facebook barely shows link posts (every link post had 0 views, Dec 19, 2026), so the day's video goes up
         # as a native Facebook Reel, which Facebook shows to people who don't follow the Page yet. The link stays

@@ -1,11 +1,19 @@
 [
  {
   "date": "2026-12-26",
-  "change": "FOUND: the public cannot see our robot's Facebook posts. The hand-made Dec 19 posts open for a stranger; the robot posts say 'This content isn't available'. Health check now warns when any platform has 8+ posts and 0 views in 7 days.",
-  "why": "Likely cause: the Meta app 'HeavyMusix Auto Post' is still in Development mode, where only people with a role on the app see its posts. Meta says old posts become visible after the switch to Live. Needs Heavy's Facebook sign-in once.",
+  "change": "Facebook Reels: no links in the caption, one tappable link in the first comment",
+  "why": "Captions carried three links; Facebook shows posts with links to fewer people",
+  "numbers": "0 views a post before today (posts were hidden)",
+  "check_next": "Jan 9, 2027: Facebook views per Reel and site visits from Facebook",
+  "undo": "facebook_reel caption in scripts/social_plan.py"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "FIXED Dec 26, 1:00 PM: Facebook robot posts were hidden from the public because the posting app was never published. App switched to Live (with the privacy page added); three robot posts, old and new, now open for a signed-out visitor.",
+  "why": "In Development mode only people with a role on the app see its posts. Facebook's own data still said 'published' and 'public', so the robots never noticed.",
   "numbers": "Facebook: 27 posts, 4 views, all on hand-made ones",
-  "check_next": "Right after the switch: open a robot post signed out; then views 7 days later",
-  "undo": "n/a"
+  "check_next": "Jan 2, 2027: Facebook views per post (was 0). Health check warns if the newest 8 posts total 0 views.",
+  "undo": "Meta app dashboard > Publish > Unpublish (would hide the posts again)"
  },
  {
   "date": "2026-12-26",

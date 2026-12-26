@@ -517,6 +517,10 @@ def link(item, source):
 
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
+    if source == "facebook_reel":
+        # Dec 26, 2026: no links in a Facebook Reel's words (it can't be tapped there and Facebook shows link posts to
+        # fewer people). autopost.py puts the tappable link in the first comment.
+        return f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n🎧 Free metal radio, 24/7. Link in the first comment 👇\n\n{item['tags'].strip()}"
     where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
     # Links in these captions can't be tapped, so an email post gives an address short enough to type (Heavy, Dec 26, 2026:
     # "How do we build to get email and get to the site? Do we add the different links").
