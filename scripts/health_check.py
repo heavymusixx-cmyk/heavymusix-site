@@ -224,7 +224,7 @@ try:
     posted = json.load(open("social/posted.json", encoding="utf-8"))
     # Date first, then slot in day order ("morning" sorts after "evening" as plain text).
     _slot = {"morning": 0, "midday": 1, "afternoon": 2, "matinee": 3, "evening": 4, "night": 5}
-    keys = sorted(posted, key=lambda k: (k[:10], _slot.get(k[11:], 9)))[-6:]
+    keys = sorted((k for k in posted if re.match(r"\d{4}-\d\d-\d\d-", k)), key=lambda k: (k[:10], _slot.get(k[11:], 9)))[-6:]
     if keys:
         plats = ("facebook", "instagram", "threads", "bluesky", "discord")
         recent = {p for k in keys for p in plats if p in posted[k]}
@@ -239,6 +239,19 @@ try:
             notes.append(f"Latest social post ({keys[-1]}) reached: {', '.join(sorted(recent)) or 'none'}.")
 except (FileNotFoundError, ValueError) as e:
     notes.append(f"social/posted.json could not be read ({e}).")
+
+# 9b2. Heavy's review playlist gets songs every day (Dec 26, 2026: the waiting list ran dry on Dec 23 and he noticed first).
+try:
+    _songs = json.load(open("rotator/add_queue.json", encoding="utf-8"))["songs"]
+    _last = max((x.get("sent_on", "") for x in _songs), default="")
+    _wait = sum(x.get("status") in ("queued", "failed") for x in _songs)
+    if (datetime.date.today() - datetime.date.fromisoformat(_last or "2026-12-26")).days > 2:
+        problems.append(f"No new songs reached Heavy's private review playlist since {_last or 'Dec 22'} ({_wait} waiting). Run the 'Send review songs now' "
+                        "workflow after 1 AM Arizona, when YouTube's daily limit resets, and read its log.")
+    else:
+        notes.append(f"Review playlist: last songs sent {_last or 'soon'}, {_wait} waiting.")
+except (OSError, ValueError, KeyError) as e:
+    problems.append(f"The review song list could not be read ({e}).")
 
 # 9c. Can anyone SEE the posts? (Dec 26, 2026: every Facebook robot post had 0 views for a week because the public
 # could not open them, and Facebook still told us "published".) The newest 8 posts with 0 views between them = a problem.

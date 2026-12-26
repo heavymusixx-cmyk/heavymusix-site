@@ -6,6 +6,8 @@ name: Send review songs now
 # Each song costs 50 of YouTube's 10,000 daily units; the morning reshuffle uses most of them, so a song that
 # hits the limit is marked "failed" and is sent again automatically by the next morning's run.
 on:
+  schedule:
+    - cron: "5 8 27 12 *"   # Dec 27, 2026 only, 1:05 AM Arizona, right after YouTube's daily limit resets: the songs missed Dec 23-26
   workflow_dispatch:
     inputs:
       max:
@@ -36,7 +38,7 @@ jobs:
           printf '%s' "$YT_TOKEN" > rotator/token.json
       - name: Send queued songs to the review playlist
         env:
-          MAX: ${{ github.event.inputs.max }}
+          MAX: ${{ github.event.inputs.max || '12' }}
         run: |
           N=$(( ${MAX:-20} > 40 ? 40 : ${MAX:-20} ))
           python rotator/add_songs.py --apply --max $N

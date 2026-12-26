@@ -15,7 +15,7 @@ song is marked not_found for a person to add by hand. Nothing is ever removed.
 
 Usage:  python add_songs.py --apply [--max 20]     (without --apply it only shows what it would do)
 """
-import argparse, json, os, re, sys, time, unicodedata
+import argparse, datetime, json, os, re, sys, time, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REVIEW_FILE = os.path.join(HERE, "review_playlist.txt")
@@ -117,6 +117,64 @@ def review_id(yt, apply):
     return p["id"]
 
 
+def top_up(songs, low=6, fill=9):
+    """Never let Heavy's review list run dry (Dec 26, 2026: it was empty Dec 23-26 and nobody noticed). When fewer than
+    `low` songs wait, add songs from the scout's own feed (SiriusXM Liquid Metal's most heard) up to `fill`, then other songs by bands on the radio: only bands we
+    already checked (on the radio, or picked by the scout before), one song per band, never one sent before, removed or blocked."""
+    waiting = [q for q in songs if q.get("status") in ("queued", "failed")]
+    if len(waiting) >= low:
+        return 0
+    try:
+        from auto_hits import SKIP
+        here = lambda *p: json.load(open(os.path.join(HERE, *p), encoding="utf-8"))
+        feed, bands, rq = here("scout_feed.json"), here("..", "show", "bands.json"), here("remove_queue.json")
+    except Exception as e:
+        print("   top-up skipped:", str(e)[:160])
+        return 0
+    blocked = {norm(x["band"]) for x in rq.get("blocked_bands", [])} | SKIP
+    blocked |= {norm(first_band(q["band"])) for q in songs if q.get("status") == "removed"}
+    known = {norm(b.get("name", "")) for b in bands.values()} | {norm(first_band(q["band"])) for q in songs if q.get("status") in SENT}
+    seen = {(norm(first_band(q["band"])), norm(q["song"])) for q in songs}
+    radio, busy, n = set(feed.get("radio_keys", [])), {norm(first_band(q["band"])) for q in waiting}, 0
+    for s in feed.get("liquid_metal", {}).get("songs", []):
+        b, t = norm(first_band(s["band"])), norm(s["song"])
+        if len(waiting) + n >= fill:
+            break
+        if not b or " vs " in s["band"].lower() or b in blocked or b in busy or b not in known or (b, t) in seen or b + "|" + t in radio:
+            continue
+        songs.append({"band": s["band"], "song": s["song"], "src": "SiriusXM Liquid Metal", "why": "top-up: the list was running low", "status": "queued"})
+        busy.add(b); n += 1
+        print(f"   added to the waiting list: {s['band']} - {s['song']}")
+    if len(waiting) + n >= fill:
+        return n
+    # Still short: another song by a band Heavy already kept but plays little (1 or 2 songs on the radio).
+    try:
+        from collections import Counter
+        from ytmusicapi import YTMusic
+        from auto_hits import BIG_BANDS
+        ym, big = YTMusic(), {norm(b) for b in BIG_BANDS}
+        plays, roots = Counter(k.split("|")[0] for k in radio if "|" in k), roots_bands()
+        small = [b["name"] for b in bands.values() if 1 <= plays[norm(b["name"])] <= 2 and norm(b["name"]) not in blocked | big | busy | roots]
+        import random
+        random.Random(datetime.date.today().isoformat()).shuffle(small)
+        for name in small[:30]:
+            if len(waiting) + n >= fill:
+                break
+            b = norm(name)
+            for r in ym.search(name, filter="songs", limit=10):
+                t = norm(r.get("title", ""))
+                if (r.get("artists") and norm(r["artists"][0]["name"]) == b and t and (b, t) not in seen and b + "|" + t not in radio
+                        and not re.search(r"live|remix|demo|instrumental|karaoke|remaster", r["title"], re.I)):
+                    songs.append({"band": name, "song": r["title"], "src": "Another song by a band you kept", "why": "top-up: the list was running low", "status": "queued"})
+                    n += 1
+                    print(f"   added to the waiting list: {name} - {r['title']}")
+                    break
+            time.sleep(0.5)
+    except Exception as e:
+        print("   second top-up stopped:", str(e)[:160])
+    return n
+
+
 def run(yt, playlist_id, search, queue, max_add, apply, fetch_items, main_id=None):
     """Sends up to max_add queued songs to the review playlist (playlist_id). Returns how many were sent.
     Never sends a song twice: skips anything sent before (even if Heavy deleted it since), anything
@@ -167,7 +225,7 @@ def run(yt, playlist_id, search, queue, max_add, apply, fetch_items, main_id=Non
         try:
             _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
                 "playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
-            q["status"], q["videoId"] = "sent", vid
+            q["status"], q["videoId"], q["sent_on"] = "sent", vid, datetime.date.today().isoformat()
             have_vids.add(vid); done_vids.add(vid); done_songs.add(key)
             added += 1
             print(f"   sent for review: {q['band']} - {q['song']}")
@@ -203,6 +261,7 @@ def main():
     ap.add_argument("--max", type=int, default=3)
     a = ap.parse_args()
     data = json.load(open(QUEUE, encoding="utf-8"))
+    top_up(data["songs"])
     left = [q for q in data["songs"] if q.get("status") in ("queued", "failed")]
     open(COUNT, "w").write("0")
     if not left:
