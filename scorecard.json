@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 11:54 Arizona",
+ "updated": "2026-12-26 11:56 Arizona",
  "summary": {
   "visitors_last_7_days": 136,
   "listening_hours_last_7_days": 0,
@@ -37,7 +37,7 @@
     "now": 8191
    },
    "email_subscribers": {
-    "now": 2
+    "now": 0
    },
    "signup_clicks_yesterday": {
     "now": 0
@@ -52,9 +52,9 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 15,
-    "views": 9386,
+    "views": 9391,
     "interactions": 186,
-    "views_per_post": 625.7,
+    "views_per_post": 626.1,
     "interactions_per_post": 12.4
    },
    "type:history": {
@@ -66,16 +66,16 @@
    },
    "type:news": {
     "posts": 57,
-    "views": 8396,
+    "views": 8408,
     "interactions": 193,
-    "views_per_post": 147.3,
+    "views_per_post": 147.5,
     "interactions_per_post": 3.39
    },
    "platform:instagram": {
     "posts": 18,
-    "views": 883,
+    "views": 890,
     "interactions": 31,
-    "views_per_post": 49.1,
+    "views_per_post": 49.4,
     "interactions_per_post": 1.72
    },
    "type:shows": {
@@ -269,7 +269,7 @@
    "threads_followers": 0,
    "youtube_subscribers": 10,
    "youtube_views": 8191,
-   "email_subscribers": 2,
+   "email_subscribers": 0,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
    "song_shares_yesterday": 0
