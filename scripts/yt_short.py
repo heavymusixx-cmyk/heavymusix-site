@@ -14,7 +14,7 @@ AZ = datetime.timezone(datetime.timedelta(hours=-7))
 now = datetime.datetime.now(AZ)
 slot = sys.argv[1] if len(sys.argv) > 1 else __import__("social_plan").slot_now(now)
 key = f"{now.date().isoformat()}-{slot}"
-if slot not in ("morning", "afternoon", "evening", "special"):   # "special": an extra post the owner asks for by hand
+if slot not in ("morning", "afternoon", "matinee", "evening", "special"):   # "special": an extra post the owner asks for by hand
     print("No Short for this slot."); sys.exit(0)
 raw = os.environ.get("YT_TOKEN", "").strip()
 if not raw:
@@ -39,8 +39,8 @@ item = social_plan.plan(now.date(), slot)
 for q in (json.load(open("social/queue.json")) if os.path.exists("social/queue.json") else []):
     if q.get("date") == now.date().isoformat() and q.get("slot") == slot:
         item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "third_short") and v})
-if slot == "afternoon" and not item.get("third_short"):   # hand-written afternoon posts opt in with "third_short": true
-    print("Afternoon post is not a famous-band moment; no third Short today."); sys.exit(0)
+if slot in ("afternoon", "matinee") and not item.get("third_short"):   # hand-written afternoon posts opt in with "third_short": true
+    print("This post is not about a famous band; no extra Short."); sys.exit(0)
 credit = ""
 if os.path.exists(video + ".json"):
     credit = json.load(open(video + ".json")).get("credit", "")
@@ -68,7 +68,7 @@ def short_title(item):
     return t if len(t) <= 60 else t[:59].rsplit(" ", 1)[0] + "…"
 
 
-title = short_title(item)
+title = item["yt_title"][:60] if item.get("yt_title") else short_title(item)
 RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
 # Dec 21, 2026: Shorts are ~98% of all our views but sent 2 visitors a day, and the first line sent viewers to the
 # YouTube playlist instead of our site (where listeners, sign-ups and shows are counted). First line = the site now.

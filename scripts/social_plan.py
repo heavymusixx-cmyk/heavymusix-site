@@ -407,7 +407,7 @@ def _promo(day, offset=0):
     return p[(day.toordinal() + offset) % len(p)]
 
 
-def _hear(day):
+def _hear(day, famous=False):
     """A band on the radio to press play on: a famous one and a lesser-known one on alternate days, never the same twice until
     all have had a turn. Picked by rotation only, never by any deal."""
     import hashlib
@@ -426,15 +426,22 @@ def _hear(day):
     ok.sort(key=lambda x: hashlib.md5(x[0].encode()).hexdigest())
     big = [x for x in ok if x[1]["name"] in BIG_NAMES]
     rest = [x for x in ok if x[1]["name"] not in BIG_NAMES]
-    pool = (big if day.toordinal() % 2 else rest) or ok
+    # Dec 26, 2026: about two days in three are a famous band (known-band Shorts get about 1,000+ views, others 80-700).
+    # famous=True is the spare for a morning or evening with no story: always a famous band, half the list away from the
+    # 3:41 PM one so the same band never runs twice in a day.
+    n = day.toordinal()
+    is_big = famous or n % 3 != 2
+    pool = (big if is_big else rest) or ok
     if not pool:
         return None
-    k, b, songs = pool[day.toordinal() // 2 % len(pool)]
+    turn = n - n // 3 if is_big else n // 3
+    k, b, songs = pool[(turn + (len(pool) // 2 if famous else 0)) % len(pool)]
     line = first_sentence(b["bio"])
     from urllib.parse import quote
-    return {"kicker": "Press play", "big": b["name"], "body": clip(line, 200), "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
+    return {"kicker": "Press play", "big": b["name"], "body": f"{songs} of their songs. Free. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
             "text": clip(line, 300), "ask": "Best song of theirs? 👇", "page": f"bands/{quote(k)}.html",
-            "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS}
+            "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS,
+            "yt_title": f"{b['name']}: {songs} songs, free, press play", "third_short": b["name"] in BIG_NAMES}
 
 
 def _queued(day, slot):
@@ -481,7 +488,7 @@ def plan(day, slot):
     elif slot == "night":   # a question on the days the afternoon post isn't one (Wed, Fri, Sun), else a second, different promo
         order = [lambda: _promo(day, 3)] if wd in (2, 4, 6) else [lambda: _question(day, night=True)]
     elif slot == "morning":
-        order = [lambda: _news(day), lambda: _history(day)]
+        order = [lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":
         # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,
         # Fri bands, Sat history question, Sun email).

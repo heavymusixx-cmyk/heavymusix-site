@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "New YouTube Short about two days in three at 3:41 PM: 'press play' on a famous band (first: Meshuggah, Dec 27). Title says '<band>: N songs, free, press play'. If a morning has no story, a famous band runs instead of a plain promo.",
+  "why": "Known-band Shorts get about 1,050-1,390 views, promos 8-55, but none of our Shorts ever asked people to listen",
+  "numbers": "site listeners: 1, 2, 2, 0 on Dec 22-25",
+  "check_next": "Jan 9, 2027: views on these Shorts, radio playlist views gained, site listeners. Under 300 views a Short and no more plays = stop them.",
+  "undo": "take 'matinee' out of scripts/yt_short.py"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Facebook Reels: no links in the caption, one tappable link in the first comment",
   "why": "Captions carried three links; Facebook shows posts with links to fewer people",
   "numbers": "0 views a post before today (posts were hidden)",

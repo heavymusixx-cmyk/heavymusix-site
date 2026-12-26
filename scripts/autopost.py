@@ -63,6 +63,7 @@ done = posted.get(key, {})
 # Afternoon slot (owner, Dec 20, 2026: "post as much as possible" without looking spammy): a third post only where
 # more posts a day help (Threads, Facebook, Bluesky, Discord). Instagram stays at 2 a day and TikTok is posted by hand.
 EXTRA = slot in social_plan.EXTRA_SLOTS   # the three added Dec 26, 2026: picture posts, no video
+NO_VIDEO = EXTRA and not item.get("third_short")   # Dec 26, 2026: the 3:41 PM "press play" post is a video on famous-band days
 SKIP = {"instagram", "tiktok"} if slot == "afternoon" or EXTRA else set()
 
 
@@ -109,7 +110,7 @@ try:
         import shutil
         shutil.copyfile(item["video"], reel_path)
         json.dump({"credit": item.get("music_credit", "")}, open(reel_path + ".json", "w"))
-    if not os.path.exists(card_path) or not (EXTRA or os.path.exists(reel_path)):
+    if not os.path.exists(card_path) or not (NO_VIDEO or os.path.exists(reel_path)):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
         # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
         # "video": true in social/free_music.json, rotating through their heaviest 12-second parts.
@@ -117,7 +118,7 @@ try:
             import make_reel
             tracks = [t for t in load("social/free_music.json", {}).get("tracks", []) if t.get("video") and t.get("file") and os.path.exists(t["file"])]
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
-            if parts and not item.get("video") and not EXTRA:   # a queued promo video already sits at reel_path
+            if parts and not item.get("video") and not NO_VIDEO:   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
                 make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st)
                 item["music_credit"] = t["credit"]
