@@ -1,11 +1,11 @@
 [
  {
   "date": "2026-12-26",
-  "change": "TikTok posts through Buffer (free): 10 famous-band stories scheduled Dec 26 to Jan 2. The automatic refill, and turning off the Sunday 'post these by hand' email, wait for Heavy's yes.",
+  "change": "TikTok posts through Buffer (free): 10 famous-band stories scheduled Dec 26 to Jan 2, and a Wed/Sat task refills it and reads the results. The Sunday 'post these by hand' email is off.",
   "why": "Heavy: 'Use Buffer for this'. TikTok had 4 videos, the last on Dec 20, because it waited for his login.",
   "numbers": "Dec 26: 0 followers, 0 likes, 4 videos; Buffer reports 0 views on all 4 (one shows 2.4 minutes watched, so its count may be incomplete)",
   "check_next": "Jan 2, 2027: views per TikTok and visitors from TikTok",
-  "undo": "delete the scheduled posts in Buffer"
+  "undo": "turn off the TikTok refill task, delete the scheduled posts in Buffer, turn the Sunday pack task back on"
  },
  {
   "date": "2026-12-26",
