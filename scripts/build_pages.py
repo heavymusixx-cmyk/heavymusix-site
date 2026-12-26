@@ -328,6 +328,7 @@ with open("news-latest.js", "w", encoding="utf-8") as _f:
 # your pieces, we credit and link you"). Known outlet names in a "Source:" line become links to the
 # outlet's home page; unknown names stay plain text. Add outlets here as the news robot uses them.
 SOURCE_SITES = {
+    "Rockmagazine.net": "https://rockmagazine.net/",
     "Blabbermouth": "https://blabbermouth.net/", "Metal Injection": "https://metalinjection.net/",
     "No Clean Singing": "https://www.nocleansinging.com/", "Heavy Blog Is Heavy": "https://www.heavyblogisheavy.com/",
     "Invisible Oranges": "https://www.invisibleoranges.com/", "Decibel": "https://www.decibelmagazine.com/",
