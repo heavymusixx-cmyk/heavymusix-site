@@ -28,7 +28,7 @@
 ""
 ],
 "bands-a-z.html": [
-"1f4e8b13e440",
+"ce1fef78508f",
 "2026-12-26"
 ],
 "bands.html": [
@@ -719,10 +719,6 @@
 "02160f5d4417",
 ""
 ],
-"bands/planetsaxon.html": [
-"d5ee01886d38",
-""
-],
 "bands/poison-the-well.html": [
 "be0ab4382733",
 ""
@@ -778,6 +774,10 @@
 "bands/savage-lands.html": [
 "853380104626",
 ""
+],
+"bands/saxon.html": [
+"5e0ed13d0bb8",
+"2026-12-26"
 ],
 "bands/sepultura.html": [
 "e58856b09c3b",
@@ -1124,7 +1124,7 @@
 ""
 ],
 "metal-shows.html": [
-"725ed72d415b",
+"083895b127f4",
 "2026-12-26"
 ],
 "metal-shows/adelaide-australia.html": [
@@ -1148,7 +1148,7 @@
 "2026-12-26"
 ],
 "metal-shows/atlanta-ga.html": [
-"05f19a1694cf",
+"f6889ced403b",
 "2026-12-26"
 ],
 "metal-shows/auburn-wa.html": [
@@ -1156,7 +1156,7 @@
 "2026-12-26"
 ],
 "metal-shows/austin-tx.html": [
-"ece99a8ccc7e",
+"b5176296af10",
 "2026-12-26"
 ],
 "metal-shows/baltimore-md.html": [
@@ -1196,7 +1196,7 @@
 "2026-12-26"
 ],
 "metal-shows/boston-ma.html": [
-"34804742a61a",
+"dea77de03bc7",
 "2026-12-26"
 ],
 "metal-shows/brisbane-australia.html": [
@@ -1208,7 +1208,7 @@
 "2026-12-26"
 ],
 "metal-shows/brooklyn-ny.html": [
-"5ce83c8f697c",
+"3d570976dcd7",
 "2026-12-26"
 ],
 "metal-shows/brussels-belgium.html": [
@@ -1244,7 +1244,7 @@
 "2026-12-26"
 ],
 "metal-shows/chicago-il.html": [
-"1cc65c7ab723",
+"773197cc1925",
 "2026-12-26"
 ],
 "metal-shows/cincinnati-oh.html": [
@@ -1256,7 +1256,7 @@
 "2026-12-26"
 ],
 "metal-shows/cleveland-oh.html": [
-"7d917fd69ccd",
+"b2eaef3ebbfb",
 "2026-12-26"
 ],
 "metal-shows/clisson-france.html": [
@@ -1276,7 +1276,7 @@
 "2026-12-26"
 ],
 "metal-shows/dallas-tx.html": [
-"2342cdb855a1",
+"a788a7b7621a",
 "2026-12-26"
 ],
 "metal-shows/daytona-beach-fl.html": [
@@ -1284,7 +1284,7 @@
 "2026-12-26"
 ],
 "metal-shows/denver-co.html": [
-"02230d35da4d",
+"aa223db5386b",
 "2026-12-26"
 ],
 "metal-shows/dessel-belgium.html": [
@@ -1292,7 +1292,7 @@
 "2026-12-26"
 ],
 "metal-shows/detroit-mi.html": [
-"d29e9c4b1d9e",
+"6fba7274a819",
 "2026-12-26"
 ],
 "metal-shows/dresden-germany.html": [
@@ -1304,7 +1304,7 @@
 "2026-12-26"
 ],
 "metal-shows/dusseldorf-germany.html": [
-"8dfc341be0e3",
+"d69e892c3cca",
 "2026-12-26"
 ],
 "metal-shows/edmonton-canada.html": [
@@ -1356,7 +1356,7 @@
 "2026-12-26"
 ],
 "metal-shows/houston-tx.html": [
-"9e5079983642",
+"6888e387826e",
 "2026-12-26"
 ],
 "metal-shows/indianapolis-in.html": [
@@ -1364,7 +1364,7 @@
 "2026-12-26"
 ],
 "metal-shows/inglewood-ca.html": [
-"b59720d145d4",
+"e7219a01348c",
 "2026-12-26"
 ],
 "metal-shows/joliet-il.html": [
@@ -1384,11 +1384,11 @@
 "2026-12-26"
 ],
 "metal-shows/lakewood-oh.html": [
-"2165137cf823",
+"8484f1ff2e77",
 "2026-12-26"
 ],
 "metal-shows/las-vegas-nv.html": [
-"7d1608f93447",
+"7750b8e1040b",
 "2026-12-26"
 ],
 "metal-shows/leeds-united-kingdom.html": [
@@ -1420,7 +1420,7 @@
 "2026-12-26"
 ],
 "metal-shows/los-angeles-ca.html": [
-"831bdb4c5762",
+"bfd599cf16d5",
 "2026-12-26"
 ],
 "metal-shows/lyon-france.html": [
@@ -1440,7 +1440,7 @@
 "2026-12-26"
 ],
 "metal-shows/mesa-az.html": [
-"b61dfe35cd4b",
+"1269b2428b79",
 "2026-12-26"
 ],
 "metal-shows/milan-italy.html": [
@@ -1456,7 +1456,7 @@
 "2026-12-26"
 ],
 "metal-shows/montreal-canada.html": [
-"89408f79e296",
+"f3b5c80d373c",
 "2026-12-26"
 ],
 "metal-shows/morrison-co.html": [
@@ -1480,7 +1480,7 @@
 "2026-12-26"
 ],
 "metal-shows/new-york-ny.html": [
-"b1786c85ea71",
+"8ed527440734",
 "2026-12-26"
 ],
 "metal-shows/nottingham-united-kingdom.html": [
@@ -1520,11 +1520,11 @@
 "2026-12-26"
 ],
 "metal-shows/philadelphia-pa.html": [
-"3aa41a98b212",
+"2c3a010fc4f3",
 "2026-12-26"
 ],
 "metal-shows/phoenix-az.html": [
-"fb02565b9d0a",
+"7fdbf5f9d49c",
 "2026-12-26"
 ],
 "metal-shows/pittsburgh-pa.html": [
@@ -1532,7 +1532,7 @@
 "2026-12-26"
 ],
 "metal-shows/portland-or.html": [
-"92342aba7e30",
+"0934640f5e71",
 "2026-12-26"
 ],
 "metal-shows/prague-czech-republic.html": [
@@ -1576,15 +1576,15 @@
 "2026-12-26"
 ],
 "metal-shows/san-antonio-tx.html": [
-"1791e4299289",
+"efe32b204e94",
 "2026-12-26"
 ],
 "metal-shows/san-diego-ca.html": [
-"7162689642f5",
+"77c4798d79ae",
 "2026-12-26"
 ],
 "metal-shows/san-francisco-ca.html": [
-"a16b35ed2af3",
+"6cac5279af89",
 "2026-12-26"
 ],
 "metal-shows/santa-ana-ca.html": [
@@ -1600,7 +1600,7 @@
 "2026-12-26"
 ],
 "metal-shows/seattle-wa.html": [
-"f1da2921c57d",
+"8ec15dc62fc4",
 "2026-12-26"
 ],
 "metal-shows/southampton-united-kingdom.html": [
@@ -1636,7 +1636,7 @@
 "2026-12-26"
 ],
 "metal-shows/the-woodlands-tx.html": [
-"5218bfc26103",
+"4e6173351aaa",
 "2026-12-26"
 ],
 "metal-shows/tilburg-netherlands.html": [
@@ -1644,7 +1644,7 @@
 "2026-12-26"
 ],
 "metal-shows/toronto-canada.html": [
-"a09d5ea2c80d",
+"1b8faba602a0",
 "2026-12-26"
 ],
 "metal-shows/toulouse-france.html": [
@@ -1656,11 +1656,11 @@
 "2026-12-26"
 ],
 "metal-shows/utrecht-netherlands.html": [
-"c687e8d3de0e",
+"54175786ccb9",
 "2026-12-26"
 ],
 "metal-shows/vancouver-canada.html": [
-"512dc79f0228",
+"56d5e8c8b800",
 "2026-12-26"
 ],
 "metal-shows/vienna-austria.html": [
