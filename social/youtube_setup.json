@@ -34,5 +34,108 @@
   "VOeSVH1k70s"
  ],
  "fresh_playlist": "https://music.youtube.com/playlist?list=PLPuSDtpj-iEY",
- "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+ "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+ "home_page": {
+  "done": [
+   "home page: radio row at the top"
+  ],
+  "errors": [],
+  "home_before": [
+   [
+    "singleplaylist",
+    0,
+    "",
+    [
+     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+    ]
+   ],
+   [
+    "recentuploads",
+    1,
+    "",
+    []
+   ],
+   [
+    "channelsectiontypeundefined",
+    2,
+    "",
+    []
+   ],
+   [
+    "completedevents",
+    3,
+    "",
+    []
+   ],
+   [
+    "channelsectiontypeundefined",
+    4,
+    "",
+    []
+   ],
+   [
+    "singleplaylist",
+    5,
+    "",
+    [
+     "PLPuSDtpj-iEY"
+    ]
+   ],
+   [
+    "channelsectiontypeundefined",
+    6,
+    "",
+    []
+   ]
+  ],
+  "home_playlists": [
+   [
+    "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+    "HeavyMusix Radio: Metal 24/7, Worldwide",
+    "public",
+    1092
+   ],
+   [
+    "PLPuSDtpj-iEY",
+    "HeavyMusix Radio: Fresh Adds",
+    "public",
+    20
+   ]
+  ],
+  "home_after": [
+   [
+    "multipleplaylists",
+    0,
+    [
+     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+     "PLPuSDtpj-iEY"
+    ]
+   ],
+   [
+    "recentuploads",
+    1,
+    []
+   ],
+   [
+    "channelsectiontypeundefined",
+    2,
+    []
+   ],
+   [
+    "completedevents",
+    3,
+    []
+   ],
+   [
+    "channelsectiontypeundefined",
+    4,
+    []
+   ],
+   [
+    "channelsectiontypeundefined",
+    5,
+    []
+   ]
+  ]
+ }
 }
