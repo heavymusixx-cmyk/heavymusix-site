@@ -1,5 +1,5 @@
 {
- "_about": "Birthdays and anniversaries of the people behind metal (radio hosts, label founders, TV), plus Jinjer, Heavy's favorite band (Heavy, Dec 26, 2026). The post is in social/queue.json. Once it is live, the daily media outreach task sends ONE short friendly note with the post's link, as one of its 4 a day, only to an address the person, band or label publishes, then fills 'sent'. Pitch nothing: no guest spots, no interview asks. One note per person per year. A date goes in only when two independent sources agree or the person's own page says it; birthday websites copy each other and are often wrong.",
+ "_about": "Birthdays and anniversaries of the people behind metal (radio hosts, label founders, TV), plus Jinjer, Heavy's favorite band (Heavy, Dec 26, 2026). The post is in social/queue.json. Once it is live, the daily media outreach task sends ONE short friendly note with the post's link, as one of its 4 a day, only to an address the person, band or label publishes, then fills 'sent'. Pitch nothing: no guest spots, no interview asks. One note per person per year. A date goes in only when two independent sources agree or the person's own page says it; birthday websites copy each other and are often wrong. SERIES 'The people who built metal' (Heavy, Dec 26, 2026: 'for future stories in the metal front the pioneers the successful metal label finders and DJs that helped make a path and continue'): every other Thursday evening, always opening with the famous band they helped. The daily growth task keeps at least 4 queued, working down 'pioneers_next'; each fact on two independent sources. The first long story videos to follow Black Sabbath, if it passes its Jan 9 check: Metal Blade, then Megaforce.",
  "days": [
   {
    "who": "Metal Blade Records (Brian Slagel), 45 years in 2027",
@@ -18,6 +18,34 @@
    "note": "Subject: Micro turned 8 today. Text: Hi Allen, I run HeavyMusix, a free metal radio and news site, and Jinjer is my favorite band. I met them at the Las Vegas meet and greet in July and gave them my card. Micro came out eight years ago today, so we made a short post about it: <link>. We also keep a Jinjer page with their songs to play free: https://heavymusix.com/bands/jinjer.html. If they like it, a share with @heavymusix tagged would make my year, and I'd share it right back. Thanks for looking after them. Heavy"
   },
   {
+   "who": "Jon and Marsha Zazula, Megaforce Records",
+   "post": "2027-01-21",
+   "to": "",
+   "to_find": "Megaforce's published contact (both founders have died: thank the label for their work)",
+   "sent": ""
+  },
+  {
+   "who": "Neal Kay, DJ",
+   "post": "2027-02-04",
+   "to": "",
+   "to_find": "contact on hmsoundhouse.com",
+   "sent": ""
+  },
+  {
+   "who": "Monte Conner, who signed Slipknot",
+   "post": "2027-02-18",
+   "to": "",
+   "to_find": "a business address he or his label publishes",
+   "sent": ""
+  },
+  {
+   "who": "Digby Pearson, Earache Records",
+   "post": "2027-03-04",
+   "to": "",
+   "to_find": "Earache's published press contact",
+   "sent": ""
+  },
+  {
    "who": "Jinjer: Eugene Abdukhanov's birthday",
    "post": "2027-03-06",
    "to": "",
@@ -28,6 +56,13 @@
    "post": "2027-03-15",
    "to": "",
    "sent": "no email: same reason"
+  },
+  {
+   "who": "Markus Staiger, Nuclear Blast (40 years in 2027)",
+   "post": "2027-03-18",
+   "to": "",
+   "to_find": "Nuclear Blast's published press contact",
+   "sent": ""
   },
   {
    "who": "Jose Mangin's scholarship charity, Headbang For Science",
@@ -59,5 +94,13 @@
    "who": "Full Metal Jackie birthday",
    "why": "only one source (Jan 18, 1982), and that year can't be right: LA Weekly says she graduated from Seton Hall in 1998"
   }
+ ],
+ "pioneers_next": [
+  "Tommy Vance, BBC Friday Rock Show (needs a second source and a famous band he helped)",
+  "Full Metal Jackie (her work, not her birthday)",
+  "Robert Kampf, Century Media",
+  "KNAC, Long Beach metal radio",
+  "Eddie Trunk's years at Megaforce",
+  "college metal radio (WSOU, Seton Hall)"
  ]
 }

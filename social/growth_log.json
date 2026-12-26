@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Series 'The people who built metal': five more posts queued every other Thursday, Jan 21 to Mar 18 (Megaforce, Neal Kay, Monte Conner, Earache, Nuclear Blast), each opening with the famous band, one note to each once live.",
+  "why": "Heavy's idea. Famous-band Shorts get 1,053-1,386 views, so the band opens and the pioneer is the answer.",
+  "undo": "Delete those dates in social/queue.json and social/industry_days.json",
+  "check_next": "2027-02-05: views of the first three against 1,000; under 300 = stop"
+ },
+ {
+  "date": "2026-12-26",
   "change": "The daily videos (up to 3) now also go up as Instagram Stories. The music credit shows on every video's end card.",
   "why": "Heavy: 'These are good for stories too right?' Free, no extra work. Honest size: Stories mostly reach our 18 followers and can't carry a tappable link from a robot.",
   "undo": "Delete the 'Instagram Story' block in scripts/autopost.py",
