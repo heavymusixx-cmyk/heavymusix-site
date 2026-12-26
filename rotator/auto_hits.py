@@ -33,8 +33,12 @@ COUNT = os.path.join(HERE, "auto_added_today.txt")
 SRC = "Auto: most streamed"
 PER_BAND_TARGET = 18          # stop adding a band's hits once it has this many songs on the radio
 SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
-    # hard rock, not metal: fine in news posts, never on the radio (Heavy, Dec 26, 2026)
-    "AC/DC", "Guns N' Roses", "Mötley Crüe", "Alice Cooper", "Rage Against The Machine", "Faith No More")}
+    # Classic rock, hard rock and hair bands never go on the radio (Heavy, Dec 26, 2026). All metal, extreme, hardcore
+    # and some punk are fine. News posts may cover any of these.
+    "AC/DC", "Guns N' Roses", "Alice Cooper", "Led Zeppelin", "Deep Purple", "KISS", "Van Halen", "Aerosmith", "Queen",
+    "Thin Lizzy", "ZZ Top", "Scorpions", "Def Leppard", "Bon Jovi", "Whitesnake",
+    "Mötley Crüe", "Poison", "Ratt", "Warrant", "Cinderella", "Winger", "Dokken", "Skid Row", "Quiet Riot", "Twisted Sister",
+    "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla")}
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",

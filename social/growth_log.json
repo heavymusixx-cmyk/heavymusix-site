@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-26",
-  "change": "Hard rock names (AC/DC, Guns N' Roses, Mötley Crüe, Alice Cooper, Rage Against The Machine, Faith No More) stay in news and history posts, one point under metal bands, and are blocked from the radio.",
-  "why": "Heavy: \"I'm fine for news posts but not radio.\" None of them is on the radio today.",
+  "change": "Hard rock names may appear in news and history posts, one point under metal bands. Classic rock, hard rock and hair bands are blocked from the radio.",
+  "why": "Heavy: \"I'm fine for news posts but not radio\"; classic rock, hard rock and hair bands don't fit. All 225 bands on the radio were read against the rule: none breaks it.",
   "undo": "Edit HARD_ROCK in scripts/social_plan.py and SKIP in rotator/auto_hits.py",
-  "check_next": "2027-01-09"
+  "check_next": "2027-01-02: AC/DC Short views against the metal Shorts (1,053-1,386); if it doesn't beat them, stop hard rock posts"
  },
  {
   "date": "2026-12-26",
