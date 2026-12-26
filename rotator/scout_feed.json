@@ -1,6 +1,6 @@
 {
  "_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
- "made": "2026-12-26 18:38 UTC",
+ "made": "2026-12-26 20:51 UTC",
  "liquid_metal": {
   "source": "https://xmplaylist.com/api/station/liquidmetal/most-heard",
   "songs": [
@@ -37,7 +37,7 @@
    {
     "band": "Unto Others",
     "song": "Negative Charge",
-    "plays": 82
+    "plays": 83
    },
    {
     "band": "Fear Factory",
@@ -62,16 +62,16 @@
    {
     "band": "Showing Teeth",
     "song": "Hellraiser",
-    "plays": 67
-   },
-   {
-    "band": "Down",
-    "song": "Blood Oath",
-    "plays": 62
+    "plays": 68
    },
    {
     "band": "Bullet For My Valentine, Will Ramos",
     "song": "I Don't Trust Tomorrow",
+    "plays": 63
+   },
+   {
+    "band": "Down",
+    "song": "Blood Oath",
     "plays": 62
    },
    {
@@ -82,12 +82,12 @@
    {
     "band": "Black Spikes",
     "song": "REVANA",
-    "plays": 60
+    "plays": 61
    },
    {
     "band": "Amon Amarth",
     "song": "Gjallarhorn",
-    "plays": 59
+    "plays": 60
    },
    {
     "band": "Black Spikes",
@@ -155,23 +155,23 @@
     "plays": 53
    },
    {
+    "band": "Tony Danza Tap Dance Extravaganza",
+    "song": "Nothing_Can_Stop_What_Is_Coming",
+    "plays": 53
+   },
+   {
     "band": "Chained Saint",
     "song": "Uncrowned",
     "plays": 53
    },
    {
-    "band": "Tony Danza Tap Dance Extravaganza",
-    "song": "Nothing_Can_Stop_What_Is_Coming",
+    "band": "Suicide Silence",
+    "song": "Make Your Exit",
     "plays": 52
    },
    {
     "band": "Tornadic",
     "song": "BRIGHTS",
-    "plays": 51
-   },
-   {
-    "band": "Suicide Silence",
-    "song": "Make Your Exit",
     "plays": 51
    },
    {
@@ -217,7 +217,7 @@
    {
     "band": "Bitter Breath",
     "song": "I Hope Your Light is Bleak",
-    "plays": 40
+    "plays": 41
    },
    {
     "band": "Anthrax",
@@ -252,7 +252,7 @@
    {
     "band": "Forbidden",
     "song": "Single Point Failure",
-    "plays": 34
+    "plays": 35
    }
   ]
  },
@@ -698,8 +698,8 @@
   "bulletformyvalentine|idonttrusttomorrow",
   "burneternal|woundsivemade",
   "calvalouise|chains",
-  "cannibalcorpsetopic|barbaricbludgeonings",
   "cannibalcorpse|asdeepastheknifewillgo",
+  "cannibalcorpse|barbaricbludgeonings",
   "cannibalcorpse|bloodblind",
   "cannibalcorpse|codeoftheslashers",
   "cannibalcorpse|condemnationcontagion",
@@ -751,8 +751,6 @@
   "crypta|stronghold",
   "crypta|theothersideofanger",
   "crypta|trialoftraitors",
-  "cryptopsytopic|gravesofthefathers",
-  "cryptopsytopic|phobophile",
   "cryptopsy|adesteinfidelis",
   "cryptopsy|angelskingarden",
   "cryptopsy|blasphemymadefresh",
@@ -762,6 +760,7 @@
   "cryptopsy|flayedtheswine",
   "cryptopsy|foolslastacclaim",
   "cryptopsy|godlessdeceiver",
+  "cryptopsy|gravesofthefathers",
   "cryptopsy|halothaneglow",
   "cryptopsy|illender",
   "cryptopsy|inthekingdomwhereeverythingdiestheskyismortal",
@@ -769,6 +768,7 @@
   "cryptopsy|loathe",
   "cryptopsy|obeisant",
   "cryptopsy|ourgreatdeception",
+  "cryptopsy|phobophile",
   "cryptopsy|shagharboursvisitors",
   "cryptopsy|sireofsin",
   "cryptopsy|slityourguts",
@@ -982,10 +982,9 @@
   "fusionbomb|concretejungle",
   "fusionbomb|slamtornado",
   "fusionbomb|zestofscorn",
-  "ghosttopic|maryonacross",
+  "ghost|maryonacross",
   "ghost|squarehammer",
   "gideon|4x4",
-  "gojiratopic|wisdomcomes",
   "gojira|allthetears",
   "gojira|amazonia",
   "gojira|bornforonething",
@@ -999,6 +998,7 @@
   "gojira|thefall",
   "gojira|toxicgarbageisland",
   "gojira|vacuity",
+  "gojira|wisdomcomes",
   "gorod|aethra",
   "gripinc|patheticliar",
   "guilttrip|davidian",
@@ -1023,7 +1023,7 @@
   "imperium|hangman",
   "inception|visionsofanempire",
   "inflames|cloudconnected",
-  "ingestedtopic|sovereign",
+  "ingested|sovereign",
   "ingested|transcendenceofgods",
   "ironmaiden|22acaciaavenue",
   "ironmaiden|2minutestomidnight",
@@ -1168,7 +1168,6 @@
   "ladrones|nopidoynodebo",
   "ladrones|noqueno",
   "ladrones|traicion",
-  "lambofgodtopic|intooblivion",
   "lambofgod|512",
   "lambofgod|adevilingodscountry",
   "lambofgod|bloodofthescribe",
@@ -1178,6 +1177,7 @@
   "lambofgod|foryourmalice",
   "lambofgod|ghostwalking",
   "lambofgod|hourglass",
+  "lambofgod|intooblivion",
   "lambofgod|invictus",
   "lambofgod|laidtorest",
   "lambofgod|onegun",
@@ -1419,7 +1419,6 @@
   "poisonthewell|primalbloom",
   "powertrip|precinct3",
   "powertrip|scavenger",
-  "praetortopic|pitchblack",
   "praetor|carefullyselected",
   "praetor|distantroad",
   "praetor|enemy",
@@ -1429,6 +1428,7 @@
   "praetor|moveon",
   "praetor|noreturn",
   "praetor|peoplepleaser",
+  "praetor|pitchblack",
   "praetor|thespiralofaddiction",
   "praetor|traitorsindisguise",
   "praetor|united",
@@ -1450,13 +1450,13 @@
   "psycroptic|cold",
   "rammstein|duhast",
   "rammstein|sonne",
-  "revocationtopic|confinesofinfinity",
   "revocation|acrossforestsandfjords",
   "revocation|adebtowedtothegrave",
   "revocation|ageofiniquity",
   "revocation|anthemofthebetrayed",
   "revocation|arbitersoftheapocalypse",
   "revocation|astarlessdarkness",
+  "revocation|confinesofinfinity",
   "revocation|cradlerobber",
   "revocation|crumblingimperium",
   "revocation|datacorpse",
@@ -1607,8 +1607,8 @@
   "thezenithpassage|algorithmicsalvation",
   "thezenithpassage|theaxiomoferror",
   "thrown|split",
-  "tooltopic|sober",
   "tool|fortysixand2",
+  "tool|sober",
   "tornadic|brights",
   "trivium|amongsttheshadowsandthestones",
   "trivium|crowninthegrave",
