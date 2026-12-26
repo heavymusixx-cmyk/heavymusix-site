@@ -38,7 +38,8 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     "AC/DC", "Guns N' Roses", "Alice Cooper", "Led Zeppelin", "Deep Purple", "KISS", "Van Halen", "Aerosmith", "Queen",
     "Thin Lizzy", "ZZ Top", "Scorpions", "Def Leppard", "Bon Jovi", "Whitesnake",
     "Mötley Crüe", "Poison", "Ratt", "Warrant", "Cinderella", "Winger", "Dokken", "Skid Row", "Quiet Riot", "Twisted Sister",
-    "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla")}
+    "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla",
+    "Rage Against The Machine", "Faith No More")}   # these two: Heavy, Dec 26, 2026, "Do it"
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",

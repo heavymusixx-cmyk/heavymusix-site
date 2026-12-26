@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "New radio hook for Jan 6 evening: 'No classic rock. No hair bands. Just heavy.' Rage Against The Machine and Faith No More are blocked from the radio again.",
+  "why": "Heavy's own rule says what makes us different in one line; our promos so far get 8 to 55 views, so they need a stronger hook.",
+  "undo": "Delete the 2027-01-06 evening entry in social/queue.json; edit SKIP in rotator/auto_hits.py",
+  "check_next": "2027-01-09: YouTube views against the older promos (8 to 55)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Hard rock names may appear in news and history posts, one point under metal bands. Classic rock, hard rock and hair bands are blocked from the radio.",
   "why": "Heavy: \"I'm fine for news posts but not radio\"; classic rock, hard rock and hair bands don't fit. All 225 bands on the radio were read against the rule: none breaks it.",
   "undo": "Edit HARD_ROCK in scripts/social_plan.py and SKIP in rotator/auto_hits.py",
