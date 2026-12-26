@@ -351,6 +351,7 @@ SOURCE_SITES = {
     "MetalTalk": "https://metaltalk.net/", "Illinois Entertainer": "https://illinoisentertainer.com/",
     "The Lumberjack": "https://jackcentral.org/",
     "Mesa Legend": "https://mesalegend.com/",
+    "Metal-Roos": "https://metal-roos.com.au/", "Metal Roos": "https://metal-roos.com.au/",
 }
 
 
