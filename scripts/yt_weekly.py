@@ -167,6 +167,15 @@ def title_for(items, span):
         b = lead if lead in names else (min(hits)[1] if hits else (subj.group(1).strip() if subj else ""))
         if b and b not in bands:
             bands.append(b)
+    # Biggest names first (Dec 26, 2026): famous-band Shorts get 1,000+ views, the rest far fewer.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from social_plan import BIG_NAMES
+    for it in items:
+        for n in BIG_NAMES:
+            if n not in bands and re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", it["what"]):
+                bands.append(n)
+    count = lambda b: sum(b in it["what"] for it in items)
+    bands.sort(key=lambda b: (b not in BIG_NAMES, -count(b)))   # stable: ties keep the week's order
     if not bands:
         bands = ["metal news and history"]
     t = f"This week in metal: {', '.join(bands[:3])}" + (" and more" if len(items) > 3 else "")
