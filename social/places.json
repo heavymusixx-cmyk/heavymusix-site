@@ -2,6 +2,20 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "Venues playing HeavyMusix Radio between bands",
+   "kind": "idea",
+   "status": "needs stream",
+   "date": "2026-12-26",
+   "note": "Heavy's idea. Not allowed through YouTube (terms: personal, non-commercial use). With our own station, ask the attorney and the station host what license covers play inside a venue."
+  },
+  {
+   "place": "Sound and light people, tour crew",
+   "kind": "audience",
+   "status": "next",
+   "date": "2026-12-26",
+   "note": "Heavy's idea. Individuals listening for themselves is fine. Reach them with a post made for them (the first people in, the last people out), not cold messages to private people."
+  },
+  {
    "place": "YouTube 'related video' link on Shorts",
    "kind": "tool",
    "status": "needs account (Heavy)",

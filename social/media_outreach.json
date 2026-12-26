@@ -4,6 +4,18 @@
  "sent": [
   {
    "date": "2026-12-26",
+   "outlet": "The Nile Theater and The Rosetta Room (Mesa)",
+   "type": "venue",
+   "to": "MichelleMantooth@gmail.com",
+   "source": "https://www.theniletheater.com/contact",
+   "angle": "24 of their upcoming metal shows on our free Mesa page; share or tag, we share back",
+   "subject": "24 of your metal shows, on a free Arizona list",
+   "status": "sent",
+   "follow_up_after": "2027-01-05",
+   "thread_id": ""
+  },
+  {
+   "date": "2026-12-26",
    "outlet": "rockmagazine.net",
    "type": "rock and metal magazine (German)",
    "to": "info@rockmagazine.net",
@@ -293,6 +305,13 @@
   }
  ],
  "targets": [
+  {
+   "outlet": "Venues with 3+ upcoming metal shows on our city pages",
+   "type": "venue",
+   "contact": "find each venue's own published contact",
+   "angle": "VENUE PLUG (Heavy, Dec 26, 2026): one venue a day at most. Show them their shows on our free city page (?ref=<venue>), ask for a share or tag, and share theirs back. Next: The Rock and 191 Toole (Tucson), Marquee (Tempe), then the busiest clubs in Las Vegas, Los Angeles and other big cities. Skip venues with fewer than 3 shows listed.",
+   "notes": "Never invite a venue to play our radio out loud: YouTube's terms allow personal use only. Bring that back when we have our own licensed stream."
+  },
   {
    "outlet": "Native Dave Talks",
    "type": "podcast, Phoenix/Tucson metal scenes",
