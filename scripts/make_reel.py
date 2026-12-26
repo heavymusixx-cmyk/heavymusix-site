@@ -80,7 +80,7 @@ def _layer(draw_fn):
     return im
 
 
-def make(out, kicker, big, body, music=None, start=0.0):
+def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     bg = _bg()
     front = _front()
     logo = Image.open(C.LOGO).convert("RGBA")
@@ -164,6 +164,8 @@ def make(out, kicker, big, body, music=None, start=0.0):
         d.text((W / 2, 1180), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 40), fill=(214, 204, 192), anchor="mm")
         # A video can't hold a button: "Press play" here made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
         d.text((W / 2, 1300), "Tap our name to listen free", font=C._font(C.METAL, 64), fill=C.RED, anchor="mm")
+        if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
+            d.text((W / 2, 1385), credit, font=C._font(C.BOLD, 26), fill=(214, 204, 192), anchor="mm")
     end_l = _layer(endl)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]

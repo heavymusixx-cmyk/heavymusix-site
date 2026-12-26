@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "The daily videos (up to 3) now also go up as Instagram Stories. The music credit shows on every video's end card.",
+  "why": "Heavy: 'These are good for stories too right?' Free, no extra work. Honest size: Stories mostly reach our 18 followers and can't carry a tappable link from a robot.",
+  "undo": "Delete the 'Instagram Story' block in scripts/autopost.py",
+  "check_next": "2027-01-09: Instagram followers (from 18) and whether any Story was refused (instagram_story_note in social/posted.json)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "New series: people behind metal, plus Jinjer. Six posts queued (Metal Blade Jan 7, Jinjer Jan 11, Mar 6, Mar 15, Riki Rachtman Jun 15, Eddie Trunk Aug 8), with one friendly note to each once the post is live.",
   "why": "Heavy's idea. Our 5 best Shorts (1,053-1,386 views) are all famous names tied to a date. Industry names are less known, so the first one leads with Metallica.",
   "undo": "Delete the entries in social/queue.json and social/industry_days.json",

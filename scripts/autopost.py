@@ -120,9 +120,9 @@ try:
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
             if parts and not item.get("video") and not NO_VIDEO:   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
-                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st)
+                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"])
                 item["music_credit"] = t["credit"]
-                json.dump({"credit": t["credit"]}, open(reel_path + ".json", "w"))
+                json.dump({"credit": t["credit"], "credit_on_screen": True}, open(reel_path + ".json", "w"))
         except Exception as e:
             print("Video not made:", str(e)[:200])
         for old_card in os.listdir("social/cards"):   # keep two weeks of pictures, one week of videos
@@ -257,6 +257,20 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
         results["instagram"] = permalink(f"https://graph.facebook.com/v21.0/{p['id']}?fields=permalink&access_token={tok}") or p.get("id", "ok")
     except Exception as e:
         results["instagram_error"] = str(e)[:300]
+
+# ---------- Instagram Story (Dec 26, 2026; Heavy: "These are good for stories too right?"): every daily video also goes up
+# as a Story, up to 3 a day, for people who already follow us. Only videos that show the music credit on screen (a Story has
+# no caption). Tried once; a refusal is written down but never stops or fails the post.
+if (os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and vid and not any(k.startswith("instagram_story") for k in done)
+        and load(f"social/cards/{key}.mp4.json", {}).get("credit_on_screen")):
+    try:
+        base, tok = f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}", os.environ["META_PAGE_TOKEN"]
+        c = call(f"{base}/media", {"media_type": "STORIES", "video_url": vid, "access_token": tok})
+        if not wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code"):
+            raise RuntimeError("Instagram did not finish processing the video")
+        results["instagram_story"] = call(f"{base}/media_publish", {"creation_id": c["id"], "access_token": tok}).get("id", "ok")
+    except Exception as e:
+        results["instagram_story_note"] = "not posted: " + str(e)[:200]
 
 # ---------- Facebook Page
 if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
