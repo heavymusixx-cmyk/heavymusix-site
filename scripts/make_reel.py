@@ -8,13 +8,27 @@ Content ID; see social/free_music.json) or silent when none is on hand. Credit g
 
     python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3 [START_SECONDS]]
 """
-import math, os, subprocess, sys
+import math, os, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig_card as C
 
 W, H, FPS, SECS = 1080, 1920, 30, 12
+# Story beats (Dec 26, 2026; Heavy: "you are not learning adjusting"). Our Shorts were watched 10-11 of 12 seconds on average:
+# people left when the 3.4-second end card about us came up, and the picture stood still for 8 seconds before it. Now the
+# hook is alone first, the facts arrive one sentence at a time (something new every 2-3 seconds), the site's name stays
+# small on screen the whole time, and the end card is short.
+END = 10.3
+
+
+def beats(body):
+    """The body in up to 3 parts, split at sentence ends (never after No., St., vs. and the like)."""
+    parts = [p for p in re.split(r"(?<=[.!?])(?<!\bNo\.)(?<!\bSt\.)(?<!\bvs\.)(?<!\bMr\.)(?<!\bDr\.)(?<!\bJr\.)(?<!\bInc\.)(?<!\bft\.)\s+", body.strip()) if p]
+    while len(parts) > 3:
+        i = min(range(len(parts) - 1), key=lambda k: len(parts[k]) + len(parts[k + 1]))
+        parts[i:i + 2] = [parts[i] + " " + parts[i + 1]]
+    return parts, {1: [1.3], 2: [1.3, 4.6], 3: [1.3, 3.9, 6.6]}[max(1, len(parts))]
 
 
 def _ease(x):
@@ -72,7 +86,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
     logo = Image.open(C.LOGO).convert("RGBA")
     lw = 940
     logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
-    lx, ly = (W - lw) // 2, 330
+    lx, ly = (W - lw) // 2, 230
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     glow.paste(Image.new("RGBA", logo.size, C.RED + (255,)), (lx, ly), logo.split()[3])
     glow = glow.filter(ImageFilter.GaussianBlur(26))
@@ -80,7 +94,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
     # kicker pill
     kf = C._font(C.METAL, 54)
     kw = d0.textlength(kicker.upper(), font=kf)
-    ky = ly + logo.height + 110
+    ky = ly + logo.height + 90
 
     def kick(im):
         # A plain label with red rules on each side, not a filled pill: the pill looked like a button, and
@@ -93,7 +107,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
         d.rectangle([(W - kw) / 2, ky + 40, (W + kw) / 2, ky + 46], fill=C.RED)
     kick_l = _layer(kick)
     # big line
-    size = 300 if len(big) <= 5 else 130
+    size = 300 if len(big) <= 5 else 122
     while size > 64:
         bf = C._font(C.METAL, size)
         blines = C._wrap(d0, big, bf, W - 120)
@@ -112,19 +126,27 @@ def make(out, kicker, big, body, music=None, start=0.0):
     fs = 52
     while fs > 34:
         tf = C._font(C.BOLD, fs)
-        tl = C._wrap(d0, body, tf, W - 150)
-        if len(tl) * fs * 1.3 <= 1480 - body_top:
+        blocks = [C._wrap(d0, part, tf, W - 150) for part in beats(body)[0]]
+        if sum(len(b) * fs * 1.3 + fs * .55 for b in blocks) <= 1500 - body_top:
             break
         fs -= 2
 
-    def bodyl(im):
-        d = ImageDraw.Draw(im)
-        y = body_top
-        for ln in tl:
-            d.text((W / 2 + 2, y + 3), ln, font=tf, fill=(0, 0, 0), anchor="ma")
-            d.text((W / 2, y), ln, font=tf, fill=C.CREAM, anchor="ma")
-            y += fs * 1.3
-    body_l = _layer(bodyl)
+    times, body_ls, y0 = beats(body)[1], [], body_top
+    for b in blocks:
+        def one(im, b=b, y=y0):
+            d = ImageDraw.Draw(im)
+            for ln in b:
+                d.text((W / 2 + 2, y + 3), ln, font=tf, fill=(0, 0, 0), anchor="ma")
+                d.text((W / 2, y), ln, font=tf, fill=C.CREAM, anchor="ma")
+                y += fs * 1.3
+        body_ls.append(_layer(one))
+        y0 += len(b) * fs * 1.3 + fs * .55
+
+    def footl(im):
+        ImageDraw.Draw(im).text((W / 2, 1545), "Free metal radio  ·  heavymusix.com", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
+    foot_l = _layer(footl)
+    if y0 > 1512:
+        print(f"WARNING: the words run {int(y0 - 1512)} px too low: shorten the text ({kicker}: {big})")
 
     def endl(im):
         d = ImageDraw.Draw(im)
@@ -157,7 +179,7 @@ def make(out, kicker, big, body, music=None, start=0.0):
         lo = _ease(t / 0.3)   # hook first (owner, Dec 19, 2026: 50% skipped in the first 3 s): everything is on screen by 0.6 s
         fr.alpha_composite(g)
         fr.alpha_composite(logo, (lx, int(ly - 60 * (1 - lo))))
-        if t < 9:
+        if t < END:
             k = _ease((t - 0.05) / 0.2)
             if k > 0:
                 kl = kick_l if k >= 1 else kick_l.resize((W, H)).copy()
@@ -171,14 +193,18 @@ def make(out, kicker, big, body, music=None, start=0.0):
                 if k < 1:
                     tmp.putalpha(tmp.split()[3].point(lambda v, k=k: int(v * k)))
                 fr.alpha_composite(tmp)
-            k = _ease((t - 0.3) / 0.3)
-            if k > 0:
-                b = body_l if k >= 1 else body_l.copy()
-                if k < 1:
-                    b.putalpha(b.split()[3].point(lambda v, k=k: int(v * k)))
-                fr.alpha_composite(b)
-        if t >= 8.6:
-            k = _ease((t - 8.6) / 0.5)
+            for bl, at in zip(body_ls, times):
+                k = _ease((t - at) / 0.35)
+                if k > 0:
+                    b = bl
+                    if k < 1:
+                        b = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                        b.alpha_composite(bl, (0, int(50 * (1 - k))))
+                        b.putalpha(b.split()[3].point(lambda v, k=k: int(v * k)))
+                    fr.alpha_composite(b)
+            fr.alpha_composite(foot_l)
+        if t >= END - 0.3:
+            k = _ease((t - END + 0.3) / 0.3)
             e = end_l.copy()
             if k < 1:
                 e.putalpha(e.split()[3].point(lambda v, k=k: int(v * k)))

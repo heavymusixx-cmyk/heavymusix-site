@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "New Short/Reel format (scripts/make_reel.py): the hook shows alone, facts arrive one sentence at a time, heavymusix.com stays small on screen throughout, and the end card about us is 1.7 s instead of 3.4. The seven stories for Dec 27-Jan 2 now tease in the title and answer in the video.",
+  "why": "Heavy, Dec 26: 'you are not learning adjusting and doing'. Our own numbers: Shorts were watched 10-11 of 12 s on average, close to where the end card came up; that is a hint, not proof. Fliki's faceless-channel test: pictures changing every 2-4 s held people better than 5-7 s. YouTube search Dec 26, metal story Shorts from the last 2 days: 'This Drummer Saved Metallica!' 30K, 'The Metal Band That Inspired METALLICA' 20K: the title holds back the answer. Replaces the look test planned for after Jan 9.",
+  "number": "average % watched (social.json) vs 77-89% on birthday Shorts before; views are the third-Short test's number",
+  "check": "2027-01-09",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Weekly YouTube video: its description now has a tappable link to the free Tuesday email, right under the radio link.",
   "why": "Heavy, Dec 26: views, listeners and email list. Long-video links can be tapped, Shorts links can't, and the email had no link there. 2 email fans, 0 sign-up taps in 7 days.",
   "number": "visitors to newsletter.html from utm_campaign=weekly, and signup_clicks",
