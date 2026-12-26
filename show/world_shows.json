@@ -471,7 +471,7 @@
    "city": "New York, NY",
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
-    "https://songkick.com/concerts/43438911-northlane-at-irving-plaza"
+    "https://www.broadwayworld.com/article/NORTHLANE-to-Launch-North-American-Headline-Tour-FebMar-2027-20260929"
    ],
    "ok": true
   },
@@ -654,8 +654,8 @@
    "venue": "House of Blues Chicago",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
-    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
+    "https://www.broadwayworld.com/article/NORTHLANE-to-Launch-North-American-Headline-Tour-FebMar-2027-20260929"
    ],
    "ok": true
   },
@@ -754,17 +754,6 @@
    "src": [
     "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
     "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-09",
-   "bands": "Northlane, Aviana, ALLT, Reliqa",
-   "venue": "Summit Music Hall",
-   "city": "Denver, CO",
-   "src": [
-    "https://www.jambase.com/show/northlane-summit-music-hall-20270309",
-    "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
    ],
    "ok": true
   },
@@ -1075,7 +1064,7 @@
    "city": "Seattle, WA",
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
-    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+    "https://www.broadwayworld.com/article/NORTHLANE-to-Launch-North-American-Headline-Tour-FebMar-2027-20260929"
    ],
    "ok": true
   },
@@ -1459,7 +1448,7 @@
    "city": "New York, NY",
    "src": [
     "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
-    "https://songkick.com/concerts/43485293-haken-at-irving-plaza"
+    "https://www.ticketmaster.com/irving-plaza-powered-by-verizon-5g-tickets-new-york/venue/47?page=1"
    ],
    "ok": true
   },
@@ -2030,7 +2019,293 @@
     "https://www.fox5vegas.com/2026/12/16/judas-priest-play-las-vegas-strip-may-2027/"
    ],
    "ok": true
+  },
+  {
+   "d": "2027-02-06",
+   "bands": "Polyphia",
+   "venue": "House of Blues Las Vegas",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-09",
+   "bands": "Polyphia",
+   "venue": "Hollywood Palladium",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-14",
+   "bands": "Polyphia",
+   "venue": "The Masonic",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-17",
+   "bands": "Polyphia",
+   "venue": "Paramount Theatre",
+   "city": "Seattle, WA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-20",
+   "bands": "Polyphia",
+   "venue": "Fillmore Auditorium",
+   "city": "Denver, CO",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-23",
+   "bands": "Polyphia",
+   "venue": "Uptown Theater",
+   "city": "Minneapolis, MN",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-25",
+   "bands": "Polyphia",
+   "venue": "Aragon Ballroom",
+   "city": "Chicago, IL",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Polyphia",
+   "venue": "The Fillmore Detroit",
+   "city": "Detroit, MI",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-02",
+   "bands": "Polyphia",
+   "venue": "Great Canadian Toronto",
+   "city": "Toronto, ON",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-03",
+   "bands": "Polyphia",
+   "venue": "L'Olympia",
+   "city": "Montreal, QC",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
+   "bands": "Polyphia",
+   "venue": "The Fillmore Philadelphia",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Polyphia",
+   "venue": "Brooklyn Paramount",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-07",
+   "bands": "Polyphia",
+   "venue": "MGM Music Hall at Fenway",
+   "city": "Boston, MA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Polyphia",
+   "venue": "Coca-Cola Roxy",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
+   "bands": "Polyphia",
+   "venue": "Southside Ballroom",
+   "city": "Dallas, TX",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Bataclan",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "E-Werk",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-11",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "013",
+   "city": "Tilburg, Netherlands",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-13",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Transbordeur",
+   "city": "Lyon, France",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-14",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Rockhal",
+   "city": "Esch-sur-Alzette, Luxembourg",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-16",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Große Freiheit 36",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-17",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Huxleys Neue Welt",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-18",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Ancienne Belgique",
+   "city": "Brussels, Belgium",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-20",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Amager Bio",
+   "city": "Copenhagen, Denmark",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-21",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Filmstudion",
+   "city": "Gothenburg, Sweden",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-23",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Kulttuuritalo (House of Culture)",
+   "city": "Helsinki, Finland",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
   }
  ],
- "rotation": "Athens, Greece"
+ "rotation": "Seoul, South Korea"
 }

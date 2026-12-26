@@ -77,5 +77,58 @@
    "https://www.ticketservices.gr/event/up-the-hammers-xxi/?lang=en",
    "https://www.thisisathens.org/events/nevermore-liminal-spaces-tour"
   ]
+ },
+ "Metro | Chicago, IL": {
+  "address": "3730 N Clark St, Chicago, IL 60613",
+  "phone": "(773) 549-4140",
+  "kids": "All-ages shows end at 10pm and need no ID under 18; under 18 may attend 18+ shows only with a parent or legal guardian who buys a ticket and stays with them.",
+  "src": [
+   "https://metrochicago.com/info/",
+   "https://www.timeout.com/chicago/clubs/metro-chicago"
+  ]
+ },
+ "Roseland Theater | Portland, OR": {
+  "address": "8 NW 6th Ave, Portland, OR 97209",
+  "phone": "503-230-0033",
+  "kids": "Age limits are set show by show; 16+, 18+ and 21+ shows need photo ID.",
+  "src": [
+   "https://roselandpdx.com/faq",
+   "https://www.ticketfairy.com/events-in-portland/roseland-theater"
+  ]
+ },
+ "House of Blues Chicago | Chicago, IL": {
+  "address": "329 N Dearborn St, Chicago, IL 60654",
+  "phone": "312-923-2000",
+  "kids": "Children 12 and under must be with an adult.",
+  "src": [
+   "https://chicago.houseofblues.com/faq",
+   "https://www.timeout.com/chicago/music/house-of-blues"
+  ]
+ },
+ "Reggies | Chicago, IL": {
+  "address": "2105 S State St, Chicago, IL 60616",
+  "phone": "312-949-0120",
+  "kids": "Age limits are set show by show at the Rock Club; ID needed for any show that is not all ages.",
+  "src": [
+   "https://reggieslive.com/?p=33959",
+   "https://www.timeout.com/chicago/music/reggies-music-joint"
+  ]
+ },
+ "Hollywood Palladium | Los Angeles, CA": {
+  "address": "6215 Sunset Blvd, Hollywood, CA 90028",
+  "phone": "323-962-7600",
+  "kids": "Unless a show says otherwise, ages 5 and up; everyone 3 and older needs a ticket.",
+  "src": [
+   "https://www.hollywoodpalladium.com/visit",
+   "https://www.timeout.com/los-angeles/music/hollywood-palladium"
+  ]
+ },
+ "Showbox SoDo | Seattle, WA": {
+  "address": "1700 1st Ave S, Seattle, WA 98134",
+  "kids": "No children at 21+ shows; at all-ages shows, children 2 and under get in free with a paid adult.",
+  "src": [
+   "https://www.showboxpresents.com/plan-your-visit/frequently-asked-questions",
+   "https://www.seattlemet.com/bars/showbox-sodo"
+  ]
  }
 }
