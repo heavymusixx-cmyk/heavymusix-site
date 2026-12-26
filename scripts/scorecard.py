@@ -46,8 +46,23 @@ def email_subscribers():
     lst = next((l for l in lists if l.get("name", "").strip().lower() == LIST_NAME.lower()), None)
     if not lst:
         return 0
-    n = lst.get("uniqueSubscribers")   # people who still get the email; the total also counts those who left
-    return n if n is not None else (lst.get("totalSubscribers") or 0)
+    # The list's own totals keep counting people who unsubscribed, so count who can still get the email (Dec 26, 2026).
+    n, off = 0, 0
+    try:
+        while True:
+            r = urllib.request.Request(f"https://api.brevo.com/v3/contacts/lists/{lst['id']}/contacts?limit=500&offset={off}",
+                                       headers={"api-key": key, "accept": "application/json"})
+            with urllib.request.urlopen(r, timeout=30) as x:
+                cs = json.load(x).get("contacts", [])
+            n += sum(not c.get("emailBlacklisted") for c in cs)
+            off += len(cs)
+            if len(cs) < 500:
+                break
+    except Exception as e:
+        print("email list:", str(e)[:120])
+        return None
+    print("fan email: on the list", off, "| still get it", n)
+    return n
 
 
 def post_type(text):
