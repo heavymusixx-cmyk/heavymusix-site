@@ -39,4 +39,15 @@ jobs:
               raise SystemExit("Missing on the key: " + ", ".join(sorted(need - set(d.get("scopes", [])))))
           ig = get(me.get("id") or "me", fields="instagram_business_account{id,username},connected_instagram_account{id,username}")
           print("Instagram linked to the Page:", ig.get("instagram_business_account") or ig.get("connected_instagram_account") or "none", "| error:", (ig.get("error") or {}).get("message"))
+          # Dec 26, 2026: robot posts were hidden from the public. Which app, and how the post looks to us vs. a stranger.
+          print("App:", d.get("application"), "| id:", d.get("app_id"))
+          a = get(str(d.get("app_id")), fields="id,name,link,privacy_policy_url,category"); print("App info:", a)
+          for pid in ("122099393559589764", "122099645817589764", "122107302375589764"):
+              x = get(me["id"] + "_" + pid, fields="is_published,is_hidden,timeline_visibility,privacy{value,description},application{name},status_type"); print(pid, x)
+              for h in (f"https://www.facebook.com/{me['id']}/posts/{pid}", f"https://www.facebook.com/122100552981589764/posts/{pid}"):
+                  try:
+                      rq = urllib.request.Request("https://www.facebook.com/plugins/post.php?href=" + urllib.parse.quote(h, safe=""), headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"})
+                      b = urllib.request.urlopen(rq, timeout=30).read().decode("utf8", "replace")
+                      print("  stranger view:", len(b), "HeavyMusix" in b, "no longer available" in b)
+                  except Exception as e: print("  stranger view error", e)
           PY
