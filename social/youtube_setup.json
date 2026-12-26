@@ -37,16 +37,17 @@
  "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
  "home_page": {
   "done": [
-   "home page: radio row at the top"
+   "channel description updated"
   ],
   "errors": [],
   "home_before": [
    [
-    "singleplaylist",
+    "multipleplaylists",
     0,
-    "",
+    "\u25b6 Listen now: free metal radio, 24/7",
     [
-     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
+     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+     "PLPuSDtpj-iEY"
     ]
    ],
    [
@@ -74,16 +75,8 @@
     []
    ],
    [
-    "singleplaylist",
-    5,
-    "",
-    [
-     "PLPuSDtpj-iEY"
-    ]
-   ],
-   [
     "channelsectiontypeundefined",
-    6,
+    5,
     "",
     []
    ]
