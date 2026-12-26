@@ -3,7 +3,8 @@ Why: Shorts get views but almost no subscribers (10 from 8,191 views). A story o
 description links can be tapped, and Shorts can point to it. No voice, no photos: our own drawings and on-screen words,
 filmed frame by frame from scripts/stories/<name>.html, with our two licensed tracks.
 
-Usage: python3 scripts/yt_story.py NAME [--upload] [--out FILE]   (needs playwright + ffmpeg; --upload needs YT_TOKEN)
+Usage: python3 scripts/yt_story.py NAME [--upload | --thumb] [--out FILE]   (--thumb: only set the cover picture of a posted story)
+        (needs playwright + ffmpeg; --upload needs YT_TOKEN)
 Facts and sources live in scripts/stories/<name>.json. A story already in social/posted.json is never uploaded twice.
 """
 import json, os, subprocess, sys
@@ -38,15 +39,41 @@ def film(job):
     return out
 
 
+def cover(name, path):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b, pg = page_for(p, name, "?thumb")
+        pg.screenshot(path=path, type="jpeg", quality=92)
+        b.close()
+
+
+def youtube():
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    from googleapiclient.discovery import build as gbuild
+    creds = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN"]), ["https://www.googleapis.com/auth/youtube"])
+    if not creds.valid:
+        creds.refresh(Request())
+    return gbuild("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def set_cover(yt, key, path, pic):
+    from googleapiclient.http import MediaFileUpload
+    posted = json.load(open(path, encoding="utf-8"))
+    vid = posted[key]["youtube"].split("v=")[1]
+    yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(pic, mimetype="image/jpeg")).execute()
+    posted[key]["cover"] = True
+    json.dump(posted, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print("Cover picture set")
+
+
 def build(name, out):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b, pg = page_for(p, name)
         total, info = pg.evaluate("TOTAL"), pg.evaluate("S.map((s,i)=>[AT[i],s[1],s[3].map(x=>Array.isArray(x)?x[1]:x)])")
         b.close()
-        b, pg = page_for(p, name, "?thumb")
-        pg.screenshot(path=out + ".jpg", type="jpeg", quality=92)
-        b.close()
+    cover(name, out + ".jpg")
     n = int(total * FPS)
     k = max(2, os.cpu_count() or 2)
     cuts = [n * i // k for i in range(k + 1)]
@@ -80,6 +107,12 @@ def main():
     out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join("/tmp", f"story-{name}.mp4")
     meta = json.load(open(os.path.join(ROOT, "scripts", "stories", name + ".json"), encoding="utf-8"))
     path, key = os.path.join(ROOT, "social", "posted.json"), f"story-{name}"
+    if "--thumb" in sys.argv:
+        e = json.load(open(path, encoding="utf-8")).get(key, {})
+        if not e.get("youtube") or e.get("cover"):
+            print("Nothing to do"); return
+        cover(name, out + ".jpg")
+        set_cover(youtube(), key, path, out + ".jpg"); return
     if "--upload" in sys.argv and json.load(open(path, encoding="utf-8")).get(key, {}).get("youtube"):
         print("Already on YouTube:", key); return
     total, info = build(name, out)
@@ -87,14 +120,8 @@ def main():
     print(f"Built {out} ({total:.0f} s)\n{meta['title']}\n\n{desc}")
     if "--upload" not in sys.argv:
         return
-    from google.oauth2.credentials import Credentials
-    from google.auth.transport.requests import Request
-    from googleapiclient.discovery import build as gbuild
     from googleapiclient.http import MediaFileUpload
-    creds = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN"]), ["https://www.googleapis.com/auth/youtube"])
-    if not creds.valid:
-        creds.refresh(Request())
-    yt = gbuild("youtube", "v3", credentials=creds, cache_discovery=False)
+    yt = youtube()
     body = {"snippet": {"title": meta["title"], "description": desc[:4900], "categoryId": "10", "tags": meta["tags"], "defaultLanguage": "en"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
     r = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(out, mimetype="video/mp4", resumable=True)).execute()
@@ -106,10 +133,9 @@ def main():
     json.dump(posted, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("Uploaded:", entry)
     try:
-        yt.thumbnails().set(videoId=r["id"], media_body=MediaFileUpload(out + ".jpg", mimetype="image/jpeg")).execute()
-        print("Thumbnail set")
+        set_cover(yt, key, path, out + ".jpg")
     except Exception as e:
-        print("::warning::Thumbnail not set:", str(e)[:300])
+        print("::warning::Cover picture not set (run again with --thumb after 1 AM Arizona, when YouTube's daily limit resets):", str(e)[:300])
 
 
 if __name__ == "__main__":
