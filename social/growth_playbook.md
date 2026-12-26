@@ -135,6 +135,11 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 - **100 listening hours a week, held a month:** only then our own stream and sponsors (plan A).
 
 ## This week
+- **Being found on Google (Dec 26, 2026).** A search for site:heavymusix.com showed about 11 of our 620 pages: no band page and
+  no city show page. Causes: the page list dated 436 pages "today" every day (Google ignores dates it can't trust), Bands and
+  News had no plain links, city titles had no year, city pages never went to Bing. All fixed (site_log). Google takes days to
+  weeks. **Check Jan 9 and Jan 23:** search site:heavymusix.com, site:heavymusix.com/bands/ and /metal-shows/ and write
+  the counts here. A new kind of page always gets a plain link from another page and an entry in the page list.
 
 Dec 26, 2026 (Heavy: "Why are we not posting more"): **a third Short, only for a famous band.** The 1:41 PM post also goes to YouTube when today has a famous band's moment the other two posts don't use (automatic; a hand-written afternoon queue entry opts in with `"third_short": true`). No filler Shorts: more posts only when the band's name can carry them. Lead with the name plus a surprising fact, never a bare year. Check Jan 9, 2027.
 **No anniversary? Tell a true story.** A famous band's surprising true story (two sources) works any day, so never let an evening fall back to a promo. Keep 7 days of evenings and at least 3 afternoons a week filled in queue.json (Dec 27-Jan 2 done Dec 26; Jan 3 on is next). Good shape: name, then the twist in under 45 letters.
