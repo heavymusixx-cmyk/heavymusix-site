@@ -44,6 +44,8 @@ The weekly back-office task keeps all three current. Claude is not a lawyer or t
 
 A robot saying "posted" or "done" is never proof. Every day the growth task opens our public pages signed out (YouTube, Facebook, Threads, Bluesky, TikTok, the site on a phone) and looks at the first frame of the newest video, then fixes what a stranger would find broken, invisible or weak, before Heavy has to ask. Anyone who changes a post, video or page checks it the same way: open the public result and look. Three misses led to this rule: Facebook hid every robot post for a week, every video opened on our logo instead of the band, and the radio was missing from our YouTube home page. 0 views on a platform means "find the fault", not "slow platform".
 
+**Also check, once a week or after any change (Dec 26, 2026):** the 24/7 playlist's own YouTube page (songs show, a famous song is first, name and first lines use words people search for) and whether it turns up for "best metal playlist". If the cloud browser says a song or playlist is unavailable, that browser is often the one being refused: confirm with the "Public view screenshots" workflow (a US computer, signed out) before calling it broken or telling Heavy. **Every lesson gets written down the same day:** a rule that lasts goes here, a test with its number and check date goes in social/growth_log.json. A lesson that is only in a chat is lost.
+
 ## Decision test (owner, Dec 20, 2026: "decisions are made by will they be beneficial to HeavyMusix and AZMusix")
 
 Every idea, change, post, message and robot decision must pass all of these before it happens (and check number 7 for money left on the table). If any answer is no, don't do it (or log why on the After-launch list):
