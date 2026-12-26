@@ -40,6 +40,10 @@ Claude owns the money groundwork: finding and reviewing money opportunities (Dec
 - **Road to Launch, "Money at launch"**: the offers, agreement terms for the attorney (Form 11) and the pay-first process.
 The weekly back-office task keeps all three current. Claude is not a lawyer or tax pro: legal and tax answers are confirmed by Heavy's attorney and tax pro before money moves.
 
+## Look like a stranger, every day (Heavy, Dec 26, 2026: "I shouldn't be asking you this stuff you should be doing it automatically")
+
+A robot saying "posted" or "done" is never proof. Every day the growth task opens our public pages signed out (YouTube, Facebook, Threads, Bluesky, TikTok, the site on a phone) and looks at the first frame of the newest video, then fixes what a stranger would find broken, invisible or weak, before Heavy has to ask. Anyone who changes a post, video or page checks it the same way: open the public result and look. Three misses led to this rule: Facebook hid every robot post for a week, every video opened on our logo instead of the band, and the radio was missing from our YouTube home page. 0 views on a platform means "find the fault", not "slow platform".
+
 ## Decision test (owner, Dec 20, 2026: "decisions are made by will they be beneficial to HeavyMusix and AZMusix")
 
 Every idea, change, post, message and robot decision must pass all of these before it happens (and check number 7 for money left on the table). If any answer is no, don't do it (or log why on the After-launch list):

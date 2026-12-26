@@ -135,6 +135,7 @@ Decision calendar (Heavy, Dec 25, 2026: "Keep moving forward but making decision
 - **100 listening hours a week, held a month:** only then our own stream and sponsors (plan A).
 
 ## This week
+- **Dec 26, 2026, 1:15 PM:** First frame rule: the band's name and the hook fill the top of the video from 0.0 seconds; our logo stays small until the end card. Before this, every video opened on our logo and an empty red screen, and Instagram Reels held people 3-4 of 12 seconds. Hooks that tease ("Back in Black never hit No. 1 in the US. This did.") beat plain facts in guides; our own test runs to Jan 2. The growth task now runs daily and starts with a signed-out look at every public page.
 - **Links: one job per post (Heavy asked, Dec 26, 2026).** A band story links to that band's page (Play is on top); a news post to the story;
   a shows post to the shows page; an email post to the sign-up. Never a pile of links in one post. Where links can't be tapped
   (Instagram, TikTok, YouTube Shorts) use words people can type: heavymusix.com, and **heavymusix.com/join** for the email.
