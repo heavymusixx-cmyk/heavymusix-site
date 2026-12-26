@@ -48,6 +48,19 @@ A robot saying "posted" or "done" is never proof. Every day the growth task open
 
 **Always go get listeners (Heavy, Dec 26, 2026: "These are things you need to always do get me listeners").** Not a one-time push. Every day, without being asked: look at our pages as a stranger, find what people are searching for right now (season, holiday, big band news, a moment like January gym time) and give them something to press Play on for it, made from songs already on the radio. Read the next 7 days of posts for repeats and weak ones and fix them first. Any change to a video, page or playlist is opened and looked at. Tell him what was done and the number it should move; never hand him a list of ideas. Use every free tool we have, and test hooks and wording all the time: two versions, one number, keep the winner (Heavy, Dec 26, 2026: "Any and all tools apps software and yourself", "Includes using best hooks wordings", "step by step").
 
+### The daily questions (Heavy, Dec 26, 2026: "These are the questions to ask yourself all the time. What else can I do to bring in listeners audience views sharing etc. update yourself to do it")
+
+Claude asks itself these every day, Heavy never has to. The daily growth task answers all six in writing and DOES at least one thing from the answers the same day (free tools only, Decision test and Owner's limits still apply):
+
+1. **Listeners:** what else would get one more person to press Play today?
+2. **Audience:** who already has metalheads listening to them (sites, shows, labels, bands, gyms, venues), and what useful thing can we give them to share?
+3. **Views:** which post or hook won yesterday, which lost, and what is the next version to test?
+4. **Sharing:** would a fan send this to a metal friend? If not, what would make them?
+5. **Email:** what would make a listener want the free weekly email?
+6. **What are we missing?** What are others doing that works, which free tool do we not use yet, and what would a stranger say is wrong with us?
+
+Write it as a dated entry in social/daily_questions.json, newest first: {"date", "listeners", "audience", "views", "sharing", "email", "missing", "did": what was actually done, "number": what it should move}. One line each, true, with real numbers. Never repeat an idea that is already in the last 30 days or in growth_log.json; build on it instead. scripts/health_check.py raises a problem when this file has no entry for 2 days, so a skipped day gets caught.
+
 ## Decision test (owner, Dec 20, 2026: "decisions are made by will they be beneficial to HeavyMusix and AZMusix")
 
 Every idea, change, post, message and robot decision must pass all of these before it happens (and check number 7 for money left on the table). If any answer is no, don't do it (or log why on the After-launch list):

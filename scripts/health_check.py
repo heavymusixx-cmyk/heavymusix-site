@@ -255,6 +255,15 @@ try:
 except (FileNotFoundError, ValueError):
     notes.append("Post views not available here, so the 'can anyone see it' check was skipped.")
 
+# 9d. Did Claude ask itself the daily questions? (Heavy, Dec 26, 2026; "The daily questions" in CLAUDE.md)
+try:
+    _dq = max(x["date"] for x in json.load(open("social/daily_questions.json", encoding="utf-8")))
+    _gap = (datetime.date.today() - datetime.date.fromisoformat(_dq)).days
+    if _gap > 2:
+        problems.append(f"The daily growth questions were last answered on {_dq}. The daily growth task was skipped or stopped: run it and see why.")
+except (FileNotFoundError, ValueError, KeyError):
+    problems.append("social/daily_questions.json is missing or broken: the daily growth questions are not being answered.")
+
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",
