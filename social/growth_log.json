@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Band page notes doubled to up to 8 a day; bands with only label, PR or booking contacts are back in play.",
+  "why": "A band sharing its page is the one outreach that has worked (Savage Lands, 1 of 16)",
+  "numbers": "16 written, 1 shared, 170 left",
+  "check_next": "Jan 9, 2027: notes sent, bands that shared, visits from band shares and Instagram",
+  "undo": "Put 4 back in CLAUDE.md"
+ },
+ {
+  "date": "2026-12-26",
   "change": "The 'today' link in history posts opens the top of the home page, where Listen free is, instead of jumping halfway down past it.",
   "why": "Visitors come but don't press Play (0-2 listeners a day); the AC/DC post sent people past the button",
   "numbers": "Before: 0-2 listeners a day, 2 home-hero play taps on the best day",

@@ -1,5 +1,5 @@
 {
- "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel.",
+ "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share.",
  "sent": [
   {
    "band": "NERVOSA",
@@ -163,12 +163,6 @@
    "why": "Bandcamp contact form only"
   },
   {
-   "band": "Narcotic Wasteland",
-   "slug": "narcotic-wasteland",
-   "checked": "2026-12-21",
-   "why": "Only PR and booking-agent addresses published"
-  },
-  {
    "band": "Fusion Bomb",
    "slug": "fusion-bomb",
    "checked": "2026-12-21",
@@ -193,12 +187,6 @@
    "why": "Bandcamp contact form only"
   },
   {
-   "band": "Nuclear Remains",
-   "slug": "nuclear-remains",
-   "checked": "2026-12-22",
-   "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email"
-  },
-  {
    "band": "Imperium",
    "slug": "imperium",
    "checked": "2026-12-22",
@@ -211,34 +199,10 @@
    "why": "Bandcamp contact form only"
   },
   {
-   "band": "Konvent",
-   "slug": "konvent",
-   "checked": "2026-12-22",
-   "why": "Bandcamp contact form only; label-run otherwise"
-  },
-  {
-   "band": "Chained Saint",
-   "slug": "chained-saint",
-   "checked": "2026-12-22",
-   "why": "No band email found on its pages; only third-party booking listings"
-  },
-  {
    "band": "Crowquill",
    "slug": "crowquill",
    "checked": "2026-12-22",
    "why": "No official site or published email found"
-  },
-  {
-   "band": "Vomitory",
-   "slug": "vomitory",
-   "checked": "2026-12-22",
-   "why": "Own site lists only label, agent and management addresses"
-  },
-  {
-   "band": "Ladrones",
-   "slug": "ladrones",
-   "checked": "2026-12-22",
-   "why": "Own site lists only management and booking companies"
   },
   {
    "band": "Flotsam and Jetsam",
@@ -301,12 +265,6 @@
    "why": "No email on own site"
   },
   {
-   "band": "Mental Cruelty",
-   "slug": "mental-cruelty",
-   "checked": "2026-12-24",
-   "why": "Own site lists only management, booking agent and PR addresses"
-  },
-  {
    "band": "Inception",
    "slug": "inception",
    "checked": "2026-12-24",
@@ -341,12 +299,6 @@
    "slug": "necrot",
    "checked": "2026-12-24",
    "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Justifications",
-   "slug": "justifications",
-   "checked": "2026-12-24",
-   "why": "Only a booking agent found"
   },
   {
    "band": "Crucifyce",
@@ -397,5 +349,55 @@
    "why": "angelusapatrida.com about page shows no email; home page not reachable from here"
   }
  ],
- "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first."
+ "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
+ "retry": [
+  {
+   "band": "Narcotic Wasteland",
+   "slug": "narcotic-wasteland",
+   "why": "Only PR and booking-agent addresses published",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Nuclear Remains",
+   "slug": "nuclear-remains",
+   "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Konvent",
+   "slug": "konvent",
+   "why": "Bandcamp contact form only; label-run otherwise",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Chained Saint",
+   "slug": "chained-saint",
+   "why": "No band email found on its pages; only third-party booking listings",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Vomitory",
+   "slug": "vomitory",
+   "why": "Own site lists only label, agent and management addresses",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Ladrones",
+   "slug": "ladrones",
+   "why": "Own site lists only management and booking companies",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Mental Cruelty",
+   "slug": "mental-cruelty",
+   "why": "Own site lists only management, booking agent and PR addresses",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  },
+  {
+   "band": "Justifications",
+   "slug": "justifications",
+   "why": "Only a booking agent found",
+   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+  }
+ ]
 }
