@@ -24,15 +24,17 @@
    "from": "Heavy (sent a 'best booking agencies' list: \"Lists like this going to a band specific newsletter is good right?\")",
    "status": "open",
    "topics": [
-    "Booking agents: when a band is ready for one, what they look for, and what to have in place first",
-    "What an agent normally takes, what they do for it, and warning signs (fees up front)",
-    "How to find the right agent: look up who books the bands just ahead of you, not a 'top 10' list",
     "Booking your own shows until then: who to write to at a club, and what to put in the message"
    ],
    "background": [
     "https://www.buzz-music.com/post/the-best-independent-booking-agencies-of-2026 (gives no reason for its ranking: don't copy or rank)",
     "https://tkoco.com/roster"
-   ]
+   ],
+   "done": {
+    "when a band is ready, finding the right agent": "b17",
+    "what an agent takes, warning signs": "b18",
+    "the list": "band-kit.html#agencies"
+   }
   }
  ]
 }

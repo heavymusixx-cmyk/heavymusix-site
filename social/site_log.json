@@ -2,6 +2,16 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "band-kit.html: new part 'Agencies that book metal', our own list of 8, each checked on its own site (show/agencies.json)",
+   "newsletter.html: the band bullet now mentions the list",
+   "2 new band tips: when you are ready for an agent (b17), never pay one up front (b18)"
+  ],
+  "why": "Heavy: 'Yes our own list'. Good for bands (saves writing to the wrong agencies), fans (more tours) and us (a reason to join the email). Existing design only. Number: email sign-ups, from 0, check Jan 9, 2027.",
+  "undo": "Remove the agencies section from band-kit.html, the end of the newsletter bullet, and tips b17 and b18"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "13 robots now try their save up to 5 times when another robot saves at the same second",
    "The on-time helper starts all six daily posts, not just two",
    "CLAUDE.md: one list of today's settings that wins over older wording in the scheduled tasks"

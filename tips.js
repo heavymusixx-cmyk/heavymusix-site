@@ -244,6 +244,12 @@ var TIPS = [
    src:"U.S. Customs and Border Protection (ATA carnet FAQs), USCIB"},
   {id:"r14", cat:"run", added:"2026-12-25", title:"Make touring and a day job work together",
    text:"Most bands tour with jobs at home. Put tour dates on the shared calendar months out and ask for time off as soon as a date is confirmed, not the week before. Keep a list of who covers whose shifts. Build income that doesn't need you on the road, like online merch and fan memberships, so the band still earns between runs."},
+  {id:"b17", cat:"shows", added:"2026-12-26", title:"Know when you're ready for a booking agent",
+   text:"Agents grow demand you already have; they rarely create it. Get there first: a tight set, regular shows, rooms you can fill at home, and offers coming in faster than you can answer. Then look up who books the bands one step ahead of you and send a short, personal note with a live video and your ticket numbers.",
+   src:"iMusician (Booking agents for bands), Ditto Music (How to find a booking agent)"},
+  {id:"b18", cat:"shows", added:"2026-12-26", title:"Don't pay a booking agent up front",
+   text:"A real agent gets paid when you do: usually 10% to 15% of the show money. A sign-up fee, a monthly fee or a promise of guaranteed shows is a warning sign. Get it in writing: the percentage, whether it comes off the top or after costs, and that merch isn't included.",
+   src:"iMusician, Booking-Agent.io, Ditto Music"}
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
