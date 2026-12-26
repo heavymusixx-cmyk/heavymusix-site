@@ -138,18 +138,20 @@ HIST_KICK = {"Born": "Born on this day", "Album": "Released on this day", "Died"
 
 
 # Names nearly every metalhead knows, on top of the bands on the radio (used only to choose which moment to post).
-# Metal only (Heavy, Dec 26, 2026: "AC/DC is not metal"): no hard rock names we don't play on the radio.
+# Hard rock names are fine in news and history posts, never on the radio (Heavy, Dec 26, 2026: "I'm fine for news posts but not radio").
+# They score one point under a metal band, so metal wins when both have a moment that day.
 BIG_NAMES = ("Metallica", "Iron Maiden", "Judas Priest", "Black Sabbath", "Ozzy", "Slayer", "Megadeth", "Anthrax", "Motörhead", "Dio",
-             "Slipknot", "Korn", "Tool", "Rammstein", "Sepultura", 
+             "Slipknot", "Korn", "Tool", "Rammstein", "Sepultura",
              "System Of A Down", "Testament", "Exodus", "Lamb of God", "Gojira", "Mastodon",
              "Kreator", "Destruction", "Opeth", "Cannibal Corpse", "Deftones", "Meshuggah", "Dream Theater", "Helloween", "Manowar", "Venom")
+HARD_ROCK = ("AC/DC", "Guns N' Roses", "Mötley Crüe", "Alice Cooper", "Rage Against The Machine", "Faith No More")
 
 
 def _hist_score(h, day):
     """Which moment stops people (Dec 22, 2026): our one breakout Short was a famous band. Famous name first, then a round
     anniversary, then an album or live moment over a birthday."""
     text, years = h["text"], day.year - h["year"]
-    s = 4 if any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in BIG_NAMES) else 2 if h.get("band") else 0
+    s = 4 if any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in BIG_NAMES) else 3 if any(n in text for n in HARD_ROCK) else 2 if h.get("band") else 0
     s += 3 if years % 10 == 0 else 1 if years % 5 == 0 else 0
     s += 1 if h.get("type") in ("Album", "Event") else 0
     if h.get("type") in ("Died", "Remembering") or re.search(r"overdos|suicid|killed|murder|shot dead", text, re.I):
@@ -181,7 +183,7 @@ def _history(day, question=False, skip=""):
     # videos opened on a bare year like "1956", while our breakout Short led with the band's name).
     # Only a band the moment is really about counts: named in the first sentence, or a birthday tagged with its band.
     first = first_sentence(h["text"]).rstrip(".")
-    star = next((n for n in BIG_NAMES if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", first)), "")
+    star = next((n for n in BIG_NAMES + HARD_ROCK if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", first)), "")
     kick, big = HIST_KICK.get(h.get("type"), "On this day"), str(h["year"])
     whole = first.count('"') % 2 == 0 and not re.search(r"\b(No|Inc|St|Jr|Mr|Dr|vs|feat)$", first)   # not cut at "No." or "Inc."
     if not died and h.get("type") == "Born" and h.get("band"):

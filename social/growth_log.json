@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-12-26",
-  "change": "Posts no longer favor hard rock names (AC/DC, Guns N' Roses, Mötley Crüe, Alice Cooper, Rage Against The Machine, Faith No More).",
-  "why": "Heavy: AC/DC is not metal. None of the six is on our radio, so a viewer who came could not hear them.",
-  "undo": "Put the names back in BIG_NAMES in scripts/social_plan.py",
+  "change": "Hard rock names (AC/DC, Guns N' Roses, Mötley Crüe, Alice Cooper, Rage Against The Machine, Faith No More) stay in news and history posts, one point under metal bands, and are blocked from the radio.",
+  "why": "Heavy: \"I'm fine for news posts but not radio.\" None of them is on the radio today.",
+  "undo": "Edit HARD_ROCK in scripts/social_plan.py and SKIP in rotator/auto_hits.py",
   "check_next": "2027-01-09"
  },
  {
