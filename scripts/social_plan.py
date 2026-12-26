@@ -438,7 +438,7 @@ def _hear(day, famous=False):
     k, b, songs = pool[(turn + (len(pool) // 2 if famous else 0)) % len(pool)]
     line = first_sentence(b["bio"])
     from urllib.parse import quote
-    return {"kicker": "Press play", "big": b["name"], "body": f"{songs} of their songs. Free. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
+    return {"kicker": b["name"], "big": f"{songs} songs. Free. Press play.", "body": "On HeavyMusix Radio, all day and all night. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
             "text": clip(line, 300), "ask": "Best song of theirs? 👇", "page": f"bands/{quote(k)}.html",
             "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS,
             "yt_title": f"{b['name']}: {songs} songs, free, press play", "third_short": b["name"] in BIG_NAMES}

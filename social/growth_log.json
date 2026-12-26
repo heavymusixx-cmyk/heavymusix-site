@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Every video now opens with the band's name and the hook, big, on the very first frame. Our logo waits small under the words and only fills the screen on the end card. Starts with the 1:41 PM AC/DC Short.",
+  "why": "The first frame was our logo on an empty red screen and the band's name was the smallest line. Instagram Reels were watched about 3-4 of 12 seconds; guides agree the first frame decides whether people swipe.",
+  "numbers": "Before: Instagram average watch 2.8-4.3 s on the four best Reels (123-165 views); YouTube known-band Shorts 1,053-1,386 views",
+  "check_next": "Jan 2, 2027: Instagram average watch time (goal 5 s) and views per known-band Short (goal over 1,390)",
+  "undo": "git revert 'Videos: hook on the first frame'"
+ },
+ {
+  "date": "2026-12-26",
   "change": "New YouTube Short about two days in three at 3:41 PM: 'press play' on a famous band (first: Meshuggah, Dec 27). Title says '<band>: N songs, free, press play'. If a morning has no story, a famous band runs instead of a plain promo.",
   "why": "Known-band Shorts get about 1,050-1,390 views, promos 8-55, but none of our Shorts ever asked people to listen",
   "numbers": "site listeners: 1, 2, 2, 0 on Dec 22-25",

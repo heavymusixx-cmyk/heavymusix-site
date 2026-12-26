@@ -91,30 +91,35 @@ def make(out, kicker, big, body, music=None, start=0.0):
     glow.paste(Image.new("RGBA", logo.size, C.RED + (255,)), (lx, ly), logo.split()[3])
     glow = glow.filter(ImageFilter.GaussianBlur(26))
     d0 = ImageDraw.Draw(Image.new("RGB", (W, H)))
-    # kicker pill
-    kf = C._font(C.METAL, 54)
+    # Hook on frame one (Dec 26, 2026). The first frame used to be our logo on an empty red screen and the band's name was the
+    # smallest line; on Instagram people left after 3-4 of 12 seconds. Now the band and the hook fill the top from the very
+    # first frame and our logo waits, small, under the words until the end card.
+    ks = 132
+    while ks > 60 and d0.textlength(kicker.upper(), font=C._font(C.METAL, ks)) > W - 140:
+        ks -= 6
+    kf = C._font(C.METAL, ks)
     kw = d0.textlength(kicker.upper(), font=kf)
-    ky = ly + logo.height + 90
+    ky = 330
+    sw = 400
+    small = logo.resize((sw, int(logo.height * sw / logo.width)), Image.LANCZOS)
+    small_y = 1500 - small.height
 
     def kick(im):
         # A plain label with red rules on each side, not a filled pill: the pill looked like a button, and
         # tapping it only paused the video (owner, Dec 23, 2026: "it just stops the video ... we should remove").
         d = ImageDraw.Draw(im)
-        d.text((W / 2, ky + 2), kicker.upper(), font=kf, fill=(255, 255, 255), anchor="mm")
-        for x0, x1 in (((W - kw) / 2 - 130, (W - kw) / 2 - 30), ((W + kw) / 2 + 30, (W + kw) / 2 + 130)):
-            if x0 > 20 and x1 < W - 20:
-                d.rectangle([x0, ky - 2, x1, ky + 4], fill=C.RED)
-        d.rectangle([(W - kw) / 2, ky + 40, (W + kw) / 2, ky + 46], fill=C.RED)
+        d.text((W / 2, ky), kicker.upper(), font=kf, fill=(255, 70, 60), anchor="mm")
+        d.rectangle([W / 2 - 170, ky + ks * .62, W / 2 + 170, ky + ks * .62 + 7], fill=C.RED)
     kick_l = _layer(kick)
     # big line
-    size = 300 if len(big) <= 5 else 122
+    size = 300 if len(big) <= 5 else 150
     while size > 64:
         bf = C._font(C.METAL, size)
         blines = C._wrap(d0, big, bf, W - 120)
-        if len(blines) <= (1 if len(big) <= 5 else 4):
+        if len(blines) <= (1 if len(big) <= 5 else 3) or (size <= 104 and len(blines) <= 4):
             break
         size -= 8
-    by0 = ky + 100 + size * 0.6
+    by0 = ky + ks * .62 + 60 + size * 0.6
 
     def bigl(im):
         y = by0
@@ -122,12 +127,13 @@ def make(out, kicker, big, body, music=None, start=0.0):
             C._glow_text(im, (W / 2, y), ln, bf, C.CREAM, C.RED, blur=18)
             y += size * 1.02
     big_l = _layer(bigl)
+    hook_l = Image.alpha_composite(kick_l, big_l)
     body_top = by0 + len(blines) * size * 1.02 + 10
-    fs = 52
+    fs = 58
     while fs > 34:
         tf = C._font(C.BOLD, fs)
         blocks = [C._wrap(d0, part, tf, W - 150) for part in beats(body)[0]]
-        if sum(len(b) * fs * 1.3 + fs * .55 for b in blocks) <= 1500 - body_top:
+        if sum(len(b) * fs * 1.3 + fs * .55 for b in blocks) <= small_y - 40 - body_top:
             break
         fs -= 2
 
@@ -145,8 +151,8 @@ def make(out, kicker, big, body, music=None, start=0.0):
     def footl(im):
         ImageDraw.Draw(im).text((W / 2, 1545), "Free metal radio  ·  heavymusix.com", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
     foot_l = _layer(footl)
-    if y0 > 1512:
-        print(f"WARNING: the words run {int(y0 - 1512)} px too low: shorten the text ({kicker}: {big})")
+    if y0 > small_y - 20:
+        print(f"WARNING: the words run {int(y0 - small_y + 20)} px too low: shorten the text ({kicker}: {big})")
 
     def endl(im):
         d = ImageDraw.Draw(im)
@@ -176,23 +182,18 @@ def make(out, kicker, big, body, music=None, start=0.0):
         fr.alpha_composite(front)
         g = glow.copy()
         g.putalpha(g.split()[3].point(lambda v, k=0.75 + 0.25 * math.sin(t * 3): int(v * k)))
-        lo = _ease(t / 0.3)   # hook first (owner, Dec 19, 2026: 50% skipped in the first 3 s): everything is on screen by 0.6 s
-        fr.alpha_composite(g)
-        fr.alpha_composite(logo, (lx, int(ly - 60 * (1 - lo))))
+        if t >= END - 0.15:   # the big logo belongs to the end card
+            fr.alpha_composite(g)
+            fr.alpha_composite(logo, (lx, ly))
         if t < END:
-            k = _ease((t - 0.05) / 0.2)
-            if k > 0:
-                kl = kick_l if k >= 1 else kick_l.resize((W, H)).copy()
-                if k < 1:
-                    kl.putalpha(kl.split()[3].point(lambda v, k=k: int(v * k)))
-                fr.alpha_composite(kl)
-            k = _ease((t - 0.1) / 0.25)
-            if k > 0:
-                tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-                tmp.alpha_composite(big_l, (0, int(80 * (1 - k))))
-                if k < 1:
-                    tmp.putalpha(tmp.split()[3].point(lambda v, k=k: int(v * k)))
-                fr.alpha_composite(tmp)
+            hook = hook_l
+            if t < 0.35:   # lands with a small punch, but is readable from frame one
+                z = 1 + 0.07 * (1 - _ease(t / 0.35))
+                big_im = hook_l.resize((int(W * z), int(H * z)), Image.BILINEAR)
+                x0, y0c = (big_im.width - W) // 2, int((big_im.height - H) * 0.25)
+                hook = big_im.crop((x0, y0c, x0 + W, y0c + H))
+            fr.alpha_composite(hook)
+            fr.alpha_composite(small, ((W - sw) // 2, small_y))
             for bl, at in zip(body_ls, times):
                 k = _ease((t - at) / 0.35)
                 if k > 0:
@@ -210,8 +211,6 @@ def make(out, kicker, big, body, music=None, start=0.0):
                 e.putalpha(e.split()[3].point(lambda v, k=k: int(v * k)))
             fr.alpha_composite(e)
         out_fr = fr.convert("RGB")
-        if t < 0.15:   # red flash on the first hit
-            out_fr = Image.blend(out_fr, Image.new("RGB", (W, H), (200, 20, 30)), 0.4 * (1 - t / 0.15))
         p.stdin.write(out_fr.tobytes())
     p.stdin.close()
     if p.wait() != 0:
