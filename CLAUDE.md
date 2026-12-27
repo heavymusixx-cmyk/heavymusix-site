@@ -10,7 +10,7 @@ Scheduled tasks were written at different times. Where your own instructions say
 
 - **Posts:** six a day (8:41 AM, 11:41 AM, 1:41, 3:41, 5:41 and 8:41 PM Arizona), not two. TikTok goes out through Buffer (the "TikTok refill" task); Heavy posts nothing by hand, so no more "TikTok pack" chores for him.
 - **Band page notes:** up to 8 a day by email (not 4), sent without asking. Read "retry" in social/band_notes.json first. The weekend kit and the social manager check social/band_notes.json before naming a band, so nobody is written to twice.
-- **Media notes:** up to 4 a day, plus up to 3 venues a day anywhere in the world.
+- **Media notes:** up to 4 a day, plus up to 3 venues a day anywhere in the world. **Christian metal lane (Heavy, Dec 27, 2026: "Yes"):** at most one of the 4 media notes a day may go to a Christian metal outlet (magazine, site, podcast, radio); same pitch and rules as any outlet, never faith messages of our own and never calling HeavyMusix a Christian site (it stays the hub for every metalhead). Details: the "Christian metal media (lane)" target in social/media_outreach.json.
 - **Listings:** at least one new free place a day (social/places.json).
 - **Guest pitches:** on hold until Heavy says he is ready. Pitch the site.
 - **Pantera and Down:** play and are covered like any band; no content about Phil himself.
