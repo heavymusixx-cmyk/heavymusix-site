@@ -1,0 +1,15 @@
+name: Sign-up form test
+
+# Is the fan email form taking sign-ups the way our pages send them? Sends a deliberately broken email address, so nobody is
+# ever added and no email goes out; the answer shows which boxes the form insists on (Heavy, Dec 26, 2026).
+on:
+  workflow_dispatch: {}
+  push:
+    paths: [".github/workflows/signup-test.yml", "scripts/signup_test.py"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/signup_test.py
