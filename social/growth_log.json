@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-26",
-  "change": "'Let's make metal fair' posts: five 'them / us' promos join the site promo rotation (write-ups, airplay, contracts, courses, accounts); the Jan 13 evening post uses the same style on Instagram and YouTube",
-  "why": "Heavy: 'promote what's free', 'us vs them'. Our plain promos get 8-55 views, so this is also a hook test.",
+  "change": "'Let's make metal fair' posts: five promos on what we give free (band page, fair airplay, deal calculator, band tips, no account); Jan 13 evening post uses the same idea on Instagram and YouTube",
+  "why": "Heavy: 'promote what's free', then 'Not directly attacking just why we are better' (first version compared us to others; rewritten before any went out)",
   "undo": "git revert this commit",
-  "check_next": "2027-01-23: views and replies per them/us promo vs. the other promos"
+  "check_next": "2027-01-23: views and replies per fair-metal promo vs. the other promos"
  },
  {
   "date": "2026-12-26",

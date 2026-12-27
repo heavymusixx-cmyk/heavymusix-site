@@ -398,30 +398,30 @@ def _site_promos():
             "body": "Every band has a page: songs, albums in order, tour dates when they're touring. Press play, free.",
             "hook": f"🤘 {n} METAL BANDS. ONE PRESS EACH.", "text": f"{n} bands on HeavyMusix, each with its own page: their songs, albums in order, and tour dates when they're touring. Press play and hear them. Free, no sign-up.",
             "ask": "Which band do you look up first? 👇", "page": "bands.html", "more": "Find your band on heavymusix.com", "tags": TAGS})
-    # Them and us (Heavy, Dec 26, 2026: "Promote us example let's make things fair", "We need to promote what's free and how we are
-    # going to help you", "Us vs them"). Rules: "they" is the usual way of doing things, never a named page, club, label or app;
-    # every "us" line must be something people can use today; no ad claims (YouTube can play ads on our radio).
+    # Let's make metal fair (Heavy, Dec 26, 2026: "We need to promote what's free and how we are going to help you", then "Not directly
+    # attacking just why we are better"). Only what WE do and why it's good for bands and fans: no "they", no comparison, no digs.
+    # Every line must be something people can use today; no ad claims (YouTube can play ads on our radio).
     fair = "#MakeMetalFair "
-    out.append({"kicker": "Let's make metal fair", "big": "They charge bands for a write-up. We don't.",
-            "body": "Some pages sell bands an article and a few posts. Bands we play get their own page, free. We pick for the music.",
-            "hook": "⚖️ THEY CHARGE BANDS FOR THIS. WE DON'T. ⚖️", "text": "THEM: pay us and we'll write about your band.\nUS: every band page is free. Bio, albums, tour dates and songs to play.\n\nWe pick bands for the music. Nobody can buy a spot.",
-            "ask": "What have you been asked to pay for? No names 👇", "page": "submit.html", "more": "Everything we do for bands: heavymusix.com/submit", "tags": fair + TAGS + " #bandlife"})
-    out.append({"kicker": "Let's make metal fair", "big": "They sell the spot. We never will.",
-            "body": "Paid playlist spots and guaranteed streams can get a song in trouble. On our radio, nobody can buy airplay.",
-            "hook": "⚖️ THEY SELL AIRPLAY. WE NEVER WILL. ⚖️", "text": "THEM: guaranteed streams and playlist spots, for a fee. That breaks Spotify's rules and can cost a band its royalties.\nUS: no band pays to be on HeavyMusix Radio. Not one. Not ever.",
-            "ask": "Which band deserves more airplay? 👇", "page": "", "more": "Hear bands that earned it, free: heavymusix.com", "tags": fair + TAGS + " #metalradio"})
-    out.append({"kicker": "Let's make metal fair", "big": "They hand you a contract. We hand you a calculator.",
-            "body": "Put in the numbers before you sign and see who really gets paid. Free, nothing saved.",
-            "hook": "⚖️ GOT OFFERED A DEAL? CHECK IT FIRST ⚖️", "text": "THEM: sign here.\nUS: put the numbers in our free Fair Deal calculator first and see who really gets paid. It's education, not legal advice.",
-            "ask": "Worst deal you ever heard of? No names 👇", "page": "fair-deal.html", "more": "Free on heavymusix.com", "tags": fair + TAGS + " #bandlife #musicbusiness"})
-    out.append({"kicker": "Let's make metal fair", "big": "They sell the course. Ours is free.",
-            "body": "Every tip we've posted on booking, money, merch and deals, in one place. It comes with the free Tuesday email.",
-            "hook": "⚖️ THEY SELL THIS AS A COURSE. OURS IS FREE. ⚖️", "text": "THEM: learn the music business for a price.\nUS: the whole Band Survival Kit, free. Every booking, money, merch and deal tip we've posted, in one place you can print. It comes with the free Tuesday email.",
+    out.append({"kicker": "Let's make metal fair", "big": "Every band we play gets its own page. Free.",
+            "body": "Bio, albums in order, tour dates and songs to play. We pick for the music. Bands never pay.",
+            "hook": "🤘 YOUR MUSIC. YOUR PAGE. NO BILL. 🤘", "text": "When we play a band, we build it a page: bio, albums in order, tour dates and songs to play.\n\nIt's free, because the music earned it. Bands never pay to be here.",
+            "ask": "Which band should more people know about? 👇", "page": "bands.html", "more": "Meet the bands on heavymusix.com", "tags": fair + TAGS + " #bandlife"})
+    out.append({"kicker": "Let's make metal fair", "big": "Every song here earned its spot",
+            "body": "HeavyMusix Radio picks for the music. New bands play right next to the legends.",
+            "hook": "🤘 PICKED FOR THE MUSIC. NOTHING ELSE. 🤘", "text": "Every song on HeavyMusix Radio is there because it's good metal. New bands play right next to the legends, and no band pays to be heard. Ever.",
+            "ask": "Which band deserves more airplay? 👇", "page": "", "more": "Press play free: heavymusix.com", "tags": fair + TAGS + " #metalradio"})
+    out.append({"kicker": "Let's make metal fair", "big": "Know who gets paid before you sign",
+            "body": "Put the numbers in our Fair Deal calculator and see the split in plain words. Free, nothing saved.",
+            "hook": "🤘 BANDS: KNOW YOUR NUMBERS FIRST 🤘", "text": "Got an offer? Put the numbers in our free Fair Deal calculator and see who gets paid what, in plain words. It's education, not legal advice.",
+            "ask": "What do you wish you knew before your first deal? 👇", "page": "fair-deal.html", "more": "Free on heavymusix.com", "tags": fair + TAGS + " #bandlife #musicbusiness"})
+    out.append({"kicker": "Let's make metal fair", "big": "Everything we know about the business. Free.",
+            "body": "Every tip we've posted on booking, money, merch and deals, in one place. It comes with the Tuesday email.",
+            "hook": "🤘 BANDS: THIS IS YOURS. FREE. 🤘", "text": "The Band Survival Kit: every booking, money, merch and deal tip we've posted, in one place you can print. It comes with the free Tuesday email.\n\nWhen bands know the business, everybody in metal wins.",
             "ask": "What's the hardest part of running a band? 👇", "page": "newsletter.html", "more": "Get it free on heavymusix.com", "tags": fair + TAGS + " #bandlife"})
-    out.append({"kicker": "Metal, no strings", "big": "They want your card. We want you to press play.",
+    out.append({"kicker": "Metal, no strings", "big": "Just press play",
             "body": "No account. No card. No app to install. Metal radio, shows near you and news, free.",
-            "hook": "🤘 NO ACCOUNT. NO CARD. JUST METAL. 🤘", "text": "THEM: make an account, start a trial, add a card.\nUS: press play.\n\nMetal radio, shows near you and news, all in one place. Free.",
-            "ask": "How many music apps are you paying for? 👇", "page": "", "more": "Press play at heavymusix.com", "tags": TAGS + " #metalradio"})
+            "hook": "🤘 NO ACCOUNT. NO CARD. JUST METAL. 🤘", "text": "Metal radio, shows near you and news, all in one place. Free, with nothing to sign up for. Just press play.",
+            "ask": "What are you playing first? 👇", "page": "", "more": "Press play at heavymusix.com", "tags": TAGS + " #metalradio"})
     return out
 
 
