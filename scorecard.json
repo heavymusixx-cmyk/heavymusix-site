@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 15:01 Arizona",
+ "updated": "2026-12-27 15:06 Arizona",
  "summary": {
   "visitors_last_7_days": 140,
   "listening_hours_last_7_days": 0,
@@ -43,8 +43,8 @@
     "vs_7d": 8
    },
    "youtube_views": {
-    "now": 8191,
-    "vs_7d": 6863
+    "now": 9733,
+    "vs_7d": 8405
    },
    "youtube_radio_views": {
     "now": 4811
@@ -69,23 +69,23 @@
   "working_last_14_days": {
    "platform:instagram": {
     "posts": 20,
-    "views": 1609,
+    "views": 1610,
     "interactions": 74,
     "views_per_post": 80.5,
     "interactions_per_post": 3.7
    },
    "type:news": {
     "posts": 54,
-    "views": 1666,
+    "views": 1667,
     "interactions": 83,
     "views_per_post": 30.9,
     "interactions_per_post": 1.54
    },
    "type:promo": {
     "posts": 6,
-    "views": 87,
+    "views": 88,
     "interactions": 1,
-    "views_per_post": 14.5,
+    "views_per_post": 14.7,
     "interactions_per_post": 0.17
    },
    "type:shows": {
@@ -118,9 +118,9 @@
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 79,
+    "views": 80,
     "interactions": 19,
-    "views_per_post": 2.6,
+    "views_per_post": 2.7,
     "interactions_per_post": 0.63
    },
    "type:tips": {
@@ -134,7 +134,7 @@
   "top_posts_last_14_days": [
    {
     "platform": "instagram",
-    "views": 703,
+    "views": 704,
     "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡ Bloodstain form",
     "link": "https://www.instagram.com/reel/Dhas7feBCkw/"
    },
@@ -296,7 +296,7 @@
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 13,
-   "youtube_views": 8191,
+   "youtube_views": 9733,
    "youtube_radio_views": 4811,
    "email_subscribers": 0,
    "signup_clicks_yesterday": 0,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:01+00:00",
+ "updated": "2026-12-27T22:06+00:00",
  "accounts": {
   "instagram": {
    "followers": 20,
@@ -13,6 +13,9 @@
    "followers": 0
   },
   "youtube": {
+   "subscribers": 13,
+   "views": 9733,
+   "videos": 19,
    "radio_playlist_views": 4811,
    "radio_on_home_page": true
   }
@@ -20,8 +23,7 @@
  "errors": [
   "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
   "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
-  "youtube: The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>."
+  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
   {
@@ -36,7 +38,7 @@
    "shares": 0,
    "post_media_view": 13,
    "post_clicks": 0,
-   "post_video_views": 2
+   "post_video_views": 3
   },
   {
    "platform": "threads",
@@ -108,8 +110,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3437,
-   "ig_reels_video_view_total_time": 140924,
+   "ig_reels_avg_watch_time": 3313,
+   "ig_reels_video_view_total_time": 142481,
    "collabs": {
     "judaspriest": "Pending"
    }
@@ -311,7 +313,7 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 41,
    "comments": 1,
-   "views": 703,
+   "views": 704,
    "reach": 584,
    "shares": 2,
    "saved": 0,
