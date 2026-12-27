@@ -50,6 +50,9 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
 REVIEW_ONLY = {norm(b) for b in ("Slipknot", "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Deftones",
                                  "Nightwish", "In Flames", "Children Of Bodom")}
 REVIEW_MAX = 5
+# Titles that may cross Heavy's line (Dec 27, 2026: no Satan worship or Antichrist; horror, stories and questions are fine).
+# A title is never proof, so these are not refused: they go to his private review list instead of straight onto the radio.
+HOLD = __import__("re").compile(r"satan|lucifer|anti-?christ|\b666\b|baphomet|blasphem|\bchrist\b|\bjesus\b|crucif|\bunholy\b|black mass", __import__("re").I)
 # Bands Heavy said yes to by name: their N most-played songs go straight onto the radio, first, all at once
 # (Heavy, Dec 26, 2026, on Trivium: "Add their best").
 HEAVY_OK = {"Trivium": 10}
@@ -197,7 +200,7 @@ def main():
             continue
         if key in on_radio or key in removed or key in passed or (c.get("videoId") and c["videoId"] in (on_radio | removed | passed)):
             continue
-        to_review = b in REVIEW_ONLY and not ok
+        to_review = (b in REVIEW_ONLY and not ok) or bool(HOLD.search(c["song"]))
         if to_review and reviewed >= REVIEW_MAX:
             continue
         vid = c.get("videoId")

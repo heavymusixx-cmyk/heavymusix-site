@@ -17,7 +17,7 @@ import argparse, datetime, json, os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from add_songs import norm, first_band, roots_bands, _retry
-from auto_hits import SKIP, REVIEW_ONLY
+from auto_hits import SKIP, REVIEW_ONLY, HOLD
 
 OUT, COUNT = os.path.join(HERE, "top_fill.json"), os.path.join(HERE, "top_fill_today.txt")
 TOP, TOP_AZ = 5, 10
@@ -133,7 +133,10 @@ def add(n, apply):
     soon = {norm(w["band"]) for w in (load("..", "social", "band_of_week.json", default={}) or {}).get("weeks", [])}
     rank = {"Arizona": 0, "Bay Area": 1, "Los Angeles": 2}
     # "heavy_ok": Heavy said yes to this song by name, so it goes first and skips the review-first list (Dec 26, 2026).
-    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting" and (x.get("heavy_ok") or norm(first_band(x["band"])) not in (SKIP | REVIEW_ONLY))),
+    off = {norm(x["band"]) for x in (load("remove_queue.json", default={}) or {}).get("blocked_bands", [])}   # blocked since the last scan
+    # HOLD: titles that may cross Heavy's line wait for his yes (Dec 27, 2026).
+    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting" and norm(first_band(x["band"])) not in off
+                   and (x.get("heavy_ok") or (norm(first_band(x["band"])) not in (SKIP | REVIEW_ONLY) and not HOLD.search(x["song"])))),
                   key=lambda x: (not x.get("heavy_ok"), rank.get(x["area"], 3), norm(x["band"]) not in soon))[:n]
     if not todo:
         print("No missing top songs waiting."); return

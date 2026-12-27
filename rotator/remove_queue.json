@@ -324,6 +324,30 @@
    "status": "pending",
    "asked": "2026-12-27",
    "why": "Heavy, Dec 27, 2026: 'Off'"
+  },
+  {
+   "band": "King Diamond",
+   "song": "Charon",
+   "v": "Ptuum_z2xeI",
+   "status": "pending",
+   "asked": "2026-12-27",
+   "why": "Heavy, Dec 27, 2026: his line is no Satan worship or Antichrist; replaces the Dec 26 'Keep both'"
+  },
+  {
+   "band": "King Diamond",
+   "song": "Sleepless Nights",
+   "v": "TJHuOynXO1M",
+   "status": "pending",
+   "asked": "2026-12-27",
+   "why": "Heavy, Dec 27, 2026: his line is no Satan worship or Antichrist; replaces the Dec 26 'Keep both'"
+  },
+  {
+   "band": "Vader",
+   "song": "And Satan Wept",
+   "v": "p5-4thmZs28",
+   "status": "pending",
+   "asked": "2026-12-27",
+   "why": "Heavy, Dec 27, 2026: over his line (song only, Vader stays)"
   }
  ],
  "blocked_bands": [
@@ -342,6 +366,14 @@
   {
    "band": "Five Finger Death Punch",
    "asked": "2026-12-26"
+  },
+  {
+   "band": "King Diamond",
+   "asked": "2026-12-27"
+  },
+  {
+   "band": "Mercyful Fate",
+   "asked": "2026-12-27"
   }
  ]
 }
