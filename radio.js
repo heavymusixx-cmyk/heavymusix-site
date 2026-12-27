@@ -63,6 +63,7 @@
     e.preventDefault();
     var from = f.dataset.from || 'panel', i = f.querySelector('.joinin'), b = f.querySelector('.joinbtn'), m = f.querySelector('.joinmsg');
     if (!i.value || !i.checkValidity()){ m.textContent = 'Type your email address, like you@email.com.'; i.focus(); return; }
+    var cy = f.querySelector('[name=CITY]'); if (cy) cy.value = cy.value.trim().replace(/(^|[\s,(-])([a-z])/g, function(x, p, l){ return p + l.toUpperCase(); });   // "phoenix" -> "Phoenix", so the email finds the right shows
     gcEvent('signup-click/' + from); b.disabled = true; m.textContent = 'One second\u2026';
     fetch(SIGNUP + '?isAjax=1', {method: 'POST', body: new FormData(f)}).then(function(r){ return r.json(); }).then(function(j){
       if (j && j.success){

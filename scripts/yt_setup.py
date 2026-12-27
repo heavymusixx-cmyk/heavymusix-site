@@ -22,9 +22,9 @@ sys.path.insert(0, os.path.join(ROOT, "rotator"))
 import playlist_rotator as R
 
 SITE = "https://heavymusix.com"
-MAIN_TITLE = "HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist"
-MAIN_DESC = (   # Dec 26, 2026: first lines say what people search for, and only name bands that are on the playlist
-    "The best metal songs in one free playlist that never stops: Metallica, Slayer, Slipknot, Pantera, Megadeth, Gojira and hundreds more. "
+MAIN_TITLE = "HeavyMusix Radio: 24/7 Metal Playlist"
+MAIN_DESC = (   # Heavy, Dec 26, 2026: "The playlist is metal. I don't like what u call it as you name old bands": no band names here
+    "All metal, all day. Old school to extreme, big names to bands you haven't heard yet, in one free playlist that never stops. "
     "Over 1,000 songs, a new running order every day, new songs added all the time.\n\n"
     "Save this playlist so it's there next time. Press Play, not Shuffle: our order keeps bands spaced out so you hear a "
     "different band every song.\n\n"
@@ -34,10 +34,10 @@ MAIN_DESC = (   # Dec 26, 2026: first lines say what people search for, and only
 FRESH_TITLE = "HeavyMusix Radio: Fresh Adds"
 REVIEW_TITLE = "PRIVATE: Heavy's Review (New Songs)"   # must match rotator/add_songs.py
 REVIEW_DESC = ("PRIVATE, only Heavy sees this. New songs for Heavy to check, 3 a day. Add the keepers to the 24/7 "
-               "playlist (HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist) by hand; delete the rest here. Each song is sent here only once.")
+               "playlist (HeavyMusix Radio: 24/7 Metal Playlist) by hand; delete the rest here. Each song is sent here only once.")
 FRESH_DESC = (
     "The 20 newest songs added to HeavyMusix Radio, one per band, updated every week. Hear them all, then keep going "
-    "on the full 24/7 playlist: HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist.\n\n"
+    "on the full 24/7 playlist: HeavyMusix Radio: 24/7 Metal Playlist.\n\n"
     "Real music only. Free metal radio, news and shows in your city worldwide: " + SITE)
 CHANNEL_DESC = (
     "Tired of searching for metal? HeavyMusix puts it all in one place: free 24/7 metal radio, metal news from around the world and metal shows in cities worldwide. "

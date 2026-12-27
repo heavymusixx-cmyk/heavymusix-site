@@ -91,10 +91,8 @@ def pick_tips(today, week_ago, n=3):
 
 
 # ---------- Shows near you (Heavy, Dec 26, 2026: show reminders by email, "Do what's best"). The city a fan typed when signing up
-# is the switch: with a city, the Tuesday email opens with the shows near it; without one, nothing changes. We turn the typed city
-# into one of our city keys (contact field HMX_CITY) and the email service shows each fan only their own block. Never print an
-# address or a city: these logs are public.
-NEAR = "HMX_CITY"
+# is the switch: with a city, the Tuesday email opens with the shows near it; without one, nothing changes. Never print an address
+# or a city a fan typed: these logs are public.
 
 
 def _plain(s):
@@ -164,30 +162,38 @@ def near_block(key, cities, today):
             f'<p style="margin:6px 0 0;font-size:13px;color:#b9b0a2">Always check with the venue before you go. Wrong city? Just reply with yours.</p></div></td></tr>')
 
 
-def near_sections(key, list_id, today):
-    """Files every fan under a city key and returns the blocks for the cities in use, each shown only to its own fans."""
+def near_sections(today, max_cities=60):
+    """The local blocks, one shown per fan. Our key may send emails but not read the fan list, so nothing here looks at any fan:
+    the email carries a block for each city with the most shows, and the email service picks the one that fits the city the fan typed."""
     cities = js_data("world-shows.js", "WORLD")["cities"]
-    try:
-        call("POST", f"/contacts/attributes/normal/{NEAR}", key, {"type": "text"})
-    except urllib.error.HTTPError as e:
-        if e.code != 400:   # 400 = it already exists
-            raise
-    used, n, off = {}, 0, 0
-    while True:
-        page = call("GET", f"/contacts/lists/{list_id}/contacts?limit=500&offset={off}", key).get("contacts", [])
-        for c in page:
-            a = c.get("attributes") or {}
-            k = near_key(a.get("CITY", ""), cities)
-            if k != (a.get(NEAR) or ""):
-                call("PUT", f"/contacts/{c['id']}", key, {"attributes": {NEAR: k}})
-            if k:
-                used[k] = 1; n += 1
-        if len(page) < 500:
+    lo, hi = today.isoformat(), (today + dt.timedelta(days=60)).isoformat()
+    n = lambda c: sum(lo <= x[0] <= hi for x in c[4])
+    has = lambda words: " or ".join(f'"{v}" in contact.CITY' for w in words for v in dict.fromkeys((w, w.lower(), w.upper())))
+    tests = [(has(sorted(w.title() for w in PHX | {"phoenix"})), near_block("phoenix-az", cities, today))]
+    seen = {"phoenix"} | PHX
+    for c in sorted(cities, key=lambda c: -n(c)):
+        name = c[1].rsplit(",", 1)[0].strip()
+        if n(c) < 2 or len(name) < 4 or _plain(name) in seen or '"' in name:
+            continue
+        seen.add(_plain(name))
+        tests.append((has(dict.fromkeys([name, unaccent(name)])), near_block(c[0], cities, today)))
+        if len(tests) >= max_cities:
             break
-        off += 500
-    blocks = {k: near_block(k, cities, today) for k in used}
-    print(f"Shows near you: {n} fans gave a city we can use, {sum(bool(b) for b in blocks.values())} city blocks")   # totals only
-    return "".join('{% if contact.' + NEAR + ' == "' + k + '" %}' + b + "{% endif %}" for k, b in sorted(blocks.items()) if b)
+    by = {}
+    for c in cities:
+        by[c[2]] = by.get(c[2], 0) + n(c)
+    tests.append((has(["Arizona", ", Az"]), near_block("@United States: Arizona", cities, today)))
+    for land in sorted((x for x in by if x != "United States" and by[x] >= 3), key=lambda x: -by[x])[:20]:
+        tests.append((has([land] + (["England", "Scotland", "Wales", ", UK"] if land == "United Kingdom" else [])), near_block("@" + land, cities, today)))
+    tests = [(a, b) for a, b in tests if b]
+    out = "{% if contact.CITY %}" + "".join(("{% if " if k == 0 else "{% elif ") + a + " %}" + b for k, (a, b) in enumerate(tests)) + "{% endif %}{% endif %}"
+    print(f"Shows near you: {len(tests)} places ready, {len(out) // 1024} KB")
+    return out
+
+
+def unaccent(s):
+    import unicodedata
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
 
 
 def build(today):
@@ -337,12 +343,10 @@ def main():
                 m = re.match(r"Weekly fan email (\d{4}-\d{2}-\d{2})$", c.get("name", ""))
                 if m and dt.date.fromisoformat(m.group(1)) > since and c.get("status") != "draft":
                     print(f"This week's email already went out ({m.group(1)}); not sending it twice."); return
-        near = near_block("phoenix-az", js_data("world-shows.js", "WORLD")["cities"], today) if "--check" in sys.argv else ""   # the check always carries one block
-        if near:
-            near = "{% if contact." + NEAR + ' == "phoenix-az" %}' + near + "{% endif %}"
+        near = ""
         if not announce:
             try:
-                near = near_sections(key, lst["id"], today) or near
+                near = near_sections(today)
             except Exception as e:   # the weekly email always goes out, with or without the local block
                 print("Shows near you left out this week:", type(e).__name__, getattr(e, "code", ""), getattr(e, "url", "").split("?")[0][-40:], e.read().decode(errors="replace")[:200] if hasattr(e, "read") else "")
         plain_body, body = body, body.replace("<!--near-->", near)
@@ -352,12 +356,12 @@ def main():
             "sender": {"name": "HeavyMusix", "email": "info@heavymusix.com"},
             "replyTo": "info@heavymusix.com",
             "htmlContent": "<html><body style=\"margin:0\">" + html_ + "</body></html>",
-            "recipients": {"listIds": [lst["id"]]},
+            **({} if "--check" in sys.argv else {"recipients": {"listIds": [lst["id"]]}}),
         })
         if "--check" in sys.argv:   # is the email accepted as built? Makes a draft, never sends it, deletes it again
             camp = make(body)
             call("DELETE", f"/emailCampaigns/{camp['id']}", key)
-            print("Check passed: the email service accepted this week's email" + (" with the local block." if near else " (no fan has a city yet).")); return
+            print("Check passed: the email service accepted this week's email" + (" with the shows near each fan." if near else ", without the local shows.")); return
         try:
             camp = make(body)
         except urllib.error.HTTPError as e:
@@ -370,7 +374,10 @@ def main():
         if announce:
             json.dump(sent + [aid], open("social/announced.json", "w", encoding="utf-8"), indent=1)
     except urllib.error.HTTPError as e:
-        print(f"Brevo error {e.code}: {e.read().decode(errors='replace')[:400]}")
+        said = e.read().decode(errors="replace")[:400]
+        if "no contacts associated" in said:   # everyone left, or no one has confirmed yet: not a fault
+            print("The fan list has nobody on it yet; nothing sent."); return
+        print(f"Brevo error {e.code}: {said}")
         sys.exit(1)
 
 

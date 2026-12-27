@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "24/7 playlist renamed 'HeavyMusix Radio: 24/7 Metal Playlist'; the first line under it no longer names bands: 'All metal, all day. Old school to extreme, big names to bands you haven't heard yet'",
+  "why": "Heavy: 'The playlist is metal. I don't like what u call it as you name old bands'. It keeps the searched words 'metal playlist'",
+  "undo": "only on Heavy's word: no band names in the playlist's name or text",
+  "check_next": "2027-01-09: playlist views from 4,740. This replaces the band-names test of the same day"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Fan questions: the 8:41 PM post now asks a question whenever that day's afternoon post isn't one (queued posts and the famous-band extra were taking the afternoon, leaving Wed/Fri/Sun with no question), and a question posted in the last 14 days is skipped",
   "why": "Questions are our best Threads posts (19-20 views vs 1-6 for the rest) and feed fan_answers.json; tomorrow had no question, and 'Gateway song' (asked Dec 22) was next in line",
   "undo": "git revert this commit (scripts/social_plan.py _question and plan night)",
