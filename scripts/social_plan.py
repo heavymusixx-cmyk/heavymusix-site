@@ -492,6 +492,11 @@ def _site_promos():
             "body": "Tap Club info on any show. When a club lets bands keep 100% of their merch, we say so.",
             "hook": "🤘 YOUR MERCH MONEY. STRAIGHT TO THE BAND. 🤘", "text": "Tap Club info on any show on HeavyMusix. When a club lets bands keep 100% of their merch, we tell you, so you know your shirt money goes straight to the band.\n\nWe only mark it once we've checked it. More clubs every night.",
             "ask": "What's the best band shirt you ever bought at a show? 👇", "page": "metal-shows.html", "more": "Find your city on heavymusix.com", "tags": fair + TAGS + " #bandmerch #supportlocalmusic"})
+    # Support local metal (Heavy, Dec 27, 2026: "supporting local metal pay for shows and buy something if you liked them").
+    out.append({"kicker": "Support local metal", "big": "Pay the cover. Buy the shirt.",
+            "body": "Liked the band? Grab a shirt, a patch or a CD. That's how your local scene stays alive.",
+            "hook": "🤘 LOVE YOUR LOCAL SCENE? SHOW UP. 🤘", "text": "Your local bands live on two things: people at the show and money at the merch table.\n\nPay the cover. If you liked them, buy something: a shirt, a patch, a CD. Every dollar keeps them playing.\n\nFind metal shows near you on HeavyMusix, free.",
+            "ask": "Which local band should everyone go see? 👇", "page": "metal-shows.html", "more": "Find shows near you on heavymusix.com", "tags": TAGS + " #supportlocalmusic #localmetal #bandmerch"})
     out.append({"kicker": "Let's make metal fair", "big": "Know who gets paid before you sign",
             "body": "Put the numbers in our Fair Deal calculator and see the split in plain words. Free, nothing saved.",
             "hook": "🤘 BANDS: KNOW YOUR NUMBERS FIRST 🤘", "text": "Got an offer? Put the numbers in our free Fair Deal calculator and see who gets paid what, in plain words. It's education, not legal advice.",
