@@ -13,7 +13,8 @@ import json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SECRETS = os.path.join(HERE, "client_secret.json")
-SCOPES = ["https://www.googleapis.com/auth/youtube"]
+SCOPES = ["https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/youtube.force-ssl"]  # the second one lets the comment alerts read comment text (Dec 27, 2026)
 
 if not os.path.exists(SECRETS):
     sys.exit("client_secret.json is not in this folder. Put this file next to client_secret.json and try again.")
