@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "about.html: band names out of the story, Heavy's reason for building it in"
+  ],
+  "why": "Heavy: 'I like the headline but not the bands. Let's just say why'",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "about.html: new short story in Heavy's words on top (his pick, version A), Listen free and Join free buttons; the two bullet-list boxes and the extra email button came off; fine print stays folded below"
   ],
   "why": "Heavy asked for it and approved the exact words: 'A update site'. Number: play and join taps on the About page, check Jan 9, 2027.",
