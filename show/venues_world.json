@@ -130,5 +130,37 @@
    "https://www.showboxpresents.com/plan-your-visit/frequently-asked-questions",
    "https://www.seattlemet.com/bars/showbox-sodo"
   ]
+ },
+ "The Masquerade (Heaven) | Atlanta, GA": {
+  "address": "75 MLK Jr Drive SW, Atlanta, GA 30303 (Kenny's Alley at Underground Atlanta)",
+  "phone": "404-577-8178",
+  "src": [
+   "https://www.masqueradeatlanta.com/contact/",
+   "https://www.exploregeorgia.org/atlanta/arts-culture/music/the-masquerade"
+  ]
+ },
+ "The Masquerade | Atlanta, GA": {
+  "address": "75 MLK Jr Drive SW, Atlanta, GA 30303 (Kenny's Alley at Underground Atlanta)",
+  "phone": "404-577-8178",
+  "src": [
+   "https://www.masqueradeatlanta.com/contact/",
+   "https://www.exploregeorgia.org/atlanta/arts-culture/music/the-masquerade"
+  ]
+ },
+ "House of Blues Las Vegas | Las Vegas, NV": {
+  "address": "3950 South Las Vegas Blvd, Las Vegas, NV 89119 (inside Mandalay Bay)",
+  "phone": "702.632.7600",
+  "kids": "All-ages shows welcome guests of all ages with a ticket; children 12 and under must be with an adult.",
+  "src": [
+   "https://lasvegas.houseofblues.com/faq",
+   "https://www.axs.com/venues/128643"
+  ]
+ },
+ "The Showbox | Seattle, WA": {
+  "address": "1426 1st Ave, Seattle, WA 98101",
+  "src": [
+   "https://www.showboxpresents.com/venue-info/the-showbox",
+   "https://www.axs.com/venues/101491"
+  ]
  }
 }

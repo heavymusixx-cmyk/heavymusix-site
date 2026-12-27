@@ -194,12 +194,34 @@
   },
   {
    "d": "2027-02-06",
+   "bands": "Polyphia",
+   "venue": "House of Blues Las Vegas",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-06",
    "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
    "venue": "The Regent Theater",
    "city": "Los Angeles, CA",
    "src": [
     "https://lambgoat.com/news/55210",
     "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-09",
+   "bands": "Polyphia",
+   "venue": "Hollywood Palladium",
+   "city": "Los Angeles, CA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -232,6 +254,17 @@
    "src": [
     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-14",
+   "bands": "Polyphia",
+   "venue": "The Masonic",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -279,6 +312,17 @@
    "ok": true
   },
   {
+   "d": "2027-02-17",
+   "bands": "Polyphia",
+   "venue": "Paramount Theatre",
+   "city": "Seattle, WA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-19",
    "bands": "Currents",
    "venue": "House of Blues Boston",
@@ -302,12 +346,34 @@
   },
   {
    "d": "2027-02-20",
+   "bands": "Polyphia",
+   "venue": "Fillmore Auditorium",
+   "city": "Denver, CO",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-20",
    "bands": "Currents",
    "venue": "MTelus",
    "city": "Montreal, QC",
    "src": [
     "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
     "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-20",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Irving Plaza",
+   "city": "New York, NY",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
    ],
    "ok": true
   },
@@ -378,6 +444,17 @@
    "ok": true
   },
   {
+   "d": "2027-02-23",
+   "bands": "Polyphia",
+   "venue": "Uptown Theater",
+   "city": "Minneapolis, MN",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-24",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "Cobra Lounge",
@@ -400,6 +477,28 @@
    "ok": true
   },
   {
+   "d": "2027-02-24",
+   "bands": "Megadeth",
+   "venue": "Nippon Budokan",
+   "city": "Tokyo, Japan",
+   "src": [
+    "https://l-tike.com/megadeth-live/",
+    "https://metropolisjapan.com/events/megadeth-tokyo-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-25",
+   "bands": "Polyphia",
+   "venue": "Aragon Ballroom",
+   "city": "Chicago, IL",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-25",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Roseland Theater",
@@ -410,13 +509,24 @@
    "ok": true
   },
   {
-   "d": "2027-02-26",
-   "bands": "Uriah Heep",
-   "venue": "The Theater at Virgin Hotels",
-   "city": "Las Vegas, NV",
+   "d": "2027-02-25",
+   "bands": "Megadeth",
+   "venue": "Nippon Budokan",
+   "city": "Tokyo, Japan",
    "src": [
-    "https://themusicuniverse.com/uriah-heep-announces-north-american-farewell-tour-dates/",
-    "https://www.axs.com/uk/venues/128070"
+    "https://l-tike.com/megadeth-live/",
+    "https://metropolisjapan.com/events/megadeth-tokyo-2027/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-26",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "The Masquerade (Heaven)",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
    ],
    "ok": true
   },
@@ -461,6 +571,17 @@
    "src": [
     "https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour",
     "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Polyphia",
+   "venue": "The Fillmore Detroit",
+   "city": "Detroit, MI",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -551,12 +672,34 @@
    "ok": true
   },
   {
+   "d": "2027-03-02",
+   "bands": "Polyphia",
+   "venue": "Great Canadian Toronto",
+   "city": "Toronto, ON",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-03",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Palace Theatre",
    "city": "Calgary, AB",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-03",
+   "bands": "Polyphia",
+   "venue": "L'Olympia",
+   "city": "Montreal, QC",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -629,6 +772,17 @@
   },
   {
    "d": "2027-03-05",
+   "bands": "Polyphia",
+   "venue": "The Fillmore Philadelphia",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-05",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "The Park Theatre",
    "city": "Winnipeg, MB",
@@ -645,6 +799,17 @@
    "src": [
     "https://www.ticketservices.gr/event/up-the-hammers-xxi/?lang=en",
     "https://www.theblackplanet.org/up-the-hammers-2027-preview/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-06",
+   "bands": "Polyphia",
+   "venue": "Brooklyn Paramount",
+   "city": "Brooklyn, NY",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -716,6 +881,17 @@
   },
   {
    "d": "2027-03-07",
+   "bands": "Polyphia",
+   "venue": "MGM Music Hall at Fenway",
+   "city": "Boston, MA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-07",
    "bands": "Currents",
    "venue": "Regency Ballroom",
    "city": "San Francisco, CA",
@@ -732,6 +908,17 @@
    "city": "Minneapolis, MN",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-09",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "The O2 Belfast",
+   "city": "Belfast, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -802,6 +989,28 @@
    "ok": true
   },
   {
+   "d": "2027-03-10",
+   "bands": "Haken, Thank You Scientist, Einar Solberg",
+   "venue": "The Fillmore",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://www.livenation.com/event/G5vYZ_fwqNFyL/haken-in-a-fever-dream-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-11",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "OVO Arena Wembley",
+   "city": "London, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-12",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "The Masquerade (Purgatory)",
@@ -831,6 +1040,17 @@
    "src": [
     "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
     "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-12",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Motorpoint Arena",
+   "city": "Nottingham, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -874,8 +1094,19 @@
    "venue": "Summit Music Hall",
    "city": "Denver, CO",
    "src": [
-    "https://www.jambase.com/show/boundaries-summit-music-hall-20270313",
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
     "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-13",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Co-op Live",
+   "city": "Manchester, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -982,6 +1213,17 @@
   },
   {
    "d": "2027-03-15",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Utilita Arena",
+   "city": "Cardiff, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-15",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "House of Blues Cleveland",
    "city": "Cleveland, OH",
@@ -998,6 +1240,17 @@
    "src": [
     "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
     "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Polyphia",
+   "venue": "Coca-Cola Roxy",
+   "city": "Atlanta, GA",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
    ],
    "ok": true
   },
@@ -1025,6 +1278,28 @@
   },
   {
    "d": "2027-03-16",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "OVO Hydro",
+   "city": "Glasgow, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Varsity Theater",
+   "city": "Minneapolis, MN",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-16",
    "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Beanfield Theatre",
    "city": "Montreal, QC",
@@ -1043,6 +1318,17 @@
    "src": [
     "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
     "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-17",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago, IL",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
    ],
    "ok": true
   },
@@ -1082,6 +1368,17 @@
   },
   {
    "d": "2027-03-18",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "BP Pulse Live",
+   "city": "Birmingham, UK",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-18",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "LKA Longhorn",
    "city": "Stuttgart, Germany",
@@ -1097,8 +1394,19 @@
    "venue": "House of Blues Chicago",
    "city": "Chicago, IL",
    "src": [
-    "https://songkick.com/metro-areas/9426-us-chicago/genre/metal",
-    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour"
+    "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
+    "https://www.ticketmaster.com/house-of-blues-chicago-billets-chicago/venue/32905?page=1"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-19",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Saint Andrew's Hall",
+   "city": "Detroit, MI",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
    ],
    "ok": true
   },
@@ -1116,15 +1424,14 @@
   },
   {
    "d": "2027-03-19",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "First Direct Bank Arena",
+   "city": "Leeds, UK",
    "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
-   "ok": true,
-   "age": "All ages"
+   "ok": true
   },
   {
    "d": "2027-03-19",
@@ -1139,6 +1446,17 @@
   },
   {
    "d": "2027-03-20",
+   "bands": "Polyphia",
+   "venue": "Southside Ballroom",
+   "city": "Dallas, TX",
+   "src": [
+    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
+    "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-20",
    "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Saint Andrew's Hall",
    "city": "Detroit, MI",
@@ -1148,18 +1466,6 @@
     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
    ],
    "ok": true
-  },
-  {
-   "d": "2027-03-20",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
-   ],
-   "ok": true,
-   "age": "All ages"
   },
   {
    "d": "2027-03-20",
@@ -1241,6 +1547,17 @@
    "ok": true
   },
   {
+   "d": "2027-03-21",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Zénith Paris - La Villette",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-22",
    "bands": "Sevendust, SOiL, Drift Mothership",
    "venue": "Summit Music Hall",
@@ -1296,6 +1613,17 @@
   },
   {
    "d": "2027-03-23",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Forest National",
+   "city": "Brussels, Belgium",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
    "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
    "venue": "Concord Music Hall",
    "city": "Chicago, IL",
@@ -1341,23 +1669,33 @@
   },
   {
    "d": "2027-03-24",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
-   ],
-   "ok": true,
-   "age": "All ages"
-  },
-  {
-   "d": "2027-03-24",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "MTelus",
    "city": "Montreal, QC",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Théâtre Beanfield",
+   "city": "Montreal, QC",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-24",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+   "venue": "The Crofoot Ballroom",
+   "city": "Pontiac, MI",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
    ],
    "ok": true
   },
@@ -1369,6 +1707,17 @@
    "src": [
     "https://blabbermouth.net/news/tyr-announces-march-april-2027-north-american-tour-with-dynazty-dominum-and-edge-of-paradise",
     "https://concerts.hypebot.com/cities/metal/seattle-wa"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-25",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Mitsubishi Electric Halle",
+   "city": "Düsseldorf, Germany",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -1431,24 +1780,23 @@
   },
   {
    "d": "2027-03-26",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
-   ],
-   "ok": true,
-   "age": "All ages"
-  },
-  {
-   "d": "2027-03-26",
    "bands": "Haken, Thank You Scientist, Einar Solberg",
    "venue": "Irving Plaza",
    "city": "New York, NY",
    "src": [
     "https://blabbermouth.net/news/haken-announces-march-april-2027-north-american-tour",
     "https://www.ticketmaster.com/irving-plaza-powered-by-verizon-5g-tickets-new-york/venue/47?page=1"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-26",
+   "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
+   "venue": "Theatre of Living Arts",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
+    "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
    ],
    "ok": true
   },
@@ -1498,15 +1846,14 @@
   },
   {
    "d": "2027-03-27",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "K.B. Hallen",
+   "city": "Copenhagen, Denmark",
    "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
-   "ok": true,
-   "age": "All ages"
+   "ok": true
   },
   {
    "d": "2027-03-28",
@@ -1527,6 +1874,17 @@
    "src": [
     "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
     "https://metalinjection.net/tour-dates/the-plot-in-you-announce-2027-north-american-headlining-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-28",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Oslo Spektrum",
+   "city": "Oslo, Norway",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -1565,6 +1923,17 @@
    "ok": true
   },
   {
+   "d": "2027-03-30",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Sporthalle",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-31",
    "bands": "Moonspell, Iotunn, TodoMal",
    "venue": "Gagarin 205",
@@ -1585,18 +1954,6 @@
     "https://loudwire.com/anthrax-2027-european-tour-dates/"
    ],
    "ok": true
-  },
-  {
-   "d": "2027-03-31",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
-   ],
-   "ok": true,
-   "age": "All ages"
   },
   {
    "d": "2027-03-31",
@@ -1622,6 +1979,17 @@
   },
   {
    "d": "2027-04-01",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Velodrom",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-01",
    "bands": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
    "venue": "Brooklyn Bowl Philadelphia",
    "city": "Philadelphia, PA",
@@ -1633,15 +2001,14 @@
   },
   {
    "d": "2027-04-02",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Tauron Arena",
+   "city": "Kraków, Poland",
    "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
-   "ok": true,
-   "age": "All ages"
+   "ok": true
   },
   {
    "d": "2027-04-02",
@@ -1701,18 +2068,6 @@
   },
   {
    "d": "2027-04-03",
-   "bands": "Mötley Crüe",
-   "venue": "The Colosseum at Caesars Palace",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
-    "https://www.fox5vegas.com/2026/10/19/mtley-cre-announces-fourth-las-vegas-residency-caesars-palace-spring-2027/"
-   ],
-   "ok": true,
-   "age": "All ages"
-  },
-  {
-   "d": "2027-04-03",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Tonhalle",
    "city": "Munich, Germany",
@@ -1757,12 +2112,34 @@
   },
   {
    "d": "2027-04-04",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Zenith",
+   "city": "Munich, Germany",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-04",
    "bands": "The Plot In You, The Devil Wears Prada, 156/Silence",
    "venue": "Terminal 5",
    "city": "New York, NY",
    "src": [
     "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour",
     "https://songkick.com/concerts/43488177-plot-in-you-at-terminal-5"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-05",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Festhalle Bern",
+   "city": "Bern, Switzerland",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -1774,6 +2151,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-06",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Unipol Forum",
+   "city": "Milan, Italy",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
    ],
    "ok": true
   },
@@ -1822,6 +2210,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-08",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Halle Tony Garnier",
+   "city": "Lyon, France",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-09",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Ancienne Belgique",
@@ -1840,6 +2239,39 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Bataclan",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Olimpic Arena",
+   "city": "Barcelona, Spain",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "E-Werk",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
    ],
    "ok": true
   },
@@ -1888,6 +2320,28 @@
    "ok": true
   },
   {
+   "d": "2027-04-11",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "013",
+   "city": "Tilburg, Netherlands",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-12",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Movistar Arena",
+   "city": "Madrid, Spain",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-12",
    "bands": "Apocalyptica, The Hu, Skáld",
    "venue": "Showbox SoDo",
@@ -1895,6 +2349,28 @@
    "src": [
     "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu",
     "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-13",
+   "bands": "Megadeth, Black Label Society, Testament",
+   "venue": "Sagres Campo Pequeno",
+   "city": "Lisbon, Portugal",
+   "src": [
+    "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+    "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-13",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Transbordeur",
+   "city": "Lyon, France",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
    ],
    "ok": true
   },
@@ -1917,6 +2393,17 @@
    "src": [
     "https://do312.com/events/2027/4/14/elder-tickets",
     "https://concertfix.com/concerts/chicago-il+hard-rock-metal"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-14",
+   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
+   "venue": "Rockhal",
+   "city": "Esch-sur-Alzette, Luxembourg",
+   "src": [
+    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
+    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
    ],
    "ok": true
   },
@@ -1966,6 +2453,17 @@
   },
   {
    "d": "2027-04-16",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "The UC Theatre",
+   "city": "Berkeley, CA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-16",
    "bands": "The Plot In You",
    "venue": "Masonic Temple Theatre",
    "city": "Detroit, MI",
@@ -1983,260 +2481,6 @@
    "src": [
     "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
     "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-17",
-   "bands": "Moonspell, Iotunn, TodoMal",
-   "venue": "Carlswerk Victoria",
-   "city": "Cologne, Germany",
-   "src": [
-    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
-    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-19",
-   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
-   "venue": "Roseland Theater",
-   "city": "Portland, OR",
-   "src": [
-    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
-    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-05-30",
-   "bands": "Judas Priest, In This Moment",
-   "venue": "BleauLive Theater at Fontainebleau",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
-    "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
-    "https://www.fox5vegas.com/2026/12/16/judas-priest-play-las-vegas-strip-may-2027/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-06",
-   "bands": "Polyphia",
-   "venue": "House of Blues Las Vegas",
-   "city": "Las Vegas, NV",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-09",
-   "bands": "Polyphia",
-   "venue": "Hollywood Palladium",
-   "city": "Los Angeles, CA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-14",
-   "bands": "Polyphia",
-   "venue": "The Masonic",
-   "city": "San Francisco, CA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-17",
-   "bands": "Polyphia",
-   "venue": "Paramount Theatre",
-   "city": "Seattle, WA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-20",
-   "bands": "Polyphia",
-   "venue": "Fillmore Auditorium",
-   "city": "Denver, CO",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-23",
-   "bands": "Polyphia",
-   "venue": "Uptown Theater",
-   "city": "Minneapolis, MN",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-25",
-   "bands": "Polyphia",
-   "venue": "Aragon Ballroom",
-   "city": "Chicago, IL",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-02-27",
-   "bands": "Polyphia",
-   "venue": "The Fillmore Detroit",
-   "city": "Detroit, MI",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-02",
-   "bands": "Polyphia",
-   "venue": "Great Canadian Toronto",
-   "city": "Toronto, ON",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-03",
-   "bands": "Polyphia",
-   "venue": "L'Olympia",
-   "city": "Montreal, QC",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-05",
-   "bands": "Polyphia",
-   "venue": "The Fillmore Philadelphia",
-   "city": "Philadelphia, PA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-06",
-   "bands": "Polyphia",
-   "venue": "Brooklyn Paramount",
-   "city": "Brooklyn, NY",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-07",
-   "bands": "Polyphia",
-   "venue": "MGM Music Hall at Fenway",
-   "city": "Boston, MA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-16",
-   "bands": "Polyphia",
-   "venue": "Coca-Cola Roxy",
-   "city": "Atlanta, GA",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-20",
-   "bands": "Polyphia",
-   "venue": "Southside Ballroom",
-   "city": "Dallas, TX",
-   "src": [
-    "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
-    "https://metalinjection.net/?p=659424"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-09",
-   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
-   "venue": "Bataclan",
-   "city": "Paris, France",
-   "src": [
-    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
-    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-10",
-   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
-   "venue": "E-Werk",
-   "city": "Cologne, Germany",
-   "src": [
-    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
-    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-11",
-   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
-   "venue": "013",
-   "city": "Tilburg, Netherlands",
-   "src": [
-    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
-    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-13",
-   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
-   "venue": "Transbordeur",
-   "city": "Lyon, France",
-   "src": [
-    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
-    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-14",
-   "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
-   "venue": "Rockhal",
-   "city": "Esch-sur-Alzette, Luxembourg",
-   "src": [
-    "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
-    "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
    ],
    "ok": true
   },
@@ -2263,6 +2507,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-17",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Carlswerk Victoria",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-18",
    "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
    "venue": "Ancienne Belgique",
@@ -2270,6 +2525,17 @@
    "src": [
     "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
     "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-19",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "Roseland Theater",
+   "city": "Portland, OR",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
    ],
    "ok": true
   },
@@ -2285,6 +2551,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-20",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "The Showbox",
+   "city": "Seattle, WA",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-21",
    "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
    "venue": "Filmstudion",
@@ -2292,6 +2569,17 @@
    "src": [
     "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
     "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-21",
+   "bands": "August Burns Red, Currents, Malevolence, Synestia",
+   "venue": "Burton Cummings Theatre",
+   "city": "Winnipeg, MB",
+   "src": [
+    "https://blabbermouth.net/news/august-burns-red-announces-spring-2027-north-american-headline-tour-with-currents-malevolence-and-synestia",
+    "https://www.livenation.com/fr-ca/event/1av7Z_bPz1eZd5eC/august-burns-red-season-of-surrender-tour"
    ],
    "ok": true
   },
@@ -2305,7 +2593,30 @@
     "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
    ],
    "ok": true
+  },
+  {
+   "d": "2027-04-24",
+   "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
+   "venue": "Summit Theater",
+   "city": "Denver, CO",
+   "src": [
+    "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-05-30",
+   "bands": "Judas Priest, In This Moment",
+   "venue": "BleauLive Theater at Fontainebleau",
+   "city": "Las Vegas, NV",
+   "src": [
+    "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+    "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+    "https://www.fox5vegas.com/2026/12/16/judas-priest-play-las-vegas-strip-may-2027/"
+   ],
+   "ok": true
   }
  ],
- "rotation": "Seoul, South Korea"
+ "rotation": "Seattle, WA"
 }
