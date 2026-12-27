@@ -669,7 +669,7 @@ def _famous_extra(day):
     return dict(it, third_short=True) if it else None
 
 
-def plan(day, slot):
+def _plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
     if slot == "midday":
@@ -729,11 +729,23 @@ ASKS = {
 }
 
 
+DAY_ASKS = ("listen", "share", "follow", "listen", "email", "share")   # 2 listen, 2 share, 1 follow, 1 email a day
+SLOTS6 = ("morning", "midday", "afternoon", "matinee", "evening", "night")
+
+
+def plan(day, slot):
+    """_plan, plus which one ask this post ends with: shifted a step each day so every platform sees all four."""
+    it = _plan(day, slot)
+    if it and not it.get("cta") and slot in SLOTS6:
+        it = dict(it, cta=DAY_ASKS[(SLOTS6.index(slot) + day.toordinal()) % 6])
+    return it
+
+
 def ask_for(item):
     k = item.get("cta")
     if k not in ASKS:
         k = "email" if str(item.get("page", "")).startswith("newsletter") else \
-            ("listen", "share", "listen", "follow", "email")[sum(map(ord, item.get("big", "") + item.get("hook", ""))) % 5]   # listening counts double
+            ("listen", "share", "listen", "follow", "share")[sum(map(ord, item.get("big", "") + item.get("hook", ""))) % 5]   # listening counts double
     return ASKS[k]
 
 
