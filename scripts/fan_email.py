@@ -344,7 +344,7 @@ def main():
             try:
                 near = near_sections(key, lst["id"], today) or near
             except Exception as e:   # the weekly email always goes out, with or without the local block
-                print("Shows near you left out this week:", type(e).__name__, getattr(e, "code", ""))
+                print("Shows near you left out this week:", type(e).__name__, getattr(e, "code", ""), getattr(e, "url", "").split("?")[0][-40:], e.read().decode(errors="replace")[:200] if hasattr(e, "read") else "")
         plain_body, body = body, body.replace("<!--near-->", near)
         make = lambda html_: call("POST", "/emailCampaigns", key, {
             "name": (f"Announcement {aid}" if announce else f"Weekly fan email {today.isoformat()}"),
