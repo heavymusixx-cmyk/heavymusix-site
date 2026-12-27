@@ -30,6 +30,7 @@ Judge every change by site visits and email sign-ups, not likes.
   first and stops pushing it if they swipe away. Hook on screen in the first ~0.5 s
   (make_reel.py and make_clip_hook.py already do this). Keep Reels/Shorts 15-30 s.
 - **Consistency beats volume.** Two strong posts a day are better than five weak ones.
+- **Tagging a BAND is fine (Dec 26, 2026):** "Tag a metal band the world should hear" is a real question and helps the band. Reply to the band when it shows up. Tagging friends for reach is still out.
 - **No engagement bait.** Never "tag 3 friends", "comment YES", "share if you agree".
   Ask real questions instead ("First metal show you ever went to?").
 - **Threads runs on replies.** Posts that start a conversation get shown more, and replying

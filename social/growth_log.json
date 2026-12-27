@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "'Tag a metal band the world should hear' queued 2027-01-08 evening (Instagram, YouTube, Facebook, Threads, Bluesky)",
+  "why": "Heavy sent a tag-the-artist post with more comments than likes. Tagged bands get a notice, so each answer can bring a band to us. Our last 19 Instagram posts got 1 comment.",
+  "undo": "delete that queue entry",
+  "check_next": "2027-01-12: comments and bands tagged; 5 or more = run it monthly and post 'You said it' with the bands named"
+ },
+ {
+  "date": "2026-12-26",
   "change": "'Let's make metal fair' posts: five promos on what we give free (band page, fair airplay, deal calculator, band tips, no account); Jan 13 evening post uses the same idea on Instagram and YouTube",
   "why": "Heavy: 'promote what's free', then 'Not directly attacking just why we are better' (first version compared us to others; rewritten before any went out)",
   "undo": "git revert this commit",
