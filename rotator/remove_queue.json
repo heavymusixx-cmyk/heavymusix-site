@@ -92,12 +92,24 @@
    "status": "removed",
    "asked": "2026-12-25",
    "why": "Heavy OK'd playlist cleanup Dec 25, 2026: fan upload, not the band's; the official studio version stays"
+  },
+  {
+   "band": "Behemoth",
+   "song": "O Father O Satan O Sun!",
+   "v": "Q1hzdcbjxn4",
+   "status": "pending",
+   "asked": "2026-12-26",
+   "why": "Heavy, Dec 26, 2026: yes, take the band off"
   }
  ],
  "blocked_bands": [
   {
    "band": "Linkin Park",
    "asked": "2026-11-24"
+  },
+  {
+   "band": "Behemoth",
+   "asked": "2026-12-26"
   }
  ]
 }

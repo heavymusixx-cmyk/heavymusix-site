@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "Behemoth is off the radio, the site and the waiting list (1 song playing, 4 waiting)"
+  ],
+  "why": "Heavy: yes, take the band off",
+  "undo": "only on Heavy's word"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "'Get shows near you by email' box on the shows hub, every city page and the Arizona shows page",
    "The Tuesday email opens with the shows near each fan's city, if they gave one"
   ],
