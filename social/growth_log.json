@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-27",
+  "change": "First weekly long YouTube video (tonight, Sunday 5:41 PM slot) checked by a dry build: hard rock and block-list moments now stay out (AC/DC was in, under a 'This week in metal' title promising a link to hear each band), clips run in the order they went out (evenings were playing before mornings), and ties in the title go to the most searched names: 'This week in metal: Iron Maiden, Metallica, Judas Priest and more' (was Iron Maiden, Destruction, Motörhead). 12 moments, 2:41.",
+  "why": "It is the only YouTube upload whose links can be clicked; YouTube sent 8,400 views this week and almost no visitors. Heavy's music rule: hard rock never 'hear them on HeavyMusix Radio'. Decision test: true, on-brand, free, aims at the one number we are missing (YouTube to site).",
+  "undo": "git revert the 'Weekly video' commit of Dec 27",
+  "check_next": "2027-01-03: views on the weekly video and visitors with utm_campaign=weekly (from 0); if under 50 views, test a famous-band thumbnail frame next Sunday"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Rule set, nothing changed yet: Facebook and Threads keep 6 posts a day until Jan 9. Facebook only switched to live mode on Dec 26 (posts were hidden before), so the 14-day numbers (Facebook 2.4 views a post, Threads 8.4, against YouTube 734 and Instagram 78) aren't a fair test yet.",
+  "why": "Biggest gap between effort and return in the scorecard, but the Facebook data covers mostly hidden posts",
+  "undo": "n/a",
+  "check_next": "2027-01-09: if Facebook is still under 10 views a post and Threads under 15 since Dec 26, cut both to 3 a day (keep the posts with the most views) and put the effort into Shorts; tell Heavy"
+ },
+ {
   "date": "2026-12-26",
   "change": "Dec 28 morning: Trivium drummer Alex Rüdinger story (turned down the band around 2015, joined in Oct 2025), our own words, two sources; Metal Rock News added to media outreach targets",
   "why": "Heavy sent the Metal Rock News post (92 likes on Threads): 'Post this story', 'Reach out to them'",

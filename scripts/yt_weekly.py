@@ -87,7 +87,14 @@ def week_items():
     posted = json.load(open(os.path.join(ROOT, "social", "posted.json"), encoding="utf-8"))
     start = day - datetime.timedelta(days=6)
     out = []
-    for k in sorted(posted):
+    # Dec 27, 2026: the recap promises "a link to hear that band free" and is titled "This week in metal", so hard rock
+    # history (AC/DC etc., fine as a single post) and anything on the block list stay out (Heavy, Dec 26: "Just metal",
+    # hard rock "never 'hear them on HeavyMusix Radio'"). Clips run in the order they went out: day, then slot.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from social_plan import _is_hard_rock, NOT_HERE
+    blocked = lambda t: _is_hard_rock(t) or any(p.search(t) for p in NOT_HERE)
+    order = {"morning": 0, "afternoon": 1, "evening": 2, "special": 3}
+    for k in sorted(posted, key=lambda k: (k[:10], order.get(k[11:], 9))):
         m = re.match(r"(\d{4}-\d{2}-\d{2})-(morning|afternoon|evening|special)$", k)
         if not m or not (start <= datetime.date.fromisoformat(m.group(1)) <= day):
             continue
@@ -95,6 +102,8 @@ def week_items():
         if not os.path.exists(video) or not e.get("what"):
             continue
         what = e["what"].strip()
+        if blocked(what):
+            continue
         link = re.sub(r"\?.*$", "", e.get("site_link") or SITE) + "?" + UTM
         # Only real metal moments (news and history); promos, questions and greetings don't stand alone in a recap.
         if not re.search(r"/(news|bands|today)/", link) or re.match(r"(?i)^(on this day: \d{4}$|metalheads, tell us|from the heavymusix family)", what):
@@ -147,7 +156,7 @@ def build(items):
 def describe(items, span, stamps):
     lines = [f"🤘 Hear it all free, 24/7, no sign-up: {SITE}?{UTM}",
              f"📬 Get the week in metal and shows near you, one free email every Tuesday: {SITE}newsletter.html?{UTM}", "",
-             f"This week in metal on HeavyMusix ({span}): every moment, with a link to hear that band free.", ""]
+             f"This week in metal on HeavyMusix ({span}): every moment, with a link to each one.", ""]
     for it, s in zip(items, stamps):
         lines.append(f"{int(s) // 60}:{int(s) % 60:02d} {it['what']}\n👉 {it['link']}")
     credits = sorted({it["credit"] for it in items if it["credit"]})
@@ -175,7 +184,8 @@ def title_for(items, span):
             if n not in bands and re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", it["what"]):
                 bands.append(n)
     count = lambda b: sum(b in it["what"] for it in items)
-    bands.sort(key=lambda b: (b not in BIG_NAMES, -count(b)))   # stable: ties keep the week's order
+    bands.sort(key=lambda b: (b not in BIG_NAMES, -count(b), BIG_NAMES.index(b) if b in BIG_NAMES else 99))   # stable: ties keep the week's order
+    # Dec 27, 2026: ties go to the more searched name (BIG_NAMES is in fame order), so Metallica beats Destruction.
     if not bands:
         bands = ["metal news and history"]
     t = f"This week in metal: {', '.join(bands[:3])}" + (" and more" if len(items) > 3 else "")
