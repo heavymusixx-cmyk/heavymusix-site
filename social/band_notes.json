@@ -2,6 +2,33 @@
  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json).",
  "sent": [
   {
+   "band": "Vomitory",
+   "slug": "vomitory",
+   "channel": "email",
+   "to": "andreas@metalblade.de",
+   "to_type": "label",
+   "date": "2026-12-27",
+   "source": "https://www.vomitory.net/contact.php (PR, Metal Blade Records)"
+  },
+  {
+   "band": "Mental Cruelty",
+   "slug": "mental-cruelty",
+   "channel": "email",
+   "to": "kriss.jakob@bottomrow.com",
+   "to_type": "management",
+   "date": "2026-12-27",
+   "source": "https://www.mentalcrueltyofficial.com (Management: Kriss Jakob, Bottom Row)"
+  },
+  {
+   "band": "Narcotic Wasteland",
+   "slug": "narcotic-wasteland",
+   "channel": "email",
+   "to": "jon@ashermediarelations.com",
+   "to_type": "management",
+   "date": "2026-12-27",
+   "source": "Band's PR (publicist Jon Asher), listed on the band's own site and its EPK https://ashermediarelations.com/2022/08/16/epk-narcotic-wasteland"
+  },
+  {
    "band": "NERVOSA",
    "slug": "nervosa",
    "channel": "email",
@@ -375,12 +402,6 @@
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
  "retry": [
   {
-   "band": "Narcotic Wasteland",
-   "slug": "narcotic-wasteland",
-   "why": "Only PR and booking-agent addresses published",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
    "band": "Nuclear Remains",
    "slug": "nuclear-remains",
    "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email",
@@ -399,21 +420,9 @@
    "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
   },
   {
-   "band": "Vomitory",
-   "slug": "vomitory",
-   "why": "Own site lists only label, agent and management addresses",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
    "band": "Ladrones",
    "slug": "ladrones",
    "why": "Own site lists only management and booking companies",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
-   "band": "Mental Cruelty",
-   "slug": "mental-cruelty",
-   "why": "Own site lists only management, booking agent and PR addresses",
    "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
   },
   {
@@ -422,5 +431,19 @@
    "why": "Only a booking agent found",
    "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
   }
- ]
+ ],
+ "blocked_retry": {
+  "date": "2026-12-27",
+  "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
+  "pages": {
+   "Obscura": "https://realmofobscura.com/contact/",
+   "Dr. Living Dead": "http://www.deathfuckingthrash.se",
+   "Destrage": "https://www.destrage.com",
+   "Crypta": "https://www.cryptaofficial.com",
+   "Havok": "management Unchained (unchainedhq.com, named on linktr.ee/havokband); already written to once for Khemmis on Dec 25, so wait until Jan 1",
+   "Protest The Hero": "https://www.protestthehero.ca",
+   "Harlott, Lazarus A.D., The Zenith Passage, Heathen": "their Facebook About pages (Bandcamp shows only a contact form)"
+  },
+  "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use."
+ }
 }
