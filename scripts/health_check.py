@@ -41,6 +41,12 @@ if broken:
 else:
     notes.append("All internal links point to real pages.")
 
+# 2b. No page was wiped by a bulk edit (Dec 27, 2026: a site-wide ?v= bump left band-kit.html
+#     and have-your-say.html holding only "2" for a day; even the tiniest redirect page is ~800 bytes)
+_wiped = [f for f in glob.glob("*.html") + glob.glob("*/*.html") if not f.startswith("social/") and (os.path.getsize(f) < 200 or "<html" not in open(f, encoding="utf-8", errors="ignore").read(400).lower())]
+if _wiped:
+    problems.append("Pages that are empty or wiped (restore them from git history: git log -- <page>): " + "; ".join(sorted(_wiped)[:15]))
+
 # 3. The robots are keeping things fresh
 newest = max(re.findall(r'date:\s*"(\d{4}-\d\d-\d\d)"', open("news.js", encoding="utf-8").read()))
 age = (now.date() - datetime.date.fromisoformat(newest)).days
