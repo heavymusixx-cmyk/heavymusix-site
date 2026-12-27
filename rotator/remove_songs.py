@@ -31,9 +31,17 @@ def main():
     yt = R.youtube_client(scheduled=True)
     main_id = R.extract_id(open(R.LINK_FILE, encoding="utf-8-sig").read())
     in_main = {}
-    for it in R.fetch_items(yt, main_id):
-        v = it.get("snippet", {}).get("resourceId", {}).get("videoId")
-        in_main.setdefault(v, []).append(it["id"])
+    try:
+        for it in R.fetch_items(yt, main_id):
+            v = it.get("snippet", {}).get("resourceId", {}).get("videoId")
+            in_main.setdefault(v, []).append(it["id"])
+    except Exception as e:
+        if "quota" not in str(e).lower():
+            raise
+        # YouTube's daily limit is used up: nothing changed, the songs stay "pending" and come off
+        # at the next run after the limit resets (midnight Pacific; this workflow's 08:10 UTC run).
+        print(f"YouTube's daily limit reached before reading the playlist; {len(todo)} song(s) still waiting, retried after the reset.")
+        return
     changes = 0
     for s in todo:
         try:

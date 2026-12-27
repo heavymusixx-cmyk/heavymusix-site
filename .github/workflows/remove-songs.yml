@@ -5,6 +5,10 @@ name: Remove songs now
 # Only removes: it never adds or reorders. Costs 50 YouTube units per song removed.
 on:
   workflow_dispatch: {}
+  # Retry right after YouTube's daily limit resets (midnight Pacific = 08:00 UTC in winter), so songs
+  # Heavy asked off don't wait for a quota-blocked push run. Does nothing when no song is pending.
+  schedule:
+    - cron: "10 8 * * *"
   push:
     branches: [main]
     paths: ["rotator/remove_queue.json"]
