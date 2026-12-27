@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 12:36 Arizona",
+ "updated": "2026-12-26 17:43 Arizona",
  "summary": {
   "visitors_last_7_days": 136,
   "listening_hours_last_7_days": 0,
@@ -31,7 +31,7 @@
     "now": 0
    },
    "youtube_subscribers": {
-    "now": 10
+    "now": 12
    },
    "youtube_views": {
     "now": 8191
@@ -54,38 +54,38 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 15,
-    "views": 9398,
-    "interactions": 186,
-    "views_per_post": 626.5,
-    "interactions_per_post": 12.4
+    "posts": 18,
+    "views": 10915,
+    "interactions": 229,
+    "views_per_post": 606.4,
+    "interactions_per_post": 12.72
    },
    "type:history": {
     "posts": 5,
-    "views": 1404,
+    "views": 1406,
     "interactions": 18,
-    "views_per_post": 280.8,
+    "views_per_post": 281.2,
     "interactions_per_post": 3.6
    },
    "type:news": {
-    "posts": 57,
-    "views": 8486,
-    "interactions": 196,
-    "views_per_post": 148.9,
-    "interactions_per_post": 3.44
+    "posts": 66,
+    "views": 10320,
+    "interactions": 256,
+    "views_per_post": 156.4,
+    "interactions_per_post": 3.88
    },
    "platform:instagram": {
-    "posts": 18,
-    "views": 959,
-    "interactions": 34,
-    "views_per_post": 53.3,
-    "interactions_per_post": 1.89
+    "posts": 19,
+    "views": 1238,
+    "interactions": 49,
+    "views_per_post": 65.2,
+    "interactions_per_post": 2.58
    },
    "type:shows": {
     "posts": 17,
-    "views": 542,
+    "views": 545,
     "interactions": 19,
-    "views_per_post": 31.9,
+    "views_per_post": 32.1,
     "interactions_per_post": 1.12
    },
    "type:promo": {
@@ -103,57 +103,57 @@
     "interactions_per_post": 0.75
    },
    "platform:threads": {
-    "posts": 27,
-    "views": 161,
+    "posts": 30,
+    "views": 181,
     "interactions": 2,
     "views_per_post": 6.0,
     "interactions_per_post": 0.07
    },
    "type:tips": {
-    "posts": 2,
+    "posts": 3,
     "views": 5,
     "interactions": 1,
-    "views_per_post": 2.5,
-    "interactions_per_post": 0.5
+    "views_per_post": 1.7,
+    "interactions_per_post": 0.33
    },
    "platform:facebook": {
-    "posts": 27,
-    "views": 4,
-    "interactions": 15,
-    "views_per_post": 0.1,
-    "interactions_per_post": 0.56
+    "posts": 30,
+    "views": 27,
+    "interactions": 17,
+    "views_per_post": 0.9,
+    "interactions_per_post": 0.57
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1386,
+    "views": 1418,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
    {
     "platform": "youtube",
-    "views": 1380,
+    "views": 1382,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 1357,
+    "views": 1361,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
    {
     "platform": "youtube",
-    "views": 1347,
+    "views": 1356,
     "text": "From the HeavyMusix family: Happy birthday, Lemmy",
     "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
    {
     "platform": "youtube",
-    "views": 1053,
-    "text": "Iron Maiden: Born on Christmas Day",
-    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc"
+    "views": 1124,
+    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
+    "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    }
   ]
  },
@@ -270,7 +270,7 @@
    "instagram_followers": 18,
    "facebook_followers": 0,
    "threads_followers": 0,
-   "youtube_subscribers": 10,
+   "youtube_subscribers": 12,
    "youtube_views": 8191,
    "youtube_radio_views": 4740,
    "email_subscribers": 0,

@@ -691,6 +691,7 @@
   "play_blocked": 0,
   "follow_taps": {},
   "song_shares": 0,
+  "survey": {},
   "top_referrers": [
    {
     "name": "YouTube",
@@ -716,7 +717,11 @@
   "top_countries": [
    {
     "name": "United States",
-    "visitors": 21
+    "visitors": 32
+   },
+   {
+    "name": "United Kingdom",
+    "visitors": 3
    },
    {
     "name": "Sweden",

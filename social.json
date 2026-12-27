@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T19:36+00:00",
+ "updated": "2026-12-27T00:43+00:00",
  "accounts": {
   "instagram": {
    "followers": 18,
-   "posts": 19
+   "posts": 21
   },
   "facebook": {
    "followers": 0,
@@ -13,9 +13,9 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 10,
+   "subscribers": 12,
    "views": 8191,
-   "videos": 15,
+   "videos": 18,
    "radio_playlist_views": 4740,
    "radio_on_home_page": true
   }
@@ -26,6 +26,143 @@
   "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "youtube",
+   "id": "eF-v_-TTQBU",
+   "when": "2026-12-27T00:03:51Z",
+   "kind": "short",
+   "text": "Metallica: Lars Ulrich turns 63",
+   "link": "https://youtube.com/shorts/eF-v_-TTQBU",
+   "privacy": "public",
+   "views": 266,
+   "likes": 10,
+   "comments": 1
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107384845589764",
+   "when": "2026-12-27T00:03:12+0000",
+   "kind": "post",
+   "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
+   "link": "https://www.facebook.com/reel/1000503142883001/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 5,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17920689033577096",
+   "when": "2026-12-27T00:02:05+0000",
+   "kind": "reels",
+   "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
+   "link": "https://www.instagram.com/reel/Dhbl8KWO1_E/",
+   "likes": 0,
+   "comments": 0,
+   "views": 24,
+   "reach": 2,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6558,
+   "ig_reels_video_view_total_time": 13117
+  },
+  {
+   "platform": "threads",
+   "id": "17964905196279849",
+   "when": "2026-12-27T00:01:32+0000",
+   "kind": "video",
+   "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
+   "link": "https://www.threads.com/@heavymusix/post/Dhbl3M7hEkQ",
+   "views": 15,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107365393589764",
+   "when": "2026-12-26T22:43:35+0000",
+   "kind": "post",
+   "text": "▶️ MONSTROSITY. 3 SONGS. FREE.\n\nMonstrosity crawled out of Florida in 1990, built around founder and drummer Lee Harrison, the one member wh",
+   "link": "https://www.facebook.com/122100552981589764/posts/122107365393589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18403001563166864",
+   "when": "2026-12-26T22:43:32+0000",
+   "kind": "image",
+   "text": "▶️ MONSTROSITY. 3 SONGS. FREE.\n\nMonstrosity crawled out of Florida in 1990, built around founder and drummer Lee Harrison, the one member wh",
+   "link": "https://www.threads.com/@heavymusix/post/Dhbc7ZPEWq3",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "syhe6BWeJrM",
+   "when": "2026-12-26T22:05:38Z",
+   "kind": "short",
+   "text": "He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.",
+   "link": "https://youtube.com/shorts/syhe6BWeJrM",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "yiGYUdKgNl4",
+   "when": "2026-12-26T20:57:00Z",
+   "kind": "short",
+   "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
+   "link": "https://youtube.com/shorts/yiGYUdKgNl4",
+   "privacy": "public",
+   "views": 1124,
+   "likes": 30,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107335885589764",
+   "when": "2026-12-26T20:56:25+0000",
+   "kind": "post",
+   "text": "⚡ BACK IN BLACK NEVER HIT NO. 1 IN THE US. THIS DID. ⚡\n\nAC/DC's first US No. 1 wasn't Back in Black.\n\nOn December 26, 1981, \"For Those About",
+   "link": "https://www.facebook.com/reel/1198609079344831/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 46,
+   "post_clicks": 0,
+   "post_video_views": 14
+  },
+  {
+   "platform": "threads",
+   "id": "18130828840920500",
+   "when": "2026-12-26T20:55:56+0000",
+   "kind": "video",
+   "text": "⚡ BACK IN BLACK NEVER HIT NO. 1 IN THE US. THIS DID. ⚡\n\nAC/DC's first US No. 1 wasn't Back in Black.\n\nOn December 26, 1981, \"For Those About",
+   "link": "https://www.threads.com/@heavymusix/post/DhbQnsvp7rK",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "platform": "facebook",
    "id": "1501072919761452_122107302375589764",
@@ -47,7 +184,7 @@
    "kind": "image",
    "text": "💀 GOT OFFERED A DEAL? CHECK IT FIRST\n\nPut the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not leg",
    "link": "https://www.threads.com/@heavymusix/post/DhbBFLOlHjH",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -62,9 +199,9 @@
    "text": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://youtube.com/shorts/C9gQfUuVSeA",
    "privacy": "public",
-   "views": 79,
-   "likes": 1,
-   "comments": 0
+   "views": 118,
+   "likes": 2,
+   "comments": 1
   },
   {
    "platform": "facebook",
@@ -76,9 +213,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 0,
+   "post_media_view": 2,
    "post_clicks": 0,
-   "post_video_views": 0
+   "post_video_views": 1
   },
   {
    "platform": "instagram",
@@ -87,15 +224,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 5,
+   "likes": 19,
    "comments": 0,
-   "views": 165,
-   "reach": 130,
-   "shares": 0,
+   "views": 415,
+   "reach": 349,
+   "shares": 1,
    "saved": 0,
-   "total_interactions": 6,
-   "ig_reels_avg_watch_time": 4256,
-   "ig_reels_video_view_total_time": 549143
+   "total_interactions": 22,
+   "ig_reels_avg_watch_time": 4707,
+   "ig_reels_video_view_total_time": 1600660
   },
   {
    "platform": "threads",
@@ -119,7 +256,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1053,
+   "views": 1078,
    "likes": 15,
    "comments": 0
   },
@@ -146,13 +283,13 @@
    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
    "likes": 7,
    "comments": 0,
-   "views": 124,
-   "reach": 105,
+   "views": 126,
+   "reach": 106,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 3639,
-   "ig_reels_video_view_total_time": 407646
+   "ig_reels_avg_watch_time": 3798,
+   "ig_reels_video_view_total_time": 436772
   },
   {
    "platform": "threads",
@@ -204,7 +341,7 @@
    "text": "Megadeth's drummer's band: Savage Lands",
    "link": "https://youtube.com/shorts/btX-Ml70IJM",
    "privacy": "public",
-   "views": 875,
+   "views": 876,
    "likes": 4,
    "comments": 0
   },
@@ -218,7 +355,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 0,
+   "post_media_view": 1,
    "post_clicks": 0,
    "post_video_views": 0
   },
@@ -231,13 +368,13 @@
    "link": "https://www.instagram.com/reel/DhYILEXgzEZ/",
    "likes": 1,
    "comments": 0,
-   "views": 27,
+   "views": 29,
    "reach": 16,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3774,
-   "ig_reels_video_view_total_time": 71717
+   "ig_reels_avg_watch_time": 3724,
+   "ig_reels_video_view_total_time": 74498
   },
   {
    "platform": "threads",
@@ -261,9 +398,12 @@
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 180,
+   "views": 190,
    "likes": 10,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 7,
+   "avg_percent_watched": 60.49,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -318,9 +458,12 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1347,
+   "views": 1356,
    "likes": 39,
-   "comments": 1
+   "comments": 1,
+   "avg_view_seconds": 12,
+   "avg_percent_watched": 98.52,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -350,8 +493,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7505,
-   "ig_reels_video_view_total_time": 67552
+   "ig_reels_avg_watch_time": 6849,
+   "ig_reels_video_view_total_time": 68499
   },
   {
    "platform": "threads",
@@ -381,8 +524,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 10163,
-   "ig_reels_video_view_total_time": 101633
+   "ig_reels_avg_watch_time": 9290,
+   "ig_reels_video_view_total_time": 102200
   },
   {
    "platform": "threads",
@@ -419,7 +562,7 @@
    "kind": "video",
    "text": "⚡ LEMMY WAS BORN ON CHRISTMAS EVE ⚡\n\nIan Fraser \"Lemmy\" Kilmister was born on December 24, 1945, in Stoke-on-Trent, England. He founded Motö",
    "link": "https://www.threads.com/@heavymusix/post/DhVsipLK64X",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -434,9 +577,12 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1357,
+   "views": 1361,
    "likes": 14,
-   "comments": 1
+   "comments": 1,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 75.44,
+   "subscribers_gained": 2
   },
   {
    "platform": "facebook",
@@ -466,8 +612,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2836,
-   "ig_reels_video_view_total_time": 320505
+   "ig_reels_avg_watch_time": 2815,
+   "ig_reels_video_view_total_time": 320942
   },
   {
    "platform": "threads",
@@ -491,11 +637,11 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1386,
+   "views": 1418,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 88.66,
+   "avg_percent_watched": 88.45,
    "subscribers_gained": 0
   },
   {
@@ -593,11 +739,11 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 130,
+   "views": 131,
    "likes": 6,
    "comments": 0,
-   "avg_view_seconds": 7,
-   "avg_percent_watched": 61.1,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 70.97,
    "subscribers_gained": 0
   },
   {
@@ -628,8 +774,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1580,
-   "ig_reels_video_view_total_time": 116936
+   "ig_reels_avg_watch_time": 1561,
+   "ig_reels_video_view_total_time": 117083
   },
   {
    "platform": "threads",
@@ -653,12 +799,12 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 484,
+   "views": 485,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 77.52,
-   "subscribers_gained": 2
+   "avg_percent_watched": 79.08,
+   "subscribers_gained": 3
   },
   {
    "platform": "facebook",
@@ -741,11 +887,11 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 697,
+   "views": 700,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 79.96,
+   "avg_percent_watched": 79.84,
    "subscribers_gained": 1
   },
   {
@@ -893,7 +1039,7 @@
    "likes": 10,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 90.55,
+   "avg_percent_watched": 90.69,
    "subscribers_gained": 0
   },
   {
@@ -906,9 +1052,9 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "post_media_view": 0,
+   "post_media_view": 4,
    "post_clicks": 0,
-   "post_video_views": 0
+   "post_video_views": 2
   },
   {
    "platform": "instagram",
@@ -1069,11 +1215,11 @@
    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
    "link": "https://youtube.com/shorts/Sl82yCqL97g",
    "privacy": "public",
-   "views": 1380,
+   "views": 1382,
    "likes": 16,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 79.17,
+   "avg_percent_watched": 79.31,
    "subscribers_gained": 4
   },
   {
@@ -1172,13 +1318,13 @@
    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
    "likes": 3,
    "comments": 0,
-   "views": 33,
-   "reach": 26,
+   "views": 34,
+   "reach": 27,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 11736,
-   "ig_reels_video_view_total_time": 340346
+   "ig_reels_avg_watch_time": 11476,
+   "ig_reels_video_view_total_time": 344280
   },
   {
    "platform": "threads",
@@ -1289,28 +1435,6 @@
    "link": "https://www.threads.com/@heavymusix/post/Dg_u8PUkXPu"
   },
   {
-   "platform": "threads",
-   "id": "17967819729211819",
-   "when": "2026-11-28T02:53:10+0000",
-   "kind": "repost_facade",
-   "text": "",
-   "link": "https://www.threads.com/@heavymusix/post/DgROgfVm3l0"
-  },
-  {
-   "platform": "threads",
-   "id": "17990830080052792",
-   "when": "2026-10-26T05:15:04+0000",
-   "kind": "image",
-   "text": "Meet & Greet Las Vegas July 2026.  Thanks for playing “As I boil ice” for soundcheck.  Definitely will always remember this experience and h",
-   "link": "https://www.threads.com/@heavymusix/post/De8gg5-jGXk",
-   "views": 55,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "instagram",
    "id": "18127132021907492",
    "when": "2026-10-26T05:14:58+0000",
@@ -1325,14 +1449,6 @@
    "saved": 1,
    "total_interactions": 5,
    "follows": 0
-  },
-  {
-   "platform": "threads",
-   "id": "18170032849451321",
-   "when": "2026-08-05T00:55:14+0000",
-   "kind": "repost_facade",
-   "text": "",
-   "link": "https://www.threads.com/@heavymusix/post/Dbo5mHrmpdo"
   }
  ]
 }
