@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "about.html: new short story in Heavy's words on top (his pick, version A), Listen free and Join free buttons; the two bullet-list boxes and the extra email button came off; fine print stays folded below"
+  ],
+  "why": "Heavy asked for it and approved the exact words: 'A update site'. Number: play and join taps on the About page, check Jan 9, 2027.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "metal-2026.html: new page, every radio song with a checked 2026 year, one Play for all (built by _year_page in scripts/build_pages.py, gym.html's design, not in the menu)"
   ],
   "why": "Growth exception: gets visitors to press Play while year-end lists are everywhere. Good for fans (hear the year in one press), bands (their new songs heard), us (plays). Number: visits and play taps on the page, from 0, check Jan 9, 2027.",
