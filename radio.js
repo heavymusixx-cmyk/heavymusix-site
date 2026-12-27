@@ -871,14 +871,25 @@
   }
   /* The short "what you get" videos on our pages (Heavy, Dec 26, 2026): only one thing plays at a time. The video stops the
      radio, and the radio stops the video (in onState). Counted once per page view, anonymously. */
+  /* Music that was on before the video picks up again by itself when the video ends or the fan opens another page (Heavy,
+     Dec 26, 2026: "Can after video the player continue automatically?"). It never starts music that wasn't playing. */
+  var promoHeld = '';
+  function promoDone(){
+    var h = promoHeld; promoHeld = ''; if (!h || !mode) return;
+    if (h === 'dj'){ var p = djAudio && djAudio.play(); if (p && p.catch) p.catch(function(){}); }
+    else try { player.playVideo(); } catch (x) {}
+  }
+  document.addEventListener('ended', function(e){ if (e.target && e.target.matches && e.target.matches('video[data-promo]')) promoDone(); }, true);
   document.addEventListener('play', function(e){
     var v = e.target; if (!v || !v.matches || !v.matches('video[data-promo]')) return;
-    djStop();
-    try { var s = player && player.getPlayerState(); if (s === 1 || s === 3) player.pauseVideo(); } catch (x) {}
+    v.onpause = function(){ if (!v.isConnected) promoDone(); };   // the page changed while it played
+    if (djPlaying()){ promoHeld = 'dj'; djAudio.pause(); }
+    else try { var s = player && player.getPlayerState(); if (s === 1 || s === 3){ promoHeld = 'yt'; player.pauseVideo(); } } catch (x) {}
     if (!v.dataset.counted){ v.dataset.counted = '1'; gcEvent('promo-play/' + v.getAttribute('data-promo')); }
   }, true);
   function onState(e){
     if (e.data === 1) djStop();   // a song (or anything on YouTube) started: no talk break plays over it
+    if (e.data === 1) promoHeld = '';
     if (e.data === 1) document.querySelectorAll('video[data-promo]').forEach(function(v){ v.pause(); });
     if (e.data === 1) trackListening();
     if (e.data === 1 && mode && mode.kind === 'radio') savePos(radioIndex());
