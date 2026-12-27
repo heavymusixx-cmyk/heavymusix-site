@@ -25,12 +25,20 @@ def api(path, **params):
         "Authorization": "Bearer " + os.environ["GOATCOUNTER_TOKEN"].strip(),
         "Content-Type": "application/json",
     })
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        print("GoatCounter", path, "answered", e.code, e.read()[:300])
-        raise
+    # Retry (Dec 27, 2026): GoatCounter once answered 404 "not found" for a moment and the
+    # whole day's row was lost until a rerun 3 hours later. Try 4 times, a minute apart.
+    import time
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            code = getattr(e, "code", None)
+            body = e.read()[:300] if hasattr(e, "read") else str(e)
+            print("GoatCounter", path, "answered", code, body, "try", attempt + 1)
+            if attempt == 3 or code in (400, 401, 403):
+                raise
+            time.sleep(60)
 
 
 def main():
