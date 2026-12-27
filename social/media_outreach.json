@@ -3,6 +3,66 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself.",
  "sent": [
   {
+   "date": "2026-12-27",
+   "outlet": "LA Metal Media (Arizona Rock and Metal Magazine)",
+   "type": "metal concert/news magazine, Phoenix AZ",
+   "to": "Allie@LAMetalMedia.com",
+   "source": "https://www.lametalmedia.com/contact (Editor-in-Chief)",
+   "angle": "Arizona metal shows list (55 shows), Tesseract/Entheos Jan 22 and Brutal Bash 3 Jan 29 at the Nile; credit-and-link offer",
+   "subject": "Free list of every Arizona metal show, for your readers",
+   "status": "sent",
+   "follow_up_after": "2027-01-06",
+   "thread_id": "1a2b93616f2f3ef9"
+  },
+  {
+   "date": "2026-12-27",
+   "outlet": "DC Heavy Metal",
+   "type": "metal blog, DC/Baltimore/Virginia shows",
+   "to": "DCHeavyMetal@Gmail.com",
+   "source": "https://dcheavymetal.com/ (address the site publishes; active Dec 10, 2026)",
+   "angle": "Baltimore page (10 shows: Meshuggah Feb 27, Nile+Coroner Apr 7) and DC page (Cryptopsy Feb 11)",
+   "subject": "Free Baltimore and DC metal show pages for your readers",
+   "status": "sent",
+   "follow_up_after": "2027-01-06",
+   "thread_id": "1a2b93618aed3b3b"
+  },
+  {
+   "date": "2026-12-27",
+   "outlet": "70000 Tons of Metal",
+   "type": "festival (cruise, Jan 14-18, 2027)",
+   "to": "press@70000tons.com",
+   "source": "https://70000tons.com/press/ (media inquiries)",
+   "angle": "free hear-the-bands page, 14 songs from 6 bands; ask: share or link, tag @heavymusix",
+   "subject": "A free \"hear the bands\" page for 70000 Tons of Metal 2027",
+   "status": "sent",
+   "follow_up_after": "2027-01-06",
+   "thread_id": "1a2b9361b4cc3d3d"
+  },
+  {
+   "date": "2026-12-27",
+   "outlet": "Progresja (Warsaw)",
+   "type": "venue",
+   "to": "karol@progresja.com",
+   "source": "https://progresja.com/en/about-progresja/for-promoters/ (PR Manager & Promoter)",
+   "angle": "Warsaw city page, 7 of their shows; share or tag",
+   "subject": "Your metal shows on a free Warsaw page",
+   "status": "sent",
+   "follow_up_after": "2027-01-06",
+   "thread_id": "1a2b9361d456b38d"
+  },
+  {
+   "date": "2026-12-27",
+   "outlet": "Backstage (Munich)",
+   "type": "venue",
+   "to": "mail@backstage.eu",
+   "source": "https://www.backstage.eu (general address on its own site)",
+   "angle": "Munich city page, 10 of their shows; share or tag",
+   "subject": "Your metal shows on a free Munich page",
+   "status": "sent",
+   "follow_up_after": "2027-01-06",
+   "thread_id": "1a2b9361cd15563a"
+  },
+  {
    "date": "2026-12-26",
    "outlet": "The Nile Theater and The Rosetta Room (Mesa)",
    "type": "venue",
@@ -465,6 +525,19 @@
    "contact": "none found yet; find an email the page publishes (bio, about, website). Never a guessed address; robots can't send first DMs",
    "angle": "Big news-card page (92 likes on a Trivium story, Dec 26). Our free radio, worldwide shows and band pages; one ask: share or tag us when they post a band we play, and we share theirs back.",
    "notes": "From Heavy, Dec 26, 2026 ('Reach out to them'). Their Dec 2026 Trivium/Alex Rüdinger post was our tip for the Dec 28 morning post. If no email turns up in 7 days, tell Heavy in the report so he can send one DM himself if he wants."
+  },
+  {
+   "outlet": "Metal Obsession",
+   "type": "metal webzine (Australia)",
+   "contact": "anwar@metalobsession.net (metalobsession.net/contact: interview/review requests, content, general inquiries)",
+   "angle": "Australian city pages (Death Angel, Periphery, Clutch runs) and Froth & Fury page",
+   "notes": "Dec 27: couldn't load the home page to confirm it's still posting; check first"
+  },
+  {
+   "outlet": "Ed Masley, The Arizona Republic (azcentral)",
+   "type": "Phoenix daily, pop music critic who covers metal shows",
+   "contact": "none confirmed (Dec 27: no address found on a page the paper publishes)",
+   "angle": "Arizona metal shows list"
   }
  ],
  "not_a_fit": [
@@ -495,14 +568,19 @@
   {
    "outlet": "Blabbermouth",
    "why": "Dec 26: news goes only through their Submit News form (no email for news); we don't fill forms. Revisit if they publish a news email."
+  },
+  {
+   "outlet": "Sphere (Las Vegas)",
+   "reason": "Dec 27, 2026: arena run by a big promoter; venue rule says skip arenas, clubs share more"
+  },
+  {
+   "outlet": "The Moshville Times (UK)",
+   "reason": "Dec 27, 2026: contact form only, and charges £15 per 'Headline Act' article (pay-to-play)"
   }
  ],
  "venue_queue": [
   "Barba Negra | Budapest, Hungary | 6 shows",
-  "Progresja | Warsaw, Poland | 6 shows",
-  "Sphere | Las Vegas, NV | 12 shows",
   "Slay | Glasgow, UK | 6 shows",
-  "Backstage | Munich, Germany | 6 shows",
   "Come and Take It Live | Austin, TX | 8 shows",
   "AFAS Live | Amsterdam, Netherlands | 5 shows",
   "Ancienne Belgique | Brussels, Belgium | 5 shows",
@@ -592,7 +670,6 @@
   "Mohegan Sun Arena | Uncasville, CT | 3 shows"
  ],
  "festival_queue": [
-  "70000 Tons of Metal | metal-festivals/70000-tons-of-metal.html | 2027-01-14 | cruise | 47 announced bands searchable, 6 playable",
   "ShipRocked | metal-festivals.html#f-shiprocked | 2027-01-24 | cruise | 34 announced bands searchable, 1 playable",
   "Froth & Fury Festival | metal-festivals/froth-fury-festival.html | 2027-01-30 | festival | 28 announced bands searchable, 4 playable",
   "Inferno Metal Festival | metal-festivals.html#f-inferno-metal-festival | 2027-03-25 | festival | 52 announced bands searchable, 3 playable",
@@ -629,5 +706,12 @@
   "Dynamo Metalfest | metal-festivals/dynamo-metalfest.html | 2027-08-13 | festival | 32 announced bands searchable, 13 playable",
   "Summer Breeze Open Air | metal-festivals/summer-breeze-open-air.html | 2027-08-18 | festival | 92 announced bands searchable, 10 playable",
   "Headbangers Boat | metal-festivals.html#f-headbangers-boat | 2028-05-27 | cruise | 6 announced bands searchable, 3 playable"
- ]
+ ],
+ "queue_notes": {
+  "Barba Negra | Budapest": "Dec 27: no published email found (searches show only ticket sites); try barbanegra.hu directly",
+  "Slay | Glasgow": "Dec 27: no published email found",
+  "Come and Take It Live | Austin": "Dec 27: no published email found",
+  "ShipRocked": "Dec 27: no press address found",
+  "Froth & Fury Festival": "Dec 27: no published address found (site wouldn't load)"
+ }
 }
