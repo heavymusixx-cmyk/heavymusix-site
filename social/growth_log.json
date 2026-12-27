@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Fan questions: the 8:41 PM post now asks a question whenever that day's afternoon post isn't one (queued posts and the famous-band extra were taking the afternoon, leaving Wed/Fri/Sun with no question), and a question posted in the last 14 days is skipped",
+  "why": "Questions are our best Threads posts (19-20 views vs 1-6 for the rest) and feed fan_answers.json; tomorrow had no question, and 'Gateway song' (asked Dec 22) was next in line",
+  "undo": "git revert this commit (scripts/social_plan.py _question and plan night)",
+  "check_next": "2027-01-03: questions posted Dec 27-Jan 2 (should be 6-7, none repeated) and Threads replies/views on them vs the Dec 22-25 questions"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Dec 27 morning: Metallica Master of Puppets history gets a specific hook ('41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS') and a pick-one ask instead of the generic 'TODAY IN METAL HISTORY' / 'Did you know this one?'",
+  "why": "Generic history hooks averaged 6 views a post over 14 days (scorecard); band-first specific hooks got 123-128 on Instagram (Dave Murray, Iron Maiden BBC)",
+  "undo": "delete the 2026-12-27 morning entry in social/queue.json",
+  "check_next": "2026-12-30: Instagram and YouTube views on Dec 27 morning vs the Dec 23 and Dec 26 mornings (81, 432 with a band share)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Rising bands get two of the next morning posts (Praetor Dec 29, Entheos Jan 2) in place of the news headline, using the Bloodstain recipe: one band, a hook a stranger would stop for, a famous name or surprising fact, tag and share invite. Bloodstain thanked in a comment.",
   "why": "Bloodstain reposted our Dec 26 Reel: 432 views, 20 likes on Instagram, our best ever (next best 128). News mornings got 10-81. A band sharing beats a famous band ignoring us: Metallica's birthday post had 36.",
   "undo": "remove the Dec 29 and Jan 2 morning entries in social/queue.json",

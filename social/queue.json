@@ -127,6 +127,20 @@
  },
  {
   "date": "2026-12-27",
+  "slot": "morning",
+  "kicker": "Metallica, 1985",
+  "big": "Master of Puppets: finished 41 years ago today",
+  "body": "December 27, 1985: Metallica finish recording their third album. It became one of the most important metal albums ever made.",
+  "hook": "⚡ 41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS ⚡",
+  "text": "On December 27, 1985, Metallica finished recording their third album, \"Master of Puppets\". It became one of the most important metal albums ever made.",
+  "ask": "Pick one: Battery, the title track or Orion? 👇",
+  "tags": "#Metallica #MasterOfPuppets #metal #HeavyMusix #metalhistory",
+  "page": "bands/metallica.html",
+  "more": "Hear Metallica free on HeavyMusix Radio. Press play on heavymusix.com",
+  "note": "Dec 26 social manager: same history.js fact (WRAT, iHeartRadio), but a specific hook. Generic 'TODAY IN METAL HISTORY' hooks averaged 6 views a post (scorecard type:history, 14 days); specific band-first hooks got 123-128 on Instagram."
+ },
+ {
+  "date": "2026-12-27",
   "slot": "evening",
   "kicker": "Savage Lands",
   "big": "One album. Metal's big names.",

@@ -360,6 +360,21 @@ def _question(day, night=False):
     # One question a day at most (Tuesday can have two), so walking the list by date never repeats one within two weeks.
     n = len(QUESTIONS)
     i = (day.toordinal() + (n // 2 if not night and day.weekday() == 1 else 0)) % n
+    # Dec 26, 2026 (social manager): night questions made the date walk repeat ("Gateway song" Dec 22, then planned Dec 27),
+    # so skip any question posted in the last 14 days (social/posted.json keys are "YYYY-MM-DD-slot").
+    recent = set()
+    try:
+        cut = (day - datetime.timedelta(days=14)).isoformat()
+        for k, v in json.load(open("social/posted.json", encoding="utf-8")).items():
+            w = str(v.get("what", ""))
+            if k[:10] >= cut and k[:10] < day.isoformat() and w.startswith("MetalHeads, tell us: "):
+                recent.add(w[len("MetalHeads, tell us: "):])
+    except Exception:
+        pass
+    for step in range(n):
+        if QUESTIONS[(i + step) % n][0] not in recent:
+            i = (i + step) % n
+            break
     big, text, page, more = QUESTIONS[i]
     return {"kicker": "MetalHeads, tell us", "big": big, "body": text,
             "hook": "🤘 METALHEADS, TELL US 🤘", "text": text,
@@ -610,7 +625,12 @@ def plan(day, slot):
     elif slot == "matinee":
         order = [lambda: _week_band(day) if wd != 3 else None, lambda: _hear(day), lambda: _promo(day, 2)]
     elif slot == "night":   # a question on the days the afternoon post isn't one (Wed, Fri, Sun), else a second, different promo
-        order = [lambda: _promo(day, 3)] if wd in (2, 4, 6) else [lambda: _question(day, night=True)]
+        # Dec 26, 2026 (social manager): Wed/Fri/Sun assumed the afternoon was a question, but a queued post or the
+        # famous-band extra often takes the afternoon, leaving the day with no question at all. Questions get our best
+        # Threads views (19-20 vs 1-6) and feed social/fan_answers.json, so ask at night whenever the afternoon didn't.
+        aft = _queued(day, "afternoon") or plan(day, "afternoon") or {}
+        asked = aft.get("kicker") == "MetalHeads, tell us"
+        order = [lambda: _promo(day, 3)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
     elif slot == "morning":
         order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":
