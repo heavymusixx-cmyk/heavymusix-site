@@ -7,6 +7,19 @@
 var NEWS = [
   {
     date: "2026-12-27",
+    tag: "News",
+    title: "Your local club needs you: how metal fans can keep small venues alive in 2027",
+    text: [
+      "Every band on HeavyMusix Radio started on a small stage. The club down the street is where a local band plays its first real show, where touring bands stop between the big cities, and where a lot of us saw our first pit. Those rooms are in trouble, and fans can do more to keep them open than most people think.",
+      "The numbers are hard to ignore. In the US, a study by the National Independent Venue Association found that 64% of independent venues, promoters and festivals are not making a profit. In the UK, the Music Venue Trust counted 30 grassroots venues that closed for good in 2025. More than half of the ones still open made no profit, the rest averaged a margin of about 2.5%, and the sector lost over 6,000 jobs. The Trust also says 175 towns and cities with a grassroots venue no longer get regular touring shows at all.",
+      "When a small club closes, local bands lose the place where they learn to play live, touring bands lose a night on the road, and fans lose the cheapest, closest way to see heavy music up close.",
+      "Here is what actually helps. Go to one local show this month, and bring a friend who has never been. Buy your ticket from the venue or its official seller, so the money stays with the show. Get there early for the openers: they are the next headliners. Buy a shirt at the merch table, because merch is often the money that gets a band to the next town. Grab a drink or something to eat at the bar, since that is what keeps many clubs open. And follow, share and join the email list of your local room, so you hear about the next show first.",
+      "Finding the shows is the easy part. HeavyMusix lists metal shows city by city around the world, free. Tap any show for the club's address, age limit and directions, and where we have confirmed it on two sources, a note that bands keep 100% of their merch at that venue.",
+      "Source: National Independent Venue Association via NPR and Axios, Music Venue Trust, Kerrang!, Music Week"
+    ]
+  },
+  {
+    date: "2026-12-27",
     tag: "Tours",
     title: "Festival lineup roundup: Dimmu Borgir and Biohazard join Hellsinki 2027, as Gorguts and Fulci head to Milwaukee Metal Fest",
     text: [
