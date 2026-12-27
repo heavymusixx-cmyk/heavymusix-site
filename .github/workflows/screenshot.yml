@@ -64,4 +64,5 @@ jobs:
           git config user.email "heavymusixx@gmail.com"
           git add shots
           git diff --cached --quiet || git commit -m "Public view screenshots $(date -u +%F)"
-          git push origin reports
+          # another robot may save to this branch at the same second (it failed on Dec 26, 2026): pull and try again
+          for i in 1 2 3 4 5; do git push origin reports && exit 0; sleep $((i * 3)); git pull --rebase origin reports || git rebase --abort || true; done; exit 1
