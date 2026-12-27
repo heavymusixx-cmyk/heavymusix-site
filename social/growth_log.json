@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Instagram can now get swipe-through slides; the Jan 5 band post is the first (7 slides)",
+  "why": "The two most shared posts Heavy sent were slides",
+  "undo": "take \"slides\" out of the queue entry",
+  "check_next": "2027-01-09: saves and sends on Jan 5 vs. our Reels, and that it really posted as slides"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Festival and cruise pages with a Play button each; one friendly note a day to a festival from Dec 27, 70000 Tons first (sails Jan 14); post Jan 10",
   "why": "Heavy: 'How do we use it to partner up with the festivals'",
   "undo": "see site_log.json",

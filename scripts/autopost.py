@@ -53,7 +53,7 @@ item = social_plan.plan(now.date(), slot)
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
 for q in load("social/queue.json", []):
     if q.get("date") == today and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs", "slides") and v})
         print("Using the hand-written post from social/queue.json")
         break
 item["link"] = social_plan.link(item, "facebook")
@@ -112,6 +112,11 @@ try:
         json.dump({"credit": item.get("music_credit", "")}, open(reel_path + ".json", "w"))
     if not os.path.exists(card_path) or not (NO_VIDEO or os.path.exists(reel_path)):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
+        if item.get("slides"):
+            try:
+                ig_card.slides(f"social/cards/{key}", item["slides"])
+            except Exception as e:
+                print("Slides not made:", str(e)[:200])
         # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
         # "video": true in social/free_music.json, rotating through their heaviest 12-second parts.
         try:
@@ -234,7 +239,33 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
     base = f"https://graph.facebook.com/v21.0/{os.environ['IG_USER_ID']}"
     tok = os.environ["META_PAGE_TOKEN"]
     try:
-        if vid:
+        c = None
+        # Slides (Dec 26, 2026): a queue entry with "slides" goes up as a swipe-through post on Instagram; every other platform
+        # still gets the video. If any slide fails, the normal Reel goes up instead, so the post is never lost.
+        n = len(item.get("slides") or [])
+        if n > 1:
+            try:
+                kids = []
+                for i in range(1, n + 1):
+                    u = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/social/cards/{key}-s{i}.jpg"
+                    for _ in range(6):
+                        if image_ok(u):
+                            break
+                        time.sleep(5)
+                    kids.append(call(f"{base}/media", {"image_url": u, "is_carousel_item": "true", "access_token": tok})["id"])
+                who = social_plan.collab_handles(item)
+                c = call(f"{base}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": clip(social_plan.caption(item, "instagram"), 2100),
+                                           **({"collaborators": json.dumps(who)} if who else {}), "access_token": tok})
+                wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code")
+                results["instagram_slides"] = n
+                if who:
+                    results["instagram_collab"] = ", ".join(who)
+            except Exception as e:
+                c = None
+                results["instagram_slides_note"] = "posted as a Reel instead: " + str(e)[:200]
+        if c:
+            pass
+        elif vid:
             loc = ig_location(tok)
             reel = {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok}
             # Collab invite (owner, Dec 20, 2026: "all bands on our radio"): the Reel is offered to the band
@@ -242,7 +273,6 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
             # Dec 26, 2026: several bands can be invited on one Reel ("collabs" in social/queue.json).
             collab = social_plan.collab_handles(item)
             tries = [({"location_id": loc} if loc else {}, collab)] + [({}, [h]) for h in collab[:5] if len(collab) > 1] + [({}, [])]
-            c = None
             for place, who in tries:   # a location or an account Instagram won't take never stops the post
                 try:
                     c = call(f"{base}/media", {**reel, **place, **({"collaborators": json.dumps(who)} if who else {})})

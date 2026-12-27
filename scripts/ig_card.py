@@ -140,5 +140,14 @@ def make(out, kicker, big, body):
     return out
 
 
+def slides(prefix, items):
+    """Swipe-through pictures for one Instagram post (Dec 26, 2026; the two most shared posts Heavy sent were both slides).
+    items = [[big line, short text], ...], up to 10. The first is the hook. Writes <prefix>-s1.jpg ... and returns the paths."""
+    items, out = items[:10], []
+    for i, (big, body) in enumerate(items, 1):
+        out.append(make(f"{prefix}-s{i}.jpg", "Swipe" if i == 1 else f"{i} of {len(items)}", big, body))
+    return out
+
+
 if __name__ == "__main__":
     make(*sys.argv[1:5])
