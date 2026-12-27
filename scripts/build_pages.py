@@ -315,7 +315,29 @@ for _x in load_json("show/catalog.json", []):
 
 # ---------------------------------------------------------------- news stories
 STORY_ART = {"News": "news", "Tours": "tours", "Shows": "tours", "Releases": "releases", "Arizona": "arizona", "Throwback": "throwback"}   # original HeavyMusix story pictures (owner approved, Dec 1, 2026)
+# One block list for the whole site (Heavy, Dec 26, 2026: "No white power racist festivals or bands", shows and music too).
+def _nh(s):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", (s or "").replace("ł", "l").replace("Ł", "L").replace("ø", "o")).encode("ascii", "ignore").decode().lower())
+
+
+_nhf = json.load(open("rotator/not_here.json", encoding="utf-8"))
+NOT_HERE, NOT_FEST = {_nh(b) for b in _nhf["bands"]}, {_nh(b) for b in _nhf["festivals"]}
+
+
+def clean_bill(bill):
+    """The bill without blocked names; "" when a blocked name leads it (that show is theirs, so it isn't listed)."""
+    names = [b.strip() for b in (bill or "").split(",") if b.strip()]
+    if not names or any(_nh(n.split(":")[-1]) in NOT_HERE or _nh(n) in NOT_HERE for n in names[:1]):
+        return ""
+    keep = [n for n in names if _nh(n) not in NOT_HERE]
+    return bill if len(keep) == len(names) else ", ".join(keep)
+
+
 news = js_data("news.js", "NEWS")
+_nhw = [n["title"] for n in news if any(_nh(w) in NOT_HERE for w in re.findall(r"[^\s,;:'’\"“”().]+", n["title"]))]
+if _nhw:
+    print("WARNING: a story names a band we don't cover (rotator/not_here.json):", _nhw[:5])
 # Faster home page (owner, Dec 7, 2026): news-latest.js carries only the newest 40 stories plus the same helper
 # functions, for pages that just show recent headlines (home, Arizona). The full news.js stays for the news page.
 _nsrc = open("news.js", encoding="utf-8").read()
@@ -749,7 +771,10 @@ for e in live:
     pages.append((f"episodes/{e['n']}.html", (e.get("live") or TODAY.isoformat())[:10]))
 
 # ---------------------------------------------------------------- Arizona shows this week
-shows = sorted((s for s in js_data("shows.js", "SHOWS") if s["date"] >= TODAY.isoformat()),
+_az_raw = js_data("shows.js", "SHOWS")
+if any(clean_bill(s["bands"]) != s["bands"] for s in _az_raw if s["date"] >= TODAY.isoformat()):
+    print("WARNING: shows.js lists a band we don't cover (rotator/not_here.json); take it out")
+shows = sorted(({**s, "bands": clean_bill(s["bands"])} for s in _az_raw if s["date"] >= TODAY.isoformat() and clean_bill(s["bands"])),
                key=lambda s: (s["date"], s["city"]))
 week_end = (TODAY + datetime.timedelta(days=7)).isoformat()
 this_week = [s for s in shows if s["date"] < week_end]
@@ -910,7 +935,7 @@ MYSHOWS_JS = """<script>(function(){
 })();</script>"""
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",
      f"Metal concerts in Phoenix, Tempe, Mesa, Tucson and across Arizona this week and coming up. Updated daily. {len(shows)} shows listed.",
-     body.replace("</section>", "</section>\n" + MYSHOWS_HTML + GOTBAND, 1) + SHOW_FILTER_JS + MYSHOWS_JS, nav="arizona-metal-shows.html", ld=events or None, gotband=False)
+     body.replace("</section>", "</section>\n" + '<section class="nearsec" aria-label="Shows near you by email"><div class="wrap"><div data-nearjoin="Phoenix, AZ"></div></div></section>' + MYSHOWS_HTML + GOTBAND, 1) + SHOW_FILTER_JS + MYSHOWS_JS, nav="arizona-metal-shows.html", ld=events or None, gotband=False)
 pages.append(("arizona-metal-shows.html", TODAY.isoformat()))
 
 shutil.rmtree("genres", ignore_errors=True)   # genre pages retired Nov 21, 2026; old links land on 404.html, which sends them to Find a band

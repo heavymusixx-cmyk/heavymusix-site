@@ -2,6 +2,26 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "'Get shows near you by email' box on the shows hub, every city page and the Arizona shows page",
+   "The Tuesday email opens with the shows near each fan's city, if they gave one"
+  ],
+  "why": "Heavy asked for show reminders and said 'Do what's best'. Our sign-up already promised local shows; now the email really does it",
+  "number": "join-start/shows, join-sent/shows, email subscribers (0 real fans now)",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "One block list for radio, shows, festivals and news (rotator/not_here.json)",
+   "One old news story and one history line taken off, one name taken out of a festival story, and those names kept off the festival bills"
+  ],
+  "why": "Heavy: 'No white power racist festivals or bands', shows and music too",
+  "undo": "only on Heavy's word"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "'Remind me' on every festival and cruise: adds it to the fan's own calendar with reminders 30 days, 7 days and 1 day before"
   ],
   "why": "Heavy: 'could we offer show reminders'. Works today, free, collects nothing",

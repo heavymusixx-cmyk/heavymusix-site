@@ -40,6 +40,8 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     "Mötley Crüe", "Poison", "Ratt", "Warrant", "Cinderella", "Winger", "Dokken", "Skid Row", "Quiet Riot", "Twisted Sister",
     "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla",
     "Rage Against The Machine", "Faith No More")}   # these two: Heavy, Dec 26, 2026, "Do it"
+with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
+    SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",

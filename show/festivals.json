@@ -3,7 +3,7 @@
  "_rules": [
   "start/end from the festival's own site or two independent sources; empty when only a band's own date is known (the page then shows that date).",
   "lineup = show/bands.json keys of bands on HeavyMusix Radio that BOTH a full lineup list and a second source name (or the festival's own site). A band's own tour date that matches 'match' is added by itself.",
-  "bill = EVERY announced band, not only ours (Heavy, Dec 26, 2026: 'All bands dude get it right'): fans search any band. From the festival's own site or official press release, or two independent sources; bill_checked = the date. The nightly task re-checks the 4 oldest bill_checked festivals each run and adds new waves, removes cancelled bands. 'lineup' stays the bill's bands that are on our radio. Names in skip_names are left off for now; the No hate rule in CLAUDE.md applies.",
+  "bill = EVERY announced band, not only ours (Heavy, Dec 26, 2026: 'All bands dude get it right'): fans search any band. From the festival's own site or official press release, or two independent sources; bill_checked = the date. The nightly task re-checks the 4 oldest bill_checked festivals each run and adds new waves, removes cancelled bands. 'lineup' stays the bill's bands that are on our radio. Bands and festivals in rotator/not_here.json are never listed.",
   "The nightly world-shows task works through this file: fills missing dates, adds lineup waves, adds new metal festivals and cruises. Never a festival tied to hate, never a pay-to-play one. No ticket links.",
   "Being listed is free and never depends on a deal. Partnerships, tickets, booths and money are Heavy's."
  ],
@@ -3573,7 +3573,6 @@
     "https://www.skiddle.com/news/all/incineration-festival-2027-lineup-tickets/62210/"
    ],
    "bill": [
-    "Mayhem",
     "Wolves in the Throne Room",
     "Left to Die",
     "Akercocke",
@@ -4118,10 +4117,5 @@
    ],
    "bill_checked": "2026-12-26"
   }
- ],
- "skip_names": [
-  "mgla",
-  "watain",
-  "marduk"
  ]
 }

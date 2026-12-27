@@ -1036,17 +1036,6 @@ var NEWS = [
   },
   {
     date: "2026-11-25",
-    tag: "World",
-    title: "Poland's Mgła surprise-release fifth album \"Traitors to the Human Cause\", their first in seven years",
-    text: [
-      "Kraków black metal duo Mgła dropped their fifth full-length, \"Traitors to the Human Cause\", on November 24 with no warning and no promo run, the way fans have come to expect from them. It is their first studio album since \"Age of Excuse\" in 2019.",
-      "The record runs seven tracks and about 42 minutes, closing with the eight-minute title track. M handles guitars, bass and vocals and Darkside plays drums. It is out now digitally on the band's own No Solace label, with the CD shipping around December 7 and cassette and vinyl planned for 2027.",
-      "Mgła are already booked for a run of 2027 European festivals, including Inferno in Oslo, Ragnarök in Germany, Brutal Assault in the Czech Republic and Party.San.",
-      "Source: The MetalList, Chaoszine"
-    ]
-  },
-  {
-    date: "2026-11-25",
     tag: "Tours",
     title: "Paradise Lost celebrate 40 years with \"The Final Ascension\" European tour in November 2027, with Voivod and Dool",
     text: [
@@ -1436,7 +1425,7 @@ var NEWS = [
     title: "Graspop Metal Meeting 2027 adds 102 bands for its 30th edition, with Jinjer, Kreator, Arch Enemy and Dimmu Borgir",
     text: [
       "Belgium's Graspop Metal Meeting turns 30 next year, and it marked the occasion by announcing 102 new acts at once. The festival runs June 17 to 20, 2027 at Festivalpark Stenehei in Dessel. Tickets went on general sale November 14.",
-      "The heavy end of the new names is stacked: Jinjer, Kreator, Arch Enemy, Dimmu Borgir, Amon Amarth, Watain, Lorna Shore, Cryptopsy, Converge, Paradise Lost, Killswitch Engage, Overkill, Down, Nailbomb, Therion and GWAR are all in. Bruce Dickinson, Body Count, Static-X, Igorrr and Eluveitie are on the list too.",
+      "The heavy end of the new names is stacked: Jinjer, Kreator, Arch Enemy, Dimmu Borgir, Amon Amarth, Lorna Shore, Cryptopsy, Converge, Paradise Lost, Killswitch Engage, Overkill, Down, Nailbomb, Therion and GWAR are all in. Bruce Dickinson, Body Count, Static-X, Igorrr and Eluveitie are on the list too.",
       "The headliners are Parkway Drive, Helloween, Evanescence, Faith No More, blink-182, Marilyn Manson, Mötley Crüe and Slash with Myles Kennedy and The Conspirators. 38 of the new acts are playing the festival for the first time.",
       "Source: Festivalinfo, RouteNote"
     ]

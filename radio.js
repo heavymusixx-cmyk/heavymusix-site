@@ -33,23 +33,44 @@
     '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +
     '<p class="joinfine">Every Tuesday: big stories and shows near you. Leave in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p>' +
     '<p class="joinmsg" role="status" aria-live="polite"></p></form>';
+  /* "Shows near you" box on the show pages (Heavy, Dec 26, 2026): <div data-nearjoin="Phoenix, AZ"></div>. Same list and same one
+     Tuesday email; the city is what puts that fan's local shows on top (scripts/fan_email.py). */
+  function nearJoin(){
+    document.querySelectorAll('[data-nearjoin]').forEach(function(d){
+      if (d.firstChild) return;
+      d.innerHTML = '<form class="joinform panjoin nearform" data-from="shows" method="post" novalidate><h2>Get shows near you by email</h2>' +
+        '<label for="nj-email">Your email</label><input class="joinin" id="nj-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com">' +
+        '<label for="nj-city">Your city and country</label><input class="joinin" id="nj-city" type="text" name="CITY" maxlength="60" autocomplete="address-level2" placeholder="Phoenix, USA">' +
+        '<button type="submit" class="joinbtn">Send me shows</button>' +
+        '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +
+        '<p class="joinfine">One free email every Tuesday: shows near your city first, then the week in metal. Leave in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p>' +
+        '<p class="joinmsg" role="status" aria-live="polite"></p></form>';
+      var c = d.querySelector('#nj-city'), sel = document.getElementById('mycity'); c.value = d.getAttribute('data-nearjoin') || '';
+      if (sel){
+        var fill = function(){ if (sel.value && !c.dataset.typed) c.value = sel.options[sel.selectedIndex].text.replace(/\s*\(\d+\)$/, ''); };
+        c.addEventListener('input', function(){ c.dataset.typed = '1'; }); sel.addEventListener('change', fill); setTimeout(fill, 400);
+      }
+      d.querySelector('form').dataset.s = '1';
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', nearJoin); else nearJoin();
   document.addEventListener('focusin', function(e){
     var f = e.target.closest && e.target.closest('input.joinin') && e.target.closest('.panjoin');
-    if (f && f.dataset.s === '1'){ f.dataset.s = '2'; gcEvent('join-start/panel'); }
+    if (f && f.dataset.s === '1'){ f.dataset.s = '2'; gcEvent('join-start/' + (f.dataset.from || 'panel')); }
   });
   document.addEventListener('submit', function(e){
     var f = e.target.closest && e.target.closest('.panjoin'); if (!f) return;
     e.preventDefault();
-    var i = f.querySelector('.joinin'), b = f.querySelector('.joinbtn'), m = f.querySelector('.joinmsg');
+    var from = f.dataset.from || 'panel', i = f.querySelector('.joinin'), b = f.querySelector('.joinbtn'), m = f.querySelector('.joinmsg');
     if (!i.value || !i.checkValidity()){ m.textContent = 'Type your email address, like you@email.com.'; i.focus(); return; }
-    gcEvent('signup-click/panel'); b.disabled = true; m.textContent = 'One second\u2026';
+    gcEvent('signup-click/' + from); b.disabled = true; m.textContent = 'One second\u2026';
     fetch(SIGNUP + '?isAjax=1', {method: 'POST', body: new FormData(f)}).then(function(r){ return r.json(); }).then(function(j){
       if (j && j.success){
-        gcEvent('join-sent/panel');
+        gcEvent('join-sent/' + from);
         var li = f.parentNode; li.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
         li.firstChild.focus();
       } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
-    }).catch(function(){ gcEvent('join-fallback/panel'); location.href = '/newsletter.html#join'; });
+    }).catch(function(){ gcEvent('join-fallback/' + from); location.href = '/newsletter.html#join'; });
   });
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){
@@ -1201,7 +1222,7 @@
       var target = hash && document.getElementById(hash.slice(1));
       if (target) openAround(target);
       if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
-      return runScripts(scripts).then(function(){ markHome(); citySearch(); });
+      return runScripts(scripts).then(function(){ markHome(); citySearch(); nearJoin(); });
     }).catch(function(){ location.href = url; });
   }
 

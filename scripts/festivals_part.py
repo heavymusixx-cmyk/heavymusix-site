@@ -33,8 +33,10 @@ def _f_when(f):
 
 
 _f_all = load_json("show/festivals.json", {"festivals": []})
-_f_skip = set(_f_all.get("skip_names", []))
+_f_skip = NOT_HERE   # rotator/not_here.json
 for _f in _f_all["festivals"]:
+    if _nh(_f["name"]) in NOT_FEST:
+        continue
     _rx = re.compile(_f["match"], re.I)
     _days = {}
     for _k, _b in bands.items():

@@ -90,6 +90,106 @@ def pick_tips(today, week_ago, n=3):
     return out
 
 
+# ---------- Shows near you (Heavy, Dec 26, 2026: show reminders by email, "Do what's best"). The city a fan typed when signing up
+# is the switch: with a city, the Tuesday email opens with the shows near it; without one, nothing changes. We turn the typed city
+# into one of our city keys (contact field HMX_CITY) and the email service shows each fan only their own block. Never print an
+# address or a city: these logs are public.
+NEAR = "HMX_CITY"
+
+
+def _plain(s):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
+
+
+COUNTRY_ALIAS = {"usa": "united states", "us": "united states", "america": "united states", "uk": "united kingdom", "england": "united kingdom",
+                 "scotland": "united kingdom", "wales": "united kingdom", "deutschland": "germany", "holland": "netherlands", "brasil": "brazil", "espana": "spain"}
+CITY_ALIAS = {"munchen": "munich", "koln": "cologne", "wien": "vienna", "praha": "prague", "warszawa": "warsaw", "milano": "milan", "roma": "rome",
+              "lisboa": "lisbon", "kobenhavn": "copenhagen", "ciudad de mexico": "mexico city", "cdmx": "mexico city", "nyc": "new york", "new york city": "new york", "la": "los angeles"}
+
+
+def near_key(typed, cities):
+    """"Phoenix, USA" -> "phoenix-az"; a city we list no show in -> its state or country, "@United States: Arizona" / "@Germany"; else ""."""
+    parts = [_plain(p) for p in re.split(r"[,/;]", typed or "") if _plain(p)]
+    if not parts:
+        return ""
+    name = CITY_ALIAS.get(parts[0], parts[0])
+    rest = [COUNTRY_ALIAS.get(p, p) for p in parts[1:]]
+    place = lambda c: {_plain(c[2]), _plain(c[6].split(":")[-1]), _plain(c[1].rsplit(",", 1)[-1]) if "," in c[1] else ""}
+    hits = [c for c in cities if _plain(c[1].rsplit(",", 1)[0]) == name]
+    if hits and rest:
+        named = [c for c in hits if any(p in place(c) for p in rest)]
+        # "Birmingham, France" is not our Birmingham: with a known country that doesn't fit, use the country instead
+        hits = named if named or any(p in place(c) for c in cities for p in rest) else hits
+    if not hits and name in PHX and (not rest or rest[0] in ("arizona", "az", "united states")):
+        return "phoenix-az"
+    if hits:
+        return max(hits, key=lambda c: len(c[4]))[0]
+    for p in rest + [COUNTRY_ALIAS.get(parts[0], parts[0])]:   # smallest area first: a US state, then a country
+        for want in (lambda c: ":" in c[6] and p in (_plain(c[6].split(":")[-1]), _plain(c[1].rsplit(",", 1)[-1])), lambda c: p == _plain(c[2])):
+            g = [c for c in cities if want(c)]
+            if g:
+                return "@" + (g[0][6] if want(g[0]) and p != _plain(g[0][2]) else g[0][2])
+    return ""
+
+
+METRO = {"phoenix-az", "mesa-az", "tempe-az", "glendale-az", "scottsdale-az", "chandler-az", "gilbert-az", "peoria-az"}   # one drive: a Phoenix fan wants the Mesa shows too
+PHX = {"gilbert", "chandler", "scottsdale", "peoria", "glendale", "tempe", "mesa", "surprise", "goodyear", "avondale", "queen creek", "apache junction"}
+
+
+def near_block(key, cities, today):
+    """The "Shows near you" block for one city key: its own shows in the next 60 days, then others in the same state or country."""
+    lo, hi = today.isoformat(), (today + dt.timedelta(days=60)).isoformat()
+    rows = lambda cs: sorted({(x[0], x[1], x[2], c[1]) for c in cs for x in c[4] if lo <= x[0] <= hi})
+    me = next((c for c in cities if c[0] == key), None)
+    area = me[6] if me else key[1:]
+    home = [c for c in cities if c[0] in METRO] if key in METRO else [me] if me else []
+    mine = rows(home)[:8]
+    seen = {(a[0], a[1]) for a in mine}
+    around = [x for x in rows([c for c in cities if c not in home and (c[6] == area or c[2] == area)]) if (x[0], x[1]) not in seen][:4 if mine else 6]
+    if not mine and not around:
+        return ""
+    li = lambda x: f'<li style="margin:6px 0"><strong>{esc(x[1])}</strong><br>{dt.date.fromisoformat(x[0]).strftime("%A, %b %-d")} &middot; {esc(x[2])}{", " if x[2] else ""}{esc(x[3])}</li>'
+    title = "Phoenix area" if key in METRO else me[1] if me else area.split(": ")[-1]
+    out = f'<div style="font:700 20px Georgia,serif;margin-bottom:6px">Shows near you: {esc(title)}</div>'
+    if mine:
+        out += '<ul style="padding-left:18px;margin:0 0 8px">' + "".join(map(li, mine)) + "</ul>"
+    elif me:
+        out += f'<p style="margin:0 0 8px">Nothing in {esc(me[1].rsplit(",", 1)[0])} in the next 60 days. Closest we have:</p>'
+    if around:
+        out += (f'<div style="font:700 15px Arial,sans-serif;margin:8px 0 2px">Also in {esc(area.split(": ")[-1])}</div>' if mine else "") + '<ul style="padding-left:18px;margin:0">' + "".join(map(li, around)) + "</ul>"
+    link = f"{SITE}metal-shows/{key}.html" if me and me[3] else f"{SITE}metal-shows.html"
+    return (f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:#e8e2d4"><div style="border:2px solid #a3121b;padding:16px;background:#140708">{out}'
+            f'<p style="margin:10px 0 0"><a href="{link}?ref=email" style="color:#ff4a52">See every show and club info</a></p>'
+            f'<p style="margin:6px 0 0;font-size:13px;color:#b9b0a2">Always check with the venue before you go. Wrong city? Just reply with yours.</p></div></td></tr>')
+
+
+def near_sections(key, list_id, today):
+    """Files every fan under a city key and returns the blocks for the cities in use, each shown only to its own fans."""
+    cities = js_data("world-shows.js", "WORLD")["cities"]
+    try:
+        call("POST", f"/contacts/attributes/normal/{NEAR}", key, {"type": "text"})
+    except urllib.error.HTTPError as e:
+        if e.code != 400:   # 400 = it already exists
+            raise
+    used, n, off = {}, 0, 0
+    while True:
+        page = call("GET", f"/contacts/lists/{list_id}/contacts?limit=500&offset={off}", key).get("contacts", [])
+        for c in page:
+            a = c.get("attributes") or {}
+            k = near_key(a.get("CITY", ""), cities)
+            if k != (a.get(NEAR) or ""):
+                call("PUT", f"/contacts/{c['id']}", key, {"attributes": {NEAR: k}})
+            if k:
+                used[k] = 1; n += 1
+        if len(page) < 500:
+            break
+        off += 500
+    blocks = {k: near_block(k, cities, today) for k in used}
+    print(f"Shows near you: {n} fans gave a city we can use, {sum(bool(b) for b in blocks.values())} city blocks")   # totals only
+    return "".join('{% if contact.' + NEAR + ' == "' + k + '" %}' + b + "{% endif %}" for k, b in sorted(blocks.items()) if b)
+
+
 def build(today):
     news = js_data("news.js", "NEWS")
     shows = js_data("shows.js", "SHOWS")
@@ -142,6 +242,7 @@ def build(today):
 <tr><td style="padding:8px 22px;font:13px Arial,sans-serif;color:#b9b0a2;text-align:right">Not into it anymore? <a href="{{{{ unsubscribe }}}}" style="color:#e8e2d4">Unsubscribe in one click</a>, no hard feelings.</td></tr>
 {HEADER}
 <tr><td style="background:{red};padding:10px 22px;font:700 20px Georgia,serif;color:#fff;text-align:center">This week in metal</td></tr>
+<!--near-->
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="border:1px solid #555;padding:14px;background:#111"><div style="font:700 18px Georgia,serif;margin-bottom:4px">Find your metal shows</div>Upcoming metal shows in {world[0]} cities across {world[1]} countries. Pick your city once and it&rsquo;s always first.<br><a href="{SITE}metal-shows.html?ref=email" style="color:#ff4a52">See shows in your city</a> &middot; <a href="{SITE}metal-shows.html?ref=email#request-city" style="color:#ff4a52">Request your city</a></div></td></tr>' if world else ''}
 <tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.06em">Band of the Week</div><div style="font:700 22px Georgia,serif;margin:2px 0 6px">{esc(bow["band"])}</div>{esc(bow_text)}<br><a href="{SITE}bands/{bow["slug"]}.html?ref=email" style="color:#ff4a52">Hear {esc(bow["band"])} free</a></td></tr>' if bow else ''}
@@ -205,6 +306,10 @@ def main():
     else:
         subject, body, count = build(today)
     if "--preview" in sys.argv:
+        for a in sys.argv:   # --near="Phoenix, USA" shows what that fan would see
+            if a.startswith("--near="):
+                cs = js_data("world-shows.js", "WORLD")["cities"]
+                body = body.replace("<!--near-->", near_block(near_key(a[7:], cs), cs, today))
         open("announcement-preview.html" if announce else "fan-email-preview.html", "w", encoding="utf-8").write(body)
         print(f"Preview written ({count} stories): {subject}")
         return
@@ -226,20 +331,40 @@ def main():
         if not (lst["uniqueSubscribers"] if lst.get("uniqueSubscribers") is not None else lst.get("totalSubscribers")):   # people who left do not count
             print("The fan list has no subscribers yet; nothing sent.")
             return
-        if not announce:   # never twice in a week (Dec 15, 2026: a second run sent the same email again)
+        if not announce and "--check" not in sys.argv:   # never twice in a week (Dec 15, 2026: a second run sent the same email again)
             since = today - dt.timedelta(days=5)
             for c in call("GET", "/emailCampaigns?type=classic&limit=50&sort=desc&excludeHtmlContent=true", key).get("campaigns", []):
                 m = re.match(r"Weekly fan email (\d{4}-\d{2}-\d{2})$", c.get("name", ""))
                 if m and dt.date.fromisoformat(m.group(1)) > since and c.get("status") != "draft":
                     print(f"This week's email already went out ({m.group(1)}); not sending it twice."); return
-        camp = call("POST", "/emailCampaigns", key, {
+        near = near_block("phoenix-az", js_data("world-shows.js", "WORLD")["cities"], today) if "--check" in sys.argv else ""   # the check always carries one block
+        if near:
+            near = "{% if contact." + NEAR + ' == "phoenix-az" %}' + near + "{% endif %}"
+        if not announce:
+            try:
+                near = near_sections(key, lst["id"], today) or near
+            except Exception as e:   # the weekly email always goes out, with or without the local block
+                print("Shows near you left out this week:", type(e).__name__, getattr(e, "code", ""))
+        plain_body, body = body, body.replace("<!--near-->", near)
+        make = lambda html_: call("POST", "/emailCampaigns", key, {
             "name": (f"Announcement {aid}" if announce else f"Weekly fan email {today.isoformat()}"),
             "subject": subject,
             "sender": {"name": "HeavyMusix", "email": "info@heavymusix.com"},
             "replyTo": "info@heavymusix.com",
-            "htmlContent": "<html><body style=\"margin:0\">" + body + "</body></html>",
+            "htmlContent": "<html><body style=\"margin:0\">" + html_ + "</body></html>",
             "recipients": {"listIds": [lst["id"]]},
         })
+        if "--check" in sys.argv:   # is the email accepted as built? Makes a draft, never sends it, deletes it again
+            camp = make(body)
+            call("DELETE", f"/emailCampaigns/{camp['id']}", key)
+            print("Check passed: the email service accepted this week's email" + (" with the local block." if near else " (no fan has a city yet).")); return
+        try:
+            camp = make(body)
+        except urllib.error.HTTPError as e:
+            if not near:
+                raise
+            print(f"Sent without the local block (the email service refused it: {e.code})")
+            camp = make(plain_body)
         call("POST", f"/emailCampaigns/{camp['id']}/sendNow", key)
         print(f"Sent to list {lst['id']}: {subject}")
         if announce:

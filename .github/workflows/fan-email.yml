@@ -16,6 +16,10 @@ on:
         description: "Send the approved one-off announcement in social/announcement.json instead of the weekly email"
         type: boolean
         default: false
+      check:
+        description: "Only test: build this week's email as a draft, never send it, delete the draft"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,7 +40,7 @@ jobs:
       - name: Send "This week in metal" to the HeavyMusix Fans list (Brevo)
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-        run: python scripts/fan_email.py ${{ inputs.announce && '--announce' || '' }}
+        run: python scripts/fan_email.py ${{ inputs.announce && '--announce' || '' }} ${{ inputs.check && '--check' || '' }}
       - name: Remember which announcement went out (so it is never sent twice)
         if: ${{ inputs.announce }}
         run: |

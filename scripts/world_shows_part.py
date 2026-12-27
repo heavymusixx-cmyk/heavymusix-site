@@ -40,8 +40,8 @@ W_ROWS, _w_seen = [], {}
 
 
 def _w_add(d, bill, venue, city_txt, band_key="", age=""):
-    p = world_place(city_txt)
-    if not p or d < TODAY.isoformat():
+    p, bill = world_place(city_txt), clean_bill(bill)
+    if not p or not bill or _nh(venue) in NOT_FEST or d < TODAY.isoformat():
         return
     name, region, country = p
     # Same night, same city, same club = one show, even when one source writes "The Rebel Lounge" and another "Rebel Lounge"
@@ -185,6 +185,8 @@ def _w_news_html(city):
             + "".join(f'<li><a href="news/{esc(quote(slug_of(n)))}.html">{esc(n["title"])}</a></li>' for n in ns) + "</ul>")
 
 
+# "Get shows near you by email" (radio.js nearJoin draws the box; scripts/fan_email.py sends that city's shows first)
+W_NEAR = '<section class="nearsec" aria-label="Shows near you by email"><div class="wrap"><div data-nearjoin="CITY"></div></div></section>'
 W_REQ = """<section class="wreq" id="request-city" aria-labelledby="wreq-h"><div class="wrap">
   <h2 id="wreq-h">Don&rsquo;t see your city?</h2>
   <p>Tell us where you rock. The cities fans ask for most are the ones we add next.</p>
@@ -261,7 +263,7 @@ for _k, _c in W_CITY.items():
   {_w_news_html(_c)}
   {go_tiles([("metal-shows.html", "Metal shows worldwide", "&#127758;&#xFE0E;"), ("radio/", "Play HeavyMusix Radio", "&#9654;&#xFE0E;")])}
 </div></section>
-{MYSHOWS_HTML}{W_REQ}{W_JS}{MYSHOWS_JS}"""
+{W_NEAR.replace("CITY", esc(_c["show"] if _c["country"] == "United States" else _c["show"] + ", " + _c["country"]))}{MYSHOWS_HTML}{W_REQ}{W_JS}{MYSHOWS_JS}"""
     _ld = []
     for _r in _c["rows"][:50]:
         _ld.append({"@context": "https://schema.org", **tour_event(_r["bands"], {"d": _r["d"], "venue": _r["venue"], "city": _r["show"] + ("" if _r["region"] else ", " + _r["country"])})})
@@ -302,7 +304,7 @@ W_BODY = f"""<section class="hero"><div class="wrap">
   <p>Going to a festival or a cruise? <a href="metal-festivals.html">Metal festivals and cruises</a>, with the bands to hear first.</p>
   <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters and venue directions.</p>
 </div></section>
-{MYSHOWS_HTML}<section aria-labelledby="w-browse"><div class="wrap">
+{W_NEAR.replace("CITY", "")}{MYSHOWS_HTML}<section aria-labelledby="w-browse"><div class="wrap">
   <h2 id="w-browse">Browse by country</h2>
   <div class="hm-tiles">{"".join(_sections)}</div>
   <p class="muted small">Dates come from the bands and venues and are checked before they go up. Always confirm with the venue before you go.</p>

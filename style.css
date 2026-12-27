@@ -1557,3 +1557,6 @@ footer.site .footlinks a,footer.site .footlinks .linkbtn{font-size:13.5px}
    name; still metal, easier to read. The logo and body text are unchanged. */
 :root,html[data-skin]{--display:"New Rocker","Pirata One",Georgia,serif !important}
 h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"New Rocker","Pirata One",Georgia,serif !important}
+
+/* "Get shows near you by email" on the show pages (Heavy, Dec 26, 2026) */
+.nearform h2{margin:0 0 4px}.nearsec{padding:20px 0}
