@@ -376,6 +376,27 @@ try:
 except Exception as e:
     problems.append(f"The tour check could not run ({e}).")
 
+# 9f. Every song on the radio has had its lyrics checked against Heavy's line (Heavy, Dec 27, 2026: "make sure you have
+# this and audited for robots cause I'm adding music but need your review"). The "HeavyMusix lyrics check" task fills
+# show/lyrics_checked.json; a song on the radio for more than 2 days without a check means that task stopped.
+try:
+    _lc = json.load(open("show/lyrics_checked.json", encoding="utf-8")).get("songs", {})
+    _cat = json.load(open("show/catalog.json", encoding="utf-8"))
+    try:
+        _added = {o["v"]: o.get("added", "") for o in json.load(open("rotator/playlist_items.json", encoding="utf-8")).get("songs", [])}
+    except Exception:
+        _added = {}
+    _late = [s for s in _cat if s["v"] not in _lc and
+             (not _added.get(s["v"]) or (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days > 2)]
+    _ask = [v for v in _lc.values() if v.get("verdict") == "ask"]
+    if _late:
+        problems.append(f"{len(_late)} song(s) on the radio for over 2 days with no lyrics check (run the 'HeavyMusix lyrics check' task): "
+                        + "; ".join(f"{s['n']} - {s['t']}" for s in _late[:8]))
+    if _ask:
+        notes.append(f"Lyrics check: {len(_ask)} questionable song(s) waiting for Heavy's keep or off.")
+except Exception as e:
+    problems.append(f"The lyrics check record could not be read ({e}).")
+
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",
