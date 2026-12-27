@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Tour check (Heavy, Dec 27, 2026: "Fix these ongoing catch the things now. Add checks").
+
+Our own news ran Overkill's and Cannibal Corpse's tours on Dec 12-13, 2026, and two weeks later their band pages still
+showed no dates. This check catches that: for every tour or festival story in news.js from the last 30 days, each band
+NAMED IN THE TITLE that has a band page must show a date inside the story's date range, either in its "tour"
+(show/bands.json) or through a festival in show/festivals.json. It also counts band pages whose tour dates were last
+checked more than 14 days ago.
+
+A band must show the FIRST and the LAST date the story names (more than 3 weeks after the story, so ticket on-sale
+days don't count). If a band truly isn't on one of those dates (the story names another band's or another festival's
+date), the fixer adds it to show/tour_check_ok.json with the reason, and the check stops asking.
+
+Run: python3 scripts/tour_check.py         (prints MISSING lines and the stale count; exit 1 if anything is MISSING)
+Used by: scripts/health_check.py (raises a problem) and the "HeavyMusix band bios" task (fixes the MISSING lines first).
+"""
+import datetime, json, os, re, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+DATE_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(20\d\d))?\b")
+TOURISH = re.compile(r"tour|festival|fest\b|dates|shows|bill|lineup|line-up|headline|residency|cruise", re.I)
+
+
+def load_news():
+    js = ("const fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8').replace(/^\\s*(const|let) /mg,'var '));"
+          "process.stdout.write(JSON.stringify(NEWS))")
+    out = subprocess.run(["node", "-e", js, os.path.join(ROOT, "news.js")], capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def story_range(s):
+    """Earliest and latest future date the story mentions."""
+    text = " ".join([s.get("title", "")] + list(s.get("text") or []))
+    sd = datetime.date.fromisoformat(s["date"])
+    found = []
+    for mon, day, yr in DATE_RE.findall(text):
+        try:
+            if yr:
+                d = datetime.date(int(yr), MONTHS[mon.lower()[:3]], int(day))
+            else:   # no year written: the next time that day comes round after the story
+                d = datetime.date(sd.year, MONTHS[mon.lower()[:3]], int(day))
+                if d < sd:
+                    if (sd - d).days <= 100:   # a day that just passed (on-sale day, a tour start): not a future date
+                        continue
+                    d = d.replace(year=sd.year + 1)
+        except ValueError:
+            continue
+        if d > sd + datetime.timedelta(days=21):   # skip ticket on-sale dates right after the story
+            found.append(d)
+    return (min(found), max(found)) if found else None
+
+
+def covered(band, key, name, d, fest):
+    """Is date d (give or take a day) on the band's page, as a tour date or a festival it plays?"""
+    lo, hi = (d - datetime.timedelta(days=1)).isoformat(), (d + datetime.timedelta(days=1)).isoformat()
+    if any(lo <= t.get("d", "") <= hi for t in band.get("tour") or []):
+        return True
+    for f in fest:
+        if f.get("start", "9") <= hi and f.get("end", f.get("start", "0")) >= lo:
+            if key in (f.get("lineup") or []) or any(name.lower() == str(b).lower() for b in (f.get("bill") or [])):
+                return True
+    return False
+
+
+def main():
+    today = datetime.date.today()
+    bands = json.load(open(os.path.join(ROOT, "show/bands.json"), encoding="utf-8"))
+    fest = json.load(open(os.path.join(ROOT, "show/festivals.json"), encoding="utf-8")).get("festivals", [])
+    pages = {k for k in bands if os.path.exists(os.path.join(ROOT, "bands", k + ".html"))}
+    names = {k: (bands[k].get("name") or k.replace("-", " ").title()) for k in pages}
+    missing = []
+    # Checked exceptions: {"ok": [{"story": "<first 60 characters of the title>", "band": "<key>", "why": "...", "date": "..."}]}
+    try:
+        ok = {(x["story"], x["band"]) for x in json.load(open(os.path.join(ROOT, "show/tour_check_ok.json"), encoding="utf-8"))["ok"]}
+    except (FileNotFoundError, ValueError, KeyError):
+        ok = set()
+    for s in load_news():
+        try:
+            sd = datetime.date.fromisoformat(s.get("date", ""))
+        except ValueError:
+            continue
+        if (today - sd).days > 30 or not (s.get("tag") == "Tours" or TOURISH.search(s.get("title", ""))):
+            continue
+        if re.match(r"(on this day|this day in metal)", s.get("title", ""), re.I):   # history, not a new tour
+            continue
+        rng = story_range(s)
+        if not rng or rng[1] < today:
+            continue
+        for k in pages:
+            n = names[k]
+            if len(n) < 3 or not re.search(r"(?<![\w'-])" + re.escape(n) + r"(?![\w'])", s["title"], re.I):
+                continue
+            if re.search(r"\b(ex-|former\s+)" + re.escape(n), s["title"], re.I):   # a former member's news, not the band's
+                continue
+            if (s["title"][:60], k) in ok:
+                continue
+            gaps = [d for d in sorted(set(rng)) if not covered(bands[k], k, n, d, fest)]
+            if gaps:
+                missing.append(f"MISSING: {n} (bands/{k}.html) shows no date on {', '.join(map(str, gaps))} from the story "
+                               f"\"{s['title'][:90]}\" ({s['date']}); tour last checked {bands[k].get('tour_checked', 'never')}. "
+                               f"Add the dates, or if the band truly isn't on that date, add it to show/tour_check_ok.json")
+    stale = sorted(k for k in pages if bands[k].get("bio") and
+                   (today - datetime.date.fromisoformat(bands[k].get("tour_checked") or "2000-01-01")).days > 14)
+    for m in sorted(set(missing)):
+        print(m)
+    print(f"STALE: {len(stale)} of {len(pages)} band pages have tour dates last checked more than 14 days ago"
+          + (": " + ", ".join(stale[:25]) + (" ..." if len(stale) > 25 else "") if stale else ""))
+    return 1 if missing else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

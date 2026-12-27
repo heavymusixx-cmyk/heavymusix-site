@@ -277,6 +277,24 @@ try:
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/daily_questions.json is missing or broken: the daily growth questions are not being answered.")
 
+# 9e. Band pages show the tours our own news announced (Heavy, Dec 27, 2026: "Fix these ongoing catch the things now.
+# Add checks"; Overkill's and Cannibal Corpse's tours were in our news for two weeks but not on their band pages).
+try:
+    _tc = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tour_check.py")],
+                         capture_output=True, text=True, timeout=120).stdout.splitlines()
+    _miss = [l[9:] for l in _tc if l.startswith("MISSING: ")]
+    if _miss:
+        problems.append(f"{len(_miss)} band page(s) miss tour dates our own news announced (run the HeavyMusix band bios task; "
+                        "it fixes these first): " + " | ".join(m.split(" from the story")[0] for m in _miss[:8]))
+    _st = next((l for l in _tc if l.startswith("STALE: ")), "")
+    _n = int(re.search(r"STALE: (\d+)", _st).group(1)) if _st else 0
+    if _n > 30:
+        problems.append(f"{_n} band pages have tour dates older than 14 days (should be under 30). The band bios task must re-check more a run.")
+    elif _st:
+        notes.append(_st[:200])
+except Exception as e:
+    problems.append(f"The tour check could not run ({e}).")
+
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",

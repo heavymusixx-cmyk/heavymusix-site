@@ -1,0 +1,35 @@
+{
+ "_about": "Checked exceptions for scripts/tour_check.py: a band named in a tour story that truly is not on one of the dates it names. Add only after checking.",
+ "ok": [
+  {
+   "story": "Ozzfest returns to the UK: Limp Bizkit, Architects, Rob Zomb",
+   "band": "architects",
+   "why": "Sep 11 and 18 are the US and Mexico Ozzfests; their bills aren't announced, and the story doesn't put Architects on them",
+   "date": "2026-12-27"
+  },
+  {
+   "story": "Ozzfest returns to the UK: Limp Bizkit, Architects, Rob Zomb",
+   "band": "spiritbox",
+   "why": "Same: US and Mexico Ozzfest bills not announced",
+   "date": "2026-12-27"
+  },
+  {
+   "story": "Ozzfest returns to the UK: Limp Bizkit, Architects, Rob Zomb",
+   "band": "rob-zombie",
+   "why": "Same: US and Mexico Ozzfest bills not announced",
+   "date": "2026-12-27"
+  },
+  {
+   "story": "Overkill book a 26-date European tour for fall 2027 with For",
+   "band": "forbidden",
+   "why": "May 15 is Overkill at Milwaukee Metal Fest; Forbidden aren't on that bill",
+   "date": "2026-12-27"
+  },
+  {
+   "story": "Festival lineup roundup: Milwaukee Metal Fest 2027 adds Maca",
+   "band": "meshuggah",
+   "why": "Jul 10 in that roundup is Ozzfest UK, which Meshuggah don't play",
+   "date": "2026-12-27"
+  }
+ ]
+}
