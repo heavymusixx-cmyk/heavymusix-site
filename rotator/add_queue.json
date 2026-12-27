@@ -1369,7 +1369,7 @@
    "why": "top songs",
    "videoId": "B4vTwppAfDg",
    "date": "2026-12-25",
-   "status": "move_to_review"
+   "status": "hit_review"
   },
   {
    "band": "Rob Zombie",
@@ -1408,7 +1408,7 @@
    "why": "top songs",
    "videoId": "VgZ9x76LrUs",
    "date": "2026-12-25",
-   "status": "move_to_review"
+   "status": "hit_review"
   },
   {
    "band": "Nightwish",
@@ -1427,7 +1427,7 @@
    "why": "top songs",
    "videoId": "VHbA56wLVQU",
    "date": "2026-12-26",
-   "status": "move_to_review"
+   "status": "hit_review"
   },
   {
    "band": "Behemoth",
@@ -1568,30 +1568,37 @@
   {
    "band": "Tony Danza Tap Dance Extravaganza",
    "song": "Nothing_Can_Stop_What_Is_Coming",
-   "status": "queued",
+   "status": "already_there",
    "src": "Liquid Metal",
-   "week": "2026-12-26"
+   "week": "2026-12-26",
+   "videoId": "c6ORDeED_bo"
   },
   {
    "band": "Forbidden",
    "song": "Single Point Failure",
-   "status": "queued",
+   "status": "sent",
    "src": "Liquid Metal",
-   "week": "2026-12-26"
+   "week": "2026-12-26",
+   "videoId": "s5NJOb7hvhw",
+   "sent_on": "2026-12-27"
   },
   {
    "band": "Aether Realm",
    "song": "Get Fukt",
-   "status": "queued",
+   "status": "sent",
    "src": "Liquid Metal",
-   "week": "2026-12-26"
+   "week": "2026-12-26",
+   "videoId": "pKFrXFxdWWk",
+   "sent_on": "2026-12-27"
   },
   {
    "band": "Megadeth",
    "song": "Made to Kill",
-   "status": "queued",
+   "status": "sent",
    "src": "Metal Injection best of 2026",
-   "week": "2026-12-26"
+   "week": "2026-12-26",
+   "videoId": "hev-S5bN0ug",
+   "sent_on": "2026-12-27"
   },
   {
    "band": "Anthrax",
@@ -1648,6 +1655,186 @@
    "status": "queued",
    "src": "Metal Injection best of 2026",
    "week": "2026-12-26"
+  },
+  {
+   "band": "Trivium",
+   "song": "Master of Puppets",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "793wE6Ynx6c",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Trivium",
+   "song": "Pull Harder on the Strings of Your Martyr",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Kth4GrlRK6E",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Trivium",
+   "song": "In Waves",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "tX1MHYIZ0As",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Trivium",
+   "song": "Dying in Your Arms",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "7CG4-xOjNvY",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Killswitch Engage",
+   "song": "This Fire",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "DMdqsS0a9tY",
+   "date": "2026-12-27",
+   "status": "hit_review"
+  },
+  {
+   "band": "Children Of Bodom",
+   "song": "Everytime I Die",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "u4lApDmOGRg",
+   "date": "2026-12-27",
+   "status": "hit_review"
+  },
+  {
+   "band": "Nightwish",
+   "song": "Wish I Had an Angel",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "yGdWuOCWXcY",
+   "date": "2026-12-27",
+   "status": "hit_review"
+  },
+  {
+   "band": "Saxon",
+   "song": "Broken Heroes",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "p1-tYaTboig",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Motörhead",
+   "song": "WWE: The Game (Triple H)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "GH6790tufGI",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "Tears Don't Fall",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "XkEb1vj6ssY",
+   "date": "2026-12-27",
+   "status": "hit_review"
+  },
+  {
+   "band": "Deftones",
+   "song": "Change (In the House of Flies)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "hzRltUL5M3k",
+   "date": "2026-12-27",
+   "status": "hit_review"
+  },
+  {
+   "band": "Arch Enemy",
+   "song": "The Eagle Flies Alone (edit)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "x5AcHMlaQv0",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Opeth",
+   "song": "Windowpane",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "AWCVHllzG9Y",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "King Diamond",
+   "song": "Sleepless Nights",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "TJHuOynXO1M",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Venom",
+   "song": "Don't Burn the Witch",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Etirx9rnbZw",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Overkill",
+   "song": "Elimination",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "e1sDFdsDZY0",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Amon Amarth",
+   "song": "The Pursuit of Vikings",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "LNs3jMVXxSY",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Fear Factory",
+   "song": "Linchpin",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "NCt5LqvZKbM",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Accept",
+   "song": "Balls to the Wall",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "97r0CiCAKXw",
+   "date": "2026-12-27",
+   "status": "hit_added"
+  },
+  {
+   "band": "Down",
+   "song": "Stone the Crow",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "uXeIrEIn2XU",
+   "date": "2026-12-27",
+   "status": "hit_added"
   }
  ]
 }
