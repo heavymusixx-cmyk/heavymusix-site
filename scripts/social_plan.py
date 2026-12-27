@@ -487,6 +487,11 @@ def _site_promos():
             "body": "HeavyMusix Radio picks for the music. New bands play right next to the legends.",
             "hook": "🤘 PICKED FOR THE MUSIC. NOTHING ELSE. 🤘", "text": "Every song on HeavyMusix Radio is there because it's good metal. New bands play right next to the legends, and no band pays to be heard. Ever.",
             "ask": "Which band deserves more airplay? 👇", "page": "", "more": "Press play free: heavymusix.com", "tags": fair + TAGS + " #metalradio"})
+    # Fair venues (Heavy, Dec 26, 2026: "Something for bands and fans to know"). Only clubs confirmed on two sources get the line.
+    out.append({"kicker": "Let's make metal fair", "big": "Buy the shirt. The band keeps every dollar.",
+            "body": "Tap Club info on any show. When a club lets bands keep 100% of their merch, we say so.",
+            "hook": "🤘 YOUR MERCH MONEY. STRAIGHT TO THE BAND. 🤘", "text": "Tap Club info on any show on HeavyMusix. When a club lets bands keep 100% of their merch, we tell you, so you know your shirt money goes straight to the band.\n\nWe only mark it once we've checked it. More clubs every night.",
+            "ask": "What's the best band shirt you ever bought at a show? 👇", "page": "metal-shows.html", "more": "Find your city on heavymusix.com", "tags": fair + TAGS + " #bandmerch #supportlocalmusic"})
     out.append({"kicker": "Let's make metal fair", "big": "Know who gets paid before you sign",
             "body": "Put the numbers in our Fair Deal calculator and see the split in plain words. Free, nothing saved.",
             "hook": "🤘 BANDS: KNOW YOUR NUMBERS FIRST 🤘", "text": "Got an offer? Put the numbers in our free Fair Deal calculator and see who gets paid what, in plain words. It's education, not legal advice.",
