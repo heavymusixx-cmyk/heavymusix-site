@@ -354,6 +354,13 @@ def _question(day, night=False):
             "tags": TAGS + " #metalfamily #metalcommunity"}
 
 
+def _fair(day):
+    """An evening with no band story (Heavy, Dec 26, 2026, on why the fair-metal posts weren't on Instagram, YouTube and TikTok:
+    "Why wouldn't you?"): one of them runs instead of the plain radio promo, so it gets a video. Never one the 11:41 AM post uses that day."""
+    pool = [p for p in _site_promos() if p["kicker"] in ("Let's make metal fair", "Metal, no strings") and p["big"] != _promo(day)["big"]]
+    return dict(pool[(day.toordinal() // 2) % len(pool)]) if pool else dict(PROMOS["radio"])
+
+
 def _sunday(h):
     """Sunday evening (Dec 23, 2026): the email promo alone got 7 YouTube views, history hundreds. So history is the
     hook and the free Tuesday email is the reason to tap; the plain promo only runs when there's no history."""
@@ -611,10 +618,10 @@ def plan(day, slot):
         # history Shorts, so it is now Thursday's fallback (it still runs Monday when there's no shows list and Tue afternoon).
         used = (plan(day, "morning") or {}).get("text", "")
         hist = lambda q=False: _history(day, question=q, skip=used)
-        order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: dict(PROMOS["radio"])], 2: [hist, lambda: _tip(day)],
+        order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: _fair(day)], 2: [hist, lambda: _tip(day)],
                  3: [hist, lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],
                  5: [lambda: hist(True)], 6: [lambda: _sunday(hist())]}[wd]
-        order += [lambda: _history(day), lambda: dict(PROMOS["radio"])]
+        order += [lambda: _history(day), lambda: _fair(day)]
     for f in order:
         it = f()
         if it:
