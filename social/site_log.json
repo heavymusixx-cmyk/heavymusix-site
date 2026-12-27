@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "404.html: a festival or city page that came off after its last date now sends people to the full list instead of a dead end"
+  ],
+  "why": "Festivals and clubs share these links; they must not break after the event. Checked with a test build dated Jan 20, 2027: no past show left on any page.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "metal-festivals.html: 45 festivals and 4 cruises, 2027 and forward, with a city, country, festival and band search",
    "12 festival pages with a Play button for that festival's bands (metal-festivals/)",
    "83 band pages now list the band's festivals and cruises",
