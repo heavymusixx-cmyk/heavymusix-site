@@ -1165,6 +1165,9 @@
         if (old.src && /radio\.js/.test(old.src)) return;
         return new Promise(function(done){
           var s = document.createElement('script');
+          /* Keep a data block's type and id (<script type="application/json" id="f-data"> on the festivals page):
+             without them it ran as code ("Unexpected token ':'") and the page lost its data (Morning check, Dec 27, 2026) */
+          if (old.type) s.type = old.type; if (old.id) s.id = old.id;
           if (old.src){ s.src = old.src; s.onload = s.onerror = done; }
           else { s.textContent = old.textContent; }
           document.body.insertBefore(s, dock());

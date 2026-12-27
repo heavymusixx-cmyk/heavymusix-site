@@ -93,7 +93,10 @@ def main():
             continue
         for k in pages:
             n = names[k]
-            if len(n) < 3 or not re.search(r"(?<![\w'-])" + re.escape(n) + r"(?![\w'])", s["title"], re.I):
+            m = None if len(n) < 3 else re.search(r"(?<![\w'-])" + re.escape(n) + r"(?![\w'])", s["title"], re.I)
+            # The verb "release" in a headline is not the band Release: an all-lowercase match of a one-word
+            # name is an ordinary word, not a band (Morning check, Dec 27, 2026)
+            if not m or (" " not in n and m.group(0).islower() and not n.islower()):
                 continue
             if re.search(r"\b(ex-|former\s+)" + re.escape(n), s["title"], re.I):   # a former member's news, not the band's
                 continue
