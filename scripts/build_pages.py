@@ -315,7 +315,7 @@ for _x in load_json("show/catalog.json", []):
 
 # ---------------------------------------------------------------- news stories
 STORY_ART = {"News": "news", "Tours": "tours", "Shows": "tours", "Releases": "releases", "Arizona": "arizona", "Throwback": "throwback"}   # original HeavyMusix story pictures (owner approved, Dec 1, 2026)
-# One block list for the whole site (Heavy, Dec 26, 2026: "No white power racist festivals or bands", shows and music too).
+# One block list for the whole site (Heavy, Dec 26, 2026).
 def _nh(s):
     import unicodedata
     return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", (s or "").replace("ł", "l").replace("Ł", "L").replace("ø", "o")).encode("ascii", "ignore").decode().lower())
