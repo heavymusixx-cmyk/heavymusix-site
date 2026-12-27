@@ -7,6 +7,7 @@
   fans know, with the community's official name shown beside it. Casino and resort venues on tribal land added Dec 10, 2026.
   merch = "Bands keep 100% of their merch" ONLY when confirmed on two sources: the venue's own stated policy, or a no-merch-cut
   pledge list (UMAW Raise the Bar, Live Nation's US clubs policy) plus one more (Heavy, Dec 24, 2026: fair venues help bands get paid).
+  The Van Buren: on Live Nation's no-merch-fee club list (hypebot.com list) and Live Nation's own policy release (no end date), checked Dec 26, 2026.
   kids = the venue's own age rules for younger fans (owner, Dec 20, 2026: age limits help fans plan), from the venue's own site
   or its official ticket seller, checked Dec 20, 2026 (Nile: theniletheater.com; Marquee: marqueetheatreaz.com/faq; Van Buren:
   its Ticketmaster venue page; Crescent: crescentphx.com/faq). A show's own age limit ("age" in shows.js) always wins.
@@ -35,7 +36,7 @@ var VENUES = {
   "The Showroom at Wild Horse Pass": {address: "5040 Wild Horse Pass Blvd", city: "Chandler", zip: "85226", phone: "800-946-4452", community: "Gila River Indian Community"},
   "AVA Amphitheater at Casino Del Sol": {address: "5655 W Valencia Rd", city: "Tucson", zip: "85757", phone: "", community: "Pascua Yaqui Tribe"},
   "The Rock": {address: "136 N Park Ave", city: "Tucson", zip: "85719", phone: "520-629-9211"},
-  "The Van Buren": {address: "401 W Van Buren St", city: "Phoenix", zip: "85003", phone: "480-659-1641", kids: "Age limit is set per show. At 18+ and 21+ shows, ages 13 and up can get in with a parent or legal guardian; 12 and under can't."},
+  "The Van Buren": {address: "401 W Van Buren St", city: "Phoenix", zip: "85003", phone: "480-659-1641", kids: "Age limit is set per show. At 18+ and 21+ shows, ages 13 and up can get in with a parent or legal guardian; 12 and under can't.", merch: "Bands keep 100% of their merch"},
   "Yucca Tap Room": {address: "29 W Southern Ave", city: "Tempe", zip: "85282", phone: "480-967-4777"}
 };
 
