@@ -2,6 +2,14 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "about.html: the old page text is back, under the new headline 'I got tired of searching for metal. So I built this.'"
+  ],
+  "why": "Heavy: 'Keep the headline and put back the old one'",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "about.html: band names out of the story, Heavy's reason for building it in"
   ],
   "why": "Heavy: 'I like the headline but not the bands. Let's just say why'",
