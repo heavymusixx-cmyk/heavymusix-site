@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 00:01 Arizona",
+ "updated": "2026-12-27 11:30 Arizona",
  "summary": {
   "visitors_last_7_days": 117,
   "listening_hours_last_7_days": 0,
@@ -27,8 +27,8 @@
     "vs_7d": 0.0
    },
    "instagram_followers": {
-    "now": 18,
-    "vs_7d": 1
+    "now": 20,
+    "vs_7d": 3
    },
    "facebook_followers": {
     "now": 0,
@@ -43,11 +43,11 @@
     "vs_7d": 8
    },
    "youtube_views": {
-    "now": 8191,
-    "vs_7d": 6863
+    "now": 9733,
+    "vs_7d": 8405
    },
    "youtube_radio_views": {
-    "now": 4740
+    "now": 4811
    },
    "email_subscribers": {
     "now": 0,
@@ -68,38 +68,38 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 18,
-    "views": 12261,
-    "interactions": 254,
-    "views_per_post": 681.2,
-    "interactions_per_post": 14.11
+    "posts": 19,
+    "views": 13953,
+    "interactions": 280,
+    "views_per_post": 734.4,
+    "interactions_per_post": 14.74
    },
    "type:history": {
-    "posts": 5,
-    "views": 1407,
+    "posts": 4,
+    "views": 1398,
     "interactions": 18,
-    "views_per_post": 281.4,
-    "interactions_per_post": 3.6
+    "views_per_post": 349.5,
+    "interactions_per_post": 4.5
    },
    "type:news": {
-    "posts": 64,
-    "views": 11813,
-    "interactions": 286,
-    "views_per_post": 184.6,
-    "interactions_per_post": 4.47
+    "posts": 67,
+    "views": 13794,
+    "interactions": 331,
+    "views_per_post": 205.9,
+    "interactions_per_post": 4.94
    },
    "platform:instagram": {
-    "posts": 19,
-    "views": 1316,
-    "interactions": 54,
-    "views_per_post": 69.3,
-    "interactions_per_post": 2.84
+    "posts": 20,
+    "views": 1567,
+    "interactions": 72,
+    "views_per_post": 78.3,
+    "interactions_per_post": 3.6
    },
    "type:shows": {
     "posts": 17,
-    "views": 547,
+    "views": 552,
     "interactions": 19,
-    "views_per_post": 32.2,
+    "views_per_post": 32.5,
     "interactions_per_post": 1.12
    },
    "type:promo": {
@@ -118,38 +118,44 @@
    },
    "platform:threads": {
     "posts": 30,
-    "views": 231,
+    "views": 251,
     "interactions": 2,
-    "views_per_post": 7.7,
+    "views_per_post": 8.4,
     "interactions_per_post": 0.07
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 56,
-    "interactions": 17,
-    "views_per_post": 1.9,
-    "interactions_per_post": 0.57
+    "views": 71,
+    "interactions": 18,
+    "views_per_post": 2.4,
+    "interactions_per_post": 0.6
    },
    "type:tips": {
     "posts": 3,
-    "views": 5,
+    "views": 6,
     "interactions": 1,
-    "views_per_post": 1.7,
+    "views_per_post": 2.0,
     "interactions_per_post": 0.33
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 1484,
+    "views": 2069,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1441,
+    "views": 1452,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
+   },
+   {
+    "platform": "youtube",
+    "views": 1392,
+    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
+    "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
    {
     "platform": "youtube",
@@ -159,15 +165,9 @@
    },
    {
     "platform": "youtube",
-    "views": 1369,
+    "views": 1375,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
-   },
-   {
-    "platform": "youtube",
-    "views": 1364,
-    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
-    "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    }
   ]
  },
@@ -299,12 +299,12 @@
    "listeners_yesterday": 0,
    "listening_hours_yesterday": 0.0,
    "avg_listeners_now": 0.0,
-   "instagram_followers": 18,
+   "instagram_followers": 20,
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 13,
-   "youtube_views": 8191,
-   "youtube_radio_views": 4740,
+   "youtube_views": 9733,
+   "youtube_radio_views": 4811,
    "email_subscribers": 0,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,

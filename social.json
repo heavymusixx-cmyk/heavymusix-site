@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T07:01+00:00",
+ "updated": "2026-12-27T18:30+00:00",
  "accounts": {
   "instagram": {
-   "followers": 18,
-   "posts": 21
+   "followers": 20,
+   "posts": 22
   },
   "facebook": {
    "followers": 0,
@@ -14,9 +14,9 @@
   },
   "youtube": {
    "subscribers": 13,
-   "views": 8191,
-   "videos": 18,
-   "radio_playlist_views": 4740,
+   "views": 9733,
+   "videos": 19,
+   "radio_playlist_views": 4811,
    "radio_on_home_page": true
   }
  },
@@ -26,6 +26,66 @@
   "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "youtube",
+   "id": "jD1SsUCLpIw",
+   "when": "2026-12-27T15:46:50Z",
+   "kind": "short",
+   "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
+   "link": "https://youtube.com/shorts/jD1SsUCLpIw",
+   "privacy": "public",
+   "views": 747,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107677633589764",
+   "when": "2026-12-27T15:46:02+0000",
+   "kind": "post",
+   "text": "⚡ THOSE MARCHING METAL FEET ARE FORKS AND SPOONS ⚡\n\nNo samples, no computers. For British Steel (1980), Judas Priest shook trays of cutlery ",
+   "link": "https://www.facebook.com/reel/1710914303847882/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 18,
+   "post_clicks": 0,
+   "post_video_views": 2
+  },
+  {
+   "platform": "instagram",
+   "id": "17924228889498959",
+   "when": "2026-12-27T15:44:59+0000",
+   "kind": "reels",
+   "text": "⚡ THOSE MARCHING METAL FEET ARE FORKS AND SPOONS ⚡\n\nNo samples, no computers. For British Steel (1980), Judas Priest shook trays of cutlery ",
+   "link": "https://www.instagram.com/reel/DhdR1hRAN0M/",
+   "likes": 0,
+   "comments": 0,
+   "views": 40,
+   "reach": 35,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3328,
+   "ig_reels_video_view_total_time": 123141,
+   "collabs": {
+    "judaspriest": "Pending"
+   }
+  },
+  {
+   "platform": "threads",
+   "id": "17993167664878659",
+   "when": "2026-12-27T15:43:29+0000",
+   "kind": "video",
+   "text": "⚡ THOSE MARCHING METAL FEET ARE FORKS AND SPOONS ⚡\n\nNo samples, no computers. For British Steel (1980), Judas Priest shook trays of cutlery ",
+   "link": "https://www.threads.com/@heavymusix/post/DhdRqTfMgeI",
+   "views": 27,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "platform": "facebook",
    "id": "1501072919761452_122107450245589764",
@@ -62,9 +122,9 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1137,
+   "views": 1342,
    "likes": 27,
-   "comments": 3
+   "comments": 4
   },
   {
    "platform": "facebook",
@@ -76,9 +136,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 91,
+   "post_media_view": 128,
    "post_clicks": 0,
-   "post_video_views": 20
+   "post_video_views": 31
   },
   {
    "platform": "instagram",
@@ -89,13 +149,13 @@
    "link": "https://www.instagram.com/reel/Dhbl8KWO1_E/",
    "likes": 0,
    "comments": 0,
-   "views": 48,
-   "reach": 37,
+   "views": 54,
+   "reach": 44,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2874,
-   "ig_reels_video_view_total_time": 123583,
+   "ig_reels_avg_watch_time": 2979,
+   "ig_reels_video_view_total_time": 148995,
    "collabs": {
     "metallica": "Pending"
    }
@@ -107,7 +167,7 @@
    "kind": "video",
    "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
    "link": "https://www.threads.com/@heavymusix/post/Dhbl3M7hEkQ",
-   "views": 56,
+   "views": 58,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -150,7 +210,7 @@
    "text": "He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.",
    "link": "https://youtube.com/shorts/syhe6BWeJrM",
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -162,8 +222,8 @@
    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
    "link": "https://youtube.com/shorts/yiGYUdKgNl4",
    "privacy": "public",
-   "views": 1484,
-   "likes": 34,
+   "views": 2069,
+   "likes": 37,
    "comments": 0
   },
   {
@@ -176,9 +236,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 74,
+   "post_media_view": 83,
    "post_clicks": 0,
-   "post_video_views": 27
+   "post_video_views": 29
   },
   {
    "platform": "threads",
@@ -230,8 +290,8 @@
    "text": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://youtube.com/shorts/C9gQfUuVSeA",
    "privacy": "public",
-   "views": 169,
-   "likes": 3,
+   "views": 206,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -244,7 +304,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 4,
+   "post_media_view": 8,
    "post_clicks": 0,
    "post_video_views": 2
   },
@@ -255,15 +315,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 23,
+   "likes": 39,
    "comments": 1,
-   "views": 468,
-   "reach": 386,
-   "shares": 1,
+   "views": 667,
+   "reach": 552,
+   "shares": 2,
    "saved": 0,
-   "total_interactions": 28,
-   "ig_reels_avg_watch_time": 4856,
-   "ig_reels_video_view_total_time": 1889058,
+   "total_interactions": 46,
+   "ig_reels_avg_watch_time": 5259,
+   "ig_reels_video_view_total_time": 2887368,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -290,7 +350,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1090,
+   "views": 1105,
    "likes": 15,
    "comments": 0
   },
@@ -317,13 +377,13 @@
    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
    "likes": 7,
    "comments": 0,
-   "views": 126,
+   "views": 128,
    "reach": 106,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 3802,
-   "ig_reels_video_view_total_time": 441140,
+   "ig_reels_avg_watch_time": 3783,
+   "ig_reels_video_view_total_time": 446472,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -378,8 +438,8 @@
    "text": "Megadeth's drummer's band: Savage Lands",
    "link": "https://youtube.com/shorts/btX-Ml70IJM",
    "privacy": "public",
-   "views": 878,
-   "likes": 4,
+   "views": 930,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -403,15 +463,15 @@
    "kind": "reels",
    "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
    "link": "https://www.instagram.com/reel/DhYILEXgzEZ/",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "views": 29,
    "reach": 16,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3950,
-   "ig_reels_video_view_total_time": 82960,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4310,
+   "ig_reels_video_view_total_time": 94831,
    "collabs": {
     "savagelands_project": "Pending"
    }
@@ -438,7 +498,7 @@
    "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
    "link": "https://youtube.com/shorts/L88liKKt7j4",
    "privacy": "public",
-   "views": 192,
+   "views": 193,
    "likes": 10,
    "comments": 0,
    "avg_view_seconds": 7,
@@ -473,8 +533,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3463,
-   "ig_reels_video_view_total_time": 79666
+   "ig_reels_avg_watch_time": 3440,
+   "ig_reels_video_view_total_time": 82580
   },
   {
    "platform": "threads",
@@ -498,8 +558,8 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1364,
-   "likes": 39,
+   "views": 1392,
+   "likes": 42,
    "comments": 1,
    "avg_view_seconds": 12,
    "avg_percent_watched": 98.52,
@@ -533,8 +593,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6570,
-   "ig_reels_video_view_total_time": 72272
+   "ig_reels_avg_watch_time": 6216,
+   "ig_reels_video_view_total_time": 74602
   },
   {
    "platform": "threads",
@@ -560,12 +620,12 @@
    "likes": 1,
    "comments": 0,
    "views": 18,
-   "reach": 3,
+   "reach": 4,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8856,
-   "ig_reels_video_view_total_time": 106280
+   "ig_reels_avg_watch_time": 7721,
+   "ig_reels_video_view_total_time": 108095
   },
   {
    "platform": "threads",
@@ -617,8 +677,8 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1369,
-   "likes": 15,
+   "views": 1375,
+   "likes": 17,
    "comments": 1,
    "avg_view_seconds": 9,
    "avg_percent_watched": 75.44,
@@ -647,13 +707,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 123,
-   "reach": 106,
+   "views": 124,
+   "reach": 107,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2829,
-   "ig_reels_video_view_total_time": 325368,
+   "ig_reels_avg_watch_time": 2801,
+   "ig_reels_video_view_total_time": 327828,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -680,7 +740,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1441,
+   "views": 1452,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
@@ -715,8 +775,8 @@
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 3747,
-   "ig_reels_video_view_total_time": 434721
+   "ig_reels_avg_watch_time": 3789,
+   "ig_reels_video_view_total_time": 443354
   },
   {
    "platform": "threads",
@@ -782,7 +842,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 133,
+   "views": 134,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -812,13 +872,13 @@
    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/",
    "likes": 0,
    "comments": 0,
-   "views": 81,
-   "reach": 69,
+   "views": 82,
+   "reach": 70,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1681,
-   "ig_reels_video_view_total_time": 127776
+   "ig_reels_avg_watch_time": 1788,
+   "ig_reels_video_view_total_time": 139532
   },
   {
    "platform": "threads",
@@ -930,7 +990,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 705,
+   "views": 708,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -1095,9 +1155,9 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "post_media_view": 6,
+   "post_media_view": 12,
    "post_clicks": 0,
-   "post_video_views": 3
+   "post_video_views": 6
   },
   {
    "platform": "instagram",
@@ -1288,13 +1348,13 @@
    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
    "likes": 3,
    "comments": 0,
-   "views": 32,
-   "reach": 26,
+   "views": 33,
+   "reach": 27,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 8018,
-   "ig_reels_video_view_total_time": 224517
+   "ig_reels_avg_watch_time": 7848,
+   "ig_reels_video_view_total_time": 235450
   },
   {
    "platform": "threads",
@@ -1361,27 +1421,13 @@
    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
    "likes": 3,
    "comments": 0,
-   "views": 34,
-   "reach": 27,
+   "views": 35,
+   "reach": 29,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 11184,
-   "ig_reels_video_view_total_time": 346715
-  },
-  {
-   "platform": "threads",
-   "id": "18138231841742498",
-   "when": "2026-12-19T23:28:48+0000",
-   "kind": "image",
-   "text": "⚡ TODAY IN METAL HISTORY ⚡\n\n2001: Judas Priest record \"Live in London\" at Brixton Academy, their last live album with Tim \"Ripper\" Owens on ",
-   "link": "https://www.threads.com/@heavymusix/post/DhJgix7lmYP",
-   "views": 9,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
+   "ig_reels_avg_watch_time": 11452,
+   "ig_reels_video_view_total_time": 366477
   },
   {
    "platform": "instagram",
@@ -1438,20 +1484,6 @@
    "comments": 0,
    "shares": 0,
    "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122099364405589764",
-   "when": "2026-12-19T01:44:09+0000",
-   "kind": "post",
-   "text": "",
-   "link": "https://www.facebook.com/122100552981589764/posts/122099364405589764?substory_index=1733125151709810",
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "post_media_view": 3,
    "post_clicks": 0,
    "post_video_views": 0
   },
