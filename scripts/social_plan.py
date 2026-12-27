@@ -648,6 +648,18 @@ def _names_in(text):
     return {n for n in BIG_NAMES if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text)}
 
 
+def _recent_names(day, days=2):
+    """Famous bands that led a post in the last `days` days (Auditor, Dec 26, 2026: a Lars Ulrich post on Dec 26 evening was
+    followed by a Metallica moment the next afternoon; Heavy: "Max out posts. But again concerned on issues and spam")."""
+    try:
+        posted = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        return set()
+    cut = (day - datetime.timedelta(days=days)).isoformat()
+    heads = " ".join(str(v.get("what", "")).split(":")[0] for k, v in posted.items() if cut <= k[:10] < day.isoformat())
+    return _names_in(heads)
+
+
 def _famous_extra(day):
     """Third Short of the day (Dec 26, 2026; owner: "Why are we not posting more"): a famous band's moment from today that
     the morning and evening posts don't cover. Shorts led by a famous band get about 1,000-1,350 views each, even three in
@@ -658,7 +670,7 @@ def _famous_extra(day):
     for slot in ("morning", "evening"):
         it = _queued(day, slot) or plan(day, slot) or {}
         taken += " " + " ".join(str(it.get(k, "")) for k in ("kicker", "big", "body", "hook", "text"))
-    used = _names_in(taken)
+    used = _names_in(taken) | _recent_names(day)
     all_hist = js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
     good = [h for h in all_hist if h.get("type") not in ("Died", "Remembering") and _hist_score(h, day) >= 4
             and _names_in(first_sentence(h["text"])) and not (_names_in(h["text"]) & used)]

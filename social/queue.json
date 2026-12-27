@@ -127,20 +127,6 @@
  },
  {
   "date": "2026-12-27",
-  "slot": "morning",
-  "kicker": "Metallica, 1985",
-  "big": "Master of Puppets: finished 41 years ago today",
-  "body": "December 27, 1985: Metallica finish recording their third album. It became one of the most important metal albums ever made.",
-  "hook": "⚡ 41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS ⚡",
-  "text": "On December 27, 1985, Metallica finished recording their third album, \"Master of Puppets\". It became one of the most important metal albums ever made.",
-  "ask": "Pick one: Battery, the title track or Orion? 👇",
-  "tags": "#Metallica #MasterOfPuppets #metal #HeavyMusix #metalhistory",
-  "page": "bands/metallica.html",
-  "more": "Hear Metallica free on HeavyMusix Radio. Press play on heavymusix.com",
-  "note": "Dec 26 social manager: same history.js fact (WRAT, iHeartRadio), but a specific hook. Generic 'TODAY IN METAL HISTORY' hooks averaged 6 views a post (scorecard type:history, 14 days); specific band-first hooks got 123-128 on Instagram."
- },
- {
-  "date": "2026-12-27",
   "slot": "evening",
   "kicker": "Savage Lands",
   "big": "One album. Metal's big names.",
@@ -240,7 +226,7 @@
  },
  {
   "date": "2026-12-27",
-  "slot": "afternoon",
+  "slot": "morning",
   "kicker": "Judas Priest",
   "big": "The sound on Metal Gods came from a kitchen",
   "body": "Those marching feet? Trays of cutlery, shaken at the mic. The smash in \"Breaking the Law\" was milk bottles.",
@@ -251,7 +237,8 @@
   "more": "Hear Judas Priest free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#JudasPriest #metal #HeavyMusix #metalhead #metalhistory",
   "note": "Dec 26 true metal story. Facts: Louder/Metal Hammer, Grammy.com (Ian Hill).",
-  "third_short": true
+  "third_short": true,
+  "moved": "Auditor Dec 26: moved up from the afternoon to replace a Metallica Master of Puppets morning post, 12 hours after the Dec 26 evening Lars Ulrich (Metallica) post"
  },
  {
   "date": "2026-12-28",
@@ -312,8 +299,8 @@
   "third_short": true
  },
  {
-  "date": "2027-01-01",
-  "slot": "evening",
+  "date": "2027-01-06",
+  "slot": "afternoon",
   "kicker": "Dio",
   "big": "Where he said the horns really came from",
   "body": "His grandmother. She used the sign to ward off the evil eye. He took it on stage with Black Sabbath.",
@@ -323,7 +310,8 @@
   "page": "bands/dio.html",
   "more": "Hear DIO free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#Dio #RonnieJamesDio #metal #HeavyMusix #metalhead #metalhistory",
-  "note": "Dec 26 true metal story. Facts: Blabbermouth, iHeart, Houston Press; both claims told."
+  "note": "Dec 26 true metal story. Facts: Blabbermouth, iHeart, Houston Press; both claims told.",
+  "moved": "Auditor Dec 26: was Jan 1 evening, it names Black Sabbath a day before the Jan 2 Black Sabbath post; 3-day spacing"
  },
  {
   "date": "2027-01-02",
@@ -658,7 +646,7 @@
   "note": "Curiosity test for fans, Dec 26, 2026: 'this' in the headline, answer in the body. Facts: American Songwriter, Wikipedia (Paranoid album)."
  },
  {
-  "date": "2026-12-30",
+  "date": "2027-01-04",
   "slot": "night",
   "kicker": "Metal Hammer's song of 2026",
   "big": "No. 1 is Anthrax. Hear it free.",
@@ -669,7 +657,8 @@
   "page": "metal-2026.html",
   "more": "Press play on 2026: heavymusix.com/metal-2026.html",
   "tags": "#metal #heavymetal #newmetal #metal2026 #HeavyMusix",
-  "note": "Dec 26 growth run: year-end lists are out; replaces the night Fair Deal promo. Source: Metal Hammer Awards 2026, 20 best metal songs (loudersound.com, Dec 22, 2026; the list's own publisher). 5 of its top 20 are on our radio (catalog.json). Song count from the page build."
+  "note": "Dec 26 growth run: year-end lists are out; replaces the night Fair Deal promo. Source: Metal Hammer Awards 2026, 20 best metal songs (loudersound.com, Dec 22, 2026; the list's own publisher). 5 of its top 20 are on our radio (catalog.json). Song count from the page build.",
+  "moved": "Auditor Dec 26: was Dec 30 night, a day before the Dec 31 Scott Ian (Anthrax) post; 3-day spacing"
  },
  {
   "date": "2027-01-13",

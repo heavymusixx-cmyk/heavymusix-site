@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-26",
+  "by": "Auditor (11:26 PM run)",
+  "changed": [
+   "Spam guard: Metallica was set to lead posts 12 hours apart (Lars Ulrich Dec 26 evening, Master of Puppets Dec 27 morning): Judas Priest's kitchen story moved up to Dec 27 morning, the Metallica post dropped",
+   "Anthrax led two posts a day apart (Metal Hammer song of 2026 on Dec 30 night, Scott Ian Dec 31): the Metal Hammer post moved to Jan 4 night",
+   "Dio's horns story (names Black Sabbath) sat a day before the Jan 2 Black Sabbath post: moved to Jan 6 afternoon",
+   "scripts/social_plan.py: the famous-band afternoon post now skips bands that led a post in the last 2 days (it had picked Metallica again for Dec 27)",
+   "scripts/health_check.py: new spam guard raises a problem when one famous band leads two posts within 2 days in the next week (tested against the real queue: caught the Metallica clash, clean after the fix)",
+   "Meshuggah's three Nordic Aug 2027 dates (our Dec 8 story) are not on the band page: only one proper source found (Lambgoat); held in show/tour_check_ok.json until Jan 3, 2027, then tour_check asks again. tour_check.py now supports such dated holds (\"until\") so no tour can be parked forever",
+   "social/media_outreach.json festival rule matched to CLAUDE.md: up to 2 festivals a day on top of the 3 venue notes (it said 1 a day inside the 3; Dec 26 sent 0 festival notes)"
+  ],
+  "why": "Auditor: Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam' and 'Just fix it don't ask do it'",
+  "undo": "git revert the 'Auditor:' commit of Dec 26 (queue moves are marked \"moved\" in social/queue.json)"
+ },
+ {
+  "date": "2026-12-26",
   "changed": [
    "Two more bands off the radio, the site, the waiting list and the festival bills"
   ],

@@ -253,6 +253,42 @@ try:
 except (OSError, ValueError, KeyError) as e:
     problems.append(f"The review song list could not be read ({e}).")
 
+# 9b3. Spam guard (Auditor, Dec 26, 2026: an Anthrax post was queued for Dec 30 night and another for Dec 31 evening, and
+# nothing caught it; Heavy: "Max out posts. But again concerned on issues and spam"). Over the next 7 days of planned and
+# queued posts, a famous band that is the SUBJECT of a post (named in its kicker or headline) must not be the subject of
+# another post within 2 days. Mentions in a body text (a playlist list, a band history) don't count.
+try:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+    import social_plan as _sp
+    _q = json.load(open("social/queue.json", encoding="utf-8"))
+    _posts = []
+    _d0 = datetime.date.today()
+    for _i in range(7):
+        _d = _d0 + datetime.timedelta(days=_i)
+        for _s in ("morning", "midday", "afternoon", "matinee", "evening", "night"):
+            _it = dict(_sp.plan(_d, _s) or {})
+            for _e in _q:
+                if _e.get("date") == _d.isoformat() and _e.get("slot") == _s:
+                    _it.update({k: v for k, v in _e.items() if k in ("kicker", "big") and v})
+                    break
+            _head = f"{_it.get('kicker', '')} {_it.get('big', '')}"
+            _names = {n for n in _sp.BIG_NAMES + _sp.HARD_ROCK if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", _head)}
+            _posts.append((_d, _s, _names))
+    _clash = set()
+    for _a in range(len(_posts)):
+        for _b in range(_a + 1, len(_posts)):
+            if (_posts[_b][0] - _posts[_a][0]).days > 2:
+                break
+            for _n in _posts[_a][2] & _posts[_b][2]:
+                _clash.add(f"{_n}: {_posts[_a][0]} {_posts[_a][1]} and {_posts[_b][0]} {_posts[_b][1]}")
+    if _clash:
+        problems.append("Spam guard: the same band leads two posts within 2 days (" + "; ".join(sorted(_clash)) +
+                        "). Move one of them in social/queue.json.")
+    else:
+        notes.append("Spam guard: no band leads two posts within 2 days in the next week.")
+except Exception as e:
+    notes.append(f"Spam guard could not run ({e}).")
+
 # 9c. Can anyone SEE the posts? (Dec 26, 2026: every Facebook robot post had 0 views for a week because the public
 # could not open them, and Facebook still told us "published".) The newest 8 posts with 0 views between them = a problem.
 try:

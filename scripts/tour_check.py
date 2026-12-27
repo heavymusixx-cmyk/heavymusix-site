@@ -9,7 +9,8 @@ checked more than 14 days ago.
 
 A band must show the FIRST and the LAST date the story names (more than 3 weeks after the story, so ticket on-sale
 days don't count). If a band truly isn't on one of those dates (the story names another band's or another festival's
-date), the fixer adds it to show/tour_check_ok.json with the reason, and the check stops asking.
+date), the fixer adds it to show/tour_check_ok.json with the reason, and the check stops asking. An entry with "until"
+is a dated hold (a second source not found yet): after that day the check asks again.
 
 Run: python3 scripts/tour_check.py         (prints MISSING lines and the stale count; exit 1 if anything is MISSING)
 Used by: scripts/health_check.py (raises a problem) and the "HeavyMusix band bios" task (fixes the MISSING lines first).
@@ -70,9 +71,12 @@ def main():
     pages = {k for k in bands if os.path.exists(os.path.join(ROOT, "bands", k + ".html"))}
     names = {k: (bands[k].get("name") or k.replace("-", " ").title()) for k in pages}
     missing = []
-    # Checked exceptions: {"ok": [{"story": "<first 60 characters of the title>", "band": "<key>", "why": "...", "date": "..."}]}
+    # Checked exceptions: {"ok": [{"story": "<first 60 characters of the title>", "band": "<key>", "why": "...", "date": "...", "until": optional}]}
     try:
-        ok = {(x["story"], x["band"]) for x in json.load(open(os.path.join(ROOT, "show/tour_check_ok.json"), encoding="utf-8"))["ok"]}
+        # An entry with "until" (YYYY-MM-DD) is a dated hold, e.g. a second source not found yet: after that day the
+        # check asks again (Auditor, Dec 26, 2026), so an unconfirmed tour can't be parked forever.
+        ok = {(x["story"], x["band"]) for x in json.load(open(os.path.join(ROOT, "show/tour_check_ok.json"), encoding="utf-8"))["ok"]
+              if x.get("until", "9999") >= today.isoformat()}
     except (FileNotFoundError, ValueError, KeyError):
         ok = set()
     for s in load_news():
