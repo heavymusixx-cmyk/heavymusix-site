@@ -199,6 +199,15 @@ def unaccent(s):
 def build(today):
     news = js_data("news.js", "NEWS")
     shows = js_data("shows.js", "SHOWS")
+    # Dec 26, 2026 (Heavy: "Any auto posts and emails follow the music rule in or out"): no story or show that names a
+    # band on the one block list (rotator/not_here.json).
+    try:
+        _nb = [re.compile(r"(?<!\w)" + re.escape(b) + r"(?!\w)", re.I) for b in json.load(open("rotator/not_here.json", encoding="utf-8")).get("bands", []) if len(b) > 2]
+    except Exception:
+        _nb = []
+    _bad = lambda t: any(p.search(t or "") for p in _nb)
+    news = [n for n in news if not _bad(n.get("title", "") + " " + " ".join(n.get("text", [])))]
+    shows = [s for s in shows if not _bad(json.dumps(s, ensure_ascii=False))]
     try:   # the worldwide metal hub (owner, Dec 20, 2026): everyone gets the link to their own city's shows
         _w = js_data("world-shows.js", "WORLD")["cities"]
         world = (len(_w), len({c[2] for c in _w}))

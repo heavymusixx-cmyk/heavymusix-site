@@ -25,9 +25,33 @@ PITCH = "🤘 Tired of searching for metal? We put it all in one place: 24/7 rad
 TAGS = "#metal #heavymetal #metalhead #metalnews #HeavyMusix"
 
 
+def _not_here():
+    """Names on the one block list (rotator/not_here.json, Heavy, Dec 26, 2026), as word-boundary patterns."""
+    try:
+        d = json.load(open("rotator/not_here.json", encoding="utf-8"))
+        return [re.compile(r"(?<!\w)" + re.escape(b) + r"(?!\w)", re.I) for b in d.get("bands", []) if len(b) > 2]
+    except Exception:
+        return []
+
+
+NOT_HERE = _not_here()
+
+
+def blocked(text):
+    """True when a post would name a band we never play, list or cover. Posts and emails follow the same list as the radio."""
+    return any(p.search(text or "") for p in NOT_HERE)
+
+
 def js(file, var):
     code = f"eval(require('fs').readFileSync({json.dumps(file)},'utf8')+';process.stdout.write(JSON.stringify({var}))')"
-    return json.loads(subprocess.check_output(["node", "-e", code], text=True))
+    data = json.loads(subprocess.check_output(["node", "-e", code], text=True))
+    # Dec 26, 2026 (Heavy: "Any auto posts and emails follow the music rule in or out"): a story or moment that names a
+    # blocked band never becomes a post.
+    if var == "NEWS" and isinstance(data, list):
+        data = [n for n in data if not blocked(n.get("title", "") + " " + " ".join(n.get("text", [])))]
+    elif var == "HISTORY" and isinstance(data, dict):
+        data = {k: [h for h in v if not blocked(h.get("text", ""))] for k, v in data.items()}
+    return data
 
 
 def clip(s, n):
