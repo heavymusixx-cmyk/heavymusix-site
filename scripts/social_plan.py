@@ -488,6 +488,31 @@ def _hear_pick(day, famous):
             "yt_title": f"{b['name']}: {songs} songs, free, press play", "third_short": b["name"] in BIG_NAMES}
 
 
+def week_band(day):
+    """This week's entry in social/band_of_week.json (Monday to Sunday), or None."""
+    try:
+        weeks = json.load(open("social/band_of_week.json", encoding="utf-8"))["weeks"]
+    except Exception:
+        return None
+    mon = (day - datetime.timedelta(days=day.weekday())).isoformat()
+    w = next((w for w in weeks if w.get("start") == mon), None)
+    return w if w and os.path.exists(f"bands/{w['slug']}.html") else None
+
+
+def _week_band(day):
+    """Band of the Week (Heavy, Dec 26, 2026: "Do it partner"): a smaller band we play gets a week of posts, free. Never by any deal."""
+    w = week_band(day)
+    p = ((w or {}).get("posts") or {}).get(("mon", "tue", "wed", "thu", "fri", "sat", "sun")[day.weekday()])
+    if not p:
+        return None
+    from urllib.parse import quote
+    big, body, ask = p
+    return {"kicker": f"Band of the Week: {w['band']}", "big": big, "body": body, "hook": f"🤘 BAND OF THE WEEK: {w['band'].upper()} 🤘",
+            "text": f"{big}\n\n{body}", "ask": ask, "page": f"bands/{quote(w['slug'])}.html",
+            "more": f"Hear {w['band']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(w["band"], 1)) + " " + TAGS,
+            "yt_title": f"{w['band']}: {big}"}
+
+
 def _queue_bands(day, days=3):
     """Band page slugs and famous names used by hand-written queue.json posts within `days` of this day."""
     from urllib.parse import unquote
@@ -547,11 +572,11 @@ def plan(day, slot):
     if slot == "midday":
         order = [lambda: _promo(day)]
     elif slot == "matinee":
-        order = [lambda: _hear(day), lambda: _promo(day, 2)]
+        order = [lambda: _week_band(day) if wd != 3 else None, lambda: _hear(day), lambda: _promo(day, 2)]
     elif slot == "night":   # a question on the days the afternoon post isn't one (Wed, Fri, Sun), else a second, different promo
         order = [lambda: _promo(day, 3)] if wd in (2, 4, 6) else [lambda: _question(day, night=True)]
     elif slot == "morning":
-        order = [lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
+        order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":
         # Never the same kind as that day's evening post (evening: Mon shows/hub, Tue radio, Wed tip, Thu hub,
         # Fri bands, Sat history question, Sun email).

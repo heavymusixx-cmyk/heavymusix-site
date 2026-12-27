@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Band of the Week from Jan 4: Necrot, Konvent, Enforced, Pest Control. Five posts each (Mon, Wed, Fri, Sun 3:41 PM; Thu 8:41 AM, which also reaches Instagram and YouTube), a spot in the Tuesday email, one note to the band on Tuesday.",
+  "why": "Heavy: 'Do it partner'. Bands pay others for this; we give it free, and the band has a reason to share us with its own fans.",
+  "undo": "Empty 'weeks' in social/band_of_week.json",
+  "check_next": "2027-02-01: how many of the 4 bands shared it, and band page visits in their week vs. the week before"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Band post queued Jan 13 evening: three questions to ask before paying for a write-up; ends on 'here, bands never pay'",
   "why": "Heavy sent a paid-coverage ad with 261 sends and 47 comments: bands want this. We never sell coverage, so we help them judge the offers.",
   "undo": "delete the Jan 13 evening entry in social/queue.json",

@@ -116,6 +116,11 @@ def build(today):
                 key=lambda s: (-len([b for b in s["bands"].split(",") if b.strip()]), s["date"]))
     sotw = wk[0] if wk else None
     red, bone = "#a3121b", "#e8e2d4"
+    # Band of the Week (Heavy, Dec 26, 2026): same band as that week's posts; never by any deal.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from social_plan import week_band
+    bow = week_band(today)
+    bow_text = " ".join((bow["posts"].get("mon") or ["", ""])[:2]).replace(" They're our Band of the Week.", "") if bow else ""
     rows = "".join(
         f'<tr><td style="padding:14px 0;border-bottom:1px solid #2a2324">'
         f'<div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.06em">{esc(n.get("tag", "News"))}</div>'
@@ -139,6 +144,7 @@ def build(today):
 <tr><td style="background:{red};padding:10px 22px;font:700 20px Georgia,serif;color:#fff;text-align:center">This week in metal</td></tr>
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="border:1px solid #555;padding:14px;background:#111"><div style="font:700 18px Georgia,serif;margin-bottom:4px">Find your metal shows</div>Upcoming metal shows in {world[0]} cities across {world[1]} countries. Pick your city once and it&rsquo;s always first.<br><a href="{SITE}metal-shows.html?ref=email" style="color:#ff4a52">See shows in your city</a> &middot; <a href="{SITE}metal-shows.html?ref=email#request-city" style="color:#ff4a52">Request your city</a></div></td></tr>' if world else ''}
 <tr><td style="padding:8px 22px 0"><table role="presentation" width="100%">{rows}</table></td></tr>
+{f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.06em">Band of the Week</div><div style="font:700 22px Georgia,serif;margin:2px 0 6px">{esc(bow["band"])}</div>{esc(bow_text)}<br><a href="{SITE}bands/{bow["slug"]}.html?ref=email" style="color:#ff4a52">Hear {esc(bow["band"])} free</a></td></tr>' if bow else ''}
 {f'<tr><td style="padding:18px 22px 0"><div style="border:2px solid {red};padding:16px;text-align:center;background:#140708"><div style="font:700 12px Arial,sans-serif;color:#ff4a52;text-transform:uppercase;letter-spacing:.1em">Arizona show of the week</div><div style="font:700 24px Georgia,serif;color:{bone};margin:6px 0">{esc(sotw["bands"])}</div><div style="font:15px Arial,sans-serif;color:#cfc7b4">{dt.date.fromisoformat(sotw["date"]).strftime("%A, %B %-d")} &middot; {esc(sotw["venue"])}, {esc(sotw["city"])}</div><a href="{SITE}arizona-metal-shows.html?ref=email" style="display:inline-block;margin-top:10px;color:#ff4a52">Directions and calendar</a></div></td></tr>' if sotw else ''}
 {f'<tr><td style="padding:18px 22px;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">Arizona, our home scene: {soon_title}</div><ul style="padding-left:18px;margin:0">{show_rows}</ul></td></tr>' if soon else ''}
 {f'<tr><td style="padding:18px 22px 0;font:15px/1.5 Arial,sans-serif;color:{bone}"><div style="font:700 18px Georgia,serif;margin-bottom:6px">New on HeavyMusix</div><ul style="padding-left:18px;margin:0">{up_rows}</ul></td></tr>' if ups else ''}

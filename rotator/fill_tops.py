@@ -129,7 +129,11 @@ def scan():
 def add(n, apply):
     open(COUNT, "w").write("0")
     data = load("top_fill.json", default={}) or {}
-    todo = [x for x in data.get("songs", []) if x.get("status") == "waiting"][:n]
+    # Bands in social/band_of_week.json go first within their area, so their page has songs before their week starts.
+    soon = {norm(w["band"]) for w in (load("..", "social", "band_of_week.json", default={}) or {}).get("weeks", [])}
+    rank = {"Arizona": 0, "Bay Area": 1, "Los Angeles": 2}
+    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting"),
+                  key=lambda x: (rank.get(x["area"], 3), norm(x["band"]) not in soon))[:n]
     if not todo:
         print("No missing top songs waiting."); return
     if not apply:

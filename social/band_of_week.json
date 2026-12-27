@@ -1,0 +1,152 @@
+{
+ "_about": "Band of the Week (Heavy, Dec 26, 2026: 'Do it partner'). One band already on HeavyMusix Radio gets a week, free: posts Mon, Wed, Fri, Sun at 3:41 PM and Thu at 8:41 AM (scripts/social_plan.py _week_band), and a spot in the Tuesday email (scripts/fan_email.py).",
+ "_rules": [
+  "Only bands already on the radio with a finished page. Smaller bands first, picked for the music. Never for money, a deal, merch or a share. Never call it exclusive, an award or a contest, and never write 'unsigned pick' (that needs Heavy's sign-up form).",
+  "Real music only and No hate checks first. Every fact comes from the band's own checked HeavyMusix page (bio, albums, tour).",
+  "Upcoming bands here are reserved: the band-notes task does not write to them earlier. On the Tuesday of its week, once Monday's post is really live, that task sends the band (or its label or management) its one note: you're our Band of the Week, here's your page, it's free, a share with a tag means a lot. Fill note_sent with the date. If they share, fill shared.",
+  "The Sunday review keeps two weeks filled ahead, and re-checks tour lines against the band's page before they run.",
+  "Decide Feb 1, 2027: did any band share it, and did their page get more visits than the week before? No on both = stop."
+ ],
+ "weeks": [
+  {
+   "start": "2027-01-04",
+   "slug": "necrot",
+   "band": "Necrot",
+   "why": "Smaller band already on the radio, not written to yet; picked for the music",
+   "posts": {
+    "mon": [
+     "Three people. This much noise.",
+     "Necrot crawled out of Oakland in 2011: bass and vocals, guitar, drums. That's all it takes. They're our Band of the Week.",
+     "Heard them before? Be honest 👇"
+    ],
+    "wed": [
+     "New to Necrot? Start here",
+     "Blood Offerings, their 2017 debut, put them on the map. Then came Mortal in 2020 and Lifeless Birth in 2024.",
+     "Which of the three hits hardest? 👇"
+    ],
+    "thu": [
+     "You might not know this band. You should.",
+     "Grimy riffs. Stomping grooves. A punk streak. Necrot are three people from Oakland, and they're our Band of the Week.",
+     "Best three-piece in metal? 👇"
+    ],
+    "fri": [
+     "Friday needs grimy riffs",
+     "Songs that hit like a cave-in, from Oakland's Necrot. Press play, turn it up, warn the neighbors.",
+     "What are you cranking tonight? 👇"
+    ],
+    "sun": [
+     "Last day of Necrot's week",
+     "If they got you this week, do them one favor: send one song to one friend. That's how bands grow.",
+     "Who are you sending it to? 👇"
+    ]
+   },
+   "note_sent": "",
+   "shared": ""
+  },
+  {
+   "start": "2027-01-11",
+   "slug": "konvent",
+   "band": "Konvent",
+   "why": "Smaller band already on the radio, not written to yet; picked for the music",
+   "posts": {
+    "mon": [
+     "Slow. Crushing. From Copenhagen.",
+     "Konvent started in 2015 and take their time doing damage. They're our Band of the Week.",
+     "Heard them before? Be honest 👇"
+    ],
+    "wed": [
+     "New to Konvent? Start here",
+     "Puritan Masochism came in 2020, Call Down the Sun in 2022, and Firesky just landed in November 2026.",
+     "Do you like it slow or fast? 👇"
+    ],
+    "thu": [
+     "Most of these songs run close to ten minutes",
+     "That's Konvent's new album, Firesky. Deep growls, slow riffs, and it leaves a bruise. They're our Band of the Week.",
+     "Best metal song over eight minutes? 👇"
+    ],
+    "fri": [
+     "Catch them in Germany this April",
+     "Konvent have shows listed in Munich, Frankfurt, Berlin and Hamburg. Dates and clubs are on their page.",
+     "What city should they play next? 👇"
+    ],
+    "sun": [
+     "Last day of Konvent's week",
+     "If they got you this week, do them one favor: send one song to one friend. That's how bands grow.",
+     "Who are you sending it to? 👇"
+    ]
+   },
+   "note_sent": "",
+   "shared": ""
+  },
+  {
+   "start": "2027-01-18",
+   "slug": "enforced",
+   "band": "Enforced",
+   "why": "Smaller band already on the radio, not written to yet; picked for the music",
+   "posts": {
+    "mon": [
+     "Richmond, Virginia. No frills. No mercy.",
+     "Enforced are a five-piece that hits like a war machine. They're our Band of the Week.",
+     "Heard them before? Be honest 👇"
+    ],
+    "wed": [
+     "New to Enforced? Start here",
+     "Kill Grid, from 2021, is the way in. Then War Remains from 2023: harder and meaner.",
+     "Kill Grid or War Remains? 👇"
+    ],
+    "thu": [
+     "They turned their demos into a full-length beating",
+     "Enforced rebuilt their early demo songs into their 2019 debut, At The Walls. Now they're our Band of the Week.",
+     "Best debut album in metal? 👇"
+    ],
+    "fri": [
+     "Friday. Fast drums. Bulldozer riffs.",
+     "That's Enforced, from Richmond, Virginia. Press play and clear some floor space.",
+     "What song starts your weekend? 👇"
+    ],
+    "sun": [
+     "Last day of Enforced's week",
+     "If they got you this week, do them one favor: send one song to one friend. That's how bands grow.",
+     "Who are you sending it to? 👇"
+    ]
+   },
+   "note_sent": "",
+   "shared": ""
+  },
+  {
+   "start": "2027-01-25",
+   "slug": "pest-control",
+   "band": "Pest Control",
+   "why": "Smaller band already on the radio, not written to yet; picked for the music",
+   "posts": {
+    "mon": [
+     "Lockdown riffs turned into this",
+     "Pest Control started in Leeds in 2020, friends trading riffs while everyone was stuck at home. They're our Band of the Week.",
+     "Heard them before? Be honest 👇"
+    ],
+    "wed": [
+     "New to Pest Control? Start here",
+     "Don't Test The Pest came out in 2023, and Year of the Pest followed in 2024. Short, fast and fun.",
+     "Shortest metal song you love? 👇"
+    ],
+    "thu": [
+     "Short songs. Big circle pit.",
+     "Pest Control fly by in a blur of riffs and stomp, with Leah Massey out front. They're our Band of the Week.",
+     "Best circle pit you were ever in? 👇"
+    ],
+    "fri": [
+     "See them at Bloodstock this August",
+     "Pest Control are listed for Bloodstock Open Air in the UK, August 8. Press play and get ready.",
+     "Which festival are you going to this year? 👇"
+    ],
+    "sun": [
+     "Last day of Pest Control's week",
+     "If they got you this week, do them one favor: send one song to one friend. That's how bands grow.",
+     "Who are you sending it to? 👇"
+    ]
+   },
+   "note_sent": "",
+   "shared": ""
+  }
+ ]
+}

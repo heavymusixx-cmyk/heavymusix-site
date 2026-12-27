@@ -77,6 +77,8 @@ A robot saying "posted" or "done" is never proof. Every day the growth task open
 
 **Ask fans, save the answers, use them (Heavy, Dec 26, 2026: "asking questions on social we not only collect data from answers we can suttle promote").** Fan questions (QUESTIONS in scripts/social_plan.py) each carry one quiet, true reason to visit the site. The daily social manager saves every answer in social/fan_answers.json (no names, nothing personal; the rules are in that file). The Sunday weekly review counts them, changes something once 5 or more answers agree, and posts "You said it" to give the answers back.
 
+**Band of the Week (Heavy, Dec 26, 2026: "Do it partner").** From Jan 4, 2027 one smaller band already on the radio gets a week, free: five posts and a spot in the Tuesday email. The bands, posts and rules are in social/band_of_week.json. The band-notes task leaves the bands listed there alone until the Tuesday of their week, then sends that one note (counts toward its 8). The Sunday weekly review keeps two weeks filled ahead and decides on Feb 1 whether it stays. Never for money or a deal; it is not Band of the Day, which stays for bands Heavy signed up.
+
 ### The daily questions (Heavy, Dec 26, 2026: "These are the questions to ask yourself all the time. What else can I do to bring in listeners audience views sharing etc. update yourself to do it")
 
 Claude asks itself these every day, Heavy never has to. The daily growth task answers all six in writing and DOES at least one thing from the answers the same day (free tools only, Decision test and Owner's limits still apply):
