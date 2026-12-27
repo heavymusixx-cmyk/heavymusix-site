@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:download-festival-2027-06-09@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270614
+SUMMARY:Download Festival 2027
+LOCATION:Donington Park\, UK
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/download-festival.html Confirm dates w
+ ith the festival before you book.
+URL:https://heavymusix.com/metal-festivals/download-festival
+ .html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Download Festival: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Download Festival: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Download Festival: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

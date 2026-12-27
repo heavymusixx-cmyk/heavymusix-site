@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:hells-heroes-2027-03-18@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:Hell's Heroes 2027
+LOCATION:Houston\, TX
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-hells-heroes Confirm dates with
+  the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-hells-hero
+ es
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hell's Heroes: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hell's Heroes: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hell's Heroes: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

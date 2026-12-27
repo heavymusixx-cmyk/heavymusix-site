@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:summer-breeze-open-air-2027-08-18@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270822
+SUMMARY:Summer Breeze Open Air 2027
+LOCATION:Dinkelsbühl\, Germany
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/summer-breeze-open-air.html Confirm da
+ tes with the festival before you book.
+URL:https://heavymusix.com/metal-festivals/summer-breeze-ope
+ n-air.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Breeze Open Air: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Breeze Open Air: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Summer Breeze Open Air: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

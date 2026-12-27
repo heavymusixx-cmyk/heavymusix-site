@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:rockharz-2027-07-07@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270711
+SUMMARY:Rockharz 2027
+LOCATION:Ballenstedt\, Germany
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/rockharz.html Confirm dates with the f
+ estival before you book.
+URL:https://heavymusix.com/metal-festivals/rockharz.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rockharz: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rockharz: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rockharz: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:freak-valley-festival-2027-05-27@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:Freak Valley Festival 2027
+LOCATION:Netphen\, Germany
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-freak-valley-festival Confirm d
+ ates with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-freak-vall
+ ey-festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Freak Valley Festival: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Freak Valley Festival: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Freak Valley Festival: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

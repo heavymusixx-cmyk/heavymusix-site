@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:incineration-festival-2027-05-08@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Incineration Festival 2027
+LOCATION:London\, UK
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-incineration-festival Confirm d
+ ates with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-incinerati
+ on-festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Incineration Festival: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Incineration Festival: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Incineration Festival: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

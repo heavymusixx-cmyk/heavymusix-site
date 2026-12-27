@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:inferno-metal-festival-2027-03-25@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270329
+SUMMARY:Inferno Metal Festival 2027
+LOCATION:Oslo\, Norway
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-inferno-metal-festival Confirm 
+ dates with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-inferno-me
+ tal-festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inferno Metal Festival: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inferno Metal Festival: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inferno Metal Festival: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

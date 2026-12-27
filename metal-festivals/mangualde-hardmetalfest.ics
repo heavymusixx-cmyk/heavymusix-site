@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:mangualde-hardmetalfest-2027-01-09@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mangualde HardMetalFest 2027
+LOCATION:Mangualde\, Portugal
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-mangualde-hardmetalfest Confirm
+  dates with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-mangualde-
+ hardmetalfest
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mangualde HardMetalFest: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mangualde HardMetalFest: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mangualde HardMetalFest: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

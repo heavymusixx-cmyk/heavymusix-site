@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:northwest-terror-fest-2027-05-06@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Northwest Terror Fest 2027
+LOCATION:Seattle\, WA
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-northwest-terror-fest Confirm d
+ ates with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-northwest-
+ terror-fest
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwest Terror Fest: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwest Terror Fest: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Northwest Terror Fest: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

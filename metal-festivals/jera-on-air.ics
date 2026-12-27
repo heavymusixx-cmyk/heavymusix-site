@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:jera-on-air-2027-06-24@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270627
+SUMMARY:Jera On Air 2027
+LOCATION:Ysselsteyn\, Netherlands
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/jera-on-air.html Confirm dates with th
+ e festival before you book.
+URL:https://heavymusix.com/metal-festivals/jera-on-air.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jera On Air: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jera On Air: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jera On Air: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

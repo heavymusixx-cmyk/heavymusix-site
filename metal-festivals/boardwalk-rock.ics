@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:boardwalk-rock-2027-05-14@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Boardwalk Rock 2027
+LOCATION:Ocean City\, MD
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/boardwalk-rock.html Confirm dates with
+  the festival before you book.
+URL:https://heavymusix.com/metal-festivals/boardwalk-rock.ht
+ ml
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boardwalk Rock: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boardwalk Rock: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boardwalk Rock: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

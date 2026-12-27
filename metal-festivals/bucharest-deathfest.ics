@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:bucharest-deathfest-2027-03-05@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bucharest Deathfest 2027
+LOCATION:Bucharest\, Romania
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals.html#f-bucharest-deathfest Confirm dat
+ es with the festival before you book.
+URL:https://heavymusix.com/metal-festivals.html#f-bucharest-
+ deathfest
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bucharest Deathfest: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bucharest Deathfest: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bucharest Deathfest: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

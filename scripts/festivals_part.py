@@ -100,6 +100,26 @@ def _f_save(f, cls="ms-star"):
     return f'<button type="button" class="{"btn ghost " if not lab else ""}{cls}" aria-pressed="false"{" aria-label=" + chr(34) + esc(lab) + chr(34) if lab else ""} data-fest="{esc(json.dumps(d, ensure_ascii=False))}">&#9734;&#xFE0E;{"" if lab else " Save this festival"}</button>'
 
 
+def _f_ics(f):
+    """metal-festivals/<slug>.ics: "Remind me" puts it in the fan's own calendar with reminders a month, a week and a day before.
+    Nothing is collected (Heavy, Dec 26, 2026: "could we offer show reminders"). Not for dates already under way."""
+    s = f.get("start") or f["sort"]
+    e = datetime.date.fromisoformat(f.get("end") or (max(f["days"].values()) if f["days"] else s)) + datetime.timedelta(days=1)
+    tx = lambda x: x.replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;")
+    fold = lambda l: "\r\n ".join(l[i:i + 60] for i in range(0, len(l), 60))
+    url = SITE + (f["page"] or "metal-festivals.html#f-" + f["slug"])
+    L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//HeavyMusix//Metal festivals//EN", "BEGIN:VEVENT", f"UID:{f['slug']}-{s}@heavymusix.com", "DTSTAMP:20261226T000000Z",
+         "DTSTART;VALUE=DATE:" + s.replace("-", ""), "DTEND;VALUE=DATE:" + e.isoformat().replace("-", ""), "SUMMARY:" + tx(f"{f['name']} {s[:4]}"), "LOCATION:" + tx(f["place"]),
+         "DESCRIPTION:" + tx(f"Warm up with its bands, free: {url} Confirm dates with the festival before you book."), "URL:" + url]
+    for d in (30, 7, 1):
+        L += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + tx(f"{f['name']}: {d} day{'s' if d > 1 else ''} to go"), f"TRIGGER:-P{d}D", "END:VALARM"]
+    return "\r\n".join(map(fold, L + ["END:VEVENT", "END:VCALENDAR"])) + "\r\n"
+
+
+def _f_cal(f):
+    return f'<a class="btn ghost" href="metal-festivals/{f["slug"]}.ics" data-goatcounter-click="festival-remind" aria-label="Remind me about {esc(f["name"])}: adds it to your calendar">Remind me</a>'
+
+
 F_CSS = """<style>.festrow{display:flex;align-items:flex-start;gap:8px;min-width:0}.festrow[hidden]{display:none}.festrow>.fest{flex:1 1 auto;min-width:0}
 .festrow>.ms-star,.fhits .ms-star{position:static;flex:none;margin:12px 0 0}.fhits{list-style:none;margin:10px 0 0;padding:0;max-width:740px}
 .fhits li{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;border-bottom:1px solid #4a443d;padding:4px 0 12px}.fhits li>span{padding-top:12px;min-width:0}.fhits a{display:inline-block;padding:4px 0;font-weight:700}
@@ -116,6 +136,10 @@ F_STATES = {"OH": "Ohio", "FL": "Florida", "WI": "Wisconsin", "MD": "Maryland", 
 def _fest_pages():
     os.makedirs("metal-festivals", exist_ok=True)
     keep = set()
+    for f in FESTS:
+        keep.add(f["slug"] + ".ics")
+        with open(f"metal-festivals/{f['slug']}.ics", "w", encoding="utf-8", newline="") as fh:
+            fh.write(_f_ics(f))
     note = '<p class="muted small">Bands with a link play on HeavyMusix Radio. Lineups keep growing, so more bands may be added. Dates and bands come from the bands and festivals and are checked before they go up. Always confirm with the festival before you book.</p>'
     for f in FESTS:
         if not f["page"]:
@@ -128,7 +152,7 @@ def _fest_pages():
   <h1>{esc(nm)} {yr}: hear the bands</h1>
   <p class="lead">{esc(_f_when(f))}. {esc(f["place"])}. {len(names)} of its bands play on HeavyMusix Radio. Warm up free, no sign-up.</p>
   {_f_play(f)}</div>
-  <div class="btns">{_f_save(f, "ms-save")}</div>
+  <div class="btns">{_f_save(f, "ms-save")} {_f_cal(f)}</div>
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Send this to who you're going with</button></div>
 </div></section>
 <section><div class="wrap"><h2>Bands from {esc(nm)} you can hear now</h2>{_f_bands(f)}{note}
@@ -140,7 +164,7 @@ def _fest_pages():
              body, nav="metal-festivals.html", ld=[ev, crumbs(("Metal festivals and cruises", "metal-festivals.html"), (nm, f["page"]))])
         pages.append((f["page"], TODAY.isoformat()))
     for x in os.listdir("metal-festivals"):
-        if x.endswith(".html") and x not in keep:
+        if x.endswith((".html", ".ics")) and x not in keep:
             os.remove(os.path.join("metal-festivals", x))
 
     def tile(f):
@@ -151,7 +175,7 @@ def _fest_pages():
         more = f'<a class="btn ghost" href="{f["page"]}">Open the {esc(f["name"])} page</a> ' if f["page"] else ""
         return (f'<div class="festrow" data-c="{esc(f["country"])}" data-find="{esc(find.lower())}"><details class="hm-tile fest" id="f-{f["slug"]}"><summary><span class="tile-ico" aria-hidden="true">{"&#9875;&#xFE0E;" if f["kind"] == "cruise" else "&#9733;&#xFE0E;"}</span>'
                 f'<span class="tile-txt"><span class="tile-name">{esc(f["name"])}</span><span class="tile-live">{esc(_f_when(f))} &middot; {esc(f["place"])}{nb}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
-                f'<div class="tile-body">{inner}<p class="tile-foot">{more}<button type="button" class="btn ghost tile-close">Close</button></p></div></details>{_f_save(f)}</div>')
+                f'<div class="tile-body">{inner}<p class="tile-foot">{_f_cal(f)} {more}<button type="button" class="btn ghost tile-close">Close</button></p></div></details>{_f_save(f)}</div>')
 
     cr, fe = [f for f in FESTS if f["kind"] == "cruise"], [f for f in FESTS if f["kind"] != "cruise"]
     cs = sorted({f["country"] for f in fe})
@@ -222,4 +246,4 @@ def _fest_pages():
          cut(f"{len(fe)} metal festivals in {len(cs)} countries and {len(cr)} metal cruises: dates, cities and the bands playing. Search by city, country or band and hear them free.", 158),
          body, nav="metal-festivals.html", ld=crumbs(("Metal festivals and cruises", "metal-festivals.html")))
     pages.append(("metal-festivals.html", TODAY.isoformat()))
-    print(f"Metal festivals and cruises: {len(fe)} festivals, {len(cr)} cruises, {nb} of our bands, {len(keep)} festival pages")
+    print(f"Metal festivals and cruises: {len(fe)} festivals, {len(cr)} cruises, {nb} of our bands, {sum(x.endswith('.html') for x in keep)} festival pages")

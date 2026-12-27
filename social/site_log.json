@@ -2,6 +2,16 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "'Remind me' on every festival and cruise: adds it to the fan's own calendar with reminders 30 days, 7 days and 1 day before"
+  ],
+  "why": "Heavy: 'could we offer show reminders'. Works today, free, collects nothing",
+  "number": "festival-remind taps",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "Festival search now covers every announced band: 1,505 bands on 48 festivals and 4 cruises (was 83 of ours)",
    "Jinjer: 13 festivals (was 1)",
    "Search matches the start of words, so 'ji' no longer finds Gojira",

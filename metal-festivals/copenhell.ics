@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:copenhell-2027-06-23@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270627
+SUMMARY:Copenhell 2027
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/copenhell.html Confirm dates with the 
+ festival before you book.
+URL:https://heavymusix.com/metal-festivals/copenhell.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copenhell: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copenhell: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Copenhell: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

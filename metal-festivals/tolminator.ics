@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:tolminator-2027-07-28@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270802
+SUMMARY:Tolminator 2027
+LOCATION:Tolmin\, Slovenia
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/tolminator.html Confirm dates with the
+  festival before you book.
+URL:https://heavymusix.com/metal-festivals/tolminator.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tolminator: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tolminator: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tolminator: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:dynamo-metalfest-2027-08-13@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:Dynamo Metalfest 2027
+LOCATION:Eindhoven\, Netherlands
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/dynamo-metalfest.html Confirm dates wi
+ th the festival before you book.
+URL:https://heavymusix.com/metal-festivals/dynamo-metalfest.
+ html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamo Metalfest: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamo Metalfest: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamo Metalfest: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

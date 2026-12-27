@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:rock-am-ring-2027-06-04@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:Rock am Ring 2027
+LOCATION:Nürburg\, Germany
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/rock-am-ring.html Confirm dates with t
+ he festival before you book.
+URL:https://heavymusix.com/metal-festivals/rock-am-ring.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rock am Ring: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rock am Ring: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rock am Ring: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

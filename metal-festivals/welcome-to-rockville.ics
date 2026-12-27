@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HeavyMusix//Metal festivals//EN
+BEGIN:VEVENT
+UID:welcome-to-rockville-2027-05-06@heavymusix.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Welcome to Rockville 2027
+LOCATION:Daytona Beach\, FL
+DESCRIPTION:Warm up with its bands\, free: https://heavymusi
+ x.com/metal-festivals/welcome-to-rockville.html Confirm date
+ s with the festival before you book.
+URL:https://heavymusix.com/metal-festivals/welcome-to-rockvi
+ lle.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Welcome to Rockville: 30 days to go
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Welcome to Rockville: 7 days to go
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Welcome to Rockville: 1 day to go
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
