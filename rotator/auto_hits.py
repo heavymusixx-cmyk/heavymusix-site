@@ -42,16 +42,18 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla",
     "Rage Against The Machine", "Faith No More",   # these two: Heavy, Dec 26, 2026, "Do it"
     # Robots never add these; any song Heavy picks himself stays (Heavy, Dec 26, 2026: "not good bands like ghost baby metal korn").
-    "Korn", "Ghost", "BABYMETAL")}
+    "Korn", "Ghost", "BABYMETAL",
+    # Heavy, Dec 26, 2026: "Just metal. Not hard rock", then picked these as out. Robots never add them; his own picks stay.
+    "Five Finger Death Punch", "Disturbed", "Avenged Sevenfold", "Tool", "Rob Zombie", "White Zombie", "System Of A Down", "Rammstein", "Ministry")}
 with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
     SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",
-    "Anthrax", "Dio", "System Of A Down", "Slipknot", "Tool", "Rammstein", "Avenged Sevenfold",
-    "Disturbed", "Five Finger Death Punch", "Lamb of God", "Gojira", "Mastodon", "Sepultura", "Machine Head",
-    "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Rob Zombie", "White Zombie", "Deftones",
-    "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth", "Ministry",
+    "Anthrax", "Dio", "Slipknot",
+    "Lamb of God", "Gojira", "Mastodon", "Sepultura", "Machine Head",
+    "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Deftones",
+    "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth",
     "Fear Factory", "Children Of Bodom", "Nightwish", "Cannibal Corpse", "Death", "King Diamond",
     "Venom", "Overkill", "Accept", "Saxon", "Pantera", "Down",   # Pantera and Down: Heavy, Dec 24, 2026
 ]

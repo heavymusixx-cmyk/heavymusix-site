@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Radio: 12 more robot-added songs queued off and 9 bands out of robot adds (Five Finger Death Punch, Disturbed, Avenged Sevenfold, Tool, Rob Zombie, White Zombie, System Of A Down, Rammstein, Ministry); 26 waiting 'missing songs' for them held",
+  "why": "Heavy: 'Just metal. Not hard rock', then picked all nine as out",
+  "undo": "git revert this commit; removed songs must be re-added by hand",
+  "check_next": "2026-12-27 after the reshuffle: those songs are gone from the 24/7 playlist"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Radio clean-up: 10 robot-added songs queued to come off (Korn x2, Ghost x2, and 6 ballads, soft covers or re-releases). Robots never add Korn, Ghost or BABYMETAL (or songs featuring them); the big-hits robot now takes only each band's 5 most-played original songs",
   "why": "Heavy: 'not good bands like ghost baby metal korn ... Clean up your additions with just the most streamed and metal radio plays'",
   "undo": "git revert this commit; songs already removed must be re-added by hand",
