@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-27",
+  "changed": [
+   "have-your-say.html: 3 new band questions (ticks only): what eats your band's time, what you'd pay someone fair to take off your plate (up to 3, with 'we'd rather learn it ourselves'), and a fair price range"
+  ],
+  "why": "Heavy asked (Dec 27, 2026) to add 'what costs you the most money or time, and what would you pay someone to fix' to the survey, so paid band offers are built on what bands say, not guesses (his value test: no rip-offs). Totals land in visitors.json survey as say/band/time|pay|price/*.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-27",
   "by": "Site manager",
   "changed": [
    "Brought back band-kit.html (the Band Survival Kit page the weekly email and the email page link to) and have-your-say.html (the /say questionnaire). A site-wide player update on Dec 26 at 5:58 PM left both holding only the character \"2\", so for a day they showed a blank page. Restored from the version before, with today's header (Festivals link) and player version",
