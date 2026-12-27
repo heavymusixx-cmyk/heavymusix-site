@@ -210,8 +210,26 @@ def _band_page(key, star=""):
     return None
 
 
+def _is_hard_rock(text):
+    return any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text or "") for n in HARD_ROCK + ("Led Zeppelin", "Queen", "Foreigner", "Deep Purple", "KISS", "Van Halen", "Aerosmith", "Def Leppard", "Bon Jovi"))
+
+
+def _hard_rock_recent(day):
+    """True when a hard rock post went out in the 6 days before this day (social/posted.json)."""
+    try:
+        posted = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        return False
+    cut = (day - datetime.timedelta(days=6)).isoformat()
+    return any(cut <= k[:10] < day.isoformat() and _is_hard_rock(str(v.get("what", ""))) for k, v in posted.items())
+
+
 def _history(day, question=False, skip=""):
     hist = [h for h in js("history.js", "HISTORY").get(day.strftime("%m-%d"), []) if not skip or clip(h["text"], 330) not in skip]
+    # Hard rock: news and history only, at most one post a week, and only when no metal band has a moment that day
+    # (Heavy, Dec 26, 2026: "I'm fine for news posts but not radio", then "Your thought" on keeping it in posts).
+    if any(not _is_hard_rock(h["text"]) for h in hist) or _hard_rock_recent(day):
+        hist = [h for h in hist if not _is_hard_rock(h["text"])]
     if not hist:
         return None
     h = max(hist, key=lambda x: (_hist_score(x, day), -x["year"]))

@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Posts and the fan email skip anything naming a band on the block list; hard rock history posts capped at one a week and only when no metal band has a moment that day",
+  "why": "Heavy: 'Any auto posts and emails follow the music rule in or out', then 'Your thought'. AC/DC got Facebook's best views in 2 weeks (56), but the brand is metal and the radio can't play them",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-09: views on metal history posts vs the AC/DC post; no hard rock post more than once a week"
+ },
+ {
+  "date": "2026-12-26",
   "change": "24/7 playlist renamed 'HeavyMusix Radio: 24/7 Metal Playlist'; the first line under it no longer names bands: 'All metal, all day. Old school to extreme, big names to bands you haven't heard yet'",
   "why": "Heavy: 'The playlist is metal. I don't like what u call it as you name old bands'. It keeps the searched words 'metal playlist'",
   "undo": "only on Heavy's word: no band names in the playlist's name or text",
