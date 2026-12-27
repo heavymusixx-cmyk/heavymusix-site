@@ -718,6 +718,25 @@ def link(item, source):
     return f"{SITE}{item['page']}?utm_source={source}&utm_medium=social&utm_campaign=autopost"
 
 
+# One clear ask per post, rotating through the four things we need (Heavy, Dec 27, 2026: "We need clicks emails listeners",
+# then "Asking people to share and follow email and listen"). Each post carries one, picked from the post itself so the
+# same post always says the same thing and a day's posts spread across all four. A queue post can set "cta" to choose.
+ASKS = {
+    "listen": "🎧 Press play: free metal radio, 24/7 at heavymusix.com",
+    "share": "📤 Know a MetalHead who'd love this? Send it to them 🤘",
+    "follow": "➕ Follow HeavyMusix for a metal moment every day",
+    "email": "📬 The week in metal, one free email every Tuesday: heavymusix.com/join",
+}
+
+
+def ask_for(item):
+    k = item.get("cta")
+    if k not in ASKS:
+        k = "email" if str(item.get("page", "")).startswith("newsletter") else \
+            ("listen", "share", "listen", "follow", "email")[sum(map(ord, item.get("big", "") + item.get("hook", ""))) % 5]   # listening counts double
+    return ASKS[k]
+
+
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
     if source == "facebook_reel":
@@ -736,7 +755,7 @@ def caption(item, source):
             tags = " ".join(m) + "\n" + tags
     if source == "instagram" and dm_live():
         where = "💬 Comment METAL and we'll DM you the free radio link 🤘\n" + where
-    return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{PITCH}\n\n{tags}")
+    return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{ask_for(item)}\n\n{tags}")
 
 
 def dm_live():
