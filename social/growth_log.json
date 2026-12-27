@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-27",
+  "change": "Hook test queued for the social manager and the posts auditor: 'story headline' vs our usual hook on history and news posts about metal bands we play. Version A: our current hook. Version B: one surprising true fact, 8-12 words, in big type on the first frame (e.g. a record, a feud, a first, a number), checked on two sources, then 'Hear them free on HeavyMusix Radio' only when the band is on the radio. Run A and B on alternating days for 10 posts each, same slots.",
+  "why": "Heavy sent the Instagram page Unforgettable Concerts (4.8M followers, Dec 27): every post leads with one surprising true story in huge type. Our own numbers agree: history posts get 349 views a post vs 32 for show posts and 11 for promos (scorecard, last 14 days). Decision test: true facts only, our own words and art (never their images, card design or text), metal bands we play, free.",
+  "undo": "stop alternating; keep version A",
+  "check_next": "2027-01-10: views per post and saves/shares for A vs B on Instagram and YouTube Shorts; keep the winner, write it in growth_playbook.md"
+ },
+ {
+  "date": "2026-12-27",
   "change": "First weekly long YouTube video (tonight, Sunday 5:41 PM slot) checked by a dry build: hard rock and block-list moments now stay out (AC/DC was in, under a 'This week in metal' title promising a link to hear each band), clips run in the order they went out (evenings were playing before mornings), and ties in the title go to the most searched names: 'This week in metal: Iron Maiden, Metallica, Judas Priest and more' (was Iron Maiden, Destruction, Motörhead). 12 moments, 2:41.",
   "why": "It is the only YouTube upload whose links can be clicked; YouTube sent 8,400 views this week and almost no visitors. Heavy's music rule: hard rock never 'hear them on HeavyMusix Radio'. Decision test: true, on-brand, free, aims at the one number we are missing (YouTube to site).",
   "undo": "git revert the 'Weekly video' commit of Dec 27",
