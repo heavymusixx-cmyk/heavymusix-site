@@ -92,6 +92,7 @@ Judge every change by site visits and email sign-ups, not likes.
 
 ## Waiting on the owner
 
+- **STOPPED Dec 26, 2026 (Heavy: "that type metal thing I don't think works"): no caption asks for "Comment METAL" any more.** 0 messages sent since it started, 1 comment in all on 19 Instagram posts, and it pushed "link in bio" down. Off switch: "invite" in social/comment_dm.json. The robot still answers anyone who types it on older posts. Look again at 1,000+ followers.
 - Comment-to-DM ("Comment METAL and we'll DM you the free radio link"): built
   (scripts/comment_dm.py, hourly). Needs instagram_manage_messages on the Page key and
   "Allow access to messages" in the Instagram app (owner, tonight). Owner turned it on Dec 20, 2026

@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "'Comment METAL and we'll DM you' is out of Instagram captions; the ask is now the real question plus 'link in bio'",
+  "why": "Heavy doubted it; the numbers agree: 0 DMs ever, 1 comment on 19 posts",
+  "undo": "\"invite\": true in social/comment_dm.json",
+  "check_next": "2027-01-09: Instagram visitors to the site and comments per post"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Get heard page: 'Tell me when it opens' email button in place of a text link",
   "why": "Bands visit almost daily and had nothing to do there",
   "undo": "git revert this commit",
