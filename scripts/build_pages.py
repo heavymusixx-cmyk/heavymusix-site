@@ -827,14 +827,24 @@ MYSHOWS_HTML = """<section id="my-shows" class="myshows" aria-labelledby="my-sho
   <div id="my-shows-list"><p class="muted">Going to a show? Tap the &#9734;&#xFE0E; beside any show on this page and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
 </div></section>
 """
+# Festivals too (Heavy, Dec 26, 2026: "a save like shows"): anything with data-fest (scripts/festivals_part.py) is saved in the
+# same list, so it shows under My shows and under My festivals (a list with data-only="fest" shows festivals only).
+MYFESTS_HTML = """<section id="my-festivals" class="myshows" aria-labelledby="my-fest-h"><div class="wrap">
+  <h2 id="my-fest-h">&#9733;&#xFE0E; My festivals</h2>
+  <div id="my-shows-list" data-only="fest"><p class="muted">Going to one? Tap the &#9734;&#xFE0E; beside it and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
+</div></section>
+"""
 MYSHOWS_JS = """<script>(function(){
-  var KEY = "hmxMyShows", box = document.getElementById("my-shows-list"); if (!box) return;
+  var KEY = "hmxMyShows", box = document.getElementById("my-shows-list"), FO = !!box && box.getAttribute("data-only") === "fest";
+  if (!box && !document.querySelector("[data-fest]")) return;
+  if (window.hmxMS){ document.removeEventListener("click", hmxMS.click); if (hmxMS.mo) hmxMS.mo.disconnect(); }   // pages load in place: only this page's list listens
+  var HINT = box ? box.innerHTML : "";
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]; }); };
   function load(){ try { return JSON.parse(localStorage.getItem(KEY) || "[]") || []; } catch (x) { return []; } }
   function save(a){ try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (x) {} }
   function gc(n){ try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: n, title: n, event: true}); } catch (x) {} }
   var now = new Date(), today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
-  var mine = load().filter(function(s){ return s.date >= today; }); save(mine);
+  var mine = load().filter(function(s){ return (s.end || s.date) >= today; }); save(mine);
   function keyOf(li){ var b = li.querySelector("strong"); return li.getAttribute("data-date") + "|" + (b ? b.textContent : ""); }
   function has(k){ return mine.some(function(s){ return s.k === k; }); }
   var cat = null;
@@ -846,17 +856,30 @@ MYSHOWS_JS = """<script>(function(){
   }
   function days(d){ var a = new Date(d + "T12:00:00"), b = new Date(today + "T12:00:00"); return Math.round((a - b) / 864e5); }
   function draw(){
+    if (!box) return;
     mine.sort(function(a, b){ return a.date < b.date ? -1 : 1; });
-    if (!mine.length){ box.innerHTML = '<p class="muted">Going to a show? Tap the &#9734;&#xFE0E; beside any show on this page and it lands here with a countdown. Saved on this phone only, no sign-up.</p>'; return; }
-    box.innerHTML = '<ul class="myshow-list">' + mine.map(function(s){
-      var n = days(s.date), when = n === 0 ? "TONIGHT!" : n === 1 ? "Tomorrow!" : "in " + n + " days";
-      var p = ids(s.bands);
-      return '<li><span class="ms-count">' + when + '</span><strong>' + esc(s.bands) + '</strong><span class="muted">' + esc(s.where) + '</span>' +
+    var show = FO ? mine.filter(function(s){ return s.fest; }) : mine;
+    if (!show.length){ box.innerHTML = HINT; return; }
+    box.innerHTML = '<ul class="myshow-list">' + show.map(function(s){
+      var n = days(s.date), when = s.fest && n <= 0 ? "ON NOW!" : n === 0 ? "TONIGHT!" : n === 1 ? "Tomorrow!" : "in " + n + " days";
+      var p = ids(s.acts || s.bands);
+      return '<li><span class="ms-count">' + when + '</span><strong>' + (s.url && /^metal-festivals/.test(s.url) ? '<a href="/' + esc(s.url) + '">' + esc(s.bands) + '</a>' : esc(s.bands)) + '</strong><span class="muted">' + esc(s.where) + '</span>' +
         '<span class="ms-btns">' + (p.length ? '<button type="button" data-msplay="' + esc(s.k) + '">&#9654;&#xFE0E; Warm up: play these bands</button>' : '') +
-        '<button type="button" class="alt" data-msdel="' + esc(s.k) + '" aria-label="Remove ' + esc(s.bands) + ' from My shows">Remove</button></span></li>';
+        '<button type="button" class="alt" data-msdel="' + esc(s.k) + '" aria-label="Remove ' + esc(s.bands) + (s.fest ? ' from My festivals' : ' from My shows') + '">Remove</button></span></li>';
     }).join("") + '</ul>';
   }
   function stars(){
+    document.querySelectorAll("[data-fest]").forEach(function(b){
+      if (b._set) return;
+      var f = JSON.parse(b.getAttribute("data-fest")), txt = b.classList.contains("ms-save");
+      b.setAttribute("data-mskey", f.k); b._fest = f;
+      b._set = function(on){
+        b.innerHTML = (on ? "&#9733;&#xFE0E;" : "&#9734;&#xFE0E;") + (txt ? (on ? " Saved to My festivals" : " Save this festival") : "");
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        if (!txt) b.setAttribute("aria-label", (on ? "Saved to My festivals: " : "Save to My festivals: ") + f.bands);
+      };
+      b._set(has(f.k));
+    });
     document.querySelectorAll(".morenews li[data-date]").forEach(function(li){
       if (li.querySelector(".ms-star")) return;
       var k = keyOf(li), b = document.createElement("button"), name = (li.querySelector("strong") || {}).textContent || "this show";
@@ -866,21 +889,23 @@ MYSHOWS_JS = """<script>(function(){
       li.classList.add("ms-row"); li.insertBefore(b, li.firstChild);
     });
   }
-  document.addEventListener("click", function(e){
-    var st = e.target.closest(".ms-star");
+  var click = function(e){
+    var st = e.target.closest(".ms-star, .ms-save");
     if (st){
       var k = st.getAttribute("data-mskey"), li = st.closest("li");
       if (has(k)) mine = mine.filter(function(s){ return s.k !== k; });
+      else if (st._fest){ mine.push(st._fest); gc("myfest-save"); }
       else { var w = li.querySelector(".wsrc"); mine.push({k: k, date: li.getAttribute("data-date"), bands: (li.querySelector("strong") || {}).textContent || "", where: w ? w.textContent : ""}); gc("myshows-save"); }
-      save(mine); document.querySelectorAll('.ms-star').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return;
+      save(mine); document.querySelectorAll('.ms-star, .ms-save').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return;
     }
     var d = e.target.closest("[data-msdel]");
-    if (d){ var dk = d.getAttribute("data-msdel"); mine = mine.filter(function(s){ return s.k !== dk; }); save(mine); document.querySelectorAll('.ms-star').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return; }
+    if (d){ var dk = d.getAttribute("data-msdel"); mine = mine.filter(function(s){ return s.k !== dk; }); save(mine); document.querySelectorAll('.ms-star, .ms-save').forEach(function(x){ if (x._set) x._set(has(x.getAttribute("data-mskey"))); }); draw(); return; }
     var pl = e.target.closest("[data-msplay]");
-    if (pl){ var s = mine.filter(function(x){ return x.k === pl.getAttribute("data-msplay"); })[0]; var p = s ? ids(s.bands) : []; if (p.length && window.hmxPlayBand){ gc("myshows-play"); window.hmxPlayBand(p, s.bands); } }
-  });
+    if (pl){ var s = mine.filter(function(x){ return x.k === pl.getAttribute("data-msplay"); })[0]; var p = s ? ids(s.acts || s.bands) : []; if (p.length && window.hmxPlayBand){ gc("myshows-play"); window.hmxPlayBand(p, s.bands); } }
+  };
+  document.addEventListener("click", click); window.hmxMS = {click: click};
   stars(); draw();
-  try { var mo, t; mo = new MutationObserver(function(){ clearTimeout(t); t = setTimeout(stars, 150); }); mo.observe(document.body, {childList: true, subtree: true}); } catch (x) {}   // rows drawn later (Your city) get stars too
+  try { var mo, t; mo = window.hmxMS.mo = new MutationObserver(function(){ clearTimeout(t); t = setTimeout(stars, 150); }); mo.observe(document.body, {childList: true, subtree: true}); } catch (x) {}   // rows drawn later (Your city) get stars too
   fetch("/show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ cat = c || []; draw(); }).catch(function(){});
 })();</script>"""
 page("arizona-metal-shows.html", "Metal shows in Phoenix & Arizona this week | HeavyMusix",

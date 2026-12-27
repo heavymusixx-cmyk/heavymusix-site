@@ -75,7 +75,19 @@ def _f_bands(f):
         for k in sorted(f["bands"], key=lambda k: bands[k]["name"].lower())) + "</ul>"
 
 
-F_CSS = """<style>.fb{list-style:none;margin:10px 0 0;padding:0;columns:14rem;column-gap:1.5rem}.fb li{break-inside:avoid}.fb a{display:inline-block;padding:9px 0}
+def _f_save(f, cls="ms-star"):
+    """The star (or the "Save this festival" button): the same saved list as My shows, on the fan's own device only."""
+    s = f.get("start") or f["sort"]
+    d = {"k": f"fest|{f['slug']}|{s}", "fest": 1, "date": s, "end": f.get("end") or (max(f["days"].values()) if f["days"] else s), "bands": f"{f['name']} {s[:4]}",
+         "where": f"{_f_when(f)}, {f['place']}", "acts": ",".join(bands[k]["name"] for k in f["bands"]), "url": f["page"] or "metal-festivals.html#f-" + f["slug"]}
+    lab = f"Save to My festivals: {d['bands']}" if cls == "ms-star" else ""
+    return f'<button type="button" class="{"btn ghost " if not lab else ""}{cls}" aria-pressed="false"{" aria-label=" + chr(34) + esc(lab) + chr(34) if lab else ""} data-fest="{esc(json.dumps(d, ensure_ascii=False))}">&#9734;&#xFE0E;{"" if lab else " Save this festival"}</button>'
+
+
+F_CSS = """<style>.festrow{display:flex;align-items:flex-start;gap:8px;min-width:0}.festrow[hidden]{display:none}.festrow>.fest{flex:1 1 auto;min-width:0}
+.festrow>.ms-star,.fhits .ms-star{position:static;flex:none;margin:12px 0 0}.fhits{list-style:none;margin:10px 0 0;padding:0;max-width:740px}
+.fhits li{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;border-bottom:1px solid #4a443d;padding:4px 0 12px}.fhits li>span{padding-top:12px;min-width:0}.fhits a{display:inline-block;padding:4px 0;font-weight:700}
+.fhits .muted{display:block}.fband{margin:22px 0 0}.fband h2{font-size:26px !important;margin:0 0 10px}.fband .btns{margin:12px 0 0}.fb{list-style:none;margin:10px 0 0;padding:0;columns:14rem;column-gap:1.5rem}.fb li{break-inside:avoid}.fb a{display:inline-block;padding:9px 0}
 .ffind{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 0;max-width:740px}.ffind label{flex:1 1 240px;min-width:0;font:700 16px/1.3 "Archivo",sans-serif}
 .ffind input,.ffind select{display:block;width:100%;min-height:50px;margin-top:6px;padding:8px 12px;font-size:18px;border:1px solid #8a8378;border-radius:0;background:#0b0a0a;color:#f4ecdc;color-scheme:dark}
 .ffind input:focus-visible,.ffind select:focus-visible{outline:2px solid #fff;outline-offset:2px}</style>"""
@@ -100,15 +112,16 @@ def _fest_pages():
   <h1>{esc(nm)} {yr}: hear the bands</h1>
   <p class="lead">{esc(_f_when(f))}. {esc(f["place"])}. {len(names)} of its bands play on HeavyMusix Radio. Warm up free, no sign-up.</p>
   {_f_play(f)}</div>
+  <div class="btns">{_f_save(f, "ms-save")}</div>
   <div class="sharebar"><button type="button" class="sharebtn" data-share>Send this to who you're going with</button></div>
 </div></section>
 <section><div class="wrap"><h2>Bands from {esc(nm)} you can hear now</h2>{_f_bands(f)}{note}
-{go_tiles([("metal-festivals.html", "All festivals and cruises", "&#127758;&#xFE0E;"), ("metal-shows.html", "Shows near you", "&#127758;&#xFE0E;")])}</div></section>"""
+{go_tiles([("metal-festivals.html", "All festivals and cruises", "&#127758;&#xFE0E;"), ("metal-shows.html", "Shows near you", "&#127758;&#xFE0E;")])}</div></section>{MYSHOWS_JS}"""
         ev = {"@context": "https://schema.org", "@type": "MusicEvent" if f["kind"] == "cruise" else "Festival", "name": f"{nm} {yr}", "startDate": f.get("start") or f["sort"], "endDate": f.get("end") or f["sort"],
               "location": {"@type": "Place", "name": f["place"], "address": f["place"]}, "performer": [{"@type": "MusicGroup", "name": x} for x in names]}
         page(f["page"], f"{nm} {yr} bands: hear {', '.join(names[:3])} and more free | HeavyMusix",
              cut(f"{nm} {yr}, {_f_when(f)}, {f['place']}. Play songs from {len(names)} of its bands free: {', '.join(names[:5])} and more.", 158),
-             body, nav="metal-shows.html", ld=[ev, crumbs(("Metal festivals and cruises", "metal-festivals.html"), (nm, f["page"]))])
+             body, nav="metal-festivals.html", ld=[ev, crumbs(("Metal festivals and cruises", "metal-festivals.html"), (nm, f["page"]))])
         pages.append((f["page"], TODAY.isoformat()))
     for x in os.listdir("metal-festivals"):
         if x.endswith(".html") and x not in keep:
@@ -120,9 +133,9 @@ def _fest_pages():
         find = " ".join([f["name"], f["place"], F_STATES.get(f["place"][-2:], ""), f["country"], {"United States": "usa us america", "United Kingdom": "uk england"}.get(f["country"], ""), _f_when(f), "cruise" if f["kind"] == "cruise" else "festival"] + names)
         inner = (_f_play(f) + _f_bands(f)) if names else "<p>No bands from our radio on this one yet. We add them as lineups come out.</p>"
         more = f'<a class="btn ghost" href="{f["page"]}">Open the {esc(f["name"])} page</a> ' if f["page"] else ""
-        return (f'<details class="hm-tile fest" id="f-{f["slug"]}" data-c="{esc(f["country"])}" data-find="{esc(find.lower())}"><summary><span class="tile-ico" aria-hidden="true">{"&#9875;&#xFE0E;" if f["kind"] == "cruise" else "&#9733;&#xFE0E;"}</span>'
+        return (f'<div class="festrow" data-c="{esc(f["country"])}" data-find="{esc(find.lower())}"><details class="hm-tile fest" id="f-{f["slug"]}"><summary><span class="tile-ico" aria-hidden="true">{"&#9875;&#xFE0E;" if f["kind"] == "cruise" else "&#9733;&#xFE0E;"}</span>'
                 f'<span class="tile-txt"><span class="tile-name">{esc(f["name"])}</span><span class="tile-live">{esc(_f_when(f))} &middot; {esc(f["place"])}{nb}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
-                f'<div class="tile-body">{inner}<p class="tile-foot">{more}<button type="button" class="btn ghost tile-close">Close</button></p></div></details>')
+                f'<div class="tile-body">{inner}<p class="tile-foot">{more}<button type="button" class="btn ghost tile-close">Close</button></p></div></details>{_f_save(f)}</div>')
 
     cr, fe = [f for f in FESTS if f["kind"] == "cruise"], [f for f in FESTS if f["kind"] != "cruise"]
     cs = sorted({f["country"] for f in fe})
@@ -131,31 +144,58 @@ def _fest_pages():
   /* City, country, festival or band: filters the list on this page as you type. Nothing is sent or saved. */
   var q = document.getElementById("f-q"), c = document.getElementById("f-c"), out = document.getElementById("f-n"); if (!q || !c) return;
   var plain = function(s){ return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, ""); };
-  var list = [].slice.call(document.querySelectorAll(".fest")).map(function(e){ return [e, plain(e.dataset.find), e.dataset.c]; });
+  var list = [].slice.call(document.querySelectorAll(".festrow")).map(function(e){ return [e, plain(e.dataset.find), e.dataset.c]; });
   function run(){
     var w = plain(q.value.trim()).split(/\\s+/).filter(Boolean), n = 0;
     list.forEach(function(x){ var ok = (!c.value || x[2] === c.value) && w.every(function(p){ return x[1].indexOf(p) > -1; }); x[0].hidden = !ok; if (ok) n++; });
-    document.querySelectorAll("[data-fgroup]").forEach(function(g){ g.hidden = !g.querySelector(".fest:not([hidden])"); });
-    out.textContent = (w.length || c.value) ? (n ? n + (n === 1 ? " match" : " matches") : "Nothing yet. Try a country, or a band.") : "";
+    document.querySelectorAll("[data-fgroup]").forEach(function(g){ g.hidden = !g.querySelector(".festrow:not([hidden])"); });
+    out.textContent = (w.length || c.value) ? (n ? n + (n === 1 ? " match" : " matches") : "Nothing yet. Try a country.") : "";
   }
+  /* Which band? -> every festival and cruise it plays, with the date, a star and Play. */
+  var bq = document.getElementById("f-b"), hits = document.getElementById("f-hits"), said = document.getElementById("f-bn"), B = JSON.parse(document.getElementById("f-data").textContent), told = false, last = "";
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+  function star(id){ var r = document.getElementById("f-" + id), b = r && r.parentNode.querySelector(".ms-star"); return b ? '<button type="button" class="ms-star" aria-pressed="false" data-fest="' + esc(b.getAttribute("data-fest")) + '">&#9734;&#xFE0E;</button>' : ""; }
+  function find(){
+    var w = plain(bq.value.trim()); if (w === last) return; last = w;   /* leaving the box must not redraw the stars under a tap */
+    if (w.length < 2){ hits.innerHTML = ""; said.textContent = ""; return; }
+    var m = B.filter(function(x){ return plain(x.n).indexOf(w) > -1; });
+    m.sort(function(a, b){ return (plain(b.n) === w) - (plain(a.n) === w) || (plain(b.n).indexOf(w) === 0) - (plain(a.n).indexOf(w) === 0) || (a.n < b.n ? -1 : 1); });
+    if (plain((m[0] || {n: ""}).n) === w) m = m.slice(0, 1);
+    said.textContent = m.length ? (m.length > 4 ? m.length + " bands match. Here are the first 4, keep typing for the rest." : m.map(function(x){ return x.n + ": " + x.f.length + " on our list"; }).join(". ") + ".") : "No festival for that band on our list yet. We add bands we play as lineups come out.";
+    hits.innerHTML = m.slice(0, 4).map(function(x){
+      return '<h3>' + esc(x.n) + '</h3><ul class="fhits">' + x.f.map(function(f){ return '<li><span><a href="' + esc(f.u) + '"' + (f.u.indexOf("#") > -1 ? ' data-fopen="' + esc(f.s) + '"' : "") + '>' + esc(f.n) + '</a><span class="muted">' + esc(f.w) + '</span></span>' + star(f.s) + '</li>'; }).join("") + '</ul>' +
+        '<div class="btns"><button type="button" class="btn playband" data-playband="' + esc(x.p) + '" data-label="' + esc(x.n) + '">&#9654;&#xFE0E; Play ' + esc(x.n) + '</button> <a class="btn ghost" href="bands/' + esc(x.k) + '.html">Band page</a></div>';
+    }).join("");
+    if (!told){ told = true; try { goatcounter.count({path: "festband-search", title: "Festival band search", event: true}); } catch (x) {} }
+  }
+  var bt; bq.addEventListener("input", function(){ clearTimeout(bt); bt = setTimeout(find, 200); }); bq.addEventListener("change", find);
+  hits.addEventListener("click", function(e){ var a = e.target.closest("[data-fopen]"); if (!a) return; var d = document.getElementById("f-" + a.getAttribute("data-fopen")); if (d){ e.preventDefault(); e.stopPropagation(); q.value = ""; c.value = ""; run(); d.open = true; d.scrollIntoView(); d.querySelector("summary").focus(); } });
   q.addEventListener("input", run); c.addEventListener("change", run); run();
   if (location.hash.indexOf("#f-") === 0){ var d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === "DETAILS") d.open = true; }
 })();</script>"""
+    data = [{"k": k, "n": bands[k]["name"], "p": ",".join(s["v"] for s in _f_songs[k][:15]),
+             "f": [{"s": f["slug"], "n": f["name"], "u": f["page"] or "metal-festivals.html#f-" + f["slug"],
+                    "w": (f"{bands[k]['name']} play{'' if bands[k]['name'].endswith('s') else 's'} " + fmt_date(f["days"][k]) if k in f["days"] and f["days"][k] != f.get("start") else _f_when(f)) + ", " + f["place"]} for f in fs]}
+            for k, fs in sorted(FEST_BY_BAND.items(), key=lambda x: bands[x[0]]["name"].lower())]
+    data = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     body = f"""{F_CSS}<section class="hero"><div class="wrap">
   <p class="kicker">The metal hub</p>
   <h1>Metal festivals and cruises, 2027 and forward</h1>
   <p class="lead">{len(fe)} festivals in {len(cs)} countries and {len(cr)} cruises. {nb} of the bands we play are on the bill. Find them, then hear them free.</p>
-  <div class="ffind" role="search"><label for="f-q">City, country, festival or band<input type="search" id="f-q" placeholder="Germany, Columbus, Jinjer" autocomplete="off"></label>
+  <div class="ffind" role="search" aria-label="Find a band at a festival"><label for="f-b">Where is my band playing?<input type="search" id="f-b" list="f-bl" placeholder="Type a band" autocomplete="off"></label>
+  <datalist id="f-bl">{"".join(f'<option value="{esc(bands[k]["name"])}">' for k in sorted(FEST_BY_BAND, key=lambda k: bands[k]["name"].lower()))}</datalist></div>
+  <p id="f-bn" role="status" aria-live="polite" class="muted"></p><div id="f-hits"></div><script type="application/json" id="f-data">{data}</script>
+  <div class="ffind" role="search" aria-label="Find a festival"><label for="f-q">City or festival<input type="search" id="f-q" placeholder="Columbus, Wacken" autocomplete="off"></label>
   <label for="f-c">Country<select id="f-c"><option value="">All countries</option>{"".join(f'<option>{esc(x)}</option>' for x in cs)}<option>At sea</option></select></label></div>
   <p id="f-n" role="status" aria-live="polite" class="muted"></p>
 </div></section>
-<section data-fgroup aria-labelledby="f-cr"><div class="wrap"><h2 id="f-cr">Metal cruises</h2><div class="hm-tiles">{"".join(map(tile, cr))}</div></div></section>
+{MYFESTS_HTML}<section data-fgroup aria-labelledby="f-cr"><div class="wrap"><h2 id="f-cr">Metal cruises</h2><div class="hm-tiles">{"".join(map(tile, cr))}</div></div></section>
 <section data-fgroup aria-labelledby="f-fe"><div class="wrap"><h2 id="f-fe">Metal festivals</h2><div class="hm-tiles">{"".join(map(tile, fe))}</div>{note}
 <p>Run a festival or a cruise? Being listed is free. Send your dates and lineup to <strong>info@heavymusix.com</strong>.</p>
-{go_tiles([("metal-shows.html", "Shows near you", "&#127758;&#xFE0E;"), ("bands.html", "Find a band", "&#129304;&#xFE0E;")])}</div></section>{js}"""
+{go_tiles([("metal-shows.html", "Shows near you", "&#127758;&#xFE0E;"), ("bands.html", "Find a band", "&#129304;&#xFE0E;")])}</div></section>{js}{MYSHOWS_JS}"""
     ys = sorted({f["sort"][:4] for f in FESTS})
     page("metal-festivals.html", f"Metal Festivals and Cruises {'-'.join([ys[0], ys[-1]] if len(ys) > 1 else ys)}: Dates, Cities, Bands | HeavyMusix",
          cut(f"{len(fe)} metal festivals in {len(cs)} countries and {len(cr)} metal cruises: dates, cities and the bands playing. Search by city, country or band and hear them free.", 158),
-         body, nav="metal-shows.html", ld=crumbs(("Metal festivals and cruises", "metal-festivals.html")))
+         body, nav="metal-festivals.html", ld=crumbs(("Metal festivals and cruises", "metal-festivals.html")))
     pages.append(("metal-festivals.html", TODAY.isoformat()))
     print(f"Metal festivals and cruises: {len(fe)} festivals, {len(cr)} cruises, {nb} of our bands, {len(keep)} festival pages")

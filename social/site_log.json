@@ -2,6 +2,19 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "Header: Festivals is its own link after Shows (Shows, Festivals, News, Bands, Get heard) on every page",
+   "metal-festivals.html: 'Where is my band playing?' search shows every festival a band is on, with dates, Play and a star",
+   "Star any festival or cruise: it lands in My festivals and My shows with a countdown, on the fan's device only",
+   "Same-page navigation no longer stacks two save-list listeners"
+  ],
+  "why": "Heavy, Dec 26: band search with the festivals, 'a save like shows', festivals separate after shows in the header links",
+  "number": "festival page visitors, myfest-save and festband-search events, plays from those pages",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "404.html: a festival or city page that came off after its last date now sends people to the full list instead of a dead end"
   ],
   "why": "Festivals and clubs share these links; they must not break after the event. Checked with a test build dated Jan 20, 2027: no past show left on any page.",

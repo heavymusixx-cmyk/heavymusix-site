@@ -1548,10 +1548,10 @@ nav.main .navgrp a,nav.main .navgrp a:link{font-size:19px !important}
 footer.site .footlinks a,footer.site .footlinks .linkbtn{font-size:13.5px}
 @media (max-width:699px){
   header.site .brand-tag{font-size:12px !important;letter-spacing:.06em !important;white-space:nowrap !important}
-  header.site .topnav a{font-size:13.5px !important}
+  header.site .topnav a{font-size:12.5px !important;letter-spacing:.05em !important}   /* five links since Dec 26, 2026 (Heavy: Festivals after Shows) */
   body.home .hm-hero h1.compact{font-size:36px !important}
 }
-@media (max-width:360px){header.site .topnav a{font-size:12.5px !important}}
+@media (max-width:374px){header.site .topnav a{font-size:12px !important;letter-spacing:0 !important}header.site .brand-tag{font-size:11px !important}}
 
 /* Title lettering (owner, Dec 22, 2026: picked "3" of three samples): New Rocker for every title, heading and section
    name; still metal, easier to read. The logo and body text are unchanged. */
