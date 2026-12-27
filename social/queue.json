@@ -696,5 +696,25 @@
   "more": "Find your next favorite band free on heavymusix.com",
   "tags": "#metal #undergroundmetal #HeavyMusix #metalhead #supportlocalmusic",
   "note": "From Heavy's screenshot, Dec 26, 2026: a 'tag the artist' post with 1,188 comments and 826 likes. Ours promises only what's true: we read the names and listen. No deal, no airplay promise. Names go in social/fan_answers.json and, if they fit the radio rules, to Heavy as suggestions."
+ },
+ {
+  "date": "2027-01-31",
+  "slot": "evening",
+  "kicker": "Your January bands",
+  "big": "Four bands. One month. Which one got you?",
+  "body": "Necrot from Oakland. Konvent from Copenhagen. Enforced from Richmond. Pest Control from Leeds.",
+  "hook": "🤘 FOUR BANDS. ONE MONTH. WHICH ONE GOT YOU? 🤘",
+  "text": "Our first four Bands of the Week:\nNecrot, from Oakland\nKonvent, from Copenhagen\nEnforced, from Richmond\nPest Control, from Leeds\n\nAll four are on HeavyMusix Radio, free. Pick yours.",
+  "ask": "Which one got you? 👇",
+  "page": "bands.html",
+  "more": "Hear all four free on heavymusix.com",
+  "tags": "#Necrot #Konvent #Enforced #PestControl #metal",
+  "collabs": [
+   "necrot",
+   "konvent",
+   "enforced",
+   "pest-control"
+  ],
+  "note": "The share idea at full size (Heavy, Dec 26, 2026): one Reel, four bands invited to share it. If fewer than two accepted during January, drop 'collabs' and just tag them."
  }
 ]

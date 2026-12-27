@@ -49,6 +49,19 @@ def _named(name, text):
     return bool(re.search(r"(?<!\w)" + re.escape(name[:1].upper()) + r"(?i:" + re.escape(name[1:]) + r")(?!\w)", text))
 
 
+def collab_handles(item, n=5):
+    """Who is invited to share this Reel on their own profile (Instagram's collab invite, up to 5; Heavy, Dec 26, 2026: "that share
+    idea. How do we use it wisely"). "collabs" in a queue entry lists band slugs from show/bands.json; else the one band the text is
+    about. Only accounts confirmed on two sources."""
+    if item.get("collabs"):
+        try:
+            bands = json.load(open("show/bands.json", encoding="utf-8"))
+        except Exception:
+            return []
+        return [bands[k]["ig"].lstrip("@") for k in item["collabs"] if bands.get(k, {}).get("ig") and bands[k].get("ig_ok")][:n]
+    return [m.lstrip("@") for m in band_mentions(item.get("text", ""), 1)]
+
+
 def band_tags(text, n=3):
     """Hashtags for the bands a post is about (#JudasPriest), so fans who follow those bands find it
     (owner, Dec 19, 2026: "get us noticed"). Only bands on HeavyMusix Radio, longest names first."""
@@ -533,7 +546,7 @@ def _week_band(day):
     return {"kicker": f"Band of the Week: {w['band']}", "big": big, "body": body, "hook": f"🤘 BAND OF THE WEEK: {w['band'].upper()} 🤘",
             "text": f"{big}\n\n{body}", "ask": ask, "page": f"bands/{quote(w['slug'])}.html",
             "more": f"Hear {w['band']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(w["band"], 1)) + " " + TAGS,
-            "yt_title": f"{w['band']}: {big}"}
+            "yt_title": f"{w['band']}: {big}", "collabs": [w["slug"]]}
 
 
 def _queue_bands(day, days=3):

@@ -37,6 +37,7 @@ Judge every change by site visits and email sign-ups, not likes.
   to replies lifts engagement a lot. Short, opinion-starting metal posts work best there.
 - **YouTube Shorts:** a small test audience first; retention and swipe-away rate decide.
   Clear, niche-consistent titles under ~60 characters.
+- **Sharing one post with others, used wisely (Heavy, Dec 26, 2026).** (1) Invite accounts likely to say yes: small bands on our radio first; giants almost never answer, but the invite is free. (2) Only a Reel that is about them and makes them look good; never a promo of ours. (3) Tell them the day before, in the one note, so the invite isn't a surprise. (4) One invite per band a month at most, so it stays a gift and not spam. (5) Several bands on one Reel once a month (first: Jan 31, four bands), never strangers just for their followers. (6) Never a band from outside the radio, a label's artists we don't play, or anyone who said no. (7) social.json now shows "collabs" with accepted or pending for each post: check it every Sunday, and stop inviting an account after 3 with no answer.
 - **Collab posts** (one post shown on both accounts' feeds) beat tags for reach. Owner approved
   (Dec 20, 2026) collab invites to any band on our radio, worldwide: autopost.py adds ONE band
   (checked "ig" + "ig_ok") as collaborator on each Reel about that band, so 1-2 invites a day,

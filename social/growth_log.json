@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Collab invites upgraded: Band of the Week's Thursday Reel invites that band, a Jan 31 Reel invites all four, up to 5 per post, and we now record who accepts",
+  "why": "Heavy: 'that share idea. How do we use it wisely'. A shared post reaches the followers of every account on it. The five invites so far had nobody checking them.",
+  "undo": "git revert this commit",
+  "check_next": "2027-02-01: accepted invites, and Instagram views on shared Reels vs. our usual (53 a post)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "'Tag a metal band the world should hear' queued 2027-01-08 evening (Instagram, YouTube, Facebook, Threads, Bluesky)",
   "why": "Heavy sent a tag-the-artist post with more comments than likes. Tagged bands get a notice, so each answer can bring a band to us. Our last 19 Instagram posts got 1 comment.",
   "undo": "delete that queue entry",

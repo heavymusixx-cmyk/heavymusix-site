@@ -3,7 +3,8 @@
  "_rules": [
   "Only bands already on the radio with a finished page. Smaller bands first, picked for the music. Never for money, a deal, merch or a share. Never call it exclusive, an award or a contest, and never write 'unsigned pick' (that needs Heavy's sign-up form).",
   "Real music only and No hate checks first. Every fact comes from the band's own checked HeavyMusix page (bio, albums, tour).",
-  "Upcoming bands here are reserved: the band-notes task does not write to them earlier. On the Tuesday of its week, once Monday's post is really live, that task sends the band (or its label or management) its one note: you're our Band of the Week, here's your page, it's free, a share with a tag means a lot. Fill note_sent with the date. If they share, fill shared.",
+  "Upcoming bands here are reserved: the band-notes task does not write to them earlier. On the Tuesday of its week, once Monday's post is really live, that task sends the band (or its label or management) its one note: you're our Band of the Week, here's your page, it's free, and on Thursday morning we'll invite you on Instagram to share a Reel about you; one tap on Accept puts it on your page too. That is the only ask. Fill note_sent with the date. If they accept or share, fill shared.",
+  "Thursday's Reel invites the band to share it (scripts/social_plan.py collab_handles). A new band needs its Instagram confirmed on two sources (ig, ig_ok, ig_src in show/bands.json) before its week starts.",
   "The Sunday review keeps two weeks filled ahead, and re-checks tour lines against the band's page before they run.",
   "Decide Feb 1, 2027: did any band share it, and did their page get more visits than the week before? No on both = stop."
  ],

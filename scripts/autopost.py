@@ -53,7 +53,7 @@ item = social_plan.plan(now.date(), slot)
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
 for q in load("social/queue.json", []):
     if q.get("date") == today and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs") and v})
         print("Using the hand-written post from social/queue.json")
         break
 item["link"] = social_plan.link(item, "facebook")
@@ -239,16 +239,19 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
             reel = {"media_type": "REELS", "video_url": vid, "share_to_feed": "true", "caption": clip(cap, 2100), "access_token": tok}
             # Collab invite (owner, Dec 20, 2026: "all bands on our radio"): the Reel is offered to the band
             # it's about, so it can show on their profile too. One band per post; only checked handles.
-            collab = [m.lstrip("@") for m in social_plan.band_mentions(item.get("text", ""), 1)]
-            extra = {**({"location_id": loc} if loc else {}), **({"collaborators": json.dumps(collab)} if collab else {})}
-            try:
-                c = call(f"{base}/media", {**reel, **extra})
-                if collab:
-                    results["instagram_collab"] = collab[0]
-            except Exception:
-                if not extra:
-                    raise
-                c = call(f"{base}/media", reel)   # a location or collab Instagram won't take never stops the post
+            # Dec 26, 2026: several bands can be invited on one Reel ("collabs" in social/queue.json).
+            collab = social_plan.collab_handles(item)
+            tries = [({"location_id": loc} if loc else {}, collab)] + [({}, [h]) for h in collab[:5] if len(collab) > 1] + [({}, [])]
+            c = None
+            for place, who in tries:   # a location or an account Instagram won't take never stops the post
+                try:
+                    c = call(f"{base}/media", {**reel, **place, **({"collaborators": json.dumps(who)} if who else {})})
+                    if who:
+                        results["instagram_collab"] = ", ".join(who)
+                    break
+                except Exception:
+                    if not who and not place:
+                        raise
             wait_ready(f"https://graph.facebook.com/v21.0/{c['id']}?fields=status_code&access_token={tok}", "status_code")
         else:
             c = call(f"{base}/media", {"image_url": img, "caption": clip(cap, 2100), "access_token": tok})

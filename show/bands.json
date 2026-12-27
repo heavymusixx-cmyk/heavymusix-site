@@ -10744,7 +10744,13 @@
   "tour": [],
   "tour_checked": "2026-12-18",
   "country_checked": "2026-12-08",
-  "official_tried": "2026-12-09"
+  "official_tried": "2026-12-09",
+  "ig": "enforcedrva",
+  "ig_ok": true,
+  "ig_src": [
+   "https://enforced.bandcamp.com",
+   "https://www.themetalcoalition.com/post/enforced-reveals-details-for-new-album-war-remains-launches-first-single-ultra-violence"
+  ]
  },
  "analepsy": {
   "name": "Analepsy",
@@ -36727,7 +36733,13 @@
   ],
   "tour_checked": "2026-12-06",
   "official": "https://www.facebook.com/konventband",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "konventband",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.lux-linden.de/konzerte/konvent/",
+   "https://ghostcultmag.com/konvent-drop-their-single-and-video-firesky-ft-meejah-new-album-incoming/"
+  ]
  },
  "new-world-man": {
   "name": "New World Man",
@@ -38070,7 +38082,13 @@
   "official": "https://necrot.bandcamp.com",
   "official_ok": true,
   "tour": [],
-  "tour_checked": "2026-12-08"
+  "tour_checked": "2026-12-08",
+  "ig": "necrot_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://necrot.bandcamp.com",
+   "https://www.metalblade.com/us/news/necrot-sign-to-metal-blade-records/"
+  ]
  },
  "lowest-creature": {
   "name": "Lowest Creature",
@@ -38132,7 +38150,13 @@
     "venue": "Bloodstock Open Air"
    }
   ],
-  "tour_checked": "2026-12-09"
+  "tour_checked": "2026-12-09",
+  "ig": "pestcontrolthrash",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.kerrang.com/pest-control-leah-massey-interview-british-underground-leeds-thrash-crossover-band-download-festival-knocked-loose",
+   "https://everythingisnoise.net/reviews/pest-control-dont-test-the-pest/"
+  ]
  },
  "unfathomable-ruination": {
   "name": "Unfathomable Ruination",
