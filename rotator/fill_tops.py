@@ -132,8 +132,9 @@ def add(n, apply):
     # Bands in social/band_of_week.json go first within their area, so their page has songs before their week starts.
     soon = {norm(w["band"]) for w in (load("..", "social", "band_of_week.json", default={}) or {}).get("weeks", [])}
     rank = {"Arizona": 0, "Bay Area": 1, "Los Angeles": 2}
-    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting" and norm(first_band(x["band"])) not in (SKIP | REVIEW_ONLY)),
-                  key=lambda x: (rank.get(x["area"], 3), norm(x["band"]) not in soon))[:n]
+    # "heavy_ok": Heavy said yes to this song by name, so it goes first and skips the review-first list (Dec 26, 2026).
+    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting" and (x.get("heavy_ok") or norm(first_band(x["band"])) not in (SKIP | REVIEW_ONLY))),
+                  key=lambda x: (not x.get("heavy_ok"), rank.get(x["area"], 3), norm(x["band"]) not in soon))[:n]
     if not todo:
         print("No missing top songs waiting."); return
     if not apply:
