@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:30+00:00",
+ "updated": "2026-12-27T22:01+00:00",
  "accounts": {
   "instagram": {
    "followers": 20,
@@ -13,9 +13,6 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 13,
-   "views": 9733,
-   "videos": 19,
    "radio_playlist_views": 4811,
    "radio_on_home_page": true
   }
@@ -23,20 +20,65 @@
  "errors": [
   "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
   "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
+  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
+  "youtube: The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>."
  ],
  "posts": [
   {
-   "platform": "youtube",
-   "id": "jD1SsUCLpIw",
-   "when": "2026-12-27T15:46:50Z",
-   "kind": "short",
-   "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
-   "link": "https://youtube.com/shorts/jD1SsUCLpIw",
-   "privacy": "public",
-   "views": 747,
-   "likes": 14,
-   "comments": 0
+   "platform": "facebook",
+   "id": "1501072919761452_122107753947589764",
+   "when": "2026-12-27T20:44:40+0000",
+   "kind": "post",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nGreatest opening track on a metal album, ever? Go.\n\nDrop your answer below 👇\n\n🎧 Free metal radio, 24/7. Link in the",
+   "link": "https://www.facebook.com/reel/1986045786096272/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 13,
+   "post_clicks": 0,
+   "post_video_views": 2
+  },
+  {
+   "platform": "threads",
+   "id": "18080749427589968",
+   "when": "2026-12-27T20:43:32+0000",
+   "kind": "video",
+   "text": "🤘 METALHEADS, TELL US 🤘\n\nGreatest opening track on a metal album, ever? Go.\n\nCrank it while you think: free metal radio on heavymusix.com\n👉 ",
+   "link": "https://www.threads.com/@heavymusix/post/Dhdz_pAB7k9",
+   "views": 39,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107725093589764",
+   "when": "2026-12-27T18:43:13+0000",
+   "kind": "post",
+   "text": "🤘 BANDS: KNOW YOUR NUMBERS FIRST 🤘\n\nGot an offer? Put the numbers in our free Fair Deal calculator and see who gets paid what, in plain word",
+   "link": "https://www.facebook.com/122100552981589764/posts/122107725093589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "17961903258298695",
+   "when": "2026-12-27T18:43:10+0000",
+   "kind": "image",
+   "text": "🤘 BANDS: KNOW YOUR NUMBERS FIRST 🤘\n\nGot an offer? Put the numbers in our free Fair Deal calculator and see who gets paid what, in plain word",
+   "link": "https://www.threads.com/@heavymusix/post/DhdmN2CFOuh",
+   "views": 13,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
   },
   {
    "platform": "facebook",
@@ -48,9 +90,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 18,
+   "post_media_view": 53,
    "post_clicks": 0,
-   "post_video_views": 2
+   "post_video_views": 8
   },
   {
    "platform": "instagram",
@@ -61,13 +103,13 @@
    "link": "https://www.instagram.com/reel/DhdR1hRAN0M/",
    "likes": 0,
    "comments": 0,
-   "views": 40,
-   "reach": 35,
+   "views": 45,
+   "reach": 39,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3328,
-   "ig_reels_video_view_total_time": 123141,
+   "ig_reels_avg_watch_time": 3437,
+   "ig_reels_video_view_total_time": 140924,
    "collabs": {
     "judaspriest": "Pending"
    }
@@ -79,7 +121,7 @@
    "kind": "video",
    "text": "⚡ THOSE MARCHING METAL FEET ARE FORKS AND SPOONS ⚡\n\nNo samples, no computers. For British Steel (1980), Judas Priest shook trays of cutlery ",
    "link": "https://www.threads.com/@heavymusix/post/DhdRqTfMgeI",
-   "views": 27,
+   "views": 29,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -113,18 +155,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "eF-v_-TTQBU",
-   "when": "2026-12-27T00:03:51Z",
-   "kind": "short",
-   "text": "Metallica: Lars Ulrich turns 63",
-   "link": "https://youtube.com/shorts/eF-v_-TTQBU",
-   "privacy": "public",
-   "views": 1342,
-   "likes": 27,
-   "comments": 4
   },
   {
    "platform": "facebook",
@@ -167,7 +197,7 @@
    "kind": "video",
    "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
    "link": "https://www.threads.com/@heavymusix/post/Dhbl3M7hEkQ",
-   "views": 58,
+   "views": 59,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -201,30 +231,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "syhe6BWeJrM",
-   "when": "2026-12-26T22:05:38Z",
-   "kind": "short",
-   "text": "He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.",
-   "link": "https://youtube.com/shorts/syhe6BWeJrM",
-   "privacy": "public",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "yiGYUdKgNl4",
-   "when": "2026-12-26T20:57:00Z",
-   "kind": "short",
-   "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
-   "link": "https://youtube.com/shorts/yiGYUdKgNl4",
-   "privacy": "public",
-   "views": 2069,
-   "likes": 37,
-   "comments": 0
   },
   {
    "platform": "facebook",
@@ -275,24 +281,12 @@
    "kind": "image",
    "text": "💀 GOT OFFERED A DEAL? CHECK IT FIRST\n\nPut the numbers in our free Fair Deal calculator and see who really gets paid. It's education, not leg",
    "link": "https://www.threads.com/@heavymusix/post/DhbBFLOlHjH",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "C9gQfUuVSeA",
-   "when": "2026-12-26T15:45:15Z",
-   "kind": "short",
-   "text": "New on HeavyMusix Radio: Bloodstain",
-   "link": "https://youtube.com/shorts/C9gQfUuVSeA",
-   "privacy": "public",
-   "views": 206,
-   "likes": 5,
-   "comments": 1
   },
   {
    "platform": "facebook",
@@ -315,15 +309,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 39,
+   "likes": 41,
    "comments": 1,
-   "views": 667,
-   "reach": 552,
+   "views": 703,
+   "reach": 584,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 46,
-   "ig_reels_avg_watch_time": 5259,
-   "ig_reels_video_view_total_time": 2887368,
+   "total_interactions": 48,
+   "ig_reels_avg_watch_time": 5192,
+   "ig_reels_video_view_total_time": 3011401,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -341,18 +335,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "e2MJ7jzo5Jc",
-   "when": "2026-12-26T00:42:40Z",
-   "kind": "short",
-   "text": "Iron Maiden: Born on Christmas Day",
-   "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
-   "privacy": "public",
-   "views": 1105,
-   "likes": 15,
-   "comments": 0
   },
   {
    "platform": "facebook",
@@ -431,18 +413,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "btX-Ml70IJM",
-   "when": "2026-12-25T15:45:42Z",
-   "kind": "short",
-   "text": "Megadeth's drummer's band: Savage Lands",
-   "link": "https://youtube.com/shorts/btX-Ml70IJM",
-   "privacy": "public",
-   "views": 930,
-   "likes": 5,
-   "comments": 0
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122106245325589764",
    "when": "2026-12-25T15:45:06+0000",
@@ -491,21 +461,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "L88liKKt7j4",
-   "when": "2026-12-24T20:45:36Z",
-   "kind": "short",
-   "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
-   "link": "https://youtube.com/shorts/L88liKKt7j4",
-   "privacy": "public",
-   "views": 193,
-   "likes": 10,
-   "comments": 0,
-   "avg_view_seconds": 7,
-   "avg_percent_watched": 60.49,
-   "subscribers_gained": 0
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122105442435589764",
    "when": "2026-12-24T20:45:03+0000",
@@ -549,21 +504,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "b9-OAEGTrUE",
-   "when": "2026-12-24T17:15:32Z",
-   "kind": "short",
-   "text": "From the HeavyMusix family: Happy birthday, Lemmy",
-   "link": "https://youtube.com/shorts/b9-OAEGTrUE",
-   "privacy": "public",
-   "views": 1392,
-   "likes": 42,
-   "comments": 1,
-   "avg_view_seconds": 12,
-   "avg_percent_watched": 98.52,
-   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -670,21 +610,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "23SH-_W7srE",
-   "when": "2026-12-24T15:45:36Z",
-   "kind": "short",
-   "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
-   "link": "https://youtube.com/shorts/23SH-_W7srE",
-   "privacy": "public",
-   "views": 1375,
-   "likes": 17,
-   "comments": 1,
-   "avg_view_seconds": 9,
-   "avg_percent_watched": 75.44,
-   "subscribers_gained": 2
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122105235333589764",
    "when": "2026-12-24T15:44:59+0000",
@@ -707,13 +632,13 @@
    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/",
    "likes": 4,
    "comments": 0,
-   "views": 124,
-   "reach": 107,
+   "views": 125,
+   "reach": 108,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 2801,
-   "ig_reels_video_view_total_time": 327828,
+   "ig_reels_avg_watch_time": 2792,
+   "ig_reels_video_view_total_time": 329513,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -731,21 +656,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "sfZyQb060Uw",
-   "when": "2026-12-24T00:45:15Z",
-   "kind": "short",
-   "text": "Iron Maiden: Dave Murray turns 70",
-   "link": "https://youtube.com/shorts/sfZyQb060Uw",
-   "privacy": "public",
-   "views": 1452,
-   "likes": 43,
-   "comments": 2,
-   "avg_view_seconds": 11,
-   "avg_percent_watched": 88.45,
-   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -835,21 +745,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "zCyFYJ7V9rU",
-   "when": "2026-12-23T15:45:01Z",
-   "kind": "short",
-   "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
-   "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
-   "privacy": "public",
-   "views": 134,
-   "likes": 6,
-   "comments": 0,
-   "avg_view_seconds": 9,
-   "avg_percent_watched": 70.97,
-   "subscribers_gained": 0
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122104253409589764",
    "when": "2026-12-23T15:44:20+0000",
@@ -893,21 +788,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "3VHKj-u2rgw",
-   "when": "2026-12-23T00:45:46Z",
-   "kind": "short",
-   "text": "Destruction: Schmier turns 60",
-   "link": "https://youtube.com/shorts/3VHKj-u2rgw",
-   "privacy": "public",
-   "views": 485,
-   "likes": 15,
-   "comments": 0,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.08,
-   "subscribers_gained": 3
   },
   {
    "platform": "facebook",
@@ -983,21 +863,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "HPVI-yF7nuc",
-   "when": "2026-12-22T15:45:31Z",
-   "kind": "short",
-   "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
-   "link": "https://youtube.com/shorts/HPVI-yF7nuc",
-   "privacy": "public",
-   "views": 708,
-   "likes": 2,
-   "comments": 1,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.84,
-   "subscribers_gained": 1
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122103177669589764",
    "when": "2026-12-22T15:45:00+0000",
@@ -1041,21 +906,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "AxVFMUsXvbo",
-   "when": "2026-12-22T02:28:46Z",
-   "kind": "short",
-   "text": "Is your city on it?: 315 cities",
-   "link": "https://youtube.com/shorts/AxVFMUsXvbo",
-   "privacy": "public",
-   "views": 55,
-   "likes": 2,
-   "comments": 0,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.49,
-   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -1131,21 +981,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "Nv2FMRRY5xQ",
-   "when": "2026-12-21T15:45:00Z",
-   "kind": "short",
-   "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
-   "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
-   "privacy": "public",
-   "views": 333,
-   "likes": 10,
-   "comments": 0,
-   "avg_view_seconds": 11,
-   "avg_percent_watched": 90.69,
-   "subscribers_gained": 0
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122102124723589764",
    "when": "2026-12-21T15:44:47+0000",
@@ -1189,36 +1024,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "platform": "youtube",
-   "id": "_9o_hvPWXwQ",
-   "when": "2026-12-21T05:26:27Z",
-   "kind": "short",
-   "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
-   "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
-   "privacy": "public",
-   "views": 35,
-   "likes": 1,
-   "comments": 0,
-   "avg_view_seconds": 17,
-   "avg_percent_watched": 60.31999999999999,
-   "subscribers_gained": 1
-  },
-  {
-   "platform": "youtube",
-   "id": "yrZ-Xl-wJC8",
-   "when": "2026-12-21T00:45:05Z",
-   "kind": "short",
-   "text": "Free weekly email: Join the family #Shorts",
-   "link": "https://youtube.com/shorts/yrZ-Xl-wJC8",
-   "privacy": "public",
-   "views": 8,
-   "likes": 1,
-   "comments": 0,
-   "avg_view_seconds": 6,
-   "avg_percent_watched": 52.2,
-   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -1311,21 +1116,6 @@
    "shares": 0
   },
   {
-   "platform": "youtube",
-   "id": "Sl82yCqL97g",
-   "when": "2026-12-20T05:39:13Z",
-   "kind": "short",
-   "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
-   "link": "https://youtube.com/shorts/Sl82yCqL97g",
-   "privacy": "public",
-   "views": 1383,
-   "likes": 16,
-   "comments": 2,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.31,
-   "subscribers_gained": 4
-  },
-  {
    "platform": "facebook",
    "id": "1501072919761452_122100515967589764",
    "when": "2026-12-20T02:38:37+0000",
@@ -1364,34 +1154,6 @@
    "text": "",
    "link": "https://www.threads.com/@heavymusix/post/DhJ1hSuDcyQ",
    "views": 0,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "platform": "threads",
-   "id": "18005061744044469",
-   "when": "2026-12-20T02:12:58+0000",
-   "kind": "video",
-   "text": "",
-   "link": "https://www.threads.com/@heavymusix/post/DhJzWxRDYwj",
-   "views": 0,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "platform": "threads",
-   "id": "17907257751372534",
-   "when": "2026-12-19T23:57:45+0000",
-   "kind": "video",
-   "text": "Where every Band and MetalHead belongs. 🤘\n\nHeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place",
-   "link": "https://www.threads.com/@heavymusix/post/DhJj3bYtyNV",
-   "views": 12,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -1452,34 +1214,6 @@
    "kind": "post",
    "text": "Today in metal history: 1947\n\nJimmy Bain is born in Newtonmore, Scotland. He played bass in Rainbow and then in Dio, and later in Last in Li",
    "link": "https://www.facebook.com/122100552981589764/posts/122100335769589764",
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122099645817589764",
-   "when": "2026-12-19T05:43:41+0000",
-   "kind": "post",
-   "text": "Today in metal history: 1950\n\nRandy Castillo is born in Albuquerque, New Mexico. He drummed for Lita Ford, for Ozzy Osbourne on \"The Ultimat",
-   "link": "https://www.facebook.com/122100552981589764/posts/122099645817589764",
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122099393559589764",
-   "when": "2026-12-19T02:28:17+0000",
-   "kind": "post",
-   "text": "🤘 HeavyMusix is on Facebook! Free 24/7 metal radio, metal news and Arizona shows. Where every Band and MetalHead belongs.™ Crank it up: ",
-   "link": "https://www.facebook.com/122100552981589764/posts/122099393559589764",
    "likes": 0,
    "comments": 0,
    "shares": 0,

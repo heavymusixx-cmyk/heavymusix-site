@@ -741,5 +741,127 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "all_visitors": 26,
+  "heavymusix_visitors": 23,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "Submit your band | HeavyMusix",
+    "visitors": 7
+   },
+   {
+    "path": "/newsletter.html",
+    "title": "Get the HeavyMusix email | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/bands/black-sabbath.html",
+    "title": "Black Sabbath: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/bloodstain.html",
+    "title": "Bloodstain: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/metallica.html",
+    "title": "Metallica | Metal from Los Angeles | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {
+   "philadelphia-pa": 1
+  },
+  "listeners": 1,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "home-hero": 1
+  },
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 8
+   },
+   {
+    "name": "Google",
+    "visitors": 5
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/newsletter.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/bloodstain.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/join",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/black-sabbath.html",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/bands/metallica.html",
+    "visitors": 1
+   },
+   {
+    "name": "mverse",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 35
+   },
+   {
+    "name": "Canada",
+    "visitors": 3
+   },
+   {
+    "name": "United Kingdom",
+    "visitors": 3
+   },
+   {
+    "name": "Germany",
+    "visitors": 1
+   },
+   {
+    "name": "Finland",
+    "visitors": 1
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
+   }
+  ]
  }
 ]

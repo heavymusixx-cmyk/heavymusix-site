@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-27 11:30 Arizona",
+ "updated": "2026-12-27 15:01 Arizona",
  "summary": {
-  "visitors_last_7_days": 117,
+  "visitors_last_7_days": 140,
   "listening_hours_last_7_days": 0,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 14,
-    "vs_7d": -5
+    "now": 23,
+    "vs_7d": 4
    },
    "azmusix_visitors_yesterday": {
     "now": 0,
     "vs_7d": -1
    },
    "listeners_yesterday": {
-    "now": 0,
-    "vs_7d": 0
+    "now": 1,
+    "vs_7d": 1
    },
    "listening_hours_yesterday": {
     "now": 0.0,
@@ -43,8 +43,8 @@
     "vs_7d": 8
    },
    "youtube_views": {
-    "now": 9733,
-    "vs_7d": 8405
+    "now": 8191,
+    "vs_7d": 6863
    },
    "youtube_radio_views": {
     "now": 4811
@@ -67,107 +67,100 @@
    }
   },
   "working_last_14_days": {
-   "platform:youtube": {
-    "posts": 19,
-    "views": 13953,
-    "interactions": 280,
-    "views_per_post": 734.4,
-    "interactions_per_post": 14.74
-   },
-   "type:history": {
-    "posts": 4,
-    "views": 1398,
-    "interactions": 18,
-    "views_per_post": 349.5,
-    "interactions_per_post": 4.5
-   },
-   "type:news": {
-    "posts": 67,
-    "views": 13794,
-    "interactions": 331,
-    "views_per_post": 205.9,
-    "interactions_per_post": 4.94
-   },
    "platform:instagram": {
     "posts": 20,
-    "views": 1567,
-    "interactions": 72,
-    "views_per_post": 78.3,
-    "interactions_per_post": 3.6
+    "views": 1609,
+    "interactions": 74,
+    "views_per_post": 80.5,
+    "interactions_per_post": 3.7
    },
-   "type:shows": {
-    "posts": 17,
-    "views": 552,
-    "interactions": 19,
-    "views_per_post": 32.5,
-    "interactions_per_post": 1.12
+   "type:news": {
+    "posts": 54,
+    "views": 1666,
+    "interactions": 83,
+    "views_per_post": 30.9,
+    "interactions_per_post": 1.54
    },
    "type:promo": {
-    "posts": 4,
-    "views": 46,
-    "interactions": 0,
-    "views_per_post": 11.5,
-    "interactions_per_post": 0.0
+    "posts": 6,
+    "views": 87,
+    "interactions": 1,
+    "views_per_post": 14.5,
+    "interactions_per_post": 0.17
+   },
+   "type:shows": {
+    "posts": 13,
+    "views": 172,
+    "interactions": 8,
+    "views_per_post": 13.2,
+    "interactions_per_post": 0.62
    },
    "type:email": {
-    "posts": 4,
-    "views": 46,
-    "interactions": 3,
-    "views_per_post": 11.5,
-    "interactions_per_post": 0.75
+    "posts": 3,
+    "views": 38,
+    "interactions": 2,
+    "views_per_post": 12.7,
+    "interactions_per_post": 0.67
    },
    "platform:threads": {
     "posts": 30,
-    "views": 251,
+    "views": 295,
     "interactions": 2,
-    "views_per_post": 8.4,
+    "views_per_post": 9.8,
     "interactions_per_post": 0.07
+   },
+   "type:history": {
+    "posts": 2,
+    "views": 15,
+    "interactions": 0,
+    "views_per_post": 7.5,
+    "interactions_per_post": 0.0
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 71,
-    "interactions": 18,
-    "views_per_post": 2.4,
-    "interactions_per_post": 0.6
+    "views": 79,
+    "interactions": 19,
+    "views_per_post": 2.6,
+    "interactions_per_post": 0.63
    },
    "type:tips": {
-    "posts": 3,
-    "views": 6,
+    "posts": 2,
+    "views": 5,
     "interactions": 1,
-    "views_per_post": 2.0,
-    "interactions_per_post": 0.33
+    "views_per_post": 2.5,
+    "interactions_per_post": 0.5
    }
   },
   "top_posts_last_14_days": [
    {
-    "platform": "youtube",
-    "views": 2069,
-    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
-    "link": "https://youtube.com/shorts/yiGYUdKgNl4"
+    "platform": "instagram",
+    "views": 703,
+    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡ Bloodstain form",
+    "link": "https://www.instagram.com/reel/Dhas7feBCkw/"
    },
    {
-    "platform": "youtube",
-    "views": 1452,
-    "text": "Iron Maiden: Dave Murray turns 70",
-    "link": "https://youtube.com/shorts/sfZyQb060Uw"
+    "platform": "instagram",
+    "views": 128,
+    "text": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡ Steve Harris formed Iron Maiden on Dec",
+    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/"
    },
    {
-    "platform": "youtube",
-    "views": 1392,
-    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
-    "link": "https://youtube.com/shorts/b9-OAEGTrUE"
+    "platform": "instagram",
+    "views": 128,
+    "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡ Dave Murray was born on December 23",
+    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/"
    },
    {
-    "platform": "youtube",
-    "views": 1383,
-    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
-    "link": "https://youtube.com/shorts/Sl82yCqL97g"
+    "platform": "instagram",
+    "views": 125,
+    "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡ Iron Maiden released \"Bring You",
+    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/"
    },
    {
-    "platform": "youtube",
-    "views": 1375,
-    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
-    "link": "https://youtube.com/shorts/23SH-_W7srE"
+    "platform": "instagram",
+    "views": 82,
+    "text": "🚨 METAL NEWS 🚨 Wacken Metal Battle USA sets its 2027 rounds: unsigned bands batt",
+    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/"
    }
   ]
  },
@@ -294,16 +287,16 @@
   },
   {
    "date": "2026-12-27",
-   "visitors_yesterday": 14,
+   "visitors_yesterday": 23,
    "azmusix_visitors_yesterday": 0,
-   "listeners_yesterday": 0,
+   "listeners_yesterday": 1,
    "listening_hours_yesterday": 0.0,
    "avg_listeners_now": 0.0,
    "instagram_followers": 20,
    "facebook_followers": 0,
    "threads_followers": 0,
    "youtube_subscribers": 13,
-   "youtube_views": 9733,
+   "youtube_views": 8191,
    "youtube_radio_views": 4811,
    "email_subscribers": 0,
    "signup_clicks_yesterday": 0,
