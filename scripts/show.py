@@ -414,7 +414,7 @@ def main():
             rq = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "rotator", "remove_queue.json"), encoding="utf-8"))
         except (OSError, ValueError):
             rq = {}
-        off_vids = {s.get("v") for s in rq.get("songs", [])}
+        off_vids = {s.get("v") for s in rq.get("songs", []) if s.get("status") != "cancelled"}   # a removal Heavy took back stays on (Dec 27, 2026)
         off_bands = {b["band"].lower() for b in rq.get("blocked_bands", [])}
         try:
             queued = {q["videoId"]: q["band"] for q in json.load(open(os.path.join("rotator", "add_queue.json"), encoding="utf-8")).get("songs", [])

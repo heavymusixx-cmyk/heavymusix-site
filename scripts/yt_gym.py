@@ -34,6 +34,15 @@ try:
     have = {h["snippet"]["resourceId"]["videoId"] for h in R.fetch_items(yt, pid)}
 except Exception:
     have = set()
+try:   # keep the name and text in step with the songs; take off songs that left the radio (Dec 27, 2026)
+    p = yt.playlists().list(part="snippet,status", id=pid).execute()["items"][0]
+    if p["snippet"].get("description") != DESC or p["snippet"]["title"] != TITLE:
+        yt.playlists().update(part="snippet,status", body={"id": pid, "snippet": {"title": TITLE, "description": DESC, "defaultLanguage": "en"}, "status": {"privacyStatus": "public"}}).execute()
+    for h in R.fetch_items(yt, pid):
+        if h["snippet"]["resourceId"]["videoId"] in set(d.get("gone", [])):
+            yt.playlistItems().delete(id=h["id"]).execute()
+except Exception as e:
+    print("Tidy-up not finished:", str(e)[:150])
 added, bad = 0, []
 for s in d["songs"]:
     v = s["mv"] or s["v"]

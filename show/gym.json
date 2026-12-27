@@ -15,10 +15,10 @@
    "t": "Battery"
   },
   {
-   "v": "kiw_VxQ2oXo",
-   "mv": "W3q8Od5qJio",
-   "b": "Rammstein",
-   "t": "Du hast"
+   "v": "IESxcRQGkeQ",
+   "mv": "a3JSbOt7CLo",
+   "b": "Pantera",
+   "t": "Mouth for War"
   },
   {
    "v": "kOV2iTeGQik",
@@ -27,16 +27,16 @@
    "t": "Walk"
   },
   {
-   "v": "JKmmGegan64",
-   "mv": "09LTT0xwdfw",
-   "b": "Disturbed",
-   "t": "Down with the Sickness"
+   "v": "k0lXE1sbwD4",
+   "mv": "yjb0j9l1sz4",
+   "b": "Slayer",
+   "t": "Repentless"
   },
   {
-   "v": "MlcJQYON2Go",
-   "mv": "CSvFpBOe8eY",
-   "b": "System Of A Down",
-   "t": "Chop Suey!"
+   "v": "LVhJy-CR64Q",
+   "mv": "",
+   "b": "Megadeth",
+   "t": "Peace Sells"
   },
   {
    "v": "WdoXZf-FZyA",
@@ -45,10 +45,10 @@
    "t": "Symphony Of Destruction"
   },
   {
-   "v": "SOctyXxCm-4",
-   "mv": "EqQuihD0hoI",
-   "b": "Rob Zombie",
-   "t": "Dragula"
+   "v": "3DJaLFW0PJ4",
+   "mv": "I5qZI_v8eGs",
+   "b": "Trivium",
+   "t": "Dead Inside Of Me"
   },
   {
    "v": "4s1gBIVOTtk",
@@ -81,16 +81,16 @@
    "t": "Ace of Spades"
   },
   {
-   "v": "ihgc5LQbjg8",
-   "mv": "jRGrNDV2mKc",
-   "b": "Korn",
-   "t": "Freak On a Leash"
+   "v": "K1GOICKjlNY",
+   "mv": "qUylZ08N_Q4",
+   "b": "Lamb of God",
+   "t": "Set To Fail"
   },
   {
-   "v": "B4vTwppAfDg",
-   "mv": "iPW9AbRMwFU",
-   "b": "Killswitch Engage",
-   "t": "My Curse"
+   "v": "2RTfZGysTZE",
+   "mv": "",
+   "b": "Meshuggah",
+   "t": "Combustion"
   },
   {
    "v": "PAvJpxhxcfg",
@@ -105,10 +105,10 @@
    "t": "The Blood, the Sweat, the Tears"
   },
   {
-   "v": "_7CdugjjDfc",
-   "mv": "",
-   "b": "White Zombie",
-   "t": "Thunder Kiss '65"
+   "v": "75rhSf6ORGg",
+   "mv": "c7Z8Ww1EmMk",
+   "b": "Sepultura",
+   "t": "Dead Embryonic Cells"
   },
   {
    "v": "kGNHwLicV2g",
@@ -159,10 +159,10 @@
    "t": "The Toxic Waltz"
   },
   {
-   "v": "zhPx9QdzNpA",
-   "mv": "",
-   "b": "Ministry",
-   "t": "N.W.O."
+   "v": "sYXz3vZvtL8",
+   "mv": "CroSFcmiPOg",
+   "b": "Iron Maiden",
+   "t": "The Number of the Beast"
   },
   {
    "v": "dQZ7QerXE2k",
@@ -213,10 +213,10 @@
    "t": "Holy Wars... The Punishment Due"
   },
   {
-   "v": "NfRvbpu1JNY",
-   "mv": "IjGNTqAW58E",
-   "b": "Rammstein",
-   "t": "Sonne"
+   "v": "OuFba4XhCNg",
+   "mv": "",
+   "b": "Exodus",
+   "t": "Blacklist"
   },
   {
    "v": "CBRmOIZuXNA",
@@ -225,10 +225,10 @@
    "t": "Screaming for Vengeance"
   },
   {
-   "v": "mUEsqQpact0",
-   "mv": "iywaBOMvYLI",
-   "b": "System Of A Down",
-   "t": "Toxicity"
+   "v": "3dbRdzATXBE",
+   "mv": "",
+   "b": "Judas Priest",
+   "t": "Electric Eye"
   },
   {
    "v": "mDATU5_jeC0",
@@ -242,5 +242,25 @@
    "b": "Sylosis",
    "t": "Pariahs"
   }
+ ],
+ "gone": [
+  "kiw_VxQ2oXo",
+  "W3q8Od5qJio",
+  "JKmmGegan64",
+  "09LTT0xwdfw",
+  "MlcJQYON2Go",
+  "CSvFpBOe8eY",
+  "SOctyXxCm-4",
+  "EqQuihD0hoI",
+  "ihgc5LQbjg8",
+  "jRGrNDV2mKc",
+  "B4vTwppAfDg",
+  "iPW9AbRMwFU",
+  "_7CdugjjDfc",
+  "zhPx9QdzNpA",
+  "NfRvbpu1JNY",
+  "IjGNTqAW58E",
+  "mUEsqQpact0",
+  "iywaBOMvYLI"
  ]
 }
