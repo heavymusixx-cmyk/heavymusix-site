@@ -32,6 +32,7 @@ FEED = os.path.join(HERE, "scout_feed.json")
 COUNT = os.path.join(HERE, "auto_added_today.txt")
 SRC = "Auto: most streamed"
 PER_BAND_TARGET = 18          # stop adding a band's hits once it has this many songs on the radio
+NOT_ORIGINAL = __import__("re").compile(r"\b(live|remaster|remastered|anniversary|edition|demo|acoustic|remix|version)\b", __import__("re").I)
 SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     # Classic rock, hard rock and hair bands never go on the radio (Heavy, Dec 26, 2026). All metal, extreme, hardcore
     # and some punk are fine. News posts may cover any of these.
@@ -39,13 +40,15 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     "Thin Lizzy", "ZZ Top", "Scorpions", "Def Leppard", "Bon Jovi", "Whitesnake",
     "Mötley Crüe", "Poison", "Ratt", "Warrant", "Cinderella", "Winger", "Dokken", "Skid Row", "Quiet Riot", "Twisted Sister",
     "Great White", "Stryper", "Slaughter", "Firehouse", "Tesla",
-    "Rage Against The Machine", "Faith No More")}   # these two: Heavy, Dec 26, 2026, "Do it"
+    "Rage Against The Machine", "Faith No More",   # these two: Heavy, Dec 26, 2026, "Do it"
+    # Robots never add these; any song Heavy picks himself stays (Heavy, Dec 26, 2026: "not good bands like ghost baby metal korn").
+    "Korn", "Ghost", "BABYMETAL")}
 with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
     SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 
 BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "Motorhead, Metallica, etc.")
     "Motörhead", "Metallica", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden", "Judas Priest", "Slayer", "Megadeth",
-    "Anthrax", "Dio", "System Of A Down", "Slipknot", "Tool", "Korn", "Rammstein", "Ghost", "Avenged Sevenfold",
+    "Anthrax", "Dio", "System Of A Down", "Slipknot", "Tool", "Rammstein", "Avenged Sevenfold",
     "Disturbed", "Five Finger Death Punch", "Lamb of God", "Gojira", "Mastodon", "Sepultura", "Machine Head",
     "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Rob Zombie", "White Zombie", "Deftones",
     "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth", "Ministry",
@@ -122,8 +125,9 @@ def candidates(ym, radio, today):
         except Exception as e:
             print(f"   lookup problem for {band}: {str(e)[:120]}")
             continue
-        for s in songs[:20]:
-            if s.get("videoId"):
+        # Only each band's 5 most-played songs, the originals (Heavy, Dec 26, 2026: "just the most streamed and metal radio plays").
+        for s in songs[:5]:
+            if s.get("videoId") and not NOT_ORIGINAL.search(s.get("title", "")):
                 out.append({"band": band, "song": s.get("title", ""), "videoId": s["videoId"], "why": "top songs"})
         time.sleep(0.5)
     return out

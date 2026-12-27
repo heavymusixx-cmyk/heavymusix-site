@@ -100,7 +100,7 @@ def scan():
         want, tops, seen = (TOP_AZ if rank == 0 else TOP), [], set()
         for s in songs:
             t = base(s.get("title"))
-            if not s.get("videoId") or not t or t in seen or NOT.search(s.get("title", "")) or not any(norm(a.get("name", "")) == k for a in s.get("artists", [])):
+            if not s.get("videoId") or not t or t in seen or NOT.search(s.get("title", "")) or not any(norm(a.get("name", "")) == k for a in s.get("artists", [])) or any(norm(a.get("name", "")) in SKIP for a in s.get("artists", [])):   # no song featuring a band robots never add (Dec 26, 2026)
                 continue
             seen.add(t); tops.append((s, "top song on YouTube Music", len(tops) + 1))
             if len(tops) >= want:

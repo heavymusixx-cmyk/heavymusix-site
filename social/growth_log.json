@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Radio clean-up: 10 robot-added songs queued to come off (Korn x2, Ghost x2, and 6 ballads, soft covers or re-releases). Robots never add Korn, Ghost or BABYMETAL (or songs featuring them); the big-hits robot now takes only each band's 5 most-played original songs",
+  "why": "Heavy: 'not good bands like ghost baby metal korn ... Clean up your additions with just the most streamed and metal radio plays'",
+  "undo": "git revert this commit; songs already removed must be re-added by hand",
+  "check_next": "2026-12-27 after the 5:05 AM ET reshuffle: the 10 songs are gone from the 24/7 playlist and remove_queue shows them removed"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Posts and the fan email skip anything naming a band on the block list; hard rock history posts capped at one a week and only when no metal band has a moment that day",
   "why": "Heavy: 'Any auto posts and emails follow the music rule in or out', then 'Your thought'. AC/DC got Facebook's best views in 2 weeks (56), but the brand is metal and the radio can't play them",
   "undo": "git revert this commit",
