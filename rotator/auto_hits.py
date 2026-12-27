@@ -50,6 +50,9 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
 REVIEW_ONLY = {norm(b) for b in ("Slipknot", "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Deftones",
                                  "Nightwish", "In Flames", "Children Of Bodom")}
 REVIEW_MAX = 5
+# Bands Heavy said yes to by name: their N most-played songs go straight onto the radio, first, all at once
+# (Heavy, Dec 26, 2026, on Trivium: "Add their best").
+HEAVY_OK = {"Trivium": 10}
 with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
     SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 
@@ -113,9 +116,9 @@ def candidates(ym, radio, today):
     out = []
     for s in (load(FEED, {}).get("liquid_metal") or {}).get("songs", [])[:15]:
         out.append({"band": s["band"], "song": s["song"], "why": "Liquid Metal most heard"})
-    order = sorted(BIG_BANDS, key=lambda b: per_band.get(norm(b), 0))
+    order = list(HEAVY_OK) + sorted((b for b in BIG_BANDS if b not in HEAVY_OK), key=lambda b: per_band.get(norm(b), 0))
     for band in order:
-        if per_band.get(norm(band), 0) >= PER_BAND_TARGET:
+        if per_band.get(norm(band), 0) >= PER_BAND_TARGET and band not in HEAVY_OK:
             continue
         try:
             arts = ym.search(band, filter="artists", limit=3)
@@ -133,7 +136,7 @@ def candidates(ym, radio, today):
             print(f"   lookup problem for {band}: {str(e)[:120]}")
             continue
         # Only each band's 5 most-played songs, the originals (Heavy, Dec 26, 2026: "just the most streamed and metal radio plays").
-        for s in songs[:5]:
+        for s in songs[:HEAVY_OK.get(band, 5)]:
             if s.get("videoId") and not NOT_ORIGINAL.search(s.get("title", "")):
                 out.append({"band": band, "song": s.get("title", ""), "videoId": s["videoId"], "why": "top songs"})
         time.sleep(0.5)
@@ -189,11 +192,12 @@ def main():
         if c["why"].startswith("Liquid") and lm >= LM_MAX:
             continue
         key = b + "|" + norm(c["song"])
-        if b in blocked_bands or b in roots or b in bands_today:
+        ok = b in {norm(x) for x in HEAVY_OK}
+        if b in blocked_bands or b in roots or (b in bands_today and not ok):
             continue
         if key in on_radio or key in removed or key in passed or (c.get("videoId") and c["videoId"] in (on_radio | removed | passed)):
             continue
-        to_review = b in REVIEW_ONLY
+        to_review = b in REVIEW_ONLY and not ok
         if to_review and reviewed >= REVIEW_MAX:
             continue
         vid = c.get("videoId")
