@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix News Bot"
           git config user.email "news-bot@users.noreply.github.com"
-          FILES="wire.js sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html"
+          FILES="wire.js sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html bands-a-z.html news-archive.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js s"
           git add $FILES
           if git diff --cached --quiet; then
             echo "No new headlines this run."

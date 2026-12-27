@@ -289,6 +289,51 @@ try:
 except Exception as e:
     notes.append(f"Spam guard could not run ({e}).")
 
+# 9b4. Same post twice, and queued posts that promise what isn't there (Auditor, Dec 27, 2026: the plan had the same fan
+# question 3 days running and each night promo came back as the next-but-two day's 11:41 AM promo; a queued Jan 3 post
+# said "Hear Disturbed free on HeavyMusix Radio" and linked bands/disturbed.html, but Disturbed is off the radio and has
+# no page). Next 7 days: no kicker+headline repeated within 3 days. Next 30 days of social/queue.json: every local page
+# exists and every "Hear <band> free on HeavyMusix Radio" band has songs in show/catalog.json.
+try:
+    import urllib.parse as _up
+    _seen = []
+    _rep = set()
+    _d0 = datetime.date.today()
+    for _i in range(7):
+        _d = _d0 + datetime.timedelta(days=_i)
+        for _s in ("morning", "midday", "afternoon", "matinee", "evening", "night"):
+            _it = dict(_sp.plan(_d, _s) or {})
+            for _e in _q:
+                if _e.get("date") == _d.isoformat() and _e.get("slot") == _s:
+                    _it.update({k: v for k, v in _e.items() if k in ("kicker", "big") and v})
+                    break
+            _key = (_it.get("kicker", ""), _it.get("big", ""))
+            for _pd, _ps, _pk in _seen:
+                if _pk == _key and _key[1] and (_d - _pd).days < 3:
+                    _rep.add(f"'{_key[1]}': {_pd} {_ps} and {_d} {_s}")
+            _seen.append((_d, _s, _key))
+    if _rep:
+        problems.append("Spam guard: the same post comes back within 3 days (" + "; ".join(sorted(_rep)) +
+                        "). Fix the rotation in scripts/social_plan.py or the entry in social/queue.json.")
+    _cat = {str(x.get("n", "")).lower() for x in json.load(open("show/catalog.json", encoding="utf-8"))}
+    _bad = []
+    _end = (_d0 + datetime.timedelta(days=30)).isoformat()
+    for _e in _q:
+        if not (_d0.isoformat() <= str(_e.get("date", "")) <= _end):
+            continue
+        _pg = str(_e.get("page", "")).split("#")[0].split("?")[0]
+        if _pg and not _pg.startswith("http") and not os.path.exists(_up.unquote(_pg)):
+            _bad.append(f"{_e['date']} {_e.get('slot')}: page {_pg} doesn't exist")
+        _m = re.search(r"Hear (.+?) free on HeavyMusix Radio", str(_e.get("more", "")) + " " + str(_e.get("text", "")))
+        if _m and _m.group(1).lower() not in ("it all", "bands", "them") and _m.group(1).lower() not in _cat:
+            _bad.append(f"{_e['date']} {_e.get('slot')}: says hear {_m.group(1)} on the radio, but it has no songs there")
+    if _bad:
+        problems.append("Queued posts promise what isn't there: " + "; ".join(_bad) + ". Fix them in social/queue.json.")
+    elif not _rep:
+        notes.append("Spam guard: no post repeats within 3 days; queued posts' pages and radio claims check out.")
+except Exception as e:
+    notes.append(f"Queue truth check could not run ({e}).")
+
 # 9c. Can anyone SEE the posts? (Dec 26, 2026: every Facebook robot post had 0 views for a week because the public
 # could not open them, and Facebook still told us "published".) The newest 8 posts with 0 views between them = a problem.
 try:

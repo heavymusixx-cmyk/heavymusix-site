@@ -233,7 +233,9 @@
   "why": "Only 1 song share in 7 days; Instagram and Facebook push what people send to each other",
   "numbers": "Before: 1 share in 7 days",
   "check_next": "Jan 9, 2027: views and shares on the Disturbed post vs other known-band posts; visits with ref mw and ddm",
-  "undo": "Remove the Jan 3 entry from social/queue.json"
+  "undo": "Remove the Jan 3 entry from social/queue.json",
+  "verdict": "undone",
+  "result": "Dec 27 auditor: removed before it ran. Disturbed is off the radio (Heavy, Dec 26: 'Just metal. Not hard rock') and has no band page, so 'Hear Disturbed free on HeavyMusix Radio' and its link were false. Redo the send-to-a-friend test with a metal band we play."
  },
  {
   "date": "2026-12-26",

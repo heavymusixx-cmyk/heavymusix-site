@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-27",
+  "by": "Auditor",
+  "changed": [
+   "Fan questions: the 1:41 PM and 8:41 PM questions no longer start from the same place (plan had 'Local legends' 3 days running, 'Opening track' 2 nights running); night promo offset 3 -> 6 so it never repeats the 11:41 AM promo 3 days later (scripts/social_plan.py)",
+   "Removed the Jan 3 Disturbed queue post: Disturbed is off the radio and has no page, so its 'Hear Disturbed free on HeavyMusix Radio' line and link were false (social/queue.json)",
+   "Radio Show and headlines robots now commit every page the build writes (bands-a-z, metal-shows, metal-festivals, world-shows.js, song share pages s/); the Radio Show took the King Diamond and Mercyful Fate pages down at 10 AM but left 6 links to them on bands-a-z and festival pages. Build pages also reruns when rotator/not_here.json changes",
+   "New health check 9b4: same post within 3 days, queued posts whose page is missing or whose band has no radio songs"
+  ],
+  "why": "Auditor run: half the day's posts (midday, matinee, night) were never in the preview robots use, so repeats went unseen; robots built pages they didn't commit",
+  "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (the Disturbed post is in git history if wanted back)"
+ },
+ {
+  "date": "2026-12-27",
   "changed": [
    "For bands and About: \"offensive, all welcome\" was no longer true under Heavy's music rule. Both pages now say what we welcome and what we don't play, in plain words"
   ],

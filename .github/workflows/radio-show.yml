@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Show Bot"
           git config user.email "show-bot@users.noreply.github.com"
-          FILES="show sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html"
+          FILES="show sitemap.xml feed.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html news-sitemap.xml news bands episodes og history this-week-in-metal.html bands-a-z.html news-archive.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js s"
           git add $FILES
           if git diff --cached --quiet; then
             echo "Nothing new."

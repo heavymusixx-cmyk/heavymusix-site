@@ -401,15 +401,19 @@ QUESTIONS = [
 def _question(day, night=False):
     # One question a day at most (Tuesday can have two), so walking the list by date never repeats one within two weeks.
     n = len(QUESTIONS)
-    i = (day.toordinal() + (n // 2 if not night and day.weekday() == 1 else 0)) % n
+    # Auditor, Dec 27, 2026: the old walk (one step a day) gave the 1:41 PM and the 8:41 PM question the same start, so the
+    # plan showed "Local legends" three days running and "Opening track" two nights running. Two steps a day, the night one
+    # odd, so no question can come back within 9 days even before posted.json is checked.
+    i = (2 * day.toordinal() + (1 if night else 0)) % n
     # Dec 26, 2026 (social manager): night questions made the date walk repeat ("Gateway song" Dec 22, then planned Dec 27),
     # so skip any question posted in the last 14 days (social/posted.json keys are "YYYY-MM-DD-slot").
     recent = set()
     try:
         cut = (day - datetime.timedelta(days=14)).isoformat()
+        own = f"{day.isoformat()}-{'night' if night else 'afternoon'}"   # the same day's other question counts too
         for k, v in json.load(open("social/posted.json", encoding="utf-8")).items():
             w = str(v.get("what", ""))
-            if k[:10] >= cut and k[:10] < day.isoformat() and w.startswith("MetalHeads, tell us: "):
+            if k[:10] >= cut and k[:10] <= day.isoformat() and k != own and w.startswith("MetalHeads, tell us: "):
                 recent.add(w[len("MetalHeads, tell us: "):])
     except Exception:
         pass
@@ -694,7 +698,9 @@ def _plan(day, slot):
         # Threads views (19-20 vs 1-6) and feed social/fan_answers.json, so ask at night whenever the afternoon didn't.
         aft = _queued(day, "afternoon") or plan(day, "afternoon") or {}
         asked = aft.get("kicker") == "MetalHeads, tell us"
-        order = [lambda: _promo(day, 3)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
+        # Auditor, Dec 27, 2026: offset 3 made each night promo the 11:41 AM promo three days later ("Metal in one place"
+        # Dec 27 night, Dec 30 midday). 12 promos, offset 6: the same promo is at least 6 days apart on either side.
+        order = [lambda: _promo(day, 6)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
     elif slot == "morning":
         order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":
@@ -795,6 +801,20 @@ def dm_live():
 if __name__ == "__main__":
     import sys
     d = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.date.today()
-    for s in ("morning", "afternoon", "evening"):
-        it = plan(d, s)
-        print(f"=== {d:%a %b %d} {s}: {it['kicker']} | {it['big']}\n{caption(it, 'instagram')}\n")
+    # Auditor, Dec 27, 2026: show all six posts, with social/queue.json on top, as autopost.py sends them (the preview
+    # left out the 11:41 AM, 3:41 PM and 8:41 PM posts, so repeats there were never seen).
+    try:
+        _qq = json.load(open("social/queue.json", encoding="utf-8"))
+    except Exception:
+        _qq = []
+    for s in ("morning", "midday", "afternoon", "matinee", "evening", "night"):
+        it = dict(plan(d, s) or {})
+        src = "plan"
+        for _e in _qq:
+            if _e.get("date") == d.isoformat() and _e.get("slot") == s:
+                it.update({k: v for k, v in _e.items() if v})
+                src = "queue"
+                break
+        if not it.get("hook"):
+            continue
+        print(f"=== {d:%a %b %d} {s} ({src}): {it.get('kicker', '')} | {it.get('big', '')}\n{caption(it, 'instagram')}\n")
