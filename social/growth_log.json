@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Rising bands get two of the next morning posts (Praetor Dec 29, Entheos Jan 2) in place of the news headline, using the Bloodstain recipe: one band, a hook a stranger would stop for, a famous name or surprising fact, tag and share invite. Bloodstain thanked in a comment.",
+  "why": "Bloodstain reposted our Dec 26 Reel: 432 views, 20 likes on Instagram, our best ever (next best 128). News mornings got 10-81. A band sharing beats a famous band ignoring us: Metallica's birthday post had 36.",
+  "undo": "remove the Dec 29 and Jan 2 morning entries in social/queue.json",
+  "check_next": "2027-01-05: Instagram views vs. 432 and vs. news mornings, did either band share, new followers. If one of two shares, keep two rising-band mornings a week"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Second Instagram slides post, Jan 14: 'A booker says yes tonight. Is your band ready?' ending with 'send this to the bandmate who has all the files'",
   "why": "Heavy sent @disc.live's slides: 99 sends against 195 likes. Useful band advice gets passed on",
   "undo": "remove the Jan 14 entry in social/queue.json",

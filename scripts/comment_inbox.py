@@ -230,8 +230,8 @@ def send(box):
         try:
             if q.get("platform") == "facebook":
                 api(f"{cid}/comments", {"message": msg})
-            else:
-                api(f"{cid}/replies", {"message": msg})
+            else:   # "new": true = a comment of our own under one of our posts (id = the post), e.g. thanking a band that shared it
+                api(f"{cid}/{'comments' if q.get('new') else 'replies'}", {"message": msg})
         except RuntimeError as e:
             errors.append(f"reply {cid}: {e}")
             continue

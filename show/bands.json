@@ -39250,7 +39250,13 @@
   ],
   "tour_checked": "2026-12-18",
   "official": "https://www.facebook.com/entheosband",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "entheosofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.metalblade.com/us/news/entheos-album-empty-on-the-inside-to-drop-october-23rd/",
+   "https://time-for-metal.eu/?p=964816"
+  ]
  },
  "execution": {
   "name": "Execution",
@@ -43268,7 +43274,13 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-25",
-  "official_tried": "2026-12-25"
+  "official_tried": "2026-12-25",
+  "ig": "praetor_thrash",
+  "ig_ok": true,
+  "ig_src": [
+   "https://rockhal.lu/?p=42014",
+   "https://maximumtourmusic.com/en/praetor"
+  ]
  },
  "motörhead": {
   "name": "Motörhead",
