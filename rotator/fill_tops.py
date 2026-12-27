@@ -17,7 +17,7 @@ import argparse, datetime, json, os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from add_songs import norm, first_band, roots_bands, _retry
-from auto_hits import SKIP
+from auto_hits import SKIP, REVIEW_ONLY
 
 OUT, COUNT = os.path.join(HERE, "top_fill.json"), os.path.join(HERE, "top_fill_today.txt")
 TOP, TOP_AZ = 5, 10
@@ -57,7 +57,7 @@ def scan():
     bands = {norm(b["name"]): b for b in load("..", "show", "bands.json").values()}
     queue, rq = load("add_queue.json")["songs"], load("remove_queue.json", default={})
     old = {(norm(x["band"]), base(x["song"])): x for x in (load("top_fill.json", default={}) or {}).get("songs", [])}
-    blocked = {norm(x["band"]) for x in rq.get("blocked_bands", [])} | SKIP | roots_bands()
+    blocked = {norm(x["band"]) for x in rq.get("blocked_bands", [])} | SKIP | REVIEW_ONLY | roots_bands()   # REVIEW_ONLY: auto_hits sends those to Heavy's review
     no = {(norm(first_band(q["band"])), base(q["song"])) for q in queue if q.get("status") in ("sent", "cleared", "removed", "queued", "failed")}
     no |= {(norm(first_band(x["band"])), base(x["song"])) for x in rq.get("songs", []) if x.get("band")}
     no_v = {x.get("v") for x in rq.get("songs", [])}
@@ -132,7 +132,7 @@ def add(n, apply):
     # Bands in social/band_of_week.json go first within their area, so their page has songs before their week starts.
     soon = {norm(w["band"]) for w in (load("..", "social", "band_of_week.json", default={}) or {}).get("weeks", [])}
     rank = {"Arizona": 0, "Bay Area": 1, "Los Angeles": 2}
-    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting"),
+    todo = sorted((x for x in data.get("songs", []) if x.get("status") == "waiting" and norm(first_band(x["band"])) not in (SKIP | REVIEW_ONLY)),
                   key=lambda x: (rank.get(x["area"], 3), norm(x["band"]) not in soon))[:n]
     if not todo:
         print("No missing top songs waiting."); return

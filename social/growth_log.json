@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "8 bands (Slipknot, Trivium, Bullet For My Valentine, Killswitch Engage, Deftones, Nightwish, In Flames, Children Of Bodom) now go to Heavy's private Big Hits review playlist, 5 songs a day at most, never straight onto the radio; their 3 robot songs move from the radio to his review",
+  "why": "Heavy: 'Add to my review'",
+  "undo": "empty REVIEW_ONLY in rotator/auto_hits.py",
+  "check_next": "2026-12-28: songs show up in 'PRIVATE: Heavy's Review (Big Hits)' and the 3 moved songs are off the 24/7 playlist"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Radio: 12 more robot-added songs queued off and 9 bands out of robot adds (Five Finger Death Punch, Disturbed, Avenged Sevenfold, Tool, Rob Zombie, White Zombie, System Of A Down, Rammstein, Ministry); 26 waiting 'missing songs' for them held",
   "why": "Heavy: 'Just metal. Not hard rock', then picked all nine as out",
   "undo": "git revert this commit; removed songs must be re-added by hand",

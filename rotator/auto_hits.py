@@ -45,6 +45,11 @@ SKIP = {norm(b) for b in ("Linkin Park",   # blocked by Heavy, Nov 24, 2026
     "Korn", "Ghost", "BABYMETAL",
     # Heavy, Dec 26, 2026: "Just metal. Not hard rock", then picked these as out. Robots never add them; his own picks stay.
     "Five Finger Death Punch", "Disturbed", "Avenged Sevenfold", "Tool", "Rob Zombie", "White Zombie", "System Of A Down", "Rammstein", "Ministry")}
+# Heavy, Dec 26, 2026 ("Add to my review"): these bands' top songs go to his private Big Hits review playlist, never straight
+# onto the radio. He moves the keepers himself. At most REVIEW_MAX a day so the list stays easy to go through.
+REVIEW_ONLY = {norm(b) for b in ("Slipknot", "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Deftones",
+                                 "Nightwish", "In Flames", "Children Of Bodom")}
+REVIEW_MAX = 5
 with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
     SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 
@@ -164,8 +169,18 @@ def main():
         import playlist_rotator as R
         yt = R.youtube_client(scheduled=True)
         main_id = R.extract_id(open(R.LINK_FILE).read())
+        hits_id = hits_playlist(yt)
+        for q in data["songs"]:   # robot songs Heavy moved from the radio to his review (the radio copy comes off via remove_queue)
+            if q.get("status") == "move_to_review" and q.get("videoId"):
+                try:
+                    _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
+                        "playlistId": hits_id, "resourceId": {"kind": "youtube#video", "videoId": q["videoId"]}}}).execute())
+                    q["status"] = "hit_review"
+                    print(f"   moved to Heavy's review: {q['band']} - {q['song']}")
+                except Exception as e:
+                    print(f"   could not move {q['band']} - {q['song']} to review: {str(e)[:120]}")
 
-    added, bands_today, lm = 0, set(), 0
+    added, bands_today, lm, reviewed = 0, set(), 0, 0
     LM_MAX = 4   # Liquid Metal's new hits: at most 4 a day, so the big bands' classics fill in fast (Dec 24, 2026)
     for c in candidates(ym, radio, today):
         if added >= a.max:
@@ -178,6 +193,9 @@ def main():
             continue
         if key in on_radio or key in removed or key in passed or (c.get("videoId") and c["videoId"] in (on_radio | removed | passed)):
             continue
+        to_review = b in REVIEW_ONLY
+        if to_review and reviewed >= REVIEW_MAX:
+            continue
         vid = c.get("videoId")
         if not vid:
             vid, _ = add_songs.find_video(search, c["band"], c["song"])
@@ -189,15 +207,20 @@ def main():
         else:
             try:
                 _retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
-                    "playlistId": main_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
+                    "playlistId": hits_id if to_review else main_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
             except Exception as e:
                 print(f"   could not add {c['band']} - {c['song']}: {str(e)[:160]}")
                 if "quota" in str(e).lower():
                     break
                 continue
-            entry["status"] = "hit_added"
+            entry["status"] = "hit_review" if to_review else "hit_added"
             data["songs"].append(entry)
-            print(f"   added to the radio: {c['band']} - {c['song']} ({c['why']})")
+            print(f"   {'sent to Heavy' + chr(39) + 's review' if to_review else 'added to the radio'}: {c['band']} - {c['song']} ({c['why']})")
+        if to_review:
+            reviewed += 1
+            bands_today.add(b)
+            on_radio |= {key, vid}
+            continue
         on_radio |= {key, vid}
         bands_today.add(b)
         lm += c["why"].startswith("Liquid")
