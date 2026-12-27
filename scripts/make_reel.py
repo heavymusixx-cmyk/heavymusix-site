@@ -1,8 +1,9 @@
 """Animated vertical clip (Reels / Shorts / TikTok / Threads) in the new HeavyMusix post look (owner, Dec 19, 2026:
 "add the logo with the hand ... a better post that is exciting"; "We can work different vids").
 
-12 seconds, 1080x1920, 30 fps. Stage lights that sway, the horns-hand logo with a pulsing red glow, the red kicker
-pops in, the big line (year or headline, Metal Mania) slides up, the checked fact fades in, then an end card:
+12 seconds, 1080x1920, 30 fps. Since Dec 27, 2026: quiet and black like the site (Style C). The hook fills the screen
+for the first second in New Rocker (its last sentence in red), then settles at the top while the checked facts arrive
+one at a time, every word inside the platforms' safe zone, then an end card:
 "ALL YOUR METAL. ONE PLACE." + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
 Content ID; see social/free_music.json) or silent when none is on hand. Credit goes in the caption.
 
@@ -82,95 +83,150 @@ def _layer(draw_fn):
     return im
 
 
+ROCKER = os.path.join(C.ROOT, "assets", "fonts", "NewRocker-Regular.ttf")   # the site's title font (Style C)
+INK, RED, GREY = (241, 232, 220), (226, 52, 44), (150, 144, 138)
+
+
+def _spaced(d, xy, text, font, fill, track):
+    """Letter-spaced capitals, centered on xy (Style C: everything small is spaced caps)."""
+    w = sum(d.textlength(ch, font=font) for ch in text) + track * (len(text) - 1)
+    x, y = xy[0] - w / 2, xy[1]
+    for ch in text:
+        d.text((x, y), ch, font=font, fill=fill, anchor="lm")
+        x += d.textlength(ch, font=font) + track
+
+
+def _wrap_keep(d, text, font, width):
+    """Like ig_card._wrap, but a no-break space keeps "No. 1" together."""
+    lines, cur = [], ""
+    for w in text.split(" "):
+        t = (cur + " " + w).strip(" ")
+        if d.textlength(t, font=font) <= width or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    return lines + ([cur] if cur else [])
+
+
+def _bg_black():
+    """Quiet and black, like the site: near-black with one soft red glow behind the headline and a dark edge."""
+    bg = Image.new("RGBA", (W, H), (9, 8, 9, 255))
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([-200, 360, W + 200, 1120], fill=70)
+    bg.paste(Image.new("RGBA", (W, H), (120, 14, 16, 255)), (0, 0), glow.filter(ImageFilter.GaussianBlur(160)))
+    edge = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(edge).rectangle([0, 0, W, H], outline=255, width=140)
+    bg.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), edge.filter(ImageFilter.GaussianBlur(120)))
+    return bg
+
+
 def make(out, kicker, big, body, music=None, start=0.0, credit=""):
-    bg = _bg()
-    front = _front()
-    logo = Image.open(C.LOGO).convert("RGBA")
-    lw = 940
-    logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
-    lx, ly = (W - lw) // 2, 220
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    glow.paste(Image.new("RGBA", logo.size, C.RED + (255,)), (lx, ly), logo.split()[3])
-    glow = glow.filter(ImageFilter.GaussianBlur(26))
+    """The look since Dec 27, 2026 (Heavy: "none look good", then "Just do what is best"): quiet and black like the site,
+    one big headline in the site's title font with its last sentence in red, the band in spaced red capitals, small facts
+    that arrive one at a time, every word inside the safe zone, and a short end card. Replaces the red stage-light look."""
+    bg = _bg_black()
     d0 = ImageDraw.Draw(Image.new("RGB", (W, H)))
-    # Hook on frame one (Dec 26, 2026). The first frame used to be our logo on an empty red screen and the band's name was the
-    # smallest line; on Instagram people left after 3-4 of 12 seconds. Now the band and the hook fill the top from the very
-    # first frame and our logo waits, small, under the words until the end card.
-    ks = 132
-    while ks > 60 and d0.textlength(kicker.upper(), font=C._font(C.METAL, ks)) > W - 140:
-        ks -= 6
-    kf = C._font(C.METAL, ks)
-    kw = d0.textlength(kicker.upper(), font=kf)
-    ky = 330
-    sw = 400
+    logo = Image.open(C.LOGO).convert("RGBA")
+    sw = 300
     small = logo.resize((sw, int(logo.height * sw / logo.width)), Image.LANCZOS)
-    # Safe zone (Dec 27, 2026, Heavy: "Some of the posts don't look good", a YouTube Short whose logo, web address and last
-    # lines sat under YouTube's channel name, title and buttons). Shorts, Reels and Facebook cover the bottom third and a
-    # strip on the right, so every word stays above SAFE_BOTTOM and inside SIDE on both sides.
-    small_y = SAFE_BOTTOM
+    lw = 760
+    endlogo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
 
-    def kick(im):
-        # A plain label with red rules on each side, not a filled pill: the pill looked like a button, and
-        # tapping it only paused the video (owner, Dec 23, 2026: "it just stops the video ... we should remove").
-        d = ImageDraw.Draw(im)
-        d.text((W / 2, ky), kicker.upper(), font=kf, fill=(255, 70, 60), anchor="mm")
-        d.rectangle([W / 2 - 170, ky + ks * .62, W / 2 + 170, ky + ks * .62 + 7], fill=C.RED)
-    kick_l = _layer(kick)
-    # big line
-    size = 300 if len(big) <= 5 else 150
-    while size > 64:
-        bf = C._font(C.METAL, size)
-        blines = C._wrap(d0, big, bf, W - 2 * SIDE)
-        if len(blines) <= (1 if len(big) <= 5 else 3) or (size <= 104 and len(blines) <= 4):
-            break
-        size -= 8
-    by0 = ky + ks * .62 + 60 + size * 0.6
+    # headline: the last sentence of a two-part line goes red ("... in the US." / "This did.")
+    parts = [x for x in re.split(r"(?<=[.!?])(?<!\bNo\.)\s+", big.strip()) if x]
+    red_from = len(" ".join(parts[:-1])) if len(parts) > 1 else len(big) + 1
+    big = re.sub(r"\b(No\.|St\.|Vol\.) ", lambda m: m.group(1) + "\u00a0", big)   # never "No." alone at a line end
+    ky = 370
+    room = SAFE_BOTTOM - 80 - (ky + 90)   # headline + rule + facts must all fit above the footer
 
-    def bigl(im):
-        y = by0
-        for ln in blines:
-            C._glow_text(im, (W / 2, y), ln, bf, C.CREAM, C.RED, blur=18)
-            y += size * 1.02
-    big_l = _layer(bigl)
-    hook_l = Image.alpha_composite(kick_l, big_l)
-    body_top = by0 + len(blines) * size * 1.02 + 10
-    fs = 58
-    while fs > 34:
+    def body_fit(top, fs):
         tf = C._font(C.BOLD, fs)
-        blocks = [C._wrap(d0, part, tf, W - 2 * SIDE - 20) for part in beats(body)[0]]
-        if sum(len(b) * fs * 1.3 + fs * .55 for b in blocks) <= small_y - 40 - body_top:
+        blocks = [_wrap_keep(d0, re.sub(r"\b(No\.|St\.|Vol\.) ", lambda m: m.group(1) + "\u00a0", part), tf, W - 2 * SIDE - 20) for part in beats(body)[0]]
+        return tf, blocks, sum(len(b) * fs * 1.32 + fs * .6 for b in blocks)
+
+    size = 130
+    while size > 60:
+        bf = C._font(ROCKER, size)
+        blines = _wrap_keep(d0, big, bf, W - 2 * SIDE)
+        head_h = len(blines) * size * 1.05 + 90
+        if len(blines) <= 4 and head_h + body_fit(0, 38)[2] <= room:
+            break
+        size -= 6
+    by0 = ky + 90 + size * 0.55
+
+    def headl(im, font, fsize, lines, y):
+        d = ImageDraw.Draw(im)
+        _spaced(d, (W / 2, ky), kicker.upper(), C._font(C.BOLD, 46 if len(kicker) < 22 else 36), RED, 6)
+        d.rectangle([W / 2 - 50, ky + 40, W / 2 + 50, ky + 44], fill=RED)
+        pos = 0
+        for ln in lines:
+            # colour word by word, so the red part starts where the last sentence starts
+            words, x0 = ln.split(" "), W / 2 - d.textlength(ln, font=font) / 2
+            for wd in words:
+                col = RED if pos >= red_from else INK
+                d.text((x0 + 3, y + 4), wd, font=font, fill=(0, 0, 0), anchor="ls")
+                d.text((x0, y), wd, font=font, fill=col, anchor="ls")
+                x0 += d.textlength(wd + " ", font=font)
+                pos += len(wd) + 1
+            y += fsize * 1.05
+        return y
+    # Second 0-1: the hook alone and BIG (what stops the scroll). Then it settles smaller at the top to make room for the facts.
+    hsize = 150
+    while hsize > size:
+        hf = C._font(ROCKER, hsize)
+        hlines = _wrap_keep(d0, big, hf, W - 2 * SIDE)
+        if len(hlines) <= 4 and len(hlines) * hsize * 1.05 <= SAFE_BOTTOM - 120 - (ky + 90):
+            break
+        hsize -= 6
+    hf = C._font(ROCKER, hsize)
+    hlines = _wrap_keep(d0, big, hf, W - 2 * SIDE)
+    mid = (ky + 90 + SAFE_BOTTOM - 120) / 2
+    hook_big = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    headl(hook_big, hf, hsize, hlines, mid - len(hlines) * hsize * 1.05 / 2 + hsize * 0.8)
+    tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    head_bottom = headl(tmp, bf, size, blines, by0)
+    hook_l = tmp
+    rule_y = head_bottom - size * 0.55 + 40
+
+    body_top = rule_y + 50
+    fs = 52
+    while fs > 34:
+        tf, blocks, need = body_fit(body_top, fs)
+        if need <= SAFE_BOTTOM - 80 - body_top:
             break
         fs -= 2
-
     times, body_ls, y0 = beats(body)[1], [], body_top
     for b in blocks:
         def one(im, b=b, y=y0):
             d = ImageDraw.Draw(im)
             for ln in b:
-                d.text((W / 2 + 2, y + 3), ln, font=tf, fill=(0, 0, 0), anchor="ma")
-                d.text((W / 2, y), ln, font=tf, fill=C.CREAM, anchor="ma")
-                y += fs * 1.3
+                d.text((W / 2, y), ln, font=tf, fill=(206, 198, 188), anchor="ma")
+                y += fs * 1.32
         body_ls.append(_layer(one))
-        y0 += len(b) * fs * 1.3 + fs * .55
+        y0 += len(b) * fs * 1.32 + fs * .6
+    if y0 > SAFE_BOTTOM - 70:
+        print(f"WARNING: the words run {int(y0 - SAFE_BOTTOM + 70)} px too low: shorten the text ({kicker}: {big})")
 
-    def footl(im):
-        ImageDraw.Draw(im).text((W / 2, SAFE_BOTTOM + 25), "Free metal radio  ·  heavymusix.com", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
-    foot_l = _layer(footl)
-    if y0 > small_y - 20:
-        print(f"WARNING: the words run {int(y0 - small_y + 20)} px too low: shorten the text ({kicker}: {big})")
+    def frame_l(im):
+        d = ImageDraw.Draw(im)
+        im.alpha_composite(small, ((W - sw) // 2, 215))
+        d.rectangle([W / 2 - 160, rule_y, W / 2 + 160, rule_y + 2], fill=(70, 66, 64))
+        _spaced(d, (W / 2, SAFE_BOTTOM - 20), "HEAVYMUSIX.COM", C._font(C.BOLD, 30), GREY, 7)
+    frame_ly = _layer(frame_l)
 
     def endl(im):
+        im.alpha_composite(Image.new("RGBA", (W, H), (6, 5, 6, 235)))
+        im.alpha_composite(endlogo, ((W - lw) // 2, 330))
         d = ImageDraw.Draw(im)
-        d.rounded_rectangle([60, 470, W - 60, 1170], radius=40, fill=(0, 0, 0, 175))
-        d.text((W / 2, 560), "ALL YOUR METAL. ONE PLACE.", font=C._font(C.BOLD, 54), fill=C.CREAM, anchor="mm")
-        d.text((W / 2, 640), "Free 24/7 radio  ·  News  ·  Shows worldwide", font=C._font(C.BOLD, 38), fill=(214, 204, 192), anchor="mm")
-        C._glow_text(im, (W / 2, 800), "HEAVYMUSIX.COM", C._font(C.METAL, 120), (255, 255, 255), C.RED, blur=16)
-        d = ImageDraw.Draw(im)
-        d.text((W / 2, 950), "Where every Band and MetalHead belongs.", font=C._font(C.BOLD, 34), fill=(214, 204, 192), anchor="mm")
-        # A video can't hold a button: "Press play" here made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
-        d.text((W / 2, 1050), "Tap our name to listen free", font=C._font(C.METAL, 64), fill=C.RED, anchor="mm")
+        _spaced(d, (W / 2, 640), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 44), INK, 5)
+        d.text((W / 2, 715), "Free 24/7 radio  ·  News  ·  Shows worldwide", font=C._font(C.BOLD, 34), fill=GREY, anchor="mm")
+        d.text((W / 2, 880), "heavymusix.com", font=C._font(ROCKER, 108), fill=INK, anchor="mm")
+        d.rectangle([W / 2 - 50, 975, W / 2 + 50, 979], fill=RED)
+        # A video can't hold a button: "Press play" made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
+        d.text((W / 2, 1050), "Tap our name to listen free", font=C._font(C.BOLD, 44), fill=RED, anchor="mm")
         if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
-            d.text((W / 2, 1130), credit, font=C._font(C.BOLD, 26), fill=(214, 204, 192), anchor="mm")
+            d.text((W / 2, 1120), credit, font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
     end_l = _layer(endl)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
@@ -185,32 +241,30 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     for i in range(FPS * SECS):
         t = i / FPS
         fr = bg.copy()
-        fr.alpha_composite(_beams(t))
-        fr.alpha_composite(front)
-        g = glow.copy()
-        g.putalpha(g.split()[3].point(lambda v, k=0.75 + 0.25 * math.sin(t * 3): int(v * k)))
-        if t >= END - 0.15:   # the big logo belongs to the end card
-            fr.alpha_composite(g)
-            fr.alpha_composite(logo, (lx, ly))
         if t < END:
-            hook = hook_l
-            if t < 0.35:   # lands with a small punch, but is readable from frame one
-                z = 1 + 0.07 * (1 - _ease(t / 0.35))
-                big_im = hook_l.resize((int(W * z), int(H * z)), Image.BILINEAR)
-                x0, y0c = (big_im.width - W) // 2, int((big_im.height - H) * 0.25)
-                hook = big_im.crop((x0, y0c, x0 + W, y0c + H))
+            fr.alpha_composite(frame_ly)
+            if t < 1.0:
+                hook = hook_big
+                if t < 0.35:   # lands with a small punch, but is readable from frame one
+                    z = 1 + 0.05 * (1 - _ease(t / 0.35))
+                    big_im = hook_big.resize((int(W * z), int(H * z)), Image.BILINEAR)
+                    x0, y0c = (big_im.width - W) // 2, int((big_im.height - H) * 0.4)
+                    hook = big_im.crop((x0, y0c, x0 + W, y0c + H))
+            elif t < 1.3:
+                k = _ease((t - 1.0) / 0.3)
+                hook = Image.blend(hook_big, hook_l, k)
+            else:
+                hook = hook_l
             fr.alpha_composite(hook)
-            # (the small logo under the words is gone: it sat under the platforms' captions; the end card carries the big logo)
             for bl, at in zip(body_ls, times):
                 k = _ease((t - at) / 0.35)
                 if k > 0:
                     b = bl
                     if k < 1:
                         b = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-                        b.alpha_composite(bl, (0, int(50 * (1 - k))))
+                        b.alpha_composite(bl, (0, int(30 * (1 - k))))
                         b.putalpha(b.split()[3].point(lambda v, k=k: int(v * k)))
                     fr.alpha_composite(b)
-            fr.alpha_composite(foot_l)
         if t >= END - 0.3:
             k = _ease((t - END + 0.3) / 0.3)
             e = end_l.copy()
