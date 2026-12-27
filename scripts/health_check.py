@@ -376,6 +376,22 @@ try:
 except Exception as e:
     problems.append(f"The tour check could not run ({e}).")
 
+# 9e2. Outreach logs keep CLAUDE.md's rules (outreach auditor, Dec 27, 2026): nobody written twice, labels and management
+# once a week, daily limits, a published source for every address, bounced addresses never reused, Jinjer and Band of
+# the Week dates. Band notes at 3 of 8 for days while 'retry' bands wait is a fault too (Dec 24-27, 2026).
+try:
+    _oc = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "outreach_check.py")],
+                         capture_output=True, text=True, timeout=60).stdout.splitlines()
+    _op = [l[9:] for l in _oc if l.startswith("PROBLEM: ")]
+    if _op:
+        problems.append("Outreach logs break the rules: " + " | ".join(_op[:6]))
+    _under = [l for l in _oc if "band notes while" in l]
+    if len(_under) >= 3:
+        problems.append(f"Band notes ran far under 8 a day on {len(_under)} of the last 4 days while 'retry' bands wait in "
+                        "social/band_notes.json: the band-notes task must work 'retry' first and keep going down its list.")
+except Exception as e:
+    problems.append(f"The outreach check could not run ({e}).")
+
 # 9f. Every song on the radio has had its lyrics checked against Heavy's line (Heavy, Dec 27, 2026: "make sure you have
 # this and audited for robots cause I'm adding music but need your review"). The "HeavyMusix lyrics check" task fills
 # show/lyrics_checked.json; a song on the radio for more than 2 days without a check means that task stopped.

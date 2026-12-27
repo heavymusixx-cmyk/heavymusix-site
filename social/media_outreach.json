@@ -60,7 +60,8 @@
    "subject": "Your metal shows on a free Munich page",
    "status": "sent",
    "follow_up_after": "2027-01-06",
-   "thread_id": "1a2b9361cd15563a"
+   "thread_id": "1a2b9361cd15563a",
+   "notes": "Dec 27: out-of-office auto-reply from chris@backstage.eu (away to Dec 30); address works. Follow-up date Jan 6 stands."
   },
   {
    "date": "2026-12-26",
@@ -384,7 +385,7 @@
    "type": "venue",
    "contact": "find each venue's own published contact",
    "angle": "VENUE PLUG, WORLDWIDE (Heavy, Dec 26, 2026: 'That's all venues world wide right?'): up to 3 venues a day on top of the 4 media notes, working down venue_queue in this file: two venues outside the US, then one in the US or Canada. Show them their shows on our free city page (?ref=<venue>), ask for a share or tag, share theirs back. Write in English, short and simple; for a non-English country add one friendly line in their language only if you are sure it is right.",
-   "notes": "One note per venue or owner, ever, plus one follow-up. Only a contact the venue publishes itself. Arenas and stadiums run by big promoters: skip, clubs share more. Never invite a venue to play our radio out loud (YouTube terms: personal use only); bring that back when we have our own licensed stream. Remove a venue from venue_queue when written to or ruled out."
+   "notes": "One note per venue or owner, ever, plus one follow-up. Only a contact the venue publishes itself. Arenas and stadiums run by big promoters: skip, clubs share more. Never invite a venue to play our radio out loud (YouTube terms: personal use only); bring that back when we have our own licensed stream. Remove a venue from venue_queue when written to or ruled out. USE THE 3 (outreach auditor, Dec 27, 2026): Dec 26 sent 1 venue and Dec 27 sent 2 with 89 queued. A venue with no published email goes in queue_notes and the next one is tried, until 3 are sent or 10 are tried. Same for festivals (2 a day, festival_queue). Search first (WebSearch '<venue> contact email'), then WebFetch the result link."
   },
   {
    "outlet": "Christian metal media (lane)",
@@ -726,5 +727,6 @@
   "Come and Take It Live | Austin": "Dec 27: no published email found",
   "ShipRocked": "Dec 27: no press address found",
   "Froth & Fury Festival": "Dec 27: no published address found (site wouldn't load)"
- }
+ },
+ "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test."
 }

@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Outreach log check (outreach auditor, Dec 27, 2026).
+
+Reads social/band_notes.json and social/media_outreach.json and prints:
+  PROBLEM: <text>   a rule in CLAUDE.md was broken (health_check.py raises these)
+  NOTE: <text>      worth knowing (days well under the limit while contacts wait)
+
+Rules checked (CLAUDE.md "Every task: today's settings" and "Outreach is Claude's job"):
+  - nobody is written to twice, on any channel (same address, or same band in band_notes)
+  - a label, management or PR address (same domain) at most once in 7 days, across both logs
+  - daily limits: band notes 8, media notes 4, venues 3, festivals 2
+  - every entry names its source (the published page the address came from)
+  - an address marked bounced is never used again
+  - Jinjer only on Jan 11; Band of the Week bands not before the Tuesday of their week
+Usage: python3 scripts/outreach_check.py [--days N]   (default: look at the last 14 days for limits)
+"""
+import collections, datetime, json, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FREE = {"gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "icloud.com", "aol.com",
+        "protonmail.com", "proton.me", "gmx.de", "gmx.net", "web.de", "live.com", "msn.com", "mail.com"}
+LIMITS = {"band": 8, "media": 4, "venue": 3, "festival": 2, "community": 99}
+SOURCE_FROM = "2026-12-24"  # older rows were logged before "source" was required
+
+
+def load(name):
+    with open(os.path.join(ROOT, "social", name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def kind(e):
+    t = (e.get("type") or "").lower()
+    if t.startswith("venue"):
+        return "venue"
+    if t.startswith("festival") or "cruise" in t:
+        return "festival"
+    if any(w in t for w in ("gym", "fitness", "lifting", "community")):
+        return "community"  # growth-task notes to gyms and communities, not the media task's 4
+    return "media"
+
+
+def main():
+    days = 14
+    if "--days" in sys.argv:
+        days = int(sys.argv[sys.argv.index("--days") + 1])
+    today = datetime.date.today()
+    since = today - datetime.timedelta(days=days)
+    problems, notes = [], []
+
+    bn = load("band_notes.json")
+    mo = load("media_outreach.json")
+    rows = []  # (date, lane, who, to, to_type, source, status)
+    for e in bn.get("sent", []):
+        rows.append((e.get("date", ""), "band", e.get("band", ""), (e.get("to") or "").strip().lower(),
+                     e.get("to_type") or "", e.get("source") or "", e.get("status") or "sent", e.get("channel") or "email"))
+    for e in mo.get("sent", []):
+        rows.append((e.get("date", ""), kind(e), e.get("outlet", ""), (e.get("to") or "").strip().lower(),
+                     e.get("to_type") or "", e.get("source") or "", e.get("status") or "sent", "email"))
+
+    # Same address twice (a follow-up in the same thread is not a new log row, so any repeat row is a fault).
+    seen = collections.defaultdict(list)
+    for r in rows:
+        if r[3]:
+            seen[r[3]].append(r)
+    for addr, rs in seen.items():
+        if len(rs) > 1:
+            problems.append(f"{addr} was written to {len(rs)} times ({', '.join(f'{x[0]} {x[2]}' for x in rs)})")
+    bands = collections.Counter(e.get("slug") or e.get("band", "").lower() for e in bn.get("sent", []))
+    for b, n in bands.items():
+        if n > 1:
+            problems.append(f"band {b} has {n} band notes (one note per band, ever)")
+
+    # Label/management/PR domain once a week (shared company domains only; free mail is per person).
+    by_dom = collections.defaultdict(list)
+    for r in rows:
+        if "@" not in r[3] or r[7] != "email":
+            continue
+        dom = r[3].split("@", 1)[1]
+        if dom in FREE:
+            continue
+        if r[1] == "band" and r[4] not in ("label", "management", "pr", "booking"):
+            continue
+        by_dom[dom].append(r)
+    for dom, rs in by_dom.items():
+        rs = sorted(rs, key=lambda x: x[0])
+        for a, b in zip(rs, rs[1:]):
+            try:
+                gap = (datetime.date.fromisoformat(b[0]) - datetime.date.fromisoformat(a[0])).days
+            except ValueError:
+                continue
+            if gap < 7 and (a[1] == "band" or b[1] == "band"):
+                problems.append(f"{dom} written to twice within a week ({a[0]} {a[2]}, {b[0]} {b[2]}); labels and management once a week")
+
+    # Daily limits, and days well under them.
+    per = collections.Counter((r[0], r[1]) for r in rows if r[0] >= since.isoformat())
+    for (d, lane), n in sorted(per.items()):
+        if n > LIMITS[lane]:
+            problems.append(f"{d}: {n} {lane} notes (limit {LIMITS[lane]})")
+    waiting = len(bn.get("retry", [])) + len(bn.get("no_email", []))
+    for d in sorted({r[0] for r in rows if r[0] >= (today - datetime.timedelta(days=3)).isoformat()}):
+        n = per.get((d, "band"), 0)
+        if n < LIMITS["band"] - 2 and bn.get("retry"):
+            notes.append(f"{d}: only {n} of {LIMITS['band']} band notes while {len(bn['retry'])} 'retry' bands wait")
+        if d >= "2026-12-26" and per.get((d, "venue"), 0) < LIMITS["venue"] and len(mo.get("venue_queue", [])) > 10:
+            notes.append(f"{d}: {per.get((d, 'venue'), 0)} of 3 venue notes with {len(mo['venue_queue'])} venues queued")
+
+    # Source named.
+    for r in rows:
+        if not r[5] and r[0] >= max(since.isoformat(), SOURCE_FROM):
+            problems.append(f"{r[0]} {r[2]}: no source for {r[3]} (addresses must come from a published page)")
+
+    # Bounced addresses never reused.
+    dead = {r[3]: r[0] for r in rows if r[6] == "bounced"}
+    for r in rows:
+        if r[3] in dead and r[0] > dead[r[3]]:
+            problems.append(f"{r[3]} bounced on {dead[r[3]]} but was used again on {r[0]}")
+
+    # Jinjer and Band of the Week.
+    for e in bn.get("sent", []):
+        if "jinjer" in (e.get("band", "") + e.get("slug", "")).lower() and not e.get("date", "").endswith("-01-11"):
+            problems.append(f"Jinjer got a band note on {e.get('date')} (only Jan 11)")
+    try:
+        bow = load("band_of_week.json").get("weeks", [])
+        sent = {e.get("slug"): e.get("date", "") for e in bn.get("sent", [])}
+        for w in bow:
+            tue = (datetime.date.fromisoformat(w["start"]) + datetime.timedelta(days=1)).isoformat()
+            if w.get("slug") in sent and sent[w["slug"]] < tue and sent[w["slug"]] >= "2026-12-26":
+                problems.append(f"{w.get('band')} (Band of the Week {w['start']}) got its note on {sent[w['slug']]}, before {tue}")
+    except Exception as ex:
+        notes.append(f"band_of_week.json not read ({ex})")
+
+    for p in problems:
+        print("PROBLEM: " + p)
+    for n in notes:
+        print("NOTE: " + n)
+    if not problems:
+        print(f"OK: {len(rows)} outreach log rows checked")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

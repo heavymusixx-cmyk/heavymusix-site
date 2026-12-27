@@ -1,5 +1,5 @@
 {
- "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json).",
+ "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days.",
  "sent": [
   {
    "band": "Vomitory",
@@ -113,7 +113,8 @@
    "channel": "email",
    "to": "contact@savagelands.org",
    "date": "2026-12-23",
-   "source": "savagelands.org/contact (the band's own nonprofit site, general contact)"
+   "source": "savagelands.org/contact (the band's own nonprofit site, general contact)",
+   "shared": "2026-12-23: replied and shared their HeavyMusix page the same day (thread 1a2a429c3c23a4f4); thanked Dec 25"
   },
   {
    "band": "Crisix",

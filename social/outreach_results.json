@@ -1,0 +1,109 @@
+{
+ "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
+ "updated": "2026-12-27",
+ "by_type": {
+  "band": {
+   "sent": 19,
+   "replied": 1,
+   "shared_or_tagged": 2,
+   "bounced": 0,
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26 (Heavy's Instagram note). 0 bounces."
+  },
+  "media": {
+   "sent": 24,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "listed_us": 0,
+   "bounced": 2,
+   "auto_reply": 1
+  },
+  "festival": {
+   "sent": 1,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "listed_us": 0,
+   "bounced": 0,
+   "auto_reply": 0
+  },
+  "venue": {
+   "sent": 3,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "listed_us": 0,
+   "bounced": 0,
+   "auto_reply": 1
+  },
+  "gym/community": {
+   "sent": 2,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "listed_us": 0,
+   "bounced": 0,
+   "auto_reply": 0
+  },
+  "label_press_lists": {
+   "asked": "see social manager HMX/Press lists",
+   "listed_us": 3,
+   "note": "MNRK Heavy, eOne and Atom Splitter PR added us to their press lists (Dec 20-23); Atom Splitter releases became 2 stories."
+  },
+  "industry_day": {
+   "sent": 0,
+   "note": "first notes go out when those posts are live (industry_days.json)"
+  }
+ },
+ "by_angle": {
+  "band: band's own address": {
+   "sent": 13,
+   "replied": 1,
+   "shared_or_tagged": 2,
+   "bounced": 0
+  },
+  "band: label or management address": {
+   "sent": 6,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "bounced": 0
+  },
+  "media: city show page for their readers + credit-and-link offer": {
+   "sent": 24,
+   "replied": 0,
+   "listed_us": 0,
+   "bounced": 2,
+   "note": "no real replies yet; holiday week, student papers and many editors away to Jan 11"
+  },
+  "venue: their shows on our free city page, share or tag": {
+   "sent": 3,
+   "replied": 0,
+   "shared_or_tagged": 0
+  },
+  "festival: free hear-the-bands page": {
+   "sent": 1,
+   "replied": 0,
+   "shared_or_tagged": 0
+  },
+  "gym: January metal gym playlist": {
+   "sent": 2,
+   "replied": 0
+  }
+ },
+ "first_signals": [
+  "2026-12-27: both band shares so far came from bands reached at their OWN address (2 of 13); label and management addresses: 0 of 6, all sent Dec 25-27, too early to judge. Compare at 20+ sends each; if it holds, put own addresses first.",
+  "2026-12-27: media 0 real replies from 25 notes in the Christmas week; 2 bounced (Ghost Cult, Lambgoat). Judge after Jan 11 when editors are back, not before."
+ ],
+ "log": [
+  {
+   "date": "2026-12-27",
+   "checked": "7 outreach emails (3 band notes, 2 media, 2 venues incl. Backstage, 1 festival)",
+   "found": "all facts, links, template, asks and sources right; band notes 3 of 8 for the 4th day with 5 'retry' bands untouched; venues 2 of 3 and festivals 1 of 2 with long queues; Savage Lands' share missing from its log row",
+   "fixed": "rules in band_notes.json and media_outreach.json (use the limit, search then fetch, keep going down the list); scripts/outreach_check.py added to the health check; Savage Lands share logged; Backstage auto-reply noted"
+  }
+ ],
+ "tests": [
+  {
+   "start": "2026-12-28",
+   "what": "media subject line: 'show' (city + biggest show) vs 'offer' (free list for your readers)",
+   "number": "replies and links per 10 media notes",
+   "check": "2027-01-18"
+  }
+ ]
+}
