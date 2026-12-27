@@ -312,6 +312,9 @@ _band_ids = {}
 for _x in load_json("show/catalog.json", []):
     if _x.get("v") and _x.get("b") and _x["v"] not in _early_roots and _x["v"] not in _early_bad:
         _band_ids.setdefault(_x["b"], []).append(_x["v"])
+# Bands that get a page (songs in the catalog, same test as the band-page loop) and aren't blocked:
+# a story links only these, so taking a band off never leaves dead "Bands in this story" links (Dec 27, 2026).
+_page_keys = {_x["b"] for _x in load_json("show/catalog.json", []) if _x.get("b") and _x.get("v") not in _early_roots}
 
 # ---------------------------------------------------------------- news stories
 STORY_ART = {"News": "news", "Tours": "tours", "Shows": "tours", "Releases": "releases", "Arizona": "arizona", "Throwback": "throwback"}   # original HeavyMusix story pictures (owner approved, Dec 1, 2026)
@@ -396,7 +399,8 @@ for i, n in enumerate(news):
     paras = "".join(f'<p class="src">{src_links(p)}</p>' if re.match(r"(?i)source:", p) else f"<p>{esc(p)}</p>"
                     for p in n["text"])
     more = [m for m in news if m is not n][:6]
-    in_story = bands_in(n["title"] + " " + " ".join(n["text"]), n["title"])
+    in_story = [k for k in bands_in(n["title"] + " " + " ".join(n["text"]), n["title"])
+                if k in _page_keys and _nh(bands[k]["name"]) not in NOT_HERE]
     for k in in_story:
         story_bands.setdefault(k, []).append(n)
     chips = ("<h2 class=\"sub\">Bands in this story</h2>" +
