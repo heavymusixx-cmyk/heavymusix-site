@@ -1,6 +1,33 @@
 [
  {
   "date": "2026-12-27",
+  "change": "Facebook: posts without a video (the midday, matinee and night slots) now go up as a photo post with the day's card, link in the text, instead of a plain link post. The link post is only the fallback.",
+  "why": "Stranger check of the numbers: since the Page went live on Dec 26, all 5 link posts got 0 views while the Reels got 8, 53, 83, 128 and 13. Socialinsider's 2026 Facebook benchmarks: for small Pages (1-5K followers) image posts average 60 views and link posts 20; for big Pages image 1,125 vs link 200. Decision test: free, no new account, same words.",
+  "numbers": "Facebook non-video posts Dec 26-27: 0, 0, 0, 0, 0 views (social.json).",
+  "undo": "in scripts/autopost.py, Facebook section, delete the 'if img:' photo block so the /feed link post runs again",
+  "check_next": "2027-01-03",
+  "check_number": "average post_media_view of Facebook posts whose link is not /reel/ (from 0)"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Video fix: the thin grey rule under the small headline was drawn on every frame, so in the first second it cut through the big hook (tomorrow's Trivium video read as 'Trivium' crossed out). It now appears with the small headline only.",
+  "why": "Stranger check: rendered the Dec 28 morning video with the new look and looked at frames 0, 1 and 9 seconds.",
+  "numbers": "n/a (bug)",
+  "undo": "git revert this commit's make_reel.py change",
+  "check_next": "2026-12-28",
+  "check_number": "frame 0 of social/cards/2026-12-28-morning.mp4 has no line through the hook"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Two evenings that fell back to promos now carry a famous-band true story: Jan 1 Judas Priest (their name came from a Bob Dylan song), Jan 3 Cannibal Corpse (Jim Carrey put them in Ace Ventura). Each fact on two sources, our own words, no band within 3 days.",
+  "why": "7-day check: Jan 1 evening was 'Got a band?' and Jan 3 evening 'Free weekly email'. Famous-band stories average far more views than promos (Instagram promos 14.7 a post, news 30.9, top band stories 125-704).",
+  "numbers": "type:promo 14.7 views a post over 14 days (scorecard)",
+  "undo": "delete the 2027-01-01 and 2027-01-03 evening entries in social/queue.json",
+  "check_next": "2027-01-05",
+  "check_number": "Instagram and YouTube views of the two posts vs that week's promo posts"
+ },
+ {
+  "date": "2026-12-27",
   "change": "New look for every video post (Reels, Shorts, Facebook, TikTok): quiet and black like the site, the hook alone and big for the first second in the site's title font (last sentence in red), then the facts one at a time, all words above the platforms' captions and buttons; red stage lights and crowd removed.",
   "why": "Heavy sent a YouTube Short whose logo, web address and last lines sat under YouTube's own captions and buttons, and said 'none look good', then 'Just do what is best'. Decision test: our own art and fonts (New Rocker, OFL license), matches the site.",
   "undo": "git revert the 'New video look' commit of Dec 27 (scripts/make_reel.py)",
@@ -46,14 +73,18 @@
   "change": "Radio: 12 more robot-added songs queued off and 9 bands out of robot adds (Five Finger Death Punch, Disturbed, Avenged Sevenfold, Tool, Rob Zombie, White Zombie, System Of A Down, Rammstein, Ministry); 26 waiting 'missing songs' for them held",
   "why": "Heavy: 'Just metal. Not hard rock', then picked all nine as out",
   "undo": "git revert this commit; removed songs must be re-added by hand",
-  "check_next": "2026-12-27 after the reshuffle: those songs are gone from the 24/7 playlist"
+  "check_next": "2026-12-27 after the reshuffle: those songs are gone from the 24/7 playlist",
+  "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-26",
   "change": "Radio clean-up: 10 robot-added songs queued to come off (Korn x2, Ghost x2, and 6 ballads, soft covers or re-releases). Robots never add Korn, Ghost or BABYMETAL (or songs featuring them); the big-hits robot now takes only each band's 5 most-played original songs",
   "why": "Heavy: 'not good bands like ghost baby metal korn ... Clean up your additions with just the most streamed and metal radio plays'",
   "undo": "git revert this commit; songs already removed must be re-added by hand",
-  "check_next": "2026-12-27 after the 5:05 AM ET reshuffle: the 10 songs are gone from the 24/7 playlist and remove_queue shows them removed"
+  "check_next": "2026-12-27 after the 5:05 AM ET reshuffle: the 10 songs are gone from the 24/7 playlist and remove_queue shows them removed",
+  "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-26",

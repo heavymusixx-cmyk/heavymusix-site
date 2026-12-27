@@ -344,9 +344,24 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
             except Exception as e:
                 results["facebook_link_comment_error"] = str(e)[:200]
         else:
-            p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
-                     {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": ftok})
-            results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
+            # Dec 27, 2026 (growth check): every post without a video went up as a link post and got 0 views (5 of 5
+            # since the Page went live on Dec 26, while Reels got 8-128). Post the day's card as a photo instead (the
+            # link stays in the text, where it can be tapped); the link post is only the fallback now.
+            p = {}
+            if img:
+                try:
+                    p = call(f"https://graph.facebook.com/v21.0/{page}/photos",
+                             {"url": img, "caption": social_plan.caption(item, "facebook"), "published": "true", "access_token": ftok})
+                    pid = p.get("post_id") or p.get("id")
+                    results["facebook"] = f"https://www.facebook.com/{pid}" if pid else "ok"
+                    results["facebook_kind"] = "photo"
+                except Exception as e:
+                    results["facebook_photo_error"] = str(e)[:200]
+                    p = {}
+            if not p:
+                p = call(f"https://graph.facebook.com/v21.0/{page}/feed",
+                         {"message": social_plan.caption(item, "facebook"), "link": item["link"], "access_token": ftok})
+                results["facebook"] = f"https://www.facebook.com/{p['id']}" if p.get("id") else "ok"
     except Exception as e:
         results["facebook_error"] = str(e)[:300]
 

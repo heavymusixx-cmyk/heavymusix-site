@@ -188,6 +188,9 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     head_bottom = headl(tmp, bf, size, blines, by0)
     hook_l = tmp
     rule_y = head_bottom - size * 0.55 + 40
+    # the rule belongs to the small headline: drawn on the frame it cut through the big hook in the first second
+    # ("Trivium." looked crossed out; growth check, Dec 27, 2026)
+    ImageDraw.Draw(hook_l).rectangle([W / 2 - 160, rule_y, W / 2 + 160, rule_y + 2], fill=(70, 66, 64))
 
     body_top = rule_y + 50
     fs = 52
@@ -211,7 +214,6 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     def frame_l(im):
         d = ImageDraw.Draw(im)
         im.alpha_composite(small, ((W - sw) // 2, 215))
-        d.rectangle([W / 2 - 160, rule_y, W / 2 + 160, rule_y + 2], fill=(70, 66, 64))
         _spaced(d, (W / 2, SAFE_BOTTOM - 20), "HEAVYMUSIX.COM", C._font(C.BOLD, 30), GREY, 7)
     frame_ly = _layer(frame_l)
 
