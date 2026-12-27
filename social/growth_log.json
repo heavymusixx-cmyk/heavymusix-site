@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Anonymous questionnaire 'What would make metal fair for bands?' at heavymusix.com/say; posts Jan 7 (fans) and Jan 12 (bands), a line in Tuesday's email",
+  "why": "Heavy's idea",
+  "undo": "see site_log.json",
+  "check_next": "2027-01-26: number of people who answered; nothing is said or built from it before 25 answers"
+ },
+ {
+  "date": "2026-12-26",
   "change": "'Comment METAL and we'll DM you' is out of Instagram captions; the ask is now the real question plus 'link in bio'",
   "why": "Heavy doubted it; the numbers agree: 0 DMs ever, 1 comment on 19 posts",
   "undo": "\"invite\": true in social/comment_dm.json",

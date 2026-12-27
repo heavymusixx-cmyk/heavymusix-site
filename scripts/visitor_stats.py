@@ -41,6 +41,18 @@ def main():
 
     total = api("stats/total", **rng)
     page = api("stats/hits", limit=100, **rng)
+    # The counter gives 100 rows at a time; the questionnaire can add 60 on a good day (Dec 26, 2026), so fetch the rest too.
+    try:
+        more, rows = page.get("more"), page.setdefault("hits", [])
+        for _ in range(4):
+            if not more:
+                break
+            nxt = api("stats/hits", limit=100, exclude_paths=",".join(str(h["path_id"]) for h in rows), **rng)
+            new = [h for h in nxt.get("hits", []) if h["path_id"] not in {x["path_id"] for x in rows}]
+            rows += new
+            more = nxt.get("more") and new
+    except Exception as e:  # noqa: BLE001
+        print("more rows skipped:", e)
     hits = [h for h in page.get("hits", []) if not h.get("event")]
 
     az = [h for h in hits if str(h.get("path", "")).startswith("/azmusix")]
@@ -82,6 +94,7 @@ def main():
     row["play_blocked"] = sumpre("play-blocked")   # Dec 26, 2026: pressed Play but the phone wanted a second tap
     row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
     row["song_shares"] = sumpre("share-song")
+    row["survey"] = {evp(h)[4:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("say/")}   # have-your-say.html, totals only
 
     # Where visitors come from (Dec 21, 2026): Google, Instagram, YouTube, Facebook... and which countries.
     # Without this we can't tell which promotion works. One failing call never stops the rest.

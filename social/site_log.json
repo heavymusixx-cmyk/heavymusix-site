@@ -2,6 +2,17 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "have-your-say.html (short link heavymusix.com/say): anonymous questionnaire for bands and fans, 5 questions each, ticks only",
+   "submit.html: one line links to it",
+   "privacy.html: says how the answers are counted",
+   "visitor_stats.py: 'survey' totals each day"
+  ],
+  "why": "Heavy asked for it: 'to serve bands better and fans and change the music world'. Good for bands (we build what they need), fans (heard), us (facts for band services). Number: people who answer (say/sent), from 0; check Jan 26, 2027.",
+  "undo": "Delete have-your-say.html and say/, the submit.html line, the two queue posts and the updates.json line"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "submit.html: the 'Submissions open soon' box now has a 'Tell me when it opens' button that opens our own email box; the Instagram link that sent bands away is out"
   ],
   "why": "Growth exception. Get heard was one of our most-opened pages (at least 12 visits Dec 22-25) and a dead end: bands read 'not yet' and left. Number: email sign-ups from 0, check Jan 9, 2027. Page not rearranged, same button style.",
