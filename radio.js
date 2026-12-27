@@ -869,8 +869,17 @@
       if (listenSecs % 300 === 0) gcEvent('listen-5min/' + (listenSecs / 300));
     }, 15000);
   }
+  /* The short "what you get" videos on our pages (Heavy, Dec 26, 2026): only one thing plays at a time. The video stops the
+     radio, and the radio stops the video (in onState). Counted once per page view, anonymously. */
+  document.addEventListener('play', function(e){
+    var v = e.target; if (!v || !v.matches || !v.matches('video[data-promo]')) return;
+    djStop();
+    try { var s = player && player.getPlayerState(); if (s === 1 || s === 3) player.pauseVideo(); } catch (x) {}
+    if (!v.dataset.counted){ v.dataset.counted = '1'; gcEvent('promo-play/' + v.getAttribute('data-promo')); }
+  }, true);
   function onState(e){
     if (e.data === 1) djStop();   // a song (or anything on YouTube) started: no talk break plays over it
+    if (e.data === 1) document.querySelectorAll('video[data-promo]').forEach(function(v){ v.pause(); });
     if (e.data === 1) trackListening();
     if (e.data === 1 && mode && mode.kind === 'radio') savePos(radioIndex());
     if (e.data === 1) nowPlaying();

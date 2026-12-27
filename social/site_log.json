@@ -2,6 +2,16 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "submit.html: 35-second video 'What a band gets', above the written list",
+   "about.html and the home page's 'Why MetalHeads love it here' card: 33-second video for fans",
+   "radio.js: a page video stops the radio and the radio stops a page video"
+  ],
+  "why": "Heavy asked: 'when bands are on site they can read or watch what we offer', 'Same for fans'. Number: promo_plays in visitors.json from 0, and email sign-ups; check Jan 26, 2027. When submissions open, change the last band scene in scripts/stories/site-promo.html and run scripts/site_promo.py bands.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "have-your-say.html (short link heavymusix.com/say): anonymous questionnaire for bands and fans, 5 questions each, ticks only",
    "submit.html: one line links to it",
    "privacy.html: says how the answers are counted",

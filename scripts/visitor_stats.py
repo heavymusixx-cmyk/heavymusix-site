@@ -94,6 +94,7 @@ def main():
     row["play_blocked"] = sumpre("play-blocked")   # Dec 26, 2026: pressed Play but the phone wanted a second tap
     row["follow_taps"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("follow-tap/")}
     row["song_shares"] = sumpre("share-song")
+    row["promo_plays"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("promo-play/")}   # the videos for bands and fans
     row["survey"] = {evp(h)[4:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("say/")}   # have-your-say.html, totals only
 
     # Where visitors come from (Dec 21, 2026): Google, Instagram, YouTube, Facebook... and which countries.
