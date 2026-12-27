@@ -75,6 +75,8 @@ A robot saying "posted" or "done" is never proof. Every day the growth task open
 
 **Venues worldwide (Heavy, Dec 26, 2026: "Venues sound people who would stream and a free plug?", "That's all venues world wide right?").** The daily media outreach task also writes to up to 3 venues a day (on top of its 4 media notes), working down "venue_queue" in social/media_outreach.json: show them their shows on our free city page, ask for a share or a tag, share theirs back. The rules are in that file's first target. When the queue runs low, refill it from venues that newly reach 3 upcoming metal shows. Never invite a venue to play our radio out loud (YouTube's terms allow personal use only) until we have our own licensed stream.
 
+**Ask fans, save the answers, use them (Heavy, Dec 26, 2026: "asking questions on social we not only collect data from answers we can suttle promote").** Fan questions (QUESTIONS in scripts/social_plan.py) each carry one quiet, true reason to visit the site. The daily social manager saves every answer in social/fan_answers.json (no names, nothing personal; the rules are in that file). The Sunday weekly review counts them, changes something once 5 or more answers agree, and posts "You said it" to give the answers back.
+
 ### The daily questions (Heavy, Dec 26, 2026: "These are the questions to ask yourself all the time. What else can I do to bring in listeners audience views sharing etc. update yourself to do it")
 
 Claude asks itself these every day, Heavy never has to. The daily growth task answers all six in writing and DOES at least one thing from the answers the same day (free tools only, Decision test and Owner's limits still apply):

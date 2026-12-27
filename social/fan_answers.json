@@ -1,0 +1,17 @@
+{
+ "_about": "What fans tell us when we ask (Heavy, Dec 26, 2026: 'asking questions on social we not only collect data from answers we can suttle promote'). Public comments only, private use inside HeavyMusix.",
+ "_rules": [
+  "The daily social manager adds new answers from social/comments_inbox.json here: the question, the platform, the answer in short. Never a name, handle, age, address or anything personal.",
+  "Sundays: count them. A pattern needs at least 5 answers to the same question before anything changes or is said about it. Never call it a survey or a percentage of metalheads.",
+  "Use it: a band fans name often goes to Heavy's review list as a suggestion (he decides, never a promise to play it); a missed-show city goes to show/coverage.json; email wishes shape the Tuesday email; listening times shape post times.",
+  "Give it back: once a question has 5 or more real answers, post 'You said it' with the bands or songs fans named (no names of people), and press play on the ones we already have on the radio. Only true counts."
+ ],
+ "answers": [
+  {
+   "date": "2026-12-22",
+   "question": "Gateway song",
+   "platform": "threads",
+   "answer": "Def Leppard, Photograph"
+  }
+ ]
+}

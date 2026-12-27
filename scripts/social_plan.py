@@ -317,36 +317,40 @@ def _hub(day):
 # Fan questions (Dec 21, 2026; owner: "posting things like what's your fav band ... fun"). Promos were our weakest
 # posts (5-30 views) and Threads/Facebook reward replies, so three afternoons a week ask fans a real question instead.
 # Never engagement bait ("comment YES", "tag 3 friends"), never genre labels, never a promise to play a band.
+# Dec 26, 2026 (Heavy: "asking questions on social we not only collect data from answers we can suttle promote"): each question has
+# its own quiet, true reason to visit (page, line) instead of one plug for all, and the ones marked "learn" tell us how to run
+# HeavyMusix better. Answers are saved in social/fan_answers.json (rules there). Never ask for age, address, money or health.
 QUESTIONS = [
-    ("Favorite band right now?", "Who's your favorite band right now, and what's the song that hooked you?"),
-    ("First metal show?", "What was the first metal show you ever went to? Who played, and where?"),
-    ("Save one album", "Your house is on fire. You can save ONE metal album. Which one?"),
-    ("Gateway song", "What song got you into metal? Be honest, we won't judge... much."),
-    ("Best show this year", "Best band you saw live this year? Tell us the city too."),
-    ("Local legends", "Name a local band from your city that everyone should hear."),
-    ("On repeat", "What's on repeat for you this week?"),
-    ("Opening track", "Greatest opening track on a metal album, ever? Go."),
-    ("Most-worn shirt", "Which band shirt have you worn the most? Bonus points for holes."),
-    ("Album cover", "Favorite metal album cover of all time?"),
-    ("Loudest show", "Loudest show you've ever been to? Are your ears still ringing?"),
-    ("Dream lineup", "Build a 3-band dream bill. Who opens, who headlines?"),
-    ("Underrated", "Most underrated band in metal? Make your case."),
-    ("Car or headphones", "Where does metal hit hardest: car, headphones, gym or the pit?"),
+    ("Favorite band right now?", "Who's your favorite band right now, and what's the song that hooked you?", "bands.html", "See if we play them: search every band on heavymusix.com"),
+    ("First metal show?", "What was the first metal show you ever went to? Who played, and where?", "metal-shows.html", "Find your next one: metal shows near you on heavymusix.com"),
+    ("Save one album", "Your house is on fire. You can save ONE metal album. Which one?", "", "Free metal radio while you decide: heavymusix.com"),
+    ("Gateway song", "What song got you into metal? Be honest, we won't judge... much.", "", "Old favorites and new blood: free metal radio, 24/7 on heavymusix.com"),
+    ("Best show this year", "Best band you saw live this year? Tell us the city too.", "metal-shows.html", "See who's coming to your city on heavymusix.com"),
+    ("Local legends", "Name a local band from your city that everyone should hear.", "bands.html", "Meet more bands you haven't heard yet on heavymusix.com"),
+    ("On repeat", "What's on repeat for you this week?", "", "Need something new? Free metal radio, 24/7 on heavymusix.com"),
+    ("Opening track", "Greatest opening track on a metal album, ever? Go.", "", "Crank it while you think: free metal radio on heavymusix.com"),
+    ("Most-worn shirt", "Which band shirt have you worn the most? Bonus points for holes.", "metal-shows.html", "Get the next one at the merch table: metal shows near you on heavymusix.com"),
+    ("Album cover", "Favorite metal album cover of all time?", "album-anniversaries.html", "See which classic albums have a big birthday this year on heavymusix.com"),
+    ("Loudest show", "Loudest show you've ever been to? Are your ears still ringing?", "metal-shows.html", "Find your next loud night on heavymusix.com"),
+    ("Dream lineup", "Build a 3-band dream bill. Who opens, who headlines?", "metal-shows.html", "See the real bills near you on heavymusix.com"),
+    ("Underrated", "Most underrated band in metal? Make your case.", "bands.html", "Find your next favorite band on heavymusix.com"),
+    ("Car or headphones", "Where does metal hit hardest: car, headphones, gym or the pit?", "gym.html", "For the gym crowd: a heavy workout mix, free on heavymusix.com"),        # learn
+    ("How did you find them?", "Think of the last new band you fell for. How did you find them: a friend, a show, a playlist, a video?", "bands.html", "Or find the next one here: heavymusix.com"),        # learn
+    ("The show you missed", "Ever find out a band played your town the day after? Who was it?", "metal-shows.html", "Never again: metal shows near you on heavymusix.com"),        # learn
+    ("What kills a station?", "What makes you turn off a metal station: too many ads, the same songs, too much talking?", "", "Try ours and tell us the truth: free metal radio, 24/7 on heavymusix.com"),        # learn
+    ("When do you press play?", "When do you play metal the most: morning coffee, work, the drive home, late at night?", "", "We're on for all of it. Free metal radio on heavymusix.com"),        # learn
+    ("One metal email a week", "If you got one metal email a week, what would you want in it: shows near you, new songs, or news?", "newsletter.html", "Ours is free and comes Tuesdays: heavymusix.com"),        # learn
 ]
 
 
 def _question(day, night=False):
-    pick = lambda d: (d.toordinal() // 7 * 3 + d.weekday()) % len(QUESTIONS)
-    i = pick(day)
-    if night:   # never one the afternoon posts ask within 5 days; nights walk through the list one at a time
-        near = {pick(day + datetime.timedelta(days=k)) for k in range(-5, 6) if (day + datetime.timedelta(days=k)).weekday() in (2, 4, 6)}
-        free = [j for j in range(len(QUESTIONS)) if j not in near]
-        i = free[day.toordinal() % len(free)]
-    big, text = QUESTIONS[i]
+    # One question a day at most (Tuesday can have two), so walking the list by date never repeats one within two weeks.
+    n = len(QUESTIONS)
+    i = (day.toordinal() + (n // 2 if not night and day.weekday() == 1 else 0)) % n
+    big, text, page, more = QUESTIONS[i]
     return {"kicker": "MetalHeads, tell us", "big": big, "body": text,
             "hook": "🤘 METALHEADS, TELL US 🤘", "text": text,
-            "ask": "Drop your answer below 👇", "page": "",
-            "more": "Crank HeavyMusix Radio while you think: free metal 24/7 at heavymusix.com",
+            "ask": "Drop your answer below 👇", "page": page, "more": more,
             "tags": TAGS + " #metalfamily #metalcommunity"}
 
 
