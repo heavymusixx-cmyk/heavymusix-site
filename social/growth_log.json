@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Band post queued Jan 13 evening: three questions to ask before paying for a write-up; ends on 'here, bands never pay'",
+  "why": "Heavy sent a paid-coverage ad with 261 sends and 47 comments: bands want this. We never sell coverage, so we help them judge the offers.",
+  "undo": "delete the Jan 13 evening entry in social/queue.json",
+  "check_next": "2027-01-16: sends, saves and comments vs. the Jan 5 band post"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Fan questions: 5 new ones that teach us something (how fans find bands, shows they missed, what makes them turn a station off, when they listen, what they want in an email), each question gets its own quiet plug and page, answers saved in social/fan_answers.json",
   "why": "Heavy's idea. Gateway song question: 2 replies, our best Threads post of those days (checked Dec 23).",
   "undo": "git revert this commit",
