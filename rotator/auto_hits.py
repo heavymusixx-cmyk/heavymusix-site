@@ -52,7 +52,7 @@ REVIEW_ONLY = {norm(b) for b in ("Slipknot", "Trivium", "Bullet For My Valentine
 REVIEW_MAX = 5
 # Titles that may cross Heavy's line (Dec 27, 2026: no Satan worship or Antichrist; horror, stories and questions are fine).
 # A title is never proof, so these are not refused: they go to his private review list instead of straight onto the radio.
-HOLD = __import__("re").compile(r"satan|lucifer|anti-?christ|\b666\b|baphomet|blasphem|\bchrist\b|\bjesus\b|crucif|\bunholy\b|black mass", __import__("re").I)
+HOLD = __import__("re").compile(r"satan|lucifer|anti-?christ|\b666\b|baphomet|blasphem|\bchrist\b|\bjesus\b|crucif|\bunholy\b|black mass|blasphem|godless|anti-?god|xenochrist|crosswhore|\bbaphomet\b", __import__("re").I)
 # Bands Heavy said yes to by name: their N most-played songs go straight onto the radio, first, all at once
 # (Heavy, Dec 26, 2026, on Trivium: "Add their best").
 HEAVY_OK = {"Trivium": 10}
