@@ -1,152 +1,173 @@
 {
- "updated": "2026-12-26 18:33 Arizona",
+ "updated": "2026-12-27 00:01 Arizona",
  "summary": {
-  "visitors_last_7_days": 136,
+  "visitors_last_7_days": 117,
   "listening_hours_last_7_days": 0,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 14
+    "now": 14,
+    "vs_7d": -5
    },
    "azmusix_visitors_yesterday": {
-    "now": 0
+    "now": 0,
+    "vs_7d": -1
    },
    "listeners_yesterday": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    },
    "listening_hours_yesterday": {
-    "now": 0.0
+    "now": 0.0,
+    "vs_7d": 0.0
    },
    "avg_listeners_now": {
-    "now": 0.0
+    "now": 0.0,
+    "vs_7d": 0.0
    },
    "instagram_followers": {
-    "now": 18
+    "now": 18,
+    "vs_7d": 1
    },
    "facebook_followers": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    },
    "threads_followers": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    },
    "youtube_subscribers": {
-    "now": 13
+    "now": 13,
+    "vs_7d": 8
    },
    "youtube_views": {
-    "now": 8191
+    "now": 8191,
+    "vs_7d": 6863
    },
    "youtube_radio_views": {
     "now": 4740
    },
    "email_subscribers": {
-    "now": 0
+    "now": 0,
+    "vs_7d": -2
    },
    "signup_clicks_yesterday": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    },
    "follow_opens_yesterday": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    },
    "song_shares_yesterday": {
-    "now": 0
+    "now": 0,
+    "vs_7d": 0
    }
   },
   "working_last_14_days": {
-   "platform:instagram": {
-    "posts": 19,
-    "views": 1267,
-    "interactions": 50,
-    "views_per_post": 66.7,
-    "interactions_per_post": 2.63
+   "platform:youtube": {
+    "posts": 18,
+    "views": 12261,
+    "interactions": 254,
+    "views_per_post": 681.2,
+    "interactions_per_post": 14.11
+   },
+   "type:history": {
+    "posts": 5,
+    "views": 1407,
+    "interactions": 18,
+    "views_per_post": 281.4,
+    "interactions_per_post": 3.6
    },
    "type:news": {
-    "posts": 53,
-    "views": 1228,
-    "interactions": 58,
-    "views_per_post": 23.2,
-    "interactions_per_post": 1.09
+    "posts": 64,
+    "views": 11813,
+    "interactions": 286,
+    "views_per_post": 184.6,
+    "interactions_per_post": 4.47
+   },
+   "platform:instagram": {
+    "posts": 19,
+    "views": 1316,
+    "interactions": 54,
+    "views_per_post": 69.3,
+    "interactions_per_post": 2.84
+   },
+   "type:shows": {
+    "posts": 17,
+    "views": 547,
+    "interactions": 19,
+    "views_per_post": 32.2,
+    "interactions_per_post": 1.12
    },
    "type:promo": {
-    "posts": 2,
-    "views": 39,
+    "posts": 4,
+    "views": 46,
     "interactions": 0,
-    "views_per_post": 19.5,
+    "views_per_post": 11.5,
     "interactions_per_post": 0.0
    },
    "type:email": {
-    "posts": 3,
-    "views": 38,
-    "interactions": 2,
-    "views_per_post": 12.7,
-    "interactions_per_post": 0.67
-   },
-   "type:shows": {
-    "posts": 15,
-    "views": 178,
-    "interactions": 8,
-    "views_per_post": 11.9,
-    "interactions_per_post": 0.53
+    "posts": 4,
+    "views": 46,
+    "interactions": 3,
+    "views_per_post": 11.5,
+    "interactions_per_post": 0.75
    },
    "platform:threads": {
     "posts": 30,
-    "views": 216,
+    "views": 231,
     "interactions": 2,
-    "views_per_post": 7.2,
+    "views_per_post": 7.7,
     "interactions_per_post": 0.07
-   },
-   "type:history": {
-    "posts": 4,
-    "views": 24,
-    "interactions": 0,
-    "views_per_post": 6.0,
-    "interactions_per_post": 0.0
-   },
-   "type:tips": {
-    "posts": 2,
-    "views": 5,
-    "interactions": 1,
-    "views_per_post": 2.5,
-    "interactions_per_post": 0.5
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 29,
+    "views": 56,
     "interactions": 17,
-    "views_per_post": 1.0,
+    "views_per_post": 1.9,
     "interactions_per_post": 0.57
+   },
+   "type:tips": {
+    "posts": 3,
+    "views": 5,
+    "interactions": 1,
+    "views_per_post": 1.7,
+    "interactions_per_post": 0.33
    }
   },
   "top_posts_last_14_days": [
    {
-    "platform": "instagram",
-    "views": 432,
-    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡ Bloodstain form",
-    "link": "https://www.instagram.com/reel/Dhas7feBCkw/"
+    "platform": "youtube",
+    "views": 1484,
+    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
+    "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
-    "platform": "instagram",
-    "views": 128,
-    "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡ Dave Murray was born on December 23",
-    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/"
+    "platform": "youtube",
+    "views": 1441,
+    "text": "Iron Maiden: Dave Murray turns 70",
+    "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
    {
-    "platform": "instagram",
-    "views": 126,
-    "text": "⚡ IRON MAIDEN WAS BORN ON CHRISTMAS DAY ⚡ Steve Harris formed Iron Maiden on Dec",
-    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/"
+    "platform": "youtube",
+    "views": 1383,
+    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
+    "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
-    "platform": "instagram",
-    "views": 123,
-    "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡ Iron Maiden released \"Bring You",
-    "link": "https://www.instagram.com/reel/DhVjYoTzpoK/"
+    "platform": "youtube",
+    "views": 1369,
+    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+    "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
    {
-    "platform": "instagram",
-    "views": 81,
-    "text": "🚨 METAL NEWS 🚨 Wacken Metal Battle USA sets its 2027 rounds: unsigned bands batt",
-    "link": "https://www.instagram.com/reel/DhS-g2vhBOq/"
+    "platform": "youtube",
+    "views": 1364,
+    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
+    "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    }
   ]
  },
@@ -255,6 +276,24 @@
   },
   {
    "date": "2026-12-26",
+   "visitors_yesterday": 14,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 0,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 18,
+   "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 13,
+   "youtube_views": 8191,
+   "youtube_radio_views": 4740,
+   "email_subscribers": 0,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-27",
    "visitors_yesterday": 14,
    "azmusix_visitors_yesterday": 0,
    "listeners_yesterday": 0,
