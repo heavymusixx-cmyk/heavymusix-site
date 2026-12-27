@@ -2,6 +2,14 @@
  {
   "date": "2026-12-27",
   "changed": [
+   "For bands and About: \"offensive, all welcome\" was no longer true under Heavy's music rule. Both pages now say what we welcome and what we don't play, in plain words"
+  ],
+  "why": "Heavy asked how we tell bands what we don't accept; bands should know before they send music",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-27",
+  "changed": [
    "Mercyful Fate's song and band page are back on the site (Heavy: keep both). The site hid any song ever put on the removal list, even a cancelled removal; fixed in scripts/show.py",
    "Gym playlist: 10 songs that left the radio swapped for 10 metal songs that are on it; the Dec 31 post no longer names Rammstein"
   ],
