@@ -39,7 +39,8 @@ jobs:
           case "${{ github.event.schedule == '40 8 27,28 12 *' && 'gym' || inputs.what }}" in
             look) python scripts/yt_setup.py --home ;;
             main) python scripts/yt_setup.py --main --apply ;;
-            gym) python scripts/yt_gym.py ;;
+            gym) python scripts/yt_setup.py --main --apply || true   # the new playlist name (Heavy, Dec 26, 2026), first in line after the limit resets
+                 python scripts/yt_gym.py ;;
             home) python scripts/yt_setup.py --home --apply ;;
             *) python rotator/list_playlist.py || true   # fresh song list first, so Fresh Adds really holds the newest songs
                python scripts/yt_setup.py --apply ;;
