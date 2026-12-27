@@ -273,5 +273,11 @@ var HISTORY = {
     {year: 1969, type: "Event", text: "\"Led Zeppelin II\" begins its run at No. 1 on the Billboard 200. It went on to spend seven weeks there in all, ahead of The Beatles and The Rolling Stones that Christmas.", band: "", source: "WRAT, iHeartRadio"},
     {year: 1975, type: "Event", text: "Queen score their first No. 1 album in the UK with \"A Night at the Opera\".", band: "", source: "WRAT, iHeartRadio"},
     {year: 1985, type: "Event", text: "Metallica finish recording their third album, \"Master of Puppets\". It became one of the most important metal albums ever made.", band: "metallica", source: "WRAT, iHeartRadio"}
+  ],
+  "12-28": [
+    {year: 1982, type: "Event", text: "Cliff Burton plays his first rehearsal with Metallica, at the El Cerrito house the band later called the MetalliMansion.", band: "metallica", source: "I Love Heavy Metal Radio, Ultimate Classic Rock"},
+    {year: 1986, type: "Born", text: "Parker Lundgren is born in Port Townsend, Washington. He played guitar in Queensrÿche for more than a decade, until 2021.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 2009, type: "Remembering", text: "Remembering Jimmy \"The Rev\" Sullivan, founding drummer of Avenged Sevenfold, who died at his home in Huntington Beach, California, at 28.", band: "avenged-sevenfold", source: "I Love Heavy Metal Radio, Blabbermouth"},
+    {year: 2015, type: "Remembering", text: "Remembering Lemmy Kilmister, founder, singer and bassist of Motörhead, who died at home in Los Angeles days after turning 70.", band: "motörhead", source: "I Love Heavy Metal Radio, Kerrang!"}
   ]
 };
