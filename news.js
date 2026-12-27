@@ -1175,17 +1175,6 @@ var NEWS = [
   },
   {
     date: "2026-11-23",
-    tag: "Arizona",
-    title: "Arizona metal this week: As I Lay Dying in Tucson Tuesday, Psycroptic in Mesa on Friday, plus Nervosa and Currents booked for 2027",
-    text: [
-      "Two strong club shows hit Arizona this week. As I Lay Dying play 191 Toole in Tucson on Tuesday, November 24, at 7:30 PM.",
-      "On Friday, November 27, Psycroptic headline The Rosetta Room in Mesa, with Inferi, Cognitive and Summoning The Lich on the bill. Metal Blade lists it as part of the band's North American headlining tour.",
-      "New for 2027: Nervosa play The Rosetta Room in Mesa on February 2, Boundaries come to Mesa's Nile Theater on March 5, and Currents play the Marquee Theatre in Tempe on March 9. Every date is on our Arizona shows list, with directions and venue phone numbers.",
-      "Source: Metal Blade Records, venue and ticket listings"
-    ]
-  },
-  {
-    date: "2026-11-23",
     tag: "Throwback",
     title: "On this day in metal: Black Sabbath release \"The Eternal Idol\" (1987)",
     text: [
@@ -1322,16 +1311,6 @@ var NEWS = [
       "Judas Priest keep growing their 2027 schedule. New shows include Welcome to Rockville in Daytona Beach, Florida on May 7, then Groningen in the Netherlands on June 22, Gothenburg on June 30, Uppsala on July 1, Riga on July 6, Gliwice in Poland on July 8, Burg Clam in Austria on July 10 and Istanbul on July 17.",
       "They join festival slots already on the books, including Boardwalk Rock in Ocean City, Maryland, Tons of Rock in Oslo, Copenhell, Tuska in Helsinki, Masters of Rock in Czechia and Release Festival in Athens. There is no Arizona date so far.",
       "Source: Ultimate Classic Rock"
-    ]
-  },
-  {
-    date: "2026-11-21",
-    tag: "Tours",
-    title: "As I Lay Dying book a 16-date European tour for spring 2027",
-    text: [
-      "Metalcore band As I Lay Dying will tour Europe from April 20 to May 16, 2027. The run opens at Matrix in Bochum, Germany and heads through Leipzig, Ostrava, Vienna, Bucharest, Sofia, Athens, Thessaloniki, Belgrade, Zagreb, Venice, Milan and Paris before closing at De Helling in Utrecht.",
-      "No support acts have been named yet. Tickets are on general sale now.",
-      "Source: Lambgoat"
     ]
   },
   {

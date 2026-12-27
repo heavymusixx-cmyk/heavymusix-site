@@ -100,6 +100,22 @@
    "status": "pending",
    "asked": "2026-12-26",
    "why": "Heavy, Dec 26, 2026: yes, take the band off"
+  },
+  {
+   "band": "Mercyful Fate",
+   "song": "Evil",
+   "v": "xvtBz3pnXD0",
+   "status": "pending",
+   "asked": "2026-12-26",
+   "why": "Heavy, Dec 26, 2026: both remove"
+  },
+  {
+   "band": "As I Lay Dying",
+   "song": "Relentless",
+   "v": "_SjDrTstAyQ",
+   "status": "pending",
+   "asked": "2026-12-26",
+   "why": "Heavy, Dec 26, 2026: both remove"
   }
  ],
  "blocked_bands": [
@@ -109,6 +125,14 @@
   },
   {
    "band": "Behemoth",
+   "asked": "2026-12-26"
+  },
+  {
+   "band": "Mercyful Fate",
+   "asked": "2026-12-26"
+  },
+  {
+   "band": "As I Lay Dying",
    "asked": "2026-12-26"
   }
  ]

@@ -20,7 +20,6 @@ var SHOWS = [
   {date:"2026-11-23", bands:"Big Ass Truck I.E., Chamber, Mugshot, Lie", venue:"Rosetta Room", city:"Mesa"},
   {date:"2026-11-23", bands:"Ladrones", venue:"Rebel Lounge", city:"Phoenix"},
   {date:"2026-11-24", bands:"A Killer's Confession, Dizasterpiece, Dead Things", venue:"The 44", city:"Glendale", age:"21+"},
-  {date:"2026-11-24", bands:"As I Lay Dying", venue:"191 Toole", city:"Tucson"},
   {date:"2026-11-27", bands:"Imminence, Dying Wish, Gaerea", venue:"The Van Buren", city:"Phoenix"},
   {date:"2026-11-27", bands:"Psycroptic, Inferi, Cognitive, Summoning The Lich", venue:"Rosetta Room", city:"Mesa"},
   {date:"2026-11-28", bands:"Ho99o9, N8NOFACE, Slay Squad", venue:"191 Toole", city:"Tucson"},
