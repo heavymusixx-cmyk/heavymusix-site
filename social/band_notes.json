@@ -355,6 +355,21 @@
    "slug": "angelus-apatrida",
    "checked": "2026-12-26",
    "why": "angelusapatrida.com about page shows no email; home page not reachable from here"
+  },
+  {
+   "band": "Incite",
+   "checked": "2026-12-26",
+   "why": "Instagram-only for us: their own site inciteaod.com is now a domain for sale; no published band email found (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
+  },
+  {
+   "band": "Archetypes Collide",
+   "checked": "2026-12-26",
+   "why": "archetypescollide.com has a contact page only (no address shown) and Bandcamp lists none (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
+  },
+  {
+   "band": "Goya",
+   "checked": "2026-12-26",
+   "why": "Bandcamp (marijuana.bandcamp.com) and Facebook show no email (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
   }
  ],
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",

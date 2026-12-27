@@ -15,6 +15,7 @@ Scheduled tasks were written at different times. Where your own instructions say
 - **Guest pitches:** on hold until Heavy says he is ready. Pitch the site.
 - **Pantera and Down:** play and are covered like any band; no content about Phil himself.
 - **Radio song check:** stopped. Don't send it or list it as his job.
+- **Instagram band notes: Heavy no longer sends them (Heavy, Dec 26, 2026: "You send").** Never put Instagram DMs for Heavy to paste in a report. Bands are reached by the robots only: email from the band's own published address (band-notes task, counts toward its 8). Instagram can't take robot first messages, so a band with no published email goes in "no_email" in social/band_notes.json and is retried when an address turns up. Incite, Archetypes Collide and Goya (drafted Dec 20-21) are there now.
 - **Never end a report with "say go" on growth work.** Do it, then tell him. Only his list waits: money, contracts, offers, partnerships, new accounts, songs and bands on the radio, a new look.
 - **Saving to GitHub:** another robot can save at the same second. Always pull and try again, up to 5 times (the headlines robot failed on Dec 26 because it tried once).
 - **Fix errors all the time (Heavy, Dec 26, 2026: "These errors you must fix all the time").** The robot check runs four times a day (5:47 AM, 10:47 AM, 2:47 PM, 9:47 PM Arizona). Any task or chat that finds a failed robot fixes the cause, looks for the same weak spot in the other robots, reruns it and confirms it passed before moving on.
