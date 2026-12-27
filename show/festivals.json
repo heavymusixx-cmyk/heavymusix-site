@@ -1,0 +1,726 @@
+{
+ "_about": "Metal festivals and cruises (Heavy, Dec 26, 2026: 'do we have a festival and cruise page that lists all festivals bands and links to their page on site or visa versa?'). Read by scripts/festivals_part.py.",
+ "_rules": [
+  "start/end from the festival's own site or two independent sources; empty when only a band's own date is known (the page then shows that date).",
+  "lineup = show/bands.json keys of bands on HeavyMusix Radio that BOTH a full lineup list and a second source name (or the festival's own site). A band's own tour date that matches 'match' is added by itself.",
+  "The nightly world-shows task works through this file: fills missing dates, adds lineup waves, adds new metal festivals and cruises. Never a festival tied to hate, never a pay-to-play one. No ticket links.",
+  "Being listed is free and never depends on a deal. Partnerships, tickets, booths and money are Heavy's."
+ ],
+ "festivals": [
+  {
+   "name": "70000 Tons of Metal",
+   "kind": "cruise",
+   "start": "2027-01-14",
+   "end": "2027-01-18",
+   "place": "Miami to Puerto Plata, Dominican Republic",
+   "match": "70000|70,000",
+   "lineup": [
+    "arch-enemy",
+    "exodus",
+    "forbidden",
+    "obscura",
+    "primal-fear",
+    "starkill"
+   ],
+   "src": [
+    "https://70000tons.com/home/",
+    "https://www.themetalverse.net/70000-tons-of-metal-2027-lineup/"
+   ]
+  },
+  {
+   "name": "Full Metal Cruise",
+   "kind": "cruise",
+   "start": "2027-08-30",
+   "end": "2027-09-09",
+   "place": "Hamburg and Kiel to Scandinavia (two parts)",
+   "match": "full metal cruise",
+   "lineup": [],
+   "src": [
+    "https://www.full-metal-cruise.com/en/full-metal-cruise-2027-der-vorverkauf-ist-eroeffnet/",
+    "https://www.festivalsunited.com/festivals/full-metal-cruise"
+   ]
+  },
+  {
+   "name": "Headbangers Boat",
+   "kind": "cruise",
+   "start": "2028-05-27",
+   "end": "2028-05-31",
+   "place": "Southampton, UK to La Coruña, Spain",
+   "match": "headbangers boat",
+   "lineup": [
+    "lamb-of-god",
+    "paleface-swiss",
+    "shadows-fall"
+   ],
+   "src": [
+    "https://www.headbangersboat.com/lineup/",
+    "https://rocknloadmag.com/lamb-of-gods-headbangers-boat-to-sail-from-the-uk-for-the-first-time/"
+   ]
+  },
+  {
+   "name": "ShipRocked",
+   "kind": "cruise",
+   "start": "2027-01-24",
+   "end": "2027-01-30",
+   "place": "Miami to Roatán and Cozumel",
+   "match": "shiprocked",
+   "lineup": [
+    "ice-nine-kills",
+    "uabb-tv"
+   ],
+   "src": [
+    "https://shiprocked.com/",
+    "https://www.knac.com/news/news/shiprocked-reveals-2027-band-lineup/",
+    "https://chaoszine.net/shiprocked-reveals-the-lineup-for-the-2027-edition/"
+   ]
+  },
+  {
+   "name": "Hellfest",
+   "kind": "festival",
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "place": "Clisson, France",
+   "match": "hellfest",
+   "lineup": [
+    "arch-enemy",
+    "blue-medusa",
+    "body-count",
+    "bullet-for-my-valentine",
+    "children-of-bodom",
+    "clutch",
+    "comeback-kid",
+    "converge",
+    "coroner",
+    "cradle-of-filth",
+    "cryptopsy",
+    "down",
+    "forbidden",
+    "gideon",
+    "gojira",
+    "judas-priest",
+    "killswitch-engage",
+    "kreator",
+    "metal-church",
+    "napalm-death",
+    "nile",
+    "overkill",
+    "poison-the-well",
+    "sanctuary",
+    "showing-teeth",
+    "symphony-x",
+    "venom",
+    "vio-lence",
+    "walls-of-jericho"
+   ],
+   "src": [
+    "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/93202-hellfest-2027-308-bands-for-the-20th-edition-full-lineup-by-day-and-stage",
+    "https://www.themetalverse.net/hellfest-2027-lineup/"
+   ]
+  },
+  {
+   "name": "Wacken Open Air",
+   "kind": "festival",
+   "start": "2027-07-28",
+   "end": "2027-07-31",
+   "place": "Wacken, Germany",
+   "match": "wacken",
+   "lineup": [
+    "dragonforce",
+    "five-finger-death-punch",
+    "fulci",
+    "jinjer",
+    "left-to-suffer",
+    "primal-fear"
+   ],
+   "src": [
+    "https://www.loudersound.com/news/limp-bizkit-killswitch-engage-slash-myles-kennedy-added-wacken-open-air-lineup-2027",
+    "https://themusicuniverse.com/wacken-open-air-reveals-full-2027-lineup/",
+    "https://www.impericon.com/fi/blogs/magazine/wacken-open-air-2027-limp-bizkit-killswitch-engage-left-to-suffer-and-more-announced"
+   ]
+  },
+  {
+   "name": "Sonic Temple",
+   "kind": "festival",
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "place": "Columbus, OH",
+   "match": "sonic temple",
+   "lineup": [
+    "after-the-burial",
+    "boundaries",
+    "bullet-for-my-valentine",
+    "castle-rat",
+    "clutch",
+    "empty-shell-casing",
+    "falling-in-reverse",
+    "fear-factory",
+    "iron-maiden",
+    "korn",
+    "mastodon",
+    "meshuggah",
+    "ministry",
+    "otep",
+    "peelingflesh",
+    "shadows-fall",
+    "showing-teeth",
+    "sylosis",
+    "testament",
+    "the-black-dahlia-murder"
+   ],
+   "src": [
+    "https://blabbermouth.net/news/iron-maiden-blink-182-falling-in-reverse-and-korn-among-nearly-150-artists-confirmed-for-2027-sonic-temple-art-music-festival",
+    "https://loudersound.com/bands-artists/music-festivals/korn-blink-182-iron-maiden-faith-no-more-turnstile-the-prodigy-and-more-confirmed-for-sonic-temple-festival-2027-as-full-lineup-is-revealed"
+   ]
+  },
+  {
+   "name": "Welcome to Rockville",
+   "kind": "festival",
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "place": "Daytona Beach, FL",
+   "match": "rockville",
+   "lineup": [
+    "korn",
+    "machine-head",
+    "meshuggah"
+   ],
+   "src": [
+    "https://loudwire.com/welcome-to-rockville-2027-lineup/",
+    "https://www.clickorlando.com/news/local/2026/10/29/welcome-to-rockville-2027-announces-full-lineup-major-festival-upgrades/"
+   ]
+  },
+  {
+   "name": "Milwaukee Metal Fest",
+   "kind": "festival",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "place": "Milwaukee, WI",
+   "match": "milwaukee metal",
+   "lineup": [
+    "archspire",
+    "dying-fetus",
+    "fear-factory",
+    "ingested",
+    "meshuggah",
+    "overkill",
+    "peelingflesh",
+    "protest-the-hero",
+    "shadows-fall",
+    "testament"
+   ],
+   "src": [
+    "https://therave.com/MetalFest",
+    "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement"
+   ]
+  },
+  {
+   "name": "Maryland Deathfest",
+   "kind": "festival",
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "place": "Baltimore, MD",
+   "match": "maryland deathfest",
+   "lineup": [
+    "obscura"
+   ],
+   "src": [
+    "https://lambgoat.com/news/53351/maryland-deathfest-2027-announces-initial-lineup/",
+    "https://music.mxdwn.com/2026/06/18/news/maryland-deathfest-announce-2027-lineup-featuring-enslaved-candlemass-exhumed-more/"
+   ]
+  },
+  {
+   "name": "Bloodstock Open Air",
+   "kind": "festival",
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "place": "Walton-on-Trent, UK",
+   "match": "bloodstock",
+   "lineup": [
+    "children-of-bodom",
+    "corrosion-of-conformity",
+    "decapitated",
+    "devildriver",
+    "fulci",
+    "mercyful-fate",
+    "sylosis",
+    "the-halo-effect"
+   ],
+   "src": [
+    "https://blabbermouth.net/news/mercyful-fate-electric-callboy-and-motionless-in-white-to-headline-2027-edition-of-u-k-s-bloodstock",
+    "https://www.kerrang.com/mercyful-fate-electric-callboy-and-motionless-in-white-lead-bloodstock-2027s-first-line-up-announcement"
+   ]
+  },
+  {
+   "name": "Graspop Metal Meeting",
+   "kind": "festival",
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "place": "Dessel, Belgium",
+   "match": "graspop",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Rock am Ring",
+   "kind": "festival",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "place": "Nürburg, Germany",
+   "match": "rock am ring",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Rock im Park",
+   "kind": "festival",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "place": "Nuremberg, Germany",
+   "match": "rock im park",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Sweden Rock Festival",
+   "kind": "festival",
+   "start": "2027-06-09",
+   "end": "2027-06-12",
+   "place": "Sölvesborg, Sweden",
+   "match": "sweden rock",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Download Festival",
+   "kind": "festival",
+   "start": "2027-06-09",
+   "end": "2027-06-13",
+   "place": "Donington Park, UK",
+   "match": "^download festival",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Copenhell",
+   "kind": "festival",
+   "start": "2027-06-23",
+   "end": "2027-06-26",
+   "place": "Copenhagen, Denmark",
+   "match": "copenhell",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Resurrection Fest",
+   "kind": "festival",
+   "start": "2027-06-30",
+   "end": "2027-07-03",
+   "place": "Viveiro, Spain",
+   "match": "resurrection fest",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Brutal Assault",
+   "kind": "festival",
+   "start": "2027-08-04",
+   "end": "2027-08-07",
+   "place": "Jaroměř, Czech Republic",
+   "match": "brutal assault",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Alcatraz Festival",
+   "kind": "festival",
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "place": "Kortrijk, Belgium",
+   "match": "alcatraz festival",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Summer Breeze Open Air",
+   "kind": "festival",
+   "start": "2027-08-18",
+   "end": "2027-08-21",
+   "place": "Dinkelsbühl, Germany",
+   "match": "summer breeze",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Nova Rock",
+   "kind": "festival",
+   "start": "2027-06-09",
+   "end": "2027-06-12",
+   "place": "Nickelsdorf, Austria",
+   "match": "nova rock",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "bands' own tour dates, Jun 9 and Jun 12"
+   ]
+  },
+  {
+   "name": "Dynamo Metalfest",
+   "kind": "festival",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "place": "Eindhoven, Netherlands",
+   "match": "dynamo metalfest",
+   "lineup": [],
+   "src": [
+    "https://loadedradio.com/metal-festivals-2027-guide/",
+    "bands' own tour dates, festival Aug 13-15"
+   ]
+  },
+  {
+   "name": "Boardwalk Rock",
+   "kind": "festival",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "place": "Ocean City, MD",
+   "match": "boardwalk rock",
+   "lineup": [],
+   "src": [
+    "https://loadedradio.com/metal-festivals-2027-guide/",
+    "bands' own tour dates, May 14 and 16"
+   ]
+  },
+  {
+   "name": "Tuska Festival",
+   "kind": "festival",
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "place": "Helsinki, Finland",
+   "match": "tuska",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "bands' own tour dates, Jul 3"
+   ]
+  },
+  {
+   "name": "Mystic Festival",
+   "kind": "festival",
+   "start": "2027-06-10",
+   "end": "2027-06-12",
+   "place": "Gdańsk, Poland",
+   "match": "mystic festival",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates, festival Jun 10-12"
+   ]
+  },
+  {
+   "name": "Reload Festival",
+   "kind": "festival",
+   "start": "2027-08-12",
+   "end": "2027-08-14",
+   "place": "Sulingen, Germany",
+   "match": "reload festival",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates, festival Aug 12-14"
+   ]
+  },
+  {
+   "name": "Tolminator",
+   "kind": "festival",
+   "start": "2027-07-28",
+   "end": "2027-08-01",
+   "place": "Tolmin, Slovenia",
+   "match": "tolminator",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Area 53 Festival",
+   "kind": "festival",
+   "start": "2027-07-15",
+   "end": "2027-07-17",
+   "place": "Leoben, Austria",
+   "match": "area 53",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Mangualde HardMetalFest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Mangualde, Portugal",
+   "match": "hardmetalfest",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Froth & Fury Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Adelaide, Australia",
+   "match": "froth & fury",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Drachten Deathfest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Drachten, Netherlands",
+   "match": "drachten deathfest",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "WinteRock Fest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Bonneville, France",
+   "match": "winterock",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Bucharest Deathfest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Bucharest, Romania",
+   "match": "bucharest deathfest",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Hell's Heroes",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Houston, TX",
+   "match": "hell's heroes",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Inferno Metal Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Oslo, Norway",
+   "match": "inferno metal",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Panamá Metal Fest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Panama City, Panama",
+   "match": "panam. metal fest",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Uprising Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Wolverhampton, UK",
+   "match": "uprising festival",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Decibel Metal & Beer Fest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Philadelphia, PA",
+   "match": "decibel metal",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Northwest Terror Fest",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Seattle, WA",
+   "match": "northwest terror",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Incineration Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "London, UK",
+   "match": "incineration",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Freak Valley Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Netphen, Germany",
+   "match": "freak valley",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Slam Dunk Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Leeds and Hatfield, UK",
+   "match": "slam dunk",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Greenfield Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Interlaken, Switzerland",
+   "match": "greenfield",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Hills of Rock",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Plovdiv, Bulgaria",
+   "match": "hills of rock",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "ARTmania Festival",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Sibiu, Romania",
+   "match": "artmania",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Leyendas del Rock",
+   "kind": "festival",
+   "start": "",
+   "end": "",
+   "place": "Villena, Spain",
+   "match": "leyendas del rock",
+   "lineup": [],
+   "src": [
+    "bands' own tour dates"
+   ]
+  },
+  {
+   "name": "Inkcarceration",
+   "kind": "festival",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "place": "Mansfield, OH",
+   "match": "inkcarceration",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  },
+  {
+   "name": "Rocklahoma",
+   "kind": "festival",
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "place": "Pryor, OK",
+   "match": "rocklahoma",
+   "lineup": [],
+   "src": [
+    "https://www.themetalverse.net/rock-metal-festivals-2027/",
+    "https://loadedradio.com/metal-festivals-2027-guide/"
+   ]
+  }
+ ]
+}

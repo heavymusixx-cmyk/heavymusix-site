@@ -566,6 +566,8 @@ def world_venue_html(venue, place, show):
             f'<a class="vdir" href="{maps}" target="_blank" rel="noopener" aria-label="Find {esc(venue)} on the map (opens Google Maps in a new tab)">&#10148;&#xFE0E; Map</a>{cal}</span></details>')
 
 
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "festivals_part.py"), encoding="utf-8").read())   # festivals and cruises (Heavy, Dec 26, 2026)
+
 for key, b in bands.items():
     songs = [s for s in catalog if s.get("b") == key]
     if not songs:
@@ -683,7 +685,7 @@ for key, b in bands.items():
   </div></section>
 {GOTBAND}
 <section><div class="wrap">
-  {tour_html}
+  {tour_html}{fest_line(key)}
   {disc_html}
   {('<h2 class="sub">' + esc(b['name']) + ' in the news</h2><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[:3]) + '</ul>' + (('<details class="morebox"><summary>More ' + esc(b['name']) + ' news</summary><ul class="morenews">' + ''.join(f'<li><a href="news/{slug_of(m)}.html">{esc(m["title"])}</a><span class="wsrc">{fmt_date(m["date"])}</span></li>' for m in story_bands.get(key, [])[3:8]) + '</ul></details>') if len(story_bands.get(key, [])) > 3 else '')) if story_bands.get(key) else ''}
   {hist_html}
@@ -1120,6 +1122,7 @@ def _year_page(yr):
 
 
 _year_page(2026)
+_fest_pages()
 
 # ---------------------------------------------------------------- song share cards
 # Owner, Dec 10, 2026: a shared song link shows the band and song in the text-message preview.

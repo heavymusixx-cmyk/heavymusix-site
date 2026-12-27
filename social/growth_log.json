@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Festival and cruise pages with a Play button each; one friendly note a day to a festival from Dec 27, 70000 Tons first (sails Jan 14); post Jan 10",
+  "why": "Heavy: 'How do we use it to partner up with the festivals'",
+  "undo": "see site_log.json",
+  "check_next": "2027-01-26: festivals that answered or shared, visits to metal-festivals pages"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Collab invites upgraded: Band of the Week's Thursday Reel invites that band, a Jan 31 Reel invites all four, up to 5 per post, and we now record who accepts",
   "why": "Heavy: 'that share idea. How do we use it wisely'. A shared post reaches the followers of every account on it. The five invites so far had nobody checking them.",
   "undo": "git revert this commit",

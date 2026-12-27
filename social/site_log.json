@@ -2,6 +2,17 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "metal-festivals.html: 45 festivals and 4 cruises, 2027 and forward, with a city, country, festival and band search",
+   "12 festival pages with a Play button for that festival's bands (metal-festivals/)",
+   "83 band pages now list the band's festivals and cruises",
+   "'Festivals and cruises' in the menu and on the shows page"
+  ],
+  "why": "Heavy asked for it. Good for fans (find it, hear it), bands (heard before the show), us (something every festival can share; a page people search for by name). Number: visits and plays on festival pages from 0; check Jan 26, 2027.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "submit.html: 35-second video 'What a band gets', above the written list",
    "about.html and the home page's 'Why MetalHeads love it here' card: 33-second video for fans",
    "radio.js: a page video stops the radio and the radio stops a page video"

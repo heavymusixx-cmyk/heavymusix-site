@@ -306,6 +306,13 @@
  ],
  "targets": [
   {
+   "outlet": "Metal festivals and cruises with a page on our site (metal-festivals/)",
+   "type": "festival",
+   "contact": "find each one's own published press, media or marketing contact",
+   "angle": "GIVE FIRST (Heavy, Dec 26, 2026: 'How do we use it to partner up with the festivals'): one festival a day, counted in the 3 venue notes, working down festival_queue. Tell them: your bands have a free 'hear the bands' page on HeavyMusix, fans press one button and warm up for your festival, it costs nothing. Ask for ONE thing: a share or a link to it, and to send us lineup updates so it stays right. Link the festival's own page with ?ref=<festival>. Real numbers from today's build only; say we are new and small.",
+   "notes": "One note per festival, plus one follow-up. If they answer well: say yes to swapping news and shares; anything about tickets, giveaways, passes, press accreditation in a person's name, booths, stages, sponsorship, money or a signed partnership goes to Heavy first with a short recommendation. Never offer Heavy as a guest or in person. Remove from festival_queue when written to or ruled out."
+  },
+  {
    "outlet": "Venues worldwide with 3+ upcoming metal shows on our city pages",
    "type": "venue",
    "contact": "find each venue's own published contact",
@@ -575,5 +582,17 @@
   "Reverb | Reading, PA | 3 shows",
   "The Rave | Milwaukee, WI | 3 shows",
   "Mohegan Sun Arena | Uncasville, CT | 3 shows"
+ ],
+ "festival_queue": [
+  "70000 Tons of Metal | 70000-tons-of-metal | sails Jan 14, write first",
+  "Milwaukee Metal Fest | milwaukee-metal-fest | May 14",
+  "Welcome to Rockville | welcome-to-rockville | May 6",
+  "Sonic Temple | sonic-temple | May 13 (same promoter as Rockville: one note for both)",
+  "Mystic Festival | mystic-festival | Jun 10",
+  "Sweden Rock Festival | sweden-rock-festival | Jun 9",
+  "Hellfest | hellfest | Jun 17",
+  "Graspop Metal Meeting | graspop-metal-meeting | Jun 17",
+  "Bloodstock Open Air | bloodstock-open-air | Aug 5",
+  "Wacken Open Air | wacken-open-air | Jul 28"
  ]
 }
