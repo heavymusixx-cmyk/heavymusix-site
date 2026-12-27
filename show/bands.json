@@ -51855,34 +51855,197 @@
   "name": "Eternity's End",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Germany",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Eternity's End is the German power metal war machine guitarist Christian Muenzner launched in 2014, a crew of hired-gun shredders who play like their lives depend on it. The debut The Fire Within landed in 2016 with Ian Parry on vocals, then Unyielding (2018) and Embers of War (2021) pushed the speed and the solos even harder. After a five-year wait, Titanblood arrived in November 2026 with new singer Mike Livas and keyboardist Jimmy Pitts back in the fold. Think sword-and-sorcery epics played with the precision of a tech-death band: Muenzner and Justin Hombach trading leads, Hannes Grossmann pounding underneath, and choruses built for fists in the air.",
+  "songs": 1,
+  "country_checked": "2026-12-27",
+  "albums": [
+   {
+    "t": "The Fire Within",
+    "y": 2016,
+    "m": [
+     {
+      "n": "Ian Parry",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Muenzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Pitts",
+      "r": "keyboards"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Unyielding",
+    "y": 2018,
+    "m": [
+     {
+      "n": "Iuri Sanson",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Muenzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Phil Tougas",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Pitts",
+      "r": "keyboards"
+     },
+     {
+      "n": "Mike LePond",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
+   },
+   {
+    "t": "Embers of War",
+    "y": 2021,
+    "rd": "2021-11-26",
+    "top": true,
+    "m_tried": "2026-12-27"
+   },
+   {
+    "t": "Titanblood",
+    "y": 2026,
+    "rd": "2026-11-06",
+    "top": true,
+    "m": [
+     {
+      "n": "Mike Livas",
+      "r": "vocals"
+     },
+     {
+      "n": "Christian Muenzner",
+      "r": "guitar"
+     },
+     {
+      "n": "Justin Hombach",
+      "r": "guitar"
+     },
+     {
+      "n": "Jimmy Pitts",
+      "r": "keyboards"
+     },
+     {
+      "n": "Linus Klausenitzer",
+      "r": "bass"
+     },
+     {
+      "n": "Hannes Grossmann",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-27",
+  "official_tried": "2026-12-27"
  },
  "riffobia": {
-  "name": "RIFFOBIA",
-  "city": "",
+  "name": "Riffobia",
+  "city": "Trikala",
   "region": "",
-  "country": "",
+  "country": "Greece",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Riffobia have been tearing up Trikala, in the heart of Greece, since 2004, and they play thrash the old way: fast, loud and straight to the throat. After years of demos, the four-piece dropped its debut Laws of Devastation in 2013 and followed it with Death From Above in 2016. The self-titled third album hit in March 2023 through Floga Records, with Chris Ntelis barking over Dimitris Kontogiannis' razor riffs and the rhythm section of Achilleas Theoktistou and Michalis Zounarakis. No frills, no ballads, just whiplash riffs and pit-starting speed from a band that has kept the Greek thrash flame burning for two decades.",
+  "songs": 1,
+  "country_checked": "2026-12-27",
+  "albums": [
+   {
+    "t": "Laws of Devastation",
+    "y": 2013,
+    "m_tried": "2026-12-27"
+   },
+   {
+    "t": "Death From Above",
+    "y": 2016,
+    "m_tried": "2026-12-27"
+   },
+   {
+    "t": "Riffobia",
+    "y": 2023,
+    "rd": "2023-03-13",
+    "top": true,
+    "m": [
+     {
+      "n": "Chris Ntelis",
+      "r": "vocals"
+     },
+     {
+      "n": "Dimitris Kontogiannis",
+      "r": "guitar"
+     },
+     {
+      "n": "Achilleas Theoktistou",
+      "r": "bass"
+     },
+     {
+      "n": "Michalis Zounarakis",
+      "r": "drums"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-27",
+  "official_tried": "2026-12-27"
  },
  "halvar-thrash": {
-  "name": "Halvar.Thrash",
-  "city": "",
+  "name": "Halvar",
+  "city": "Cape Town",
   "region": "",
-  "country": "",
+  "country": "South Africa",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Halvar are Cape Town's thrash crew, a four-piece that brings high-octane, sweat-soaked shows to the South African scene. They self-released their debut Welcome to Reality in 2018, joined MMD Records for Ancestral Communication in 2020 and the EP Baptised in Blasphemy in 2021, then cranked out the single Back for Blood in 2022. Third album State of the Nation followed in November 2023, aiming its riffs at corruption, greed and power grabs back home. Daniel Louw handles guitar and vocals with drummer Dolf Lombard driving the charge: fast riffs, shouted hooks and solos that rip.",
+  "songs": 1,
+  "country_checked": "2026-12-27",
+  "albums": [
+   {
+    "t": "Welcome to Reality",
+    "y": 2018,
+    "m_tried": "2026-12-27"
+   },
+   {
+    "t": "Ancestral Communication",
+    "y": 2020,
+    "m_tried": "2026-12-27"
+   },
+   {
+    "t": "State of the Nation",
+    "y": 2023,
+    "top": true,
+    "m_tried": "2026-12-27"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-27",
+  "official_tried": "2026-12-27"
  },
  "wwe": {
   "name": "WWE",
