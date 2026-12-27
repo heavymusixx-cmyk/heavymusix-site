@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Second Instagram slides post, Jan 14: 'A booker says yes tonight. Is your band ready?' ending with 'send this to the bandmate who has all the files'",
+  "why": "Heavy sent @disc.live's slides: 99 sends against 195 likes. Useful band advice gets passed on",
+  "undo": "remove the Jan 14 entry in social/queue.json",
+  "check_next": "2027-01-18: sends and saves on Jan 14 vs. Jan 5. The better ending goes on the next one"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Instagram can now get swipe-through slides; the Jan 5 band post is the first (7 slides)",
   "why": "The two most shared posts Heavy sent were slides",
   "undo": "take \"slides\" out of the queue entry",
