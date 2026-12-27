@@ -383,9 +383,14 @@ try:
     _lc = json.load(open("show/lyrics_checked.json", encoding="utf-8")).get("songs", {})
     _cat = json.load(open("show/catalog.json", encoding="utf-8"))
     try:
-        _added = {o["v"]: o.get("added", "") for o in json.load(open("rotator/playlist_items.json", encoding="utf-8")).get("songs", [])}
+        _pl = json.load(open("rotator/playlist_items.json", encoding="utf-8")).get("songs", [])
+        _added = {o["v"]: o.get("added", "") for o in _pl}
     except Exception:
-        _added = {}
+        _pl, _added = [], {}
+    # The YouTube playlist also holds songs the site can't play (site_ok false); they need the lyrics check too (Dec 27, 2026).
+    _rq = {x.get("v") for x in json.load(open("rotator/remove_queue.json", encoding="utf-8")).get("songs", []) if x.get("status") != "cancelled"}
+    _have = {s["v"] for s in _cat}
+    _cat = _cat + [{"v": o["v"], "n": o.get("c", "").replace(" - Topic", ""), "t": o.get("t", "")} for o in _pl if o["v"] not in _have and o["v"] not in _rq]
     _late = [s for s in _cat if s["v"] not in _lc and
              (not _added.get(s["v"]) or (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days > 2)]
     _ask = [v for v in _lc.values() if v.get("verdict") == "ask"]
