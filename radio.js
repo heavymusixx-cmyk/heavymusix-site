@@ -546,12 +546,16 @@
   var BANDS = {};   // band key -> {country, ...} from show/bands.json, for the country in the scroll
   shared('bands.json')
     .then(function(d){ BANDS = d || {}; refreshNow(); }).catch(function(){});
+  function cleanWords(t){   // "Wrong One to Fuck With" -> "Wrong One to F*** With", "Clusterfuck" -> "ClusterF***"-style (also scripts/show.py clean_words)
+    return String(t).replace(/(mother)?(fuck|shit|cunt|bitch)/gi, function(w){ return w.charAt(0) + w.slice(1).replace(/[a-z]/gi, '*'); });
+  }
   function songLine(id, fallback){   // Band - Song (Year) - Country
     id = songId(id);
     var s = SONGS[id], i = INFO[id] || {};
     var title = s ? s.t.replace(/\s*[\(\[][^\)\]]*(remaster|official|video|audio|lyric|visuali[sz]er|\bhd\b|4k|explicit)[^\)\]]*[\)\]]/gi, '').trim() : '';
     var text = s ? s.n + ' \u00b7 ' + (title || s.t) : (fallback || '');   // owner, Dec 22, 2026 (Style C): band, song and year, "Jinjer · Pisces (2016)"
     if (!text) return '';
+    text = cleanWords(text);   // Heavy, Dec 27, 2026: swear words starred out on the scroll; the music plays as the band made it
     if (s && i.y && i.ok) text += ' (' + i.y + ')';   // year only once checked on a second source ("ok": true), same rule as band pages
     return text;
   }

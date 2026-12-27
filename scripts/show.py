@@ -69,7 +69,13 @@ def clean_song(title, band):
     if m:   # BAND "Song" 03 - LABEL Album Stream
         t = m.group(1)
     t = re.sub(r"\s*-\s*[^-]*\b(album stream|full album|official stream)\b.*$", "", t, flags=re.I)
-    return t.strip() or title
+    return clean_words(t.strip() or title)
+
+
+def clean_words(t):
+    """Swear words starred out wherever a song title shows on the site (Heavy, Dec 27, 2026: "Great idea on the scroll").
+    The song itself plays as the band made it; also cleanWords() in radio.js."""
+    return re.sub(r"(?:mother)?(?:fuck|shit|cunt|bitch)", lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), t, flags=re.I)
 
 
 def band_for(title, channel):
