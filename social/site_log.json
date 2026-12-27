@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-27",
+  "changed": [
+   "Playlist reshuffle: at most 100 YouTube changes a day (was 130), adds and removals included. Frees 1,500 of the 10,000 daily points (.github/workflows/playlist-rotator.yml)"
+  ],
+  "why": "The daily YouTube limit ran out on Dec 27: 25 song removals and the comment check were blocked. Number: days the limit runs out, should be 0. Check Jan 10, 2027; if it still runs out, prepare Google's quota extension form for Heavy. Cost: band spacing catches up more slowly",
+  "undo": "put 130 back in place of 100 in playlist-rotator.yml"
+ },
+ {
+  "date": "2026-12-27",
   "by": "Auditor",
   "changed": [
    "Fan questions: the 1:41 PM and 8:41 PM questions no longer start from the same place (plan had 'Local legends' 3 days running, 'Opening track' 2 nights running); night promo offset 3 -> 6 so it never repeats the 11:41 AM promo 3 days later (scripts/social_plan.py)",
