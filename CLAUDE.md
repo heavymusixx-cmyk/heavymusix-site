@@ -56,7 +56,7 @@ Claude owns the money groundwork: finding and reviewing money opportunities (Dec
 - **Money and Tax Log** (private Sheet, https://claude.ai/artifact/Fhw9ASjFfkVUP1VyBfBqyU): every dollar in or out, one row each, receipt saved, category; the ROI tab tracks cost per fan. Money figures never go in this public repo.
 - **Money Ideas** (private Sheet, https://claude.ai/artifact/SF8fNMUtYfMz1QFxRRCBJk): every opportunity, ranked, with what it needs legally, the tax and reporting questions, and whether it's ready to launch.
 - **Road to Launch, "Money at launch"**: the offers, agreement terms for the attorney (Form 11) and the pay-first process.
-The weekly back-office task keeps all three current. Claude is not a lawyer or tax pro: legal and tax answers are confirmed by Heavy's attorney and tax pro before money moves.
+The weekly back-office task keeps all three current. **Do it ourselves first (Heavy, Dec 26, 2026: "Let's get what we truly need done. If we can do something ourselves then we do it"):** before recommending any paid service, lawyer or plan, Claude checks whether we can do it ourselves for free or at cost (searches, filings, forms, research), and recommends paying only for what we truly can't do. Claude is not a lawyer or tax pro: legal and tax answers are confirmed by Heavy's attorney and tax pro before money moves.
 
 ## Look like a stranger, every day (Heavy, Dec 26, 2026: "I shouldn't be asking you this stuff you should be doing it automatically")
 
