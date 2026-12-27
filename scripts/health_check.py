@@ -308,7 +308,7 @@ except (FileNotFoundError, ValueError):
 try:
     _dq = max(x["date"] for x in json.load(open("social/daily_questions.json", encoding="utf-8")))
     _gap = (datetime.date.today() - datetime.date.fromisoformat(_dq)).days
-    if _gap > 2:
+    if _gap > 1:   # Dec 27, 2026: one missed day is a fault (was 2)
         problems.append(f"The daily growth questions were last answered on {_dq}. The daily growth task was skipped or stopped: run it and see why.")
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/daily_questions.json is missing or broken: the daily growth questions are not being answered.")
