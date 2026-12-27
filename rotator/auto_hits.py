@@ -50,7 +50,7 @@ BIG_BANDS = [  # well-known metal bands fans come in for (Heavy, Dec 24, 2026: "
     "Trivium", "Bullet For My Valentine", "Killswitch Engage", "Rob Zombie", "White Zombie", "Deftones",
     "Testament", "Exodus", "Kreator", "Arch Enemy", "In Flames", "Amon Amarth", "Opeth", "Ministry",
     "Fear Factory", "Children Of Bodom", "Nightwish", "Cannibal Corpse", "Death", "King Diamond",
-    "Mercyful Fate", "Venom", "Overkill", "Accept", "Saxon", "Pantera", "Down",   # Pantera and Down: Heavy, Dec 24, 2026
+    "Venom", "Overkill", "Accept", "Saxon", "Pantera", "Down",   # Pantera and Down: Heavy, Dec 24, 2026
 ]
 
 HITS_FILE = os.path.join(HERE, "hits_playlist.txt")

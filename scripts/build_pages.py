@@ -335,7 +335,7 @@ def clean_bill(bill):
 
 
 news = js_data("news.js", "NEWS")
-_nhw = [n["title"] for n in news if any(_nh(w) in NOT_HERE for w in re.findall(r"[^\s,;:'’\"“”().]+", n["title"]))]
+_nhw = [n["title"] for n in news if any(_nh(n["title"]).startswith(b) for b in NOT_HERE if len(b) > 3)]   # a story ABOUT the band; a tour of ours that names one is fine
 if _nhw:
     print("WARNING: a story names a band we don't cover (rotator/not_here.json):", _nhw[:5])
 # Faster home page (owner, Dec 7, 2026): news-latest.js carries only the newest 40 stories plus the same helper
