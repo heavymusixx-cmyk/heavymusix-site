@@ -10,6 +10,11 @@ for _x in catalog:
         _f_songs.setdefault(_x["b"], []).append(_x)
 
 
+def _f_plain(s):
+    import unicodedata
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower() or s.lower()
+
+
 def _f_slug(s):
     import unicodedata
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace("'", "")).strip("-")
@@ -27,13 +32,16 @@ def _f_when(f):
     return f"{a:%B} {a.day}-{b.day}, {b.year}" if a.month == b.month else f"{a:%B} {a.day} to {b:%B} {b.day}, {b.year}"
 
 
-for _f in load_json("show/festivals.json", {"festivals": []})["festivals"]:
+_f_all = load_json("show/festivals.json", {"festivals": []})
+_f_skip = set(_f_all.get("skip_names", []))
+for _f in _f_all["festivals"]:
     _rx = re.compile(_f["match"], re.I)
     _days = {}
     for _k, _b in bands.items():
         for _t in _b.get("tour") or []:
             if _t.get("d", "") >= TODAY.isoformat() and _rx.search(_t.get("venue", "")):
                 _days[_k] = min(_t["d"], _days.get(_k, "9"))
+    _days.update({k: d for k, d in (_f.get("when") or {}).items() if k in bands})   # a band on its own day, such as a pre-party
     _last = _f.get("end") or (max(_days.values()) if _days else "")
     if not _last or _last < TODAY.isoformat():
         continue
@@ -41,7 +49,9 @@ for _f in load_json("show/festivals.json", {"festivals": []})["festivals"]:
     _pl = _f["place"]
     _tail = _pl.rsplit(",", 1)[-1].strip()
     _country = "At sea" if _f["kind"] == "cruise" else "United States" if re.fullmatch(r"[A-Z]{2}", _tail) and _tail != "UK" else {"UK": "United Kingdom"}.get(_tail, _tail)
-    FESTS.append({**_f, "days": _days, "slug": _f_slug(_f["name"]), "country": _country,
+    _ours = {re.sub(r"[^a-z0-9]+", "", _f_plain(bands[k]["name"])) for k in _ks}
+    _also = [n for n in dict.fromkeys(_f.get("bill") or []) if re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _ours and re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _f_skip]   # the rest of the announced bill: searchable, no page or Play
+    FESTS.append({**_f, "also": sorted(_also, key=str.lower), "days": _days, "slug": _f_slug(_f["name"]), "country": _country,
                   "sort": _f.get("start") or min(_days.values()), "bands": sorted(_ks, key=lambda k: (-len(_f_songs.get(k, [])), bands[k]["name"].lower()))})
 FESTS.sort(key=lambda f: f["sort"])
 for _f in FESTS:
@@ -69,10 +79,16 @@ def _f_play(f):
             f'&#9654;&#xFE0E; Play {len(ids)} song{"s" if len(ids) != 1 else ""} from {esc(f["name"])} bands</button></div>')
 
 
+def _f_also(f):
+    if not f["also"]:
+        return ""
+    return f'<p class="falso"><strong>{"Also on the bill" if f["bands"] else "On the bill"}:</strong> {esc(", ".join(f["also"]))}</p>'
+
+
 def _f_bands(f):
     return '<ul class="fb">' + "".join(
         f'<li><a href="bands/{esc(k)}.html">{esc(bands[k]["name"])}</a>' + (f' <span class="muted">{esc(datetime.date.fromisoformat(f["days"][k]).strftime("%b %-d"))}</span>' if k in f["days"] else "") + "</li>"
-        for k in sorted(f["bands"], key=lambda k: bands[k]["name"].lower())) + "</ul>"
+        for k in sorted(f["bands"], key=lambda k: bands[k]["name"].lower())) + "</ul>" + _f_also(f)
 
 
 def _f_save(f, cls="ms-star"):
@@ -87,7 +103,7 @@ def _f_save(f, cls="ms-star"):
 F_CSS = """<style>.festrow{display:flex;align-items:flex-start;gap:8px;min-width:0}.festrow[hidden]{display:none}.festrow>.fest{flex:1 1 auto;min-width:0}
 .festrow>.ms-star,.fhits .ms-star{position:static;flex:none;margin:12px 0 0}.fhits{list-style:none;margin:10px 0 0;padding:0;max-width:740px}
 .fhits li{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;border-bottom:1px solid #4a443d;padding:4px 0 12px}.fhits li>span{padding-top:12px;min-width:0}.fhits a{display:inline-block;padding:4px 0;font-weight:700}
-.fhits .muted{display:block}.fband{margin:22px 0 0}.fband h2{font-size:26px !important;margin:0 0 10px}.fband .btns{margin:12px 0 0}.fb{list-style:none;margin:10px 0 0;padding:0;columns:14rem;column-gap:1.5rem}.fb li{break-inside:avoid}.fb a{display:inline-block;padding:9px 0}
+.fhits .muted{display:block}.falso{margin:14px 0 0;line-height:1.6}.fband{margin:22px 0 0}.fband h2{font-size:26px !important;margin:0 0 10px}.fband .btns{margin:12px 0 0}.fb{list-style:none;margin:10px 0 0;padding:0;columns:14rem;column-gap:1.5rem}.fb li{break-inside:avoid}.fb a{display:inline-block;padding:9px 0}
 .ffind{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 0;max-width:740px}.ffind label{flex:1 1 240px;min-width:0;font:700 16px/1.3 "Archivo",sans-serif}
 .ffind input,.ffind select{display:block;width:100%;min-height:50px;margin-top:6px;padding:8px 12px;font-size:18px;border:1px solid #8a8378;border-radius:0;background:#0b0a0a;color:#f4ecdc;color-scheme:dark}
 .ffind input:focus-visible,.ffind select:focus-visible{outline:2px solid #fff;outline-offset:2px}</style>"""
@@ -100,7 +116,7 @@ F_STATES = {"OH": "Ohio", "FL": "Florida", "WI": "Wisconsin", "MD": "Maryland", 
 def _fest_pages():
     os.makedirs("metal-festivals", exist_ok=True)
     keep = set()
-    note = '<p class="muted small">Bands listed here play on HeavyMusix Radio; the full bill is bigger. Dates and bands come from the bands and festivals and are checked before they go up. Always confirm with the festival before you book.</p>'
+    note = '<p class="muted small">Bands with a link play on HeavyMusix Radio. Lineups keep growing, so more bands may be added. Dates and bands come from the bands and festivals and are checked before they go up. Always confirm with the festival before you book.</p>'
     for f in FESTS:
         if not f["page"]:
             continue
@@ -130,8 +146,8 @@ def _fest_pages():
     def tile(f):
         names = [bands[k]["name"] for k in f["bands"]]
         nb = f' &middot; {len(names)} band{"s" if len(names) != 1 else ""} to hear' if names else ""
-        find = " ".join([f["name"], f["place"], F_STATES.get(f["place"][-2:], ""), f["country"], {"United States": "usa us america", "United Kingdom": "uk england"}.get(f["country"], ""), _f_when(f), "cruise" if f["kind"] == "cruise" else "festival"] + names)
-        inner = (_f_play(f) + _f_bands(f)) if names else "<p>No bands from our radio on this one yet. We add them as lineups come out.</p>"
+        find = " ".join([f["name"], f["place"], F_STATES.get(f["place"][-2:], ""), f["country"], {"United States": "usa us america", "United Kingdom": "uk england"}.get(f["country"], ""), _f_when(f), "cruise" if f["kind"] == "cruise" else "festival"] + names + f["also"])
+        inner = (_f_play(f) + _f_bands(f)) if names else (_f_also(f) + "<p>None of these play on our radio yet.</p>") if f["also"] else "<p>No lineup to show yet. We add it when it comes out.</p>"
         more = f'<a class="btn ghost" href="{f["page"]}">Open the {esc(f["name"])} page</a> ' if f["page"] else ""
         return (f'<div class="festrow" data-c="{esc(f["country"])}" data-find="{esc(find.lower())}"><details class="hm-tile fest" id="f-{f["slug"]}"><summary><span class="tile-ico" aria-hidden="true">{"&#9875;&#xFE0E;" if f["kind"] == "cruise" else "&#9733;&#xFE0E;"}</span>'
                 f'<span class="tile-txt"><span class="tile-name">{esc(f["name"])}</span><span class="tile-live">{esc(_f_when(f))} &middot; {esc(f["place"])}{nb}</span></span><span class="tile-arrow" aria-hidden="true"></span></summary>'
@@ -152,19 +168,19 @@ def _fest_pages():
     out.textContent = (w.length || c.value) ? (n ? n + (n === 1 ? " match" : " matches") : "Nothing yet. Try a country.") : "";
   }
   /* Which band? -> every festival and cruise it plays, with the date, a star and Play. */
-  var bq = document.getElementById("f-b"), hits = document.getElementById("f-hits"), said = document.getElementById("f-bn"), B = JSON.parse(document.getElementById("f-data").textContent), told = false, last = "";
+  var bq = document.getElementById("f-b"), hits = document.getElementById("f-hits"), said = document.getElementById("f-bn"), D = JSON.parse(document.getElementById("f-data").textContent), B = D.b, told = false, last = "";
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
   function star(id){ var r = document.getElementById("f-" + id), b = r && r.parentNode.querySelector(".ms-star"); return b ? '<button type="button" class="ms-star" aria-pressed="false" data-fest="' + esc(b.getAttribute("data-fest")) + '">&#9734;&#xFE0E;</button>' : ""; }
   function find(){
     var w = plain(bq.value.trim()); if (w === last) return; last = w;   /* leaving the box must not redraw the stars under a tap */
     if (w.length < 2){ hits.innerHTML = ""; said.textContent = ""; return; }
-    var m = B.filter(function(x){ return plain(x.n).indexOf(w) > -1; });
+    var m = B.filter(function(x){ return (" " + plain(x.n).replace(/[^a-z0-9]+/g, " ")).indexOf(" " + w.replace(/[^a-z0-9]+/g, " ").trim()) > -1; });   /* starts of words only: "ji" is Jinjer, never Gojira */
     m.sort(function(a, b){ return (plain(b.n) === w) - (plain(a.n) === w) || (plain(b.n).indexOf(w) === 0) - (plain(a.n).indexOf(w) === 0) || (a.n < b.n ? -1 : 1); });
     if (plain((m[0] || {n: ""}).n) === w) m = m.slice(0, 1);
-    said.textContent = m.length ? (m.length > 4 ? m.length + " bands match. Here are the first 4, keep typing for the rest." : m.map(function(x){ return x.n + ": " + x.f.length + " on our list"; }).join(". ") + ".") : "No festival for that band on our list yet. We add bands we play as lineups come out.";
+    said.textContent = m.length ? (m.length > 4 ? m.length + " bands match. Here are the first 4, keep typing for the rest." : m.map(function(x){ return x.n + ": " + x.f.length + " on our list"; }).join(". ") + ".") : "No festival for that band on our list yet. We add bands as lineups come out.";
     hits.innerHTML = m.slice(0, 4).map(function(x){
-      return '<h3>' + esc(x.n) + '</h3><ul class="fhits">' + x.f.map(function(f){ return '<li><span><a href="' + esc(f.u) + '"' + (f.u.indexOf("#") > -1 ? ' data-fopen="' + esc(f.s) + '"' : "") + '>' + esc(f.n) + '</a><span class="muted">' + esc(f.w) + '</span></span>' + star(f.s) + '</li>'; }).join("") + '</ul>' +
-        '<div class="btns"><button type="button" class="btn playband" data-playband="' + esc(x.p) + '" data-label="' + esc(x.n) + '">&#9654;&#xFE0E; Play ' + esc(x.n) + '</button> <a class="btn ghost" href="bands/' + esc(x.k) + '.html">Band page</a></div>';
+      return '<h3>' + esc(x.n) + '</h3><ul class="fhits">' + x.f.map(function(y){ var f = D.f[y[0]]; return '<li><span><a href="' + esc(f.u) + '"' + (f.u.indexOf("#") > -1 ? ' data-fopen="' + esc(f.s) + '"' : "") + '>' + esc(f.n) + '</a><span class="muted">' + esc((y[1] || f.w) + ", " + f.p) + '</span></span>' + star(f.s) + '</li>'; }).join("") + '</ul>' + (!x.k ? '' :
+        '<div class="btns"><button type="button" class="btn playband" data-playband="' + esc(x.p) + '" data-label="' + esc(x.n) + '">&#9654;&#xFE0E; Play ' + esc(x.n) + '</button> <a class="btn ghost" href="bands/' + esc(x.k) + '.html">Band page</a></div>');
     }).join("");
     if (!told){ told = true; try { goatcounter.count({path: "festband-search", title: "Festival band search", event: true}); } catch (x) {} }
   }
@@ -173,17 +189,25 @@ def _fest_pages():
   q.addEventListener("input", run); c.addEventListener("change", run); run();
   if (location.hash.indexOf("#f-") === 0){ var d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === "DETAILS") d.open = true; }
 })();</script>"""
+    _fi = {f["slug"]: i for i, f in enumerate(FESTS)}
+    fdata = [{"s": f["slug"], "n": f["name"], "u": f["page"] or "metal-festivals.html#f-" + f["slug"], "w": _f_when(f), "p": f["place"]} for f in FESTS]
     data = [{"k": k, "n": bands[k]["name"], "p": ",".join(s["v"] for s in _f_songs[k][:15]),
-             "f": [{"s": f["slug"], "n": f["name"], "u": f["page"] or "metal-festivals.html#f-" + f["slug"],
-                    "w": (f"{bands[k]['name']} play{'' if bands[k]['name'].endswith('s') else 's'} " + fmt_date(f["days"][k]) if k in f["days"] and f["days"][k] != f.get("start") else _f_when(f)) + ", " + f["place"]} for f in fs]}
+             "f": [[_fi[f["slug"]], (f"{bands[k]['name']} play{'' if bands[k]['name'].endswith('s') else 's'} " + fmt_date(f["days"][k]) if k in f["days"] and f["days"][k] != f.get("start") else "")] for f in fs]}
             for k, fs in sorted(FEST_BY_BAND.items(), key=lambda x: bands[x[0]]["name"].lower())]
-    data = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    other = {}
+    for f in FESTS:
+        for n in f["also"]:
+            o = other.setdefault(re.sub(r"[^a-z0-9]+", "", _f_plain(n)) or n, {"k": "", "n": n, "p": "", "f": []})
+            o["f"].append([_fi[f["slug"]], ""])
+    names_all = sorted([x["n"] for x in data] + [o["n"] for o in other.values()], key=str.lower)
+    data += list(other.values())
+    data = json.dumps({"f": fdata, "b": data}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     body = f"""{F_CSS}<section class="hero"><div class="wrap">
   <p class="kicker">The metal hub</p>
   <h1>Metal festivals and cruises, 2027 and forward</h1>
-  <p class="lead">{len(fe)} festivals in {len(cs)} countries and {len(cr)} cruises. {nb} of the bands we play are on the bill. Find them, then hear them free.</p>
+  <p class="lead">{len(fe)} festivals in {len(cs)} countries and {len(cr)} cruises. {len(names_all):,} bands to search. We play {nb} of them, so you can hear them free before you go.</p>
   <div class="ffind" role="search" aria-label="Find a band at a festival"><label for="f-b">Where is my band playing?<input type="search" id="f-b" list="f-bl" placeholder="Type a band" autocomplete="off"></label>
-  <datalist id="f-bl">{"".join(f'<option value="{esc(bands[k]["name"])}">' for k in sorted(FEST_BY_BAND, key=lambda k: bands[k]["name"].lower()))}</datalist></div>
+  <datalist id="f-bl">{"".join(f'<option value="{esc(n)}">' for n in names_all)}</datalist></div>
   <p id="f-bn" role="status" aria-live="polite" class="muted"></p><div id="f-hits"></div><script type="application/json" id="f-data">{data}</script>
   <div class="ffind" role="search" aria-label="Find a festival"><label for="f-q">City or festival<input type="search" id="f-q" placeholder="Columbus, Wacken" autocomplete="off"></label>
   <label for="f-c">Country<select id="f-c"><option value="">All countries</option>{"".join(f'<option>{esc(x)}</option>' for x in cs)}<option>At sea</option></select></label></div>

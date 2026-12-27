@@ -2,6 +2,19 @@
  {
   "date": "2026-12-26",
   "changed": [
+   "Festival search now covers every announced band: 1,505 bands on 48 festivals and 4 cruises (was 83 of ours)",
+   "Jinjer: 13 festivals (was 1)",
+   "Search matches the start of words, so 'ji' no longer finds Gojira",
+   "Added Jera On Air, Rockharz, Rockstadt Extreme Fest; 30 festival pages (was 12)"
+  ],
+  "why": "Heavy tested it: Jinjer had one festival and Gojira showed up for 'ji'. Lineups were empty for most festivals",
+  "number": "festband-search and myfest-save events",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
    "Header: Festivals is its own link after Shows (Shows, Festivals, News, Bands, Get heard) on every page",
    "metal-festivals.html: 'Where is my band playing?' search shows every festival a band is on, with dates, Play and a star",
    "Star any festival or cruise: it lands in My festivals and My shows with a countdown, on the fan's device only",
