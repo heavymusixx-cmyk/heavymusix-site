@@ -62,7 +62,12 @@ if META and IG:
                 v = metric(FB, m["id"], META, name)
                 if v is not None:
                     row[name] = v
-            co = get(FB, f"{m['id']}/collaborators", META, fields="username,invite_status").get("data")   # who we invited to share it, and who said yes
+            co = get(FB, f"{m['id']}/collaborators", META, fields="username,invite_status")   # who we invited to share it, and who said yes
+            if "error" in co:
+                msg = "collaborators: " + co["error"].get("message", "")[:140]
+                if msg not in errors and len(errors) < 12:
+                    errors.append(msg)
+            co = co.get("data")
             if co:
                 row["collabs"] = {c.get("username", "?"): c.get("invite_status", "") for c in co}
             posts.append(row)
