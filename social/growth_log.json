@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Dec 28 morning: Trivium drummer Alex Rüdinger story (turned down the band around 2015, joined in Oct 2025), our own words, two sources; Metal Rock News added to media outreach targets",
+  "why": "Heavy sent the Metal Rock News post (92 likes on Threads): 'Post this story', 'Reach out to them'",
+  "undo": "delete the 2026-12-28 morning queue entry; remove the Metal Rock News target",
+  "check_next": "2026-12-31: views on the Dec 28 morning post vs other news mornings (10-81 on Instagram)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "8 bands (Slipknot, Trivium, Bullet For My Valentine, Killswitch Engage, Deftones, Nightwish, In Flames, Children Of Bodom) now go to Heavy's private Big Hits review playlist, 5 songs a day at most, never straight onto the radio; their 3 robot songs move from the radio to his review",
   "why": "Heavy: 'Add to my review'",
   "undo": "empty REVIEW_ONLY in rotator/auto_hits.py",
