@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "change": "Get heard page: 'Tell me when it opens' email button in place of a text link",
+  "why": "Bands visit almost daily and had nothing to do there",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-09: follow_opens and email sign-ups (0 of each on Dec 25)"
+ },
+ {
+  "date": "2026-12-26",
   "change": "Band of the Week from Jan 4: Necrot, Konvent, Enforced, Pest Control. Five posts each (Mon, Wed, Fri, Sun 3:41 PM; Thu 8:41 AM, which also reaches Instagram and YouTube), a spot in the Tuesday email, one note to the band on Tuesday.",
   "why": "Heavy: 'Do it partner'. Bands pay others for this; we give it free, and the band has a reason to share us with its own fans.",
   "undo": "Empty 'weeks' in social/band_of_week.json",
