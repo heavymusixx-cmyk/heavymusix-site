@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:46+00:00",
+ "updated": "2026-12-27T01:00+00:00",
  "accounts": {
   "instagram": {
    "followers": 18,
@@ -13,7 +13,7 @@
    "followers": 0
   },
   "youtube": {
-   "subscribers": 12,
+   "subscribers": 13,
    "views": 8191,
    "videos": 18,
    "radio_playlist_views": 4740,
@@ -27,6 +27,18 @@
  ],
  "posts": [
   {
+   "platform": "youtube",
+   "id": "eF-v_-TTQBU",
+   "when": "2026-12-27T00:03:51Z",
+   "kind": "short",
+   "text": "Metallica: Lars Ulrich turns 63",
+   "link": "https://youtube.com/shorts/eF-v_-TTQBU",
+   "privacy": "public",
+   "views": 359,
+   "likes": 14,
+   "comments": 2
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122107384845589764",
    "when": "2026-12-27T00:03:12+0000",
@@ -36,7 +48,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 6,
+   "post_media_view": 13,
    "post_clicks": 0,
    "post_video_views": 0
   },
@@ -49,13 +61,13 @@
    "link": "https://www.instagram.com/reel/Dhbl8KWO1_E/",
    "likes": 0,
    "comments": 0,
-   "views": 24,
-   "reach": 15,
+   "views": 30,
+   "reach": 22,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2964,
-   "ig_reels_video_view_total_time": 44473
+   "ig_reels_avg_watch_time": 2637,
+   "ig_reels_video_view_total_time": 58018
   },
   {
    "platform": "threads",
@@ -64,7 +76,7 @@
    "kind": "video",
    "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
    "link": "https://www.threads.com/@heavymusix/post/Dhbl3M7hEkQ",
-   "views": 15,
+   "views": 43,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -100,6 +112,30 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "syhe6BWeJrM",
+   "when": "2026-12-26T22:05:38Z",
+   "kind": "short",
+   "text": "He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.",
+   "link": "https://youtube.com/shorts/syhe6BWeJrM",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "yiGYUdKgNl4",
+   "when": "2026-12-26T20:57:00Z",
+   "kind": "short",
+   "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
+   "link": "https://youtube.com/shorts/yiGYUdKgNl4",
+   "privacy": "public",
+   "views": 1146,
+   "likes": 30,
+   "comments": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122107335885589764",
    "when": "2026-12-26T20:56:25+0000",
@@ -109,9 +145,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 47,
+   "post_media_view": 50,
    "post_clicks": 0,
-   "post_video_views": 14
+   "post_video_views": 16
   },
   {
    "platform": "threads",
@@ -156,6 +192,18 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "C9gQfUuVSeA",
+   "when": "2026-12-26T15:45:15Z",
+   "kind": "short",
+   "text": "New on HeavyMusix Radio: Bloodstain",
+   "link": "https://youtube.com/shorts/C9gQfUuVSeA",
+   "privacy": "public",
+   "views": 118,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122107239639589764",
    "when": "2026-12-26T15:44:38+0000",
@@ -178,13 +226,13 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 19,
    "comments": 0,
-   "views": 417,
-   "reach": 349,
+   "views": 420,
+   "reach": 352,
    "shares": 1,
    "saved": 0,
    "total_interactions": 22,
-   "ig_reels_avg_watch_time": 4707,
-   "ig_reels_video_view_total_time": 1600660
+   "ig_reels_avg_watch_time": 4729,
+   "ig_reels_video_view_total_time": 1612689
   },
   {
    "platform": "threads",
@@ -199,6 +247,18 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "e2MJ7jzo5Jc",
+   "when": "2026-12-26T00:42:40Z",
+   "kind": "short",
+   "text": "Iron Maiden: Born on Christmas Day",
+   "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
+   "privacy": "public",
+   "views": 1077,
+   "likes": 15,
+   "comments": 0
   },
   {
    "platform": "facebook",
@@ -274,6 +334,18 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "btX-Ml70IJM",
+   "when": "2026-12-25T15:45:42Z",
+   "kind": "short",
+   "text": "Megadeth's drummer's band: Savage Lands",
+   "link": "https://youtube.com/shorts/btX-Ml70IJM",
+   "privacy": "public",
+   "views": 876,
+   "likes": 4,
+   "comments": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122106245325589764",
    "when": "2026-12-25T15:45:06+0000",
@@ -319,6 +391,21 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "L88liKKt7j4",
+   "when": "2026-12-24T20:45:36Z",
+   "kind": "short",
+   "text": "From the HeavyMusix family: Merry Headbanging Christmas!",
+   "link": "https://youtube.com/shorts/L88liKKt7j4",
+   "privacy": "public",
+   "views": 190,
+   "likes": 10,
+   "comments": 0,
+   "avg_view_seconds": 7,
+   "avg_percent_watched": 60.49,
+   "subscribers_gained": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122105442435589764",
    "when": "2026-12-24T20:45:03+0000",
@@ -362,6 +449,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "b9-OAEGTrUE",
+   "when": "2026-12-24T17:15:32Z",
+   "kind": "short",
+   "text": "From the HeavyMusix family: Happy birthday, Lemmy",
+   "link": "https://youtube.com/shorts/b9-OAEGTrUE",
+   "privacy": "public",
+   "views": 1352,
+   "likes": 39,
+   "comments": 1,
+   "avg_view_seconds": 12,
+   "avg_percent_watched": 98.52,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -468,6 +570,21 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "23SH-_W7srE",
+   "when": "2026-12-24T15:45:36Z",
+   "kind": "short",
+   "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+   "link": "https://youtube.com/shorts/23SH-_W7srE",
+   "privacy": "public",
+   "views": 1361,
+   "likes": 14,
+   "comments": 1,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 75.44,
+   "subscribers_gained": 2
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122105235333589764",
    "when": "2026-12-24T15:44:59+0000",
@@ -511,6 +628,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "sfZyQb060Uw",
+   "when": "2026-12-24T00:45:15Z",
+   "kind": "short",
+   "text": "Iron Maiden: Dave Murray turns 70",
+   "link": "https://youtube.com/shorts/sfZyQb060Uw",
+   "privacy": "public",
+   "views": 1418,
+   "likes": 43,
+   "comments": 2,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 88.45,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -600,6 +732,21 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "zCyFYJ7V9rU",
+   "when": "2026-12-23T15:45:01Z",
+   "kind": "short",
+   "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
+   "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
+   "privacy": "public",
+   "views": 131,
+   "likes": 6,
+   "comments": 0,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 70.97,
+   "subscribers_gained": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122104253409589764",
    "when": "2026-12-23T15:44:20+0000",
@@ -643,6 +790,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "3VHKj-u2rgw",
+   "when": "2026-12-23T00:45:46Z",
+   "kind": "short",
+   "text": "Destruction: Schmier turns 60",
+   "link": "https://youtube.com/shorts/3VHKj-u2rgw",
+   "privacy": "public",
+   "views": 485,
+   "likes": 15,
+   "comments": 0,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 79.08,
+   "subscribers_gained": 3
   },
   {
    "platform": "facebook",
@@ -718,6 +880,21 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "HPVI-yF7nuc",
+   "when": "2026-12-22T15:45:31Z",
+   "kind": "short",
+   "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
+   "link": "https://youtube.com/shorts/HPVI-yF7nuc",
+   "privacy": "public",
+   "views": 700,
+   "likes": 2,
+   "comments": 1,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 79.84,
+   "subscribers_gained": 1
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122103177669589764",
    "when": "2026-12-22T15:45:00+0000",
@@ -761,6 +938,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "AxVFMUsXvbo",
+   "when": "2026-12-22T02:28:46Z",
+   "kind": "short",
+   "text": "Is your city on it?: 315 cities",
+   "link": "https://youtube.com/shorts/AxVFMUsXvbo",
+   "privacy": "public",
+   "views": 55,
+   "likes": 2,
+   "comments": 0,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 79.49,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -836,6 +1028,21 @@
    "shares": 0
   },
   {
+   "platform": "youtube",
+   "id": "Nv2FMRRY5xQ",
+   "when": "2026-12-21T15:45:00Z",
+   "kind": "short",
+   "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
+   "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
+   "privacy": "public",
+   "views": 333,
+   "likes": 10,
+   "comments": 0,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 90.69,
+   "subscribers_gained": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122102124723589764",
    "when": "2026-12-21T15:44:47+0000",
@@ -879,6 +1086,36 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "_9o_hvPWXwQ",
+   "when": "2026-12-21T05:26:27Z",
+   "kind": "short",
+   "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
+   "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
+   "privacy": "public",
+   "views": 34,
+   "likes": 1,
+   "comments": 0,
+   "avg_view_seconds": 17,
+   "avg_percent_watched": 60.31999999999999,
+   "subscribers_gained": 1
+  },
+  {
+   "platform": "youtube",
+   "id": "yrZ-Xl-wJC8",
+   "when": "2026-12-21T00:45:05Z",
+   "kind": "short",
+   "text": "Free weekly email: Join the family #Shorts",
+   "link": "https://youtube.com/shorts/yrZ-Xl-wJC8",
+   "privacy": "public",
+   "views": 8,
+   "likes": 1,
+   "comments": 0,
+   "avg_view_seconds": 6,
+   "avg_percent_watched": 52.2,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -969,6 +1206,21 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "Sl82yCqL97g",
+   "when": "2026-12-20T05:39:13Z",
+   "kind": "short",
+   "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
+   "link": "https://youtube.com/shorts/Sl82yCqL97g",
+   "privacy": "public",
+   "views": 1382,
+   "likes": 16,
+   "comments": 2,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 79.31,
+   "subscribers_gained": 4
   },
   {
    "platform": "facebook",
