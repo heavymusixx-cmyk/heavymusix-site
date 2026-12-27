@@ -401,9 +401,9 @@
    "band": "The Black Dahlia Murder",
    "song": "Goat of Departure",
    "v": "9MHW-fDabBA",
-   "status": "cancelled",
+   "status": "pending",
    "asked": "2026-12-27",
-   "why": "On hold, stays on until Heavy decides (recheck he asked for, Dec 27, 2026): the writer says it is about the history of the goat symbol, but the lyrics side with the goat against Christians"
+   "why": "Heavy: off (Dec 27, 2026: \"Yes\"): looks down on people for believing"
   },
   {
    "band": "The Black Dahlia Murder",
@@ -540,6 +540,14 @@
    "status": "pending",
    "asked": "2026-12-27",
    "why": "Heavy: off (title reads as an attack, sexual violence)"
+  },
+  {
+   "band": "Dying Fetus",
+   "song": "Praise the Lord (Opium of the Masses)",
+   "v": "p6OmkfubxNU",
+   "status": "pending",
+   "asked": "2026-12-27",
+   "why": "Heavy: off (Dec 27, 2026: \"Yes\"): treats faith itself as a sickness (song only, the band stays)"
   }
  ],
  "blocked_bands": [
