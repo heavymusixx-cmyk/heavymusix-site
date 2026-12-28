@@ -12,7 +12,7 @@
    "platform": "youtube",
    "user": "",
    "new": 1,
-   "ts": "2026-12-26T01:46:27Z",
+   "ts": "2026-12-28T11:57:20Z",
    "text": "",
    "post": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://www.youtube.com/watch?v=b9-OAEGTrUE"
@@ -21,7 +21,7 @@
    "platform": "youtube",
    "user": "",
    "new": 1,
-   "ts": "2026-12-26T01:46:27Z",
+   "ts": "2026-12-28T11:57:20Z",
    "text": "",
    "post": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://www.youtube.com/watch?v=23SH-_W7srE"
@@ -30,7 +30,7 @@
    "platform": "youtube",
    "user": "",
    "new": 2,
-   "ts": "2026-12-26T01:46:27Z",
+   "ts": "2026-12-28T11:57:20Z",
    "text": "",
    "post": "Iron Maiden: Dave Murray turns 70",
    "link": "https://www.youtube.com/watch?v=sfZyQb060Uw"
@@ -57,7 +57,7 @@
    "platform": "youtube",
    "user": "",
    "new": 1,
-   "ts": "2026-12-26T23:44:38Z",
+   "ts": "2026-12-28T11:57:20Z",
    "text": "",
    "post": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://www.youtube.com/watch?v=C9gQfUuVSeA"
@@ -65,8 +65,8 @@
   "yt-eF-v_-TTQBU": {
    "platform": "youtube",
    "user": "",
-   "new": 1,
-   "ts": "2026-12-27T15:44:26Z",
+   "new": 4,
+   "ts": "2026-12-28T11:57:20Z",
    "text": "",
    "post": "Metallica: Lars Ulrich turns 63",
    "link": "https://www.youtube.com/watch?v=eF-v_-TTQBU"
@@ -76,16 +76,16 @@
   "18518614006096944": "2026-12-27"
  },
  "sent_last_run": 0,
- "last_run": "2026-12-28 03:44Z",
- "last_error": "youtube: 403: The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>.",
+ "last_run": "2026-12-28 11:57Z",
+ "last_error": "",
  "youtube_mode": "counts only: the YouTube sign-in can't read comment text",
  "youtube_counts": {
   "e2MJ7jzo5Jc": 0,
   "btX-Ml70IJM": 0,
   "L88liKKt7j4": 0,
-  "b9-OAEGTrUE": 1,
-  "23SH-_W7srE": 1,
-  "sfZyQb060Uw": 2,
+  "b9-OAEGTrUE": 2,
+  "23SH-_W7srE": 2,
+  "sfZyQb060Uw": 4,
   "zCyFYJ7V9rU": 0,
   "3VHKj-u2rgw": 0,
   "HPVI-yF7nuc": 1,
@@ -94,9 +94,12 @@
   "_9o_hvPWXwQ": 0,
   "yrZ-Xl-wJC8": 0,
   "Sl82yCqL97g": 2,
-  "C9gQfUuVSeA": 1,
+  "C9gQfUuVSeA": 2,
   "syhe6BWeJrM": 0,
   "yiGYUdKgNl4": 0,
-  "eF-v_-TTQBU": 4
+  "eF-v_-TTQBU": 8,
+  "dwgT2m7Hp5w": 0,
+  "A8_tS9j7Trs": 0,
+  "jD1SsUCLpIw": 0
  }
 }
