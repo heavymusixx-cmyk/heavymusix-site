@@ -145,7 +145,10 @@ if YT:
             accounts["youtube"] = {"subscribers": int(st.get("subscriberCount", 0)), "views": int(st.get("viewCount", 0)),
                                    "videos": int(st.get("videoCount", 0))}
             up = c["contentDetails"]["relatedPlaylists"]["uploads"]
-            items = yget(API + "playlistItems", part="contentDetails", playlistId=up, maxResults=30).get("items", [])
+            pl = yget(API + "playlistItems", part="contentDetails", playlistId=up, maxResults=30)
+            if "error" in pl:  # was silent: a used-up daily allowance left YouTube out of social.json with no error (Dec 27, 2026)
+                errors.append("youtube uploads list: " + str(pl["error"].get("message", ""))[:140])
+            items = pl.get("items", [])
             ids = [i["contentDetails"]["videoId"] for i in items]
             if ids:
                 vids = yget(API + "videos", part="snippet,statistics,status", id=",".join(ids)).get("items", [])
@@ -202,6 +205,20 @@ try:
             errors.append("youtube: the radio is missing from the channel's home page (run the YouTube setup workflow with what=home)")
 except Exception as e:
     errors.append("youtube radio: " + str(e)[:150])
+
+# Keep the last good YouTube rows when this run couldn't read them (the playlist robots can use up the day's YouTube
+# allowance), so the reviews never lose a week of Short numbers to one failed read (weekly review, Dec 27, 2026).
+# Same for Instagram, Facebook and Threads: a platform that returned nothing keeps its last rows, marked "stale".
+try:
+    _prev = json.load(open(OUT)).get("posts", [])
+except (OSError, ValueError):
+    _prev = []
+for _pf in ("youtube", "instagram", "facebook", "threads"):
+    if not any(p.get("platform") == _pf for p in posts):
+        old = [dict(p, stale=True) for p in _prev if p.get("platform") == _pf]
+        posts.extend(old)
+        if old:
+            errors.append(f"{_pf}: kept {len(old)} posts' numbers from the last good read")
 
 out = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
        "accounts": accounts, "errors": errors, "posts": sorted(posts, key=lambda p: p.get("when") or "", reverse=True)}

@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-27",
+  "change": "Weekly decision review: (1) FIX: scripts/social_stats.py now keeps each platform's last good post numbers (marked stale) when a read fails, and reports a failed YouTube uploads read instead of hiding it. Since 22:01 UTC Dec 27 a used-up YouTube daily allowance had wiped all 19 Shorts from social.json, so every Short check was blind. (2) HOLD: no new tactic changes this week on youtube_radio_views, signup_clicks, social visits or play_taps; each already has one running test (checks Dec 28-Jan 10) and the holiday week can't judge a second one. (3) FOCUS: the YouTube slots go to a famous metal band's true moment, never a plain promo, hub or 'new on the radio' Short.",
+  "why": "Week Dec 20-26: Shorts that led with a famous metal band's moment got 1,105-2,069 views; promo, hub and 'new on radio' Shorts got 1-206. Site: 140 visitors, 5 play taps, 0.0 listening hours, 0 sign-up taps. Weakest step: Short viewer to listening (about 8,400 channel views this week, about 33 visits from YouTube, the 24/7 playlist gaining about 71 views a day). Decision test: free, true, no design or money; the fix keeps our own numbers honest.",
+  "number": "youtube_radio_views per day (about 71 on Dec 27) and play_taps per visitor (5 of 140)",
+  "undo": "git revert the 'Weekly review' commit (the stats fix); the hold and focus need no undo",
+  "check_next": "2027-01-03 (first monthly review): Short views by type and the playlist's views per day"
+ },
+ {
+  "date": "2026-12-27",
   "change": "Social manager: Dec 31 morning's plain ad ('Megadeth: 34 songs. Free. Press play.') replaced by a Bloodstain-recipe story: 'She left Arch Enemy. This is her new band' (Blue Medusa, both radio songs lyrics-checked). Blue Medusa's Instagram (@bluemedusamusic, already the confirmed official link) added as ig/ig_ok so the collab invite goes out.",
   "why": "Bloodstain's Dec 26 Reel is our best post ever: 704 views, 41 likes, 2 shares, 5.2 s average watch on Instagram, against 45-128 views for famous-band birthdays and history since. Ad-style posts average 14.7 views (scorecard, 14 days). Hub plan: stories before ads.",
   "numbers": "Instagram Reels Dec 24-27: Bloodstain 704, Iron Maiden 128/128/125, Lars Ulrich 54, Judas Priest 45. Watch time 5.2 s vs 2.8-3.8 s.",
@@ -536,7 +544,9 @@
   "why": "YouTube is our reach; the hub/city Short got 12 views while news and history Shorts got 152-1,356. Decision test: free, true, aimed at reach that feeds visits.",
   "numbers": "social.json Dec 22 19:54 UTC: 'Is your city on it?' Short 12 views (IG 32, Threads 2); Soulfly news Short 227; Leaves' Eyes news Short 152 after ~4 h; Judas Priest history 1,356; promos 7-17. visitors.json Dec 21: 13 visitors, YouTube the top referrer (6).",
   "undo": "git revert the 'Social: Thursday evening history first' commit",
-  "check_next": "Dec 24 evening Short views vs the Dec 21 hub Short (12); YouTube referrals in visitors.json."
+  "check_next": "Dec 24 evening Short views vs the Dec 21 hub Short (12); YouTube referrals in visitors.json.",
+  "result": "Weekly review Dec 27: famous-band history/birthday Shorts since got 1,105-1,452 views each (Dave Murray 1,452, Lemmy 1,392, Iron Maiden born on Christmas 1,105, Lars Ulrich 1,342) vs 55 for the 'Is your city on it?' hub Short. YouTube was the top referrer this week: about 33 of 140 site visitors (Dec 20-26).",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-22",

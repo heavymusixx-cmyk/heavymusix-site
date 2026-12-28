@@ -635,7 +635,9 @@
   ],
   "why": "Live test (Dec 22, 12:17 AM, our own address): the one-box form worked, but Gmail put the confirmation email in Spam. Two earlier test confirmations (Nov 25, Dec 15) reached the inbox.",
   "undo": "git revert this commit",
-  "check_next": "Dec 22: compare join-sent with new confirmed fans; if people don't confirm, fix the confirmation email (wording, sender setup) first: nothing else matters more for the list"
+  "check_next": "Dec 22: compare join-sent with new confirmed fans; if people don't confirm, fix the confirmation email (wording, sender setup) first: nothing else matters more for the list",
+  "result": "Weekly review Dec 27: 0 sign-up taps and no join steps in visitors.json Dec 20-26, so nobody has reached the confirmation email yet. Too little data.",
+  "verdict": "wait (re-check Jan 9 with the email-ask test)"
  },
  {
   "date": "2026-12-22",
@@ -805,7 +807,9 @@
   ],
   "why": "Render check: index.html fetched show/bands.json and show/catalog.json 3 times each. The home page is our #1 page (8 of 28 visitors on Dec 20, most from Facebook on phones), so a lighter, faster first screen keeps more of them. Decision test: legal, professional, good for fans on slow phones and data plans, adds speed, no cost, no money angle.",
   "undo": "git revert the 'Site: home page loads the band list once' commit",
-  "check_next": "home page visitors and radio listeners (0 on Dec 20); band-list search still finds new bands after 5 minutes (freshLists untouched)"
+  "check_next": "home page visitors and radio listeners (0 on Dec 20); band-list search still finds new bands after 5 minutes (freshLists untouched)",
+  "result": "Weekly review Dec 27: home page still the most-visited page (5-10 a day); listeners 0-2 a day, too few to credit or blame this. It is a speed fix with no downside and search still works.",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-21",
