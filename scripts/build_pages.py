@@ -1249,7 +1249,7 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "shows_report
 
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
-        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "royalty-check.html", "birthday.html", "have-your-say.html", "privacy.html", "terms.html", "newsletter.html"]
+        "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "birthday.html", "have-your-say.html", "privacy.html", "terms.html", "newsletter.html"]
 
 # Full lists with plain links (Dec 26, 2026): the Bands and News pages fill in by script, so search engines found no links to our
 # band pages and stories. Google showed about 11 of our 620 pages, and no band or city page.
