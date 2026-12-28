@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:14+00:00",
+ "updated": "2026-12-28T23:21+00:00",
  "accounts": {
   "instagram": {
    "followers": 22,
@@ -15,7 +15,7 @@
   "youtube": {
    "subscribers": 13,
    "views": 14910,
-   "videos": 22,
+   "videos": 23,
    "radio_playlist_views": 4817,
    "radio_on_home_page": true
   }
@@ -27,6 +27,18 @@
  ],
  "posts": [
   {
+   "platform": "youtube",
+   "id": "l4JU2ggusqE",
+   "when": "2026-12-28T22:44:27Z",
+   "kind": "short",
+   "text": "Exodus: 29 songs, free, press play",
+   "link": "https://youtube.com/shorts/l4JU2ggusqE",
+   "privacy": "public",
+   "views": 7,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "platform": "facebook",
    "id": "1501072919761452_122108303745589764",
    "when": "2026-12-28T20:44:00+0000",
@@ -36,9 +48,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 0,
+   "post_media_view": 14,
    "post_clicks": 0,
-   "post_video_views": 0
+   "post_video_views": 1
   },
   {
    "platform": "threads",
@@ -47,7 +59,7 @@
    "kind": "video",
    "text": "🤘 YOUR LOCAL METAL CLUB NEEDS YOU 🤘\n\nEvery band you love started on a small stage, and those rooms are in trouble: 64% of independent US ven",
    "link": "https://www.threads.com/@heavymusix/post/DhgYvSJhdG_",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -90,7 +102,7 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 753,
+   "views": 959,
    "likes": 7,
    "comments": 0
   },
@@ -104,9 +116,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 49,
+   "post_media_view": 66,
    "post_clicks": 0,
-   "post_video_views": 14
+   "post_video_views": 15
   },
   {
    "platform": "instagram",
@@ -117,13 +129,13 @@
    "link": "https://www.instagram.com/reel/Dhf2dSxhItW/",
    "likes": 0,
    "comments": 0,
-   "views": 30,
-   "reach": 24,
+   "views": 43,
+   "reach": 37,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5169,
-   "ig_reels_video_view_total_time": 144747,
+   "ig_reels_avg_watch_time": 5091,
+   "ig_reels_video_view_total_time": 203663,
    "collabs": {
     "triviumband": "Pending"
    }
@@ -135,7 +147,7 @@
    "kind": "video",
    "text": "⚡ HE TURNED DOWN TRIVIUM. 10 YEARS LATER, THEY CALLED AGAIN ⚡\n\nAround 2015, Trivium asked drummer Alex Rüdinger to join. He said no, because",
    "link": "https://www.threads.com/@heavymusix/post/Dhf2Y1qqxRO",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -163,7 +175,7 @@
    "kind": "image",
    "text": "🎂 WHICH METAL ALBUMS CAME OUT THE YEAR YOU WERE BORN?\n\nType in your birthday and find out, then press play on them. Free, no sign-up, and yo",
    "link": "https://www.threads.com/@heavymusix/post/Dhej-PWFfuh",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -235,7 +247,7 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 53,
+   "views": 60,
    "likes": 1,
    "comments": 0
   },
@@ -277,7 +289,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 141,
+   "post_media_view": 143,
    "post_clicks": 2,
    "post_video_views": 30
   },
@@ -331,7 +343,7 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1157,
+   "views": 1179,
    "likes": 17,
    "comments": 0
   },
@@ -419,7 +431,7 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1520,
+   "views": 1529,
    "likes": 30,
    "comments": 10,
    "avg_view_seconds": 11,
@@ -522,8 +534,8 @@
    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
    "link": "https://youtube.com/shorts/yiGYUdKgNl4",
    "privacy": "public",
-   "views": 2226,
-   "likes": 40,
+   "views": 2234,
+   "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
    "avg_percent_watched": 85.98,
@@ -593,7 +605,7 @@
    "text": "New on HeavyMusix Radio: Bloodstain",
    "link": "https://youtube.com/shorts/C9gQfUuVSeA",
    "privacy": "public",
-   "views": 289,
+   "views": 291,
    "likes": 5,
    "comments": 2,
    "avg_view_seconds": 11,
@@ -623,13 +635,13 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 44,
    "comments": 1,
-   "views": 791,
-   "reach": 649,
+   "views": 799,
+   "reach": 657,
    "shares": 2,
    "saved": 0,
    "total_interactions": 51,
-   "ig_reels_avg_watch_time": 5181,
-   "ig_reels_video_view_total_time": 3404047,
+   "ig_reels_avg_watch_time": 5203,
+   "ig_reels_video_view_total_time": 3460308,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -656,7 +668,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1244,
+   "views": 1267,
    "likes": 16,
    "comments": 0,
    "avg_view_seconds": 12,
@@ -870,7 +882,7 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1378,
+   "views": 1380,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 12,
@@ -1302,7 +1314,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 712,
+   "views": 716,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -1454,7 +1466,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 36,
+   "views": 38,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 17,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 14:14 Arizona",
+ "updated": "2026-12-28 16:21 Arizona",
  "summary": {
   "visitors_last_7_days": 169,
   "listening_hours_last_7_days": 0,
@@ -9,10 +9,10 @@
     "subscribers": 13,
     "subscribers_goal": 500,
     "subscribers_pct": 2.6,
-    "shorts_views_90d": 15788,
+    "shorts_views_90d": 16080,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.5,
-    "uploads_90d": 22,
+    "uploads_90d": 23,
     "uploads_goal": 3
    },
    "youtube_full_tier": {
@@ -93,11 +93,11 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 22,
-    "views": 15788,
-    "interactions": 310,
-    "views_per_post": 717.6,
-    "interactions_per_post": 14.09
+    "posts": 23,
+    "views": 16080,
+    "interactions": 309,
+    "views_per_post": 699.1,
+    "interactions_per_post": 13.43
    },
    "type:history": {
     "posts": 2,
@@ -107,24 +107,24 @@
     "interactions_per_post": 9.0
    },
    "type:news": {
-    "posts": 82,
-    "views": 16004,
-    "interactions": 371,
-    "views_per_post": 195.2,
-    "interactions_per_post": 4.52
+    "posts": 83,
+    "views": 16324,
+    "interactions": 370,
+    "views_per_post": 196.7,
+    "interactions_per_post": 4.46
    },
    "platform:instagram": {
     "posts": 22,
-    "views": 1843,
+    "views": 1864,
     "interactions": 77,
-    "views_per_post": 83.8,
+    "views_per_post": 84.7,
     "interactions_per_post": 3.5
    },
    "type:shows": {
     "posts": 8,
-    "views": 513,
+    "views": 515,
     "interactions": 19,
-    "views_per_post": 64.1,
+    "views_per_post": 64.4,
     "interactions_per_post": 2.38
    },
    "type:promo": {
@@ -143,16 +143,16 @@
    },
    "platform:threads": {
     "posts": 30,
-    "views": 290,
+    "views": 297,
     "interactions": 2,
-    "views_per_post": 9.7,
+    "views_per_post": 9.9,
     "interactions_per_post": 0.07
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 162,
+    "views": 164,
     "interactions": 24,
-    "views_per_post": 5.4,
+    "views_per_post": 5.5,
     "interactions_per_post": 0.8
    },
    "type:tips": {
@@ -166,13 +166,13 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2226,
+    "views": 2234,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1520,
+    "views": 1529,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
