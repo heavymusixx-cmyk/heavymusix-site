@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-28",
+  "change": "Get heard page: the 'Tell me when it opens' button sent bands to the fan email page (16 visits Dec 27, 0 sign-ups, 3 started and quit). Now the email box sits right in the 'Submissions open soon' box (same one-box form and look), and the 'Tell us what your band needs' survey link moved up under it. Also removed the live-region role from that box, since it now holds a form.",
+  "why": "Heavy: 'Change update what needs to be done.' Passes the Decision test: no new data beyond the existing email list and privacy page, same Style C look (growth exception), helps bands and us.",
+  "number": "join-sent/submit and say/sent/band per week (were 0)",
+  "check": "2027-01-11",
+  "undo": "git revert this commit (submit.html)"
+ },
+ {
+  "date": "2026-12-28",
   "changed": [
    "Band pages: 'Next show: <date>, <city> · N dates' under the band's city, jumping to the tour dates (were about 2 phone screens down). Counted as next-show taps.",
    "For bands: 'Tell me when it opens' now goes to newsletter.html#join (the sign-up page) instead of the general Join panel. Counted as submit-tellme.",
