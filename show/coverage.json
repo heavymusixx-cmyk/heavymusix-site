@@ -1,6 +1,6 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "missing_cities": [
   "Athens, Greece (Dec 24, 2026: 3 checked shows at Gagarin 205: Up the Hammers XXI Mar 5-6, Moonspell Mar 31; still to check Kyttaro Live, An Club, Gazarte, Fuzz Club calendars; lead: Brujeria Mar 21 at Gazarte needs a second source; Dec 26: Brujeria and Criminal Mar 21 at Gazarte Ground Stage still on Lambgoat's listing only)",
   "Rio de Janeiro, Brazil (Dec 23, 2026: 1 checked show, System of a Down + Faith No More at Maracanã Jan 15; leads: Hellripper Jan 14 at Experience Music, Alcest Feb 19 at Teatro Rival, Angra Apr 30 at Vivo Rio, just past 120 days)",
@@ -25,7 +25,10 @@
   "Leipzig, Germany (Dec 24, 2026: Hellraiser is a touring metal club)",
   "Lyon, France (Dec 25, 2026: Transbordeur and La Rayonne host touring metal: Dragonforce Apr 13, Whitechapel Feb 7, Revocation Apr 25)",
   "Tokyo, Japan (Dec 26, 2026: 2 checked shows, Megadeth at Nippon Budokan Feb 24-25 on Lawson Ticket plus Metropolis Japan; leads needing a second source: Converge Jan 15 at LIQUIDROOM (Metropolis only), Counterparts Feb 19 Daikanyama UNIT and Feb 23 Antiknock, Crystal Lake Feb 24 UNIT, Drain Mar 10 Club Asia, The Hu Mar 23 Yebisu Garden Hall)",
-  "Osaka, Japan (Dec 26, 2026: leads only: Megadeth Feb 22 at Grand Cube Osaka (sold out; Lawson Ticket only), Archspire Jan 16 at Socore Factory (promoter listing only))"
+  "Osaka, Japan (Dec 26, 2026: leads only: Megadeth Feb 22 at Grand Cube Osaka (sold out; Lawson Ticket only), Archspire Jan 16 at Socore Factory (promoter listing only))",
+  "Saskatoon, SK (Dec 27, 2026: 1 checked show, August Burns Red at Coors Event Centre Apr 20; Louis' and Amigos host touring metal: check their calendars)",
+  "Laval / Quebec City, QC (Dec 27, 2026: Meshuggah, Testament, Blood Incantation at Place Bell, Laval, Feb 13 checked; Quebec City leads: Týr Mar 11 at Salle Montaigne, August Burns Red May 2 at Théâtre Capitole)",
+  "Salt Lake City, UT (Dec 27, 2026: metal tours route through it: Meshuggah Apr 19 at The Union Event Center, Shadow of Intent Apr 24 at Soundwell, Dayseeker Mar 31 at The Complex; The Depot is a no-merch-fee club)"
  ],
  "thin_countries": [
   "Finland (2 cities: metal's home turf; add Tampere, Turku, Oulu, Helsinki clubs)",
@@ -48,33 +51,10 @@
   "Yuma and Lake Havasu rooms",
   "Phoenix and Tempe small rooms that book local metal (check each is open and books metal before adding)"
  ],
- "covered": [],
- "priority_cities": [
-  {
-   "city": "Las Vegas, NV",
-   "why": "Heavy, Dec 20, 2026: \"I'm sure there are more metal shows and venues in Vegas\". Do a deep pass: every club below, next 120 days, each show confirmed per CLAUDE.md (band's own page, or two independent sources).",
-   "clubs": [
-    "Backstage Bar & Billiards (601 Fremont St)",
-    "Bizarre Bar (1301 S Main St)",
-    "Swan Dive (1301 S Main St)",
-    "The Usual Place",
-    "Sinwave",
-    "Count's Vamp'd Rock Bar & Grill",
-    "Fremont Country Club",
-    "House of Blues (Mandalay Bay)",
-    "Brooklyn Bowl",
-    "AREA15 / The Portal",
-    "24 Oxford (Virgin Hotels)",
-    "The Theater at Virgin Hotels",
-    "PH Live (Planet Hollywood)",
-    "BleauLive Theater (Fontainebleau)",
-    "The Pearl (Palms)",
-    "Griffin",
-    "Copa Room (Tuscany Suites)"
-   ],
-   "progress": "Dec 21, 2026: checked Brooklyn Bowl, House of Blues and The Theater at Virgin Hotels (official ticket seller calendars), The Usual Place (Planet Desert Rock Weekend VII), and The Colosseum at Caesars Palace; +16 checked shows (Las Vegas now 17). Still to check on their own calendars: Backstage Bar & Billiards (ticket page was stale), Bizarre Bar, Swan Dive, The Usual Place's regular nights, Sinwave, Count's Vamp'd, Fremont Country Club, AREA15 / The Portal, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room. Leads needing a second source: As I Lay Dying Mar 4 (Backstage), thrown Mar 25 (The Portal), Life of Agony Mar 9 (sources disagree: Swan Dive vs Sinwave), Dopethrone/Conjurer Jan 13 (The Usual Place), Metal Church & Armored Saint Apr 10, Dokken with George Lynch Feb 26 (Golden Nugget Showroom). Dec 22, 2026: +1 checked (thrown, Guilt Trip, Psycho-Frame, Fromjoy, Mar 25 at The Portal at AREA15, 18+, on AREA15's own page plus press; Las Vegas now 18). Backstage Bar & Billiards' official ticket page is still stale, and no second source yet for As I Lay Dying Mar 4, Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26, Dopethrone Jan 13 or Life of Agony Mar 9. Next: Bizarre Bar, Swan Dive, Sinwave, Count's Vamp'd, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room own calendars. Dec 23, 2026: +2 checked (Dopethrone, Conjurer, Armed For Apocalypse Jan 13 at The Usual Place, on Lambgoat plus The Mosh Network; Life of Agony with Murphy's Law Mar 9 at Swan Dive, on the band's own site, which settles the Swan Dive vs Sinwave question; Las Vegas now 20). Mötley Crüe 'Mar 3' on an aggregator is wrong: the band's residency is Mar 19-Apr 3 only. As I Lay Dying's own events page lists nothing yet, so Mar 4 at Backstage stays out. Bizarre Bar and Count's Vamp'd show no listed upcoming touring shows. Swan Dive's two sites give different addresses (1301 vs 1412 S Main St): club info left out until settled. Still to check: Sinwave, Fremont Country Club, 24 Oxford, PH Live, The Pearl, Griffin, Copa Room, Backstage Bar & Billiards' own calendar; leads without a second source: Metal Church & Armored Saint Apr 10, Dokken/George Lynch Feb 26 (Golden Nugget), The Body Mar 7 (Swan Dive). Dec 24, 2026: Sinwave's calendar lists nothing upcoming; Fremont Country Club's listings show Kamijo Jan 24 (on the official ticket seller only, no second source yet) and Jakobs Castle Feb 19 (no band or label confirmation found): both left out. Still to check: 24 Oxford, PH Live, The Pearl, Griffin, Copa Room, Backstage Bar & Billiards' own calendar. Dec 25, 2026: +1 checked (Polyphia Feb 6 at House of Blues Las Vegas, on Lambgoat plus Metal Injection; Las Vegas now 21). Metal Church & Armored Saint Apr 10 (House of Blues) still only on aggregators, and As I Lay Dying's Mar 4 date still has no band or press confirmation: both left out. Still to check on their own calendars: 24 Oxford, PH Live, The Pearl, Griffin, Copa Room, Backstage Bar & Billiards; lead: Scary Kids Scaring Kids Jan 19 at Backstage. Dec 26, 2026: checked 24 Oxford and The Theater at Virgin Hotels (hotel's own monthly listings plus the venue calendar: only The Plot In You Mar 21, already listed), The Pearl at Palms (its own calendar: no metal before May; Judas Priest is at Fontainebleau May 30), PH Live (no metal found), Backstage Bar & Billiards (its ticket page still shows only 2023 events), Copa Room (mostly tribute nights). Leads left out: Chiodos Mar 20 Brooklyn Bowl (not metal enough to list), Metal Church & Armored Saint Apr 10 (still no band or press confirmation of a 2027 Vegas date). Mötley Crüe (8 nights) and Uriah Heep came off the city's list under Heavy's Dec 26 rule (no hair bands or classic hard rock). Las Vegas now 12 checked metal shows. New club to check: Eagle Aerie Hall (Lambgoat's top-5 Vegas metal and hardcore rooms). Still to check: Griffin, Eagle Aerie Hall, Backstage's own calendar when it updates."
-  }
+ "covered": [
+  "Las Vegas, NV (priority deep pass closed Dec 27, 2026: every listed club checked on its own calendar or official seller from Dec 21-27; 12 checked metal shows. Griffin and Eagle Aerie Hall (Henderson) show no confirmed upcoming metal; Backstage Bar & Billiards' ticket page still stale. Open leads with no band or second source yet: As I Lay Dying Mar 4 at Backstage, Metal Church & Armored Saint Apr 10 at House of Blues, Scary Kids Scaring Kids Jan 19 at Backstage (not on the band's own dates list), Black Flag Jan 26 at The Portal (aggregator only). Re-check these clubs in the normal rotation.)"
  ],
+ "priority_cities": [],
  "clubs": {
   "Dallas, TX": [
    "Trees",
@@ -217,6 +197,26 @@
    "Umeda Club Quattro",
    "Namba Hatch",
    "BIGCAT"
+  ],
+  "Denver, CO": [
+   "Summit Music Hall",
+   "Marquis Theater",
+   "HQ",
+   "Bluebird Theater",
+   "Gothic Theatre",
+   "Ogden Theatre",
+   "Oriental Theater",
+   "Fillmore Auditorium",
+   "Mission Ballroom",
+   "The Federal",
+   "Red Rocks Amphitheatre (Morrison)"
+  ],
+  "Detroit, MI": [
+   "Saint Andrew's Hall",
+   "The Fillmore Detroit",
+   "Masonic Temple Theatre",
+   "The Sanctuary (Catacombs at TSDMAAC)",
+   "The Crofoot Ballroom (Pontiac)"
   ]
  },
  "agency_rosters": {

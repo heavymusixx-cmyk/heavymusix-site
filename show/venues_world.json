@@ -187,5 +187,83 @@
    "https://www.showboxpresents.com/venue-info/the-showbox",
    "https://www.axs.com/venues/101491"
   ]
+ },
+ "The Fillmore Detroit | Detroit, MI": {
+  "address": "2115 Woodward Ave, Detroit, MI 48201",
+  "phone": "(313) 961-5451",
+  "kids": "Age limits are set show by show; at an age-restricted show no one under the limit gets in, even with a parent, and photo ID is checked.",
+  "src": [
+   "https://thefillmoredetroit.com/visit",
+   "https://blog.ticketmaster.com/venue-faq-fillmore-detroit-mi"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Saint Andrew's Hall | Detroit, MI": {
+  "address": "431 E Congress St, Detroit, MI 48226",
+  "src": [
+   "https://saintandrewsdetroit.com/private-events",
+   "https://www.detroittheater.org/venues/st-andrews-hall/location"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "The Fillmore Philadelphia | Philadelphia, PA": {
+  "address": "29 E Allen Street, Philadelphia, PA 19123",
+  "phone": "(215) 309-0150",
+  "src": [
+   "https://thefillmorephilly.com/plan-your-visit",
+   "https://www.visitphilly.com/things-to-do/attractions/the-fillmore-philadelphia/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Theatre of Living Arts | Philadelphia, PA": {
+  "address": "334 South St, Philadelphia, PA 19147",
+  "phone": "(215) 922-1011",
+  "src": [
+   "https://www.livenation.com/venue/KovZpZAEAIaA/theatre-of-living-arts-events",
+   "https://www.visitphilly.com/things-to-do/attractions/theater-of-the-living-arts-tla/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Varsity Theater | Minneapolis, MN": {
+  "address": "1308 4th St SE, Minneapolis, MN 55414",
+  "src": [
+   "https://www.minneapolis.org/directory/varsity-theater/",
+   "https://blog.ticketmaster.com/venue-faq-varsity-theater-minneapolis-mn/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Danforth Music Hall | Toronto, ON": {
+  "address": "147 Danforth Ave, Toronto, ON M4K 1N2",
+  "phone": "(416) 778-8163",
+  "kids": "At 19+ shows no one under 19 gets in under any circumstances; valid government photo ID is required.",
+  "src": [
+   "https://www.thedanforth.com/faq",
+   "https://www.destinationtoronto.com/listing/danforth-music-hall/40902/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
  }
 }
