@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-27",
+  "by": "Site manager",
+  "changed": [
+   "Have your say: new band question \"What's working for your band right now?\" (tick boxes: fans who come back, merch at shows, selling music straight to fans, a venue or promoter that treats us right, social media, other bands, radio/playlists/press, not much yet), right after the money question. Totals arrive as say/band/works/* in visitors.json \"survey\""
+  ],
+  "why": "Heavy, Dec 27, 2026: \"Yes what works. That's important\". The questionnaire only asked what's wrong; what already works tells us what to copy and build on. Same look, ticks only, no names",
+  "undo": "delete the \"What's working for your band\" fieldset in have-your-say.html"
+ },
+ {
+  "date": "2026-12-27",
   "changed": [
    "have-your-say.html: 3 new band questions (ticks only): what eats your band's time, what you'd pay someone fair to take off your plate (up to 3, with 'we'd rather learn it ourselves'), and a fair price range"
   ],
