@@ -6,52 +6,16 @@
    "Ozzy Osbourne",
    "Judas Priest",
    "Iron Maiden",
-   "Metallica"
+   "Metallica",
+   "Dio",
+   "Megadeth",
+   "Accept",
+   "Trivium",
+   "Spiritbox",
+   "Architects",
+   "Bullet For My Valentine"
   ],
-  "by": "Heavy, Dec 28, 2026"
+  "by": "Heavy, Dec 28, 2026 (first five); the seven candidates added the same night: 'They are all cross over'"
  },
- "candidates": [
-  {
-   "band": "Dio",
-   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Megadeth",
-   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Accept",
-   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Trivium",
-   "seen": "SiriusXM Liquid Metal and Octane (rock)",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Spiritbox",
-   "seen": "SiriusXM Octane (rock) and our metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Architects",
-   "seen": "SiriusXM Octane (rock) and our metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  },
-  {
-   "band": "Bullet For My Valentine",
-   "seen": "SiriusXM Octane (rock); on Heavy's review list for the metal radio",
-   "date": "2026-12-28",
-   "status": "ask Heavy"
-  }
- ]
+ "candidates": []
 }
