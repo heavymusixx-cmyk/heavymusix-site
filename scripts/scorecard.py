@@ -148,6 +148,27 @@ def main():
     top = sorted((p for p in social.get("posts", []) if (p.get("when") or "")[:10] >= cut),
                  key=lambda p: -(p.get("views") or p.get("post_video_views") or 0))[:5]
 
+    # Money milestones (Heavy, Dec 28, 2026: "Yes"). YouTube pays in two steps (YouTube Help, checked Dec 28, 2026):
+    # entry tier = 500 subscribers + 3 uploads in 90 days + 3M Shorts views in 90 days (or 3,000 watch hours in 12 months);
+    # full tier = 1,000 subscribers + 10M Shorts views in 90 days (or 4,000 watch hours). Watch hours can't be read here.
+    # Shorts views = lifetime views of the Shorts posted in the last 90 days (close enough to see the trend).
+    cut90 = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=90)).isoformat()[:10]
+    shorts90 = [p for p in social.get("posts", []) if p.get("platform") == "youtube" and (p.get("when") or "")[:10] >= cut90]
+    sv90 = sum(p.get("views") or 0 for p in shorts90)
+    subs, fans = row.get("youtube_subscribers"), row.get("email_subscribers")
+    def pct(n, goal):
+        return round(100 * n / goal, 1) if isinstance(n, (int, float)) else None
+    milestones = {
+        "youtube_entry_tier": {"subscribers": subs, "subscribers_goal": 500, "subscribers_pct": pct(subs, 500),
+                               "shorts_views_90d": sv90, "shorts_views_goal": 3_000_000, "shorts_views_pct": pct(sv90, 3_000_000),
+                               "uploads_90d": len(shorts90), "uploads_goal": 3},
+        "youtube_full_tier": {"subscribers_goal": 1000, "subscribers_pct": pct(subs, 1000),
+                              "shorts_views_goal": 10_000_000, "shorts_views_pct": pct(sv90, 10_000_000)},
+        # sponsors ask for the email list first; 1,000 real fans is the first number worth showing a local sponsor
+        "email_fans": {"now": fans, "goal": 1000, "pct": pct(fans, 1000)},
+        "note": "Shorts views are lifetime views of Shorts posted in the last 90 days; watch hours are not readable here.",
+    }
+
     card = {
         "updated": dt.datetime.now(AZ).strftime("%Y-%m-%d %H:%M Arizona"),
         "summary": {
@@ -156,6 +177,7 @@ def main():
             # Dec 28, 2026 (Heavy: "No one is listening"): people listen on YouTube, not on the site, so plays of the
             # 24/7 radio playlist on YouTube count as listening too (views gained in the last 7 days).
             "youtube_radio_plays_last_7_days": change.get("youtube_radio_views", {}).get("vs_7d"),
+            "money_milestones": milestones,
             "signup_clicks_last_7_days": sum(v.get("signup_clicks") or 0 for v in week_v),
             "visitor_to_signup_click_rate_7d": round(sum(v.get("signup_clicks") or 0 for v in week_v) / max(1, sum(v.get("heavymusix_visitors") or 0 for v in week_v)), 3),
             "change": change,

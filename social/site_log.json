@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-28",
+  "change": "New: metal-shows-report.html (busiest cities, countries, venues, touring bands, shows by month, all-ages share), built daily from the shows we already list, linked from metal-shows.html; a monthly snapshot in show/shows_report.json gives 'up N since last month'. Shop page: an anonymous 'I want a HeavyMusix shirt' tap (counted as shirt_want in visitors.json, once per device) and the email box for the shop opening. Scorecard: money_milestones (YouTube entry and full tier progress, email fans toward 1,000).",
+  "why": "Heavy, Dec 28, 2026: 'Yes' to the milestone tracker, monthly shows report and shirt demand count. Uses existing data, no new personal data, current look.",
+  "number": "shirt_want before the February shirt launch; links and quotes to the report; email joins from shop",
+  "check": "2027-01-28",
+  "undo": "remove the shows_report_part.py exec line in build_pages.py and the line in world_shows_part.py; git revert the shop.html change"
+ },
+ {
+  "date": "2026-12-28",
   "change": "Get heard page: the 'Tell me when it opens' button sent bands to the fan email page (16 visits Dec 27, 0 sign-ups, 3 started and quit). Now the email box sits right in the 'Submissions open soon' box (same one-box form and look), and the 'Tell us what your band needs' survey link moved up under it. Also removed the live-region role from that box, since it now holds a form.",
   "why": "Heavy: 'Change update what needs to be done.' Passes the Decision test: no new data beyond the existing email list and privacy page, same Style C look (growth exception), helps bands and us.",
   "number": "join-sent/submit and say/sent/band per week (were 0)",

@@ -303,6 +303,7 @@ W_BODY = f"""<section class="hero"><div class="wrap">
   <div class="mycity" id="mycity-out" hidden></div>
   <p>Going to a festival or a cruise? <a href="metal-festivals.html">Metal festivals and cruises</a>, with the bands to hear first.</p>
   <p>In Arizona? <a href="arizona-metal-shows.html">Every Arizona metal show this week</a> has filters and venue directions.</p>
+  <p>Where is metal playing most? <a href="metal-shows-report.html">The metal shows report</a>: busiest cities, clubs and touring bands.</p>
 </div></section>
 {W_NEAR.replace("CITY", "")}{MYSHOWS_HTML}<section aria-labelledby="w-browse"><div class="wrap">
   <h2 id="w-browse">Browse by country</h2>

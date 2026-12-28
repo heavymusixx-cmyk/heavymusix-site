@@ -41,8 +41,20 @@
 <section class="hero"><div class="wrap">
   <p class="kicker">Shop &middot; Coming soon</p>
   <h1>HeavyMusix shirts and stickers</h1>
-  <p class="lead">Shirts and stickers are coming soon. The shop isn&rsquo;t open yet. Get the HeavyMusix email to hear first when it opens.</p>
-  <div class="btns"><button type="button" class="btn" data-follow>Follow HeavyMusix</button><a class="btn ghost" href="checklist-ep1.html">Free band checklist</a></div>
+  <p class="lead">Shirts and stickers are coming soon. The shop isn&rsquo;t open yet. Tap below if you want one, so we make enough.</p>
+  <div class="btns"><button type="button" class="btn" id="shirt-want">I want a HeavyMusix shirt</button><a class="btn ghost" href="checklist-ep1.html">Free band checklist</a></div>
+  <p class="muted small" id="shirt-msg" role="status" aria-live="polite">One tap tells us how many shirts to make. No sign-up, no name.</p>
+  <form class="joinform panjoin" data-from="shop" data-s="1" method="post" novalidate style="margin-top:14px"><label for="shop-email">Your email, to hear when the shop opens</label><input class="joinin" id="shop-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com"><button type="submit" class="joinbtn">Tell me when it opens</button><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><p class="joinfine">One free email every Tuesday: metal news, shows and the shop when it opens. Leave in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p><p class="joinmsg" role="status" aria-live="polite"></p></form>
+  <script>(function(){ /* Dec 28, 2026: anonymous shirt demand count (shirt-want/shop in visitors.json "shirt_want"); once per device */
+    var b = document.getElementById("shirt-want"), m = document.getElementById("shirt-msg"), K = "hmx-shirt";
+    function done(){ b.disabled = true; b.textContent = "Counted. Thank you!"; m.textContent = "We'll make enough. Leave your email below to hear the day the shop opens."; }
+    try { if (localStorage.getItem(K) === "1") done(); } catch (x) {}
+    b.addEventListener("click", function(){
+      try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: "shirt-want/shop", title: "shirt-want/shop", event: true}); } catch (x) {}
+      try { localStorage.setItem(K, "1"); } catch (x) {}
+      done();
+    });
+  })();</script>
 </div></section>
 
 <section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>

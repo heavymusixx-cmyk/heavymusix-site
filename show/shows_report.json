@@ -1,0 +1,53 @@
+{
+ "months": {
+  "2026-12": {
+   "date": "2026-12-28",
+   "shows": 1449,
+   "cities": 393,
+   "countries": 42,
+   "next_90_days": 742,
+   "top_cities": [
+    [
+     "Las Vegas, NV",
+     32
+    ],
+    [
+     "Munich",
+     25
+    ],
+    [
+     "Mesa, AZ",
+     24
+    ],
+    [
+     "London",
+     24
+    ],
+    [
+     "Berlin",
+     23
+    ],
+    [
+     "Paris",
+     22
+    ],
+    [
+     "Hamburg",
+     21
+    ],
+    [
+     "Chicago, IL",
+     20
+    ],
+    [
+     "Phoenix, AZ",
+     20
+    ],
+    [
+     "Dallas, TX",
+     19
+    ]
+   ]
+  }
+ }
+}

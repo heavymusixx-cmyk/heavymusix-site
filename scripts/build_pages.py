@@ -1245,6 +1245,7 @@ if not os.path.exists("show/albums.json") or open("show/albums.json", encoding="
         f.write(_bdoc)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "world_shows_part.py"), encoding="utf-8").read())   # metal shows worldwide (owner, Dec 20, 2026)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "shows_report_part.py"), encoding="utf-8").read())   # metal shows report (Heavy, Dec 28, 2026)
 
 # ---------------------------------------------------------------- sitemap
 MAIN = ["", "news.html", "show.html", "bands.html", "arizona.html", "series.html",

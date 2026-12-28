@@ -104,6 +104,7 @@ def main():
     row["song_shares"] = sumpre("share-song")
     row["promo_plays"] = {evp(h)[11:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("promo-play/")}   # the videos for bands and fans
     row["survey"] = {evp(h)[4:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("say/")}   # have-your-say.html, totals only
+    row["shirt_want"] = sumpre("shirt-want")   # Dec 28, 2026: "I want a HeavyMusix shirt" taps on shop.html, demand before the Feb launch
 
     # Where visitors come from (Dec 21, 2026): Google, Instagram, YouTube, Facebook... and which countries.
     # Without this we can't tell which promotion works. One failing call never stops the rest.
