@@ -3,6 +3,16 @@
   "date": "2026-12-27",
   "by": "Site manager",
   "changed": [
+   "Have your say: six new choices under 'First, who are you?' (label, manager, booker or promoter, venue, DJ/radio/podcast, metal writer) open a section 'For people who work in metal' with five tick questions: what hurts, what's working, the one thing to change, what would help (up to three), where the business is going. Counted by role as say/<role>/... in visitors.json 'survey'",
+   "Yearly invitations set up: social/industry_survey.json (rules and log), CLAUDE.md line; the media outreach task sends up to 5 a weekday from Jan 5 to Jan 31, 2027"
+  ],
+  "why": "Heavy, Dec 27, 2026: 'Separately and yearly send the same to labels management bookers dj. Etc to learn and understand pain change works improvement to what works', then 'Go'. Number: answers per role, goal 25 each by Jan 31, 2027. Same look, ticks only, no names, no price or deal questions",
+  "undo": "delete the six role choices and the sy-ind section in have-your-say.html, and the CLAUDE.md line and social/industry_survey.json"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Site manager",
+  "changed": [
    "Have your say: new band question \"What's working for your band right now?\" (tick boxes: fans who come back, merch at shows, selling music straight to fans, a venue or promoter that treats us right, social media, other bands, radio/playlists/press, not much yet), right after the money question. Totals arrive as say/band/works/* in visitors.json \"survey\""
   ],
   "why": "Heavy, Dec 27, 2026: \"Yes what works. That's important\". The questionnaire only asked what's wrong; what already works tells us what to copy and build on. Same look, ticks only, no names",

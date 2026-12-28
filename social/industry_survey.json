@@ -1,0 +1,15 @@
+{
+ "_about": "Yearly 'Have your say' invitations to people who work in metal (Heavy, Dec 27, 2026: 'Separately and yearly send the same to labels management bookers dj. Etc to learn and understand pain change works improvement to what works', then 'Go'). The questions are on have-your-say.html (short link heavymusix.com/say): pick a role under 'First, who are you?' and the same four themes come up for every role: what hurts, what works, what to change, what helps. Answers are anonymous ticks, counted as say/<role>/<question>/<answer> in 'survey' in visitors.json.",
+ "roles": ["label", "manager", "booker", "venue", "dj", "press"],
+ "window_2027": {"start": "2027-01-05", "end": "2027-01-31"},
+ "rules": [
+  "Who sends: the daily media outreach task, on weekdays inside the window, up to 5 invitations a day, ON TOP OF its 4 media notes, 3 venues and 2 festivals.",
+  "Who gets one: labels, managers, booking agents and promoters, venues, DJs, radio hosts and podcasters, and metal writers we already know, from social/media_outreach.json (sent, targets, venue_queue, festival_queue) and the label, management and booking contacts in social/band_notes.json. Mix the roles so every role gets invites. Only an address the person or company publishes themselves. Never a name on rotator/not_here.json. Never a fan or a private person.",
+  "Once a year per address: log every invite under 'sent' below (date, role, contact, address) and never send twice in the same year. One short reminder at most, 10 or more days later, only if the window is still open.",
+  "The note: social/email_template.html, signed 'Heavy'. Personal first line (something true about their work), then: we're asking bands, fans and people who work in metal what hurts, what works and what they'd change; two minutes, anonymous, tick boxes only; link https://heavymusix.com/say/ ; everyone invited gets the totals when we publish them. One ask only (answer the questions). No share ask, no follow ask, no guest pitch, no offer, no deal, nothing about money.",
+  "Never ask, in the email or the questions, about prices, fees or deal terms they charge or pay (competitors comparing prices is a lawyer's question).",
+  "Results: after the window closes, the Sunday weekly review adds up the totals by role and tells Heavy. A group is described as 'N labels told us', never 'the industry says', and nothing is claimed for a group under 25 answers. Totals only, never one person's answers. The yearly 'What metal told us' write-up and its send to everyone invited wait for Heavy's look at the draft.",
+  "Next year: open a new window in January 2028 and repeat; compare the totals with 2027."
+ ],
+ "sent": []
+}
