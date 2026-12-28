@@ -38105,7 +38105,13 @@
   "tour": [],
   "tour_checked": "2026-12-27",
   "official": "https://www.flotstildeath.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "flotsamandjetsamofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.flotstildeath.com/category/news",
+   "https://www.afm-records.com/blogs/news/flotsam-and-jetsam-i-am-the-weapon-3"
+  ]
  },
  "slaughter-to-prevail": {
   "name": "Slaughter To Prevail",
@@ -42513,7 +42519,9 @@
   "tour_checked": "2026-12-19",
   "country_checked": "2026-12-19",
   "official": "https://www.instagram.com/nuclear_remains/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "nuclear_remains",
+  "ig_ok": true
  },
  "at-the-gates": {
   "name": "At the Gates",
