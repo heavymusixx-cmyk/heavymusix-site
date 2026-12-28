@@ -82,6 +82,15 @@ try:
 except Exception as e:
     problems.append(f"history.js could not be read ({e})")
 
+# 4b. A history moment's band link must point at a band page that exists (Dec 28, 2026: the home page's
+# "This day in metal" linked "Listen on HeavyMusix Radio" to Avenged Sevenfold, which has no page and isn't on the radio).
+try:
+    for _slug in sorted(set(re.findall(r'band:\s*"([^"]+)"', open("history.js", encoding="utf-8").read()))):
+        if not os.path.exists(os.path.join("bands", _slug + ".html")):
+            problems.append(f'history.js links band "{_slug}" but bands/{_slug}.html does not exist (set band: "" or build the page).')
+except Exception as e:
+    problems.append(f"history.js band links could not be checked ({e})")
+
 # 5. Today's social clips were made (the clip robot runs at 6:11 AM)
 try:
     ci = json.load(open("clips/info.json", encoding="utf-8"))

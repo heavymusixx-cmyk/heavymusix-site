@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-28",
+  "idea": "A second, quiet way to listen next to every 'Listen free' / 'Play <band>' button: 'or open the 24/7 playlist on YouTube' (a plain text link, counted as play-tap/yt-out). Visitors who already live in YouTube can press play where it just works, and those plays count for the hub plan's 'music where people already listen'.",
+  "numbers": "Dec 27: 57 visitors, 2 listeners, 0.0 listening hours, 2 play taps (home-hero 1, band-top 1); 169 visitors and 0 listening hours in 7 days. 31 of 57 visitors came from YouTube. The 24/7 playlist has 4,817 views on YouTube, so people do press play there.",
+  "research": "On iPhones, sound only starts after a tap on the video itself (WebKit's video policy, https://webkit.org/blog/6784/new-video-policies-for-ios/), which is the extra step our site player needs (tapHint in radio.js). CLAUDE.md hub plan (Heavy, Dec 27, 2026): listening counts wherever it happens, not only on heavymusix.com.",
+  "would_change": "one small text link under the existing Listen/Play buttons (home hero, band pages, radio page); no new button, color or layout",
+  "status": "for discussion with Heavy"
+ },
+ {
+  "date": "2026-12-28",
   "idea": "Metal or Rock, chosen at the top: a slim 'Metal | Rock' switch at the top of every page once heavymusix.com/rock exists, so a visitor arriving from any post sees which side they're on and can switch. Rock pages carry the rock tagline 'Where the Rockers live.' and its own look accents; metal pages stay exactly as they are.",
   "research": "Heavy, Dec 28, 2026: 'The site off the top needs to identify metal or rock right so if the click a post they can choose'. Builds on the Dec 27 'signposts, not a choice screen' plan (a line in the menu, footer and one home card). Posts link straight to the right side (rock posts to /rock or the rock playlist, metal posts to metal pages), so most visitors never need to switch; the top switch is for the ones who want the other side.",
   "would_change": "header on every page (design freeze: mockup first, Heavy decides)",

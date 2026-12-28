@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-28",
+  "changed": [
+   "history.js: today's 'This day in metal' moments for Jimmy \"The Rev\" Sullivan (Avenged Sevenfold) and Alexi Laiho (Children of Bodom) linked 'Listen on HeavyMusix Radio' to band pages that don't exist (neither band is on the radio). The moments stay; the dead link is gone (band: \"\").",
+   "scripts/health_check.py 4b: flags any history.js band link whose bands/<slug>.html doesn't exist, so it can't happen silently again.",
+   "scripts/world_shows_part.py: one show listed twice when a tour date wrote the club as 'Arizona Financial Theatre (with Polyphia)' (Phoenix, Feb 5: Ladrones alone and Polyphia, Ladrones, RJ Pasin). A '(with ...)' note no longer splits a show, and when two rows of the same show merge, a band missing from the bill is added instead of dropped (Lima: Slipknot, Hatebreed). Count is now 1,407 real shows (was 1,449 with doubles); 9 city pages fell under the 3-show minimum and go away (old links fall to metal-shows.html through 404.html)."
+  ],
+  "why": "Broken link and double-counted shows on the home page and city pages; 'We say only what's true'. No look change.",
+  "undo": "git revert this commit (history.js, scripts/health_check.py, scripts/world_shows_part.py) and rebuild"
+ },
+ {
+  "date": "2026-12-28",
   "change": "New: metal-shows-report.html (busiest cities, countries, venues, touring bands, shows by month, all-ages share), built daily from the shows we already list, linked from metal-shows.html; a monthly snapshot in show/shows_report.json gives 'up N since last month'. Shop page: an anonymous 'I want a HeavyMusix shirt' tap (counted as shirt_want in visitors.json, once per device) and the email box for the shop opening. Scorecard: money_milestones (YouTube entry and full tier progress, email fans toward 1,000).",
   "why": "Heavy, Dec 28, 2026: 'Yes' to the milestone tracker, monthly shows report and shirt demand count. Uses existing data, no new personal data, current look.",
   "number": "shirt_want before the February shirt launch; links and quotes to the report; email joins from shop",

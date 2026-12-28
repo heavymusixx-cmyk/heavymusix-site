@@ -46,11 +46,15 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     name, region, country = p
     # Same night, same city, same club = one show, even when one source writes "The Rebel Lounge" and another "Rebel Lounge"
     # (Dec 26, 2026). The fuller bill wins. The city is part of the check, so House of Blues in two cities stays two shows.
-    k = (d, name.lower(), region, re.sub(r"^the\s+|[^\w]+", "", (venue or "").lower().strip()))
+    # A "(with ...)" note after the club ("Arizona Financial Theatre (with Polyphia)") is not part of its name (Dec 28, 2026:
+    # Phoenix listed Ladrones and Polyphia's Feb 5 bill twice).
+    k = (d, name.lower(), region, re.sub(r"^the\s+|[^\w]+", "", re.sub(r"\s*\(with [^)]*\)", "", (venue or "").lower()).strip()))
     old = _w_seen.get(k) if venue else None
     if old:
         if len(bill) > len(old["bands"]) and old["bands"].lower() in bill.lower():
             old["bands"], old["band"] = bill, ""
+        elif bill.lower() not in old["bands"].lower():   # a band on the same bill isn't dropped (Dec 28, 2026)
+            old["bands"], old["band"] = old["bands"] + ", " + bill, ""
         old["age"] = old["age"] or age
         return
     W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
