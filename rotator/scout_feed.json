@@ -1,6 +1,6 @@
 {
  "_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
- "made": "2026-12-28 21:59 UTC",
+ "made": "2026-12-28 22:02 UTC",
  "liquid_metal": {
   "source": "https://xmplaylist.com/api/station/liquidmetal/most-heard",
   "songs": [
@@ -1353,6 +1353,261 @@
      "plays": 27
     }
    ]
+  },
+  "octane": {
+   "source": "https://xmplaylist.com/api/station/octane/most-heard",
+   "songs": [
+    {
+     "band": "Deadlands",
+     "song": "Savior",
+     "plays": 183
+    },
+    {
+     "band": "Overgrown",
+     "song": "Waiting Room",
+     "plays": 181
+    },
+    {
+     "band": "From Ashes to New",
+     "song": "After Death",
+     "plays": 161
+    },
+    {
+     "band": "The Funeral Portrait",
+     "song": "My Future Prediction",
+     "plays": 161
+    },
+    {
+     "band": "Sleep Theory",
+     "song": "Giving In",
+     "plays": 159
+    },
+    {
+     "band": "Ninth Key",
+     "song": "HAPPY FEELS LIKE",
+     "plays": 156
+    },
+    {
+     "band": "Three Days Grace",
+     "song": "Dominate",
+     "plays": 155
+    },
+    {
+     "band": "In This Moment, Dayseeker",
+     "song": "I Want To Believe",
+     "plays": 155
+    },
+    {
+     "band": "Beartooth",
+     "song": "Beautiful Again",
+     "plays": 154
+    },
+    {
+     "band": "Imminence",
+     "song": "Crestfallen",
+     "plays": 154
+    },
+    {
+     "band": "Dayseeker",
+     "song": "Shapeshift",
+     "plays": 154
+    },
+    {
+     "band": "Architects",
+     "song": "Machine",
+     "plays": 151
+    },
+    {
+     "band": "Scatterbrain",
+     "song": "HERE WE GO AGAIN",
+     "plays": 131
+    },
+    {
+     "band": "Staind",
+     "song": "Ghosts",
+     "plays": 118
+    },
+    {
+     "band": "Lakeview, The Ghost Inside",
+     "song": "Kill Me First",
+     "plays": 105
+    },
+    {
+     "band": "Black Veil Brides, Lilith Czar",
+     "song": "Cut",
+     "plays": 101
+    },
+    {
+     "band": "Outlier",
+     "song": "Through The Trees",
+     "plays": 101
+    },
+    {
+     "band": "Autumn Kings",
+     "song": "Only Human",
+     "plays": 100
+    },
+    {
+     "band": "Never Obey Again",
+     "song": "Coming Undone",
+     "plays": 97
+    },
+    {
+     "band": "If Not For Me, Wind Walkers",
+     "song": "Lie Awake",
+     "plays": 96
+    },
+    {
+     "band": "Nevertel",
+     "song": "Last Breath",
+     "plays": 95
+    },
+    {
+     "band": "Catch Your Breath",
+     "song": "Red Alert",
+     "plays": 94
+    },
+    {
+     "band": "Evanescence",
+     "song": "Tell Me When You've Had Enough",
+     "plays": 92
+    },
+    {
+     "band": "Bullet For My Valentine",
+     "song": "Social Apocalypse",
+     "plays": 89
+    },
+    {
+     "band": "Motionless In White, Skylar Grey",
+     "song": "R.I.P.",
+     "plays": 83
+    },
+    {
+     "band": "Wage War",
+     "song": "Blindfold",
+     "plays": 77
+    },
+    {
+     "band": "Breaking Benjamin",
+     "song": "Something Wicked",
+     "plays": 77
+    },
+    {
+     "band": "Ice Nine Kills",
+     "song": "Play Dead",
+     "plays": 76
+    },
+    {
+     "band": "Motionless In White",
+     "song": "Afraid Of The Dark",
+     "plays": 75
+    },
+    {
+     "band": "Shinedown",
+     "song": "Young Again",
+     "plays": 73
+    },
+    {
+     "band": "Ninth Key",
+     "song": "NO PLACE LIKE HOME",
+     "plays": 71
+    },
+    {
+     "band": "Currents",
+     "song": "Retributioner",
+     "plays": 71
+    },
+    {
+     "band": "Starset",
+     "song": "a n n 1 h 1 l a t 1 0 n",
+     "plays": 69
+    },
+    {
+     "band": "Rain City Drive",
+     "song": "Slither",
+     "plays": 69
+    },
+    {
+     "band": "Kami Kehoe",
+     "song": "UR GONE",
+     "plays": 69
+    },
+    {
+     "band": "Heartline",
+     "song": "Seeing Double",
+     "plays": 68
+    },
+    {
+     "band": "Slash, Myles Kennedy & The Conspirators",
+     "song": "Flying Blind",
+     "plays": 67
+    },
+    {
+     "band": "Nickelback",
+     "song": "Lift Somebody Up",
+     "plays": 67
+    },
+    {
+     "band": "Black Label Society",
+     "song": "Ozzy's Song",
+     "plays": 67
+    },
+    {
+     "band": "The Warning",
+     "song": "Bite My Tongue",
+     "plays": 66
+    },
+    {
+     "band": "PRESIDENT",
+     "song": "Sleepwalker",
+     "plays": 66
+    },
+    {
+     "band": "Ice Nine Kills, Mckenna Grace",
+     "song": "Twisting The Knife",
+     "plays": 66
+    },
+    {
+     "band": "Spiritbox",
+     "song": "Mourning",
+     "plays": 65
+    },
+    {
+     "band": "Trivium",
+     "song": "Crown In The Grave",
+     "plays": 64
+    },
+    {
+     "band": "Chad Gray",
+     "song": "Beautiful",
+     "plays": 63
+    },
+    {
+     "band": "Point North",
+     "song": "DEATHTRAP",
+     "plays": 63
+    },
+    {
+     "band": "Ninth Key",
+     "song": "DARK TIME SUNSHINE",
+     "plays": 62
+    },
+    {
+     "band": "Nathyn",
+     "song": "Down",
+     "plays": 62
+    },
+    {
+     "band": "Butcher Babies",
+     "song": "Blame It On The Wind",
+     "plays": 61
+    },
+    {
+     "band": "Saliva",
+     "song": "Edge of a Knife",
+     "plays": 61
+    }
+   ]
   }
  },
  "radio_keys": [
@@ -1453,7 +1708,6 @@
   "blacksabbath|voodoo",
   "blacksabbath|wishingwell",
   "blackspikes|revana",
-  "bloodstaintopic|taintme",
   "bloodstain|annihilationline",
   "bloodstain|bannerofsupremacy",
   "bloodstain|betrayandbehold",
@@ -1465,6 +1719,7 @@
   "bloodstain|liesbleedingthrough",
   "bloodstain|somethingsinister",
   "bloodstain|stillalive",
+  "bloodstain|taintme",
   "bluemedusa|crocodile",
   "bluemedusa|flyingmonkey",
   "bodycount|bodycountsinthehouse",
@@ -1694,8 +1949,8 @@
   "exhorder|thearmsofman",
   "exhorder|themanthatneverwas",
   "exhorder|yesterdaysbones",
-  "exodustopic|asitwasasitsoonshallbe",
   "exodus|antiseed",
+  "exodus|asitwasasitsoonshallbe",
   "exodus|blacklist",
   "exodus|bondedbyblood",
   "exodus|btk",
@@ -1741,10 +1996,10 @@
   "extol|vilepath",
   "extol|wreckedwithinwalls",
   "fallinginreverse|joseph",
-  "fayencedreamtopic|consequenceofpersonality",
   "fayencedream|acquiescence",
   "fayencedream|awhitedsepulcher",
   "fayencedream|blithe",
+  "fayencedream|consequenceofpersonality",
   "fayencedream|dawn",
   "fayencedream|dissolutionofwill",
   "fayencedream|faithsmystery",
@@ -1766,12 +2021,12 @@
   "fku|screambloodymosher",
   "fku|thepitandtheposer",
   "fku|theyare237",
-  "flotsamandjetsamtopic|harvestingthehate",
   "flotsamandjetsam|burnthesky",
   "flotsamandjetsam|doomsdayforthedeceiver",
   "flotsamandjetsam|dreamsofdeath",
   "flotsamandjetsam|hammerhead",
   "flotsamandjetsam|hardonyou",
+  "flotsamandjetsam|harvestingthehate",
   "flotsamandjetsam|irontears",
   "flotsamandjetsam|noplacefordisgrace",
   "flotsamandjetsam|ratsinthetemple",
@@ -2031,13 +2286,13 @@
   "mastodon|poisonousweapons",
   "mastodon|snakesfordinner",
   "mastodon|yourghostagain",
-  "megadethtopic|fivemagics",
   "megadeth|angryagain",
   "megadeth|atoutlemondesetmefree",
   "megadeth|backintheday",
   "megadeth|conquerordie",
   "megadeth|countdowntoextinction",
   "megadeth|dreadandthefugitivemind",
+  "megadeth|fivemagics",
   "megadeth|foreclosureofadream",
   "megadeth|hangar182004remix",
   "megadeth|highspeeddirt",
@@ -2255,7 +2510,6 @@
   "poisonthewell|primalbloom",
   "powertrip|precinct3",
   "powertrip|scavenger",
-  "praetortopic|peoplepleaser",
   "praetor|carefullyselected",
   "praetor|distantroad",
   "praetor|enemy",
@@ -2264,6 +2518,7 @@
   "praetor|massextinctiondemo",
   "praetor|moveon",
   "praetor|noreturn",
+  "praetor|peoplepleaser",
   "praetor|pitchblack",
   "praetor|thespiralofaddiction",
   "praetor|traitorsindisguise",
@@ -2272,8 +2527,8 @@
   "praetor|wickedtongue",
   "primalfear|vengeancenow",
   "prong|newcommission",
-  "protesttheherotopic|cestlavie",
   "protestthehero|blindfoldsaside",
+  "protestthehero|cestlavie",
   "protestthehero|goddessbound",
   "protestthehero|grandfathersaxe",
   "protestthehero|tandem",
@@ -2350,7 +2605,6 @@
   "sikth|pussyfoot",
   "sikth|undertheweepingmoon",
   "slaughtertoprevail|russiangrizzlyinamerica",
-  "slayertopic|warensemble",
   "slayer|213",
   "slayer|angelofdeath",
   "slayer|deadskinmask",
@@ -2362,6 +2616,7 @@
   "slayer|spilltheblood",
   "slayer|threshold",
   "slayer|vices",
+  "slayer|warensemble",
   "slipknot|duality",
   "slipknot|gematriathekillingname",
   "slipknot|leftbehind",
@@ -2390,7 +2645,6 @@
   "testament|shadowpeople",
   "testament|theevilhaslanded",
   "testament|thenumbergame",
-  "theblackdahliamurdertopic|jars",
   "theblackdahliamurder|aftermath",
   "theblackdahliamurder|agraverobberswork",
   "theblackdahliamurder|avulgarpicture",
@@ -2401,6 +2655,7 @@
   "theblackdahliamurder|funeralthirst",
   "theblackdahliamurder|iwillreturn",
   "theblackdahliamurder|iworshiponlywhatyoubleed",
+  "theblackdahliamurder|jars",
   "theblackdahliamurder|kingsofthenightworld",
   "theblackdahliamurder|mammothshand",
   "theblackdahliamurder|matriarch",
@@ -2465,7 +2720,6 @@
   "upfront|breakitup",
   "upfront|onceandforall",
   "uponaburningbody|killshot",
-  "vadertopic|intooblivion",
   "vader|anactofdarkness",
   "vader|blackmetal",
   "vader|bones",
@@ -2479,6 +2733,7 @@
   "vader|impure",
   "vader|incarnation",
   "vader|incinerationofthegods",
+  "vader|intooblivion",
   "vader|neversaymyname",
   "vader|rampage",
   "vader|reborninflames",
