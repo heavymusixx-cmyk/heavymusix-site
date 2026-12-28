@@ -1,0 +1,57 @@
+{
+ "_about": "Which side a band is on, and crossover bands. Decided by where the band is really played (Heavy, Dec 28, 2026: 'Xm and other streaming, radio stations, web can help you answer questions'): SiriusXM (Liquid Metal = metal; Ozzy's Boneyard, Hair Nation, Lithium, Octane = rock; rotator/scout_feed.json refreshes them), rock and metal radio station playlists, streaming playlists, and the web (the band's own words, major music press). A band played on both metal and rock outlets is a crossover candidate; Heavy decides each one by name. Crossover = news and shows on both sides; the playlists stay separate.",
+ "crossover": {
+  "bands": [
+   "Black Sabbath",
+   "Ozzy Osbourne",
+   "Judas Priest",
+   "Iron Maiden",
+   "Metallica"
+  ],
+  "by": "Heavy, Dec 28, 2026"
+ },
+ "candidates": [
+  {
+   "band": "Dio",
+   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Megadeth",
+   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Accept",
+   "seen": "SiriusXM Ozzy's Boneyard (rock) and our metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Trivium",
+   "seen": "SiriusXM Liquid Metal and Octane (rock)",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Spiritbox",
+   "seen": "SiriusXM Octane (rock) and our metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Architects",
+   "seen": "SiriusXM Octane (rock) and our metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "seen": "SiriusXM Octane (rock); on Heavy's review list for the metal radio",
+   "date": "2026-12-28",
+   "status": "ask Heavy"
+  }
+ ]
+}
