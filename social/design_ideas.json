@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-28",
+  "idea": "Band pages: put the next show up top. One line under the band's city, e.g. 'Next show: Feb 12, Phoenix · 55 dates', that jumps to the tour dates; nothing else moves.",
+  "research": "Our numbers: band pages are the most-opened pages after For bands and home (Dec 27: Testament 4, Judas Priest 4, Cannibal Corpse 3 visitors; their titles promise 'Tour Dates'), and most visitors come from YouTube. On a phone, Testament's tour dates start about 1,560px down, almost 2 screens, below the bio and the Listen box. Nielsen Norman Group: 'Start content with the most important piece of information', because web readers skim and often stop early (https://www.nngroup.com/articles/inverted-pyramid/). The hub plan's door 2 is 'Is your band coming to your city?', so the answer should be visible without scrolling.",
+  "changes": "One text line in the band-page header built by scripts/build_pages.py (only for bands with upcoming dates); no new style beyond existing text classes.",
+  "number": "taps on the line (GoatCounter event) and city-pick events from band pages; check 14 days after",
+  "status": "for discussion with Heavy"
+ },
+ {
+  "date": "2026-12-28",
+  "idea": "For bands page: the 'Tell me when it opens' button goes to a band landing page (newsletter.html with a short Band Survival Kit sample), not the general Join panel. Builds on the Dec 24 landing-page idea.",
+  "research": "Our numbers: submit.html was the most-opened page on Dec 27 (16 visitors), yet 0 sign-up clicks all week; its only call to action opens the same general Join panel as every other page, though the box promises band news and the Band Survival Kit. NextAfter tested this on a public radio station's site (89,767 visitors): a button leading to a separate sign-up page beat an embedded form, 0.97% vs 0.62% (+55%) (https://www.nextafter.com/experiments/how-does-a-button-on-a-slide-out-impact-email-acquisitions/). Caution: newsletter.html had 3 join-starts and no finished sign-up on Dec 27, so its form should be checked on a real phone first.",
+  "changes": "One button's link on submit.html; newsletter.html content per the Dec 24 idea.",
+  "number": "join-sent from submit.html and newsletter.html; check 14 days after",
+  "status": "for discussion with Heavy"
+ },
+ {
   "date": "2026-12-27",
   "idea": "HeavyMusix Rock signposts, not a choose-your-door home page: when the rock side launches, heavymusix.com stays the metal home exactly as it is, with one small line 'Into hard and classic rock? HeavyMusix Rock' in the menu, footer and one home card; heavymusix.com/rock gets the same line back ('Metal fan? HeavyMusix'); social bios point each way.",
   "research": "Heavy, Dec 27, 2026: 'We specify that for metal go here for hard classic Rock go here. Maybe a new site screen selection home page?' Against a selection screen: it adds a tap before any content (each extra step loses visitors, and we already lose most between Shorts and the site); Google ranks the home page on what is on it, and a two-button gate has almost nothing; the doors opening already plays on the home page, so a gate would stack a second wait; most visitors arrive on show, band and news pages, not the home page, so a gate only some see does little. Signposts give the same 'metal here, rock there' with no extra step.",

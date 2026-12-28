@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-28",
+  "scores": {
+   "us": {
+    "first_impression": 7,
+    "phone_readability": 8,
+    "artwork_personality": 7,
+    "spacing_polish": 8,
+    "speed_to_music_or_shows": 8,
+    "note": "Home, For bands, Testament, a news story, metal-shows and newsletter at 390px and 1280px: no sideways scroll, no broken images, one h1 each, no script errors (only outside fonts/YouTube blocked in this sandbox, so the title font fell back). Accessibility scan (axe, WCAG 2.2 AA) found one failure on 5 of 6 pages: the warmed-up player hidden off screen kept focusable buttons; fixed. Shows score 8 not 9: band-page tour dates sit about 2 phone screens down."
+   },
+   "competitors": "Not scored: Blabbermouth, Metal Injection, Loudwire, Revolver, Lambgoat, Songkick and Bandsintown were all unreachable from this run. We don't judge a look we couldn't see."
+  },
+  "gap": "Not the look: sign-ups (0 clicks in 7 days) and finding tour dates on band pages.",
+  "changed": [
+   "Fix: off-screen warmed-up player is now inert, so keyboard focus can't land on hidden buttons (radio.js v113)"
+  ],
+  "next": "Score competitors when a browser can reach them; check newsletter.html's form on a real phone (3 starts, 0 sent on Dec 27)."
+ },
+ {
   "date": "2026-12-24",
   "scores": {
    "us": {

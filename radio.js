@@ -342,7 +342,7 @@
     if (warm){   // ready and waiting off screen, so the first tap plays at once (browsers only allow sound right after a tap)
       d.classList.add('warm');
       d.style.cssText = 'position:fixed;left:-9999px;top:0;width:360px;opacity:0;pointer-events:none';
-      d.setAttribute('aria-hidden', 'true');
+      d.setAttribute('aria-hidden', 'true'); d.inert = true;   // off screen: keep keyboard focus out of its hidden buttons
     }
     document.body.appendChild(d);
     if (!POPOUT && !warm){ makeDraggable(d); markHome(); }
@@ -501,7 +501,7 @@
     var w = dock();
     if (!w) buildDock();
     else if (w.classList.contains('warm')){
-      w.classList.remove('warm'); w.style.cssText = ''; w.removeAttribute('aria-hidden');
+      w.classList.remove('warm'); w.style.cssText = ''; w.removeAttribute('aria-hidden'); w.inert = false;
       if (!POPOUT){ makeDraggable(w); markHome(); }
       syncControls();
     }

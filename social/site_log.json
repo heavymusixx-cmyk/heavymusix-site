@@ -2,6 +2,14 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Design check: the radio player warmed up off screen (so the first tap plays at once) was hidden from screen readers but its buttons could still take keyboard focus (WCAG 2.2 AA failure on 5 of 6 pages checked). It is now 'inert' until the radio starts; no change to the look. radio.js v113; radio test passes."
+  ],
+  "why": "Accessibility fix (WCAG 2.4.7/4.1.2), design researcher 12:41 PM",
+  "undo": "In radio.js remove 'd.inert = true;' in buildDock and 'w.inert = false;' in withPlayer, bump radio.js?v="
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "Auditor: 'No Hoard of Value' showed under a fake band 'Release' (YouTube placeholder channel); it is Jinjer's (Cloud Factory, 2014). Motorhead's 'The Game' showed as a band called 'WWE' with its own band page. scripts/show.py VIDEO_BAND now names the right band for both; bands/wwe.html is gone (Motorhead's page plays it).",
    "Auditor: the word 'Release' in a Judas Priest story linked to the fake 'Release' band page; build_pages.py NOT_A_BAND keeps placeholder channel names out of story links.",
    "Auditor: Symphony X band note bounced (mail@symphonyx.com dead); marked bounced and put in 'retry'; CLAUDE.md now tells the band-notes task to check for bounces before its run ends.",
