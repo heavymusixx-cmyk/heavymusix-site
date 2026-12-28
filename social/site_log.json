@@ -2,6 +2,17 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Band pages: 'Next show: <date>, <city> · N dates' under the band's city, jumping to the tour dates (were about 2 phone screens down). Counted as next-show taps.",
+   "For bands: 'Tell me when it opens' now goes to newsletter.html#join (the sign-up page) instead of the general Join panel. Counted as submit-tellme.",
+   "newsletter.html: 'A taste of what you get' under the form: the 3 newest stories and today's band tip, live from news-latest.js and tips.js.",
+   "Fix: newsletter.html counted a 'join-start' whenever a /join link focused the email box for the visitor, so Dec 27's 3 'starts' were just arrivals, not abandoned sign-ups. It now counts only when someone types."
+  ],
+  "why": "Heavy, Dec 28, 2026: \"Fix and I like the ideas\" (the two design ideas saved that day). Numbers: next-show taps; join-sent/newsletter and submit-tellme; check Jan 11, 2027.",
+  "undo": "build_pages.py: remove next_html and id=\"tour\" and rebuild; style.css: remove the .nextshow lines (style.css?v=178); submit.html: put back the data-follow button; newsletter.html: remove the #taste section and its script, and change the join-start listener back to focusin."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "Design check: the radio player warmed up off screen (so the first tap plays at once) was hidden from screen readers but its buttons could still take keyboard focus (WCAG 2.2 AA failure on 5 of 6 pages checked). It is now 'inert' until the radio starts; no change to the look. radio.js v113; radio test passes."
   ],
   "why": "Accessibility fix (WCAG 2.4.7/4.1.2), design researcher 12:41 PM",

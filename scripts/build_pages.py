@@ -699,9 +699,14 @@ for key, b in bands.items():
         _az = [bool(re.search(r'(,\s*AZ\b|Arizona)', t.get("city") or "")) for t in _tour]
         _show = [li for i, li in enumerate(_tli) if i < 5 or _az[i]]
         _rest = [li for i, li in enumerate(_tli) if not (i < 5 or _az[i])]
-        tour_html = ('<h2 class="sub">' + esc(b['name']) + ' tour dates</h2><ul class="morenews">' + "".join(_show) + '</ul>'
+        tour_html = ('<h2 class="sub" id="tour">' + esc(b['name']) + ' tour dates</h2><ul class="morenews">' + "".join(_show) + '</ul>'
                      + (f'<details><summary>Show {len(_rest)} more dates</summary><ul class="morenews">' + "".join(_rest) + '</ul></details>' if _rest else '')
                      + (f'<p class="wupd">Dates checked {esc(fmt_date(b["tour_checked"]))}. Always confirm with the venue before you go.</p>' if b.get("tour_checked") else ''))
+    # Next show up top (Heavy, Dec 28, 2026: "I like the ideas"): fans come for tour dates, which sit about 2 phone
+    # screens down, so one line under the band's city answers it and jumps to the list.
+    next_html = (f'<p class="nextshow"><a href="bands/{esc(key)}.html#tour" data-goatcounter-click="next-show">Next show: '
+                 f'{esc(datetime.date.fromisoformat(_tour[0]["d"]).strftime("%b %-d, %Y"))}, {esc(_tour[0].get("city") or "")}'
+                 + (f' &middot; {len(_tour)}&nbsp;dates' if len(_tour) > 1 else '') + '</a></p>') if _tour else ''
     link_html = "".join(f'<a class="btn ghost" href="{esc(v)}">{esc("Band merch" if k == "merch" else k.capitalize())}</a>'
                         for k, v in links.items())
     on_eps = [e for e in live if any(s.get("b") == key for s in e.get("songs", []))]
@@ -713,7 +718,7 @@ for key, b in bands.items():
     body = f"""<section class="hero bandhero"><div class="wrap"><div class="bandposter">
   <p class="kicker">{'HeavyMusix Bloodline' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') and b.get('signed_up') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
-  <p class="lead">{esc(' · '.join(bits))}</p>
+  <p class="lead">{esc(' · '.join(bits))}</p>{next_html}
   <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}" aria-label="{esc(_playall_aria(b["name"], songs))}">&#9654;&#xFE0E; {esc(_playall_text(songs))}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
   <p>{esc(intro)}</p>
   {f'<div class="btns">{link_html}</div>' if link_html else ''}

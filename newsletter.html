@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=177">
+<link rel="stylesheet" href="style.css?v=178">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -57,6 +57,23 @@
     <p class="small" id="signup-soon"><strong>Sign-up not working?</strong> Email <a href="mailto:info@heavymusix.com">info@heavymusix.com</a> and we&rsquo;ll add you.</p>
   </div>
 </div></section>
+
+<section id="taste"><div class="wrap">
+  <h2>A taste of what you get</h2>
+  <p>The newest stories on HeavyMusix right now:</p>
+  <div id="nl-news"></div>
+  <h3>In a band? Today&rsquo;s tip</h3>
+  <div id="nl-tip"></div>
+</div></section>
+<script src="news-latest.js?v=1"></script><script src="tips.js?v=11"></script><script>
+/* Sample above the fold's second screen (Heavy, Dec 28, 2026: "I like the ideas"): show what the email carries, live. */
+(function(){
+  try { var n = document.getElementById("nl-news");
+    if (n && window.NEWS) n.innerHTML = '<ul class="hm-hl">' + NEWS.slice(0, 3).map(function(x){ return '<li><span class="tag">' + esc(x.tag) + '</span><a href="' + storyUrl(x) + '">' + esc(x.title) + '</a></li>'; }).join('') + '</ul>'; } catch (e) {}
+  try { var t = document.getElementById("nl-tip"), d = hmxTipsToday(1)[0];
+    if (t && d) t.innerHTML = '<p><strong>' + hmxEsc(d.title) + '</strong> ' + hmxEsc(d.text) + '</p><p class="muted">More like this every Tuesday, plus the whole <a href="submit.html#sb-kit">Band Survival Kit</a>.</p>'; } catch (e) {}
+})();
+</script>
 
 <section><div class="wrap">
   <h2>What you get</h2>
@@ -103,7 +120,7 @@
     box.hidden = false;
     m.textContent = "Our quick form is having a bad day. Use the form below instead.";
   }
-  f.addEventListener("focusin", function(){ if (!f.dataset.s){ f.dataset.s = 1; ev("join-start/newsletter"); } });
+  f.addEventListener("input", function(){ if (!f.dataset.s){ f.dataset.s = 1; ev("join-start/newsletter"); } });   // typing, not focus: #join links focus the box for the visitor
   f.addEventListener("submit", function(e){
     e.preventDefault();
     if (!inp.value || !inp.checkValidity()){ m.textContent = "Type your email address, like you@email.com."; inp.focus(); return; }

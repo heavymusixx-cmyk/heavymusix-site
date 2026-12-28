@@ -1560,3 +1560,7 @@ h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"
 
 /* "Get shows near you by email" on the show pages (Heavy, Dec 26, 2026) */
 .nearform h2{margin:0 0 4px}.nearsec{padding:20px 0}
+
+/* Band pages: next show under the band's city, jumps to the tour dates (Heavy, Dec 28, 2026). */
+.bandposter .nextshow{margin:-8px auto 16px;font-weight:600;font-size:.95em}
+.bandposter .nextshow a{display:inline-block;min-height:24px;padding:4px 0;color:var(--bone);text-underline-offset:3px}

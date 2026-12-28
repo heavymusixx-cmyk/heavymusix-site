@@ -5,7 +5,7 @@
   "research": "Our numbers: band pages are the most-opened pages after For bands and home (Dec 27: Testament 4, Judas Priest 4, Cannibal Corpse 3 visitors; their titles promise 'Tour Dates'), and most visitors come from YouTube. On a phone, Testament's tour dates start about 1,560px down, almost 2 screens, below the bio and the Listen box. Nielsen Norman Group: 'Start content with the most important piece of information', because web readers skim and often stop early (https://www.nngroup.com/articles/inverted-pyramid/). The hub plan's door 2 is 'Is your band coming to your city?', so the answer should be visible without scrolling.",
   "changes": "One text line in the band-page header built by scripts/build_pages.py (only for bands with upcoming dates); no new style beyond existing text classes.",
   "number": "taps on the line (GoatCounter event) and city-pick events from band pages; check 14 days after",
-  "status": "for discussion with Heavy"
+  "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
  },
  {
   "date": "2026-12-28",
@@ -13,7 +13,7 @@
   "research": "Our numbers: submit.html was the most-opened page on Dec 27 (16 visitors), yet 0 sign-up clicks all week; its only call to action opens the same general Join panel as every other page, though the box promises band news and the Band Survival Kit. NextAfter tested this on a public radio station's site (89,767 visitors): a button leading to a separate sign-up page beat an embedded form, 0.97% vs 0.62% (+55%) (https://www.nextafter.com/experiments/how-does-a-button-on-a-slide-out-impact-email-acquisitions/). Caution: newsletter.html had 3 join-starts and no finished sign-up on Dec 27, so its form should be checked on a real phone first.",
   "changes": "One button's link on submit.html; newsletter.html content per the Dec 24 idea.",
   "number": "join-sent from submit.html and newsletter.html; check 14 days after",
-  "status": "for discussion with Heavy"
+  "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
  },
  {
   "date": "2026-12-27",
