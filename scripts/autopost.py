@@ -65,6 +65,11 @@ done = posted.get(key, {})
 EXTRA = slot in social_plan.EXTRA_SLOTS   # the three added Dec 26, 2026: picture posts, no video
 NO_VIDEO = EXTRA and not item.get("third_short")   # Dec 26, 2026: the 3:41 PM "press play" post is a video on famous-band days
 SKIP = {"instagram", "tiktok"} if slot == "afternoon" or EXTRA else set()
+# Dec 28, 2026 (Heavy: "Do what's best"): Facebook (1 follower) and Threads (about 10 views a post) get only the two
+# video slots, morning and evening; the other four slots went where nobody looked. Effort goes to YouTube Shorts
+# (about 700 views a post). Bluesky and Discord keep every slot (no cost). Undo: delete these two lines. Check Jan 17.
+if slot not in ("morning", "evening", "special"):
+    SKIP |= {"facebook", "threads"}
 
 
 def call(url, data):
@@ -203,7 +208,7 @@ def ig_location(tok):
 results = {}
 
 # ---------- Threads (500 characters max)
-if os.getenv("THREADS_TOKEN") and "threads" not in done:
+if os.getenv("THREADS_TOKEN") and "threads" not in done and "threads" not in SKIP:
     tl = social_plan.link(item, "threads")
     head = item["hook"] + "\n\n"
     tail = "\n\n" + item["more"] + "\n👉 " + tl + (("\n\n" + item["music_credit"]) if vid and item.get("music_credit") else "")
@@ -306,7 +311,7 @@ if (os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and vid and not any
         results["instagram_story_note"] = "not posted: " + str(e)[:200]
 
 # ---------- Facebook Page
-if os.getenv("META_PAGE_TOKEN") and "facebook" not in done:
+if os.getenv("META_PAGE_TOKEN") and "facebook" not in done and "facebook" not in SKIP:
     try:   # a Page token speaks for the Page itself, so "me" works when FB_PAGE_ID isn't set
         page = (os.getenv("FB_PAGE_ID") or "").strip() or "me"
         ftok = os.environ["META_PAGE_TOKEN"]

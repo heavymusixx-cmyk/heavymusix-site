@@ -247,8 +247,11 @@ try:
         recent = {p for k in keys for p in plats if p in posted[k]}
         missed = sorted(p for p in recent if p not in posted[keys[-1]])
         # The afternoon post never goes to Instagram (owner, Dec 20, 2026: autopost.yml), so that is no miss.
-        if keys[-1].endswith(("-afternoon", "-midday", "-matinee", "-night")) and "instagram" in missed:
-            missed.remove("instagram")
+        if keys[-1].endswith(("-afternoon", "-midday", "-matinee", "-night")):
+            # Facebook and Threads post only morning and evening since Dec 28, 2026 (autopost.py), so no miss either.
+            for _p in ("instagram", "facebook", "threads"):
+                if _p in missed:
+                    missed.remove(_p)
         if missed:
             problems.append(f"Auto-post: {', '.join(missed)} missed the latest post ({keys[-1]}) but posted in the days before. "
                             "Check the newest Auto-post run log for the platform's own reason.")

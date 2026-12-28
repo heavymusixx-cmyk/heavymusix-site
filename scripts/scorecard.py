@@ -153,6 +153,9 @@ def main():
         "summary": {
             "visitors_last_7_days": sum(v.get("heavymusix_visitors") or 0 for v in week_v),
             "listening_hours_last_7_days": round(sum(v.get("listening_hours") or 0 for v in week_v), 2),
+            # Dec 28, 2026 (Heavy: "No one is listening"): people listen on YouTube, not on the site, so plays of the
+            # 24/7 radio playlist on YouTube count as listening too (views gained in the last 7 days).
+            "youtube_radio_plays_last_7_days": change.get("youtube_radio_views", {}).get("vs_7d"),
             "signup_clicks_last_7_days": sum(v.get("signup_clicks") or 0 for v in week_v),
             "visitor_to_signup_click_rate_7d": round(sum(v.get("signup_clicks") or 0 for v in week_v) / max(1, sum(v.get("heavymusix_visitors") or 0 for v in week_v)), 3),
             "change": change,

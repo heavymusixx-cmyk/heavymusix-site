@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "change": "Facebook and Threads cut from six posts a day to two (morning and evening video slots); Bluesky and Discord keep every slot, YouTube Shorts unchanged (Heavy: \"Do what's best\"). Why: last 14 days Shorts averaged about 700 views a post, Instagram 83, Threads about 10, Facebook 1 follower. Scorecard now also shows youtube_radio_plays_last_7_days, because people listen to the 24/7 playlist on YouTube, not on the site.",
+  "number": "youtube_radio_plays_last_7_days and YouTube Short views per post; Facebook and Threads reach should not drop more than the posts cut",
+  "check": "2027-01-17",
+  "undo": "delete the two SKIP lines dated Dec 28 in scripts/autopost.py"
+ },
+ {
   "date": "2026-12-27",
   "change": "Weekly decision review: (1) FIX: scripts/social_stats.py now keeps each platform's last good post numbers (marked stale) when a read fails, and reports a failed YouTube uploads read instead of hiding it. Since 22:01 UTC Dec 27 a used-up YouTube daily allowance had wiped all 19 Shorts from social.json, so every Short check was blind. (2) HOLD: no new tactic changes this week on youtube_radio_views, signup_clicks, social visits or play_taps; each already has one running test (checks Dec 28-Jan 10) and the holiday week can't judge a second one. (3) FOCUS: the YouTube slots go to a famous metal band's true moment, never a plain promo, hub or 'new on the radio' Short.",
   "why": "Week Dec 20-26: Shorts that led with a famous metal band's moment got 1,105-2,069 views; promo, hub and 'new on radio' Shorts got 1-206. Site: 140 visitors, 5 play taps, 0.0 listening hours, 0 sign-up taps. Weakest step: Short viewer to listening (about 8,400 channel views this week, about 33 visits from YouTube, the 24/7 playlist gaining about 71 views a day). Decision test: free, true, no design or money; the fix keeps our own numbers honest.",
