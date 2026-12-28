@@ -2,7 +2,7 @@
  "_about": "Draft list for the HeavyMusix Rock playlist (Heavy, Dec 27, 2026: hard rock and classic rock, 'Classic like ozzy barnyard'; glam now welcome (Dec 28, 2026)). NOT on any playlist: Heavy reviews every song and adds them by hand (or Claude in his browser), so the robots' YouTube allowance is untouched. Robots never add to the rock playlist. Each song's lyrics are read against Heavy's line (CLAUDE.md 'No hate') before it goes in; left out on purpose: Queen 'Bohemian Rhapsody', Ozzy 'Mr. Crowley'. Kiss, Aerosmith and Van Halen: yes (Heavy, Dec 27, 2026).",
  "playlist_name": "HeavyMusix Rock: 24/7 Hard Rock Playlist",
  "tagline": "Where the Rockers live.",
- "status": "ranked list of 241 hard rock songs, ready for Heavy's picks; the lyrics robot checks 40 a run; strategic order after picks; the first 47-song draft is kept under 'songs'",
+ "status": "ranked list of 248 hard rock songs, ready for Heavy's picks; the lyrics robot checks 40 a run; strategic order after picks; the first 47-song draft is kept under 'songs'",
  "songs": [
   {
    "band": "AC/DC",
@@ -2205,6 +2205,67 @@
    "siriusxm_plays_week": 39,
    "score": 0.36,
    "lyrics_checked": false
+  },
+  {
+   "band": "Rage Against the Machine",
+   "song": "Killing In The Name",
+   "spotify_streams": 1351899914,
+   "siriusxm_plays_week": 35,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Rage Against the Machine",
+   "song": "Bulls On Parade",
+   "spotify_streams": 602853257,
+   "siriusxm_plays_week": 31,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Rage Against the Machine",
+   "song": "Guerrilla Radio",
+   "spotify_streams": 362633586,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Faith No More",
+   "song": "Epic",
+   "radio_plays_2014": 3,
+   "siriusxm_plays_week": 33,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Green Day",
+   "song": "Basket Case",
+   "radio_plays_2014": 5,
+   "siriusxm_plays_week": 35,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Green Day",
+   "song": "When I Come Around",
+   "radio_plays_2014": 14,
+   "siriusxm_plays_week": 38,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
+  },
+  {
+   "band": "Green Day",
+   "song": "Longview",
+   "radio_plays_2014": 2,
+   "score": null,
+   "lyrics_checked": false,
+   "added_by": "Heavy, Dec 28, 2026: \"Left out yes add\""
   }
  ],
  "your_call": [
@@ -2299,5 +2360,5 @@
   }
  ],
  "soft_left_out_count": 87,
- "ranking": "How 'ranked' was built (Heavy, Dec 28, 2026: \"these are example bands not limited to so we need the top songs played on radio and streaming\", \"Nothing soft. We are hard rock\", \"Look everywhere what people listen too\"): radio = plays on 25 US classic rock stations in one week (FiveThirtyEight dataset, June 2014); streaming = all-time Spotify streams per song (kworb.net, Dec 2026, 40 bands); score = the average of each song's percentile in the two sources (one source only counts 90%). Soft rock artists, ballads and pop songs are left out; big epic songs that start quiet are in 'your_call' for Heavy. At most 4 songs per band for the biggest bands, 3 for the rest. Block list applies. SiriusXM's Ozzy's Boneyard, Hair Nation and Lithium most-heard lists arrive in rotator/scout_feed.json 'rock_xm' every Saturday and are added as a third source. Every song still needs the lyrics check and Heavy's pick; then the strategic order is applied. Dec 28, 2026 evening, second pass: three sources now (classic rock radio 2014, Spotify all-time streams for 89 classic and current bands, SiriusXM's most-heard this week on Ozzy's Boneyard, Hair Nation, Lithium and Octane); current hard rock added (Heavy: \"Hard rock is also current rock\"); Ted Nugent in (Heavy: \"yes\"); Faith No More, Rage Against the Machine and Green Day left out; metalcore from Octane belongs to the metal side, not here; capped at 250 songs; Winger's 'Seventeen' left out (about an underage girl)."
+ "ranking": "How 'ranked' was built (Heavy, Dec 28, 2026: \"these are example bands not limited to so we need the top songs played on radio and streaming\", \"Nothing soft. We are hard rock\", \"Look everywhere what people listen too\"): radio = plays on 25 US classic rock stations in one week (FiveThirtyEight dataset, June 2014); streaming = all-time Spotify streams per song (kworb.net, Dec 2026, 40 bands); score = the average of each song's percentile in the two sources (one source only counts 90%). Soft rock artists, ballads and pop songs are left out; big epic songs that start quiet are in 'your_call' for Heavy. At most 4 songs per band for the biggest bands, 3 for the rest. Block list applies. SiriusXM's Ozzy's Boneyard, Hair Nation and Lithium most-heard lists arrive in rotator/scout_feed.json 'rock_xm' every Saturday and are added as a third source. Every song still needs the lyrics check and Heavy's pick; then the strategic order is applied. Dec 28, 2026 evening, second pass: three sources now (classic rock radio 2014, Spotify all-time streams for 89 classic and current bands, SiriusXM's most-heard this week on Ozzy's Boneyard, Hair Nation, Lithium and Octane); current hard rock added (Heavy: \"Hard rock is also current rock\"); Ted Nugent in (Heavy: \"yes\"); Faith No More, Rage Against the Machine and Green Day left out; metalcore from Octane belongs to the metal side, not here; capped at 250 songs; Winger's 'Seventeen' left out (about an underage girl). Faith No More, Rage Against the Machine and Green Day added by Heavy (Dec 28, 2026: \"Left out yes add\"), their hardest-hitting best-known songs, nothing soft; they stay off the metal radio as before."
 }
