@@ -408,6 +408,16 @@ try:
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/daily_questions.json is missing or broken: the daily growth questions are not being answered.")
 
+# 9d2. A new place every day (CLAUDE.md "A new place every day"). Auditor, Dec 27, 2026: social/places.json had no new
+# place for Dec 27 and nothing caught it. Every new place carries "date" (the day it was worked); a gap over 1 day is a fault.
+try:
+    _pl = [x.get("date") for x in json.load(open("social/places.json", encoding="utf-8"))["places"] if x.get("date")]
+    _pd = max(_pl) if _pl else "none"
+    if not _pl or (now.date() - datetime.date.fromisoformat(_pd)).days > 1:
+        problems.append(f"No new place in social/places.json since {_pd}: the daily growth task must work at least one new free place a day (three on Wed and Sat), each entry with \"date\".")
+except (FileNotFoundError, ValueError, KeyError):
+    problems.append("social/places.json is missing or broken: the new-place-a-day log can't be read.")
+
 # 9e. Band pages show the tours our own news announced (Heavy, Dec 27, 2026: "Fix these ongoing catch the things now.
 # Add checks"; Overkill's and Cannibal Corpse's tours were in our news for two weeks but not on their band pages).
 try:
@@ -462,6 +472,16 @@ try:
         problems.append(f"{len(_all_agg)} upcoming show(s) rest only on aggregator sites (confirm on the band's own page, or the venue plus one more, or take them off): " + "; ".join(_all_agg[:8]))
     if _some:
         notes.append(f"{_some} upcoming show(s) list an aggregator in src; it doesn't count, so the other source must be the band's own (world-shows task: replace it).")
+    # Auditor, Dec 27, 2026: a Nervosa date in Mesa had no src at all, only resale sites listed it, and it had to come off.
+    # Arizona shows without any src are counted; one within 30 days is a problem (confirm it or take it off before it happens).
+    _nosrc = [(m.group(1), m.group(2)) for m in re.finditer(r'\{date:"([\d-]+)", bands:"([^"]*)"([^\n]*)', _azs)
+              if m.group(1) >= _today and "src:" not in m.group(3)]
+    _soon = (now.date() + datetime.timedelta(days=30)).isoformat()
+    _near = [f"{d} {b[:30]}" for d, b in _nosrc if d <= _soon]
+    if _near:
+        problems.append(f"{len(_near)} Arizona show(s) in the next 30 days have no src (confirm on the band's own page, or two proper sources, or take them off): " + "; ".join(_near[:8]))
+    elif _nosrc:
+        notes.append(f"{len(_nosrc)} upcoming Arizona show(s) in shows.js still have no src (world-shows task backfills 5 a run; soonest {min(d for d, b in _nosrc)}).")
 except Exception as e:
     problems.append(f"The show source check could not run ({e}).")
 

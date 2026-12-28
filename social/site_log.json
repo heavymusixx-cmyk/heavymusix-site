@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-27",
+  "by": "Auditor (every robot's work, 11:26 PM)",
+  "changed": [
+   "Band pages: tour_check.py showed 6 MISSING dates. Testament +15 Meshuggah 'Forty-Year Anomaly' support dates (incl. Red Rocks, Oakland, Inglewood; Blabbermouth + Loudwire, support named for the whole trek; festivals left out). Synestia +26 August Burns Red spring 2027 dates (Blabbermouth + Metal Injection). Left to Suffer + May 9 The Van Buren, Phoenix (Metal Injection: on the whole Carnifex tour; Ticketmaster lists the show). Now 0 MISSING. Undo: revert this commit's show/bands.json.",
+   "shows.js: removed Nervosa, Rosetta Room, Mesa, Feb 2, 2027 (no src; only resale sites list it, not Live Nation's Rosetta Room page, and Nervosa's 2027 tour starts Feb 21 in the east). Added src to the May 9 Carnifex Van Buren show. Undo: restore the line.",
+   "Gaps closed: health check 9e1b now counts Arizona shows with no src and makes one within 30 days a problem (31 upcoming have none, soonest Feb 5: a note today); new 9d2 makes a day with no new place in social/places.json a problem (Dec 27 had none). CLAUDE.md: the band-bios '40 dates' cap never drops a date of a bill we list; the follow-list task confirms at least 5 NEW Instagram handles a run (Dec 27 run sent 20 already-confirmed ones, count stayed 19)."
+  ],
+  "why": "Auditor: our own pages must show every date of a bill we list, and every listed show must be confirmed.",
+  "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (11:xx PM)"
+ },
+ {
+  "date": "2026-12-27",
   "by": "Site manager (Heavy: \"Do now what you recommend\")",
   "changed": [
    "Email offer now leads with shows near you: the Join free box says 'Metal shows and big stories, every Tuesday. Free.', the email tile on built pages says 'Metal shows near you, every Tuesday', and newsletter.html's title, heading, lead and share text lead with adding your city. Words only, same look (growth exception). Number: sign-ups (0 in Dec 17-26). Check Jan 17, 2027. Undo: revert this commit's wording in radio.js, build_pages.py FANMAIL and newsletter.html.",
