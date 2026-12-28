@@ -73,8 +73,10 @@ RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6
 # Dec 21, 2026: Shorts are ~98% of all our views but sent 2 visitors a day, and the first line sent viewers to the
 # YouTube playlist instead of our site (where listeners, sign-ups and shows are counted). First line = the site now.
 SITE = "https://heavymusix.com/?utm_source=youtube&utm_medium=short&utm_campaign=autopost"
-desc = (f"🤘 All your metal in one place: free 24/7 radio, news and shows: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
-        f"{social_plan.PITCH}\n📬 The week in metal, one free email: heavymusix.com/join\nAlso on YouTube Music: {RADIO}\n\n{credit}\n\n{item['tags']}").strip()
+# Dec 27, 2026 (back office): listeners live on YouTube (24/7 playlist ~71 views a day, site 0 listening hours a week),
+# so the first line is now the one-tap Play on the playlist; the site (shows, news, email) is line two. Check Jan 10.
+desc = (f"▶️ Press play: free 24/7 metal playlist: {RADIO}\n🤘 Shows, news and the free weekly email: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
+        f"{social_plan.PITCH}\n📬 The week in metal, one free email: heavymusix.com/join\n\n{credit}\n\n{item['tags']}").strip()
 
 try:
     from google.oauth2.credentials import Credentials
