@@ -103,6 +103,12 @@ def main():
             notes.append(f"{d}: only {n} of {LIMITS['band']} band notes while {len(bn['retry'])} 'retry' bands wait")
         if d >= "2026-12-26" and per.get((d, "venue"), 0) < LIMITS["venue"] and len(mo.get("venue_queue", [])) > 10:
             notes.append(f"{d}: {per.get((d, 'venue'), 0)} of 3 venue notes with {len(mo['venue_queue'])} venues queued")
+        # Media and festivals too (outreach auditor, Dec 28, 2026). Only days the media task ran at all.
+        ran = any(per.get((d, k), 0) for k in ("media", "venue", "festival"))
+        if ran and d >= "2026-12-28" and per.get((d, "media"), 0) < LIMITS["media"] and len(mo.get("targets", [])) > 10:
+            notes.append(f"{d}: {per.get((d, 'media'), 0)} of 4 media notes with {len(mo['targets'])} targets on file")
+        if ran and d >= "2026-12-28" and per.get((d, "festival"), 0) < LIMITS["festival"] and len(mo.get("festival_queue", [])) > 5:
+            notes.append(f"{d}: {per.get((d, 'festival'), 0)} of 2 festival notes with {len(mo['festival_queue'])} festivals queued")
 
     # Source named.
     for r in rows:

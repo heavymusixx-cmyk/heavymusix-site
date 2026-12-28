@@ -1,16 +1,16 @@
 {
  "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "by_type": {
   "band": {
-   "sent": 19,
+   "sent": 24,
    "replied": 1,
    "shared_or_tagged": 2,
-   "bounced": 0,
-   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26 (Heavy's Instagram note). 0 bounces."
+   "bounced": 1,
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26 (Heavy's Instagram note). 1 bounce: Symphony X mail@symphonyx.com (550, Dec 28), band in retry."
   },
   "media": {
-   "sent": 24,
+   "sent": 27,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -18,7 +18,7 @@
    "auto_reply": 1
   },
   "festival": {
-   "sent": 1,
+   "sent": 2,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -26,12 +26,12 @@
    "auto_reply": 0
   },
   "venue": {
-   "sent": 3,
+   "sent": 6,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
    "bounced": 0,
-   "auto_reply": 1
+   "auto_reply": 2
   },
   "gym/community": {
    "sent": 2,
@@ -53,31 +53,31 @@
  },
  "by_angle": {
   "band: band's own address": {
-   "sent": 13,
+   "sent": 15,
    "replied": 1,
    "shared_or_tagged": 2,
-   "bounced": 0
+   "bounced": 1
   },
   "band: label or management address": {
-   "sent": 6,
+   "sent": 9,
    "replied": 0,
    "shared_or_tagged": 0,
    "bounced": 0
   },
   "media: city show page for their readers + credit-and-link offer": {
-   "sent": 24,
+   "sent": 27,
    "replied": 0,
    "listed_us": 0,
    "bounced": 2,
    "note": "no real replies yet; holiday week, student papers and many editors away to Jan 11"
   },
   "venue: their shows on our free city page, share or tag": {
-   "sent": 3,
+   "sent": 6,
    "replied": 0,
    "shared_or_tagged": 0
   },
   "festival: free hear-the-bands page": {
-   "sent": 1,
+   "sent": 2,
    "replied": 0,
    "shared_or_tagged": 0
   },
@@ -92,6 +92,12 @@
  ],
  "log": [
   {
+   "date": "2026-12-28",
+   "checked": "12 outreach emails (5 band notes, 3 media incl. HM Magazine in the Christian lane, 3 venues, 1 festival) plus the 3 insurance quote requests of Dec 27",
+   "found": "all facts checked (counts 1,449 shows/393 cities/42 countries match metal-shows.html; Metal Church's Dead to Rights is April 10, 2026; Ladrones' Arriba La L on Rise; every show date on its city or festival page), links right, template with cid pictures on every outreach note, asks right (one share/tag, no follow ask, no guest offers), sources logged, nobody written twice. Symphony X bounced (already marked, in retry). Short days: band notes 5 of 8, media 3 of 4 with the creators lane never used, festivals 1 of 2 with 35 queued. The Dec 27 insurance requests went out in plain HTML without the template pictures (sent before the template fix that night). No press releases in 2 days; Blake Insurance sent only a holding note (in today's daily report); Ancienne Belgique auto-reply.",
+   "fixed": "media_outreach.json: USE THE 4 (keep going until 4 media notes or 10 tried; creators lane when none in 3 days) and USE THE 2 for festivals; scripts/outreach_check.py now notes short media and festival days; this table updated."
+  },
+  {
    "date": "2026-12-27",
    "checked": "7 outreach emails (3 band notes, 2 media, 2 venues incl. Backstage, 1 festival)",
    "found": "all facts, links, template, asks and sources right; band notes 3 of 8 for the 4th day with 5 'retry' bands untouched; venues 2 of 3 and festivals 1 of 2 with long queues; Savage Lands' share missing from its log row",
@@ -103,7 +109,11 @@
    "start": "2026-12-28",
    "what": "media subject line: 'show' (city + biggest show) vs 'offer' (free list for your readers)",
    "number": "replies and links per 10 media notes",
-   "check": "2027-01-18"
+   "check": "2027-01-18",
+   "so_far": {
+    "show": "Bark at the News, HM Magazine (Dec 28): 0 replies yet",
+    "offer": "Unforgettable Concerts (Dec 28): 0 replies yet"
+   }
   }
  ]
 }
