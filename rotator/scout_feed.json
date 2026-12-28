@@ -1,77 +1,82 @@
 {
  "_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
- "made": "2026-12-26 20:51 UTC",
+ "made": "2026-12-28 21:59 UTC",
  "liquid_metal": {
   "source": "https://xmplaylist.com/api/station/liquidmetal/most-heard",
   "songs": [
    {
     "band": "Kerry King",
     "song": "My War",
-    "plays": 118
+    "plays": 116
    },
    {
     "band": "Power Trip",
     "song": "Mutual Death Warrant",
-    "plays": 114
+    "plays": 115
    },
    {
     "band": "PeelingFlesh",
     "song": "T.D.C.U",
-    "plays": 113
+    "plays": 115
    },
    {
     "band": "Death Angel",
     "song": "The Never Was",
-    "plays": 101
+    "plays": 97
    },
    {
     "band": "Orbit Culture",
     "song": "Nuclear God",
-    "plays": 94
-   },
-   {
-    "band": "Machine Head",
-    "song": "Sutures",
-    "plays": 92
+    "plays": 96
    },
    {
     "band": "Unto Others",
     "song": "Negative Charge",
-    "plays": 83
+    "plays": 92
    },
    {
-    "band": "Fear Factory",
-    "song": "Detonizer",
-    "plays": 80
+    "band": "Machine Head",
+    "song": "Sutures",
+    "plays": 91
    },
    {
     "band": "Boundaries",
     "song": "May this pain never leave",
-    "plays": 80
+    "plays": 85
    },
    {
     "band": "Filth",
     "song": "Outta Pocket",
-    "plays": 79
-   },
-   {
-    "band": "Crowquill",
-    "song": "Fused",
-    "plays": 71
+    "plays": 84
    },
    {
     "band": "Showing Teeth",
     "song": "Hellraiser",
-    "plays": 68
+    "plays": 75
    },
    {
-    "band": "Bullet For My Valentine, Will Ramos",
-    "song": "I Don't Trust Tomorrow",
-    "plays": 63
+    "band": "Fear Factory",
+    "song": "Detonizer",
+    "plays": 74
+   },
+   {
+    "band": "Crowquill",
+    "song": "Fused",
+    "plays": 73
    },
    {
     "band": "Down",
     "song": "Blood Oath",
+    "plays": 64
+   },
+   {
+    "band": "Amon Amarth",
+    "song": "Gjallarhorn",
+    "plays": 62
+   },
+   {
+    "band": "Black Spikes",
+    "song": "REVANA",
     "plays": 62
    },
    {
@@ -80,19 +85,14 @@
     "plays": 62
    },
    {
-    "band": "Black Spikes",
-    "song": "REVANA",
-    "plays": 61
+    "band": "Nails",
+    "song": "Dollar Bin Generation",
+    "plays": 59
    },
    {
-    "band": "Amon Amarth",
-    "song": "Gjallarhorn",
-    "plays": 60
-   },
-   {
-    "band": "Black Spikes",
-    "song": "AUREA",
-    "plays": 58
+    "band": "Bullet For My Valentine, Will Ramos",
+    "song": "I Don't Trust Tomorrow",
+    "plays": 59
    },
    {
     "band": "Burn Eternal",
@@ -105,29 +105,34 @@
     "plays": 57
    },
    {
+    "band": "Starkill",
+    "song": "Hanging Up My Halo",
+    "plays": 57
+   },
+   {
     "band": "Ministry",
     "song": "Crickets",
     "plays": 56
    },
    {
-    "band": "Nails",
-    "song": "Dollar Bin Generation",
+    "band": "Guilt Trip vs Machine Head",
+    "song": "Davidian",
     "plays": 56
    },
    {
-    "band": "Down",
-    "song": "The Myth",
-    "plays": 56
+    "band": "Black Spikes",
+    "song": "AUREA",
+    "plays": 55
    },
    {
-    "band": "Starkill",
-    "song": "Hanging Up My Halo",
+    "band": "Heathen",
+    "song": "Escapegoat",
     "plays": 55
    },
    {
     "band": "Crown Magnetar",
     "song": "Godkiller",
-    "plays": 54
+    "plays": 55
    },
    {
     "band": "To The Grave",
@@ -135,19 +140,9 @@
     "plays": 54
    },
    {
-    "band": "200 Stab Wounds",
-    "song": "Pangs of Conscience",
+    "band": "Chained Saint",
+    "song": "Uncrowned",
     "plays": 54
-   },
-   {
-    "band": "Guilt Trip vs Machine Head",
-    "song": "Davidian",
-    "plays": 53
-   },
-   {
-    "band": "Heathen",
-    "song": "Escapegoat",
-    "plays": 53
    },
    {
     "band": "Godflesh",
@@ -155,13 +150,8 @@
     "plays": 53
    },
    {
-    "band": "Tony Danza Tap Dance Extravaganza",
-    "song": "Nothing_Can_Stop_What_Is_Coming",
-    "plays": 53
-   },
-   {
-    "band": "Chained Saint",
-    "song": "Uncrowned",
+    "band": "200 Stab Wounds",
+    "song": "Pangs of Conscience",
     "plays": 53
    },
    {
@@ -170,19 +160,19 @@
     "plays": 52
    },
    {
+    "band": "Tony Danza Tap Dance Extravaganza",
+    "song": "Nothing_Can_Stop_What_Is_Coming",
+    "plays": 52
+   },
+   {
     "band": "Tornadic",
     "song": "BRIGHTS",
     "plays": 51
    },
    {
-    "band": "Amon Amarth",
-    "song": "Eight Legs of Thunder",
-    "plays": 50
-   },
-   {
-    "band": "Justifications",
-    "song": "Urge to Kill",
-    "plays": 50
+    "band": "Down",
+    "song": "The Myth",
+    "plays": 51
    },
    {
     "band": "Clutch",
@@ -190,14 +180,19 @@
     "plays": 50
    },
    {
+    "band": "Justifications",
+    "song": "Urge to Kill",
+    "plays": 49
+   },
+   {
     "band": "Crypta",
     "song": "A Portrait of Decay",
-    "plays": 47
+    "plays": 46
    },
    {
     "band": "Trivium",
     "song": "The Terror",
-    "plays": 47
+    "plays": 46
    },
    {
     "band": "BIG ASS TRUCK I.E.",
@@ -205,8 +200,13 @@
     "plays": 45
    },
    {
-    "band": "Hatebreed",
-    "song": "Decisions Become Destinies",
+    "band": "Amon Amarth",
+    "song": "Eight Legs of Thunder",
+    "plays": 45
+   },
+   {
+    "band": "Bitter Breath",
+    "song": "I Hope Your Light is Bleak",
     "plays": 44
    },
    {
@@ -215,9 +215,29 @@
     "plays": 42
    },
    {
-    "band": "Bitter Breath",
-    "song": "I Hope Your Light is Bleak",
+    "band": "Hatebreed",
+    "song": "Decisions Become Destinies",
     "plays": 41
+   },
+   {
+    "band": "Mastodon",
+    "song": "Supernaut",
+    "plays": 40
+   },
+   {
+    "band": "Forbidden",
+    "song": "Single Point Failure",
+    "plays": 39
+   },
+   {
+    "band": "Aether Realm",
+    "song": "Get Fukt",
+    "plays": 38
+   },
+   {
+    "band": "Castle Rat",
+    "song": "SIREN",
+    "plays": 38
    },
    {
     "band": "Anthrax",
@@ -227,38 +247,56 @@
    {
     "band": "Hatebreed",
     "song": "Kill Count Increase",
-    "plays": 37
-   },
-   {
-    "band": "Anthrax",
-    "song": "The Edge Of Perfection",
-    "plays": 37
-   },
-   {
-    "band": "Aether Realm",
-    "song": "Get Fukt",
-    "plays": 36
-   },
-   {
-    "band": "Castle Rat",
-    "song": "SIREN",
     "plays": 36
    },
    {
     "band": "Hatebreed",
     "song": "The Carrion Choir",
     "plays": 36
-   },
-   {
-    "band": "Forbidden",
-    "song": "Single Point Failure",
-    "plays": 35
    }
   ]
  },
  "metal_injection": {
   "source": "https://metalinjection.net/feed",
   "posts": [
+   {
+    "date": "2026-12-28",
+    "title": "Mark Morton Celebrates 8 Years of Sobriety: “Ask For Help. You’re Worth It.”",
+    "link": "https://metalinjection.net/news/mark-morton-celebrates-8-years-of-sobriety-ask-for-help-youre-worth-it",
+    "tags": [
+     "Latest News",
+     "mark morton"
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "title": "Bleeding Through Are Writing and Recording Their 10th Album",
+    "link": "https://metalinjection.net/news/bleeding-through-are-writing-and-recording-their-10th-album",
+    "tags": [
+     "Latest News",
+     "bleeding through"
+    ]
+   },
+   {
+    "date": "2026-12-27",
+    "title": "August Burns Red's Jake Luhrs Blasts Satanic Bands: If You Claim Satan, You're Saying the Epstein List Is \"Acceptable\"",
+    "link": "https://metalinjection.net/news/jake-luhrs-august-burns-red-satanic-bands-epstein-list",
+    "tags": [
+     "Latest News",
+     "In the News",
+     "Jake Luhrs",
+     "August Burns Red"
+    ]
+   },
+   {
+    "date": "2026-12-27",
+    "title": "10 Metal Albums Inspired By True Crime",
+    "link": "https://metalinjection.net/lists/10-metal-albums-inspired-by-true-crime",
+    "tags": [
+     "Lists",
+     "True Crime"
+    ]
+   },
    {
     "date": "2026-12-26",
     "title": "Metal Injection's New Year Clear-Out Is Live: 20% Off Records, CDs and Shirts",
@@ -474,60 +512,11 @@
      "Lorna Shore",
      "will ramos"
     ]
-   },
-   {
-    "date": "2026-12-21",
-    "title": "UK Hardcore Unit Gallows Reunite with Frank Carter, Release Two New Singles",
-    "link": "https://metalinjection.net/new-music/uk-hardcore-unit-gallows-reunite-with-frank-carter-release-two-new-singles",
-    "tags": [
-     "New Music",
-     "gallows",
-     "Frank Carter"
-    ]
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Igorrr, Alcest, Agriculture and More Set for France's Headbang Festival 2027",
-    "link": "https://metalinjection.net/news/igorrr-alcest-agriculture-and-more-set-for-frances-headbang-festival-2027",
-    "tags": [
-     "Latest News",
-     "alcest",
-     "igorrr",
-     "Agriculture"
-    ]
-   },
-   {
-    "date": "2026-12-20",
-    "title": "10 Concept Albums With Stories Actually Worth Following",
-    "link": "https://metalinjection.net/lists/metal-concept-albums-best-stories",
-    "tags": [
-     "Lists",
-     "Opeth",
-     "Dream Theater",
-     "Iron Maiden",
-     "featured1",
-     "Concept Albums"
-    ]
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Tom Morello and Sepultura's Andreas Kisser Set to Play Brazilian President Lula's Inauguration",
-    "link": "https://metalinjection.net/news/tom-morello-and-sepulturas-andreas-kisser-set-to-play-brazilian-president-lulas-inauguration",
-    "tags": [
-     "Latest News",
-     "In the News",
-     "Rage Against The Machine",
-     "Sepultura",
-     "andreas kisser",
-     "Black Sabbath",
-     "tom morello",
-     "audioslave"
-    ]
    }
   ]
  },
  "keepers": {
-  "songs_on_radio": 1092,
+  "songs_on_radio": 1177,
   "by_source": {
    "Heavy's request (they followed us on Instagram)": {
     "sent": 3,
@@ -554,7 +543,7 @@
     "kept": 3
    },
    "Liquid Metal": {
-    "sent": 5,
+    "sent": 7,
     "kept": 1
    },
    "Label: Willowtip": {
@@ -563,11 +552,11 @@
    },
    "New single: Napalm": {
     "sent": 3,
-    "kept": 2
+    "kept": 1
    },
    "New single: Nuclear Blast": {
     "sent": 6,
-    "kept": 5
+    "kept": 2
    },
    "Consequence best of 2026": {
     "sent": 3,
@@ -584,22 +573,806 @@
    "New single: Reaper Entertainment": {
     "sent": 1,
     "kept": 1
+   },
+   "Metal Injection best of 2026": {
+    "sent": 8,
+    "kept": 0
+   },
+   "Label: Bindrune Recordings": {
+    "sent": 1,
+    "kept": 0
+   },
+   "Christian metal (Heavy asked, Dec 27, 2026)": {
+    "sent": 3,
+    "kept": 0
    }
+  }
+ },
+ "rock_xm": {
+  "ozzysboneyard": {
+   "source": "https://xmplaylist.com/api/station/ozzysboneyard/most-heard",
+   "songs": [
+    {
+     "band": "The Cult",
+     "song": "Fire Woman",
+     "plays": 35
+    },
+    {
+     "band": "Queensryche",
+     "song": "Jet City Woman",
+     "plays": 35
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Mama Weer All Crazee Now",
+     "plays": 35
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Cum on Feel the Noize",
+     "plays": 34
+    },
+    {
+     "band": "Twisted Sister",
+     "song": "I Wanna Rock",
+     "plays": 34
+    },
+    {
+     "band": "Rainbow",
+     "song": "Man On The Silver Mountain",
+     "plays": 34
+    },
+    {
+     "band": "Faith No More",
+     "song": "Epic",
+     "plays": 33
+    },
+    {
+     "band": "Rush",
+     "song": "Fly By Night",
+     "plays": 33
+    },
+    {
+     "band": "Nazareth",
+     "song": "Hair Of The Dog",
+     "plays": 33
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Metal Health",
+     "plays": 33
+    },
+    {
+     "band": "Deep Purple",
+     "song": "Smoke On The Water",
+     "plays": 33
+    },
+    {
+     "band": "Rush",
+     "song": "The Spirit of Radio",
+     "plays": 33
+    },
+    {
+     "band": "David Lee Roth",
+     "song": "Yankee Rose",
+     "plays": 33
+    },
+    {
+     "band": "Blue Oyster Cult",
+     "song": "Burning For You",
+     "plays": 32
+    },
+    {
+     "band": "Jackyl",
+     "song": "Down On Me",
+     "plays": 32
+    },
+    {
+     "band": "Thin Lizzy",
+     "song": "Jailbreak",
+     "plays": 32
+    },
+    {
+     "band": "Mountain",
+     "song": "Mississippi Queen",
+     "plays": 32
+    },
+    {
+     "band": "Alice Cooper",
+     "song": "No More Mr. Nice Guy",
+     "plays": 32
+    },
+    {
+     "band": "Accept",
+     "song": "Balls To The Wall",
+     "plays": 31
+    },
+    {
+     "band": "Megadeth",
+     "song": "Peace Sells",
+     "plays": 31
+    },
+    {
+     "band": "Aerosmith",
+     "song": "Same Old Song And Dance",
+     "plays": 31
+    },
+    {
+     "band": "Megadeth",
+     "song": "Symphony of Destruction",
+     "plays": 31
+    },
+    {
+     "band": "Twisted Sister",
+     "song": "We're Not Gonna Take It",
+     "plays": 31
+    },
+    {
+     "band": "Aerosmith",
+     "song": "Back In the Saddle",
+     "plays": 30
+    },
+    {
+     "band": "Sammy Hagar",
+     "song": "I Can't Drive 55",
+     "plays": 30
+    },
+    {
+     "band": "Def Leppard",
+     "song": "Photograph",
+     "plays": 30
+    },
+    {
+     "band": "Foghat",
+     "song": "Slow Ride",
+     "plays": 30
+    },
+    {
+     "band": "Dio",
+     "song": "Straight Through The Heart",
+     "plays": 30
+    },
+    {
+     "band": "Dio",
+     "song": "We Rock",
+     "plays": 30
+    },
+    {
+     "band": "Megadeth",
+     "song": "Angry Again",
+     "plays": 29
+    },
+    {
+     "band": "Kiss",
+     "song": "Calling Dr. Love",
+     "plays": 29
+    },
+    {
+     "band": "Deep Purple",
+     "song": "Highway Star",
+     "plays": 29
+    },
+    {
+     "band": "Alice Cooper",
+     "song": "I'm Eighteen",
+     "plays": 29
+    },
+    {
+     "band": "Def Leppard",
+     "song": "Rock Rock (Till You Drop)",
+     "plays": 29
+    },
+    {
+     "band": "Megadeth",
+     "song": "Sweating Bullets",
+     "plays": 29
+    },
+    {
+     "band": "Aerosmith",
+     "song": "Sweet Emotion",
+     "plays": 29
+    },
+    {
+     "band": "Motley Crue",
+     "song": "Too Fast For Love",
+     "plays": 29
+    },
+    {
+     "band": "Motorhead",
+     "song": "Eat the Rich",
+     "plays": 28
+    },
+    {
+     "band": "Def Leppard",
+     "song": "Foolin",
+     "plays": 28
+    },
+    {
+     "band": "Dio",
+     "song": "Holy Diver",
+     "plays": 28
+    },
+    {
+     "band": "Aerosmith",
+     "song": "Rag Doll",
+     "plays": 28
+    },
+    {
+     "band": "Dio",
+     "song": "Rainbow In The Dark",
+     "plays": 28
+    },
+    {
+     "band": "Iron Maiden",
+     "song": "The Number Of The Beast",
+     "plays": 28
+    },
+    {
+     "band": "Sammy Hagar",
+     "song": "There's Only One Way To Rock",
+     "plays": 28
+    },
+    {
+     "band": "Black Sabbath",
+     "song": "Tomorrow's Dream",
+     "plays": 28
+    },
+    {
+     "band": "Def Leppard",
+     "song": "Too Late For Love",
+     "plays": 28
+    },
+    {
+     "band": "Motorhead",
+     "song": "Ace Of Spades",
+     "plays": 27
+    },
+    {
+     "band": "Aerosmith",
+     "song": "Dream On",
+     "plays": 27
+    },
+    {
+     "band": "Sammy Hagar",
+     "song": "Heavy Metal",
+     "plays": 27
+    },
+    {
+     "band": "Def Leppard",
+     "song": "High 'N' Dry (Saturday Night)",
+     "plays": 27
+    }
+   ]
+  },
+  "hairnation": {
+   "source": "https://xmplaylist.com/api/station/hairnation/most-heard",
+   "songs": [
+    {
+     "band": "Lita Ford",
+     "song": "Kiss Me Deadly",
+     "plays": 46
+    },
+    {
+     "band": "Vixen",
+     "song": "Edge Of A Broken Heart",
+     "plays": 45
+    },
+    {
+     "band": "Alice Cooper",
+     "song": "Poison",
+     "plays": 43
+    },
+    {
+     "band": "Autograph",
+     "song": "Turn Up The Radio",
+     "plays": 43
+    },
+    {
+     "band": "Damn Yankees",
+     "song": "Coming Of Age",
+     "plays": 42
+    },
+    {
+     "band": "Steelheart",
+     "song": "I'll Never Let You Go",
+     "plays": 41
+    },
+    {
+     "band": "Dokken",
+     "song": "Into The Fire",
+     "plays": 41
+    },
+    {
+     "band": "Krokus",
+     "song": "Screaming In The Night",
+     "plays": 41
+    },
+    {
+     "band": "Dokken",
+     "song": "Breaking The Chains",
+     "plays": 40
+    },
+    {
+     "band": "Extreme",
+     "song": "Hole Hearted",
+     "plays": 39
+    },
+    {
+     "band": "Saigon Kick",
+     "song": "Love Is On The Way",
+     "plays": 39
+    },
+    {
+     "band": "BulletBoys",
+     "song": "Smooth Up In Ya",
+     "plays": 39
+    },
+    {
+     "band": "Slaughter",
+     "song": "Up All Night",
+     "plays": 39
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Cum On Feel The Noize",
+     "plays": 38
+    },
+    {
+     "band": "FireHouse",
+     "song": "All She Wrote",
+     "plays": 37
+    },
+    {
+     "band": "FireHouse",
+     "song": "Don't Treat Me Bad",
+     "plays": 37
+    },
+    {
+     "band": "Ugly Kid Joe",
+     "song": "Everything About You",
+     "plays": 37
+    },
+    {
+     "band": "Damn Yankees",
+     "song": "High Enough",
+     "plays": 37
+    },
+    {
+     "band": "Faster Pussycat",
+     "song": "House Of Pain",
+     "plays": 36
+    },
+    {
+     "band": "Dokken",
+     "song": "In My Dreams",
+     "plays": 36
+    },
+    {
+     "band": "Twisted Sister",
+     "song": "We're Not Gonna Take It",
+     "plays": 36
+    },
+    {
+     "band": "David Lee Roth",
+     "song": "A Lil' Ain't Enough",
+     "plays": 35
+    },
+    {
+     "band": "Giant",
+     "song": "I'll See You In My Dreams",
+     "plays": 35
+    },
+    {
+     "band": "Twisted Sister",
+     "song": "I Wanna Rock",
+     "plays": 35
+    },
+    {
+     "band": "Ratt",
+     "song": "Lay It Down",
+     "plays": 35
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Mama Weer All Crazee Now",
+     "plays": 35
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Bang Your Head (Metal Health)",
+     "plays": 34
+    },
+    {
+     "band": "Night Ranger",
+     "song": "Don't Tell Me You Love Me",
+     "plays": 34
+    },
+    {
+     "band": "Winger",
+     "song": "Easy Come Easy Go",
+     "plays": 34
+    },
+    {
+     "band": "Tesla",
+     "song": "Hang Tough",
+     "plays": 34
+    },
+    {
+     "band": "Night Ranger",
+     "song": "When You Close Your Eyes",
+     "plays": 34
+    },
+    {
+     "band": "Krokus",
+     "song": "Ballroom Blitz",
+     "plays": 33
+    },
+    {
+     "band": "Kix",
+     "song": "Don't Close Your Eyes",
+     "plays": 33
+    },
+    {
+     "band": "Cinderella",
+     "song": "Gypsy Road",
+     "plays": 33
+    },
+    {
+     "band": "Cinderella",
+     "song": "Shake Me",
+     "plays": 33
+    },
+    {
+     "band": "Mr. Big",
+     "song": "Wild World",
+     "plays": 33
+    },
+    {
+     "band": "Bon Jovi",
+     "song": "Born To Be My Baby",
+     "plays": 32
+    },
+    {
+     "band": "Scorpions",
+     "song": "I'm Leaving You",
+     "plays": 32
+    },
+    {
+     "band": "Cinderella",
+     "song": "Nobody's Fool",
+     "plays": 32
+    },
+    {
+     "band": "Winger",
+     "song": "Seventeen",
+     "plays": 32
+    },
+    {
+     "band": "Ratt",
+     "song": "Slip Of The Lip",
+     "plays": 32
+    },
+    {
+     "band": "Night Ranger",
+     "song": "(You Can Still) Rock In America",
+     "plays": 32
+    },
+    {
+     "band": "Winger",
+     "song": "Can't Get Enuff",
+     "plays": 31
+    },
+    {
+     "band": "Warrant",
+     "song": "Down Boys",
+     "plays": 31
+    },
+    {
+     "band": "Cinderella",
+     "song": "Somebody Save Me",
+     "plays": 31
+    },
+    {
+     "band": "Tesla",
+     "song": "Modern Day Cowboy",
+     "plays": 30
+    },
+    {
+     "band": "Great White",
+     "song": "Once Bitten, Twice Shy",
+     "plays": 30
+    },
+    {
+     "band": "Scorpions",
+     "song": "Rhythm Of Love",
+     "plays": 30
+    },
+    {
+     "band": "Ratt",
+     "song": "Round And Round",
+     "plays": 30
+    },
+    {
+     "band": "Bon Jovi",
+     "song": "Runaway",
+     "plays": 30
+    }
+   ]
+  },
+  "lithium": {
+   "source": "https://xmplaylist.com/api/station/lithium/most-heard",
+   "songs": [
+    {
+     "band": "Green Day",
+     "song": "When I Come Around",
+     "plays": 38
+    },
+    {
+     "band": "Bush",
+     "song": "Everything Zen",
+     "plays": 37
+    },
+    {
+     "band": "Smashing Pumpkins",
+     "song": "Bullet With Butterfly Wings",
+     "plays": 36
+    },
+    {
+     "band": "Bush",
+     "song": "Comedown",
+     "plays": 36
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Fell On Black Days",
+     "plays": 36
+    },
+    {
+     "band": "Foo Fighters",
+     "song": "Learn To Fly",
+     "plays": 36
+    },
+    {
+     "band": "Beastie Boys",
+     "song": "So What 'Cha Want",
+     "plays": 36
+    },
+    {
+     "band": "Smashing Pumpkins",
+     "song": "Zero",
+     "plays": 36
+    },
+    {
+     "band": "Green Day",
+     "song": "Basket Case",
+     "plays": 35
+    },
+    {
+     "band": "Temple Of The Dog",
+     "song": "Hunger Strike",
+     "plays": 35
+    },
+    {
+     "band": "Rage Against The Machine",
+     "song": "Killing In The Name",
+     "plays": 35
+    },
+    {
+     "band": "Soundgarden",
+     "song": "The Day I Tried To Live",
+     "plays": 35
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Them Bones",
+     "plays": 33
+    },
+    {
+     "band": "Red Hot Chili Peppers",
+     "song": "Breaking The Girl",
+     "plays": 32
+    },
+    {
+     "band": "Nine Inch Nails",
+     "song": "Hurt",
+     "plays": 32
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "I Stay Away",
+     "plays": 32
+    },
+    {
+     "band": "Foo Fighters",
+     "song": "My Hero",
+     "plays": 32
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Outshined",
+     "plays": 32
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Spoonman",
+     "plays": 32
+    },
+    {
+     "band": "Red Hot Chili Peppers",
+     "song": "Under The Bridge",
+     "plays": 32
+    },
+    {
+     "band": "Nirvana",
+     "song": "All Apologies",
+     "plays": 31
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Blow Up The Outside World",
+     "plays": 31
+    },
+    {
+     "band": "Rage Against The Machine",
+     "song": "Bulls On Parade",
+     "plays": 31
+    },
+    {
+     "band": "Red Hot Chili Peppers",
+     "song": "Give It Away",
+     "plays": 31
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Plush",
+     "plays": 31
+    },
+    {
+     "band": "Rage Against The Machine",
+     "song": "Sleep Now In The Fire",
+     "plays": 31
+    },
+    {
+     "band": "Pearl Jam",
+     "song": "Black",
+     "plays": 30
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Dancing Days",
+     "plays": 30
+    },
+    {
+     "band": "Foo Fighters",
+     "song": "Everlong",
+     "plays": 30
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Heaven Beside You",
+     "plays": 30
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Trippin' On A Hole In A Paper Heart",
+     "plays": 30
+    },
+    {
+     "band": "Weezer",
+     "song": "Undone - The Sweater Song",
+     "plays": 30
+    },
+    {
+     "band": "The Offspring",
+     "song": "Come Out And Play",
+     "plays": 29
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Dead & Bloated",
+     "plays": 29
+    },
+    {
+     "band": "Nirvana",
+     "song": "Dumb",
+     "plays": 29
+    },
+    {
+     "band": "Nirvana",
+     "song": "In Bloom",
+     "plays": 29
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Man In The Box",
+     "plays": 29
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Rooster",
+     "plays": 29
+    },
+    {
+     "band": "Smashing Pumpkins",
+     "song": "Today",
+     "plays": 29
+    },
+    {
+     "band": "Weezer",
+     "song": "Buddy Holly",
+     "plays": 28
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Creep",
+     "plays": 28
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Got Me Wrong",
+     "plays": 28
+    },
+    {
+     "band": "Nirvana",
+     "song": "Rape Me",
+     "plays": 28
+    },
+    {
+     "band": "Nirvana",
+     "song": "About A Girl",
+     "plays": 27
+    },
+    {
+     "band": "Pearl Jam",
+     "song": "Alive",
+     "plays": 27
+    },
+    {
+     "band": "Jane's Addiction",
+     "song": "Been Caught Stealing",
+     "plays": 27
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Black Hole Sun",
+     "plays": 27
+    },
+    {
+     "band": "Pearl Jam",
+     "song": "Even Flow (Unplugged)",
+     "plays": 27
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "No Excuses",
+     "plays": 27
+    },
+    {
+     "band": "Pearl Jam",
+     "song": "Yellow Ledbetter",
+     "plays": 27
+    }
+   ]
   }
  },
  "radio_keys": [
   "200stabwounds|expiratedspatter",
   "200stabwounds|manualmanicprocedures",
+  "200stabwounds|mastersofmorbidity",
   "200stabwounds|pangsofconscience",
   "200stabwounds|releasethestench",
   "aborted|infiniteterror",
   "aborted|insectpolitics",
+  "accept|ballstothewall",
   "accept|fastasashark",
+  "accept|princessofthedawn",
   "accept|rollinthunder",
   "aftertheburial|berzerker",
   "alkaloid|clusterfuck",
   "amonamarth|eightlegsofthunder",
   "amonamarth|gjallarhorn",
+  "amonamarth|guardiansofasgaard",
+  "amonamarth|thepursuitofvikings",
   "analepsy|apocalypticpremonition",
   "analepsy|edgeofchaos",
   "analepsy|impendingsubversion",
@@ -624,7 +1397,6 @@
   "angelusapatrida|immortal",
   "angelusapatrida|intothestorm",
   "angelusapatrida|ioweyounothing",
-  "angelusapatrida|ministryofgod",
   "angelusapatrida|onesideonewar",
   "angelusapatrida|rats",
   "angelusapatrida|reborn",
@@ -641,29 +1413,31 @@
   "angelusapatrida|westandalone",
   "angelusapatrida|witchinghour",
   "angelusapatrida|youarenext",
-  "angelwitch|baphometdemo",
   "annihilator|alisonhell",
   "annihilator|armedtotheteeth",
+  "anthrax|gotthetime",
   "anthrax|itsforthekids",
   "anthrax|lonejustice",
   "anthrax|thedevilyouknow",
   "anthrax|theedgeofperfection",
   "anthrax|tomb",
+  "archenemy|handshakewithhell",
   "archenemy|papertiger",
+  "archenemy|theeaglefliesalone",
   "architects|elegy",
   "archspire|goldenmouthofruin",
   "archspire|limbofleviticus",
+  "asbloodrunsblack|hesterprynne",
+  "asbloodrunsblack|indyingdays",
+  "asbloodrunsblack|legendsneverdie",
+  "asbloodrunsblack|myfearshavebecomephobias",
   "asbloodrunsblack|reborn",
-  "asilaydying|relentless",
+  "asbloodrunsblack|thebrightersideofsuffering",
   "atthegates|indarkdistortion",
-  "avengedsevenfold|deargod",
-  "avengedsevenfold|sofaraway",
-  "baest|crosswhore",
   "baest|genesis",
   "baest|necrosapiens",
   "battlecross|notyourslave",
   "battlecross|warensemble",
-  "behemoth|ofatherosatanosun",
   "benighted|noise",
   "betweentheburiedandme|fireforadrymouth",
   "betweentheburiedandme|theproverbialbellow",
@@ -679,6 +1453,7 @@
   "blacksabbath|voodoo",
   "blacksabbath|wishingwell",
   "blackspikes|revana",
+  "bloodstaintopic|taintme",
   "bloodstain|annihilationline",
   "bloodstain|bannerofsupremacy",
   "bloodstain|betrayandbehold",
@@ -690,10 +1465,11 @@
   "bloodstain|liesbleedingthrough",
   "bloodstain|somethingsinister",
   "bloodstain|stillalive",
-  "bloodstain|taintme",
   "bluemedusa|crocodile",
   "bluemedusa|flyingmonkey",
+  "bodycount|bodycountsinthehouse",
   "bodycount|noremorse",
+  "bodycount|raininginbloodpostmortem2017",
   "bringmethehorizon|dehumanized",
   "bulletformyvalentine|idonttrusttomorrow",
   "burneternal|woundsivemade",
@@ -718,13 +1494,10 @@
   "cattledecapitation|aphoticdoom",
   "cattledecapitation|deadsetonsuicide",
   "cattledecapitation|finishthem",
-  "cattledecapitation|forcedgenderreassignment",
   "cattledecapitation|scourgeoftheoffspring",
   "cattledecapitation|testicularmanslaughter",
   "cattledecapitation|thecarbonstampede",
   "chainedsaint|uncrowned",
-  "childrenofbodom|areyoudeadyet",
-  "childrenofbodom|trashedlostandstrungout",
   "chronosphere|killingmysins",
   "clutch|wastedlands",
   "comebackkid|chosenhell",
@@ -750,10 +1523,9 @@
   "crypta|starvation",
   "crypta|stronghold",
   "crypta|theothersideofanger",
+  "crypta|theoutsider",
   "crypta|trialoftraitors",
-  "cryptopsy|adesteinfidelis",
   "cryptopsy|angelskingarden",
-  "cryptopsy|blasphemymadefresh",
   "cryptopsy|coldhatewarmblood",
   "cryptopsy|facelessunknown",
   "cryptopsy|fearhisdispleasure",
@@ -778,8 +1550,12 @@
   "cryptopsy|webleed",
   "cryptosis|deathtechnology",
   "darkesthour|sufferdivine",
+  "deathangel|aroomwithaview",
+  "deathangel|bored",
   "deathangel|cultoftheused",
+  "deathangel|lost",
   "deathangel|theneverwas",
+  "deathangel|voracioussouls",
   "death|bitethepain",
   "death|crystalmountain",
   "death|fleshandthepoweritholds",
@@ -833,10 +1609,15 @@
   "dio|standupandshout",
   "dio|straightthroughtheheart",
   "dio|werock",
-  "disturbed|downwiththesickness",
-  "disturbed|thesoundofsilence",
+  "doomsday|attainingheavenbyforce",
   "doomsday|bloodtactics",
+  "doomsday|deathishere",
+  "doomsday|depictionsofchaos",
+  "doomsday|extinctionshymn",
+  "doomsday|souldeprivation",
   "down|bloodoath",
+  "down|burymeinsmoke",
+  "down|stonethecrow",
   "down|themyth",
   "drlivingdead|cantkillthedead",
   "drlivingdead|coffincrusher",
@@ -856,7 +1637,6 @@
   "dyingfetus|inthetrenches",
   "dyingfetus|intothecesspool",
   "dyingfetus|inverttheidols",
-  "dyingfetus|praisethelordopiumofthemasses",
   "dyingfetus|rapingthesystem",
   "dyingfetus|revelingintheabyss",
   "dyingfetus|revisionistpast",
@@ -893,6 +1673,7 @@
   "entheos|theinteriorwilderness",
   "entheos|theworldwithoutus",
   "entombed|wolverineblues",
+  "eternitysend|inthewakeofthecarrionking",
   "everytimeidie|apocalypsenowandthen",
   "everytimeidie|easytiger",
   "everytimeidie|ebolarama",
@@ -913,9 +1694,10 @@
   "exhorder|thearmsofman",
   "exhorder|themanthatneverwas",
   "exhorder|yesterdaysbones",
+  "exodustopic|asitwasasitsoonshallbe",
   "exodus|antiseed",
-  "exodus|asitwasasitsoonshallbe",
   "exodus|blacklist",
+  "exodus|bondedbyblood",
   "exodus|btk",
   "exodus|collateraldamage",
   "exodus|cullingtheherd",
@@ -928,6 +1710,7 @@
   "exodus|marchofthesycophants",
   "exodus|mylastnerve",
   "exodus|piranha",
+  "exodus|promiseyouthis",
   "exodus|remf",
   "exodus|saltthewound",
   "exodus|sealedwithafist",
@@ -958,21 +1741,47 @@
   "extol|vilepath",
   "extol|wreckedwithinwalls",
   "fallinginreverse|joseph",
+  "fayencedreamtopic|consequenceofpersonality",
+  "fayencedream|acquiescence",
+  "fayencedream|awhitedsepulcher",
+  "fayencedream|blithe",
+  "fayencedream|dawn",
+  "fayencedream|dissolutionofwill",
   "fayencedream|faithsmystery",
+  "fayencedream|fatesmystery",
+  "fayencedream|fearandcontentment",
+  "fayencedream|lixiviation",
+  "fayencedream|memoirsoftheempty",
+  "fayencedream|mindseye",
+  "fayencedream|mirage",
+  "fayencedream|reposeofthesoul",
+  "fayencedream|theduality",
+  "fayencedream|timeimmemorial",
   "fearfactory|detonizer",
+  "fearfactory|linchpin",
+  "fearfactory|replica",
   "fearfactory|roboticist",
   "firstfragment|gula",
-  "fivefingerdeathpunch|washitallaway",
-  "fivefingerdeathpunch|wrongsideofheaven",
   "fku|1981",
   "fku|screambloodymosher",
   "fku|thepitandtheposer",
   "fku|theyare237",
+  "flotsamandjetsamtopic|harvestingthehate",
+  "flotsamandjetsam|burnthesky",
+  "flotsamandjetsam|doomsdayforthedeceiver",
   "flotsamandjetsam|dreamsofdeath",
   "flotsamandjetsam|hammerhead",
+  "flotsamandjetsam|hardonyou",
+  "flotsamandjetsam|irontears",
   "flotsamandjetsam|noplacefordisgrace",
   "flotsamandjetsam|ratsinthetemple",
+  "flotsamandjetsam|sufferthemasses",
+  "flotsamandjetsam|swattingatflies",
   "forbidden|burningthelungsofearth",
+  "forbidden|chaliceofblood",
+  "forbidden|psyclops",
+  "forbidden|througheyesofglass",
+  "forbidden|twistedintoform",
   "fulci|maniacunleashed",
   "funeraldancer|noescape",
   "funeraldancer|slaugh",
@@ -982,8 +1791,6 @@
   "fusionbomb|concretejungle",
   "fusionbomb|slamtornado",
   "fusionbomb|zestofscorn",
-  "ghost|maryonacross",
-  "ghost|squarehammer",
   "gideon|4x4",
   "gojira|allthetears",
   "gojira|amazonia",
@@ -1002,6 +1809,7 @@
   "gorod|aethra",
   "gripinc|patheticliar",
   "guilttrip|davidian",
+  "halvar|backforblood",
   "hannesgrossmann|retrospectivemonolog",
   "harlott|thejoyfulstain",
   "harlott|void",
@@ -1013,14 +1821,21 @@
   "havok|givemelibertyorgivemedeath",
   "havok|noamnesty",
   "havok|scumbagindisguise",
+  "heathen|empireoftheblind",
   "heathen|escapegoat",
+  "heathen|goddessofthelight",
   "heathen|neveragod",
   "heathen|theblight",
   "icedearth|tenthousandstrong",
-  "immolation|adversary",
-  "immolation|attrition",
-  "immolation|thesevengefulwinds",
+  "imperium|capableofmurder",
   "imperium|hangman",
+  "imperium|treadtheserpent",
+  "inception|inception",
+  "inception|inruins",
+  "inception|power",
+  "inception|realization",
+  "inception|saveoursoulssos",
+  "inception|transmutedintogold",
   "inception|visionsofanempire",
   "inflames|cloudconnected",
   "ingested|sovereign",
@@ -1115,21 +1930,25 @@
   "jobforacowboy|grindingwheelsofophanim",
   "jobforacowboy|imperiumwolves",
   "jobforacowboy|intothecrystallinecrypts",
+  "jobforacowboy|kneedeep",
   "jobforacowboy|marchtoglobalenslavement",
   "jobforacowboy|martyrdomunsealed",
   "jobforacowboy|nourishmentthroughbloodshed",
   "jobforacowboy|psychologicalimmorality",
   "jobforacowboy|reducedtomerefilth",
   "jobforacowboy|regurgitateddisinformation",
+  "jobforacowboy|relinquished",
   "jobforacowboy|ruination",
   "jobforacowboy|stringsofhypocrisy",
   "jobforacowboy|summonthehounds",
   "jobforacowboy|sunofnihility",
+  "jobforacowboy|suspendedbythethroat",
   "jobforacowboy|theagonyseepingstorm",
   "jobforacowboy|thecelestialantidote",
   "jobforacowboy|thedeitymisconception",
   "jobforacowboy|theforeverrot",
   "jobforacowboy|themanipulationstream",
+  "jobforacowboy|therisingtide",
   "jobforacowboy|thestonecross",
   "jobforacowboy|thesungavemeashessoisoughtoutthemoon",
   "jobforacowboy|thesyntheticsea",
@@ -1149,19 +1968,14 @@
   "judaspriest|theserpentandtheking",
   "judaspriest|victimofchanges",
   "justifications|urgetokill",
-  "kerryking|idlehands",
   "kerryking|rage",
   "kerryking|residue",
   "kerryking|toxic",
   "khemmis|gildedchambers",
-  "killswitchengage|mycurse",
-  "kingdiamond|charon",
   "kittie|spitxxv",
   "konvent|firesky",
-  "korn|comingundone",
-  "korn|freakonaleash",
+  "kreator|hailtothehordes",
   "kreator|phantomantichrist",
-  "kreator|satanicanarchy",
   "kreator|sevenserpents",
   "kreator|suicideterrorist",
   "ladrones|arribalal",
@@ -1201,23 +2015,29 @@
   "lazarusad|theultimatesacrifice",
   "lazarusad|whoireallyam",
   "lefttosuffer|gunintheduffelbag",
+  "lowestcreature|hymnsofdeath",
   "lowestcreature|reapersfool",
   "lowestcreature|sacrilegiouspain",
+  "machinehead|davidian",
+  "machinehead|fromthisday",
+  "machinehead|hallowedbethyname",
+  "machinehead|locust",
   "machinehead|slanderous",
   "machinehead|sutures",
   "machinehead|thebloodthesweatthetears",
   "makethemsuffer|midnightrun",
   "mastodon|barbariansblood",
+  "mastodon|bloodandthunder",
   "mastodon|poisonousweapons",
   "mastodon|snakesfordinner",
   "mastodon|yourghostagain",
+  "megadethtopic|fivemagics",
   "megadeth|angryagain",
   "megadeth|atoutlemondesetmefree",
   "megadeth|backintheday",
   "megadeth|conquerordie",
   "megadeth|countdowntoextinction",
   "megadeth|dreadandthefugitivemind",
-  "megadeth|fivemagics",
   "megadeth|foreclosureofadream",
   "megadeth|hangar182004remix",
   "megadeth|highspeeddirt",
@@ -1249,7 +2069,6 @@
   "melvins|honeybucket",
   "memoriam|marchoftime",
   "mentalcruelty|rideofthevalkyries",
-  "mercyfulfate|evil",
   "meshuggah|armiesofthepreposterous",
   "meshuggah|bleed",
   "meshuggah|bornindissonance",
@@ -1295,15 +2114,19 @@
   "meshuggah|violentsleepofreason",
   "metalchurch|metalchurch",
   "metallica|battery",
+  "metallica|entersandman",
   "metallica|lepermessiah",
   "metallica|masterofpuppets",
+  "metallica|nothingelsematters",
+  "metallica|one",
+  "metallica|theunforgiven",
   "metallica|throughthenever",
   "metalsinpantalones|aggressionchaosanatomy",
-  "ministry|nwo",
   "monstrosity|banishedtotheskies",
   "monstrosity|bloodworks",
   "monstrosity|fortunesengravedinblood",
   "motorhead|aceofspades",
+  "motorhead|entersandman",
   "municipalwaste|breathegrease",
   "municipalwaste|coveredinsickthebarfer",
   "municipalwaste|sadisticmagician",
@@ -1329,7 +2152,11 @@
   "necrophagist|symbioticintheory",
   "necrophagist|thestillbornone",
   "necrophagist|tobreatheinacasket",
+  "necrot|cutthecord",
   "necrot|drilltheskull",
+  "necrot|shadowsandlight",
+  "necrot|theblade",
+  "necrot|yourhell",
   "nervosa|30seconds",
   "nervosa|beastofburden",
   "nervosa|behindthewall",
@@ -1343,17 +2170,25 @@
   "nervosa|thenewempire",
   "nervosa|youarenotahero",
   "newworldman|deviltime",
-  "nightwish|sleepingsun",
   "nile|theoxfordhandbookofsavagegenocidalwarfare",
   "nocure|slowlyturningblue",
   "nothingface|villains",
+  "nuclearremains|artificialeuphoricenslavement",
   "nuclearremains|cerebraldeterioration",
+  "nuclearremains|consumedbyash",
+  "nuclearremains|dawnofeternalsuffering",
+  "nuclearremains|disintegratedinmisery",
   "nuclearremains|genesisofsingularity",
+  "nuclearremains|horrificdecapitation",
   "nuclearremains|omnipotentcarnage",
+  "nuclearremains|sickeningdepravity",
+  "nuclearremains|subterranealbreeding",
   "obscura|akroasis",
   "obscura|theanticosmicoverload",
   "olaenglund|fearedhatemantra03svartalbumstream",
   "opeth|3",
+  "opeth|burden",
+  "opeth|windowpane",
   "ophidiani|diamonds",
   "otep|battleready",
   "otep|bloodpigs",
@@ -1366,10 +2201,11 @@
   "otep|warhead",
   "otep|zero",
   "overgrown|waitingroom",
+  "overkill|elimination",
   "overkill|meangreenkillingmachine",
+  "overkill|scorched",
   "overtenemy|atdawntheysleep",
   "ozzyosbourne|flyinghighagain",
-  "ozzyosbourne|hellraiser",
   "ozzyosbourne|idontknow",
   "ozzyosbourne|miracleman",
   "ozzyosbourne|overthemountain",
@@ -1419,6 +2255,7 @@
   "poisonthewell|primalbloom",
   "powertrip|precinct3",
   "powertrip|scavenger",
+  "praetortopic|peoplepleaser",
   "praetor|carefullyselected",
   "praetor|distantroad",
   "praetor|enemy",
@@ -1427,7 +2264,6 @@
   "praetor|massextinctiondemo",
   "praetor|moveon",
   "praetor|noreturn",
-  "praetor|peoplepleaser",
   "praetor|pitchblack",
   "praetor|thespiralofaddiction",
   "praetor|traitorsindisguise",
@@ -1436,8 +2272,8 @@
   "praetor|wickedtongue",
   "primalfear|vengeancenow",
   "prong|newcommission",
+  "protesttheherotopic|cestlavie",
   "protestthehero|blindfoldsaside",
-  "protestthehero|cestlavie",
   "protestthehero|goddessbound",
   "protestthehero|grandfathersaxe",
   "protestthehero|tandem",
@@ -1448,8 +2284,6 @@
   "psycroptic|ashesofanewdawn",
   "psycroptic|aswordofme",
   "psycroptic|cold",
-  "rammstein|duhast",
-  "rammstein|sonne",
   "revocation|acrossforestsandfjords",
   "revocation|adebtowedtothegrave",
   "revocation|ageofiniquity",
@@ -1462,24 +2296,21 @@
   "revocation|datacorpse",
   "revocation|deathless",
   "revocation|despiritualized",
-  "revocation|diabolicalmajesty",
   "revocation|dismantlethedictator",
   "revocation|exhumedidentity",
   "revocation|exnihilo",
   "revocation|fathomlesscatacombs",
-  "revocation|godforsaken",
   "revocation|lessonsinocculttheft",
-  "revocation|luciferous",
   "revocation|madnessopus",
   "revocation|newgodsnewmasters",
   "revocation|nihilisticviolence",
   "revocation|nofuneral",
   "revocation|ofunworldlyorigin",
+  "revocation|pulltheplug",
   "revocation|recrucified",
   "revocation|sarcophagiofthesoul",
   "revocation|scorchedearthpolicy",
   "revocation|spurntheoutstretchedhand",
-  "revocation|strangeandeternal",
   "revocation|teratogenesis",
   "revocation|thatwhichconsumesallthings",
   "revocation|theallseeing",
@@ -1487,9 +2318,13 @@
   "revocation|thegriptightens",
   "revocation|theouterones",
   "revocation|vanitas",
+  "riffobia|heraldofpain",
   "ringsofsaturn|fruitlessexistence",
+  "ringsofsaturn|inadequate",
+  "ringsofsaturn|naturalselection",
+  "ringsofsaturn|senselessmassacre",
+  "ringsofsaturn|themacrocosm",
   "riot|swordsandtequila",
-  "robzombie|dragula",
   "sanctuary|notoftheliving",
   "savagelands|addicted",
   "savagelands|armyofthetrees",
@@ -1502,17 +2337,20 @@
   "savagelands|rulingqueen",
   "savagelands|thelasthowl",
   "savagelands|visionsoflife",
-  "saxon|ridelikethewind",
+  "saxon|brokenheroes",
+  "saxon|medusa",
   "sepultura|corrupted",
   "sepultura|deadembryoniccells",
   "sepultura|innerself",
   "sepultura|isolation",
+  "sepultura|rootsbloodyroots",
   "shadowsfall|soulsdevoured",
   "sikth|floggingthehorses",
   "sikth|howmanyihelpyou",
   "sikth|pussyfoot",
   "sikth|undertheweepingmoon",
   "slaughtertoprevail|russiangrizzlyinamerica",
+  "slayertopic|warensemble",
   "slayer|213",
   "slayer|angelofdeath",
   "slayer|deadskinmask",
@@ -1524,7 +2362,6 @@
   "slayer|spilltheblood",
   "slayer|threshold",
   "slayer|vices",
-  "slayer|warensemble",
   "slipknot|duality",
   "slipknot|gematriathekillingname",
   "slipknot|leftbehind",
@@ -1536,34 +2373,34 @@
   "sylosis|pariahs",
   "symphonyx|kissoffire",
   "synestia|burialhymn",
-  "systemofadown|chopsuey",
-  "systemofadown|toxicity",
   "terrifier|trialbycombat",
   "testament|adayinthedeath",
   "testament|brotherhoodofthesnake",
   "testament|childrenofthenextlevel",
   "testament|codeofhammurabi",
+  "testament|forthegloryof",
   "testament|infanticideai",
   "testament|mankillsmankind",
   "testament|nativeblood",
   "testament|overthewall",
+  "testament|practicewhatyoupreach",
+  "testament|returntoserenity",
   "testament|riseup",
+  "testament|seekanddestroy",
   "testament|shadowpeople",
   "testament|theevilhaslanded",
   "testament|thenumbergame",
+  "theblackdahliamurdertopic|jars",
   "theblackdahliamurder|aftermath",
   "theblackdahliamurder|agraverobberswork",
   "theblackdahliamurder|avulgarpicture",
   "theblackdahliamurder|bloodintheink",
-  "theblackdahliamurder|carbonizedincruciform",
   "theblackdahliamurder|conspiringwiththedamned",
   "theblackdahliamurder|deathmaskdivine",
   "theblackdahliamurder|everythingwentblack",
   "theblackdahliamurder|funeralthirst",
-  "theblackdahliamurder|goatofdeparture",
   "theblackdahliamurder|iwillreturn",
   "theblackdahliamurder|iworshiponlywhatyoubleed",
-  "theblackdahliamurder|jars",
   "theblackdahliamurder|kingsofthenightworld",
   "theblackdahliamurder|mammothshand",
   "theblackdahliamurder|matriarch",
@@ -1578,6 +2415,7 @@
   "theblackdahliamurder|servitude",
   "theblackdahliamurder|statutoryape",
   "theblackdahliamurder|thatwhicherodesthemosttenderofthings",
+  "theblackdahliamurder|thelonelydeceased",
   "theblackdahliamurder|toabreathlessoblivion",
   "theblackdahliamurder|transcosmicblueprint",
   "theblackdahliamurder|verminous",
@@ -1607,19 +2445,28 @@
   "thezenithpassage|algorithmicsalvation",
   "thezenithpassage|theaxiomoferror",
   "thrown|split",
-  "tool|fortysixand2",
-  "tool|sober",
   "tornadic|brights",
   "trivium|amongsttheshadowsandthestones",
   "trivium|crowninthegrave",
   "trivium|deadinsideofme",
+  "trivium|dyinginyourarms",
+  "trivium|inwaves",
+  "trivium|masterofpuppets",
+  "trivium|pullharderonthestringsofyourmartyr",
+  "trivium|strife",
+  "trivium|theheartfromyourhate",
+  "trivium|thesinandthesentence",
   "trivium|theterror",
+  "trivium|untiltheworldgoescold",
+  "unburier|abyssaluncertainty",
   "unburier|overtheworldstheycreate",
+  "unburier|survivethevermin",
+  "unburier|thevoidflare",
   "upfront|breakitup",
   "upfront|onceandforall",
   "uponaburningbody|killshot",
+  "vadertopic|intooblivion",
   "vader|anactofdarkness",
-  "vader|andsatanwept",
   "vader|blackmetal",
   "vader|bones",
   "vader|darktransmission",
@@ -1632,7 +2479,6 @@
   "vader|impure",
   "vader|incarnation",
   "vader|incinerationofthegods",
-  "vader|intooblivion",
   "vader|neversaymyname",
   "vader|rampage",
   "vader|reborninflames",
@@ -1649,7 +2495,13 @@
   "veilofmaya|phoenix",
   "vendetta|hate",
   "venom|blackmetal",
+  "venom|countessbathory",
+  "violence|callinginthecoroner",
+  "violence|eternalnightmare",
   "violence|gatonegro",
+  "violence|killoncommand",
+  "violence|phobophobia",
+  "violence|serialkiller",
   "visionofdisorder|imprint",
   "vomitory|erasedinred",
   "vomitory|foreverscorned",
@@ -1672,6 +2524,6 @@
   "watchtower|theeldritch",
   "whitechapel|markoftheblade",
   "whitechapel|thesawisthelaw",
-  "whitezombie|thunderkiss65"
+  "wwe|wwethegametripleh"
  ]
 }
