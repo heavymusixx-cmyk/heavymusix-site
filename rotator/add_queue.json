@@ -1858,7 +1858,7 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "not_found"
   },
   {
    "band": "Extol",
@@ -1866,7 +1866,7 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "not_found"
   },
   {
    "band": "Tourniquet",
@@ -1874,7 +1874,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "rX36VHldd7M",
+   "sent_on": "2026-12-28"
   },
   {
    "band": "Demon Hunter",
@@ -1882,7 +1884,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "RVtzn4GoB4I",
+   "sent_on": "2026-12-28"
   },
   {
    "band": "August Burns Red",
@@ -1890,7 +1894,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "uwd_LrYnP4g",
+   "sent_on": "2026-12-28"
   },
   {
    "band": "Wolves at the Gate",
@@ -1971,6 +1977,186 @@
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
    "status": "queued"
+  },
+  {
+   "band": "Trivium",
+   "song": "The Sin and the Sentence",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "TNyFYvCyhdc",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Killswitch Engage",
+   "song": "The End of Heartache",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "h4QGc06KnBE",
+   "date": "2026-12-28",
+   "status": "hit_review"
+  },
+  {
+   "band": "Children Of Bodom",
+   "song": "Downfall",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "qHP5SF5dXtE",
+   "date": "2026-12-28",
+   "status": "hit_review"
+  },
+  {
+   "band": "Nightwish",
+   "song": "Nemo",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "dw1yftNZf2s",
+   "date": "2026-12-28",
+   "status": "hit_review"
+  },
+  {
+   "band": "Motörhead",
+   "song": "Enter Sandman",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "KS0Tk8UDRno",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "Your Betrayal",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "MTO9BhEjatE",
+   "date": "2026-12-28",
+   "status": "hit_review"
+  },
+  {
+   "band": "Deftones",
+   "song": "Be Quiet and Drive (Far Away)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "_t1vqLwqbyA",
+   "date": "2026-12-28",
+   "status": "hit_review"
+  },
+  {
+   "band": "Venom",
+   "song": "Countess Bathory",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "lPWamH6acMU",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Saxon",
+   "song": "Medusa",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "MV2r0RKyJdA",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Arch Enemy",
+   "song": "Handshake with Hell",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Y2rGkgzqtEw",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Opeth",
+   "song": "Burden",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "3iKNq_e74CY",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Overkill",
+   "song": "Scorched",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "64eVO-at7kc",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Kreator",
+   "song": "Hail to the Hordes",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "d8xe-ZBDu8w",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Amon Amarth",
+   "song": "Guardians Of Asgaard",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "pdR7IJ9D9gA",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Fear Factory",
+   "song": "Replica",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "qwntyr0j8MM",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Accept",
+   "song": "Princess of the Dawn",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "kmzLKtwwq4g",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Down",
+   "song": "Bury Me in Smoke",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "W2cMVP6McdQ",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Mastodon",
+   "song": "Blood and Thunder",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "fnwZca8z9II",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Sepultura",
+   "song": "Roots Bloody Roots",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "KuMlv7hmrFg",
+   "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Anthrax",
+   "song": "Got The Time",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "gbAgCdDu9WI",
+   "date": "2026-12-28",
+   "status": "hit_added"
   }
  ]
 }
