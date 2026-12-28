@@ -2486,7 +2486,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.anthrax.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-28"
  },
  "carnifex": {
   "name": "Carnifex",
@@ -3649,7 +3650,8 @@
   "tour": [],
   "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "ig_tried": "2026-12-28"
  },
  "kreator": {
   "name": "Kreator",
@@ -4482,7 +4484,14 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.sepultura.com.br",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "sepultura",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.sepultura.com.br",
+   "https://shop.nuclearblast.com/collections/sepultura"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "fusion-bomb": {
   "name": "Fusion Bomb",
@@ -5349,7 +5358,14 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.testamentlegions.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "testamentofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.testamentlegions.com/",
+   "https://shop.nuclearblast.com/collections/testament"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "crisix": {
   "name": "Crisix",
@@ -8784,7 +8800,14 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.trivium.org",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "triviumband",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.trivium.org",
+   "https://www.loudersound.com/news/trivium-bullet-for-my-valentine-delete-socials-tease-something"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "cryptosis": {
   "name": "Cryptosis",
@@ -13683,7 +13706,14 @@
   "tour_checked": "2026-12-27",
   "official": "https://exodusattack.com/",
   "official_ok": true,
-  "lineups_checked": "2026-12-05"
+  "lineups_checked": "2026-12-05",
+  "ig": "exodusbandofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://exodus.bandcamp.com/community",
+   "https://shop.nuclearblast.com/collections/exodus"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "alkaloid": {
   "name": "Alkaloid",
@@ -14477,7 +14507,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://slipknot1.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-28"
  },
  "watchtower": {
   "name": "Watchtower",
@@ -18545,7 +18576,14 @@
   "country_checked": "2026-12-02",
   "official": "https://www.meshuggah.net/",
   "official_ok": true,
-  "lineups_checked": "2026-12-05"
+  "lineups_checked": "2026-12-05",
+  "ig": "meshuggah",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.meshuggah.net/",
+   "https://www.meshuggah.net/meshuggah"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "baest": {
   "name": "Baest",
@@ -24832,7 +24870,14 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://wreckingcrew.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "overkillofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://overkillmetal.bandcamp.com/community",
+   "https://shop.nuclearblast.com/collections/overkill"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "ekulu": {
   "name": "Ekulu",
@@ -47944,7 +47989,13 @@
   "tour": [],
   "tour_checked": "2026-12-25",
   "official": "https://imotorhead.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "officialmotorhead",
+  "ig_ok": true,
+  "ig_src": [
+   "https://imotorhead.com"
+  ],
+  "ig_checked": "2026-12-28"
  },
  "system-of-a-down": {
   "name": "System Of A Down",
