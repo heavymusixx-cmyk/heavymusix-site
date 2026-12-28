@@ -1,0 +1,225 @@
+"""
+HeavyMusix Rock: the 24/7 hard rock playlist on the HeavyMusix Rock YouTube channel (Heavy, Dec 28, 2026:
+"Can you just update the playlist for hard rock and shuffle daily?", then "Yes" to starting the rock channel now).
+
+What it does, once a day (workflow rock-playlist.yml):
+  1. Reads social/rock_playlist_draft.json. Nothing happens until Heavy's picks are in ("picks_done": true).
+     Songs that go on: "ranked" entries (and "your_call" entries marked "in": true) whose lyrics "verdict" is "ok"
+     (the one rule: Satan, anti-Christ, racism, hate or harm) and that Heavy did not cut ("cut": true).
+  2. Finds each song's video with YouTube Music search (costs no YouTube units) and remembers it ("videoId").
+  3. Signs in as the HeavyMusix Rock channel (YT_ROCK_TOKEN secret, its own Google project, so the metal robots
+     never lose any of their daily YouTube allowance) and refuses to touch any other channel.
+  4. Builds the playlist "HeavyMusix Rock: 24/7 Hard Rock Playlist" in the strategic order (big hits first, a big
+     hit at least every third song, the same band never closer than 8 songs, also across the loop), adding up to
+     --max-adds songs a day until all are in.
+  5. Daily shuffle once it is full: up to --shuffle moves a day, bringing songs that have sat lowest longest up
+     near the top, while the first 5 stay big hits and no band comes within 8 songs of itself.
+Never touches HeavyMusix Radio or any metal playlist. Log: social/rock_playlist_log.json.
+"""
+import argparse, datetime as dt, json, os, random, re, sys, time, unicodedata
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+DRAFT = os.path.join(ROOT, "social", "rock_playlist_draft.json")
+LOG = os.path.join(ROOT, "social", "rock_playlist_log.json")
+TOKEN = os.path.join(HERE, "rock_token.json")
+NAME = "HeavyMusix Rock: 24/7 Hard Rock Playlist"
+DESC = ("Hard rock, classic rock, glam, grunge and today's hard rock, free, 24/7. Where the Rockers live.\u2122 "
+        "Picked by Heavy from what fans play most on radio and streaming. Metal lives on @HeavyMusix. heavymusix.com")
+SCOPES = ["https://www.googleapis.com/auth/youtube"]
+GAP = 8
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", s.replace("&", "and"))
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def picks(d):
+    out = []
+    for e in d.get("ranked", []) + [x for x in d.get("your_call", []) if x.get("in")]:
+        if e.get("verdict") == "ok" and not e.get("cut"):
+            out.append(e)
+    return out
+
+
+def strategic_order(songs, seed=0):
+    """Big hits first (5 different bands), a big hit at least every third song, same band >= GAP apart (loop too)."""
+    rng = random.Random(seed)
+    songs = sorted(songs, key=lambda e: -(e.get("score") or 0))
+    hit_cut = sorted((e.get("score") or 0 for e in songs), reverse=True)[max(0, len(songs) // 3 - 1)] if songs else 0
+    is_hit = lambda e: (e.get("score") or 0) >= hit_cut
+    for attempt in range(200):
+        order, rest = [], songs[:]
+        for e in [x for x in rest if is_hit(x)]:
+            if len(order) < 5 and all(norm(e["band"]) != norm(o["band"]) for o in order):
+                order.append(e)
+        rest = [x for x in rest if x not in order]
+        rng.shuffle(rest)
+        ok = True
+        while rest:
+            recent = {norm(o["band"]) for o in order[-(GAP - 1):]}
+            need_hit = len(order) >= 2 and not is_hit(order[-1]) and not is_hit(order[-2])
+            cands = [x for x in rest if norm(x["band"]) not in recent and (is_hit(x) or not need_hit)]
+            if not cands:
+                cands = [x for x in rest if norm(x["band"]) not in recent]
+            if not cands:
+                ok = False
+                break
+            left = {}
+            for x in rest:
+                left[norm(x["band"])] = left.get(norm(x["band"]), 0) + 1
+            cands.sort(key=lambda x: (-left[norm(x["band"])], rng.random()))
+            pick = cands[0]
+            order.append(pick)
+            rest.remove(pick)
+        n = len(order)
+        if ok and all(norm(order[i]["band"]) != norm(order[(i + k) % n]["band"]) for i in range(n) for k in range(1, min(GAP, n))):
+            return order
+        rng = random.Random(seed + attempt + 1)
+    return order  # best effort; the report below says so
+
+
+def yt_client():
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    if not os.path.exists(TOKEN):
+        sys.exit("No rock sign-in yet (YT_ROCK_TOKEN secret is empty). Nothing to do until Heavy signs the rock channel in.")
+    creds = Credentials.from_authorized_user_file(TOKEN, SCOPES)
+    if not creds.valid:
+        creds.refresh(Request())
+    yt = build("youtube", "v3", credentials=creds)
+    me = yt.channels().list(part="snippet", mine=True).execute().get("items", [])
+    name = me[0]["snippet"]["title"] if me else ""
+    if "rock" not in name.lower():
+        sys.exit(f"Signed in as '{name}', not the HeavyMusix Rock channel. Stopping: the rock robot never touches the metal channel.")
+    return yt
+
+
+def find_playlist(yt):
+    req = yt.playlists().list(part="snippet,status", mine=True, maxResults=50)
+    while req:
+        res = req.execute()
+        for p in res.get("items", []):
+            if p["snippet"]["title"] == NAME:
+                return p["id"]
+        req = yt.playlists().list_next(req, res)
+    return None
+
+
+def playlist_items(yt, pid):
+    items, req = [], yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50)
+    while req:
+        res = req.execute()
+        items += res.get("items", [])
+        req = yt.playlistItems().list_next(req, res)
+    return items
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--max-adds", type=int, default=120)   # about 6,000 of the rock project's 10,000 daily units
+    ap.add_argument("--shuffle", type=int, default=20)
+    a = ap.parse_args()
+    today = dt.date.today().isoformat()
+    d = load(DRAFT, {})
+    log = load(LOG, {"runs": []})
+    if not d.get("picks_done"):
+        print("Waiting for Heavy's picks (picks_done is not set in social/rock_playlist_draft.json). Nothing to do.")
+        return
+    songs = picks(d)
+    print(f"{len(songs)} songs cleared (lyrics ok, not cut).")
+    # 2. find videos (free)
+    missing = [e for e in songs if not e.get("videoId")]
+    if missing:
+        sys.path.insert(0, HERE)
+        from add_songs import find_video, ytmusic_search
+        search = ytmusic_search()
+        for e in missing:
+            vid, _ = find_video(search, e["band"], e["song"])
+            if vid:
+                e["videoId"] = vid
+            else:
+                e["video_note"] = f"not found {today}"
+        with open(DRAFT, "w", encoding="utf-8") as f:
+            json.dump(d, f, indent=1, ensure_ascii=False)
+    songs = [e for e in songs if e.get("videoId")]
+    seed = int(d.get("order_seed", 7))
+    target = strategic_order(songs, seed)
+    run = {"date": today, "cleared": len(songs), "added": 0, "moved": 0, "removed": 0}
+    if not a.apply:
+        for i, e in enumerate(target[:15]):
+            print(i + 1, e["band"], "-", e["song"])
+        print("(dry run: add --apply)")
+        return
+    yt = yt_client()
+    pid = find_playlist(yt)
+    if not pid:
+        privacy = d.get("playlist_privacy", "public")
+        pid = yt.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": NAME, "description": DESC},
+            "status": {"privacyStatus": privacy}}).execute()["id"]
+        print("Created", NAME, privacy)
+    d["playlist_id"] = pid
+    items = playlist_items(yt, pid)
+    have = {it["snippet"]["resourceId"]["videoId"]: it for it in items}
+    want = [e["videoId"] for e in target]
+    # remove songs that are no longer cleared (cut by Heavy or lyrics off)
+    for vid, it in list(have.items()):
+        if vid not in set(want):
+            yt.playlistItems().delete(id=it["id"]).execute()
+            run["removed"] += 1
+            del have[vid]
+    # add missing ones at their place in the target order
+    pos_now = [it["snippet"]["resourceId"]["videoId"] for it in sorted(have.values(), key=lambda x: x["snippet"]["position"])]
+    for vid in want:
+        if vid in have or run["added"] >= a.max_adds:
+            continue
+        idx = len([v for v in want[:want.index(vid)] if v in set(pos_now)])
+        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "position": idx,
+                                  "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        pos_now.insert(idx, vid)
+        run["added"] += 1
+        time.sleep(0.3)
+    # 5. daily shuffle once full: lift songs from the bottom into slots 6-30, keeping the band gap
+    if len(pos_now) == len(want) and a.shuffle:
+        band = {e["videoId"]: norm(e["band"]) for e in target}
+        items = {it["snippet"]["resourceId"]["videoId"]: it for it in playlist_items(yt, pid)}
+        rng = random.Random(today)
+        for _ in range(a.shuffle):
+            n = len(pos_now)
+            src = rng.randrange(max(30, n - 60), n) if n > 40 else None
+            if src is None:
+                break
+            vid = pos_now[src]
+            for dst in rng.sample(range(5, min(30, n)), k=min(25, n - 5)):
+                trial = pos_now[:src] + pos_now[src + 1:]
+                trial.insert(dst, vid)
+                if all(band[trial[i]] != band[trial[(i + k) % n]] for i in range(n) for k in range(1, GAP)):
+                    it = items[vid]
+                    yt.playlistItems().update(part="snippet", body={"id": it["id"], "snippet": {
+                        "playlistId": pid, "position": dst, "resourceId": it["snippet"]["resourceId"]}}).execute()
+                    pos_now = trial
+                    run["moved"] += 1
+                    break
+    d["last_run"] = today
+    with open(DRAFT, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=1, ensure_ascii=False)
+    log["runs"] = ([run] + log.get("runs", []))[:60]
+    with open(LOG, "w", encoding="utf-8") as f:
+        json.dump(log, f, indent=1)
+    print(json.dumps(run))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,46 @@
+name: HeavyMusix Rock playlist (daily)
+
+# Heavy, Dec 28, 2026: "Can you just update the playlist for hard rock and shuffle daily?" then "Yes".
+# Builds and shuffles "HeavyMusix Rock: 24/7 Hard Rock Playlist" on the HeavyMusix Rock channel only.
+# Does nothing until the YT_ROCK_TOKEN secret exists and Heavy's picks are in (picks_done in social/rock_playlist_draft.json).
+# Uses the rock Google project's own daily allowance, so the metal robots never lose any.
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 6:17 AM Arizona
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-robots
+  cancel-in-progress: false
+
+jobs:
+  rock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi
+      - name: Rock sign-in (from the YT_ROCK_TOKEN secret)
+        env:
+          YT_ROCK_TOKEN: ${{ secrets.YT_ROCK_TOKEN }}
+        run: |
+          if [ -z "$YT_ROCK_TOKEN" ]; then echo "No YT_ROCK_TOKEN yet: the rock channel isn't signed in. Nothing to do."; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
+          printf '%s' "$YT_ROCK_TOKEN" > rotator/rock_token.json
+      - name: Build and shuffle the rock playlist
+        if: env.SKIP != '1'
+        run: python rotator/rock_playlist.py --apply
+      - name: Save what changed
+        if: env.SKIP != '1'
+        run: |
+          rm -f rotator/rock_token.json
+          git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
+          git add social/rock_playlist_draft.json social/rock_playlist_log.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Rock playlist: daily update"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
