@@ -26,7 +26,9 @@
       "to": "mail@symphonyx.com",
       "to_type": "band",
       "date": "2026-12-28",
-      "source": "symphonyx.com FAQ page, the band's own address"
+      "source": "symphonyx.com FAQ page, the band's own address",
+      "status": "bounced",
+      "bounce": "2026-12-28: 550 5.1.1 address not found (mail@symphonyx.com from the band FAQ page is dead). Auditor put the band in retry."
     },
     {
       "band": "Annihilator",
@@ -473,6 +475,12 @@
       "why": "Only a booking agent found",
       "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
       "tried_2026-12-28": "Search found no band, label or agent address."
+    },
+    {
+      "band": "Symphony X",
+      "slug": "symphony-x",
+      "why": "mail@symphonyx.com bounced Dec 28, 2026 (550 5.1.1); the note never arrived, so this is not a second contact",
+      "now": "Find the band's current management, label (Nuclear Blast) or PR address on a published page and send the one note there."
     }
   ],
   "blocked_retry": {

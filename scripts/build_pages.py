@@ -290,7 +290,10 @@ share_picture("og/default.png", "Unsigned metal from around the world + the heav
 
 # ---------------------------------------------------------------- which bands a story mentions
 bands = load_json("show/bands.json", {})
-_names = sorted(((b["name"], k) for k, b in bands.items() if b.get("songs") and len(b.get("name", "")) >= 3),
+# YouTube placeholder channels are not bands: never link their name in stories (auditor, Dec 28, 2026: the word
+# "Release" in a Judas Priest story linked to a band page called "Release").
+NOT_A_BAND = {"Release", "Various Artists", "WWE"}
+_names = sorted(((b["name"], k) for k, b in bands.items() if b.get("songs") and len(b.get("name", "")) >= 3 and b.get("name") not in NOT_A_BAND),
                 key=lambda x: -len(x[0]))
 
 

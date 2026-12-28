@@ -48,6 +48,10 @@ ALIASES = {
 }
 # YouTube files some songs under a placeholder channel instead of the band: take the band from the add queue
 PLACEHOLDERS = {"Release", "Various Artists"}
+# Songs whose YouTube channel is a placeholder even in the owner's view, checked by hand (auditor, Dec 28, 2026:
+# "No Hoard of Value" is Jinjer's, from Cloud Factory, 2014, but showed on the site as a band called "Release")
+# Also songs filed under a non-band channel ("WWE" for Motorhead's "The Game"): band and, if set, the clean title.
+VIDEO_BAND = {"eNKWC1aVKt4": "Jinjer", "GH6790tufGI": ("Motörhead", "The Game")}
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
              "Ola Englund", "Nathan Cejas", "Ektonorth", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
@@ -435,11 +439,16 @@ def main():
             name = band_for(x["t"], x["c"])
             if name in PLACEHOLDERS:
                 name = queued.get(x["v"]) or name
+            fixed_title = None
+            if x["v"] in VIDEO_BAND:
+                name = VIDEO_BAND[x["v"]]
+                if isinstance(name, tuple):
+                    name, fixed_title = name
             if name in PLACEHOLDERS and own_ch.get(x["v"]) and band_for(x["t"], own_ch[x["v"]]) not in PLACEHOLDERS:
                 name = band_for(x["t"], own_ch[x["v"]])
             if x["v"] in off_vids or name.lower() in off_bands:
                 continue
-            entry = {"v": x["v"], "t": clean_song(x["t"], name), "n": name, "b": slug(name)}
+            entry = {"v": x["v"], "t": fixed_title or clean_song(x["t"], name), "n": name, "b": slug(name)}
             d = x.get("d") or old_len.get(x["v"], 0)
             if d:
                 entry["d"] = d   # length in seconds (shows skip songs over MAX_SHOW_SECONDS)

@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-28",
+  "changed": [
+   "Auditor: 'No Hoard of Value' showed under a fake band 'Release' (YouTube placeholder channel); it is Jinjer's (Cloud Factory, 2014). Motorhead's 'The Game' showed as a band called 'WWE' with its own band page. scripts/show.py VIDEO_BAND now names the right band for both; bands/wwe.html is gone (Motorhead's page plays it).",
+   "Auditor: the word 'Release' in a Judas Priest story linked to the fake 'Release' band page; build_pages.py NOT_A_BAND keeps placeholder channel names out of story links.",
+   "Auditor: Symphony X band note bounced (mail@symphonyx.com dead); marked bounced and put in 'retry'; CLAUDE.md now tells the band-notes task to check for bounces before its run ends.",
+   "Auditor: Music News headlines robot skipped by GitHub since 08:52 UTC; started by hand."
+  ],
+  "why": "Every robot's work, 12:26 PM check",
+  "undo": "Remove VIDEO_BAND in scripts/show.py and NOT_A_BAND in scripts/build_pages.py, then rebuild; revert the band_notes.json bounce lines."
+ },
+ {
   "date": "2026-12-27",
   "by": "Auditor (every robot's work, 11:26 PM)",
   "changed": [
