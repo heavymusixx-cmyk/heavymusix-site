@@ -10316,7 +10316,7 @@
   "genre": "",
   "unsigned": true,
   "links": {},
-  "bio": "Fayence Dream is the solo project of Canadian guitarist Brandon Mullen. Since the 2016 debut Distraction he has kept up a steady run of self-released records, from Find You and Fade Away to Shrinking Violet. His stated goal is to fuse the dizzying, technical fretwork of Necrophagist and Death with the hooks of his alt-rock and pop-punk roots. 2025's Repose of the Soul packs that idea into eight tight songs in under half an hour, and its tracks are his most played to date. Expect tangled, precise riffing with a melodic heart.",
+  "bio": "Fayence Dream is the solo project of Canadian guitarist Brandon Mullen. Since the 2016 debut Distraction he has kept up a steady run of self-released records, from Find You and Fade Away to Shrinking Violet. His stated goal is to fuse the dizzying, technical fretwork of Necrophagist and Death with the hooks of his alt-rock and pop-punk roots. 2025's Repose of the Soul packs that idea into eight tight songs in under half an hour. Late 2026 brought another self-released album, Consequence of Personality, opening with 'Mirage' and 'Fear and Contentment'. Expect tangled, precise riffing with a melodic heart.",
   "songs": 17,
   "albums": [
    {
@@ -10328,6 +10328,10 @@
     "t": "Find You",
     "y": 2017,
     "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Unspoken Agreements",
+    "y": 2018
    },
    {
     "t": "Fade Away",
@@ -10344,6 +10348,10 @@
     "y": 2025,
     "top": true,
     "m_tried": "2026-12-06"
+   },
+   {
+    "t": "Consequence of Personality",
+    "y": 2026
    }
   ],
   "tour": [],
