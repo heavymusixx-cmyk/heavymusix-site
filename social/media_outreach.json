@@ -558,6 +558,20 @@
    "type": "Phoenix daily, pop music critic who covers metal shows",
    "contact": "none confirmed (Dec 27: no address found on a page the paper publishes)",
    "angle": "Arizona metal shows list"
+  },
+  {
+   "name": "Metal creators (lane)",
+   "type": "metal reaction YouTubers and Twitch metal streamers, smaller channels first",
+   "added": "2026-12-27",
+   "rules": [
+    "At most one of the 4 daily media notes may go here.",
+    "Only creators who publish a business email; never a DM robot, never a block-list name.",
+    "Pitch now: the free show finder (is your favorite band coming to your city?) and checked metal news they can use; ask for nothing but a look and a share if they like it.",
+    "Once bands sign the band form: offer unsigned bands to react to, with the band's OK and a link to its HeavyMusix page.",
+    "Never pay a creator and never offer Heavy as a guest (guest pitches on hold).",
+    "Log every note in 'sent' like other targets."
+   ],
+   "why": "Deep dive Dec 27, 2026: reaction creators are now where labels send new music (Nik Nocturnal, rocksins.com 2022); Twitch hosts like StayPuft became the go-to for new heavy music."
   }
  ],
  "not_a_fit": [
