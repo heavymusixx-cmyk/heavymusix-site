@@ -771,7 +771,7 @@ for e in live:
     body = f"""<section class="hero"><div class="wrap">
   <p class="kicker">HeavyMusix Radio Show{(' &middot; ' + esc(e['live'])) if e.get('live') else ''}</p>
   <h1>{esc(e['title'])}</h1>
-  <p class="lead">An hour of unsigned and heavy-hitting metal from around the world, hosted by Heavy.</p>
+  <p class="lead">Unsigned bands you should hear, right next to the heavy hitters you love. Hosted by Heavy.</p>
   <button type="button" class="btn playep" data-n="{e['n']}">&#9654;&#xFE0E; Play Show #{e['n']}</button>
   <h2 class="sub">Track list</h2>
   <ol class="tracks">{tracks}</ol>
