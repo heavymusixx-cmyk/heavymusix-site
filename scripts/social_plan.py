@@ -548,6 +548,16 @@ def _hear_pool():
     return _HEAR_OK
 
 
+def _posted_heads(day, days=7):
+    """What led each post that really went out in the `days` days before `day` (posted.json "what", before the colon)."""
+    try:
+        posted = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        return set()
+    cut = (day - datetime.timedelta(days=days)).isoformat()
+    return {str(v.get("what", "")).split(":")[0].strip() for k, v in posted.items() if cut <= k[:10] < day.isoformat()}
+
+
 def _hear(day, famous=False):
     """A band on the radio to press play on: a famous one and a lesser-known one on alternate days, never the same twice until
     all have had a turn. Picked by rotation only, never by any deal."""
@@ -577,16 +587,34 @@ def _hear_pick(day, famous):
         return None
     if famous:
         import datetime as _dt
-        near = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in range(-3, 4)}
+        # Posts auditor, Dec 27, 2026: 3 days either side let the same "N songs. Free. Press play." post run twice in a
+        # week (Testament Dec 27 matinee and Dec 31 morning; Exodus Dec 28 and Jan 1). Now 7 days either side.
+        near = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in range(-7, 8)} | _posted_heads(day)
         # Earlier mornings are worked out in date order from a fixed start, so every run agrees on them.
         d = max(_HEAR_EPOCH, day - _dt.timedelta(days=60))
         while d < day - _dt.timedelta(days=3):
             _hear(d, famous=True); d += _dt.timedelta(days=1)
         near |= {(_hear(day - _dt.timedelta(days=i), famous=True) or {}).get("kicker") for i in (1, 2, 3)
-                 if day - _dt.timedelta(days=i) >= _HEAR_EPOCH}
-        k, b, songs = next((pool[(n + i) % len(pool)] for i in range(len(pool)) if pool[(n + i) % len(pool)][1]["name"] not in near), pool[n % len(pool)])
+                 if day - _dt.timedelta(days=i) >= _HEAR_EPOCH and not _queued(day - _dt.timedelta(days=i), "morning")}
+        # Every famous band used within 7 days: fall back to the old 3-day window before repeating anything closer.
+        near3 = {(_hear(day + _dt.timedelta(days=i)) or {}).get("kicker") for i in range(-3, 4)} | _posted_heads(day, 3)
+        near3 |= {(_hear(day - _dt.timedelta(days=i), famous=True) or {}).get("kicker") for i in (1, 2, 3)
+                  if day - _dt.timedelta(days=i) >= _HEAR_EPOCH and not _queued(day - _dt.timedelta(days=i), "morning")}
+        rot = [pool[(n + i) % len(pool)] for i in range(len(pool))]
+        k, b, songs = next((x for x in rot if x[1]["name"] not in near), None) or next((x for x in rot if x[1]["name"] not in near3), rot[0])
     else:
-        k, b, songs = pool[(n - n // 3 if is_big else n // 3) % len(pool)]
+        # Posts auditor, Dec 27, 2026: the 3:41 PM rotation shifted whenever the pool changed size and ran Testament on
+        # Dec 24 and 27, Exodus on Dec 22 and 28, Slipknot Dec 25 and Jan 3. Never a band that led a post in the 7 days
+        # before (posted.json for days already out, this same pick for days still to come).
+        import datetime as _dt
+        today = _dt.date.today()
+        avoid = _posted_heads(day)
+        for i in range(1, 8):
+            d = day - _dt.timedelta(days=i)
+            if d >= today:
+                avoid.add((_hear(d) or {}).get("kicker"))
+        start = (n - n // 3 if is_big else n // 3) % len(pool)
+        k, b, songs = next((pool[(start + i) % len(pool)] for i in range(len(pool)) if pool[(start + i) % len(pool)][1]["name"] not in avoid), pool[start])
     line = first_sentence(b["bio"])
     from urllib.parse import quote
     return {"kicker": b["name"], "big": f"{songs} songs. Free. Press play.", "body": "On HeavyMusix Radio, all day and all night. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
@@ -685,6 +713,46 @@ def _famous_extra(day):
     return dict(it, third_short=True) if it else None
 
 
+def _night_story(day):
+    """A metal history moment for 8:41 PM that no other post today uses, about no famous band led in the last 2 days."""
+    taken = ""
+    for slot in ("morning", "afternoon", "evening"):
+        it = _queued(day, slot) or plan(day, slot) or {}
+        taken += " " + " ".join(str(it.get(k, "")) for k in ("kicker", "big", "body", "hook", "text"))
+    used = _names_in(taken) | _recent_names(day)
+    all_hist = js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
+    skip = " ".join(clip(h["text"], 330) for h in all_hist
+                    if clip(h["text"], 330) in taken or (_names_in(h["text"]) & used) or h.get("type") in ("Died", "Remembering"))
+    if all_hist and all(clip(h["text"], 330) in skip for h in all_hist):
+        return None
+    return _history(day, skip=skip) if all_hist else None
+
+
+_STOP = {"metal", "metalheads", "heavymusix", "press", "songs", "every", "their", "there", "where", "which", "about", "free.", "band's", "bands"}
+
+
+def _words(text):
+    return {w for w in re.findall(r"[a-z']{5,}", (text or "").lower()) if w not in _STOP}
+
+
+def _night_promo(day):
+    """The 8:41 PM promo: 6 days from its 11:41 AM run (the most 12 promos allow), unless a hand-written post within 7 days
+    says the same thing (Posts auditor, Dec 27, 2026: "Support local metal: pay the cover, buy the shirt" was set for Jan 1,
+    four days after the queued "Your local club needs you" post). Then the next-farthest promo that doesn't."""
+    try:
+        q = json.load(open("social/queue.json", encoding="utf-8"))
+    except Exception:
+        q = []
+    lo, hi = (day - datetime.timedelta(days=7)).isoformat(), (day + datetime.timedelta(days=7)).isoformat()
+    near = " ".join(str(e.get("kicker", "")) for e in q if lo <= e.get("date", "") <= hi)
+    taken = _words(near)
+    for off in (6, 5, 7, 4, 8):
+        p = _promo(day, off)
+        if not (_words(p["kicker"]) & taken):
+            return p
+    return _promo(day, 6)
+
+
 def _plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
@@ -700,7 +768,11 @@ def _plan(day, slot):
         asked = aft.get("kicker") == "MetalHeads, tell us"
         # Auditor, Dec 27, 2026: offset 3 made each night promo the 11:41 AM promo three days later ("Metal in one place"
         # Dec 27 night, Dec 30 midday). 12 promos, offset 6: the same promo is at least 6 days apart on either side.
-        order = [lambda: _promo(day, 6)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
+        # Posts auditor, Dec 27, 2026: with 12 promos cycling through 11:41 AM every 12 days, any night promo is the same
+        # post as a midday one within 6 days (birthday tool Dec 27 night and Jan 2 midday; Fair business Dec 28 and Jan 3).
+        # So the night after a question runs one of today's metal history stories (hub plan: stories first) and the
+        # promo is only the fallback when today has no unused story.
+        order = [lambda: _night_story(day), lambda: _night_promo(day)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
     elif slot == "morning":
         order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":
@@ -720,6 +792,11 @@ def _plan(day, slot):
         # Dec 22, 2026 (evening run): Thursday too; the hub/city post got 12 YouTube views vs 152-1,356 for news and
         # history Shorts, so it is now Thursday's fallback (it still runs Monday when there's no shows list and Tue afternoon).
         used = (plan(day, "morning") or {}).get("text", "")
+        # Posts auditor, Dec 27, 2026: Dec 27 evening fell back to a Metallica moment the day after the Lars Ulrich post.
+        # Skip moments about a famous band that led a post in the 3 days before.
+        _rec = _recent_names(day, 3)
+        used += " " + " ".join(clip(h["text"], 330) for h in js("history.js", "HISTORY").get(day.strftime("%m-%d"), [])
+                               if _names_in(first_sentence(h["text"])) & _rec)
         hist = lambda q=False: _history(day, question=q, skip=used)
         order = {0: [lambda: _shows(day), lambda: _hub(day)], 1: [hist, lambda: _fair(day)], 2: [hist, lambda: _tip(day)],
                  3: [hist, lambda: _hub(day)], 4: [hist, lambda: dict(PROMOS["bands"])],

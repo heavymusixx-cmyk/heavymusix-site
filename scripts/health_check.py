@@ -318,8 +318,22 @@ try:
                 if _pk == _key and _key[1] and (_d - _pd).days < 3:
                     _rep.add(f"'{_key[1]}': {_pd} {_ps} and {_d} {_s}")
             _seen.append((_d, _s, _key))
+    # Posts auditor, Dec 27, 2026: the "<band>: N songs. Free. Press play." ad ran Testament Dec 24 and 27 and was set for
+    # Dec 31 again (Exodus Dec 22, 28 and Jan 1). The same band ad within 7 days, counting what really went out.
+    try:
+        _posted = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        _posted = {}
+    _ads = [(datetime.date.fromisoformat(k[:10]), "posted", str(v.get("what", "")).split(":")[0].strip())
+            for k, v in _posted.items() if re.match(r"\d{4}-\d\d-\d\d", k) and "songs. Free. Press play" in str(v.get("what", ""))
+            and (_d0 - datetime.date.fromisoformat(k[:10])).days <= 7]
+    _ads += [(_pd, _ps, _pk[0]) for _pd, _ps, _pk in _seen if str(_pk[1]).endswith("songs. Free. Press play.")]
+    for _a in range(len(_ads)):
+        for _b in range(_a + 1, len(_ads)):
+            if _ads[_a][2] == _ads[_b][2] and _ads[_a][:2] != _ads[_b][:2] and 0 < abs((_ads[_b][0] - _ads[_a][0]).days) < 7:
+                _rep.add(f"'{_ads[_a][2]}' band ad: {_ads[_a][0]} {_ads[_a][1]} and {_ads[_b][0]} {_ads[_b][1]}")
     if _rep:
-        problems.append("Spam guard: the same post comes back within 3 days (" + "; ".join(sorted(_rep)) +
+        problems.append("Spam guard: the same post comes back too soon (" + "; ".join(sorted(_rep)) +
                         "). Fix the rotation in scripts/social_plan.py or the entry in social/queue.json.")
     _cat = {str(x.get("n", "")).lower() for x in json.load(open("show/catalog.json", encoding="utf-8"))}
     _bad = []

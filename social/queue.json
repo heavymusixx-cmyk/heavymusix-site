@@ -126,7 +126,7 @@
   "note": "Dec 23: famous band + birthday; replaces a promo fallback. Facts: Blabbermouth, American Songwriter, Lex (Denmark)."
  },
  {
-  "date": "2026-12-27",
+  "date": "2027-01-15",
   "slot": "evening",
   "kicker": "Savage Lands",
   "big": "One album. Metal's big names.",
@@ -137,7 +137,7 @@
   "tags": "#SavageLands #Megadeth #metal #HeavyMusix #metalhead",
   "page": "bands/savage-lands.html",
   "more": "Hear Savage Lands and the rest of your metal, free, on heavymusix.com",
-  "note": "Dec 23: second Savage Lands angle so the story also goes out as a YouTube Short (evening slot). Facts: bands.json bio (two sources); 11 songs = owner_adds.json + Blind Architects."
+  "note": "Dec 23: second Savage Lands angle so the story also goes out as a YouTube Short (evening slot). Facts: bands.json bio (two sources); 11 songs = owner_adds.json + Blind Architects. Posts auditor, Dec 27, 2026: moved from Dec 27 evening to Jan 15: the Dec 25 morning post was the same band and the same Megadeth-drummer hook two days earlier (spam guard: no band within 3 days)."
  },
  {
   "date": "2026-12-29",
@@ -199,15 +199,15 @@
   "date": "2026-12-29",
   "slot": "afternoon",
   "kicker": "Fair to bands",
-  "big": "110 venues: bands keep 100% of their merch",
-  "body": "Musicians' groups UMAW and the AFM are pushing venues to take no cut of band merch. 110 venues in 32 US states have signed on.",
-  "hook": "⚡ 110 VENUES SAID: BANDS KEEP THEIR MERCH MONEY ⚡",
-  "text": "The Raise the Bar pledge from the United Musicians and Allied Workers, backed by the American Federation of Musicians in December 2026, asks venues to let bands keep all their merch money, end pay-to-play and put every deal in writing. 110 venues in 32 US states have signed on so far.",
+  "big": "110+ venues: bands keep 100% of their merch",
+  "body": "Musicians' groups UMAW and the AFM are pushing venues to take no cut of band merch. More than 110 venues in 32 US states have signed on.",
+  "hook": "⚡ 110+ VENUES SAID: BANDS KEEP THEIR MERCH MONEY ⚡",
+  "text": "The Raise the Bar pledge from the United Musicians and Allied Workers, endorsed by the American Federation of Musicians on December 2, 2026, asks venues to take no cut of band merch, end pay-to-play and keep contracts clear with no surprise fees. More than 110 venues in 32 US states have signed on.",
   "ask": "Does your local club take a cut of band merch? Tell us 👇",
   "tags": "#metal #RaiseTheBar #musicians #HeavyMusix #metalhead",
   "page": "metal-shows.html",
   "more": "Find metal shows near you, free, on heavymusix.com",
-  "note": "Heavy, Dec 24, 2026: fair-to-bands posts. Facts: Hypebot (AFM, 110 venues join UMAW's Raise the Bar, Dec 2026); confirm a second source (UMAW's own site or AFM) before it posts; if it can't be confirmed, the daily manager swaps in the Dec 28 post's follow-up instead."
+  "note": "Heavy, Dec 24, 2026: fair-to-bands posts. Facts: Hypebot (AFM, 110 venues join UMAW's Raise the Bar, Dec 2026); confirm a second source (UMAW's own site or AFM) before it posts; if it can't be confirmed, the daily manager swaps in the Dec 28 post's follow-up instead. Posts auditor, Dec 27, 2026: confirmed on Musosoup (110 venues, 32 states, AFM endorsed Dec 2) and KUT Austin Dec 11 (organizer: over 230 venues nationwide), so 'more than 110'; 'every deal in writing' changed to the pledge's own 'transparent contracts'."
  },
  {
   "date": "2026-12-26",
@@ -859,7 +859,7 @@
   "note": "Dec 27 growth run: Jan 1 evening fell back to a promo. Facts: American Songwriter (Behind the Band Name), Wikipedia (The Ballad of Frankie Lee and Judas Priest; Judas Priest). Who suggested the name left out (accounts differ)."
  },
  {
-  "date": "2027-01-03",
+  "date": "2026-12-27",
   "slot": "evening",
   "kicker": "Cannibal Corpse",
   "big": "A comedy star put them in his movie",
@@ -870,6 +870,6 @@
   "page": "bands/cannibal-corpse.html",
   "more": "Hear Cannibal Corpse free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#CannibalCorpse #metal #HeavyMusix #metalhead #metalhistory",
-  "note": "Dec 27 growth run: Jan 3 evening fell back to a promo. Facts: Louder (deep dive into the Ace Ventura appearance), Loudwire (Ace Ventura cameo), Metal Injection. No Instagram handle checked yet, so no tag."
+  "note": "Dec 27 growth run: Jan 3 evening fell back to a promo. Facts: Louder (deep dive into the Ace Ventura appearance), Loudwire (Ace Ventura cameo), Metal Injection. No Instagram handle checked yet, so no tag. Posts auditor, Dec 27, 2026: moved up from Jan 3 to Dec 27 evening, replacing the Savage Lands post (same band two days after Dec 25) so tonight's video stays a band story."
  }
 ]
