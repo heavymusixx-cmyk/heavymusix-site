@@ -1,450 +1,493 @@
 {
- "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days.",
- "sent": [
-  {
-   "band": "Vomitory",
-   "slug": "vomitory",
-   "channel": "email",
-   "to": "andreas@metalblade.de",
-   "to_type": "label",
-   "date": "2026-12-27",
-   "source": "https://www.vomitory.net/contact.php (PR, Metal Blade Records)"
-  },
-  {
-   "band": "Mental Cruelty",
-   "slug": "mental-cruelty",
-   "channel": "email",
-   "to": "kriss.jakob@bottomrow.com",
-   "to_type": "management",
-   "date": "2026-12-27",
-   "source": "https://www.mentalcrueltyofficial.com (Management: Kriss Jakob, Bottom Row)"
-  },
-  {
-   "band": "Narcotic Wasteland",
-   "slug": "narcotic-wasteland",
-   "channel": "email",
-   "to": "jon@ashermediarelations.com",
-   "to_type": "management",
-   "date": "2026-12-27",
-   "source": "Band's PR (publicist Jon Asher), listed on the band's own site and its EPK https://ashermediarelations.com/2022/08/16/epk-narcotic-wasteland"
-  },
-  {
-   "band": "NERVOSA",
-   "slug": "nervosa",
-   "channel": "email",
-   "to": "contact@nervosaofficial.com",
-   "to_type": "band",
-   "date": "2026-12-26",
-   "source": "nervosaofficial.com/contact (General contact)"
-  },
-  {
-   "band": "Doomsday",
-   "slug": "doomsday",
-   "channel": "email",
-   "to": "doomsdaycahc@gmail.com",
-   "to_type": "band",
-   "date": "2026-12-26",
-   "source": "doomsdaycahc.bandcamp.com (band's own booking email)"
-  },
-  {
-   "band": "Exhorder",
-   "slug": "exhorder",
-   "channel": "email",
-   "to": "jeff@jeffkellermanagement.com",
-   "to_type": "management",
-   "date": "2026-12-26",
-   "source": "exhorder.com/contact-1 (General Management Contact, Jeff Keller Management; band lists no own address)"
-  },
-  {
-   "band": "Ekulu",
-   "slug": "ekulu",
-   "channel": "email",
-   "to": "ekuluband@gmail.com",
-   "to_type": "band",
-   "date": "2026-12-25",
-   "source": "ekulu.bandcamp.com (band's own Bandcamp, 'Contact:' line)"
-  },
-  {
-   "band": "Khemmis",
-   "slug": "khemmis",
-   "channel": "email",
-   "to": "info@unchainedhq.com",
-   "to_type": "management",
-   "date": "2026-12-25",
-   "source": "khemmisdoom.com/booking (band's own site lists Jason Rudolph, Unchained HQ, as management; no band address published)"
-  },
-  {
-   "band": "Calva Louise",
-   "slug": "calva-louise",
-   "channel": "email",
-   "to": "ssheldon@rm64.com",
-   "to_type": "management",
-   "date": "2026-12-25",
-   "source": "calvalouise.bandcamp.com (band's own Bandcamp lists Scott Sheldon as management; no band address published there)"
-  },
-  {
-   "band": "Beyond Creation",
-   "slug": "beyond-creation",
-   "channel": "email",
-   "to": "beyondcreationofficial@gmail.com",
-   "date": "2026-12-24",
-   "source": "beyondcreationofficial.com/booking (band's own address, Simon Girard)"
-  },
-  {
-   "band": "F.K.Ü.",
-   "slug": "f-k-ü",
-   "channel": "email",
-   "to": "contact@moshoholics.com",
-   "date": "2026-12-24",
-   "source": "moshoholics.com/contact.php (listed as the band's own address)"
-  },
-  {
-   "band": "Bloodstain",
-   "slug": "bloodstain",
-   "channel": "instagram",
-   "to": "@bloodstain.official",
-   "date": "2026-12-23",
-   "note": "Heavy replied to their story about Disdained (Dec 23); band page email robot must not email them too.",
-   "shared": "2026-12-26: reposted our Reel on Instagram"
-  },
-  {
-   "band": "Savage Lands",
-   "slug": "savage-lands",
-   "channel": "email",
-   "to": "contact@savagelands.org",
-   "date": "2026-12-23",
-   "source": "savagelands.org/contact (the band's own nonprofit site, general contact)",
-   "shared": "2026-12-23: replied and shared their HeavyMusix page the same day (thread 1a2a429c3c23a4f4); thanked Dec 25"
-  },
-  {
-   "band": "Crisix",
-   "slug": "crisix",
-   "channel": "email",
-   "to": "booking@crisixband.com",
-   "date": "2026-12-22",
-   "source": "crisixband.com home page (band's own booking address)"
-  },
-  {
-   "band": "Analepsy",
-   "slug": "analepsy",
-   "channel": "email",
-   "to": "contact@analepsy.pt",
-   "date": "2026-12-22",
-   "source": "analepsy.pt/contact (general inquiries)"
-  },
-  {
-   "band": "Alkaloid",
-   "slug": "alkaloid",
-   "channel": "email",
-   "to": "alkaloid.metal@gmail.com",
-   "date": "2026-12-21"
-  },
-  {
-   "band": "Designing Creation",
-   "slug": "designing-creation",
-   "channel": "instagram",
-   "to": "@designingcreationofficial",
-   "date": "2026-12-20"
-  },
-  {
-   "band": "Fayence Dream",
-   "slug": "fayence-dream",
-   "channel": "instagram",
-   "to": "@fayencedream",
-   "date": "2026-12-20"
-  },
-  {
-   "band": "Unburier",
-   "slug": "unburier",
-   "channel": "email",
-   "to": "curtis@csquared.info",
-   "date": "2026-12-13",
-   "note": "Found in sent mail Dec 21: 'Unburier has a page on HeavyMusix' went out Dec 13. Already contacted."
+  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days.",
+  "sent": [
+    {
+      "band": "Saxon",
+      "slug": "saxon",
+      "channel": "email",
+      "to": "doug@newoceanmedia.com",
+      "to_type": "management",
+      "date": "2026-12-28",
+      "source": "saxon747.com/contact, USA PR Doug Weber, New Ocean Media (PR)"
+    },
+    {
+      "band": "Metal Church",
+      "slug": "metal-church",
+      "channel": "email",
+      "to": "metalchurchmanagement@gmail.com",
+      "to_type": "management",
+      "date": "2026-12-28",
+      "source": "metalchurchofficial.com/contact, HLP Management Group"
+    },
+    {
+      "band": "Symphony X",
+      "slug": "symphony-x",
+      "channel": "email",
+      "to": "mail@symphonyx.com",
+      "to_type": "band",
+      "date": "2026-12-28",
+      "source": "symphonyx.com FAQ page, the band's own address"
+    },
+    {
+      "band": "Annihilator",
+      "slug": "annihilator",
+      "channel": "email",
+      "to": "info@annihilatormetal.com",
+      "to_type": "band",
+      "date": "2026-12-28",
+      "source": "annihilatormetal.com/contact, 'for all professional enquiries'"
+    },
+    {
+      "band": "Ladrones",
+      "slug": "ladrones",
+      "channel": "email",
+      "to": "a.jarrin@culturewave.la",
+      "to_type": "management",
+      "date": "2026-12-28",
+      "source": "Red Light Management's own Ladrones artist page (redlightmanagement.com/artists/ladrones), management Andrew Jarrin; band's own site lists its management"
+    },
+    {
+      "band": "Vomitory",
+      "slug": "vomitory",
+      "channel": "email",
+      "to": "andreas@metalblade.de",
+      "to_type": "label",
+      "date": "2026-12-27",
+      "source": "https://www.vomitory.net/contact.php (PR, Metal Blade Records)"
+    },
+    {
+      "band": "Mental Cruelty",
+      "slug": "mental-cruelty",
+      "channel": "email",
+      "to": "kriss.jakob@bottomrow.com",
+      "to_type": "management",
+      "date": "2026-12-27",
+      "source": "https://www.mentalcrueltyofficial.com (Management: Kriss Jakob, Bottom Row)"
+    },
+    {
+      "band": "Narcotic Wasteland",
+      "slug": "narcotic-wasteland",
+      "channel": "email",
+      "to": "jon@ashermediarelations.com",
+      "to_type": "management",
+      "date": "2026-12-27",
+      "source": "Band's PR (publicist Jon Asher), listed on the band's own site and its EPK https://ashermediarelations.com/2022/08/16/epk-narcotic-wasteland"
+    },
+    {
+      "band": "NERVOSA",
+      "slug": "nervosa",
+      "channel": "email",
+      "to": "contact@nervosaofficial.com",
+      "to_type": "band",
+      "date": "2026-12-26",
+      "source": "nervosaofficial.com/contact (General contact)"
+    },
+    {
+      "band": "Doomsday",
+      "slug": "doomsday",
+      "channel": "email",
+      "to": "doomsdaycahc@gmail.com",
+      "to_type": "band",
+      "date": "2026-12-26",
+      "source": "doomsdaycahc.bandcamp.com (band's own booking email)"
+    },
+    {
+      "band": "Exhorder",
+      "slug": "exhorder",
+      "channel": "email",
+      "to": "jeff@jeffkellermanagement.com",
+      "to_type": "management",
+      "date": "2026-12-26",
+      "source": "exhorder.com/contact-1 (General Management Contact, Jeff Keller Management; band lists no own address)"
+    },
+    {
+      "band": "Ekulu",
+      "slug": "ekulu",
+      "channel": "email",
+      "to": "ekuluband@gmail.com",
+      "to_type": "band",
+      "date": "2026-12-25",
+      "source": "ekulu.bandcamp.com (band's own Bandcamp, 'Contact:' line)"
+    },
+    {
+      "band": "Khemmis",
+      "slug": "khemmis",
+      "channel": "email",
+      "to": "info@unchainedhq.com",
+      "to_type": "management",
+      "date": "2026-12-25",
+      "source": "khemmisdoom.com/booking (band's own site lists Jason Rudolph, Unchained HQ, as management; no band address published)"
+    },
+    {
+      "band": "Calva Louise",
+      "slug": "calva-louise",
+      "channel": "email",
+      "to": "ssheldon@rm64.com",
+      "to_type": "management",
+      "date": "2026-12-25",
+      "source": "calvalouise.bandcamp.com (band's own Bandcamp lists Scott Sheldon as management; no band address published there)"
+    },
+    {
+      "band": "Beyond Creation",
+      "slug": "beyond-creation",
+      "channel": "email",
+      "to": "beyondcreationofficial@gmail.com",
+      "date": "2026-12-24",
+      "source": "beyondcreationofficial.com/booking (band's own address, Simon Girard)"
+    },
+    {
+      "band": "F.K.Ü.",
+      "slug": "f-k-ü",
+      "channel": "email",
+      "to": "contact@moshoholics.com",
+      "date": "2026-12-24",
+      "source": "moshoholics.com/contact.php (listed as the band's own address)"
+    },
+    {
+      "band": "Bloodstain",
+      "slug": "bloodstain",
+      "channel": "instagram",
+      "to": "@bloodstain.official",
+      "date": "2026-12-23",
+      "note": "Heavy replied to their story about Disdained (Dec 23); band page email robot must not email them too.",
+      "shared": "2026-12-26: reposted our Reel on Instagram"
+    },
+    {
+      "band": "Savage Lands",
+      "slug": "savage-lands",
+      "channel": "email",
+      "to": "contact@savagelands.org",
+      "date": "2026-12-23",
+      "source": "savagelands.org/contact (the band's own nonprofit site, general contact)",
+      "shared": "2026-12-23: replied and shared their HeavyMusix page the same day (thread 1a2a429c3c23a4f4); thanked Dec 25"
+    },
+    {
+      "band": "Crisix",
+      "slug": "crisix",
+      "channel": "email",
+      "to": "booking@crisixband.com",
+      "date": "2026-12-22",
+      "source": "crisixband.com home page (band's own booking address)"
+    },
+    {
+      "band": "Analepsy",
+      "slug": "analepsy",
+      "channel": "email",
+      "to": "contact@analepsy.pt",
+      "date": "2026-12-22",
+      "source": "analepsy.pt/contact (general inquiries)"
+    },
+    {
+      "band": "Alkaloid",
+      "slug": "alkaloid",
+      "channel": "email",
+      "to": "alkaloid.metal@gmail.com",
+      "date": "2026-12-21"
+    },
+    {
+      "band": "Designing Creation",
+      "slug": "designing-creation",
+      "channel": "instagram",
+      "to": "@designingcreationofficial",
+      "date": "2026-12-20"
+    },
+    {
+      "band": "Fayence Dream",
+      "slug": "fayence-dream",
+      "channel": "instagram",
+      "to": "@fayencedream",
+      "date": "2026-12-20"
+    },
+    {
+      "band": "Unburier",
+      "slug": "unburier",
+      "channel": "email",
+      "to": "curtis@csquared.info",
+      "date": "2026-12-13",
+      "note": "Found in sent mail Dec 21: 'Unburier has a page on HeavyMusix' went out Dec 13. Already contacted."
+    }
+  ],
+  "leads": [
+    {
+      "band": "Entheos",
+      "slug": "entheos",
+      "ig": "@entheosofficial",
+      "date": "2026-12-26",
+      "what": "Heavy has a personal connection to this band and wants it in their one note. The story and the ready note are private: Heavy's Story Bank doc, Story 6 (never copy them into this public repo). Send Jan 3-6, 2027, once the Jan 2 morning post is live and before their tour starts Jan 7 in New York. One ask only: share the post or their page. Address from Metal Blade's or the band's own pages. If they share, thank them the same day."
+    },
+    {
+      "band": "Crucifyce",
+      "ig": "@crucifyce_official",
+      "date": "2026-12-20",
+      "what": "They followed HeavyMusix first; followed back. Not on the radio yet. Lead for the Saturday song scout (normal quality, Real music only and No hate checks)."
+    },
+    {
+      "band": "Praetor",
+      "ig": "@praetor_thrash",
+      "label": "Barhill Records",
+      "date": "2026-12-24",
+      "what": "Heavy asked to add them if he likes them, then their most-liked songs, and to contact the band and label. 'The Spiral of Addiction' queued to his review playlist Dec 24. Contact the band (one note, ever) and Barhill Records once Heavy adds a song to the radio, so the note can point to their band page and ask for a share with a tag; labels are never asked to follow. Addresses must come from the band's and label's own sites.",
+      "contacts_found": "Dec 24: booking agency Maximum Tour Music (France), kriss@maximumtourmusic.com, from maximumtourmusic.com/en/praetor (agency's own page; confirm on the band's own site or socials before use). Label Barhill Records (barhillrecords.de, small German indie, distributed by Cargo Records); label email not found yet, check its Impressum. No manager found."
+    }
+  ],
+  "no_email": [
+    {
+      "band": "Overt Enemy",
+      "slug": "overt-enemy",
+      "checked": "2026-12-21",
+      "why": "Own site and Bandcamp have contact forms only; the only address is on a third-party listing"
+    },
+    {
+      "band": "Funeral Dancer",
+      "slug": "funeral-dancer",
+      "checked": "2026-12-21",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Fusion Bomb",
+      "slug": "fusion-bomb",
+      "checked": "2026-12-21",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Decessus",
+      "slug": "decessus",
+      "checked": "2026-12-21",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Black Spikes",
+      "slug": "black-spikes",
+      "checked": "2026-12-21",
+      "why": "Bandcamp contact form only; own site not reachable"
+    },
+    {
+      "band": "First Fragment",
+      "slug": "first-fragment",
+      "checked": "2026-12-21",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Imperium",
+      "slug": "imperium",
+      "checked": "2026-12-22",
+      "why": "Bandcamp contact form only; own site not reachable from here"
+    },
+    {
+      "band": "Chronosphere",
+      "slug": "chronosphere",
+      "checked": "2026-12-22",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Crowquill",
+      "slug": "crowquill",
+      "checked": "2026-12-22",
+      "why": "No official site or published email found"
+    },
+    {
+      "band": "Flotsam and Jetsam",
+      "slug": "flotsam-and-jetsam",
+      "checked": "2026-12-22",
+      "why": "No email on own site, social links only"
+    },
+    {
+      "band": "Monstrosity",
+      "slug": "monstrosity",
+      "checked": "2026-12-22",
+      "why": "No email on own site"
+    },
+    {
+      "band": "Psycroptic",
+      "slug": "psycroptic",
+      "checked": "2026-12-22",
+      "why": "No email on own site"
+    },
+    {
+      "band": "Terrifier",
+      "slug": "terrifier",
+      "checked": "2026-12-23",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Pest Control",
+      "slug": "pest-control",
+      "checked": "2026-12-23",
+      "why": "Bandcamp contact form only; own site is a merch store with no contact address"
+    },
+    {
+      "band": "Lowest Creature",
+      "slug": "lowest-creature",
+      "checked": "2026-12-23",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Aggression",
+      "slug": "aggression",
+      "checked": "2026-12-23",
+      "why": "Bandcamp contact form only; own site not reachable"
+    },
+    {
+      "band": "TORNADIC",
+      "slug": "tornadic",
+      "checked": "2026-12-23",
+      "why": "No band-published email found"
+    },
+    {
+      "band": "Castle Rat",
+      "slug": "castle-rat",
+      "checked": "2026-12-23",
+      "why": "Only a merch-store address (castlemarket@) published"
+    },
+    {
+      "band": "Baest",
+      "slug": "baest",
+      "checked": "2026-12-23",
+      "why": "No email on own site"
+    },
+    {
+      "band": "Inception",
+      "slug": "inception",
+      "checked": "2026-12-24",
+      "why": "Bandcamp contact form only; no own site"
+    },
+    {
+      "band": "Cryptopsy",
+      "slug": "cryptopsy",
+      "checked": "2026-12-24",
+      "why": "Bandcamp contact form only; own site not reachable from here"
+    },
+    {
+      "band": "Otep",
+      "slug": "otep",
+      "checked": "2026-12-24",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Hannes Grossmann",
+      "slug": "hannes-grossmann",
+      "checked": "2026-12-24",
+      "why": "Bandcamp contact form only; own site not reachable from here"
+    },
+    {
+      "band": "Feared",
+      "slug": "feared",
+      "checked": "2026-12-24",
+      "why": "Only a merch-shop contact page"
+    },
+    {
+      "band": "Necrot",
+      "slug": "necrot",
+      "checked": "2026-12-24",
+      "why": "Bandcamp contact form only"
+    },
+    {
+      "band": "Crucifyce",
+      "slug": "crucifyce",
+      "checked": "2026-12-25",
+      "why": "Bandcamp (crucifyce.bandcamp.com) has no email or socials; no official site found. They follow @heavymusix on Instagram, so Heavy could DM them there."
+    },
+    {
+      "band": "Ophidian I",
+      "slug": "ophidian-i",
+      "checked": "2026-12-25",
+      "why": "Bandcamp has only a contact form; no email on band pages found. Label Season of Mist."
+    },
+    {
+      "band": "SpiritWorld",
+      "slug": "spiritworld",
+      "checked": "2026-12-25",
+      "why": "spiritworldprophet.com is a merch store with no band, booking or management email; FAQ/contact page couldn't be opened."
+    },
+    {
+      "band": "Gideon",
+      "slug": "gideon",
+      "checked": "2026-12-25",
+      "why": "gideonal.com search results now show an unrelated ticketing site (vip.gideonal.com); official link needs re-checking before use. No band address found."
+    },
+    {
+      "band": "Archspire",
+      "slug": "archspire",
+      "checked": "2026-12-26",
+      "why": "archspire.net lists only booking agents (no band, label or management address)"
+    },
+    {
+      "band": "Synestia",
+      "slug": "synestia",
+      "checked": "2026-12-26",
+      "why": "Bandcamp has no email; no own site"
+    },
+    {
+      "band": "Evile",
+      "slug": "evile",
+      "checked": "2026-12-26",
+      "why": "evilecult.com/pages/contact unreachable from here; Bandcamp has no email. Retry later."
+    },
+    {
+      "band": "Angelus Apatrida",
+      "slug": "angelus-apatrida",
+      "checked": "2026-12-26",
+      "why": "angelusapatrida.com about page shows no email; home page not reachable from here"
+    },
+    {
+      "band": "Incite",
+      "checked": "2026-12-26",
+      "why": "Instagram-only for us: their own site inciteaod.com is now a domain for sale; no published band email found (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
+    },
+    {
+      "band": "Archetypes Collide",
+      "checked": "2026-12-26",
+      "why": "archetypescollide.com has a contact page only (no address shown) and Bandcamp lists none (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
+    },
+    {
+      "band": "Goya",
+      "checked": "2026-12-26",
+      "why": "Bandcamp (marijuana.bandcamp.com) and Facebook show no email (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
+    }
+  ],
+  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
+  "retry": [
+    {
+      "band": "Nuclear Remains",
+      "slug": "nuclear-remains",
+      "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email",
+      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
+      "tried_2026-12-28": "Maggot Stomp has only a Bandcamp contact form; Earsplit press release lists no email. Still none."
+    },
+    {
+      "band": "Konvent",
+      "slug": "konvent",
+      "why": "Bandcamp contact form only; label-run otherwise",
+      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
+      "tried_2026-12-28": "Napalm Records band page and Firesky press info list no email. Still none."
+    },
+    {
+      "band": "Chained Saint",
+      "slug": "chained-saint",
+      "why": "No band email found on its pages; only third-party booking listings",
+      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+    },
+    {
+      "band": "Justifications",
+      "slug": "justifications",
+      "why": "Only a booking agent found",
+      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
+      "tried_2026-12-28": "Search found no band, label or agent address."
+    }
+  ],
+  "blocked_retry": {
+    "date": "2026-12-27",
+    "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
+    "pages": {
+      "Obscura": "https://realmofobscura.com/contact/",
+      "Dr. Living Dead": "http://www.deathfuckingthrash.se",
+      "Destrage": "https://www.destrage.com",
+      "Crypta": "https://www.cryptaofficial.com",
+      "Havok": "management Unchained (unchainedhq.com, named on linktr.ee/havokband); already written to once for Khemmis on Dec 25, so wait until Jan 1",
+      "Protest The Hero": "https://www.protestthehero.ca",
+      "Harlott, Lazarus A.D., The Zenith Passage, Heathen": "their Facebook About pages (Bandcamp shows only a contact form)",
+      "note_2026-12-28": "Tried, no address: Blue Medusa, PeelingFlesh, Eternity's End (Bandcamp form only), Decapitated, Cattle Decapitation, Dying Fetus (site form only), Converge, Primal Fear (contacts page hides emails behind JavaScript: management L10, booking ITM, label Reigning Phoenix Music)."
+    },
+    "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use."
   }
- ],
- "leads": [
-  {
-   "band": "Entheos",
-   "slug": "entheos",
-   "ig": "@entheosofficial",
-   "date": "2026-12-26",
-   "what": "Heavy has a personal connection to this band and wants it in their one note. The story and the ready note are private: Heavy's Story Bank doc, Story 6 (never copy them into this public repo). Send Jan 3-6, 2027, once the Jan 2 morning post is live and before their tour starts Jan 7 in New York. One ask only: share the post or their page. Address from Metal Blade's or the band's own pages. If they share, thank them the same day."
-  },
-  {
-   "band": "Crucifyce",
-   "ig": "@crucifyce_official",
-   "date": "2026-12-20",
-   "what": "They followed HeavyMusix first; followed back. Not on the radio yet. Lead for the Saturday song scout (normal quality, Real music only and No hate checks)."
-  },
-  {
-   "band": "Praetor",
-   "ig": "@praetor_thrash",
-   "label": "Barhill Records",
-   "date": "2026-12-24",
-   "what": "Heavy asked to add them if he likes them, then their most-liked songs, and to contact the band and label. 'The Spiral of Addiction' queued to his review playlist Dec 24. Contact the band (one note, ever) and Barhill Records once Heavy adds a song to the radio, so the note can point to their band page and ask for a share with a tag; labels are never asked to follow. Addresses must come from the band's and label's own sites.",
-   "contacts_found": "Dec 24: booking agency Maximum Tour Music (France), kriss@maximumtourmusic.com, from maximumtourmusic.com/en/praetor (agency's own page; confirm on the band's own site or socials before use). Label Barhill Records (barhillrecords.de, small German indie, distributed by Cargo Records); label email not found yet, check its Impressum. No manager found."
-  }
- ],
- "no_email": [
-  {
-   "band": "Overt Enemy",
-   "slug": "overt-enemy",
-   "checked": "2026-12-21",
-   "why": "Own site and Bandcamp have contact forms only; the only address is on a third-party listing"
-  },
-  {
-   "band": "Funeral Dancer",
-   "slug": "funeral-dancer",
-   "checked": "2026-12-21",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Fusion Bomb",
-   "slug": "fusion-bomb",
-   "checked": "2026-12-21",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Decessus",
-   "slug": "decessus",
-   "checked": "2026-12-21",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Black Spikes",
-   "slug": "black-spikes",
-   "checked": "2026-12-21",
-   "why": "Bandcamp contact form only; own site not reachable"
-  },
-  {
-   "band": "First Fragment",
-   "slug": "first-fragment",
-   "checked": "2026-12-21",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Imperium",
-   "slug": "imperium",
-   "checked": "2026-12-22",
-   "why": "Bandcamp contact form only; own site not reachable from here"
-  },
-  {
-   "band": "Chronosphere",
-   "slug": "chronosphere",
-   "checked": "2026-12-22",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Crowquill",
-   "slug": "crowquill",
-   "checked": "2026-12-22",
-   "why": "No official site or published email found"
-  },
-  {
-   "band": "Flotsam and Jetsam",
-   "slug": "flotsam-and-jetsam",
-   "checked": "2026-12-22",
-   "why": "No email on own site, social links only"
-  },
-  {
-   "band": "Monstrosity",
-   "slug": "monstrosity",
-   "checked": "2026-12-22",
-   "why": "No email on own site"
-  },
-  {
-   "band": "Psycroptic",
-   "slug": "psycroptic",
-   "checked": "2026-12-22",
-   "why": "No email on own site"
-  },
-  {
-   "band": "Terrifier",
-   "slug": "terrifier",
-   "checked": "2026-12-23",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Pest Control",
-   "slug": "pest-control",
-   "checked": "2026-12-23",
-   "why": "Bandcamp contact form only; own site is a merch store with no contact address"
-  },
-  {
-   "band": "Lowest Creature",
-   "slug": "lowest-creature",
-   "checked": "2026-12-23",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Aggression",
-   "slug": "aggression",
-   "checked": "2026-12-23",
-   "why": "Bandcamp contact form only; own site not reachable"
-  },
-  {
-   "band": "TORNADIC",
-   "slug": "tornadic",
-   "checked": "2026-12-23",
-   "why": "No band-published email found"
-  },
-  {
-   "band": "Castle Rat",
-   "slug": "castle-rat",
-   "checked": "2026-12-23",
-   "why": "Only a merch-store address (castlemarket@) published"
-  },
-  {
-   "band": "Baest",
-   "slug": "baest",
-   "checked": "2026-12-23",
-   "why": "No email on own site"
-  },
-  {
-   "band": "Inception",
-   "slug": "inception",
-   "checked": "2026-12-24",
-   "why": "Bandcamp contact form only; no own site"
-  },
-  {
-   "band": "Cryptopsy",
-   "slug": "cryptopsy",
-   "checked": "2026-12-24",
-   "why": "Bandcamp contact form only; own site not reachable from here"
-  },
-  {
-   "band": "Otep",
-   "slug": "otep",
-   "checked": "2026-12-24",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Hannes Grossmann",
-   "slug": "hannes-grossmann",
-   "checked": "2026-12-24",
-   "why": "Bandcamp contact form only; own site not reachable from here"
-  },
-  {
-   "band": "Feared",
-   "slug": "feared",
-   "checked": "2026-12-24",
-   "why": "Only a merch-shop contact page"
-  },
-  {
-   "band": "Necrot",
-   "slug": "necrot",
-   "checked": "2026-12-24",
-   "why": "Bandcamp contact form only"
-  },
-  {
-   "band": "Crucifyce",
-   "slug": "crucifyce",
-   "checked": "2026-12-25",
-   "why": "Bandcamp (crucifyce.bandcamp.com) has no email or socials; no official site found. They follow @heavymusix on Instagram, so Heavy could DM them there."
-  },
-  {
-   "band": "Ophidian I",
-   "slug": "ophidian-i",
-   "checked": "2026-12-25",
-   "why": "Bandcamp has only a contact form; no email on band pages found. Label Season of Mist."
-  },
-  {
-   "band": "SpiritWorld",
-   "slug": "spiritworld",
-   "checked": "2026-12-25",
-   "why": "spiritworldprophet.com is a merch store with no band, booking or management email; FAQ/contact page couldn't be opened."
-  },
-  {
-   "band": "Gideon",
-   "slug": "gideon",
-   "checked": "2026-12-25",
-   "why": "gideonal.com search results now show an unrelated ticketing site (vip.gideonal.com); official link needs re-checking before use. No band address found."
-  },
-  {
-   "band": "Archspire",
-   "slug": "archspire",
-   "checked": "2026-12-26",
-   "why": "archspire.net lists only booking agents (no band, label or management address)"
-  },
-  {
-   "band": "Synestia",
-   "slug": "synestia",
-   "checked": "2026-12-26",
-   "why": "Bandcamp has no email; no own site"
-  },
-  {
-   "band": "Evile",
-   "slug": "evile",
-   "checked": "2026-12-26",
-   "why": "evilecult.com/pages/contact unreachable from here; Bandcamp has no email. Retry later."
-  },
-  {
-   "band": "Angelus Apatrida",
-   "slug": "angelus-apatrida",
-   "checked": "2026-12-26",
-   "why": "angelusapatrida.com about page shows no email; home page not reachable from here"
-  },
-  {
-   "band": "Incite",
-   "checked": "2026-12-26",
-   "why": "Instagram-only for us: their own site inciteaod.com is now a domain for sale; no published band email found (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
-  },
-  {
-   "band": "Archetypes Collide",
-   "checked": "2026-12-26",
-   "why": "archetypescollide.com has a contact page only (no address shown) and Bandcamp lists none (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
-  },
-  {
-   "band": "Goya",
-   "checked": "2026-12-26",
-   "why": "Bandcamp (marijuana.bandcamp.com) and Facebook show no email (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
-  }
- ],
- "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
- "retry": [
-  {
-   "band": "Nuclear Remains",
-   "slug": "nuclear-remains",
-   "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
-   "band": "Konvent",
-   "slug": "konvent",
-   "why": "Bandcamp contact form only; label-run otherwise",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
-   "band": "Chained Saint",
-   "slug": "chained-saint",
-   "why": "No band email found on its pages; only third-party booking listings",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
-   "band": "Ladrones",
-   "slug": "ladrones",
-   "why": "Own site lists only management and booking companies",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  },
-  {
-   "band": "Justifications",
-   "slug": "justifications",
-   "why": "Only a booking agent found",
-   "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
-  }
- ],
- "blocked_retry": {
-  "date": "2026-12-27",
-  "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
-  "pages": {
-   "Obscura": "https://realmofobscura.com/contact/",
-   "Dr. Living Dead": "http://www.deathfuckingthrash.se",
-   "Destrage": "https://www.destrage.com",
-   "Crypta": "https://www.cryptaofficial.com",
-   "Havok": "management Unchained (unchainedhq.com, named on linktr.ee/havokband); already written to once for Khemmis on Dec 25, so wait until Jan 1",
-   "Protest The Hero": "https://www.protestthehero.ca",
-   "Harlott, Lazarus A.D., The Zenith Passage, Heathen": "their Facebook About pages (Bandcamp shows only a contact form)"
-  },
-  "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use."
- }
 }
