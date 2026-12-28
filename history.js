@@ -274,5 +274,10 @@ var HISTORY = {
     {year: 1986, type: "Born", text: "Parker Lundgren is born in Port Townsend, Washington. He played guitar in Queensrÿche for more than a decade, until 2021.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 2009, type: "Remembering", text: "Remembering Jimmy \"The Rev\" Sullivan, founding drummer of Avenged Sevenfold, who died at his home in Huntington Beach, California, at 28.", band: "avenged-sevenfold", source: "I Love Heavy Metal Radio, Blabbermouth"},
     {year: 2015, type: "Remembering", text: "Remembering Lemmy Kilmister, founder, singer and bassist of Motörhead, who died at home in Los Angeles days after turning 70.", band: "motörhead", source: "I Love Heavy Metal Radio, Kerrang!"}
+  ],
+  "12-29": [
+    {year: 1947, type: "Born", text: "Cozy Powell is born in Cirencester, England. The hard-hitting drummer played with Rainbow, Whitesnake and Michael Schenker Group, and with Black Sabbath on \"Headless Cross\", \"Tyr\" and \"Forbidden\".", band: "black-sabbath", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 1967, type: "Born", text: "Chris Barnes is born in Buffalo, New York. He was the first singer of Cannibal Corpse, from 1988 to 1995, and has fronted Six Feet Under ever since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
+    {year: 2020, type: "Remembering", text: "Remembering Alexi Laiho, founding guitarist and singer of Children of Bodom, who died at his home in Helsinki, Finland, at 41.", band: "children-of-bodom", source: "Blabbermouth, I Love Heavy Metal Radio"}
   ]
 };

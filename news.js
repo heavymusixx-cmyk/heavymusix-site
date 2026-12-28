@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-28",
+    tag: "News",
+    title: "Category 7, with members of Exodus, Armored Saint and ex-Machine Head, finish writing their second album and aim for late 2027",
+    text: [
+      "Category 7 have the songs for album number two. Guitarist Mike Orlando told Terrie Carr's \"Carr Stereo\" podcast that the music is written, and about half of the record is already tracked at his Sonic Stomp Studio on Staten Island. The band are aiming for a release late in 2027.",
+      "The lineup reads like a thrash all-star team: singer John Bush of Armored Saint, who fronted Anthrax for a decade, guitarists Orlando (Adrenaline Mob, Sonic Universe) and Phil Demmel (ex-Machine Head, Vio-lence), Exodus bassist Jack Gibson and drummer Jason Bittner, who has played with Shadows Fall and Overkill.",
+      "Their self-titled debut came out on Metal Blade Records on July 26, 2024. Earlier this month Bush said the band never meant it to be a one-off, and the exact timing of the follow-up will depend on his own touring schedule.",
+      "Source: Blabbermouth (Carr Stereo podcast), Metal Blade Records"
+    ]
+  },
+  {
     date: "2026-12-27",
     tag: "News",
     title: "Your local club needs you: how metal fans can keep small venues alive in 2027",
