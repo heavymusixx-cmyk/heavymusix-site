@@ -269,6 +269,23 @@ try:
     _q = json.load(open("social/queue.json", encoding="utf-8"))
     _posts = []
     _d0 = datetime.date.today()
+    # Posts auditor, Dec 27, 2026: Savage Lands led the Dec 25 morning post and was queued again for Dec 27 evening, and a
+    # Metallica moment was the Dec 27 fallback the day after the Lars Ulrich post. Every radio band counts now (not only
+    # the famous list), and what really went out in the last 3 days (posted.json) counts too.
+    try:
+        _bn = [b.get("name", "") for b in json.load(open("show/bands.json", encoding="utf-8")).values()]
+    except Exception:
+        _bn = []
+    _all_names = list(_sp.BIG_NAMES + _sp.HARD_ROCK) + [n for n in _bn if len(n) >= 4 and n not in ("Death",)]
+    _pat = [(n, re.compile(r"(?<!\w)" + re.escape(n) + r"(?!\w)")) for n in set(_all_names)]
+    try:
+        _posted3 = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        _posted3 = {}
+    for _k, _v in sorted(_posted3.items()):
+        if re.match(r"\d{4}-\d\d-\d\d", _k) and 0 < (_d0 - datetime.date.fromisoformat(_k[:10])).days <= 3:
+            _head = str(_v.get("what", ""))
+            _posts.append((datetime.date.fromisoformat(_k[:10]), _k[11:] + " (posted)", {n for n, r in _pat if r.search(_head)}))
     for _i in range(7):
         _d = _d0 + datetime.timedelta(days=_i)
         for _s in ("morning", "midday", "afternoon", "matinee", "evening", "night"):
@@ -278,13 +295,15 @@ try:
                     _it.update({k: v for k, v in _e.items() if k in ("kicker", "big") and v})
                     break
             _head = f"{_it.get('kicker', '')} {_it.get('big', '')}"
-            _names = {n for n in _sp.BIG_NAMES + _sp.HARD_ROCK if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", _head)}
+            _names = {n for n, r in _pat if r.search(_head)}
             _posts.append((_d, _s, _names))
     _clash = set()
     for _a in range(len(_posts)):
         for _b in range(_a + 1, len(_posts)):
             if (_posts[_b][0] - _posts[_a][0]).days > 2:
                 break
+            if "(posted)" in _posts[_a][1] and "(posted)" in _posts[_b][1]:
+                continue   # both already out: nothing left to move
             for _n in _posts[_a][2] & _posts[_b][2]:
                 _clash.add(f"{_n}: {_posts[_a][0]} {_posts[_a][1]} and {_posts[_b][0]} {_posts[_b][1]}")
     if _clash:

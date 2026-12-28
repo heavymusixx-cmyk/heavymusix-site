@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-27",
+  "change": "Posts auditor (4:52 PM run): (1) tonight's 5:41 PM Savage Lands post moved to Jan 15 and the Cannibal Corpse / Ace Ventura story moved up from Jan 3 to run tonight; (2) the 3:41 PM and spare-morning band ads ('<band>: N songs. Free. Press play.') never repeat a band that led a post in the 7 days before (was 3; Testament Dec 27 and Dec 31, Exodus Dec 28 and Jan 1 were set to repeat); (3) evening history fallbacks skip a famous band led in the 3 days before (Dec 27 fell to Metallica the day after Lars Ulrich); (4) the 8:41 PM promo skips one whose topic a queued post within 7 days already covers, and tries a history story first; (5) the Dec 29 Raise the Bar post now says 'more than 110 venues' and the pledge's own 'transparent contracts' (KUT Austin: organizer says 230+ venues); (6) health check spam guard now counts every radio band, not only famous ones, plus what really went out in the last 3 days, and flags a band ad repeated within 7 days.",
+  "why": "Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam.' The Dec 25 morning post was Savage Lands with the same Megadeth-drummer hook; the old guard only looked at famous bands and future posts. Sources for the pledge: musosoup.com/blog/venues-taking-a-cut-of-your-merch-a-coordinated-push-to-end-it, kut.org 2026-12-11.",
+  "numbers": "Instagram story Reels Dec 26-27: Entombed 704 views, Iron Maiden 128, Lars 54, Judas Priest 45; plain band ads on Facebook 0 views, Threads 3. TikTok through Buffer: Lars and Judas Priest show 0 views, but Buffer's numbers were last read before those posts went out (metrics 18:22 UTC); the Lars video is public on TikTok (signed-out screenshot).",
+  "undo": "git revert the 'Posts auditor:' commits of Dec 27, 2026 (scripts/social_plan.py, scripts/health_check.py, social/queue.json)",
+  "check_next": "2026-12-30",
+  "check_number": "TikTok video views on posts from Dec 26 on (Buffer metrics refreshed); no 'Spam guard' problem in the health check through Jan 3"
+ },
+ {
+  "date": "2026-12-27",
   "change": "Facebook: posts without a video (the midday, matinee and night slots) now go up as a photo post with the day's card, link in the text, instead of a plain link post. The link post is only the fallback.",
   "why": "Stranger check of the numbers: since the Page went live on Dec 26, all 5 link posts got 0 views while the Reels got 8, 53, 83, 128 and 13. Socialinsider's 2026 Facebook benchmarks: for small Pages (1-5K followers) image posts average 60 views and link posts 20; for big Pages image 1,125 vs link 200. Decision test: free, no new account, same words.",
   "numbers": "Facebook non-video posts Dec 26-27: 0, 0, 0, 0, 0 views (social.json).",
