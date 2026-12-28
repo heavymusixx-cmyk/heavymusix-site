@@ -969,7 +969,7 @@
   "top_countries": [
    {
     "name": "United States",
-    "visitors": 58
+    "visitors": 70
    },
    {
     "name": "Brazil",
@@ -977,6 +977,10 @@
    },
    {
     "name": "Canada",
+    "visitors": 3
+   },
+   {
+    "name": "Sweden",
     "visitors": 3
    },
    {
@@ -992,7 +996,7 @@
     "visitors": 1
    },
    {
-    "name": "Sweden",
+    "name": "United Kingdom",
     "visitors": 1
    }
   ]

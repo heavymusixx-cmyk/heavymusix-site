@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-28 00:58 Arizona",
+ "updated": "2026-12-28 14:00 Arizona",
  "summary": {
   "visitors_last_7_days": 169,
   "listening_hours_last_7_days": 0,
+  "youtube_radio_plays_last_7_days": null,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
@@ -27,8 +28,8 @@
     "vs_7d": 0.0
    },
    "instagram_followers": {
-    "now": 20,
-    "vs_7d": 3
+    "now": 22,
+    "vs_7d": 5
    },
    "facebook_followers": {
     "now": 1,
@@ -43,11 +44,11 @@
     "vs_7d": 8
    },
    "youtube_views": {
-    "now": 9733,
-    "vs_7d": 8385
+    "now": 14910,
+    "vs_7d": 13562
    },
    "youtube_radio_views": {
-    "now": 4811
+    "now": 4817
    },
    "email_subscribers": {
     "now": 0,
@@ -67,6 +68,13 @@
    }
   },
   "working_last_14_days": {
+   "platform:youtube": {
+    "posts": 22,
+    "views": 15746,
+    "interactions": 309,
+    "views_per_post": 715.7,
+    "interactions_per_post": 14.05
+   },
    "type:history": {
     "posts": 2,
     "views": 1398,
@@ -74,76 +82,75 @@
     "views_per_post": 699.0,
     "interactions_per_post": 9.0
    },
-   "platform:youtube": {
-    "posts": 21,
-    "views": 14629,
-    "interactions": 287,
-    "views_per_post": 696.6,
-    "interactions_per_post": 13.67
-   },
    "type:news": {
-    "posts": 76,
-    "views": 14707,
-    "interactions": 344,
-    "views_per_post": 193.5,
-    "interactions_per_post": 4.53
+    "posts": 82,
+    "views": 15958,
+    "interactions": 370,
+    "views_per_post": 194.6,
+    "interactions_per_post": 4.51
    },
    "platform:instagram": {
-    "posts": 21,
-    "views": 1738,
-    "interactions": 75,
-    "views_per_post": 82.8,
-    "interactions_per_post": 3.57
+    "posts": 22,
+    "views": 1841,
+    "interactions": 77,
+    "views_per_post": 83.7,
+    "interactions_per_post": 3.5
    },
    "type:shows": {
-    "posts": 12,
-    "views": 525,
+    "posts": 8,
+    "views": 513,
     "interactions": 19,
-    "views_per_post": 43.8,
-    "interactions_per_post": 1.58
+    "views_per_post": 64.1,
+    "interactions_per_post": 2.38
    },
    "type:promo": {
     "posts": 6,
-    "views": 116,
+    "views": 123,
     "interactions": 1,
-    "views_per_post": 19.3,
+    "views_per_post": 20.5,
     "interactions_per_post": 0.17
    },
    "type:email": {
-    "posts": 3,
+    "posts": 2,
     "views": 40,
     "interactions": 3,
-    "views_per_post": 13.3,
-    "interactions_per_post": 1.0
+    "views_per_post": 20.0,
+    "interactions_per_post": 1.5
    },
    "platform:threads": {
     "posts": 30,
-    "views": 291,
+    "views": 289,
     "interactions": 2,
-    "views_per_post": 9.7,
+    "views_per_post": 9.6,
     "interactions_per_post": 0.07
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 134,
-    "interactions": 22,
-    "views_per_post": 4.5,
-    "interactions_per_post": 0.73
+    "views": 161,
+    "interactions": 24,
+    "views_per_post": 5.4,
+    "interactions_per_post": 0.8
    },
    "type:tips": {
-    "posts": 3,
-    "views": 6,
+    "posts": 4,
+    "views": 5,
     "interactions": 1,
-    "views_per_post": 2.0,
-    "interactions_per_post": 0.33
+    "views_per_post": 1.2,
+    "interactions_per_post": 0.25
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2175,
+    "views": 2221,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
+   },
+   {
+    "platform": "youtube",
+    "views": 1521,
+    "text": "Metallica: Lars Ulrich turns 63",
+    "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
    {
     "platform": "youtube",
@@ -153,19 +160,13 @@
    },
    {
     "platform": "youtube",
-    "views": 1431,
-    "text": "Metallica: Lars Ulrich turns 63",
-    "link": "https://youtube.com/shorts/eF-v_-TTQBU"
-   },
-   {
-    "platform": "youtube",
     "views": 1383,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 1380,
+    "views": 1381,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    }
@@ -317,12 +318,12 @@
    "listeners_yesterday": 2,
    "listening_hours_yesterday": 0.0,
    "avg_listeners_now": 0.0,
-   "instagram_followers": 20,
+   "instagram_followers": 22,
    "facebook_followers": 1,
    "threads_followers": 0,
    "youtube_subscribers": 13,
-   "youtube_views": 9733,
-   "youtube_radio_views": 4811,
+   "youtube_views": 14910,
+   "youtube_radio_views": 4817,
    "email_subscribers": 0,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
