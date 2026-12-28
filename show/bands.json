@@ -466,7 +466,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -5882,92 +5882,241 @@
   ],
   "tour": [
    {
-    "d": "2027-02-27",
-    "city": "Bonneville, France",
-    "venue": "WinteRock Fest (Salle de l'Agora)"
-   },
-   {
     "d": "2027-04-09",
     "city": "Wiesbaden, Germany",
-    "venue": "Schlachthof"
+    "venue": "Schlachthof",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Dortmund, Germany",
-    "venue": "Junkyard"
+    "venue": "Junkyard",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-11",
+    "city": "Hamburg, Germany",
+    "venue": "Logo",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-12",
+    "city": "Gothenburg, Sweden",
+    "venue": "Monument",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-13",
     "city": "Oslo, Norway",
-    "venue": "John Dee"
+    "venue": "John Dee",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-14",
+    "city": "Copenhagen, Denmark",
+    "venue": "Vega",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-16",
     "city": "Berlin, Germany",
-    "venue": "SO36"
+    "venue": "SO36",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-17",
+    "city": "Bielsko-Biała, Poland",
+    "venue": "RudeBoy Club",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-18",
     "city": "Prague, Czech Republic",
-    "venue": "Futurum Music Bar"
+    "venue": "Futurum Music Bar",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Nuremberg, Germany",
+    "venue": "Hirsch",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-20",
     "city": "Vienna, Austria",
-    "venue": "Arena Wien"
+    "venue": "Arena Wien",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://www.mvp.de/oesterreich/veranstaltungen/revocation-plus-defeated-sanity-gorod-carnosus-wien/"
+    ]
    },
    {
     "d": "2027-04-21",
     "city": "Munich, Germany",
-    "venue": "Feierwerk Hansa 39"
+    "venue": "Feierwerk Hansa 39",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Aarau, Switzerland",
+    "venue": "Kiff",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-24",
     "city": "Milan, Italy",
-    "venue": "Legend Club"
+    "venue": "Legend Club",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-25",
     "city": "Lyon, France",
-    "venue": "La Rayonne"
+    "venue": "La Rayonne",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://www.metalzone.fr/news/en-bref/241452-revocation-2027-france-gorod-defeated-sanity-carnosus"
+    ]
    },
    {
     "d": "2027-04-26",
     "city": "Barcelona, Spain",
-    "venue": "Wolf"
+    "venue": "Wolf",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-27",
     "city": "Madrid, Spain",
-    "venue": "Revi Live"
+    "venue": "Revi Live",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-04-29",
     "city": "Paris, France",
-    "venue": "La Machine du Moulin Rouge"
+    "venue": "La Machine du Moulin Rouge",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://www.metalzone.fr/news/en-bref/241452-revocation-2027-france-gorod-defeated-sanity-carnosus"
+    ]
+   },
+   {
+    "d": "2027-04-30",
+    "city": "Hasselt, Belgium",
+    "venue": "Boostraat",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-05-01",
+    "city": "Amsterdam, Netherlands",
+    "venue": "Melkweg",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-05-03",
     "city": "London, UK",
-    "venue": "The Underworld"
+    "venue": "The Underworld",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-05-04",
     "city": "Glasgow, UK",
-    "venue": "Slay"
+    "venue": "Slay",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-05-05",
+    "city": "Dublin, Ireland",
+    "venue": "The Academy",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-05-06",
     "city": "Manchester, UK",
-    "venue": "Rebellion"
+    "venue": "Rebellion",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    },
    {
     "d": "2027-05-07",
     "city": "Nottingham, UK",
-    "venue": "Rescue Rooms"
+    "venue": "Rescue Rooms",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-05-08",
+    "city": "Bristol, UK",
+    "venue": "The Fleece",
+    "src": [
+     "https://blabbermouth.net/news/revocation-announces-2027-20-years-of-torment-part-ii-european-tour",
+     "https://themetallist.com/en/news/2026/11/revocation-20-years-of-torment-part-ii-european-tour-2027/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -8572,7 +8721,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-18",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -10063,7 +10212,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-18",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -11528,7 +11677,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-18",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-09",
   "ig": "enforcedrva",
@@ -11587,7 +11736,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.analepsy.pt/",
   "official_ok": true
@@ -12706,7 +12855,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/lazarusad",
   "official_ok": true
@@ -12927,7 +13076,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/ChronosphereGr",
   "official_ok": true
@@ -13031,7 +13180,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.battlecrossmetal.com",
   "official_ok": true
@@ -13483,14 +13632,8 @@
     ]
    }
   ],
-  "tour": [
-   {
-    "d": "2027-06-11",
-    "city": "Munich, Germany",
-    "venue": "Technikum (Prog Metal Mania, festival Jun 11-13)"
-   }
-  ],
-  "tour_checked": "2026-12-16",
+  "tour": [],
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.alkaloid-band.com/",
   "official_ok": true
@@ -14275,7 +14418,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -16034,7 +16177,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-14",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-12-05",
   "official_tried": "2026-12-09"
  },
@@ -17430,7 +17573,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-09"
  },
@@ -18383,22 +18526,25 @@
   ],
   "tour": [
    {
-    "d": "2027-03-07",
-    "city": "Oslo, Norway",
-    "venue": "John Dee"
-   },
-   {
     "d": "2027-05-08",
     "city": "London, UK",
-    "venue": "Incineration Festival (Camden)"
+    "venue": "Incineration Festival (Camden)",
+    "src": [
+     "https://www.skiddle.com/news/all/incineration-festival-2027-lineup-tickets/62210/",
+     "https://www.ents24.com/festival/incineration-festival-2027/7555849"
+    ]
    },
    {
     "d": "2027-06-23",
     "city": "Copenhagen, Denmark",
-    "venue": "Copenhell (festival Jun 23-26)"
+    "venue": "Copenhell (festival Jun 23-26)",
+    "src": [
+     "https://copenhell.dk/en/21-new-bands-ready-for-copenhell-2027-and-1-day-tickets-on-the-way/",
+     "https://routenote.com/radar/copenhell-2027-lineup-faith-no-more-judas-priest-parkway-drive-and-more/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://baestband.com/",
   "official_ok": true
@@ -23079,95 +23225,231 @@
    {
     "d": "2027-02-07",
     "city": "Detroit, MI",
-    "venue": "The Sanctuary"
+    "venue": "The Sanctuary (Catacombs)",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-08",
     "city": "Chicago, IL",
-    "venue": "Reggies"
+    "venue": "Reggies",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Minneapolis, MN",
-    "venue": "7th St Entry"
+    "venue": "7th St Entry",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-10",
     "city": "Winnipeg, Canada",
-    "venue": "Sidestage"
+    "venue": "Sidestage",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Regina, Canada",
+    "venue": "The Exchange",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Edmonton, Canada",
-    "venue": "Starlite Room"
+    "venue": "Starlite Room",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Calgary, Canada",
-    "venue": "Dickens"
+    "venue": "Dickens",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-15",
     "city": "Vancouver, Canada",
-    "venue": "Rickshaw Theatre"
+    "venue": "Rickshaw Theatre",
+    "src": [
+     "https://www.eventbrite.ca/e/2005415442573",
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Seattle, WA",
-    "venue": "El Corazon"
+    "venue": "El Corazon",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Portland, OR",
-    "venue": "Dante's"
+    "venue": "Dante's",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-02-18",
+    "city": "San Francisco, CA",
+    "venue": "DNA Lounge",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "West Hollywood, CA",
-    "venue": "Whisky a Go Go"
+    "venue": "Whisky a Go Go",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "Mesa, AZ",
-    "venue": "The Rosetta Room"
+    "venue": "The Rosetta Room",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-21",
     "city": "Albuquerque, NM",
-    "venue": "Launchpad"
+    "venue": "Launchpad",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-22",
     "city": "Denver, CO",
-    "venue": "HQ"
+    "venue": "HQ",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Dallas, TX",
-    "venue": "AM/FM"
+    "venue": "AM/FM",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-25",
     "city": "Austin, TX",
-    "venue": "Come and Take It Live"
+    "venue": "Come and Take It Live",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Houston, TX",
+    "venue": "The End",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-02-27",
+    "city": "New Orleans, LA",
+    "venue": "Siberia",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-02-28",
-    "city": "Orlando, FL",
-    "venue": "Conduit"
+    "city": "Winter Park, FL",
+    "venue": "Conduit",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-03-01",
     "city": "Atlanta, GA",
-    "venue": "The Masquerade (Purgatory)"
+    "venue": "The Masquerade (Purgatory)",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Raleigh, NC",
+    "venue": "Chapel of Bones",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-03-03",
+    "city": "Baltimore, MD",
+    "venue": "Metro Baltimore",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
+   },
+   {
+    "d": "2027-03-04",
+    "city": "New York, NY",
+    "venue": "Le Poisson Rouge",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    },
    {
     "d": "2027-03-05",
     "city": "Montreal, Canada",
-    "venue": "Beanfield Theatre"
+    "venue": "Beanfield Theatre",
+    "src": [
+     "https://lambgoat.com/news/56264/beyond-creation-add-three-dates-to-upcoming-tour-with-decrepit-birth-and-vulvodynia/",
+     "https://metalshockfinland.com/2026/12/10/beyond-creation-announce-additional-2027-north-american-tour-dates/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://beyondcreationofficial.com",
   "official_ok": true
@@ -26991,7 +27273,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/drlivingdeadofficial",
   "official_ok": true
@@ -27360,7 +27642,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-14",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-12-05",
   "official_tried": "2026-12-08"
  },
@@ -27410,7 +27692,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-14",
+  "tour_checked": "2026-12-27",
   "official": "https://unburier.bandcamp.com/",
   "official_ok": true,
   "country_checked": "2026-12-05"
@@ -27924,65 +28206,216 @@
    {
     "d": "2027-02-25",
     "city": "Karlsruhe, Germany",
-    "venue": "Substage"
+    "venue": "Substage",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Geiselwind, Germany",
-    "venue": "MusicHall Geiselwind"
+    "venue": "Music Hall Geiselwind",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "Andernach, Germany",
-    "venue": "Juz Live Club"
+    "venue": "Live Club",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-02-28",
     "city": "Lindau, Germany",
-    "venue": "Club Vaudeville"
+    "venue": "Club Vaudeville",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-02",
     "city": "Aschaffenburg, Germany",
-    "venue": "Colos-Saal"
+    "venue": "Colos-Saal",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-03",
     "city": "Hamburg, Germany",
-    "venue": "Gruenspan"
+    "venue": "Gruenspan",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-04",
+    "city": "Roskilde, Denmark",
+    "venue": "Gimle",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Drachten, Netherlands",
+    "venue": "Iduna",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix",
+    "src": [
+     "https://www.trixonline.be/en/event/evil-invaders-2",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-07",
     "city": "Utrecht, Netherlands",
-    "venue": "TivoliVredenburg"
+    "venue": "TivoliVredenburg (Pandora)",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-09",
     "city": "Göttingen, Germany",
-    "venue": "musa e.V."
+    "venue": "Musa",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-10",
     "city": "Berlin, Germany",
-    "venue": "Bi Nuu"
+    "venue": "Bi Nuu",
+    "src": [
+     "https://binuu.de/en/events/h0zna9ptrb8o8cd",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-11",
+    "city": "Bielsko-Biała, Poland",
+    "venue": "Rude Boy Club",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Prague, Czech Republic",
-    "venue": "Futurum Music Bar"
+    "venue": "Futurum Music Bar",
+    "src": [
+     "https://obscure.cz/en/tickets/detail/id/1106",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Vienna, Austria",
+    "venue": "Szene",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra Blue Stage",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-16",
     "city": "Munich, Germany",
-    "venue": "Backstage Halle"
+    "venue": "Backstage Halle",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Zurich, Switzerland",
+    "venue": "Dynamo",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-18",
+    "city": "Innsbruck, Austria",
+    "venue": "PMK",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-19",
+    "city": "Bischofswerda, Germany",
+    "venue": "East Club",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    },
    {
     "d": "2027-03-20",
     "city": "Bochum, Germany",
-    "venue": "Matrix"
+    "venue": "Matrix",
+    "src": [
+     "https://www.metal.de/touren/evil-invaders-heathen-exhorder-triple-thrash-alliance-2027-634869/",
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Paris, France",
+    "venue": "Petit Bain",
+    "src": [
+     "https://chaoszine.net/evil-invaders-exhorder-and-heathen-announce-triple-headliner-tour-in-2027/",
+     "https://metalnewswire.com/evil-invaders-exhorder-and-heathen-announce-eu-tour/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-17",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.exhorder.com/",
   "official_ok": true
@@ -28208,32 +28641,25 @@
   ],
   "tour": [
    {
-    "d": "2027-01-16",
-    "city": "Franca, Brazil",
-    "venue": "Sesc Franca"
-   },
-   {
-    "d": "2027-01-17",
-    "city": "São Paulo, Brazil",
-    "venue": "Carioca Club"
-   },
-   {
-    "d": "2027-07-15",
-    "city": "Leoben, Austria",
-    "venue": "Area 53 Festival (festival Jul 15-17)"
-   },
-   {
     "d": "2027-07-28",
     "city": "Wacken, Germany",
-    "venue": "Wacken Open Air (festival Jul 28-31)"
+    "venue": "Wacken Open Air (festival Jul 28-31)",
+    "src": [
+     "https://www.loudersound.com/news/wacken-2027-lineup-five-finger-death-punch-helloween-electric-callboy-announced",
+     "https://www.theblackplanet.org/wacken-open-air-2027-first-lineup/"
+    ]
    },
    {
     "d": "2027-09-04",
     "city": "São Paulo, Brazil",
-    "venue": "The Town (Interlagos)"
+    "venue": "The Town (Autódromo de Interlagos)",
+    "src": [
+     "https://sbtnews.sbt.com.br/noticia/brasil/the-town-2027-anuncia-three-days-grace-e-crypta-no-line-up",
+     "https://www.radiorock.com.br/en/news/crypta-ex-nervosa-conquered-europe-the-town-2027"
+    ]
    }
   ],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.cryptaofficial.com",
   "official_ok": true
@@ -30340,19 +30766,8 @@
     "m_tried": "2026-12-09"
    }
   ],
-  "tour": [
-   {
-    "d": "2027-01-08",
-    "city": "Santa Ana, CA",
-    "venue": "Constellation Room"
-   },
-   {
-    "d": "2027-01-30",
-    "city": "Roseville, CA",
-    "venue": "Goldfield Trading Post (Artery Winterfest)"
-   }
-  ],
-  "tour_checked": "2026-12-15",
+  "tour": [],
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official_tried": "2026-12-08"
  },
@@ -30459,102 +30874,34 @@
   ],
   "tour": [
    {
-    "d": "2027-01-23",
-    "city": "Savannah, GA",
-    "venue": "District Live (AURA Fest)"
-   },
-   {
     "d": "2027-03-20",
     "city": "Las Vegas, NV",
-    "venue": "Desert Breeze Event Center (Extreme Thing)"
-   },
-   {
-    "d": "2027-03-22",
-    "city": "Denver, CO",
-    "venue": "Marquis Theater"
-   },
-   {
-    "d": "2027-03-23",
-    "city": "Colorado Springs, CO",
-    "venue": "Black Sheep"
-   },
-   {
-    "d": "2027-04-07",
-    "city": "Charlotte, NC",
-    "venue": "The Underground"
-   },
-   {
-    "d": "2027-04-09",
-    "city": "Reading, PA",
-    "venue": "Reverb"
-   },
-   {
-    "d": "2027-04-16",
-    "city": "Syracuse, NY",
-    "venue": "The Song & Dance"
-   },
-   {
-    "d": "2027-04-22",
-    "city": "Pontiac, MI",
-    "venue": "The Crofoot"
-   },
-   {
-    "d": "2027-05-07",
-    "city": "Sacramento, CA",
-    "venue": "Ace of Spades"
-   },
-   {
-    "d": "2027-05-08",
-    "city": "Los Angeles, CA",
-    "venue": "The Belasco"
-   },
-   {
-    "d": "2027-05-09",
-    "city": "Phoenix, AZ",
-    "venue": "The Van Buren"
-   },
-   {
-    "d": "2027-07-28",
-    "city": "Tolmin, Slovenia",
-    "venue": "Tolminator (festival Jul 28-Aug 1)"
+    "venue": "Desert Breeze Event Center (Extreme Thing)",
+    "src": [
+     "https://www.broadwayworld.com/article/EXTREME-THING-SPORTS-MUSIC-FESTIVAL-Reveals-20-Band-Lineup-20261005",
+     "https://metalinjection.net/tour-dates/carnifex-2027-tour-dates"
+    ]
    },
    {
     "d": "2027-07-28",
     "city": "Wacken, Germany",
-    "venue": "Wacken Open Air (festival Jul 28-31)"
+    "venue": "Wacken Open Air (festival Jul 28-31)",
+    "src": [
+     "https://www.loudersound.com/news/limp-bizkit-killswitch-engage-slash-myles-kennedy-added-wacken-open-air-lineup-2027",
+     "https://www.impericon.com/blogs/magazine/wacken-open-air-2027-limp-bizkit-killswitch-engage-left-to-suffer-and-more-announced"
+    ]
    },
    {
-    "d": "2027-08-04",
-    "city": "Jaroměř, Czech Republic",
-    "venue": "Brutal Assault (festival Aug 4-7)"
-   },
-   {
-    "d": "2027-08-07",
-    "city": "Walton-on-Trent, UK",
-    "venue": "Bloodstock Open Air"
-   },
-   {
-    "d": "2027-08-12",
-    "city": "Villena, Spain",
-    "venue": "Leyendas del Rock"
-   },
-   {
-    "d": "2027-08-12",
-    "city": "Sulingen, Germany",
-    "venue": "Reload Festival (festival Aug 12-14)"
-   },
-   {
-    "d": "2027-08-13",
+    "d": "2027-08-14",
     "city": "Eindhoven, Netherlands",
-    "venue": "Dynamo Metalfest (festival Aug 13-15)"
-   },
-   {
-    "d": "2027-08-18",
-    "city": "Dinkelsbühl, Germany",
-    "venue": "Summer Breeze Open Air (festival Aug 18-21)"
+    "venue": "Dynamo Metalfest (festival Aug 13-15)",
+    "src": [
+     "https://www.festivalinfo.nl/news/59572/Dynamo-Metalfest-2027-breidt-line-up-uit-met-o-a-Biohazard-John-Bush-en-Carnifex/",
+     "https://www.themetalverse.net/dynamo-metalfest-2027-lineup/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-15",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.facebook.com/lefttosuffer",
   "official_ok": true
@@ -34691,80 +35038,140 @@
    {
     "d": "2027-05-13",
     "city": "Columbus, OH",
-    "venue": "Historic Crew Stadium (Sonic Temple Festival)"
+    "venue": "Historic Crew Stadium (Sonic Temple Festival, May 13-16)",
+    "src": [
+     "https://blabbermouth.net/news/iron-maiden-blink-182-falling-in-reverse-and-korn-among-nearly-150-artists-confirmed-for-2027-sonic-temple-art-music-festival",
+     "https://loudwire.com/2027-sonic-temple-lineup/"
+    ]
    },
    {
     "d": "2027-05-24",
     "city": "Dublin, Ireland",
-    "venue": "The Academy"
+    "venue": "The Academy",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-05-27",
     "city": "London, UK",
-    "venue": "Electric Ballroom"
+    "venue": "Electric Ballroom",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-05-29",
     "city": "Netphen, Germany",
-    "venue": "Freak Valley Festival (festival May 27-29)"
+    "venue": "Freak Valley Festival (festival May 27-29)",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-05-30",
     "city": "Zurich, Switzerland",
-    "venue": "Dynamo"
+    "venue": "Dynamo",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-05-31",
     "city": "Milan, Italy",
-    "venue": "Magazzini Generali"
+    "venue": "Magazzini Generali",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-02",
     "city": "Toulouse, France",
-    "venue": "Le Rex"
+    "venue": "Le Rex",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-03",
     "city": "Barcelona, Spain",
-    "venue": "Primavera Sound Festival"
+    "venue": "Primavera Sound Festival (Parc del Fòrum)",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-05",
     "city": "Tübingen, Germany",
-    "venue": "Sudhaus"
+    "venue": "Sudhaus Open Air",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-06",
     "city": "Würzburg, Germany",
-    "venue": "Posthalle"
+    "venue": "Posthalle",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-07",
     "city": "Hannover, Germany",
-    "venue": "Faust"
+    "venue": "Faust",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-09",
     "city": "Sölvesborg, Sweden",
-    "venue": "Sweden Rock Festival (festival Jun 9-12)"
-   },
-   {
-    "d": "2027-06-09",
-    "city": "Derby, UK",
-    "venue": "Download Festival (festival Jun 9-13)"
+    "venue": "Sweden Rock Festival (festival Jun 9-12)",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-10",
     "city": "Gdańsk, Poland",
-    "venue": "Mystic Festival (festival Jun 10-12)"
+    "venue": "Mystic Festival (festival Jun 10-12)",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
+   },
+   {
+    "d": "2027-06-11",
+    "city": "Donington, UK",
+    "venue": "Download Festival (festival Jun 9-13)",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    },
    {
     "d": "2027-06-11",
     "city": "Potsdam, Germany",
-    "venue": "Lindenpark"
+    "venue": "Lindenpark",
+    "src": [
+     "https://lambgoat.com/news/56138/castle-rat-announce-european-tour-ft-support-from-battlesnake-and-netherwilds/",
+     "https://metalinsider.net/touring/tour-roundup-onslaught-castle-rat-escape-the-fate-and-more-announce-2027-dates-12-01-2026"
+    ]
    }
   ],
-  "tour_checked": "2026-12-16",
+  "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.castlerat.com/",
   "official_ok": true
@@ -41703,10 +42110,14 @@
    {
     "d": "2027-05-14",
     "city": "Milwaukee, WI",
-    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)"
+    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)",
+    "src": [
+     "https://therave.com/MetalFest",
+     "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement"
+    ]
    }
   ],
-  "tour_checked": "2026-12-17",
+  "tour_checked": "2026-12-27",
   "albums": [
    {
     "t": "Somber Eyes to the Sky",
@@ -42034,192 +42445,61 @@
   "official_ok": true,
   "tour": [
    {
-    "d": "2027-02-02",
-    "city": "Mesa, AZ",
-    "venue": "The Rosetta Room"
-   },
-   {
-    "d": "2027-02-03",
-    "city": "Albuquerque, NM",
-    "venue": "Launchpad"
-   },
-   {
-    "d": "2027-02-05",
-    "city": "Dallas, TX",
-    "venue": "Trees"
-   },
-   {
-    "d": "2027-02-06",
-    "city": "Austin, TX",
-    "venue": "Come and Take It Live"
-   },
-   {
-    "d": "2027-02-07",
-    "city": "Corpus Christi, TX",
-    "venue": "House of Rock"
-   },
-   {
-    "d": "2027-02-08",
-    "city": "Houston, TX",
-    "venue": "Scout Bar"
-   },
-   {
-    "d": "2027-02-10",
-    "city": "Pensacola, FL",
-    "venue": "The Handlebar"
-   },
-   {
-    "d": "2027-02-11",
-    "city": "Tampa, FL",
-    "venue": "The Orpheum"
-   },
-   {
-    "d": "2027-02-12",
-    "city": "Miami, FL",
-    "venue": "Churchill's Pub"
-   },
-   {
-    "d": "2027-02-13",
-    "city": "Orlando, FL",
-    "venue": "Conduit"
-   },
-   {
-    "d": "2027-02-16",
-    "city": "Raleigh, NC",
-    "venue": "Chapel of Bones"
-   },
-   {
-    "d": "2027-02-17",
-    "city": "Leesburg, VA",
-    "venue": "Tally Ho Theater"
-   },
-   {
-    "d": "2027-02-18",
-    "city": "Baltimore, MD",
-    "venue": "Metro Baltimore"
-   },
-   {
-    "d": "2027-02-19",
-    "city": "Brooklyn, NY",
-    "venue": "The Meadows"
-   },
-   {
-    "d": "2027-02-20",
-    "city": "Clifton, NJ",
-    "venue": "Dingbatz"
-   },
-   {
     "d": "2027-02-21",
     "city": "Philadelphia, PA",
-    "venue": "Johnny Brenda's"
+    "venue": "Johnny Brenda's",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://johnnybrendas.com/?p=33421"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Lowell, MA",
-    "venue": "Taffeta Music Hall"
-   },
-   {
-    "d": "2027-02-24",
-    "city": "Hamden, CT",
-    "venue": "Space Ballroom"
-   },
-   {
-    "d": "2027-02-25",
-    "city": "Quebec City, Canada",
-    "venue": "L'Anti Bar & Spectacles"
-   },
-   {
-    "d": "2027-02-26",
-    "city": "Montreal, Canada",
-    "venue": "Foufounes Électriques"
-   },
-   {
-    "d": "2027-02-27",
-    "city": "Ottawa, Canada",
-    "venue": "The 27 Club"
+    "venue": "Taffeta Music Hall",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://app.opendate.io/e/nervosa-slave-machine-tour-2027-w-castrator-embryonic-autopsy-february-23-2027-716466"
+    ]
    },
    {
     "d": "2027-02-28",
     "city": "Toronto, Canada",
-    "venue": "Lee's Palace"
-   },
-   {
-    "d": "2027-03-02",
-    "city": "Lakewood, OH",
-    "venue": "Mercury Music Lounge"
-   },
-   {
-    "d": "2027-03-03",
-    "city": "Flint, MI",
-    "venue": "The Machine Shop"
-   },
-   {
-    "d": "2027-03-04",
-    "city": "Joliet, IL",
-    "venue": "The Forge"
-   },
-   {
-    "d": "2027-03-05",
-    "city": "Ringle, WI",
-    "venue": "Q&Z Expo Center"
+    "venue": "Lee's Palace",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://www.ticketweb.ca/event/nervosa-castrator-embryonic-autopsy-lees-palace-tickets/14271784"
+    ]
    },
    {
     "d": "2027-03-06",
     "city": "Milwaukee, WI",
-    "venue": "The Rave"
-   },
-   {
-    "d": "2027-03-08",
-    "city": "Denver, CO",
-    "venue": "HQ"
-   },
-   {
-    "d": "2027-03-09",
-    "city": "Salt Lake City, UT",
-    "venue": "Urban Lounge"
-   },
-   {
-    "d": "2027-03-10",
-    "city": "Boise, ID",
-    "venue": "Shrine Social Club"
+    "venue": "The Rave/Eagles Club",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://www.therave.com/concert.asp?id=8415"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Seattle, WA",
-    "venue": "El Corazon"
+    "venue": "El Corazon",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://www.elcorazonseattle.com/shows/nervosa-slave-machine-tour-2027-12-mar"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Vancouver, Canada",
-    "venue": "Rickshaw Theatre"
-   },
-   {
-    "d": "2027-03-14",
-    "city": "Portland, OR",
-    "venue": "Star Theater"
-   },
-   {
-    "d": "2027-03-16",
-    "city": "Roseville, CA",
-    "venue": "Goldfield Trading Post"
-   },
-   {
-    "d": "2027-03-17",
-    "city": "Berkeley, CA",
-    "venue": "Cornerstone"
-   },
-   {
-    "d": "2027-03-19",
-    "city": "West Hollywood, CA",
-    "venue": "Whisky a Go Go"
-   },
-   {
-    "d": "2027-03-20",
-    "city": "Pomona, CA",
-    "venue": "The Glass House"
+    "venue": "Rickshaw Theatre",
+    "src": [
+     "https://lambgoat.com/news/53984/nervosa-announce-2027-north-american-february-run-with-castrator-embryonic-autopsy-anger-within/",
+     "https://rickshawtheatre.com/?p=6045"
+    ]
    }
   ],
-  "tour_checked": "2026-12-17",
+  "tour_checked": "2026-12-27",
   "albums": [
    {
     "t": "Victim of Yourself",
