@@ -1,6 +1,24 @@
 [
  {
   "date": "2026-12-28",
+  "change": "Four plain ads in the next 7 days replaced by checked band stories in social/queue.json: Jan 1 morning Megadeth (fired by Metallica in 1983, a Grammy in 2017), Jan 3 morning Gojira (two brothers from Ondres), Jan 3 evening Sepultura (42 years, last show in Sao Paulo on Nov 7, 2026; replaces the 'Free weekly email' promo fallback), Jan 4 morning Lamb of God (Burn the Priest to No. 2). Each band has a confirmed Instagram, so each Reel carries a Collab invite.",
+  "why": "social.json, Dec 28: ad-style Shorts ('Testament: 12 songs, free, press play' 60 views after a day; 'Free weekly email' 8; 'Is your city on it?' 55) against band-story Shorts 959-2,234 (Trivium, Judas Priest, Lars Ulrich, AC/DC). Scorecard 14 days: promo 20.5 views a post, news/story 196.7. Facts from the checked bios in show/bands.json; Sepultura's final-show date also on Nuclear Blast and Blabbermouth.",
+  "numbers": "Ad Shorts 7-60 views; story Shorts 959-2,234 (Dec 26-28).",
+  "undo": "Delete the four Dec 28 growth run entries (Jan 1, Jan 3 x2, Jan 4) from social/queue.json.",
+  "check_next": "2027-01-07",
+  "check_number": "YouTube views of the Jan 1/3/4 morning Shorts and the Jan 3 evening Short after 3 days: each should beat 500 (ad Shorts got 7-60)."
+ },
+ {
+  "date": "2026-12-28",
+  "change": "newsletter.html now counts a sign-up blocked by a bad email address (event join-invalid/newsletter); scripts/visitor_stats.py adds it to join_steps. Measurement only, no change to the look.",
+  "why": "visitors.json Dec 27: 3 people typed in the newsletter email box (join-start/newsletter 3) and 0 tapped through (signup_clicks 0, no join-sent). We could not tell whether they gave up or the form refused their address. Tested at 390 px and 1280 px: a bad address shows the hint and sends the event.",
+  "numbers": "join-start/newsletter 3, signup-click 0, join-sent 0 (Dec 27).",
+  "undo": "Remove ev(\"join-invalid/newsletter\"); from newsletter.html and \"join-invalid/\" from visitor_stats.py.",
+  "check_next": "2027-01-04",
+  "check_number": "join_steps: if join-invalid is near join-start, the address check is the leak (fix the hint); if it stays 0 while starts grow, people give up (the extra city box is the suspect: bring it to Heavy as a design idea)."
+ },
+ {
+  "date": "2026-12-28",
   "change": "Facebook and Threads cut from six posts a day to two (morning and evening video slots); Bluesky and Discord keep every slot, YouTube Shorts unchanged (Heavy: \"Do what's best\"). Why: last 14 days Shorts averaged about 700 views a post, Instagram 83, Threads about 10, Facebook 1 follower. Scorecard now also shows youtube_radio_plays_last_7_days, because people listen to the 24/7 playlist on YouTube, not on the site.",
   "number": "youtube_radio_plays_last_7_days and YouTube Short views per post; Facebook and Threads reach should not drop more than the posts cut",
   "check": "2027-01-17",
@@ -55,7 +73,9 @@
   "numbers": "n/a (bug)",
   "undo": "git revert this commit's make_reel.py change",
   "check_next": "2026-12-28",
-  "check_number": "frame 0 of social/cards/2026-12-28-morning.mp4 has no line through the hook"
+  "check_number": "frame 0 of social/cards/2026-12-28-morning.mp4 has no line through the hook",
+  "result": "Dec 28: frames 0 and 1 s of social/cards/2026-12-28-morning.mp4 show the Trivium hook clean, no line through it; the Trivium Short got 959 YouTube views in its first 8 hours.",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-27",

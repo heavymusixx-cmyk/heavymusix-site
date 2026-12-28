@@ -899,5 +899,61 @@
   "page": "radio/",
   "more": "Hear what's already on HeavyMusix Radio, free, on heavymusix.com",
   "note": "Dec 28, 2026 (Heavy: 'Do what is best' on song requests): first Request Friday. Answers go into social/fan_answers.json as requests; metal songs that pass the lyrics check and block list are queued to Heavy's review (rotator/add_queue.json, src 'Fan request'). Replaces the merch promo in this slot."
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "morning",
+  "kicker": "Megadeth",
+  "big": "Fired in 1983. A Grammy 34 years later.",
+  "body": "Metallica fired Dave Mustaine in 1983, and he started Megadeth that same year. Rust in Peace and Countdown to Extinction followed, and in 2017 the song Dystopia finally won them a Grammy.",
+  "hook": "⚡ FIRED BY METALLICA IN 1983. A GRAMMY 34 YEARS LATER ⚡",
+  "text": "Metallica fired Dave Mustaine in 1983, and that same year he started Megadeth in Los Angeles. Rust in Peace (1990) became a blueprint for guitar players, Countdown to Extinction (1992) went platinum, and in 2017 the song Dystopia finally won them a Grammy.",
+  "ask": "Best Megadeth song? 👇",
+  "page": "bands/megadeth.html",
+  "more": "Hear Megadeth free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Megadeth #metal #HeavyMusix #metalhead #thrashmetal",
+  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "morning",
+  "kicker": "Gojira",
+  "big": "Two brothers. One small French town.",
+  "body": "Joe and Mario Duplantier started the band in 1996 in Ondres, near Bayonne. They first played as Godzilla, became Gojira in 2001, and Magma (2016) took them to the world.",
+  "hook": "⚡ TWO BROTHERS FROM A SMALL FRENCH TOWN BUILT GOJIRA ⚡",
+  "text": "Brothers Joe Duplantier (vocals, guitar) and Mario Duplantier (drums) started the band in 1996 in Ondres, a small town in southwest France near Bayonne. They first played as Godzilla, took the name Gojira in 2001, and Magma (2016) broke them to a far bigger audience.",
+  "ask": "First Gojira song you ever heard? 👇",
+  "page": "bands/gojira.html",
+  "more": "Hear Gojira free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Gojira #metal #HeavyMusix #metalhead #France",
+  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "evening",
+  "kicker": "Sepultura",
+  "big": "42 years. One last show at home.",
+  "body": "Sepultura started in Belo Horizonte in 1984 and put Brazil at the front of fast, angry metal. On November 7, 2026 they played their final show, in São Paulo.",
+  "hook": "⚡ 42 YEARS LATER, SEPULTURA PLAYED THEIR LAST SHOW AT HOME IN BRAZIL ⚡",
+  "text": "Sepultura came out of Belo Horizonte, Brazil, in 1984. Beneath the Remains and Arise put a Brazilian band at the front of the world's fastest, angriest metal, and Chaos A.D. and Roots mixed in Brazilian percussion. After 15 studio albums, they played their final show in São Paulo on November 7, 2026.",
+  "ask": "Which Sepultura album would you save? 👇",
+  "page": "bands/sepultura.html",
+  "more": "Hear Sepultura free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Sepultura #metal #HeavyMusix #metalhead #Brazil",
+  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule); final show date also on Nuclear Blast's announcement and Blabbermouth (checked Dec 28). Replaces the 'Free weekly email' promo fallback; the Jan 1 midday email post is the email test."
+ },
+ {
+  "date": "2027-01-04",
+  "slot": "morning",
+  "kicker": "Lamb of God",
+  "big": "From Burn the Priest to No. 2 in America",
+  "body": "They started in Richmond, Virginia in 1994 as Burn the Priest. As Lamb of God, Sacrament and Wrath went top 10 on the Billboard 200, and Wrath reached No. 2.",
+  "hook": "⚡ THEY STARTED AS BURN THE PRIEST. THEN WRATH HIT NO. 2 ⚡",
+  "text": "Lamb of God started in Richmond, Virginia, in 1994 under the name Burn the Priest. As the Palaces Burn and Ashes of the Wake built their name, Sacrament and Wrath went top 10 on the Billboard 200, and Wrath reached No. 2. Their tenth album as Lamb of God, Into Oblivion, came out in March 2026.",
+  "ask": "Laid to Rest or Redneck? 👇",
+  "page": "bands/lamb-of-god.html",
+  "more": "Hear Lamb of God free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#LambOfGod #metal #HeavyMusix #metalhead #groovemetal",
+  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
  }
 ]

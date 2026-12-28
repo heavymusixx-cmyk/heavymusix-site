@@ -2,6 +2,13 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "Bluesky custom feeds for metal",
+   "kind": "app",
+   "status": "next",
+   "date": "2026-12-28",
+   "note": "Free, no new account: we already post to Bluesky (7 followers, 46 posts; seen signed out Dec 28). Custom feeds pick posts by keywords or hashtags their makers choose (Bluesky blog 'Algorithmic Choice with Custom Feeds'; Southern Fried Science feed guide). Next run: find the most-used metal feeds in Bluesky's feed search and the words each one picks up, then make sure our Bluesky captions carry them. Never ask a feed owner to add us by DM."
+  },
+  {
    "place": "Venues playing HeavyMusix Radio between bands",
    "kind": "idea",
    "status": "needs stream",

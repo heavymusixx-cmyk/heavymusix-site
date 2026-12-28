@@ -96,7 +96,7 @@ def main():
     row["signup_clicks"] = sumpre("signup-click/")
     row["signup_clicks_by_page"] = {evp(h)[13:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("signup-click/")}
     row["follow_opens"] = sumpre("follow-open")
-    row["join_steps"] = {evp(h): int(h.get("count", 0)) for h in ev if evp(h).startswith(("join-start/", "join-sent/", "join-fallback/", "join-tap/"))}
+    row["join_steps"] = {evp(h): int(h.get("count", 0)) for h in ev if evp(h).startswith(("join-start/", "join-sent/", "join-fallback/", "join-tap/", "join-invalid/"))}
     row["menu_opens"] = sumpre("menu-open")
     row["play_taps"] = {evp(h)[9:]: int(h.get("count", 0)) for h in ev if evp(h).startswith("play-tap/")}   # which play button gets used
     row["play_blocked"] = sumpre("play-blocked")   # Dec 26, 2026: pressed Play but the phone wanted a second tap
