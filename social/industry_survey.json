@@ -1,7 +1,17 @@
 {
  "_about": "Yearly 'Have your say' invitations to people who work in metal (Heavy, Dec 27, 2026: 'Separately and yearly send the same to labels management bookers dj. Etc to learn and understand pain change works improvement to what works', then 'Go'). The questions are on have-your-say.html (short link heavymusix.com/say): pick a role under 'First, who are you?' and the same four themes come up for every role: what hurts, what works, what to change, what helps. Answers are anonymous ticks, counted as say/<role>/<question>/<answer> in 'survey' in visitors.json.",
- "roles": ["label", "manager", "booker", "venue", "dj", "press"],
- "window_2027": {"start": "2027-01-05", "end": "2027-01-31"},
+ "roles": [
+  "label",
+  "manager",
+  "booker",
+  "venue",
+  "dj",
+  "press"
+ ],
+ "window_2027": {
+  "start": "2027-01-05",
+  "end": "2027-01-31"
+ },
  "rules": [
   "Who sends: the daily media outreach task, on weekdays inside the window, up to 5 invitations a day, ON TOP OF its 4 media notes, 3 venues and 2 festivals.",
   "Who gets one: labels, managers, booking agents and promoters, venues, DJs, radio hosts and podcasters, and metal writers we already know, from social/media_outreach.json (sent, targets, venue_queue, festival_queue) and the label, management and booking contacts in social/band_notes.json. Mix the roles so every role gets invites. Only an address the person or company publishes themselves. Never a name on rotator/not_here.json. Never a fan or a private person.",
@@ -11,5 +21,16 @@
   "Results: after the window closes, the Sunday weekly review adds up the totals by role and tells Heavy. A group is described as 'N labels told us', never 'the industry says', and nothing is claimed for a group under 25 answers. Totals only, never one person's answers. The yearly 'What metal told us' write-up and its send to everyone invited wait for Heavy's look at the draft.",
   "Next year: open a new window in January 2028 and repeat; compare the totals with 2027."
  ],
- "sent": []
+ "sent": [],
+ "business_test_2027": {
+  "decided": "Heavy, Dec 27, 2026: 'We do what you think until it could be useful for profit'",
+  "publish_if": "300+ answers across all groups by Jan 31, 2027 (Heavy sees the draft first)",
+  "private_if": "under about 100 answers",
+  "measure": [
+   "answers per role",
+   "press pickups of the report",
+   "shares of the report"
+  ],
+  "money": "none until the test proves useful and Heavy decides: report sponsor (never touches questions or results), paid regional breakdowns, talks; totals only, attorney first"
+ }
 }
