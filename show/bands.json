@@ -5194,6 +5194,14 @@
     ]
    },
    {
+    "d": "2027-04-27",
+    "city": "Phoenix, AZ",
+    "venue": "Arizona Financial Theatre",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    ]
+   },
+   {
     "d": "2027-05-14",
     "city": "Milwaukee, WI",
     "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)",
@@ -10534,7 +10542,8 @@
   "tour": [],
   "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "audited": "2026-12-27"
  },
  "body-count": {
   "name": "Body Count",
@@ -22684,7 +22693,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.acceptworldwide.com/",
-  "official_ok": true
+  "official_ok": true,
+  "audited": "2026-12-27"
  },
  "death-angel": {
   "name": "Death Angel",
@@ -29167,6 +29177,15 @@
     ]
    },
    {
+    "d": "2027-05-04",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://www.livenation.com/event/vv1ke8vPreGA1GoIA/shadow-of-intent-reclaimer-10th-anniversary-north-american-tour"
+    ]
+   },
+   {
     "d": "2027-05-09",
     "city": "New Orleans, LA",
     "venue": "The Joy Theater",
@@ -31618,29 +31637,505 @@
   ],
   "tour": [
    {
+    "d": "2027-01-22",
+    "city": "Leipzig, Germany",
+    "venue": "Hellraiser",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
     "d": "2027-01-23",
-    "city": "Frankfurt, Germany",
-    "venue": "Batschkapp"
+    "city": "Frankfurt am Main, Germany",
+    "venue": "Batschkapp",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Antwerp, Belgium",
+    "venue": "Trix",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Dublin, Ireland",
+    "venue": "The Academy",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Glasgow, UK",
+    "venue": "SWG3 Galvanizers",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-29",
+    "city": "London, UK",
+    "venue": "Electric Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Manchester, UK",
+    "venue": "Manchester Academy 2",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Bristol, UK",
+    "venue": "O2 Academy",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Birmingham, UK",
+    "venue": "XOYO",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Paris, France",
+    "venue": "Trabendo",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Madrid, Spain",
+    "venue": "Sala Lab/Wagon",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Barcelona, Spain",
+    "venue": "Razzmatazz 2",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Lyon, France",
+    "venue": "Rayonne",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Milan, Italy",
+    "venue": "Magazzini Generali",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pratteln, Switzerland",
+    "venue": "Z7 Konzertfabrik",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Cologne, Germany",
-    "venue": "Live Music Hall"
+    "venue": "Live Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Hamburg, Germany",
-    "venue": "Große Freiheit 36"
+    "venue": "Große Freiheit 36",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Utrecht, Netherlands",
+    "venue": "Tivoli Vredenburg - Ronda",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Prague, Czech Republic",
+    "venue": "Roxy",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Vienna, Austria",
+    "venue": "Arena",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Munich, Germany",
+    "venue": "Backstage",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "Berlin, Germany",
-    "venue": "Metropol"
+    "venue": "Metropol",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-21",
+    "city": "Copenhagen, Denmark",
+    "venue": "Amager Bio",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-23",
+    "city": "Oslo, Norway",
+    "venue": "Rockefeller",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-24",
+    "city": "Stockholm, Sweden",
+    "venue": "Fållan",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-26",
+    "city": "Tampere, Finland",
+    "venue": "Tavara-asema",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-27",
+    "city": "Helsinki, Finland",
+    "venue": "Ääniwalli",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-02-28",
+    "city": "Tallinn, Estonia",
+    "venue": "Helitehas",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-03-01",
+    "city": "Riga, Latvia",
+    "venue": "Spelet",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-03-02",
+    "city": "Warsaw, Poland",
+    "venue": "Progresja",
+    "src": [
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Lawrence, KS",
+    "venue": "Granada Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-21",
+    "city": "St. Louis, MO",
+    "venue": "The Pageant",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Chicago, IL",
+    "venue": "Concord Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Pontiac, MI",
+    "venue": "The Crofoot Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Lakewood, OH",
+    "venue": "The Roxy",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Toronto, Canada",
+    "venue": "Danforth Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Boston, MA",
+    "venue": "Big Night Live!",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-03-29",
+    "city": "Brooklyn, NY",
+    "venue": "Warsaw",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-01",
+    "city": "Philadelphia, PA",
+    "venue": "Brooklyn Bowl Philadelphia",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Baltimore, MD",
+    "venue": "Nevermore Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Richmond, VA",
+    "venue": "The National",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-05",
+    "city": "Asheville, NC",
+    "venue": "The Orange Peel",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-06",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven Stage)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-08",
+    "city": "New Orleans, LA",
+    "venue": "The Joy Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Houston, TX",
+    "venue": "White Oak Music Hall (Downstairs)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-10",
+    "city": "Dallas, TX",
+    "venue": "Southside Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-11",
+    "city": "San Antonio, TX",
+    "venue": "The Aztec Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-13",
+    "city": "Mesa, AZ",
+    "venue": "The Nile",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-15",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-16",
+    "city": "Berkeley, CA",
+    "venue": "The UC Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-19",
+    "city": "Portland, OR",
+    "venue": "Roseland Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-20",
+    "city": "Seattle, WA",
+    "venue": "The Showbox",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-22",
+    "city": "Boise, ID",
+    "venue": "Treefort Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-23",
+    "city": "Salt Lake City, UT",
+    "venue": "Metro Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
+   },
+   {
+    "d": "2027-04-24",
+    "city": "Denver, CO",
+    "venue": "Summit Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ917QxD7/200-stab-wounds-events"
+    ]
    }
   ],
-  "tour_checked": "2026-12-20",
+  "tour_checked": "2026-12-27",
   "official": "https://200stabwounds.bandcamp.com",
-  "official_ok": true
+  "official_ok": true,
+  "audited": "2026-12-27"
  },
  "starkill": {
   "name": "Starkill",
@@ -35570,6 +36065,44 @@
     "src": [
      "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
      "https://www.axs.com/artists/1115664"
+    ]
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Dallas, TX",
+    "venue": "The Echo Lounge & Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven)",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Cleveland, OH",
+    "venue": "Globe Iron",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
     ]
    }
   ],
@@ -40404,6 +40937,15 @@
     ]
    },
    {
+    "d": "2027-03-10",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.theniletheater.com/"
+    ]
+   },
+   {
     "d": "2027-03-13",
     "city": "Spokane, WA",
     "venue": "Knitting Factory (with Nile)",
@@ -42515,7 +43057,16 @@
     "m_tried": "2026-12-19"
    }
   ],
-  "tour": [],
+  "tour": [
+   {
+    "d": "2027-01-29",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater",
+    "src": [
+     "https://www.theniletheater.com/"
+    ]
+   }
+  ],
   "tour_checked": "2026-12-19",
   "country_checked": "2026-12-19",
   "official": "https://www.instagram.com/nuclear_remains/",
@@ -42899,7 +43450,106 @@
     "m_tried": "2026-12-21"
    }
   ],
-  "tour": [],
+  "tour": [
+   {
+    "d": "2027-03-12",
+    "city": "Philadelphia, PA",
+    "venue": "Brooklyn Bowl Philadelphia",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Boston, MA",
+    "venue": "Paradise Rock Club",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Montreal, QC",
+    "venue": "Beanfield Theatre",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Detroit, MI",
+    "venue": "Saint Andrew's Hall",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Denver, CO",
+    "venue": "Summit Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-25",
+    "city": "Las Vegas, NV",
+    "venue": "The Portal at AREA15",
+    "src": [
+     "https://www.area15.com/entertainment/thrown",
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-28",
+    "city": "Mesa, AZ",
+    "venue": "Nile Theater",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Dallas, TX",
+    "venue": "The Echo Lounge & Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Atlanta, GA",
+    "venue": "The Masquerade (Heaven)",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://www.livenation.com/artist/K8vZ9172qy7/guilt-trip-events",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Cleveland, OH",
+    "venue": "Globe Iron",
+    "src": [
+     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
+     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+    ]
+   }
+  ],
   "tour_checked": "2026-12-21",
   "official_tried": "2026-12-21"
  },
@@ -45912,7 +46562,17 @@
     "m_tried": "2026-12-24"
    }
   ],
-  "tour": [],
+  "tour": [
+   {
+    "d": "2027-04-21",
+    "city": "Winnipeg, MB",
+    "venue": "Burton Cummings Theatre",
+    "src": [
+     "https://blabbermouth.net/news/august-burns-red-announces-spring-2027-north-american-headline-tour-with-currents-malevolence-and-synestia",
+     "https://www.livenation.com/fr-ca/event/1av7Z_bPz1eZd5eC/august-burns-red-season-of-surrender-tour"
+    ]
+   }
+  ],
   "tour_checked": "2026-12-24",
   "country_checked": "2026-12-24",
   "official": "https://synestia.bandcamp.com",

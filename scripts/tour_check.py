@@ -107,6 +107,31 @@ def main():
                 missing.append(f"MISSING: {n} (bands/{k}.html) shows no date on {', '.join(map(str, gaps))} from the story "
                                f"\"{s['title'][:90]}\" ({s['date']}); tour last checked {bands[k].get('tour_checked', 'never')}. "
                                f"Add the dates, or if the band truly isn't on that date, add it to show/tour_check_ok.json")
+    # Every band named on a show we list (shows.js, show/world_shows.json) must show that date on its page too (facts
+    # auditor, Dec 27, 2026: 200 Stab Wounds' page had 4 of its 55 tour dates, including its Apr 13 Mesa show that our
+    # own Arizona list carried, because the band-pages task filled the headliners' tours but not the support acts').
+    # A band truly not on a listed date goes in show/tour_check_ok.json as {"story": "show <date> <venue>", "band": key}.
+    byname = {names[k].lower(): k for k in pages}
+    js = ("const fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8').replace(/^var SHOWS/m,'global.SHOWS'));"
+          "process.stdout.write(JSON.stringify(SHOWS))")
+    try:
+        az = json.loads(subprocess.run(["node", "-e", js, os.path.join(ROOT, "shows.js")], capture_output=True, text=True, check=True).stdout)
+    except Exception:
+        az = []
+    listed = [(s.get("date", ""), s.get("bands", ""), s.get("venue", ""), s.get("city", "") + ", AZ") for s in az]
+    listed += [(s.get("d", ""), s.get("bands", ""), s.get("venue", ""), s.get("city", ""))
+               for s in json.load(open(os.path.join(ROOT, "show/world_shows.json"), encoding="utf-8")).get("shows", []) if s.get("ok")]
+    for d, bill, venue, city in listed:
+        if d < today.isoformat():
+            continue
+        for n in [x.strip().split(":")[-1].strip() for x in bill.split(",")]:
+            k = byname.get(n.lower())
+            if not k or (f"show {d} {venue}"[:60], k) in ok:
+                continue
+            if not covered(bands[k], k, names[k], datetime.date.fromisoformat(d), fest):
+                missing.append(f"MISSING: {names[k]} (bands/{k}.html) shows no date on {d} ({venue}, {city}), a show we list with "
+                               f"them on the bill; tour last checked {bands[k].get('tour_checked', 'never')}. Add the date (and check the "
+                               f"rest of that tour), or if the band truly isn't on it, add it to show/tour_check_ok.json")
     stale = sorted(k for k in pages if bands[k].get("bio") and
                    (today - datetime.date.fromisoformat(bands[k].get("tour_checked") or "2000-01-01")).days > 14)
     for m in sorted(set(missing)):

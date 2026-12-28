@@ -1,0 +1,24 @@
+{
+ "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
+ "runs": [
+  {
+   "date": "2026-12-27",
+   "checked": 28,
+   "wrong": 9,
+   "fixed": 9,
+   "items": "5 news stories, 10 shows, 3 band pages, 3 festivals, 2 merch venues, block list, 5 pages at 390/1280",
+   "errors": [
+    "200 Stab Wounds page missing 51 tour dates incl. Apr 13 Mesa",
+    "7 more bands missing dates of shows we list (18 dates)",
+    "TesseracT Mesa show sourced to a resale site",
+    "5 Arizona shows with no source",
+    "Dissection/Deicide history moments despite block list",
+    "King Diamond history moments and festival rows despite Heavy's Dec 27 block",
+    "Immolation named in band-kit agency roster",
+    "Hellsinki story said Ensiferum instead of Ensiferum's Early Years",
+    "Mercyful Fate/King Diamond missing from rotator/not_here.json"
+   ],
+   "gap_closed": "tour_check.py checks every billed band on listed shows; health_check.py 9e1 (block list in history/agencies/queue) and 9e1b (aggregator-only show sources); CLAUDE.md line for support acts"
+  }
+ ]
+}

@@ -415,6 +415,45 @@ try:
 except Exception as e:
     problems.append(f"The tour check could not run ({e}).")
 
+# 9e1. No band from the block list in history moments, the agencies list or queued posts (facts auditor, Dec 27, 2026:
+# Dissection and Deicide album moments were still on two "This day in metal" pages a day after the block list went in,
+# because build_pages.py only checked news headlines that START with a blocked name).
+try:
+    _nhb = [b for b in json.load(open("rotator/not_here.json", encoding="utf-8"))["bands"] if len(b) > 3]
+    _blk = []
+    for _f in ("history.js", "show/agencies.json", "social/queue.json"):
+        try:
+            _s = open(_f, encoding="utf-8").read()
+        except FileNotFoundError:
+            continue
+        for _b in _nhb:
+            if re.search(r"(?<![A-Za-z])" + re.escape(_b) + r"(?![A-Za-z])", _s):
+                _blk.append(f"{_b} in {_f}")
+    if _blk:
+        problems.append("Block list names on the site (rotator/not_here.json; take the line out, never explain why): " + "; ".join(_blk[:10]))
+except Exception as e:
+    problems.append(f"The block list check could not run ({e}).")
+
+# 9e1b. Show sources: aggregator and ticket-info sites never count (CLAUDE.md "We say only what's true"). Facts auditor,
+# Dec 27, 2026: TesseracT's Mesa date leaned on a resale site and 11 world shows each had one aggregator as a "source".
+try:
+    _AGG = re.compile(r"rateyourseats|eventworld|concerts50|seatgeek|songkick|bandsintown|jambase|nightout\.com|eventticketscenter|"
+                      r"concertful|catchmovement|vividseats|stubhub|viagogo|hellotickets|discotech|gametime|americanarenas|"
+                      r"concertarchives|setlist\.fm|ckord|oazis|extrachill|festt\.io|musicfestivalwizard|hypebot")
+    _today = now.date().isoformat()
+    _sh = [(s.get("d", ""), s.get("bands", ""), s.get("src") or []) for s in json.load(open("show/world_shows.json", encoding="utf-8"))["shows"]]
+    _azs = open("shows.js", encoding="utf-8").read()
+    for m in re.finditer(r'\{date:"([\d-]+)", bands:"([^"]*)"[^\n]*?src:\[([^\]]*)\]', _azs):
+        _sh.append((m.group(1), m.group(2), re.findall(r'"([^"]+)"', m.group(3))))
+    _all_agg = [f"{d} {b[:30]}" for d, b, src in _sh if d >= _today and src and all(_AGG.search(u) for u in src)]
+    _some = sum(1 for d, b, src in _sh if d >= _today and any(_AGG.search(u) for u in src))
+    if _all_agg:
+        problems.append(f"{len(_all_agg)} upcoming show(s) rest only on aggregator sites (confirm on the band's own page, or the venue plus one more, or take them off): " + "; ".join(_all_agg[:8]))
+    if _some:
+        notes.append(f"{_some} upcoming show(s) list an aggregator in src; it doesn't count, so the other source must be the band's own (world-shows task: replace it).")
+except Exception as e:
+    problems.append(f"The show source check could not run ({e}).")
+
 # 9e2. Outreach logs keep CLAUDE.md's rules (outreach auditor, Dec 27, 2026): nobody written twice, labels and management
 # once a week, daily limits, a published source for every address, bounced addresses never reused, Jinjer and Band of
 # the Week dates. Band notes at 3 of 8 for days while 'retry' bands wait is a fault too (Dec 24-27, 2026).

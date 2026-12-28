@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-12-27",
+  "by": "Facts auditor",
+  "changed": [
+   "200 Stab Wounds' band page showed 4 of 55 tour dates: added the whole Whitechapel European run (30 dates, Jan 22-Mar 2) and the Power Trip North American run (25 dates, incl. Apr 13 Mesa, Nile Theater), sources Blabbermouth, Metal Blade, Live Nation",
+   "18 more tour dates added to band pages from shows we already list with the band on the bill: Testament Apr 27 Phoenix, Coroner Mar 10 Mesa, Archspire May 4 Mesa, thrown and Guilt Trip Mar 28 Mesa plus their tour, Nuclear Remains Jan 29 Mesa, Synestia Apr 21 Winnipeg",
+   "Block list: King Diamond and Mercyful Fate added to rotator/not_here.json (Heavy blocked both on Dec 27); their Bloodstock and Leyendas del Rock rows left the shows pages; history moments about Dissection, Deicide and King Diamond removed (5 lines); Immolation taken out of the Doomstar Bookings roster line on band-kit.html",
+   "Show sources: TesseracT's Jan 22 Mesa date leaned on a resale site; now Live Nation plus the Nile's own calendar. Sources added to 6 Arizona shows that had none (Rosetta Room Jan 2, Brutal Bash 3, Nile/Coroner, Shadow of Intent, The Iron Maidens x2, from the band or venue)",
+   "Hellsinki story: 'Ensiferum' corrected to 'Ensiferum's Early Years with Jari Mäenpää' (what the festival booked)",
+   "New checks: scripts/tour_check.py now flags any band on the bill of a show we list whose page lacks that date (found 40); scripts/health_check.py 9e1 flags block-list names in history.js, agencies and queued posts, and 9e1b flags shows resting only on aggregator sites"
+  ],
+  "why": "Daily facts audit (Heavy, Dec 27, 2026: 'auditors on everything', 'Just fix it'). We say only what's true; the block list covers history and every list. Number: MISSING lines from tour_check.py, goal 0 every day",
+  "undo": "git revert this commit (each data change is in show/bands.json, shows.js, history.js, rotator/not_here.json, show/agencies.json, news.js)"
+ },
+ {
+  "date": "2026-12-27",
   "by": "Site manager",
   "changed": [
    "Have your say: six new choices under 'First, who are you?' (label, manager, booker or promoter, venue, DJ/radio/podcast, metal writer) open a section 'For people who work in metal' with five tick questions: what hurts, what's working, the one thing to change, what would help (up to three), where the business is going. Counted by role as say/<role>/... in visitors.json 'survey'",

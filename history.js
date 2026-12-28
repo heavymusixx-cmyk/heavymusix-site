@@ -14,7 +14,6 @@ var HISTORY = {
   ],
   "11-17": [
     {year: 1986, type: "Album", text: "Los Angeles thrashers Dark Angel release \"Darkness Descends\", a breakneck thrash classic.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
-    {year: 1995, type: "Album", text: "Swedish melodic black metal band Dissection release \"Storm of the Light's Bane\", now considered one of the genre's landmark albums.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 2014, type: "Album", text: "Swedish death metal supergroup Bloodbath release \"Grand Morbid Funeral\", their first album with Paradise Lost singer Nick Holmes.", band: "", source: "This Day in Metal, I Love Heavy Metal Radio"},
     {year: 2017, type: "Album", text: "Cavalera Conspiracy, the band of Max and Iggor Cavalera, release their fourth album, \"Psychosis\".", band: "", source: "Loudwire, I Love Heavy Metal Radio"}
   ],
@@ -78,7 +77,6 @@ var HISTORY = {
   "11-26": [
     {year: 1983, type: "Event", text: "Quiet Riot's \"Metal Health\" reaches No. 1 on the Billboard 200, the first heavy metal album to top that chart.", band: "", source: "WCSX, Metal Odyssey"},
     {year: 1983, type: "Event", text: "Black Sabbath's \"Born Again\" tour, with Quiet Riot opening, plays the Arizona Veterans Memorial Coliseum in Phoenix.", band: "black-sabbath", source: "Metal Odyssey, Black-Sabbath.com"},
-    {year: 2013, type: "Album", text: "Deicide release their 11th studio album, \"In the Minds of Evil\", on Century Media.", band: "", source: "This Day In Metal, Dead Rhetoric"},
     {year: 1982, type: "Album", text: "Led Zeppelin release \"Coda\", their final studio album, on Swan Song. It reaches No. 4 in the UK and No. 6 in the US.", band: "", source: "WCSX, Wikipedia"},
     {year: 2002, type: "Album", text: "System of a Down release their third album, \"Steal This Album!\", produced by Rick Rubin and Daron Malakian.", band: "", source: "iHeartRadio, Wikipedia"}
   ],
@@ -96,7 +94,6 @@ var HISTORY = {
     {year: 2014, type: "Album", text: "AC/DC release \"Rock or Bust\" in Australia, New Zealand and parts of Europe, their first album without founding guitarist Malcolm Young. It hit No. 1 in 12 countries.", band: "", source: "Brave Words, Sony Music press release"}
   ],
   "11-29": [
-    {year: 1962, type: "Born", text: "Andy LaRocque is born in Gothenburg, Sweden. He joined King Diamond in 1985 and became the guitarist behind decades of the band's albums, and he also played on Death's \"Individual Thought Patterns\".", band: "", source: "Wikipedia, Blabbermouth"},
     {year: 1982, type: "Event", text: "Metallica play their first headlining show in San Francisco, with Exodus, featuring future Metallica guitarist Kirk Hammett, opening. A recording of the night became the \"Metal Up Your Ass\" live demo.", band: "metallica", source: "I Love Heavy Metal Radio, Metal Odyssey"},
     {year: 1993, type: "Album", text: "Motörhead release \"Bastards\", their eleventh studio album.", band: "", source: "I Love Heavy Metal Radio, This Day in Metal"},
     {year: 2013, type: "Album", text: "American heavy metal band Benedictum release their fourth album, \"Obey\".", band: "", source: "I Love Heavy Metal Radio, This Day in Metal"},
@@ -125,8 +122,7 @@ var HISTORY = {
   "12-03": [
     {year: 1948, type: "Born", text: "Ozzy Osbourne, the voice of Black Sabbath and the Prince of Darkness, is born in Birmingham, England.", band: "ozzy-osbourne", source: "Britannica, Metal Odyssey"},
     {year: 1980, type: "Event", text: "Ace Frehley plays his last KISS show of his first run with the band, at Western Springs Stadium in Auckland, New Zealand.", band: "", source: "Ultimate Classic Rock, Metal Odyssey"},
-    {year: 1983, type: "Album", text: "Slayer release their debut album \"Show No Mercy\" on Metal Blade, paid for by the band themselves.", band: "slayer", source: "This Day in Metal, Wikipedia"},
-    {year: 1993, type: "Album", text: "Sweden's Dissection release their debut album \"The Somberlain\" on No Fashion Records.", band: "", source: "This Day in Metal, Wikipedia"}
+    {year: 1983, type: "Album", text: "Slayer release their debut album \"Show No Mercy\" on Metal Blade, paid for by the band themselves.", band: "slayer", source: "This Day in Metal, Wikipedia"}
   ],
   "12-04": [
     {year: 1976, type: "Remembering", text: "Guitarist Tommy Bolin, who replaced Ritchie Blackmore in Deep Purple and earlier played in the James Gang, dies in Miami at 25.", band: "", source: "Wikipedia, Metal Odyssey"},
@@ -259,7 +255,6 @@ var HISTORY = {
   "12-25": [
     {year: 1975, type: "Formed", text: "Iron Maiden are formed on Christmas Day by bassist Steve Harris in Leyton, East London. He took the name from a film version of \"The Man in the Iron Mask\".", band: "iron-maiden", source: "This Day In Metal, I Love Heavy Metal Radio"},
     {year: 1976, type: "Born", text: "Tuomas Holopainen is born in Kitee, Finland. He founded Nightwish in 1996 and has been its keyboardist and main songwriter ever since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
-    {year: 1985, type: "Event", text: "King Diamond release \"No Presents for Christmas\" as a single, the first release under the singer's own name. It was recorded in Copenhagen during the \"Fatal Portrait\" sessions, with \"Charon\" on the B-side.", band: "", source: "I Love Heavy Metal Radio, Todestrieb"},
     {year: 1989, type: "Album", text: "Pestilence release their second album, \"Consuming Impulse\", through Roadrunner Records. The Dutch band recorded it at Music Lab in Berlin with producer Harris Johns, and Europe got it on January 9, 1990.", band: "pestilence", source: "I Love Heavy Metal Radio, Wikipedia"}
   ],
   "12-26": [

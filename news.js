@@ -23,7 +23,7 @@ var NEWS = [
     tag: "Tours",
     title: "Festival lineup roundup: Dimmu Borgir and Biohazard join Hellsinki 2027, as Gorguts and Fulci head to Milwaukee Metal Fest",
     text: [
-      "Helsinki's Hellsinki Metal Festival added nine names to its 2027 edition this week, led by Norway's Dimmu Borgir. Biohazard, Sweden's Raised Fist, Shadow of Intent, Germany's Hämatom, Sweden's LIK and Mongolia's Uuhai are among the new arrivals. The festival returns to the Helsinki Ice Hall area on August 6 and 7, 2027, joining a bill that already had Edguy, Rotting Christ, Nile, Arcturus and Ensiferum. The event is 18 and over.",
+      "Helsinki's Hellsinki Metal Festival added nine names to its 2027 edition this week, led by Norway's Dimmu Borgir. Biohazard, Sweden's Raised Fist, Shadow of Intent, Germany's Hämatom, Sweden's LIK and Mongolia's Uuhai are among the new arrivals. The festival returns to the Helsinki Ice Hall area on August 6 and 7, 2027, joining a bill that already had Edguy, Rotting Christ, Nile, Arcturus and Ensiferum's Early Years with Jari Mäenpää. The event is 18 and over.",
       "Over in the US, Milwaukee Metal Fest kept growing between Christmas and New Year's. Quebec's Gorguts and Italy's Fulci were added to the opening day, Friday, May 14, 2027, when Meshuggah and Testament also play.",
       "Milwaukee Metal Fest runs May 14 to 16, 2027, at The Rave/Eagles Club, with a kickoff party on May 13. Meshuggah, Dying Fetus and Dethklok close the three nights, and more acts are still to be announced.",
       "Source: Hellsinki Metal Festival, Metal Shock Finland, Next Mosh, ThePRP, Lambgoat"
