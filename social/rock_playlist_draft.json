@@ -1,0 +1,243 @@
+{
+ "_about": "Draft list for the HeavyMusix Rock playlist (Heavy, Dec 27, 2026: hard rock and classic rock, 'Classic like ozzy barnyard'; no hair bands). NOT on any playlist: Heavy reviews every song and adds them by hand (or Claude in his browser), so the robots' YouTube allowance is untouched. Robots never add to the rock playlist. Each song's lyrics are read against Heavy's line (CLAUDE.md 'No hate') before it goes in; left out on purpose: Queen 'Bohemian Rhapsody', Ozzy 'Mr. Crowley'. Open: Heavy's yes or no on Kiss, Aerosmith and Van Halen.",
+ "playlist_name": "HeavyMusix Rock: 24/7 Hard Rock Playlist",
+ "tagline": "Where every Rocker and Rock Band lives.",
+ "status": "draft, waiting for Heavy",
+ "songs": [
+  {
+   "band": "AC/DC",
+   "song": "Back in Black",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "Thunderstruck",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "Highway to Hell",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "T.N.T.",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "You Shook Me All Night Long",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "Sweet Child O' Mine",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "Welcome to the Jungle",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "Paradise City",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "November Rain",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Whole Lotta Love",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Immigrant Song",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Kashmir",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Black Dog",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Crazy Train",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Mama, I'm Coming Home",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "No More Tears",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lynyrd Skynyrd",
+   "song": "Sweet Home Alabama",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lynyrd Skynyrd",
+   "song": "Free Bird",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lynyrd Skynyrd",
+   "song": "Simple Man",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Deep Purple",
+   "song": "Smoke on the Water",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Deep Purple",
+   "song": "Highway Star",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice Cooper",
+   "song": "School's Out",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice Cooper",
+   "song": "Poison",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Aerosmith",
+   "song": "Dream On",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Aerosmith",
+   "song": "Walk This Way",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Van Halen",
+   "song": "Ain't Talkin' 'bout Love",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Van Halen",
+   "song": "You Really Got Me",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kiss",
+   "song": "Rock and Roll All Nite",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kiss",
+   "song": "Detroit Rock City",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Thin Lizzy",
+   "song": "The Boys Are Back in Town",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Thin Lizzy",
+   "song": "Jailbreak",
+   "lyrics_checked": false
+  },
+  {
+   "band": "ZZ Top",
+   "song": "La Grange",
+   "lyrics_checked": false
+  },
+  {
+   "band": "ZZ Top",
+   "song": "Sharp Dressed Man",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Scorpions",
+   "song": "Rock You Like a Hurricane",
+   "lyrics_checked": false
+  },
+  {
+   "band": "The Who",
+   "song": "Baba O'Riley",
+   "lyrics_checked": false
+  },
+  {
+   "band": "The Who",
+   "song": "Won't Get Fooled Again",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Jimi Hendrix",
+   "song": "Purple Haze",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Jimi Hendrix",
+   "song": "All Along the Watchtower",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Rainbow",
+   "song": "Long Live Rock 'n' Roll",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Steppenwolf",
+   "song": "Born to Be Wild",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Cream",
+   "song": "Sunshine of Your Love",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Heart",
+   "song": "Barracuda",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Bad Company",
+   "song": "Bad Company",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kansas",
+   "song": "Carry On Wayward Son",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Boston",
+   "song": "More Than a Feeling",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Foghat",
+   "song": "Slow Ride",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Uriah Heep",
+   "song": "Easy Livin'",
+   "lyrics_checked": false
+  }
+ ]
+}
