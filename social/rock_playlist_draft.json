@@ -2,7 +2,7 @@
  "_about": "Draft list for the HeavyMusix Rock playlist (Heavy, Dec 27, 2026: hard rock and classic rock, 'Classic like ozzy barnyard'; glam now welcome (Dec 28, 2026)). NOT on any playlist: Heavy reviews every song and adds them by hand (or Claude in his browser), so the robots' YouTube allowance is untouched. Robots never add to the rock playlist. Each song's lyrics are read against Heavy's line (CLAUDE.md 'No hate') before it goes in; left out on purpose: Queen 'Bohemian Rhapsody', Ozzy 'Mr. Crowley'. Kiss, Aerosmith and Van Halen: yes (Heavy, Dec 27, 2026).",
  "playlist_name": "HeavyMusix Rock: 24/7 Hard Rock Playlist",
  "tagline": "Where the Rockers live.",
- "status": "ranked list of 184 hard rock songs ready for Heavy's picks (Dec 28, 2026); lyrics check of all still to do; strategic order applied after picks; the first 47-song draft is kept under 'songs'",
+ "status": "ranked list of 241 hard rock songs, ready for Heavy's picks; the lyrics robot checks 40 a run; strategic order after picks; the first 47-song draft is kept under 'songs'",
  "songs": [
   {
    "band": "AC/DC",
@@ -435,15 +435,7 @@
    "song": "You Shook Me All Night Long",
    "radio_plays_2014": 138,
    "spotify_streams": 1831268944,
-   "score": 0.958,
-   "lyrics_checked": false
-  },
-  {
-   "band": "AC/DC",
-   "song": "Highway To Hell",
-   "radio_plays_2014": 92,
-   "spotify_streams": 2530272476,
-   "score": 0.957,
+   "score": 0.97,
    "lyrics_checked": false
   },
   {
@@ -451,7 +443,23 @@
    "song": "Back In Black",
    "radio_plays_2014": 97,
    "spotify_streams": 2356293990,
-   "score": 0.956,
+   "score": 0.964,
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "Highway To Hell",
+   "radio_plays_2014": 92,
+   "spotify_streams": 2530272476,
+   "score": 0.961,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "Paranoid",
+   "radio_plays_2014": 105,
+   "spotify_streams": 1805880409,
+   "score": 0.954,
    "lyrics_checked": false
   },
   {
@@ -463,18 +471,18 @@
    "lyrics_checked": false
   },
   {
-   "band": "Black Sabbath",
-   "song": "Paranoid",
-   "radio_plays_2014": 105,
-   "spotify_streams": 1805880409,
-   "score": 0.941,
-   "lyrics_checked": false
-  },
-  {
    "band": "Lynyrd Skynyrd",
    "song": "Sweet Home Alabama",
    "radio_plays_2014": 95,
    "spotify_streams": 1795235928,
+   "score": 0.942,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Queen",
+   "song": "We Will Rock You",
+   "radio_plays_2014": 89,
+   "spotify_streams": 1707743516,
    "score": 0.926,
    "lyrics_checked": false
   },
@@ -483,15 +491,30 @@
    "song": "Livin' On A Prayer",
    "radio_plays_2014": 74,
    "spotify_streams": 2488514695,
-   "score": 0.915,
+   "score": 0.92,
    "lyrics_checked": false
   },
   {
-   "band": "Queen",
-   "song": "We Will Rock You",
-   "radio_plays_2014": 89,
-   "spotify_streams": 1707743516,
-   "score": 0.906,
+   "band": "Guns N' Roses",
+   "song": "Welcome to the Jungle",
+   "radio_plays_2014": 74,
+   "spotify_streams": 1833160112,
+   "score": 0.905,
+   "lyrics_checked": false
+  },
+  {
+   "band": "ZZ Top",
+   "song": "La Grange",
+   "radio_plays_2014": 111,
+   "spotify_streams": 981696379,
+   "score": 0.904,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Linkin Park",
+   "song": "In the End",
+   "spotify_streams": 3525812992,
+   "score": 0.9,
    "lyrics_checked": false
   },
   {
@@ -510,10 +533,17 @@
   },
   {
    "band": "Guns N' Roses",
-   "song": "Welcome to the Jungle",
-   "radio_plays_2014": 74,
-   "spotify_streams": 1833160112,
-   "score": 0.894,
+   "song": "Paradise City",
+   "radio_plays_2014": 75,
+   "spotify_streams": 1567983535,
+   "score": 0.892,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Linkin Park",
+   "song": "Numb",
+   "spotify_streams": 3045242478,
+   "score": 0.892,
    "lyrics_checked": false
   },
   {
@@ -524,19 +554,64 @@
    "lyrics_checked": false
   },
   {
-   "band": "Guns N' Roses",
-   "song": "Paradise City",
-   "radio_plays_2014": 75,
-   "spotify_streams": 1567983535,
-   "score": 0.873,
+   "band": "Led Zeppelin",
+   "song": "Immigrant Song",
+   "radio_plays_2014": 87,
+   "spotify_streams": 1059858361,
+   "score": 0.883,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Sleep Theory",
+   "song": "Giving In",
+   "siriusxm_plays_week": 159,
+   "score": 0.882,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Rolling Stones",
+   "song": "Gimme Shelter",
+   "radio_plays_2014": 96,
+   "spotify_streams": 865337957,
+   "score": 0.877,
    "lyrics_checked": false
   },
   {
    "band": "ZZ Top",
-   "song": "La Grange",
-   "radio_plays_2014": 111,
-   "spotify_streams": 981696379,
+   "song": "Sharp Dressed Man",
+   "radio_plays_2014": 120,
+   "spotify_streams": 725456068,
+   "score": 0.875,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Three Days Grace",
+   "song": "Dominate",
+   "siriusxm_plays_week": 155,
    "score": 0.872,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Bon Jovi",
+   "song": "You Give Love A Bad Name",
+   "radio_plays_2014": 63,
+   "spotify_streams": 1713332089,
+   "score": 0.87,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Evanescence",
+   "song": "Bring Me To Life",
+   "spotify_streams": 2340812069,
+   "score": 0.867,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Crazy Train",
+   "radio_plays_2014": 79,
+   "spotify_streams": 1077280248,
+   "score": 0.866,
    "lyrics_checked": false
   },
   {
@@ -561,6 +636,21 @@
    "lyrics_checked": false
   },
   {
+   "band": "Nickelback",
+   "song": "How You Remind Me",
+   "spotify_streams": 1963032891,
+   "score": 0.859,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kiss",
+   "song": "Rock And Roll All Nite",
+   "radio_plays_2014": 119,
+   "spotify_streams": 645983475,
+   "score": 0.855,
+   "lyrics_checked": false
+  },
+  {
    "band": "Led Zeppelin",
    "song": "Over the Hills and Far Away",
    "radio_plays_2014": 94,
@@ -568,19 +658,11 @@
    "lyrics_checked": false
   },
   {
-   "band": "Led Zeppelin",
-   "song": "Immigrant Song",
-   "radio_plays_2014": 87,
-   "spotify_streams": 1059858361,
-   "score": 0.854,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Bon Jovi",
-   "song": "You Give Love A Bad Name",
-   "radio_plays_2014": 63,
-   "spotify_streams": 1713332089,
-   "score": 0.849,
+   "band": "Aerosmith",
+   "song": "Walk This Way",
+   "radio_plays_2014": 106,
+   "spotify_streams": 662177276,
+   "score": 0.851,
    "lyrics_checked": false
   },
   {
@@ -591,25 +673,40 @@
    "lyrics_checked": false
   },
   {
-   "band": "Ozzy Osbourne",
-   "song": "Crazy Train",
-   "radio_plays_2014": 79,
-   "spotify_streams": 1077280248,
-   "score": 0.841,
+   "band": "The Who",
+   "song": "Baba O'Riley",
+   "radio_plays_2014": 85,
+   "spotify_streams": 787741314,
+   "score": 0.845,
    "lyrics_checked": false
   },
   {
-   "band": "Rolling Stones",
-   "song": "Gimme Shelter",
-   "radio_plays_2014": 96,
-   "spotify_streams": 865337957,
-   "score": 0.841,
+   "band": "AC/DC",
+   "song": "T.N.T.",
+   "radio_plays_2014": 66,
+   "spotify_streams": 1099325260,
+   "score": 0.844,
    "lyrics_checked": false
   },
   {
    "band": "Billy Idol",
    "song": "Rebel Yell",
    "radio_plays_2014": 89,
+   "score": 0.84,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Heart",
+   "song": "Barracuda",
+   "radio_plays_2014": 113,
+   "spotify_streams": 611468245,
+   "score": 0.84,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Staind",
+   "song": "Ghosts",
+   "siriusxm_plays_week": 118,
    "score": 0.84,
    "lyrics_checked": false
   },
@@ -621,10 +718,9 @@
    "lyrics_checked": false
   },
   {
-   "band": "ZZ Top",
-   "song": "Sharp Dressed Man",
-   "radio_plays_2014": 120,
-   "spotify_streams": 725456068,
+   "band": "Papa Roach",
+   "song": "Last Resort",
+   "spotify_streams": 1710494483,
    "score": 0.829,
    "lyrics_checked": false
   },
@@ -636,18 +732,34 @@
    "lyrics_checked": false
   },
   {
-   "band": "AC/DC",
-   "song": "Dirty Deeds Done Dirt Cheap",
-   "radio_plays_2014": 85,
+   "band": "Led Zeppelin",
+   "song": "Whole Lotta Love",
+   "radio_plays_2014": 72,
+   "spotify_streams": 850476705,
+   "score": 0.824,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Linkin Park",
+   "song": "What I've Done",
+   "spotify_streams": 1613668381,
    "score": 0.823,
    "lyrics_checked": false
   },
   {
-   "band": "Kiss",
-   "song": "Rock And Roll All Nite",
-   "radio_plays_2014": 119,
-   "spotify_streams": 645983475,
-   "score": 0.814,
+   "band": "Thin Lizzy",
+   "song": "The Boys Are Back In Town",
+   "radio_plays_2014": 106,
+   "spotify_streams": 564448724,
+   "score": 0.822,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Bon Jovi",
+   "song": "Wanted Dead or Alive",
+   "radio_plays_2014": 87,
+   "spotify_streams": 627494382,
+   "score": 0.813,
    "lyrics_checked": false
   },
   {
@@ -672,19 +784,11 @@
    "lyrics_checked": false
   },
   {
-   "band": "Aerosmith",
-   "song": "Walk This Way",
-   "radio_plays_2014": 106,
-   "spotify_streams": 662177276,
+   "band": "Van Halen",
+   "song": "Panama",
+   "radio_plays_2014": 89,
+   "spotify_streams": 579547777,
    "score": 0.809,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Aerosmith",
-   "song": "Sweet Emotion",
-   "radio_plays_2014": 141,
-   "spotify_streams": 628434327,
-   "score": 0.808,
    "lyrics_checked": false
   },
   {
@@ -709,11 +813,25 @@
    "lyrics_checked": false
   },
   {
-   "band": "The Who",
-   "song": "Baba O'Riley",
-   "radio_plays_2014": 85,
-   "spotify_streams": 787741314,
-   "score": 0.806,
+   "band": "Three Days Grace",
+   "song": "I Hate Everything About You",
+   "spotify_streams": 1425651026,
+   "score": 0.807,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Nirvana",
+   "song": "Come As You Are",
+   "radio_plays_2014": 39,
+   "spotify_streams": 2277018294,
+   "score": 0.803,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Metallica",
+   "song": "Master of Puppets",
+   "spotify_streams": 1363116217,
+   "score": 0.802,
    "lyrics_checked": false
   },
   {
@@ -724,33 +842,32 @@
    "lyrics_checked": false
   },
   {
-   "band": "Heart",
-   "song": "Barracuda",
-   "radio_plays_2014": 113,
-   "spotify_streams": 611468245,
+   "band": "Evanescence",
+   "song": "Tell Me When You've Had Enough",
+   "siriusxm_plays_week": 92,
+   "score": 0.799,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Def Leppard",
+   "song": "Pour Some Sugar On Me",
+   "radio_plays_2014": 70,
+   "spotify_streams": 700858883,
+   "score": 0.796,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Skillet",
+   "song": "Monster",
+   "spotify_streams": 1244729132,
    "score": 0.793,
    "lyrics_checked": false
   },
   {
-   "band": "Foghat",
-   "song": "Slow Ride",
-   "radio_plays_2014": 77,
-   "score": 0.792,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Nirvana",
-   "song": "Come As You Are",
-   "radio_plays_2014": 39,
-   "spotify_streams": 2277018294,
-   "score": 0.792,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Rush",
-   "song": "The Spirit of Radio",
-   "radio_plays_2014": 77,
-   "score": 0.792,
+   "band": "Three Days Grace",
+   "song": "Animal I Have Become",
+   "spotify_streams": 1237426936,
+   "score": 0.791,
    "lyrics_checked": false
   },
   {
@@ -768,34 +885,46 @@
    "lyrics_checked": false
   },
   {
+   "band": "Nirvana",
+   "song": "Heart-Shaped Box",
+   "spotify_streams": 1233348460,
+   "score": 0.785,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Breaking Benjamin",
+   "song": "Something Wicked",
+   "siriusxm_plays_week": 77,
+   "score": 0.785,
+   "lyrics_checked": false
+  },
+  {
    "band": "Metallica",
    "song": "Enter Sandman",
    "radio_plays_2014": 34,
    "spotify_streams": 2335950938,
+   "score": 0.779,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Disturbed",
+   "song": "Down with the Sickness",
+   "spotify_streams": 1097678824,
+   "score": 0.771,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Foo Fighters",
+   "song": "The Pretender",
+   "spotify_streams": 1097490197,
    "score": 0.769,
    "lyrics_checked": false
   },
   {
-   "band": "Thin Lizzy",
-   "song": "The Boys Are Back In Town",
-   "radio_plays_2014": 106,
-   "spotify_streams": 564448724,
-   "score": 0.768,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Bon Jovi",
-   "song": "Wanted Dead or Alive",
-   "radio_plays_2014": 87,
-   "spotify_streams": 627494382,
+   "band": "Shinedown",
+   "song": "Young Again",
+   "siriusxm_plays_week": 73,
    "score": 0.767,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Def Leppard",
-   "song": "Foolin'",
-   "radio_plays_2014": 71,
-   "score": 0.764,
    "lyrics_checked": false
   },
   {
@@ -813,10 +942,10 @@
    "lyrics_checked": false
   },
   {
-   "band": "Van Halen",
-   "song": "Panama",
-   "radio_plays_2014": 89,
-   "spotify_streams": 579547777,
+   "band": "Scorpions",
+   "song": "Rock You Like a Hurricane",
+   "radio_plays_2014": 69,
+   "spotify_streams": 571477775,
    "score": 0.76,
    "lyrics_checked": false
   },
@@ -828,13 +957,6 @@
    "lyrics_checked": false
   },
   {
-   "band": "Metallica",
-   "song": "Master of Puppets",
-   "spotify_streams": 1363116217,
-   "score": 0.759,
-   "lyrics_checked": false
-  },
-  {
    "band": "Bachman-Turner Overdrive",
    "song": "You Ain't Seen Nothin' Yet",
    "radio_plays_2014": 69,
@@ -842,11 +964,10 @@
    "lyrics_checked": false
   },
   {
-   "band": "Def Leppard",
-   "song": "Pour Some Sugar On Me",
-   "radio_plays_2014": 70,
-   "spotify_streams": 700858883,
-   "score": 0.751,
+   "band": "Starset",
+   "song": "a n n 1 h 1 l a t 1 0 n",
+   "siriusxm_plays_week": 69,
+   "score": 0.753,
    "lyrics_checked": false
   },
   {
@@ -871,13 +992,6 @@
    "lyrics_checked": false
   },
   {
-   "band": "Nirvana",
-   "song": "Heart-Shaped Box",
-   "spotify_streams": 1233348460,
-   "score": 0.743,
-   "lyrics_checked": false
-  },
-  {
    "band": "Aerosmith",
    "song": "Come Together",
    "radio_plays_2014": 65,
@@ -899,10 +1013,38 @@
    "lyrics_checked": false
   },
   {
+   "band": "Metallica",
+   "song": "One",
+   "spotify_streams": 933807438,
+   "score": 0.739,
+   "lyrics_checked": false
+  },
+  {
    "band": "Lynyrd Skynyrd",
    "song": "What's Your Name",
    "radio_plays_2014": 64,
    "score": 0.736,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Slash",
+   "song": "Flying Blind",
+   "siriusxm_plays_week": 67,
+   "score": 0.735,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Nickelback",
+   "song": "Lift Somebody Up",
+   "siriusxm_plays_week": 67,
+   "score": 0.735,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Black Label Society",
+   "song": "Ozzy's Song",
+   "siriusxm_plays_week": 67,
+   "score": 0.735,
    "lyrics_checked": false
   },
   {
@@ -927,6 +1069,20 @@
    "lyrics_checked": false
   },
   {
+   "band": "Breaking Benjamin",
+   "song": "The Diary of Jane",
+   "spotify_streams": 896078813,
+   "score": 0.73,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Avenged Sevenfold",
+   "song": "Hail to the King",
+   "spotify_streams": 876480083,
+   "score": 0.728,
+   "lyrics_checked": false
+  },
+  {
    "band": "Nirvana",
    "song": "Smells Like Teen Spirit",
    "radio_plays_2014": 24,
@@ -942,6 +1098,37 @@
    "lyrics_checked": false
   },
   {
+   "band": "The Warning",
+   "song": "Bite My Tongue",
+   "siriusxm_plays_week": 66,
+   "score": 0.721,
+   "lyrics_checked": false
+  },
+  {
+   "band": "ZZ Top",
+   "song": "Gimme All Your Lovin'",
+   "radio_plays_2014": 86,
+   "spotify_streams": 356902553,
+   "score": 0.72,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "Iron Man",
+   "radio_plays_2014": 40,
+   "spotify_streams": 791634152,
+   "score": 0.719,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Whitesnake",
+   "song": "Here I Go Again",
+   "radio_plays_2014": 84,
+   "spotify_streams": 362155761,
+   "score": 0.718,
+   "lyrics_checked": false
+  },
+  {
    "band": "Boston",
    "song": "Rock & Roll Band",
    "radio_plays_2014": 59,
@@ -949,10 +1136,17 @@
    "lyrics_checked": false
   },
   {
-   "band": "Scorpions",
-   "song": "Rock You Like a Hurricane",
-   "radio_plays_2014": 69,
-   "spotify_streams": 571477775,
+   "band": "Alice Cooper",
+   "song": "Poison",
+   "spotify_streams": 588006967,
+   "siriusxm_plays_week": 43,
+   "score": 0.711,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Foo Fighters",
+   "song": "Best of You",
+   "spotify_streams": 846321912,
    "score": 0.711,
    "lyrics_checked": false
   },
@@ -961,6 +1155,13 @@
    "song": "Frankenstein",
    "radio_plays_2014": 58,
    "score": 0.71,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Metallica",
+   "song": "For Whom The Bell Tolls",
+   "spotify_streams": 840245168,
+   "score": 0.709,
    "lyrics_checked": false
   },
   {
@@ -985,17 +1186,18 @@
    "lyrics_checked": false
   },
   {
+   "band": "Rush",
+   "song": "The Spirit of Radio",
+   "radio_plays_2014": 77,
+   "siriusxm_plays_week": 33,
+   "score": 0.695,
+   "lyrics_checked": false
+  },
+  {
    "band": "Rick Derringer",
    "song": "Rock And Roll, Hoochie Koo",
    "radio_plays_2014": 55,
    "score": 0.693,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Nazareth",
-   "song": "Hair Of The Dog",
-   "radio_plays_2014": 53,
-   "score": 0.685,
    "lyrics_checked": false
   },
   {
@@ -1006,17 +1208,25 @@
    "lyrics_checked": false
   },
   {
-   "band": "Black Sabbath",
-   "song": "Iron Man",
-   "radio_plays_2014": 40,
-   "spotify_streams": 791634152,
-   "score": 0.681,
+   "band": "ZZ Top",
+   "song": "Tush",
+   "radio_plays_2014": 109,
+   "spotify_streams": 268174882,
+   "score": 0.685,
    "lyrics_checked": false
   },
   {
-   "band": "Metallica",
-   "song": "One",
-   "spotify_streams": 933807438,
+   "band": "Smashing Pumpkins",
+   "song": "Bullet With Butterfly Wings",
+   "spotify_streams": 648643290,
+   "siriusxm_plays_week": 36,
+   "score": 0.685,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Saliva",
+   "song": "Edge of a Knife",
+   "siriusxm_plays_week": 61,
    "score": 0.68,
    "lyrics_checked": false
   },
@@ -1028,57 +1238,10 @@
    "lyrics_checked": false
   },
   {
-   "band": "Deep Purple",
-   "song": "Smoke On The Water",
-   "radio_plays_2014": 43,
-   "spotify_streams": 719657479,
-   "score": 0.675,
-   "lyrics_checked": false
-  },
-  {
-   "band": "ZZ Top",
-   "song": "Gimme All Your Lovin'",
-   "radio_plays_2014": 86,
-   "spotify_streams": 356902553,
-   "score": 0.675,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Whitesnake",
-   "song": "Here I Go Again",
-   "radio_plays_2014": 84,
-   "spotify_streams": 362155761,
-   "score": 0.674,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Aerosmith",
-   "song": "Rag Doll",
-   "radio_plays_2014": 47,
-   "score": 0.645,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Metallica",
-   "song": "For Whom The Bell Tolls",
-   "spotify_streams": 840245168,
-   "score": 0.644,
-   "lyrics_checked": false
-  },
-  {
-   "band": "ZZ Top",
-   "song": "Tush",
-   "radio_plays_2014": 109,
-   "spotify_streams": 268174882,
-   "score": 0.642,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Mötley Crüe",
-   "song": "Kickstart My Heart",
-   "radio_plays_2014": 25,
-   "spotify_streams": 1066240339,
-   "score": 0.635,
+   "band": "Nickelback",
+   "song": "Burn It to the Ground",
+   "spotify_streams": 702156662,
+   "score": 0.676,
    "lyrics_checked": false
   },
   {
@@ -1086,7 +1249,93 @@
    "song": "No One Like You",
    "radio_plays_2014": 76,
    "spotify_streams": 315834725,
-   "score": 0.633,
+   "score": 0.675,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Iron Maiden",
+   "song": "The Trooper",
+   "spotify_streams": 668317197,
+   "score": 0.665,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Mötley Crüe",
+   "song": "Kickstart My Heart",
+   "radio_plays_2014": 25,
+   "spotify_streams": 1066240339,
+   "score": 0.662,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Evanescence",
+   "song": "Going Under",
+   "spotify_streams": 664497101,
+   "score": 0.662,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Queens of the Stone Age",
+   "song": "No One Knows",
+   "spotify_streams": 663185821,
+   "score": 0.659,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Twisted Sister",
+   "song": "We're Not Gonna Take It",
+   "radio_plays_2014": 39,
+   "spotify_streams": 568437479,
+   "siriusxm_plays_week": 36,
+   "score": 0.655,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Deep Purple",
+   "song": "Smoke On The Water",
+   "radio_plays_2014": 43,
+   "spotify_streams": 719657479,
+   "siriusxm_plays_week": 33,
+   "score": 0.652,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Seether",
+   "song": "Fake It",
+   "spotify_streams": 648624355,
+   "score": 0.651,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "War Pigs",
+   "radio_plays_2014": 38,
+   "spotify_streams": 551309100,
+   "score": 0.649,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Krokus",
+   "song": "Screaming In The Night",
+   "siriusxm_plays_week": 41,
+   "score": 0.647,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Nazareth",
+   "song": "Hair Of The Dog",
+   "radio_plays_2014": 53,
+   "siriusxm_plays_week": 33,
+   "score": 0.636,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Aerosmith",
+   "song": "Sweet Emotion",
+   "radio_plays_2014": 141,
+   "spotify_streams": 628434327,
+   "siriusxm_plays_week": 29,
+   "score": 0.634,
    "lyrics_checked": false
   },
   {
@@ -1097,10 +1346,55 @@
    "lyrics_checked": false
   },
   {
+   "band": "BulletBoys",
+   "song": "Smooth Up In Ya",
+   "siriusxm_plays_week": 39,
+   "score": 0.629,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Slaughter",
+   "song": "Up All Night",
+   "siriusxm_plays_week": 39,
+   "score": 0.629,
+   "lyrics_checked": false
+  },
+  {
    "band": "Alice in Chains",
-   "song": "Man in the Box",
-   "spotify_streams": 744959349,
-   "score": 0.612,
+   "song": "Would?",
+   "spotify_streams": 610582072,
+   "score": 0.626,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Creed",
+   "song": "Higher",
+   "spotify_streams": 601200822,
+   "score": 0.624,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Foo Fighters",
+   "song": "Everlong",
+   "spotify_streams": 1942227855,
+   "siriusxm_plays_week": 30,
+   "score": 0.619,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Quiet Riot",
+   "song": "Cum On Feel the Noize",
+   "radio_plays_2014": 29,
+   "spotify_streams": 495340343,
+   "siriusxm_plays_week": 38,
+   "score": 0.616,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Aerosmith",
+   "song": "Dude (Looks Like a Lady)",
+   "radio_plays_2014": 42,
+   "score": 0.611,
    "lyrics_checked": false
   },
   {
@@ -1111,14 +1405,6 @@
    "lyrics_checked": false
   },
   {
-   "band": "Twisted Sister",
-   "song": "We're Not Gonna Take It",
-   "radio_plays_2014": 39,
-   "spotify_streams": 568437479,
-   "score": 0.609,
-   "lyrics_checked": false
-  },
-  {
    "band": "Joe Walsh",
    "song": "All Night Long",
    "radio_plays_2014": 41,
@@ -1126,33 +1412,45 @@
    "lyrics_checked": false
   },
   {
-   "band": "Black Sabbath",
-   "song": "War Pigs",
-   "radio_plays_2014": 38,
-   "spotify_streams": 551309100,
-   "score": 0.594,
+   "band": "FireHouse",
+   "song": "Don't Treat Me Bad",
+   "siriusxm_plays_week": 37,
+   "score": 0.602,
    "lyrics_checked": false
   },
   {
-   "band": "Sammy Hagar",
-   "song": "I Can't Drive 55",
-   "radio_plays_2014": 40,
-   "score": 0.593,
+   "band": "Bush",
+   "song": "Everything Zen",
+   "siriusxm_plays_week": 37,
+   "score": 0.602,
    "lyrics_checked": false
   },
   {
-   "band": "Def Leppard",
-   "song": "Photograph",
-   "radio_plays_2014": 88,
-   "spotify_streams": 236673504,
-   "score": 0.59,
+   "band": "Avenged Sevenfold",
+   "song": "Nightmare",
+   "spotify_streams": 553120655,
+   "score": 0.599,
    "lyrics_checked": false
   },
   {
-   "band": "Iron Maiden",
-   "song": "The Trooper",
-   "spotify_streams": 668317197,
-   "score": 0.586,
+   "band": "Disturbed",
+   "song": "Stricken",
+   "spotify_streams": 542320907,
+   "score": 0.591,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Skillet",
+   "song": "Feel Invincible",
+   "spotify_streams": 539022071,
+   "score": 0.588,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Creed",
+   "song": "My Sacrifice",
+   "spotify_streams": 524766821,
+   "score": 0.585,
    "lyrics_checked": false
   },
   {
@@ -1163,6 +1461,44 @@
    "lyrics_checked": false
   },
   {
+   "band": "Foghat",
+   "song": "Slow Ride",
+   "radio_plays_2014": 77,
+   "siriusxm_plays_week": 30,
+   "score": 0.583,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Faster Pussycat",
+   "song": "House Of Pain",
+   "siriusxm_plays_week": 36,
+   "score": 0.579,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Smashing Pumpkins",
+   "song": "Zero",
+   "siriusxm_plays_week": 36,
+   "score": 0.579,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Iron Maiden",
+   "song": "Run To The Hills",
+   "radio_plays_2014": 27,
+   "spotify_streams": 505175945,
+   "score": 0.576,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Autograph",
+   "song": "Turn Up the Radio",
+   "radio_plays_2014": 21,
+   "siriusxm_plays_week": 43,
+   "score": 0.568,
+   "lyrics_checked": false
+  },
+  {
    "band": "George Thorogood",
    "song": "Who Do You Love",
    "radio_plays_2014": 37,
@@ -1170,11 +1506,55 @@
    "lyrics_checked": false
   },
   {
-   "band": "Stone Temple Pilots",
-   "song": "Plush",
-   "radio_plays_2014": 33,
-   "spotify_streams": 488136476,
-   "score": 0.554,
+   "band": "Audioslave",
+   "song": "Show Me How to Live",
+   "spotify_streams": 490339862,
+   "score": 0.566,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Chevelle",
+   "song": "The Red",
+   "spotify_streams": 481297868,
+   "score": 0.561,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lynyrd Skynyrd",
+   "song": "Gimme Three Steps",
+   "radio_plays_2014": 47,
+   "spotify_streams": 270994205,
+   "score": 0.56,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Pearl Jam",
+   "song": "Even Flow",
+   "radio_plays_2014": 16,
+   "spotify_streams": 972755853,
+   "score": 0.559,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Twisted Sister",
+   "song": "I Wanna Rock",
+   "spotify_streams": 355819249,
+   "siriusxm_plays_week": 35,
+   "score": 0.557,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Starset",
+   "song": "My Demons",
+   "spotify_streams": 477189906,
+   "score": 0.555,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Iron Maiden",
+   "song": "Fear of the Dark",
+   "spotify_streams": 475407048,
+   "score": 0.553,
    "lyrics_checked": false
   },
   {
@@ -1192,17 +1572,16 @@
    "lyrics_checked": false
   },
   {
-   "band": "Soundgarden",
-   "song": "Black Hole Sun",
-   "radio_plays_2014": 16,
-   "spotify_streams": 1165083116,
-   "score": 0.55,
+   "band": "Five Finger Death Punch",
+   "song": "Bad Company",
+   "spotify_streams": 474857252,
+   "score": 0.547,
    "lyrics_checked": false
   },
   {
-   "band": "Alice in Chains",
-   "song": "Would?",
-   "spotify_streams": 610582072,
+   "band": "Volbeat",
+   "song": "Still Counting",
+   "spotify_streams": 448773045,
    "score": 0.539,
    "lyrics_checked": false
   },
@@ -1214,26 +1593,53 @@
    "lyrics_checked": false
   },
   {
-   "band": "Alice Cooper",
-   "song": "Poison",
-   "spotify_streams": 588006967,
-   "score": 0.534,
+   "band": "Queensrÿche",
+   "song": "Jet City Woman",
+   "siriusxm_plays_week": 35,
+   "score": 0.537,
    "lyrics_checked": false
   },
   {
    "band": "Quiet Riot",
-   "song": "Cum On Feel the Noize",
-   "radio_plays_2014": 29,
-   "spotify_streams": 495340343,
+   "song": "Mama Weer All Crazee Now",
+   "siriusxm_plays_week": 35,
+   "score": 0.537,
+   "lyrics_checked": false
+  },
+  {
+   "band": "David Lee Roth",
+   "song": "A Lil' Ain't Enough",
+   "siriusxm_plays_week": 35,
+   "score": 0.537,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Soundgarden",
+   "song": "The Day I Tried To Live",
+   "siriusxm_plays_week": 35,
+   "score": 0.537,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Skillet",
+   "song": "Awake and Alive",
+   "spotify_streams": 445381794,
+   "score": 0.536,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice Cooper",
+   "song": "School's Out",
+   "radio_plays_2014": 44,
+   "spotify_streams": 245837313,
    "score": 0.531,
    "lyrics_checked": false
   },
   {
-   "band": "Pearl Jam",
-   "song": "Even Flow",
-   "radio_plays_2014": 16,
-   "spotify_streams": 972755853,
-   "score": 0.527,
+   "band": "Papa Roach",
+   "song": "Scars",
+   "spotify_streams": 436128476,
+   "score": 0.528,
    "lyrics_checked": false
   },
   {
@@ -1244,27 +1650,86 @@
    "lyrics_checked": false
   },
   {
-   "band": "Iron Maiden",
-   "song": "Run To The Hills",
+   "band": "Ted Nugent",
+   "song": "Stranglehold",
+   "radio_plays_2014": 33,
+   "score": 0.526,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Mötley Crüe",
+   "song": "Girls, Girls, Girls",
+   "radio_plays_2014": 25,
+   "spotify_streams": 417218233,
+   "score": 0.525,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Avenged Sevenfold",
+   "song": "Afterlife",
+   "spotify_streams": 435149727,
+   "score": 0.525,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Godsmack",
+   "song": "I Stand Alone",
+   "spotify_streams": 430004602,
+   "score": 0.522,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Stone Temple Pilots",
+   "song": "Plush",
+   "radio_plays_2014": 33,
+   "spotify_streams": 488136476,
+   "siriusxm_plays_week": 31,
+   "score": 0.521,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Def Leppard",
+   "song": "Photograph",
+   "radio_plays_2014": 88,
+   "spotify_streams": 236673504,
+   "siriusxm_plays_week": 30,
+   "score": 0.519,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kiss",
+   "song": "Detroit Rock City",
    "radio_plays_2014": 27,
-   "spotify_streams": 505175945,
-   "score": 0.523,
+   "spotify_streams": 350017634,
+   "score": 0.509,
    "lyrics_checked": false
   },
   {
-   "band": "Lynyrd Skynyrd",
-   "song": "Gimme Three Steps",
-   "radio_plays_2014": 47,
-   "spotify_streams": 270994205,
-   "score": 0.515,
+   "band": "Five Finger Death Punch",
+   "song": "Jekyll and Hyde",
+   "spotify_streams": 407484136,
+   "score": 0.503,
    "lyrics_checked": false
   },
   {
-   "band": "Alice Cooper",
-   "song": "School's Out",
-   "radio_plays_2014": 44,
-   "spotify_streams": 245837313,
-   "score": 0.49,
+   "band": "Breaking Benjamin",
+   "song": "I Will Not Bow",
+   "spotify_streams": 406434859,
+   "score": 0.501,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Saliva",
+   "song": "Click Click Boom",
+   "spotify_streams": 381827464,
+   "score": 0.495,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Judas Priest",
+   "song": "Breaking the Law",
+   "spotify_streams": 377781978,
+   "score": 0.492,
    "lyrics_checked": false
   },
   {
@@ -1275,11 +1740,46 @@
    "lyrics_checked": false
   },
   {
-   "band": "Pearl Jam",
-   "song": "Alive",
-   "radio_plays_2014": 16,
-   "spotify_streams": 757238418,
+   "band": "Alice in Chains",
+   "song": "Them Bones",
+   "spotify_streams": 307753815,
+   "siriusxm_plays_week": 33,
    "score": 0.489,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Rainbow",
+   "song": "Man On The Silver Mountain",
+   "siriusxm_plays_week": 34,
+   "score": 0.487,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Quiet Riot",
+   "song": "Bang Your Head (Metal Health)",
+   "siriusxm_plays_week": 34,
+   "score": 0.487,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Winger",
+   "song": "Easy Come Easy Go",
+   "siriusxm_plays_week": 34,
+   "score": 0.487,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Tesla",
+   "song": "Hang Tough",
+   "siriusxm_plays_week": 34,
+   "score": 0.487,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Queens of the Stone Age",
+   "song": "Go With The Flow",
+   "spotify_streams": 363834115,
+   "score": 0.481,
    "lyrics_checked": false
   },
   {
@@ -1290,19 +1790,25 @@
    "lyrics_checked": false
   },
   {
-   "band": "Ratt",
-   "song": "Round and Round",
-   "radio_plays_2014": 48,
-   "spotify_streams": 219283926,
-   "score": 0.478,
+   "band": "Seether",
+   "song": "Remedy",
+   "spotify_streams": 363166235,
+   "score": 0.479,
    "lyrics_checked": false
   },
   {
-   "band": "Mötley Crüe",
-   "song": "Girls, Girls, Girls",
-   "radio_plays_2014": 25,
-   "spotify_streams": 417218233,
-   "score": 0.475,
+   "band": "Sick Puppies",
+   "song": "You're Going Down",
+   "spotify_streams": 360718696,
+   "score": 0.473,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Sammy Hagar",
+   "song": "I Can't Drive 55",
+   "radio_plays_2014": 40,
+   "siriusxm_plays_week": 30,
+   "score": 0.472,
    "lyrics_checked": false
   },
   {
@@ -1313,11 +1819,18 @@
    "lyrics_checked": false
   },
   {
-   "band": "Kiss",
-   "song": "Detroit Rock City",
-   "radio_plays_2014": 27,
-   "spotify_streams": 350017634,
-   "score": 0.465,
+   "band": "Mountain",
+   "song": "Mississippi Queen",
+   "radio_plays_2014": 25,
+   "siriusxm_plays_week": 32,
+   "score": 0.462,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Shinedown",
+   "song": "Sound of Madness",
+   "spotify_streams": 355368475,
+   "score": 0.462,
    "lyrics_checked": false
   },
   {
@@ -1328,10 +1841,33 @@
    "lyrics_checked": false
   },
   {
-   "band": "Iron Maiden",
-   "song": "Fear of the Dark",
-   "spotify_streams": 475407048,
+   "band": "Greta Van Fleet",
+   "song": "Highway Tune",
+   "spotify_streams": 351068457,
    "score": 0.46,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Krokus",
+   "song": "Ballroom Blitz",
+   "siriusxm_plays_week": 33,
+   "score": 0.459,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Skid Row",
+   "song": "18 And Life",
+   "radio_plays_2014": 17,
+   "spotify_streams": 425508831,
+   "score": 0.45,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Pearl Jam",
+   "song": "Jeremy",
+   "radio_plays_2014": 16,
+   "spotify_streams": 463600373,
+   "score": 0.448,
    "lyrics_checked": false
   },
   {
@@ -1346,6 +1882,30 @@
    "song": "Fool For The City",
    "radio_plays_2014": 26,
    "score": 0.447,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ratt",
+   "song": "Round and Round",
+   "radio_plays_2014": 48,
+   "spotify_streams": 219283926,
+   "siriusxm_plays_week": 30,
+   "score": 0.445,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Disturbed",
+   "song": "Indestructible",
+   "spotify_streams": 335300308,
+   "score": 0.443,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Bush",
+   "song": "Comedown",
+   "spotify_streams": 151545199,
+   "siriusxm_plays_week": 36,
+   "score": 0.443,
    "lyrics_checked": false
   },
   {
@@ -1370,13 +1930,6 @@
    "lyrics_checked": false
   },
   {
-   "band": "Mountain",
-   "song": "Mississippi Queen",
-   "radio_plays_2014": 25,
-   "score": 0.432,
-   "lyrics_checked": false
-  },
-  {
    "band": "Sweet",
    "song": "Ballroom Blitz",
    "radio_plays_2014": 25,
@@ -1384,17 +1937,35 @@
    "lyrics_checked": false
   },
   {
-   "band": "Alice in Chains",
-   "song": "Rooster",
-   "spotify_streams": 423369849,
-   "score": 0.429,
+   "band": "Royal Blood",
+   "song": "Figure It Out",
+   "spotify_streams": 324954813,
+   "score": 0.432,
    "lyrics_checked": false
   },
   {
-   "band": "Judas Priest",
-   "song": "Breaking the Law",
-   "spotify_streams": 377781978,
-   "score": 0.419,
+   "band": "Poison",
+   "song": "Nothin' But A Good Time",
+   "radio_plays_2014": 21,
+   "spotify_streams": 299528372,
+   "score": 0.426,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Soundgarden",
+   "song": "Spoonman",
+   "spotify_streams": 274591054,
+   "siriusxm_plays_week": 32,
+   "score": 0.426,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice Cooper",
+   "song": "No More Mr. Nice Guy",
+   "radio_plays_2014": 39,
+   "spotify_streams": 97299443,
+   "siriusxm_plays_week": 32,
+   "score": 0.416,
    "lyrics_checked": false
   },
   {
@@ -1412,50 +1983,128 @@
    "lyrics_checked": false
   },
   {
-   "band": "Skid Row",
-   "song": "18 And Life",
-   "radio_plays_2014": 17,
-   "spotify_streams": 425508831,
-   "score": 0.402,
+   "band": "Five Finger Death Punch",
+   "song": "Wash It All Away",
+   "spotify_streams": 302089025,
+   "score": 0.408,
    "lyrics_checked": false
   },
   {
-   "band": "Pearl Jam",
-   "song": "Jeremy",
+   "band": "Soundgarden",
+   "song": "Black Hole Sun",
    "radio_plays_2014": 16,
-   "spotify_streams": 463600373,
-   "score": 0.396,
+   "spotify_streams": 1165083116,
+   "siriusxm_plays_week": 27,
+   "score": 0.404,
    "lyrics_checked": false
   },
   {
-   "band": "Dio",
-   "song": "Rainbow In the Dark",
-   "radio_plays_2014": 22,
-   "spotify_streams": 299219786,
-   "score": 0.384,
+   "band": "Seether",
+   "song": "Fine Again",
+   "spotify_streams": 296347417,
+   "score": 0.399,
    "lyrics_checked": false
   },
   {
-   "band": "Twisted Sister",
-   "song": "I Wanna Rock",
-   "spotify_streams": 355819249,
-   "score": 0.382,
+   "band": "Blue Oyster Cult",
+   "song": "Burning For You",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
    "lyrics_checked": false
   },
   {
-   "band": "Deep Purple",
-   "song": "Highway Star",
-   "radio_plays_2014": 22,
-   "spotify_streams": 290267057,
-   "score": 0.381,
+   "band": "Jackyl",
+   "song": "Down On Me",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
    "lyrics_checked": false
   },
   {
-   "band": "Poison",
-   "song": "Nothin' But A Good Time",
-   "radio_plays_2014": 21,
-   "spotify_streams": 299528372,
-   "score": 0.378,
+   "band": "Scorpions",
+   "song": "I'm Leaving You",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Ratt",
+   "song": "Slip Of The Lip",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Night Ranger",
+   "song": "(You Can Still) Rock In America",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice in Chains",
+   "song": "I Stay Away",
+   "siriusxm_plays_week": 32,
+   "score": 0.399,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Judas Priest",
+   "song": "Living After Midnight",
+   "radio_plays_2014": 32,
+   "spotify_streams": 140342205,
+   "score": 0.398,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Halestorm",
+   "song": "I Miss the Misery",
+   "spotify_streams": 294448559,
+   "score": 0.397,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Chevelle",
+   "song": "Send the Pain Below",
+   "spotify_streams": 291712549,
+   "score": 0.394,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Judas Priest",
+   "song": "You've Got Another Thing Comin'",
+   "radio_plays_2014": 26,
+   "spotify_streams": 190706540,
+   "score": 0.393,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lita Ford",
+   "song": "Kiss Me Deadly",
+   "spotify_streams": 43474610,
+   "siriusxm_plays_week": 46,
+   "score": 0.391,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Volbeat",
+   "song": "Lola Montez",
+   "spotify_streams": 290832581,
+   "score": 0.391,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Damn Yankees",
+   "song": "High Enough",
+   "spotify_streams": 81574355,
+   "siriusxm_plays_week": 37,
+   "score": 0.389,
+   "lyrics_checked": false
+  },
+  {
+   "band": "Volbeat",
+   "song": "The Devil's Bleeding Crown",
+   "spotify_streams": 289474697,
+   "score": 0.383,
    "lyrics_checked": false
   },
   {
@@ -1473,312 +2122,88 @@
    "lyrics_checked": false
   },
   {
-   "band": "Alice Cooper",
-   "song": "No More Mr. Nice Guy",
-   "radio_plays_2014": 39,
-   "spotify_streams": 97299443,
-   "score": 0.362,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Judas Priest",
-   "song": "Living After Midnight",
-   "radio_plays_2014": 32,
-   "spotify_streams": 140342205,
-   "score": 0.362,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Dio",
-   "song": "Holy Diver",
-   "spotify_streams": 316456250,
-   "score": 0.356,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Judas Priest",
-   "song": "You've Got Another Thing Comin'",
-   "radio_plays_2014": 26,
-   "spotify_streams": 190706540,
-   "score": 0.353,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Montrose",
-   "song": "Rock Candy",
-   "radio_plays_2014": 19,
-   "score": 0.327,
-   "lyrics_checked": false
-  },
-  {
-   "band": "UFO",
-   "song": "Too Hot To Handle",
-   "radio_plays_2014": 19,
-   "score": 0.327,
-   "lyrics_checked": false
-  },
-  {
-   "band": ".38 Special",
-   "song": "Rockin' Into the Night",
-   "radio_plays_2014": 18,
-   "score": 0.313,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Queensryche",
-   "song": "Eyes Of A Stranger",
-   "radio_plays_2014": 18,
-   "score": 0.313,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Skid Row",
-   "song": "Youth Gone Wild",
+   "band": "Deep Purple",
+   "song": "Space Truckin'",
    "radio_plays_2014": 22,
-   "spotify_streams": 169805267,
-   "score": 0.306,
+   "score": 0.377,
    "lyrics_checked": false
   },
   {
-   "band": "Blackfoot",
-   "song": "Highway Song",
-   "radio_plays_2014": 17,
-   "score": 0.289,
+   "band": "The Cult",
+   "song": "She Sells Sanctuary",
+   "spotify_streams": 284469541,
+   "score": 0.375,
    "lyrics_checked": false
   },
   {
-   "band": "Soundgarden",
-   "song": "Spoonman",
-   "spotify_streams": 274591054,
-   "score": 0.288,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Ozzy Osbourne",
-   "song": "No More Tears",
-   "radio_plays_2014": 8,
-   "spotify_streams": 475311224,
-   "score": 0.278,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Joan Jett",
-   "song": "I Hate Myself For Loving You",
+   "band": "Pearl Jam",
+   "song": "Alive",
    "radio_plays_2014": 16,
-   "score": 0.262,
+   "spotify_streams": 757238418,
+   "siriusxm_plays_week": 27,
+   "score": 0.372,
    "lyrics_checked": false
   },
   {
-   "band": "Scorpions",
-   "song": "The Zoo",
-   "radio_plays_2014": 16,
-   "score": 0.262,
+   "band": "Dokken",
+   "song": "Breaking The Chains",
+   "spotify_streams": 46808777,
+   "siriusxm_plays_week": 40,
+   "score": 0.372,
    "lyrics_checked": false
   },
   {
-   "band": "Sweet",
-   "song": "Fox On The Run",
-   "radio_plays_2014": 16,
-   "score": 0.262,
+   "band": "Tool",
+   "song": "Schism",
+   "spotify_streams": 279934301,
+   "score": 0.372,
    "lyrics_checked": false
   },
   {
-   "band": "Sammy Hagar",
-   "song": "There's Only One Way to Rock",
-   "radio_plays_2014": 15,
-   "score": 0.241,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Tesla",
-   "song": "Signs",
-   "radio_plays_2014": 15,
-   "score": 0.241,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Kiss",
-   "song": "Heaven's On Fire",
-   "spotify_streams": 240361690,
-   "score": 0.23,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Whitesnake",
-   "song": "Still of the Night",
-   "radio_plays_2014": 14,
-   "spotify_streams": 147083314,
-   "score": 0.207,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Bachman-Turner Overdrive",
-   "song": "Let It Ride",
-   "radio_plays_2014": 13,
-   "score": 0.194,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Cream",
-   "song": "Badge",
-   "radio_plays_2014": 13,
-   "score": 0.194,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Dio",
-   "song": "The Last In Line",
-   "radio_plays_2014": 18,
-   "spotify_streams": 76307086,
-   "score": 0.191,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Thin Lizzy",
-   "song": "Jailbreak",
-   "radio_plays_2014": 16,
-   "spotify_streams": 84880486,
-   "score": 0.175,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Great White",
-   "song": "Once Bitten, Twice Shy",
-   "radio_plays_2014": 12,
-   "score": 0.171,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Poison",
-   "song": "Talk Dirty To Me",
-   "spotify_streams": 163623732,
-   "score": 0.162,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Soundgarden",
-   "song": "Outshined",
-   "spotify_streams": 148181509,
-   "score": 0.157,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Kiss",
-   "song": "Lick It Up",
-   "spotify_streams": 146457303,
-   "score": 0.141,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Stone Temple Pilots",
-   "song": "Sex Type Thing",
-   "spotify_streams": 139556187,
-   "score": 0.131,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Sammy Hagar",
-   "song": "Heavy Metal",
-   "radio_plays_2014": 10,
-   "score": 0.114,
-   "lyrics_checked": false
-  },
-  {
-   "band": "The Black Crowes",
-   "song": "Twice As Hard",
-   "radio_plays_2014": 10,
-   "score": 0.114,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Poison",
-   "song": "Unskinny Bop",
-   "spotify_streams": 114606508,
-   "score": 0.105,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Thin Lizzy",
-   "song": "Whiskey In The Jar",
-   "spotify_streams": 109873174,
-   "score": 0.089,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Quiet Riot",
-   "song": "Metal Health (Bang Your Head)",
-   "spotify_streams": 109704564,
-   "score": 0.084,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Blue Oyster Cult",
-   "song": "Godzilla",
-   "radio_plays_2014": 9,
-   "score": 0.069,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Ratt",
-   "song": "Way Cool Jr.",
-   "radio_plays_2014": 9,
-   "score": 0.069,
+   "band": "The Cult",
+   "song": "Fire Woman",
+   "spotify_streams": 91774526,
+   "siriusxm_plays_week": 35,
+   "score": 0.37,
    "lyrics_checked": false
   },
   {
    "band": "Ratt",
    "song": "Lay It Down",
    "spotify_streams": 88901486,
-   "score": 0.058,
+   "siriusxm_plays_week": 35,
+   "score": 0.364,
    "lyrics_checked": false
   },
   {
-   "band": "Cinderella",
-   "song": "Gypsy Road",
-   "spotify_streams": 84367936,
-   "score": 0.047,
+   "band": "Damn Yankees",
+   "song": "Coming of Age",
+   "spotify_streams": 14807563,
+   "siriusxm_plays_week": 42,
+   "score": 0.364,
    "lyrics_checked": false
   },
   {
-   "band": "Cheap Trick",
-   "song": "Ain't That a Shame",
-   "radio_plays_2014": 8,
-   "score": 0.045,
+   "band": "Dokken",
+   "song": "Into The Fire",
+   "spotify_streams": 16572972,
+   "siriusxm_plays_week": 41,
+   "score": 0.363,
    "lyrics_checked": false
   },
   {
-   "band": "Heart",
-   "song": "Even It Up",
-   "radio_plays_2014": 8,
-   "score": 0.045,
+   "band": "Tool",
+   "song": "Forty Six & 2",
+   "spotify_streams": 269094079,
+   "score": 0.361,
    "lyrics_checked": false
   },
   {
-   "band": "Pat Benatar",
-   "song": "Shadows Of The Night",
-   "radio_plays_2014": 8,
-   "score": 0.045,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Skid Row",
-   "song": "In a Darkened Room",
-   "spotify_streams": 83506950,
-   "score": 0.042,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Cinderella",
-   "song": "Shake Me",
-   "spotify_streams": 53679649,
-   "score": 0.021,
-   "lyrics_checked": false
-  },
-  {
-   "band": "Twisted Sister",
-   "song": "The Kids Are Back",
-   "spotify_streams": 52522671,
-   "score": 0.01,
+   "band": "Extreme",
+   "song": "Hole Hearted",
+   "spotify_streams": 30434923,
+   "siriusxm_plays_week": 39,
+   "score": 0.36,
    "lyrics_checked": false
   }
  ],
@@ -1788,7 +2213,8 @@
    "song": "Dream On",
    "radio_plays_2014": 142,
    "spotify_streams": 1759048540,
-   "score": 0.945,
+   "siriusxm_plays_week": 27,
+   "score": 0.661,
    "lyrics_checked": false
   },
   {
@@ -1796,7 +2222,7 @@
    "song": "More Than a Feeling",
    "radio_plays_2014": 134,
    "spotify_streams": 1258480113,
-   "score": 0.916,
+   "score": 0.94,
    "lyrics_checked": false
   },
   {
@@ -1804,7 +2230,7 @@
    "song": "November Rain",
    "radio_plays_2014": 13,
    "spotify_streams": 1501457629,
-   "score": 0.541,
+   "score": 0.56,
    "lyrics_checked": false
   },
   {
@@ -1812,7 +2238,7 @@
    "song": "Stairway to Heaven",
    "radio_plays_2014": 79,
    "spotify_streams": 1428222344,
-   "score": 0.87,
+   "score": 0.892,
    "lyrics_checked": false
   },
   {
@@ -1820,7 +2246,7 @@
    "song": "Free Bird",
    "radio_plays_2014": 75,
    "spotify_streams": 1018238105,
-   "score": 0.826,
+   "score": 0.856,
    "lyrics_checked": false
   },
   {
@@ -1828,7 +2254,7 @@
    "song": "Simple Man",
    "radio_plays_2014": 47,
    "spotify_streams": 839146667,
-   "score": 0.713,
+   "score": 0.75,
    "lyrics_checked": false
   },
   {
@@ -1836,7 +2262,7 @@
    "song": "Bohemian Rhapsody",
    "radio_plays_2014": 119,
    "spotify_streams": 3377260352,
-   "score": 0.995,
+   "score": 0.993,
    "lyrics_checked": false
   },
   {
@@ -1844,7 +2270,7 @@
    "song": "Paint It Black",
    "radio_plays_2014": 58,
    "spotify_streams": 1834215111,
-   "score": 0.86,
+   "score": 0.869,
    "lyrics_checked": false
   },
   {
@@ -1852,7 +2278,7 @@
    "song": "Sympathy For The Devil",
    "radio_plays_2014": 81,
    "spotify_streams": 778916717,
-   "score": 0.792,
+   "score": 0.832,
    "lyrics_checked": false
   },
   {
@@ -1860,7 +2286,7 @@
    "song": "Interstate Love Song",
    "radio_plays_2014": 23,
    "spotify_streams": 636053272,
-   "score": 0.534,
+   "score": 0.578,
    "lyrics_checked": false
   },
   {
@@ -1868,10 +2294,10 @@
    "song": "Jump",
    "radio_plays_2014": 72,
    "spotify_streams": 1225312025,
-   "score": 0.837,
+   "score": 0.862,
    "lyrics_checked": false
   }
  ],
  "soft_left_out_count": 87,
- "ranking": "How 'ranked' was built (Heavy, Dec 28, 2026: \"these are example bands not limited to so we need the top songs played on radio and streaming\", \"Nothing soft. We are hard rock\", \"Look everywhere what people listen too\"): radio = plays on 25 US classic rock stations in one week (FiveThirtyEight dataset, June 2014); streaming = all-time Spotify streams per song (kworb.net, Dec 2026, 40 bands); score = the average of each song's percentile in the two sources (one source only counts 90%). Soft rock artists, ballads and pop songs are left out; big epic songs that start quiet are in 'your_call' for Heavy. At most 4 songs per band for the biggest bands, 3 for the rest. Block list applies. SiriusXM's Ozzy's Boneyard, Hair Nation and Lithium most-heard lists arrive in rotator/scout_feed.json 'rock_xm' every Saturday and are added as a third source. Every song still needs the lyrics check and Heavy's pick; then the strategic order is applied. Current hard rock (Heavy, Dec 28, 2026: \"Hard rock is also current rock\"): SiriusXM Octane joins the Saturday feed, and today's top streamed hard rock bands get added in the next ranking pass, with room kept for signed unsigned rock bands."
+ "ranking": "How 'ranked' was built (Heavy, Dec 28, 2026: \"these are example bands not limited to so we need the top songs played on radio and streaming\", \"Nothing soft. We are hard rock\", \"Look everywhere what people listen too\"): radio = plays on 25 US classic rock stations in one week (FiveThirtyEight dataset, June 2014); streaming = all-time Spotify streams per song (kworb.net, Dec 2026, 40 bands); score = the average of each song's percentile in the two sources (one source only counts 90%). Soft rock artists, ballads and pop songs are left out; big epic songs that start quiet are in 'your_call' for Heavy. At most 4 songs per band for the biggest bands, 3 for the rest. Block list applies. SiriusXM's Ozzy's Boneyard, Hair Nation and Lithium most-heard lists arrive in rotator/scout_feed.json 'rock_xm' every Saturday and are added as a third source. Every song still needs the lyrics check and Heavy's pick; then the strategic order is applied. Dec 28, 2026 evening, second pass: three sources now (classic rock radio 2014, Spotify all-time streams for 89 classic and current bands, SiriusXM's most-heard this week on Ozzy's Boneyard, Hair Nation, Lithium and Octane); current hard rock added (Heavy: \"Hard rock is also current rock\"); Ted Nugent in (Heavy: \"yes\"); Faith No More, Rage Against the Machine and Green Day left out; metalcore from Octane belongs to the metal side, not here; capped at 250 songs; Winger's 'Seventeen' left out (about an underage girl)."
 }
