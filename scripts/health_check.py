@@ -568,6 +568,48 @@ try:
 except Exception as e:
     problems.append(f"Could not check the site's security certificate ({e}).")
 
+# 9f. Dec 28, 2026 decisions (Heavy: "Make sure you have audits to check and fix like everything else").
+try:
+    _rk = []
+    _cat = json.load(open("show/catalog.json", encoding="utf-8"))
+    _metal = {str(x.get("n", "")).strip().lower() for x in _cat if x.get("n")}
+    _dr = json.load(open("social/rock_playlist_draft.json", encoding="utf-8"))
+    _rockbands = {e["band"].strip().lower() for k in ("ranked", "your_call", "candidates", "songs") for e in _dr.get(k, []) if isinstance(e, dict) and e.get("band")}
+    # (a) Metal is metal and rock is rock: a metal-radio band is never cleared for the rock playlist ...
+    _both = sorted({e["band"] for e in _dr.get("ranked", []) + [x for x in _dr.get("your_call", []) if x.get("in")]
+                    if e.get("band", "").strip().lower() in _metal and not e.get("cut")})
+    if _both:
+        _rk.append("metal-radio bands not cut from the rock playlist draft (" + ", ".join(_both[:8]) + "); mark them \"cut\" with the reason")
+    # ... and a rock-only band never reaches the metal radio (crossover bands share news and shows only)
+    _cross = {b.lower() for b in json.load(open("social/crossover.json", encoding="utf-8"))["crossover"]["bands"]}
+    _onmetal = sorted(b for b in _rockbands if b in _metal and b not in _cross)
+    if _onmetal:
+        _rk.append("rock bands on the metal radio (" + ", ".join(_onmetal[:8]) + "): take them off (rotator/remove_queue.json) unless Heavy made them crossover")
+    # (b) The rock robot runs daily once it is set up
+    _log = json.load(open("social/rock_playlist_log.json", encoding="utf-8")) if os.path.exists("social/rock_playlist_log.json") else {"runs": []}
+    if _dr.get("picks_done") and _dr.get("playlist_id"):
+        _last = (_log.get("runs") or [{}])[0].get("date", "")
+        if _last < (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"):
+            _rk.append(f"the rock playlist robot last ran {_last or 'never'} (rock-playlist.yml; check the YT_ROCK_TOKEN secret)")
+    # (c) Held pages stay off the site until Heavy says go
+    _held = [f for f in ("royalty-check.html", "band-welcome.html", "band-form-help.html") if os.path.exists(f)]
+    if _held:
+        _rk.append("held pages are on the live site: " + ", ".join(_held) + " (take them off; they live on their held branches)")
+    # (d) Rock venue notes (Sphere and other main venues) wait for the rock page
+    _mo = json.load(open("social/media_outreach.json", encoding="utf-8"))
+    if not os.path.exists("rock.html") and any(v.get("status") == "sent" for v in _mo.get("rock_venue_queue", [])):
+        _rk.append("a rock venue note went out before heavymusix.com/rock is live")
+    # (e) Crossover bands are never on the block list
+    _nh = {b.lower() for b in json.load(open("rotator/not_here.json", encoding="utf-8")).get("bands", [])}
+    if _cross & _nh:
+        _rk.append("crossover bands on the block list: " + ", ".join(sorted(_cross & _nh)))
+    if _rk:
+        problems.append("Metal and rock rules (Dec 28): " + "; ".join(_rk) + ".")
+    else:
+        notes.append(f"Metal and rock rules hold ({len(_cross)} crossover bands; rock picks {'in' if _dr.get('picks_done') else 'waiting for Heavy'}).")
+except Exception as e:
+    problems.append(f"The metal and rock rules check could not run ({e}).")
+
 report = ["# HeavyMusix health check", f"Checked {now.strftime('%Y-%m-%d %H:%M')} Arizona time.", ""]
 report += ["## Problems"] + [f"- {p}" for p in problems] + [""] if problems else ["All good."]
 report += ["## Details"] + [f"- {n}" for n in notes]

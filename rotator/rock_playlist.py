@@ -43,10 +43,18 @@ def load(path, default):
         return default
 
 
+def metal_radio_bands():
+    """Bands on HeavyMusix Radio. Heavy, Dec 28, 2026: "Metal is metal and rock is rock": the playlists stay
+    separate, crossover bands included (they share news and shows only), so none of these go in the rock playlist."""
+    cat = load(os.path.join(ROOT, "show", "catalog.json"), [])
+    return {str(s.get("n", "")).strip().lower() for s in cat if s.get("n")}
+
+
 def picks(d):
+    metal = metal_radio_bands()
     out = []
     for e in d.get("ranked", []) + [x for x in d.get("your_call", []) if x.get("in")]:
-        if e.get("verdict") == "ok" and not e.get("cut"):
+        if e.get("verdict") == "ok" and not e.get("cut") and e.get("band", "").strip().lower() not in metal:
             out.append(e)
     return out
 
