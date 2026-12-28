@@ -172,6 +172,13 @@ def tour_place(t):
     return {"@type": "Place", "name": t.get("venue") or parts[0], "address": addr}
 
 
+def city_link(city):
+    """The city in a band's tour date links to our shows page for that city, when there is one. Google had never
+    read the city pages because only metal-shows.html linked to them (Search Console, Dec 27, 2026)."""
+    k = re.sub(r"[^a-z0-9]+", "-", city.lower()).strip("-")
+    return f'<a href="metal-shows/{k}.html">{esc(city)}</a>' if k and os.path.exists(f"metal-shows/{k}.html") else esc(city)
+
+
 def tour_event(name, t):
     return {"@type": "MusicEvent", "name": f"{name} live in {t.get('city', '')}",
             "startDate": t["d"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -683,7 +690,7 @@ for key, b in bands.items():
     _tour = sorted([t for t in (b.get("tour") or []) if t.get("d", "") >= TODAY.isoformat()], key=lambda t: t["d"])
     tour_html = ""
     if _tour:
-        _tli = [f'<li class="srow"><strong>{esc(fmt_date(t["d"]))}</strong><span>{esc(", ".join(x for x in (t.get("venue"), t.get("city")) if x))}</span>{age_html(t, short=True)}'
+        _tli = [f'<li class="srow"><strong>{esc(fmt_date(t["d"]))}</strong><span>{", ".join(x for x in (esc(t.get("venue") or ""), city_link(t.get("city") or "")) if x)}</span>{age_html(t, short=True)}'
                 f'{world_venue_html(t.get("venue", ""), t.get("city", ""), {"date": t["d"], "bands": b["name"]})}</li>' for t in _tour]
         # Weekly UX review (Dec 2, 2026): the next 5 dates show, plus any Arizona dates (our home fans), the rest one tap away.
         _az = [bool(re.search(r'(,\s*AZ\b|Arizona)', t.get("city") or "")) for t in _tour]
