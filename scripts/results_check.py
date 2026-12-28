@@ -43,7 +43,9 @@ for slot in ("morning", "evening"):
     p = posted.get(f"{y}-{slot}")
     if not p:
         bad.append(f"Yesterday's {slot} post never went out.")
-    elif not p.get("youtube"):
+    elif not p.get("youtube") and not (slot == "evening" and (today - datetime.timedelta(days=1)).weekday() == 6
+                                         and posted.get(f"weekly-{y}", {}).get("youtube")):
+        # Sunday evening uploads the weekly long video instead of a Short (scripts/yt_short.py), so that counts.
         bad.append(f"Yesterday's {slot} video didn't reach YouTube: {p.get('youtube_error', 'no reason logged')[:160]}")
 
 # 4. The next 2 evenings have a real hook, not a promo about ourselves (promos: 7-29 views; bands: 76-1,365).
