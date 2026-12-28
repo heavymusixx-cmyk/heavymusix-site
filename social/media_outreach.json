@@ -679,10 +679,6 @@
    "why": "Dec 26: news goes only through their Submit News form (no email for news); we don't fill forms. Revisit if they publish a news email."
   },
   {
-   "outlet": "Sphere (Las Vegas)",
-   "reason": "Dec 27, 2026: arena run by a big promoter; venue rule says skip arenas, clubs share more"
-  },
-  {
    "outlet": "The Moshville Times (UK)",
    "reason": "Dec 27, 2026: contact form only, and charges £15 per 'Headline Act' article (pay-to-play)"
   },
@@ -828,5 +824,13 @@
   "Welcome to Rockville / Sonic Temple (Danny Wimmer Presents)": "Dec 28: no press address found; DWP contact page couldn't be opened from here",
   "Northwest Terror Fest": "Dec 28: no published address found"
  },
- "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test."
+ "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test.",
+ "rock_venue_queue": [
+  {
+   "venue": "Sphere | Las Vegas, NV",
+   "why": "Heavy, Dec 28, 2026: 'Main venues like sphere for rock should be back'",
+   "start": "when heavymusix.com/rock is live and lists its rock shows",
+   "status": "waiting"
+  }
+ ]
 }
