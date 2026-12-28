@@ -47,10 +47,10 @@ def tracks_in(obj, out):
             tracks_in(v, out)
 
 
-def liquid_metal():
+def liquid_metal(station="liquidmetal"):
     errs = []
-    for url in ("https://xmplaylist.com/api/station/liquidmetal/most-heard?subDays=7",
-                "https://xmplaylist.com/api/station/liquidmetal/most-heard"):
+    for url in (f"https://xmplaylist.com/api/station/{station}/most-heard?subDays=7",
+                f"https://xmplaylist.com/api/station/{station}/most-heard"):
         try:
             found = []
             tracks_in(json.loads(get(url)), found)
@@ -108,7 +108,10 @@ def main():
     keepers, keys = radio_and_keepers()
     feed = {"_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
             "made": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-            "liquid_metal": liquid_metal(), "metal_injection": metal_injection(), "keepers": keepers}
+            "liquid_metal": liquid_metal(), "metal_injection": metal_injection(), "keepers": keepers,
+            # Hard rock corner only (Heavy, Dec 28, 2026: "Look everywhere what people listen too"): SiriusXM's hard rock,
+            # glam and grunge channels. Never used for HeavyMusix Radio (metal only); read by the rock playlist work.
+            "rock_xm": {st: liquid_metal(st) for st in ("ozzysboneyard", "hairnation", "lithium")}}
     if keys is None and os.path.exists(OUT):  # keep last week's list rather than losing it
         feed["radio_keys"] = json.load(open(OUT, encoding="utf-8")).get("radio_keys", [])
     else:
