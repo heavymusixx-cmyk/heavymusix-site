@@ -2,7 +2,7 @@
  "_about": "Draft list for the HeavyMusix Rock playlist (Heavy, Dec 27, 2026: hard rock and classic rock, 'Classic like ozzy barnyard'; no hair bands). NOT on any playlist: Heavy reviews every song and adds them by hand (or Claude in his browser), so the robots' YouTube allowance is untouched. Robots never add to the rock playlist. Each song's lyrics are read against Heavy's line (CLAUDE.md 'No hate') before it goes in; left out on purpose: Queen 'Bohemian Rhapsody', Ozzy 'Mr. Crowley'. Kiss, Aerosmith and Van Halen: yes (Heavy, Dec 27, 2026).",
  "playlist_name": "HeavyMusix Rock: 24/7 Hard Rock Playlist",
  "tagline": "Where the Rockers live.",
- "status": "draft, waiting for Heavy",
+ "status": "draft, strategic order set Dec 28, 2026; lyrics check of all 47 still to do; Heavy decides public now or after the Jan 24 test",
  "songs": [
   {
    "band": "AC/DC",
@@ -12,11 +12,6 @@
   {
    "band": "Guns N' Roses",
    "song": "Sweet Child O' Mine",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Led Zeppelin",
-   "song": "Whole Lotta Love",
    "lyrics_checked": false
   },
   {
@@ -30,13 +25,8 @@
    "lyrics_checked": false
   },
   {
-   "band": "Deep Purple",
-   "song": "Smoke on the Water",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Alice Cooper",
-   "song": "School's Out",
+   "band": "Led Zeppelin",
+   "song": "Whole Lotta Love",
    "lyrics_checked": false
   },
   {
@@ -45,18 +35,13 @@
    "lyrics_checked": false
   },
   {
-   "band": "AC/DC",
-   "song": "Thunderstruck",
+   "band": "Jimi Hendrix",
+   "song": "Purple Haze",
    "lyrics_checked": false
   },
   {
-   "band": "Guns N' Roses",
-   "song": "Welcome to the Jungle",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Led Zeppelin",
-   "song": "Immigrant Song",
+   "band": "Alice Cooper",
+   "song": "School's Out",
    "lyrics_checked": false
   },
   {
@@ -65,13 +50,18 @@
    "lyrics_checked": false
   },
   {
-   "band": "Kiss",
-   "song": "Rock and Roll All Nite",
+   "band": "AC/DC",
+   "song": "T.N.T.",
    "lyrics_checked": false
   },
   {
-   "band": "Thin Lizzy",
-   "song": "The Boys Are Back in Town",
+   "band": "Guns N' Roses",
+   "song": "November Rain",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Deep Purple",
+   "song": "Smoke on the Water",
    "lyrics_checked": false
   },
   {
@@ -85,23 +75,38 @@
    "lyrics_checked": false
   },
   {
-   "band": "AC/DC",
-   "song": "Highway to Hell",
+   "band": "Lynyrd Skynyrd",
+   "song": "Simple Man",
    "lyrics_checked": false
   },
   {
-   "band": "Jimi Hendrix",
-   "song": "Purple Haze",
+   "band": "Led Zeppelin",
+   "song": "Immigrant Song",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Thin Lizzy",
+   "song": "Jailbreak",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kiss",
+   "song": "Rock and Roll All Nite",
    "lyrics_checked": false
   },
   {
    "band": "Ozzy Osbourne",
-   "song": "Mama, I'm Coming Home",
+   "song": "No More Tears",
    "lyrics_checked": false
   },
   {
-   "band": "Lynyrd Skynyrd",
-   "song": "Free Bird",
+   "band": "AC/DC",
+   "song": "Thunderstruck",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Jimi Hendrix",
+   "song": "All Along the Watchtower",
    "lyrics_checked": false
   },
   {
@@ -110,8 +115,8 @@
    "lyrics_checked": false
   },
   {
-   "band": "Led Zeppelin",
-   "song": "Kashmir",
+   "band": "Bad Company",
+   "song": "Bad Company",
    "lyrics_checked": false
   },
   {
@@ -120,73 +125,28 @@
    "lyrics_checked": false
   },
   {
-   "band": "Rainbow",
-   "song": "Long Live Rock 'n' Roll",
-   "lyrics_checked": false
-  },
-  {
-   "band": "AC/DC",
-   "song": "T.N.T.",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Steppenwolf",
-   "song": "Born to Be Wild",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Cream",
-   "song": "Sunshine of Your Love",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Heart",
-   "song": "Barracuda",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Bad Company",
-   "song": "Bad Company",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Kansas",
-   "song": "Carry On Wayward Son",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Led Zeppelin",
-   "song": "Black Dog",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Guns N' Roses",
-   "song": "November Rain",
-   "lyrics_checked": false
-  },
-  {
-   "band": "AC/DC",
-   "song": "You Shook Me All Night Long",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Deep Purple",
-   "song": "Highway Star",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Alice Cooper",
-   "song": "Poison",
-   "lyrics_checked": false
-  },
-  {
    "band": "Aerosmith",
    "song": "Walk This Way",
    "lyrics_checked": false
   },
   {
-   "band": "Van Halen",
-   "song": "You Really Got Me",
+   "band": "Uriah Heep",
+   "song": "Easy Livin'",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Kashmir",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Foghat",
+   "song": "Slow Ride",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "You Shook Me All Night Long",
    "lyrics_checked": false
   },
   {
@@ -196,37 +156,12 @@
   },
   {
    "band": "Thin Lizzy",
-   "song": "Jailbreak",
-   "lyrics_checked": false
-  },
-  {
-   "band": "ZZ Top",
-   "song": "Sharp Dressed Man",
-   "lyrics_checked": false
-  },
-  {
-   "band": "The Who",
-   "song": "Won't Get Fooled Again",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Jimi Hendrix",
-   "song": "All Along the Watchtower",
+   "song": "The Boys Are Back in Town",
    "lyrics_checked": false
   },
   {
    "band": "Ozzy Osbourne",
-   "song": "No More Tears",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Lynyrd Skynyrd",
-   "song": "Simple Man",
-   "lyrics_checked": false
-  },
-  {
-   "band": "Foghat",
-   "song": "Slow Ride",
+   "song": "Mama, I'm Coming Home",
    "lyrics_checked": false
   },
   {
@@ -235,10 +170,75 @@
    "lyrics_checked": false
   },
   {
-   "band": "Uriah Heep",
-   "song": "Easy Livin'",
+   "band": "Deep Purple",
+   "song": "Highway Star",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Cream",
+   "song": "Sunshine of Your Love",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Lynyrd Skynyrd",
+   "song": "Free Bird",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Van Halen",
+   "song": "You Really Got Me",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Kansas",
+   "song": "Carry On Wayward Son",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Steppenwolf",
+   "song": "Born to Be Wild",
+   "lyrics_checked": false
+  },
+  {
+   "band": "AC/DC",
+   "song": "Highway to Hell",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "Welcome to the Jungle",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Alice Cooper",
+   "song": "Poison",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Led Zeppelin",
+   "song": "Black Dog",
+   "lyrics_checked": false
+  },
+  {
+   "band": "The Who",
+   "song": "Won't Get Fooled Again",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Heart",
+   "song": "Barracuda",
+   "lyrics_checked": false
+  },
+  {
+   "band": "ZZ Top",
+   "song": "Sharp Dressed Man",
+   "lyrics_checked": false
+  },
+  {
+   "band": "Rainbow",
+   "song": "Long Live Rock 'n' Roll",
    "lyrics_checked": false
   }
  ],
- "order_rule": "Run like a radio station (Heavy, Dec 27, 2026: 'Spread out songs so it does not repeat'): a famous song first, the same band never closer than 8 songs apart, also when the playlist loops back to the top, add in this order. New songs Heavy adds go where they keep that spacing."
+ "order_rule": "Strategic order (Heavy, Dec 28, 2026: \"And a strategic playing order\"; built on the Dec 27 rule 'Spread out songs so it does not repeat'). (1) The first 5 are five of the biggest songs, one per band (Back in Black, Sweet Child O' Mine, Crazy Train, Sweet Home Alabama, Whole Lotta Love): the first song shows on the playlist page and the first minutes decide whether people stay. (2) At least one big hit in every three songs, so nobody waits long for a song they know. (3) Energy alternates: fast, mid, fast; never three fast songs in a row. (4) Slow songs and ballads (Dream On, Simple Man, Mama I'm Coming Home, Bad Company, Free Bird, November Rain) never back to back, at least 3 songs apart. (5) The long epics (November Rain, No More Tears, Kashmir, Free Bird, Won't Get Fooled Again) at least 6 songs apart. (6) The same band never closer than 8 songs, also when the playlist loops to the top; it ends on Long Live Rock 'n' Roll, straight back into Back in Black. Add the songs in this order. A new song goes where it keeps all six rules. After launch, compare where listeners drop off (YouTube Analytics, once the sign-in redo allows it) and move weak songs later."
 }
