@@ -1,615 +1,623 @@
 [
-  {
-    "date": "2026-12-27",
-    "change": "YouTube Shorts descriptions (scripts/yt_short.py) now open with 'Press play: free 24/7 metal playlist' (the YouTube playlist link) and put the site (shows, news, free weekly email) on line two; the duplicate playlist line at the bottom is gone.",
-    "why": "Weekly back office: listening happens on YouTube, not the site (24/7 playlist about 71 views on Dec 27, site 0 listening hours in 7 days); YouTube was this week's biggest gain (views 1,328 -> 9,733, subscribers 5 -> 13). The playbook's Dec 27 rule says the one ask where a link is clickable is Play on the playlist. Decision test: free, true, good for bands (their songs get played) and fans.",
-    "number": "youtube_radio_views per day, from about 71 (4,740 -> 4,811); also visitors from utm_source=youtube",
-    "check": "2027-01-10",
-    "undo": "Put back the Dec 21 first line (site first) in scripts/yt_short.py"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Posts auditor (4:52 PM run): (1) tonight's 5:41 PM Savage Lands post moved to Jan 15 and the Cannibal Corpse / Ace Ventura story moved up from Jan 3 to run tonight; (2) the 3:41 PM and spare-morning band ads ('<band>: N songs. Free. Press play.') never repeat a band that led a post in the 7 days before (was 3; Testament Dec 27 and Dec 31, Exodus Dec 28 and Jan 1 were set to repeat); (3) evening history fallbacks skip a famous band led in the 3 days before (Dec 27 fell to Metallica the day after Lars Ulrich); (4) the 8:41 PM promo skips one whose topic a queued post within 7 days already covers, and tries a history story first; (5) the Dec 29 Raise the Bar post now says 'more than 110 venues' and the pledge's own 'transparent contracts' (KUT Austin: organizer says 230+ venues); (6) health check spam guard now counts every radio band, not only famous ones, plus what really went out in the last 3 days, and flags a band ad repeated within 7 days.",
-    "why": "Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam.' The Dec 25 morning post was Savage Lands with the same Megadeth-drummer hook; the old guard only looked at famous bands and future posts. Sources for the pledge: musosoup.com/blog/venues-taking-a-cut-of-your-merch-a-coordinated-push-to-end-it, kut.org 2026-12-11.",
-    "numbers": "Instagram story Reels Dec 26-27: Entombed 704 views, Iron Maiden 128, Lars 54, Judas Priest 45; plain band ads on Facebook 0 views, Threads 3. TikTok through Buffer: Lars and Judas Priest show 0 views, but Buffer's numbers were last read before those posts went out (metrics 18:22 UTC); the Lars video is public on TikTok (signed-out screenshot).",
-    "undo": "git revert the 'Posts auditor:' commits of Dec 27, 2026 (scripts/social_plan.py, scripts/health_check.py, social/queue.json)",
-    "check_next": "2026-12-30",
-    "check_number": "TikTok video views on posts from Dec 26 on (Buffer metrics refreshed); no 'Spam guard' problem in the health check through Jan 3"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Facebook: posts without a video (the midday, matinee and night slots) now go up as a photo post with the day's card, link in the text, instead of a plain link post. The link post is only the fallback.",
-    "why": "Stranger check of the numbers: since the Page went live on Dec 26, all 5 link posts got 0 views while the Reels got 8, 53, 83, 128 and 13. Socialinsider's 2026 Facebook benchmarks: for small Pages (1-5K followers) image posts average 60 views and link posts 20; for big Pages image 1,125 vs link 200. Decision test: free, no new account, same words.",
-    "numbers": "Facebook non-video posts Dec 26-27: 0, 0, 0, 0, 0 views (social.json).",
-    "undo": "in scripts/autopost.py, Facebook section, delete the 'if img:' photo block so the /feed link post runs again",
-    "check_next": "2027-01-03",
-    "check_number": "average post_media_view of Facebook posts whose link is not /reel/ (from 0)"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Video fix: the thin grey rule under the small headline was drawn on every frame, so in the first second it cut through the big hook (tomorrow's Trivium video read as 'Trivium' crossed out). It now appears with the small headline only.",
-    "why": "Stranger check: rendered the Dec 28 morning video with the new look and looked at frames 0, 1 and 9 seconds.",
-    "numbers": "n/a (bug)",
-    "undo": "git revert this commit's make_reel.py change",
-    "check_next": "2026-12-28",
-    "check_number": "frame 0 of social/cards/2026-12-28-morning.mp4 has no line through the hook"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Two evenings that fell back to promos now carry a famous-band true story: Jan 1 Judas Priest (their name came from a Bob Dylan song), Jan 3 Cannibal Corpse (Jim Carrey put them in Ace Ventura). Each fact on two sources, our own words, no band within 3 days.",
-    "why": "7-day check: Jan 1 evening was 'Got a band?' and Jan 3 evening 'Free weekly email'. Famous-band stories average far more views than promos (Instagram promos 14.7 a post, news 30.9, top band stories 125-704).",
-    "numbers": "type:promo 14.7 views a post over 14 days (scorecard)",
-    "undo": "delete the 2027-01-01 and 2027-01-03 evening entries in social/queue.json",
-    "check_next": "2027-01-05",
-    "check_number": "Instagram and YouTube views of the two posts vs that week's promo posts"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "New look for every video post (Reels, Shorts, Facebook, TikTok): quiet and black like the site, the hook alone and big for the first second in the site's title font (last sentence in red), then the facts one at a time, all words above the platforms' captions and buttons; red stage lights and crowd removed.",
-    "why": "Heavy sent a YouTube Short whose logo, web address and last lines sat under YouTube's own captions and buttons, and said 'none look good', then 'Just do what is best'. Decision test: our own art and fonts (New Rocker, OFL license), matches the site.",
-    "undo": "git revert the 'New video look' commit of Dec 27 (scripts/make_reel.py)",
-    "check_next": "2027-01-03: YouTube average view length and views per Short, Instagram Reel views, for the 7 days after vs the 7 days before (Shorts averaged about 734 views a post in the 14 days to Dec 27)"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Hook test queued for the social manager and the posts auditor: 'story headline' vs our usual hook on history and news posts about metal bands we play. Version A: our current hook. Version B: one surprising true fact, 8-12 words, in big type on the first frame (e.g. a record, a feud, a first, a number), checked on two sources, then 'Hear them free on HeavyMusix Radio' only when the band is on the radio. Run A and B on alternating days for 10 posts each, same slots.",
-    "why": "Heavy sent the Instagram page Unforgettable Concerts (4.8M followers, Dec 27): every post leads with one surprising true story in huge type. Our own numbers agree: history posts get 349 views a post vs 32 for show posts and 11 for promos (scorecard, last 14 days). Decision test: true facts only, our own words and art (never their images, card design or text), metal bands we play, free.",
-    "undo": "stop alternating; keep version A",
-    "check_next": "2027-01-10: views per post and saves/shares for A vs B on Instagram and YouTube Shorts; keep the winner, write it in growth_playbook.md"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "First weekly long YouTube video (tonight, Sunday 5:41 PM slot) checked by a dry build: hard rock and block-list moments now stay out (AC/DC was in, under a 'This week in metal' title promising a link to hear each band), clips run in the order they went out (evenings were playing before mornings), and ties in the title go to the most searched names: 'This week in metal: Iron Maiden, Metallica, Judas Priest and more' (was Iron Maiden, Destruction, Motörhead). 12 moments, 2:41.",
-    "why": "It is the only YouTube upload whose links can be clicked; YouTube sent 8,400 views this week and almost no visitors. Heavy's music rule: hard rock never 'hear them on HeavyMusix Radio'. Decision test: true, on-brand, free, aims at the one number we are missing (YouTube to site).",
-    "undo": "git revert the 'Weekly video' commit of Dec 27",
-    "check_next": "2027-01-03: views on the weekly video and visitors with utm_campaign=weekly (from 0); if under 50 views, test a famous-band thumbnail frame next Sunday"
-  },
-  {
-    "date": "2026-12-27",
-    "change": "Rule set, nothing changed yet: Facebook and Threads keep 6 posts a day until Jan 9. Facebook only switched to live mode on Dec 26 (posts were hidden before), so the 14-day numbers (Facebook 2.4 views a post, Threads 8.4, against YouTube 734 and Instagram 78) aren't a fair test yet.",
-    "why": "Biggest gap between effort and return in the scorecard, but the Facebook data covers mostly hidden posts",
-    "undo": "n/a",
-    "check_next": "2027-01-09: if Facebook is still under 10 views a post and Threads under 15 since Dec 26, cut both to 3 a day (keep the posts with the most views) and put the effort into Shorts; tell Heavy"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Dec 28 morning: Trivium drummer Alex Rüdinger story (turned down the band around 2015, joined in Oct 2025), our own words, two sources; Metal Rock News added to media outreach targets",
-    "why": "Heavy sent the Metal Rock News post (92 likes on Threads): 'Post this story', 'Reach out to them'",
-    "undo": "delete the 2026-12-28 morning queue entry; remove the Metal Rock News target",
-    "check_next": "2026-12-31: views on the Dec 28 morning post vs other news mornings (10-81 on Instagram)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "8 bands (Slipknot, Trivium, Bullet For My Valentine, Killswitch Engage, Deftones, Nightwish, In Flames, Children Of Bodom) now go to Heavy's private Big Hits review playlist, 5 songs a day at most, never straight onto the radio; their 3 robot songs move from the radio to his review",
-    "why": "Heavy: 'Add to my review'",
-    "undo": "empty REVIEW_ONLY in rotator/auto_hits.py",
-    "check_next": "2026-12-28: songs show up in 'PRIVATE: Heavy's Review (Big Hits)' and the 3 moved songs are off the 24/7 playlist"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Radio: 12 more robot-added songs queued off and 9 bands out of robot adds (Five Finger Death Punch, Disturbed, Avenged Sevenfold, Tool, Rob Zombie, White Zombie, System Of A Down, Rammstein, Ministry); 26 waiting 'missing songs' for them held",
-    "why": "Heavy: 'Just metal. Not hard rock', then picked all nine as out",
-    "undo": "git revert this commit; removed songs must be re-added by hand",
-    "check_next": "2026-12-27 after the reshuffle: those songs are gone from the 24/7 playlist",
-    "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Radio clean-up: 10 robot-added songs queued to come off (Korn x2, Ghost x2, and 6 ballads, soft covers or re-releases). Robots never add Korn, Ghost or BABYMETAL (or songs featuring them); the big-hits robot now takes only each band's 5 most-played original songs",
-    "why": "Heavy: 'not good bands like ghost baby metal korn ... Clean up your additions with just the most streamed and metal radio plays'",
-    "undo": "git revert this commit; songs already removed must be re-added by hand",
-    "check_next": "2026-12-27 after the 5:05 AM ET reshuffle: the 10 songs are gone from the 24/7 playlist and remove_queue shows them removed",
-    "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Posts and the fan email skip anything naming a band on the block list; hard rock history posts capped at one a week and only when no metal band has a moment that day",
-    "why": "Heavy: 'Any auto posts and emails follow the music rule in or out', then 'Your thought'. AC/DC got Facebook's best views in 2 weeks (56), but the brand is metal and the radio can't play them",
-    "undo": "git revert this commit",
-    "check_next": "2027-01-09: views on metal history posts vs the AC/DC post; no hard rock post more than once a week"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "24/7 playlist renamed 'HeavyMusix Radio: 24/7 Metal Playlist'; the first line under it no longer names bands: 'All metal, all day. Old school to extreme, big names to bands you haven't heard yet'",
-    "why": "Heavy: 'The playlist is metal. I don't like what u call it as you name old bands'. It keeps the searched words 'metal playlist'",
-    "undo": "only on Heavy's word: no band names in the playlist's name or text",
-    "check_next": "2027-01-09: playlist views from 4,740. This replaces the band-names test of the same day"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Fan questions: the 8:41 PM post now asks a question whenever that day's afternoon post isn't one (queued posts and the famous-band extra were taking the afternoon, leaving Wed/Fri/Sun with no question), and a question posted in the last 14 days is skipped",
-    "why": "Questions are our best Threads posts (19-20 views vs 1-6 for the rest) and feed fan_answers.json; tomorrow had no question, and 'Gateway song' (asked Dec 22) was next in line",
-    "undo": "git revert this commit (scripts/social_plan.py _question and plan night)",
-    "check_next": "2027-01-03: questions posted Dec 27-Jan 2 (should be 6-7, none repeated) and Threads replies/views on them vs the Dec 22-25 questions"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Dec 27 morning: Metallica Master of Puppets history gets a specific hook ('41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS') and a pick-one ask instead of the generic 'TODAY IN METAL HISTORY' / 'Did you know this one?'",
-    "why": "Generic history hooks averaged 6 views a post over 14 days (scorecard); band-first specific hooks got 123-128 on Instagram (Dave Murray, Iron Maiden BBC)",
-    "undo": "delete the 2026-12-27 morning entry in social/queue.json",
-    "check_next": "2026-12-30: Instagram and YouTube views on Dec 27 morning vs the Dec 23 and Dec 26 mornings (81, 432 with a band share)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Rising bands get two of the next morning posts (Praetor Dec 29, Entheos Jan 2) in place of the news headline, using the Bloodstain recipe: one band, a hook a stranger would stop for, a famous name or surprising fact, tag and share invite. Bloodstain thanked in a comment.",
-    "why": "Bloodstain reposted our Dec 26 Reel: 432 views, 20 likes on Instagram, our best ever (next best 128). News mornings got 10-81. A band sharing beats a famous band ignoring us: Metallica's birthday post had 36.",
-    "undo": "remove the Dec 29 and Jan 2 morning entries in social/queue.json",
-    "check_next": "2027-01-05: Instagram views vs. 432 and vs. news mornings, did either band share, new followers. If one of two shares, keep two rising-band mornings a week"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Second Instagram slides post, Jan 14: 'A booker says yes tonight. Is your band ready?' ending with 'send this to the bandmate who has all the files'",
-    "why": "Heavy sent @disc.live's slides: 99 sends against 195 likes. Useful band advice gets passed on",
-    "undo": "remove the Jan 14 entry in social/queue.json",
-    "check_next": "2027-01-18: sends and saves on Jan 14 vs. Jan 5. The better ending goes on the next one"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Instagram can now get swipe-through slides; the Jan 5 band post is the first (7 slides)",
-    "why": "The two most shared posts Heavy sent were slides",
-    "undo": "take \"slides\" out of the queue entry",
-    "check_next": "2027-01-09: saves and sends on Jan 5 vs. our Reels, and that it really posted as slides"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Festival and cruise pages with a Play button each; one friendly note a day to a festival from Dec 27, 70000 Tons first (sails Jan 14); post Jan 10",
-    "why": "Heavy: 'How do we use it to partner up with the festivals'",
-    "undo": "see site_log.json",
-    "check_next": "2027-01-26: festivals that answered or shared, visits to metal-festivals pages"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Collab invites upgraded: Band of the Week's Thursday Reel invites that band, a Jan 31 Reel invites all four, up to 5 per post, and we now record who accepts",
-    "why": "Heavy: 'that share idea. How do we use it wisely'. A shared post reaches the followers of every account on it. The five invites so far had nobody checking them.",
-    "undo": "git revert this commit",
-    "check_next": "2027-02-01: accepted invites, and Instagram views on shared Reels vs. our usual (53 a post)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "'Tag a metal band the world should hear' queued 2027-01-08 evening (Instagram, YouTube, Facebook, Threads, Bluesky)",
-    "why": "Heavy sent a tag-the-artist post with more comments than likes. Tagged bands get a notice, so each answer can bring a band to us. Our last 19 Instagram posts got 1 comment.",
-    "undo": "delete that queue entry",
-    "check_next": "2027-01-12: comments and bands tagged; 5 or more = run it monthly and post 'You said it' with the bands named"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "'Let's make metal fair' posts: five promos on what we give free (band page, fair airplay, deal calculator, band tips, no account); Jan 13 evening post uses the same idea on Instagram and YouTube",
-    "why": "Heavy: 'promote what's free', then 'Not directly attacking just why we are better' (first version compared us to others; rewritten before any went out)",
-    "undo": "git revert this commit",
-    "check_next": "2027-01-23: views and replies per fair-metal promo vs. the other promos"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Anonymous questionnaire 'What would make metal fair for bands?' at heavymusix.com/say; posts Jan 7 (fans) and Jan 12 (bands), a line in Tuesday's email",
-    "why": "Heavy's idea",
-    "undo": "see site_log.json",
-    "check_next": "2027-01-26: number of people who answered; nothing is said or built from it before 25 answers"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "'Comment METAL and we'll DM you' is out of Instagram captions; the ask is now the real question plus 'link in bio'",
-    "why": "Heavy doubted it; the numbers agree: 0 DMs ever, 1 comment on 19 posts",
-    "undo": "\"invite\": true in social/comment_dm.json",
-    "check_next": "2027-01-09: Instagram visitors to the site and comments per post"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Get heard page: 'Tell me when it opens' email button in place of a text link",
-    "why": "Bands visit almost daily and had nothing to do there",
-    "undo": "git revert this commit",
-    "check_next": "2027-01-09: follow_opens and email sign-ups (0 of each on Dec 25)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Band of the Week from Jan 4: Necrot, Konvent, Enforced, Pest Control. Five posts each (Mon, Wed, Fri, Sun 3:41 PM; Thu 8:41 AM, which also reaches Instagram and YouTube), a spot in the Tuesday email, one note to the band on Tuesday.",
-    "why": "Heavy: 'Do it partner'. Bands pay others for this; we give it free, and the band has a reason to share us with its own fans.",
-    "undo": "Empty 'weeks' in social/band_of_week.json",
-    "check_next": "2027-02-01: how many of the 4 bands shared it, and band page visits in their week vs. the week before"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Band post queued Jan 13 evening: three questions to ask before paying for a write-up; ends on 'here, bands never pay'",
-    "why": "Heavy sent a paid-coverage ad with 261 sends and 47 comments: bands want this. We never sell coverage, so we help them judge the offers.",
-    "undo": "delete the Jan 13 evening entry in social/queue.json",
-    "check_next": "2027-01-16: sends, saves and comments vs. the Jan 5 band post"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Fan questions: 5 new ones that teach us something (how fans find bands, shows they missed, what makes them turn a station off, when they listen, what they want in an email), each question gets its own quiet plug and page, answers saved in social/fan_answers.json",
-    "why": "Heavy's idea. Gateway song question: 2 replies, our best Threads post of those days (checked Dec 23).",
-    "undo": "git revert this commit",
-    "check_next": "2027-01-09: replies per question post (before: 0-2) and visits from Threads, Facebook and Bluesky"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Press-play picker (social_plan._hear) skips any band a hand-written queue.json post covers within 3 days, and the famous-band morning never repeats within 3 days (worked out in date order from Dec 20). Black Sabbath's first-album story moved Jan 1 -> Jan 2 afternoon (Cozy Powell's Dec 29 post links Black Sabbath too). 14 days checked: no band repeated within 3 days.",
-    "why": "The 7-day check found Anthrax and Metallica twice in one day (Dec 31, Jan 2), Judas Priest and Black Sabbath two days apart, and Meshuggah two mornings running. Heavy: no duplication. Also 10x faster (bands read once).",
-    "numbers": "n/a (quality fix)",
-    "check_next": "none",
-    "undo": "git revert the 'Growth:' commit of Dec 26 evening"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New page heavymusix.com/metal-2026.html: every song on HeavyMusix Radio with a checked 2026 year (122 songs, 68 bands), one Play for all, famous bands first, one band at a time. Dec 30 night post (Threads, Facebook, Bluesky) leads with Metal Hammer's No. 1 song of 2026 (Anthrax), which is on our radio.",
-    "why": "Year-end lists are out (Metal Hammer Dec 22, Loudwire, Revolver) and people want to hear the year's songs; 5 of Metal Hammer's top 20 are on our radio. Yesterday: 14 visitors, 10 on the home page, 0 play taps. Decision test: songs already on the radio, facts from the list's own publisher, free, no new look (gym.html's design).",
-    "numbers": "Before: page new, 0 visits; site play taps 0 on Dec 25",
-    "check_next": "2027-01-09: visits to metal-2026.html and play taps there (band-top/playband events); under 10 visits = fold it into the weekly email instead",
-    "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html; remove the 2026-12-30 night entry in social/queue.json"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Bands on the radio get their biggest missing songs: 789 ready, up to 35 a day, Arizona first, then Bay Area, LA, everyone else. Big-band hits stay at 15 a day. Two curiosity posts queued (Jan 5, Jan 9).",
-    "why": "Heavy's order. People press Play for songs they know.",
-    "undo": "Remove the fill_tops step in playlist-rotator.yml; delete the two queue entries",
-    "check_next": "2027-01-09: 24/7 playlist views (4,740 on Dec 26) and site listeners; 2027-01-16: curiosity posts vs. band-name posts"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Series 'The people who built metal': five more posts queued every other Thursday, Jan 21 to Mar 18 (Megaforce, Neal Kay, Monte Conner, Earache, Nuclear Blast), each opening with the famous band, one note to each once live.",
-    "why": "Heavy's idea. Famous-band Shorts get 1,053-1,386 views, so the band opens and the pioneer is the answer.",
-    "undo": "Delete those dates in social/queue.json and social/industry_days.json",
-    "check_next": "2027-02-05: views of the first three against 1,000; under 300 = stop"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "The daily videos (up to 3) now also go up as Instagram Stories. The music credit shows on every video's end card.",
-    "why": "Heavy: 'These are good for stories too right?' Free, no extra work. Honest size: Stories mostly reach our 18 followers and can't carry a tappable link from a robot.",
-    "undo": "Delete the 'Instagram Story' block in scripts/autopost.py",
-    "check_next": "2027-01-09: Instagram followers (from 18) and whether any Story was refused (instagram_story_note in social/posted.json)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New series: people behind metal, plus Jinjer. Six posts queued (Metal Blade Jan 7, Jinjer Jan 11, Mar 6, Mar 15, Riki Rachtman Jun 15, Eddie Trunk Aug 8), with one friendly note to each once the post is live.",
-    "why": "Heavy's idea. Our 5 best Shorts (1,053-1,386 views) are all famous names tied to a date. Industry names are less known, so the first one leads with Metallica.",
-    "undo": "Delete the entries in social/queue.json and social/industry_days.json",
-    "check_next": "2027-01-14: views of the Metal Blade and Jinjer Shorts against 1,000; replies or shares from the two notes"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "First longer story video for YouTube: 'He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.' (4 minutes, our own drawings and on-screen words, licensed music, no voice). New: scripts/yt_story.py, scripts/stories/, workflow 'YouTube story video'.",
-    "why": "Shorts get views but not subscribers (10 from 8,191 views). A creator Heavy sent shows 10.7M views and 1.1M watch hours (about 6 minutes a view): long videos, not Shorts. On YouTube, 'The Band That Invented Heavy Metal' has 605K views and 'Before Metallica, There Was Exodus' 133K in 8 months.",
-    "undo": "Delete or hide the video in YouTube Studio; the robot never uploads the same story twice.",
-    "check_next": "2027-01-09: subscribers gained (from 10), views, average minutes watched. Under 100 views or under 1 minute watched = wait for Heavy's voice before making another"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New radio hook for Jan 6 evening: 'No classic rock. No hair bands. Just heavy.' Rage Against The Machine and Faith No More are blocked from the radio again.",
-    "why": "Heavy's own rule says what makes us different in one line; our promos so far get 8 to 55 views, so they need a stronger hook.",
-    "undo": "Delete the 2027-01-06 evening entry in social/queue.json; edit SKIP in rotator/auto_hits.py",
-    "check_next": "2027-01-09: YouTube views against the older promos (8 to 55)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Hard rock names may appear in news and history posts, one point under metal bands. Classic rock, hard rock and hair bands are blocked from the radio.",
-    "why": "Heavy: \"I'm fine for news posts but not radio\"; classic rock, hard rock and hair bands don't fit. All 225 bands on the radio were read against the rule: none breaks it.",
-    "undo": "Edit HARD_ROCK in scripts/social_plan.py and SKIP in rotator/auto_hits.py",
-    "check_next": "2027-01-02: AC/DC Short views against the metal Shorts (1,053-1,386); if it doesn't beat them, stop hard rock posts"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Band page notes doubled to up to 8 a day; bands with only label, PR or booking contacts are back in play.",
-    "why": "A band sharing its page is the one outreach that has worked (Savage Lands, 1 of 16)",
-    "numbers": "16 written, 1 shared, 170 left",
-    "check_next": "Jan 9, 2027: notes sent, bands that shared, visits from band shares and Instagram",
-    "undo": "Put 4 back in CLAUDE.md"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "The 'today' link in history posts opens the top of the home page, where Listen free is, instead of jumping halfway down past it.",
-    "why": "Visitors come but don't press Play (0-2 listeners a day); the AC/DC post sent people past the button",
-    "numbers": "Before: 0-2 listeners a day, 2 home-hero play taps on the best day",
-    "check_next": "Jan 9, 2027: play-tap/home-hero per day",
-    "undo": "Put #tihist back in today/index.html"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "First post made to be sent to one friend: Disturbed's Sound of Silence, 'For the friend who says metal is just screaming' (Jan 3 afternoon, video). Two gym outreach notes sent with ?ref=mw and ?ref=ddm.",
-    "why": "Only 1 song share in 7 days; Instagram and Facebook push what people send to each other",
-    "numbers": "Before: 1 share in 7 days",
-    "check_next": "Jan 9, 2027: views and shares on the Disturbed post vs other known-band posts; visits with ref mw and ddm",
-    "undo": "Remove the Jan 3 entry from social/queue.json",
-    "verdict": "undone",
-    "result": "Dec 27 auditor: removed before it ran. Disturbed is off the radio (Heavy, Dec 26: 'Just metal. Not hard rock') and has no band page, so 'Hear Disturbed free on HeavyMusix Radio' and its link were false. Redo the send-to-a-friend test with a metal band we play."
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New: metal workout playlist, playable at heavymusix.com/gym and as a public YouTube playlist, made only from songs already on the radio. Posts Dec 31 (3:41 or afternoon slot, video) and Mon Jan 4 evening.",
-    "why": "People search for metal workout playlists and gyms fill up in January; a private person's list is first in that YouTube search, so it can be won",
-    "numbers": "Before: 0 plays, 0 page visits; site listeners 0-2 a day",
-    "check_next": "Jan 9, 2027: gym.html visitors and YouTube playlist views (site plays from this page count under play-tap/band-top with the band pages, so judge by visits). Nothing moved = change the name once, then fold it in",
-    "undo": "Delete gym.html block in build_pages.py, show/gym.json, the two queue entries, and set the YouTube playlist private",
-    "test": "Two hooks: Dec 31 plain offer ('40 heavy songs for the gym. Free.') vs Jan 4 tease ('Your gym's music is too soft. Fix it.'). Compare views and watch time; the winner's style leads the next promo hooks.",
-    "status": "YouTube playlist https://www.youtube.com/playlist?list=PLV76MN0a1bMU: 20 of 40 songs in on Dec 26 (YouTube's daily limit). The rest go in by themselves at 1:40 AM Arizona, Dec 27; the daily growth job checks that it has 40."
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Fixed: 'press play' mornings no longer repeat a band (Black Sabbath was set for Dec 29 and 30). 60 days checked, no repeats within 3 days; famous bands need 4+ songs.",
-    "why": "Heavy: no duplication",
-    "numbers": "n/a",
-    "check_next": "none",
-    "undo": "git revert"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "The 24/7 playlist is now called 'HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist' (was 'HeavyMusix Radio: Metal 24/7, Worldwide') and its description opens with the famous bands on it and 'save this playlist'.",
-    "why": "The playlists that win a YouTube search for heavy metal playlists use those searched words in the name and name famous bands first; ours had none of them and was not in the results we saw",
-    "numbers": "Before: 4,740 playlist views, not in the results seen for 'heavy metal playlist'. Checked signed out from a US computer: the songs show. YouTube's own data, Dec 26: 1,074 of 1,092 play in the US, 971 to 1,048 in 16 other countries. A cloud browser that says 'No videos in this playlist yet' is being refused itself; confirm with the Public view screenshots workflow before treating it as a fault.",
-    "check_next": "Jan 9, 2027: playlist views (from 4,740) and whether it shows up for 'best metal playlist'",
-    "undo": "Put the old title and description back in scripts/yt_setup.py and run YouTube setup with what=main"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Every video now opens with the band's name and the hook, big, on the very first frame. Our logo waits small under the words and only fills the screen on the end card. Starts with the 1:41 PM AC/DC Short.",
-    "why": "The first frame was our logo on an empty red screen and the band's name was the smallest line. Instagram Reels were watched about 3-4 of 12 seconds; guides agree the first frame decides whether people swipe.",
-    "numbers": "Before: Instagram average watch 2.8-4.3 s on the four best Reels (123-165 views); YouTube known-band Shorts 1,053-1,386 views",
-    "check_next": "Jan 2, 2027: Instagram average watch time (goal 5 s) and views per known-band Short (goal over 1,390)",
-    "undo": "git revert 'Videos: hook on the first frame'"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New YouTube Short about two days in three at 3:41 PM: 'press play' on a famous band (first: Meshuggah, Dec 27). Title says '<band>: N songs, free, press play'. If a morning has no story, a famous band runs instead of a plain promo.",
-    "why": "Known-band Shorts get about 1,050-1,390 views, promos 8-55, but none of our Shorts ever asked people to listen",
-    "numbers": "site listeners: 1, 2, 2, 0 on Dec 22-25",
-    "check_next": "Jan 9, 2027: views on these Shorts, radio playlist views gained, site listeners. Under 300 views a Short and no more plays = stop them.",
-    "undo": "take 'matinee' out of scripts/yt_short.py"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Facebook Reels: no links in the caption, one tappable link in the first comment",
-    "why": "Captions carried three links; Facebook shows posts with links to fewer people",
-    "numbers": "0 views a post before today (posts were hidden)",
-    "check_next": "Jan 9, 2027: Facebook views per Reel and site visits from Facebook",
-    "undo": "facebook_reel caption in scripts/social_plan.py"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "FIXED Dec 26, 1:00 PM: Facebook robot posts were hidden from the public because the posting app was never published. App switched to Live (with the privacy page added); three robot posts, old and new, now open for a signed-out visitor.",
-    "why": "In Development mode only people with a role on the app see its posts. Facebook's own data still said 'published' and 'public', so the robots never noticed.",
-    "numbers": "Facebook: 27 posts, 4 views, all on hand-made ones",
-    "check_next": "Jan 2, 2027: Facebook views per post (was 0). Health check warns if the newest 8 posts total 0 views.",
-    "undo": "Meta app dashboard > Publish > Unpublish (would hide the posts again)"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Bluesky posts now carry #metalsky and #HeavyMetal",
-    "why": "The biggest metal feed there only collects posts with 'metalsky' in them; ours never had it, so only our 3 followers could come across them",
-    "numbers": "3 followers, 0-1 likes a post",
-    "check_next": "Jan 9, 2027: likes and followers on Bluesky",
-    "undo": "tags line in scripts/autopost.py, Bluesky block"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "heavymusix.com/join (short email address) now in Instagram and TikTok email posts, every YouTube Short's description and our YouTube channel description",
-    "why": "links there can't be tapped, and no post had ever used the short address",
-    "numbers": "0 real email fans, 0 sign-up taps in 7 days",
-    "check_next": "Jan 9, 2027: join-start, join-sent and email subscribers",
-    "undo": "git revert 'Email: use heavymusix.com/join'"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "The radio is now on our YouTube home page, right under the trailer ('Listen now: free metal radio, 24/7'). Videos end with 'Tap our name to listen free'. Radio playlist views are counted daily.",
-    "why": "Shorts bring about 9,000 views but people who tapped our name never saw the radio",
-    "numbers": "Radio playlist: 4,740 views on Dec 26 (Heavy's own plays included)",
-    "check_next": "Jan 2 and Jan 9, 2027: youtube_radio_views gained per day",
-    "undo": "remove the row in YouTube Studio, Customization; git revert the end card line"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "TikTok posts through Buffer (free): 10 famous-band stories scheduled Dec 26 to Jan 2, and a Wed/Sat task refills it and reads the results. The Sunday 'post these by hand' email is off.",
-    "why": "Heavy: 'Use Buffer for this'. TikTok had 4 videos, the last on Dec 20, because it waited for his login.",
-    "numbers": "Dec 26: 0 followers, 0 likes, 4 videos; Buffer reports 0 views on all 4 (one shows 2.4 minutes watched, so its count may be incomplete)",
-    "check_next": "Jan 2, 2027: views per TikTok and visitors from TikTok",
-    "undo": "turn off the TikTok refill task, delete the scheduled posts in Buffer, turn the Sunday pack task back on"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Six posts a day (was three) on Threads, Facebook and Bluesky, every 2-3 hours from 8:41 AM to 8:41 PM. New: a rotating site promo, 'Press play: <band>' (famous and lesser-known on alternate days, by rotation only), and a night question or promo. Promos sell one reason each (your town's shows, the 2-minute email, the band tip kit, your metal birthday, find your band, Fair Deal), not 'join our email'. Instagram stays at 2 and YouTube at 2-3. Weekly video now includes the third Shorts.",
-    "why": "Heavy, Dec 26: post every few hours with promos in rotation. Most 2026 guides say 1-3 a day on Threads and 1-2 on Facebook, so this is above the usual; with 0 followers there we have little to lose and it is easy to undo. Newsletter guides agree a specific reason beats 'sign up for my newsletter'. Baseline: Facebook 4 views from 25 posts, Threads 150 from 25.",
-    "number": "visitors a day from Threads, Facebook and Bluesky (visitors.json top_referrers), then signup_clicks and play_taps",
-    "check": "2027-01-09",
-    "undo": "Remove the 18:41, 22:41 and 03:41 UTC lines from .github/workflows/autopost.yml"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "New Short/Reel format (scripts/make_reel.py): the hook shows alone, facts arrive one sentence at a time, heavymusix.com stays small on screen throughout, and the end card about us is 1.7 s instead of 3.4. The seven stories for Dec 27-Jan 2 now tease in the title and answer in the video.",
-    "why": "Heavy, Dec 26: 'you are not learning adjusting and doing'. Our own numbers: Shorts were watched 10-11 of 12 s on average, close to where the end card came up; that is a hint, not proof. Fliki's faceless-channel test: pictures changing every 2-4 s held people better than 5-7 s. YouTube search Dec 26, metal story Shorts from the last 2 days: 'This Drummer Saved Metallica!' 30K, 'The Metal Band That Inspired METALLICA' 20K: the title holds back the answer. Replaces the look test planned for after Jan 9.",
-    "number": "average % watched (social.json) vs 77-89% on birthday Shorts before; views are the third-Short test's number",
-    "check": "2027-01-09",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Weekly YouTube video: its description now has a tappable link to the free Tuesday email, right under the radio link.",
-    "why": "Heavy, Dec 26: views, listeners and email list. Long-video links can be tapped, Shorts links can't, and the email had no link there. 2 email fans, 0 sign-up taps in 7 days.",
-    "number": "visitors to newsletter.html from utm_campaign=weekly, and signup_clicks",
-    "check": "2027-01-10",
-    "undo": "Remove the 📬 line in describe(), scripts/yt_weekly.py"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Seven true famous-band stories hand-written for Dec 27-Jan 2 (Judas Priest, Lemmy, Slayer, Iron Maiden, Black Sabbath, Dio, Metallica); three run as third Shorts. They fill slots that would have been tips, shows lists or promos, because the history bank had nothing from Dec 28.",
-    "why": "Heavy, Dec 26: 'Explain why we don't post more', 'Get it done'. Supply of famous-band stories, not YouTube, was the limit: true stories don't need an anniversary, so we no longer run out. Part of the third-Short test, same number. Decision test: two sources each, free, good for bands and fans; each ends on hearing the band on our radio.",
-    "number": "average views of these story Shorts vs birthday/anniversary Shorts (1,005-1,380)",
-    "check": "2027-01-09",
-    "undo": "Remove the entries whose note starts 'Dec 26 true metal story' from social/queue.json"
-  },
-  {
-    "date": "2026-12-26",
-    "change": "Third YouTube Short on days with a famous band's history moment the morning and evening posts don't cover (1:41 PM; scripts/social_plan.py _famous_extra, yt_short.py). Other afternoons keep the question or tip and stay off YouTube. First one: AC/DC, Dec 26.",
-    "why": "Heavy, Dec 26: 'Why are we not posting more'. Shorts led by Iron Maiden, Motörhead or Judas Priest got 1,005-1,380 views each; Dec 24 had three Shorts and both famous ones passed 1,300. The rest got 8-875. YouTube's upload limit is not the constraint. Decision test: checked facts, free, good for bands and fans; no filler added.",
-    "number": "views on third Shorts, and YouTube visitors a day in visitors.json (baseline Dec 20-25: 2-7 a day)",
-    "check": "2027-01-09",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-24",
-    "change": "Weekly long YouTube video 'This week in metal' (scripts/yt_weekly.py): Sunday evenings, instead of that evening's Short, the week's news and history clips are stitched into one landscape video whose description has a clickable link to every band page and story.",
-    "why": "Heavy's first goal (100 radio listening hours a week). YouTube is our biggest reach (~500 views a Short) but Shorts links aren't clickable; long-video description links are, and Shorts can point to the long video with YouTube's related-video link (YouTube Creator blog). Decision test: legal (our own clips, credited CC music), free, aims at listeners.",
-    "number": "visitors from utm_campaign=weekly and play taps on the pages it links",
-    "check": "2027-01-10",
-    "undo": "Delete the Sunday branch at the top of scripts/yt_short.py"
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Band tags: Iron Maiden (@ironmaiden) and Black Sabbath (@blacksabbath) added to show/bands.json with ig_ok, so the Dec 24 and Dec 25 Iron Maiden posts and the Dec 29 Cozy Powell / Black Sabbath post @mention the band on Instagram.",
-    "why": "Tagged posts can be seen and reshared by the band's own followers; we have 3 big-name posts in the next week about these bands. Each handle confirmed on two independent sources (Iron Maiden: rockcelebrities.net and melodicmag.com, both linking/citing @ironmaiden posts; Black Sabbath: iheart.com and gigwise.com embeds from @blacksabbath). Decision test: true, free, good for bands, fans and us.",
-    "numbers": "Instagram 17 followers; Instagram Reels 8-36 views each Dec 21-23.",
-    "undo": "Remove ig/ig_ok from iron-maiden and black-sabbath in show/bands.json.",
-    "check_next": "Dec 30: views and reach of the Dec 24/25 Iron Maiden Reels vs the Dec 21-23 Reel average (about 23 views)."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "History posts about a band on HeavyMusix Radio now link to that band's page (Listen box plays the band) instead of today/ (scripts/social_plan.py _band_page). Tue Dec 29 evening hand-written in queue.json: Cozy Powell (Black Sabbath, Rainbow) born Dec 29, 1947, linking to the Black Sabbath page; it would have fallen back to the radio promo. Health check: the afternoon post's missing Instagram is no longer reported as a problem (afternoons skip Instagram on purpose); closes the false alarm in issue #18.",
-    "why": "Weakest step is visitor -> Play: 63 visitors Dec 20-22 gave 1 play tap, 0 listening hours, 0 sign-up clicks. People land on the page the post was about (Leaves' Eyes story: 3 YouTube visitors), so that page must offer the music (message match: Mailchimp, Leadpages; radio guides: Pro Radio, Zeno.fm). Decision test: free, true, good for bands (their page), fans (one tap to their music) and us (listeners). Facts: Louder and Songfacts.",
-    "numbers": "Baseline Dec 20-22: play_taps 1 per ~63 visitors; listening hours 0; history posts 278 views each (scorecard 14 days).",
-    "undo": "git revert the 'Growth:' commit of Dec 23 evening, or in _history set page back to 'today/'. Remove the 2026-12-29 evening entry from social/queue.json.",
-    "check_next": "Dec 30, 2026: play_taps per heavymusix visitor in visitors.json (Dec 24-29) vs 1 in ~63; visitors to bands/ pages from utm autopost; Dec 29 Short views vs history average 278."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Bloodstain: confirmed their Instagram (@bloodstain.official) and queued a Dec 26 morning post about them (Entombed's Alex Hellid producing, Kreator support date), so the post tags them and sends a collab invite.",
-    "why": "Heavy spotted @bloodstain.official resharing a Brazilian radio show's post about Disdained (a song on HeavyMusix Radio): bands reshare stations that feature them, the same pattern as Savage Lands. Decision test: checked facts from bands.json, free, good for band, fans and us.",
-    "numbers": "Baseline: Instagram 17 followers; Bloodstain page visitors before Dec 26.",
-    "undo": "Remove the 2026-12-26 morning Bloodstain entry from social/queue.json.",
-    "check_next": "Jan 2, 2027: Dec 26 post views vs. usual; did Bloodstain reshare or accept the collab?; Bloodstain page visitors."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Band page emails (daily robot): up to 4 a day instead of 2; every note now also asks bands to tag @heavymusix on Instagram; picks bands with their own website contact page first, then well-known musicians who still answer their own email (like Savage Lands); bands with no public email are logged in band_notes.json no_email and skipped for 60 days.",
-    "why": "Heavy, Dec 23: 'I think you contacting bands and such may work well', 'Do your thing to make us grow'. Savage Lands answered within minutes and asked what to repost; 1 reply from 7 notes so far. Bands sharing their page reaches exactly our listeners. Decision test: true facts from bios, free, no asks beyond a share, good for bands, fans and us; cost is a few robot minutes a day.",
-    "numbers": "Baseline Dec 23: 7 band notes sent, 1 reply (Savage Lands); 104 visitors in 7 days; Instagram 17 followers; 0 sign-up taps.",
-    "undo": "Set the 'HeavyMusix band page emails' scheduled task back to 2 a day and drop the tag line from its note.",
-    "check_next": "Jan 6, 2027: notes sent vs replies, any @heavymusix tags or shares, band page visitors from those bands, Instagram followers."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Savage Lands: 10 more songs on HeavyMusix Radio (Heavy's order; 11 total, Blind Architects after Slayer's Raining Blood), Reel moved to Christmas morning with 'Megadeth's drummer's band' first, plus a Dec 27 evening guest-list post so it also goes out as a YouTube Short. Clip and picture-card label is now plain text with red rules instead of a red pill that looked like a button (tapping it only paused the video).",
-    "why": "Heavy: post faster while the band is engaged; band name and Megadeth first grabs attention; a fake button that leads nowhere should go. Decision test: true facts (bands.json bio, two sources), our licensed music, good for band, fans and us.",
-    "numbers": "Baseline: Savage Lands page visitors before Dec 23; Instagram collab with @savagelands_project not yet offered.",
-    "undo": "Remove the two Savage Lands entries from social/queue.json; git revert the label commit for the pill.",
-    "check_next": "Jan 2, 2027: Dec 25 Reel and Dec 27 Short views vs. 76-309; collab accepted?; Savage Lands page visitors and plays."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Test: answered a band's 'which post should we repost?' (Savage Lands) by pointing them to their HeavyMusix band page and asking them to tag @heavymusix on Instagram so we can share it back.",
-    "why": "Heavy said yes (Dec 23). Decision test: free, true, good for the band (page about them), fans (one tap to the radio) and us (new audience); no promise of coverage, no deal.",
-    "numbers": "Baseline: /bands/savage-lands.html visitors before Dec 23.",
-    "undo": "Nothing to undo; stop asking bands to tag us if it doesn't help.",
-    "check_next": "Jan 6, 2027: visitors to /bands/savage-lands.html and any @heavymusix tag from Savage Lands. If it brings people in, end every band note with the same ask.",
-    "result": "Dec 23, 2:09 PM Arizona: Savage Lands (@savagelands_project, verified, about 28K followers) shared their HeavyMusix band page to their Instagram Story with a link sticker and an @heavymusix mention. Early sign the band-page-plus-tag ask works; confirm with visitors on Jan 6. Heavy reshared it to the @heavymusix Story (with their music if available), followed @savagelands_project and thanked Sylvain by DM the same afternoon."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Automatic history videos lead with the band's name instead of a bare year; Sunday evening is history pointing to the email page instead of an email promo; Dec 25, 26 and 31 evenings hand-written (Iron Maiden, Lars Ulrich, Scott Ian); forum pack and daily learning loop added to the playbook and daily report.",
-    "why": "Heavy asked to keep learning and adjusting on posting and forums. Decision test: free, true (two sources each), aimed at our best format.",
-    "numbers": "social.json Dec 23: known-band Shorts 76-1,365 views; Shorts about ourselves 7-29; email promo Short 7. 0 listeners, 88 visitors in 7 days.",
-    "undo": "git revert the 'Social: band name first' commit",
-    "check_next": "Jan 2, 2027: views on the Dec 25, 26, 27 and 31 Shorts vs 76-309; newsletter.html visitors on Dec 27-28."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "New pitch in every auto-post caption, video end card, picture card, YouTube Short description, Facebook first comment, Bluesky card and the YouTube channel description: 'Tired of searching for metal? We put it all in one place' replaces 'Free metal radio 24/7'. Also: Dec 23 and 24 Iron Maiden posts link to the Iron Maiden page (it has a Listen button) instead of a history page; Dec 24 posts hand-written (Maiden's banned No. 1, Lemmy's Christmas Eve birthday); false band tags fixed ('until his death' tagged #Death).",
-    "why": "Heavy's own reason for building it (Dec 22). 'Free metal radio' alone competes with every music app; promos on it got 5-30 views. He asked Dec 23 whether the pitch was being updated everywhere.",
-    "undo": "git revert the 'Social: one-place pitch' commit",
-    "check_next": "Jan 6, 2027 review: visitors from YouTube/Instagram/Facebook (utm) and radio listeners vs Dec 9-22."
-  },
-  {
-    "date": "2026-12-23",
-    "change": "Video end card (scripts/make_reel.py): 'Press play. It's free.' replaced with 'Tap our name, then the link'.",
-    "why": "Heavy tapped 'Press play' at the end of the Wacken Reel and the video just paused: nothing inside a Reel or Short can be tapped. The end card now says what works. Decision test: fix, true, no cost.",
-    "undo": "git revert the 'Fix: video end card' commit",
-    "check_next": "Visitors from Instagram and YouTube in visitors.json, Dec 24-30 vs Dec 17-23."
-  },
-  {
-    "date": "2026-12-22",
-    "change": "Thursday evening now leads with today's most famous metal-history moment; the worldwide hub/city post is only the fallback (it still runs Tue afternoon and Mon evening when there is no shows list). Playbook corrected: news Shorts with a known band in the title now do well on YouTube.",
-    "why": "YouTube is our reach; the hub/city Short got 12 views while news and history Shorts got 152-1,356. Decision test: free, true, aimed at reach that feeds visits.",
-    "numbers": "social.json Dec 22 19:54 UTC: 'Is your city on it?' Short 12 views (IG 32, Threads 2); Soulfly news Short 227; Leaves' Eyes news Short 152 after ~4 h; Judas Priest history 1,356; promos 7-17. visitors.json Dec 21: 13 visitors, YouTube the top referrer (6).",
-    "undo": "git revert the 'Social: Thursday evening history first' commit",
-    "check_next": "Dec 24 evening Short views vs the Dec 21 hub Short (12); YouTube referrals in visitors.json."
-  },
-  {
-    "date": "2026-12-22",
-    "change": "Playbook 'This week': every video copies the Judas Priest hook (famous band + moment + year in the first second), history leads on YouTube as a named daily series, one same ask at the end of every video, effort moved off Facebook/Threads, next promo in the history style.",
-    "why": "14 days: the Judas Priest history Short = 1,343 of 1,486 YouTube views; news under 2 views; site promos 5-30; Facebook 0.3 views/post; 0 listening hours.",
-    "check_next": "Jan 6, 2027 review with Heavy: median views per Short, subscribers, visitors from social, listening hours, email sign-ups."
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Fixed the auto-poster crash: the worldwide shows list gained a 4th field per show today, and social_plan.py's shows post expected 3, so the Mon Dec 21 evening post failed twice (5:41 PM and 7:41 PM runs). Read by position now; the evening post was re-run by hand. Queue post's city count updated 309 -> 315 (world-shows.js today).",
-    "why": "A missed slot costs a day's reach on every platform; and 'We say only what's true' (the queued text had yesterday's count). Decision test: fix only, no cost.",
-    "numbers": "Runs 00:41 and 02:23 UTC Dec 22 both failed with 'too many values to unpack'.",
-    "check_next": "2026-12-21-evening in posted.json; next Monday's shows post builds.",
-    "undo": "git revert the 'Social: fix shows post crash' commit",
-    "result": "Checked Dec 23: 2026-12-21-evening is in posted.json and no Auto-post run has failed since (health check: no robot failed in 24 h). Next Monday's (Dec 28) shows post builds in social_plan.py: '3 shows worldwide'.",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Tuesday afternoon post: the worldwide hub post runs only when Monday evening ran the 'shows this week' list; when Monday fell back to the hub (as today, no checked shows in the next 7 days over the holidays), Tuesday afternoon asks fans a question instead.",
-    "why": "Otherwise Threads, Facebook and Bluesky got two near-identical hub posts within about 20 hours (never the same text twice in a row). Fan questions are the reply-driver for Threads/Facebook.",
-    "numbers": "Threads video posts 0-17 views each (Dec 19-21); Facebook Reels 0 views reported on every post so far.",
-    "check_next": "Replies on the Dec 22 afternoon question (Threads, Facebook) vs the Dec 21 afternoon tip post.",
-    "undo": "git revert the 'Social: fix shows post crash' commit (same commit)",
-    "result": "Checked Dec 23: the Dec 22 afternoon question ('Gateway song') got 2 replies and 13 views on Threads, our best Threads post those two days; the Dec 21 afternoon tip got 0 replies, 5 views. Facebook shows 1 comment on each, which is our own link comment. Small numbers, but the question beat the tip.",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Top YouTube Short (Judas Priest, 1,336 views) retitled band-first ('Judas Priest: Live in London, recorded on this day in 2001') and its description given the 24/7 playlist link on top and 'metal shows in your city worldwide' (was 'Arizona shows').",
-    "why": "Matches the Dec 20 Shorts setup and the worldwide hub; the best-performing Short now sends viewers to the radio first. Decision test: true, professional, no cost.",
-    "undo": "Restore the old title 'On this day: 2001 #Shorts' in YouTube Studio."
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Facebook Reels: the Page now adds the site link as the first comment (tappable), 20 s after each Reel posts.",
-    "why": "Facebook is our #1 source of visitors, but links in Reel descriptions can't be tapped; publishers report link-in-first-comment keeps reach. Decision test: free, honest, no spam (one comment on our own post)",
-    "undo": "git revert the 'Facebook: link in first comment' commit",
-    "check_next": "facebook_link_comment in posted.json; Facebook referrals in visitors.json top_referrers",
-    "result": "Checked Dec 23: facebook_link_comment true on every Facebook post since Dec 22 (posted.json). Facebook referrals: 8+2 on Dec 20, 2+1 on Dec 21, 0 on Dec 22 (visitors.json); Facebook post views stay ~0. Can't tell yet whether the comment helps.",
-    "verdict": "keep (too early to tell)"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Fan question posts Wed/Fri/Sun afternoons (replace promo posts); max-image-preview:large on all indexable pages for Google Discover; research-ranked growth plan added to the playbook. Note: the earlier Shorts-description link change helps little, since Shorts description links aren't clickable; the channel link and a weekly long video are the real route (next).",
-    "why": "Promos were our weakest posts; replies drive Threads/Facebook reach; Discover is ~13% of publisher referrals and needs large images. Decision test: free, honest, aimed at visits and sign-ups",
-    "undo": "git revert the 'Growth: fan questions, Discover images, ranked plan' commit",
-    "check_next": "replies on question posts vs promos (2 weeks); Discover in Search Console"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "YouTube Shorts: first line of every description now points to heavymusix.com (with tracking), the YouTube Music playlist moved lower. Growth playbook 'This week' filled with the first real numbers: history beats promos, real photos beat robot cards, Facebook shares send the most visitors, views aren't converting yet.",
-    "why": "Shorts are ~85% of our views but sent 2 visitors on Dec 20; plays on the YouTube playlist never count as HeavyMusix listeners, which the own-stream and label plans need. Reverses the Dec 20 playlist-on-top choice. Decision test: honest, free, aimed at visits, listeners and sign-ups; #7: our biggest audience was being handed to another site.",
-    "undo": "git revert the 'Growth: Shorts link to the site' commit",
-    "check_next": "top_referrers 'YouTube' count over the next 7 days vs 2/day",
-    "result": "Checked Dec 23: YouTube referrals 2 (Dec 20), 6 (Dec 21), 2+1 (Dec 22): about 3 a day vs 2 before, while YouTube views roughly doubled (1,348 -> 2,244). Slight rise; Shorts descriptions aren't tappable, so most of it is likely the channel link.",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-20",
-    "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
-    "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",
-    "numbers": "First read (Dec 21 04:00 UTC): 5 subscribers, 2 Shorts. 'On this day: 2001' (Judas Priest history, Dec 19 evening) 1,329 views, 16 likes, 1 comment. 'Free weekly email' promo (Dec 20 evening) 3 views after about 3 hours. Watch time is blank until the YouTube Analytics API is turned on in the Google Cloud project (owner action).",
-    "check_next": "One history Short is not a pattern yet. Watch the next history Shorts (Thu and Sat evenings) vs promo Shorts. If history keeps winning on YouTube by a wide margin, make the evening YouTube video a history/news one more nights a week.",
-    "result": "Checked Dec 23: 5 history posts averaged 278 views vs news 41, shows 31, email 11, tips 2.5 (scorecard working_last_14_days). History and known-band news keep winning on YouTube by a wide margin.",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-20",
-    "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
-    "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
-    "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
-    "check_next": "Dec 22-23: views, reach, avg watch time and replies/comments on the Dec 21 evening post vs Thursday's planned hub post (same content, old hook). Keep the question hook if it gets more views or any replies.",
-    "result": "Checked Dec 23: the 'Is your city on it?' Short got 43 views on YouTube (lowest of the Shorts except promos), 32 on Instagram, 2 on Threads, no replies naming a city. The question hook did not pull replies.",
-    "verdict": "undo (hub posts already moved to fallback-only on Dec 22)"
-  },
-  {
-    "date": "2026-12-20",
-    "change": "Checked official Instagram handles added to show/bands.json (ig + ig_ok) for Metallica, Megadeth, Gojira, Slayer, Judas Priest, Lamb of God (first 6; none were set before).",
-    "why": "Posts about these bands now @mention them on Instagram and Threads and can carry a collab invite, the cheapest way to reach other people's audiences.",
-    "numbers": "0 of 199 radio bands had a checked handle before today. Each handle seen linked on two separate music news/listing sites.",
-    "check_next": "Next posts naming these bands: confirm the @mention shows and whether collab invites are accepted. Continue with Iron Maiden, Mastodon, Trivium, Spiritbox (only one source found so far)."
-  }
+ {
+  "date": "2026-12-27",
+  "change": "Social manager: Dec 31 morning's plain ad ('Megadeth: 34 songs. Free. Press play.') replaced by a Bloodstain-recipe story: 'She left Arch Enemy. This is her new band' (Blue Medusa, both radio songs lyrics-checked). Blue Medusa's Instagram (@bluemedusamusic, already the confirmed official link) added as ig/ig_ok so the collab invite goes out.",
+  "why": "Bloodstain's Dec 26 Reel is our best post ever: 704 views, 41 likes, 2 shares, 5.2 s average watch on Instagram, against 45-128 views for famous-band birthdays and history since. Ad-style posts average 14.7 views (scorecard, 14 days). Hub plan: stories before ads.",
+  "numbers": "Instagram Reels Dec 24-27: Bloodstain 704, Iron Maiden 128/128/125, Lars Ulrich 54, Judas Priest 45. Watch time 5.2 s vs 2.8-3.8 s.",
+  "undo": "delete the 2026-12-31 morning entry in social/queue.json",
+  "check_next": "Jan 3: Blue Medusa Reel views and average watch vs Praetor (Dec 29) and Bloodstain. If 2 of the 3 newer-band-with-famous-link posts beat 200 views, make it a weekly fixed slot."
+ },
+ {
+  "date": "2026-12-27",
+  "change": "YouTube Shorts descriptions (scripts/yt_short.py) now open with 'Press play: free 24/7 metal playlist' (the YouTube playlist link) and put the site (shows, news, free weekly email) on line two; the duplicate playlist line at the bottom is gone.",
+  "why": "Weekly back office: listening happens on YouTube, not the site (24/7 playlist about 71 views on Dec 27, site 0 listening hours in 7 days); YouTube was this week's biggest gain (views 1,328 -> 9,733, subscribers 5 -> 13). The playbook's Dec 27 rule says the one ask where a link is clickable is Play on the playlist. Decision test: free, true, good for bands (their songs get played) and fans.",
+  "number": "youtube_radio_views per day, from about 71 (4,740 -> 4,811); also visitors from utm_source=youtube",
+  "check": "2027-01-10",
+  "undo": "Put back the Dec 21 first line (site first) in scripts/yt_short.py"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Posts auditor (4:52 PM run): (1) tonight's 5:41 PM Savage Lands post moved to Jan 15 and the Cannibal Corpse / Ace Ventura story moved up from Jan 3 to run tonight; (2) the 3:41 PM and spare-morning band ads ('<band>: N songs. Free. Press play.') never repeat a band that led a post in the 7 days before (was 3; Testament Dec 27 and Dec 31, Exodus Dec 28 and Jan 1 were set to repeat); (3) evening history fallbacks skip a famous band led in the 3 days before (Dec 27 fell to Metallica the day after Lars Ulrich); (4) the 8:41 PM promo skips one whose topic a queued post within 7 days already covers, and tries a history story first; (5) the Dec 29 Raise the Bar post now says 'more than 110 venues' and the pledge's own 'transparent contracts' (KUT Austin: organizer says 230+ venues); (6) health check spam guard now counts every radio band, not only famous ones, plus what really went out in the last 3 days, and flags a band ad repeated within 7 days.",
+  "why": "Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam.' The Dec 25 morning post was Savage Lands with the same Megadeth-drummer hook; the old guard only looked at famous bands and future posts. Sources for the pledge: musosoup.com/blog/venues-taking-a-cut-of-your-merch-a-coordinated-push-to-end-it, kut.org 2026-12-11.",
+  "numbers": "Instagram story Reels Dec 26-27: Entombed 704 views, Iron Maiden 128, Lars 54, Judas Priest 45; plain band ads on Facebook 0 views, Threads 3. TikTok through Buffer: Lars and Judas Priest show 0 views, but Buffer's numbers were last read before those posts went out (metrics 18:22 UTC); the Lars video is public on TikTok (signed-out screenshot).",
+  "undo": "git revert the 'Posts auditor:' commits of Dec 27, 2026 (scripts/social_plan.py, scripts/health_check.py, social/queue.json)",
+  "check_next": "2026-12-30",
+  "check_number": "TikTok video views on posts from Dec 26 on (Buffer metrics refreshed); no 'Spam guard' problem in the health check through Jan 3"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Facebook: posts without a video (the midday, matinee and night slots) now go up as a photo post with the day's card, link in the text, instead of a plain link post. The link post is only the fallback.",
+  "why": "Stranger check of the numbers: since the Page went live on Dec 26, all 5 link posts got 0 views while the Reels got 8, 53, 83, 128 and 13. Socialinsider's 2026 Facebook benchmarks: for small Pages (1-5K followers) image posts average 60 views and link posts 20; for big Pages image 1,125 vs link 200. Decision test: free, no new account, same words.",
+  "numbers": "Facebook non-video posts Dec 26-27: 0, 0, 0, 0, 0 views (social.json).",
+  "undo": "in scripts/autopost.py, Facebook section, delete the 'if img:' photo block so the /feed link post runs again",
+  "check_next": "2027-01-03",
+  "check_number": "average post_media_view of Facebook posts whose link is not /reel/ (from 0)"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Video fix: the thin grey rule under the small headline was drawn on every frame, so in the first second it cut through the big hook (tomorrow's Trivium video read as 'Trivium' crossed out). It now appears with the small headline only.",
+  "why": "Stranger check: rendered the Dec 28 morning video with the new look and looked at frames 0, 1 and 9 seconds.",
+  "numbers": "n/a (bug)",
+  "undo": "git revert this commit's make_reel.py change",
+  "check_next": "2026-12-28",
+  "check_number": "frame 0 of social/cards/2026-12-28-morning.mp4 has no line through the hook"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Two evenings that fell back to promos now carry a famous-band true story: Jan 1 Judas Priest (their name came from a Bob Dylan song), Jan 3 Cannibal Corpse (Jim Carrey put them in Ace Ventura). Each fact on two sources, our own words, no band within 3 days.",
+  "why": "7-day check: Jan 1 evening was 'Got a band?' and Jan 3 evening 'Free weekly email'. Famous-band stories average far more views than promos (Instagram promos 14.7 a post, news 30.9, top band stories 125-704).",
+  "numbers": "type:promo 14.7 views a post over 14 days (scorecard)",
+  "undo": "delete the 2027-01-01 and 2027-01-03 evening entries in social/queue.json",
+  "check_next": "2027-01-05",
+  "check_number": "Instagram and YouTube views of the two posts vs that week's promo posts"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "New look for every video post (Reels, Shorts, Facebook, TikTok): quiet and black like the site, the hook alone and big for the first second in the site's title font (last sentence in red), then the facts one at a time, all words above the platforms' captions and buttons; red stage lights and crowd removed.",
+  "why": "Heavy sent a YouTube Short whose logo, web address and last lines sat under YouTube's own captions and buttons, and said 'none look good', then 'Just do what is best'. Decision test: our own art and fonts (New Rocker, OFL license), matches the site.",
+  "undo": "git revert the 'New video look' commit of Dec 27 (scripts/make_reel.py)",
+  "check_next": "2027-01-03: YouTube average view length and views per Short, Instagram Reel views, for the 7 days after vs the 7 days before (Shorts averaged about 734 views a post in the 14 days to Dec 27)"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Hook test queued for the social manager and the posts auditor: 'story headline' vs our usual hook on history and news posts about metal bands we play. Version A: our current hook. Version B: one surprising true fact, 8-12 words, in big type on the first frame (e.g. a record, a feud, a first, a number), checked on two sources, then 'Hear them free on HeavyMusix Radio' only when the band is on the radio. Run A and B on alternating days for 10 posts each, same slots.",
+  "why": "Heavy sent the Instagram page Unforgettable Concerts (4.8M followers, Dec 27): every post leads with one surprising true story in huge type. Our own numbers agree: history posts get 349 views a post vs 32 for show posts and 11 for promos (scorecard, last 14 days). Decision test: true facts only, our own words and art (never their images, card design or text), metal bands we play, free.",
+  "undo": "stop alternating; keep version A",
+  "check_next": "2027-01-10: views per post and saves/shares for A vs B on Instagram and YouTube Shorts; keep the winner, write it in growth_playbook.md"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "First weekly long YouTube video (tonight, Sunday 5:41 PM slot) checked by a dry build: hard rock and block-list moments now stay out (AC/DC was in, under a 'This week in metal' title promising a link to hear each band), clips run in the order they went out (evenings were playing before mornings), and ties in the title go to the most searched names: 'This week in metal: Iron Maiden, Metallica, Judas Priest and more' (was Iron Maiden, Destruction, Motörhead). 12 moments, 2:41.",
+  "why": "It is the only YouTube upload whose links can be clicked; YouTube sent 8,400 views this week and almost no visitors. Heavy's music rule: hard rock never 'hear them on HeavyMusix Radio'. Decision test: true, on-brand, free, aims at the one number we are missing (YouTube to site).",
+  "undo": "git revert the 'Weekly video' commit of Dec 27",
+  "check_next": "2027-01-03: views on the weekly video and visitors with utm_campaign=weekly (from 0); if under 50 views, test a famous-band thumbnail frame next Sunday"
+ },
+ {
+  "date": "2026-12-27",
+  "change": "Rule set, nothing changed yet: Facebook and Threads keep 6 posts a day until Jan 9. Facebook only switched to live mode on Dec 26 (posts were hidden before), so the 14-day numbers (Facebook 2.4 views a post, Threads 8.4, against YouTube 734 and Instagram 78) aren't a fair test yet.",
+  "why": "Biggest gap between effort and return in the scorecard, but the Facebook data covers mostly hidden posts",
+  "undo": "n/a",
+  "check_next": "2027-01-09: if Facebook is still under 10 views a post and Threads under 15 since Dec 26, cut both to 3 a day (keep the posts with the most views) and put the effort into Shorts; tell Heavy"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Dec 28 morning: Trivium drummer Alex Rüdinger story (turned down the band around 2015, joined in Oct 2025), our own words, two sources; Metal Rock News added to media outreach targets",
+  "why": "Heavy sent the Metal Rock News post (92 likes on Threads): 'Post this story', 'Reach out to them'",
+  "undo": "delete the 2026-12-28 morning queue entry; remove the Metal Rock News target",
+  "check_next": "2026-12-31: views on the Dec 28 morning post vs other news mornings (10-81 on Instagram)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "8 bands (Slipknot, Trivium, Bullet For My Valentine, Killswitch Engage, Deftones, Nightwish, In Flames, Children Of Bodom) now go to Heavy's private Big Hits review playlist, 5 songs a day at most, never straight onto the radio; their 3 robot songs move from the radio to his review",
+  "why": "Heavy: 'Add to my review'",
+  "undo": "empty REVIEW_ONLY in rotator/auto_hits.py",
+  "check_next": "2026-12-28: songs show up in 'PRIVATE: Heavy's Review (Big Hits)' and the 3 moved songs are off the 24/7 playlist"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Radio: 12 more robot-added songs queued off and 9 bands out of robot adds (Five Finger Death Punch, Disturbed, Avenged Sevenfold, Tool, Rob Zombie, White Zombie, System Of A Down, Rammstein, Ministry); 26 waiting 'missing songs' for them held",
+  "why": "Heavy: 'Just metal. Not hard rock', then picked all nine as out",
+  "undo": "git revert this commit; removed songs must be re-added by hand",
+  "check_next": "2026-12-27 after the reshuffle: those songs are gone from the 24/7 playlist",
+  "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Radio clean-up: 10 robot-added songs queued to come off (Korn x2, Ghost x2, and 6 ballads, soft covers or re-releases). Robots never add Korn, Ghost or BABYMETAL (or songs featuring them); the big-hits robot now takes only each band's 5 most-played original songs",
+  "why": "Heavy: 'not good bands like ghost baby metal korn ... Clean up your additions with just the most streamed and metal radio plays'",
+  "undo": "git revert this commit; songs already removed must be re-added by hand",
+  "check_next": "2026-12-27 after the 5:05 AM ET reshuffle: the 10 songs are gone from the 24/7 playlist and remove_queue shows them removed",
+  "result": "Checked Dec 27: every song in remove_queue for Dec 26 shows 'removed' and none is left in show/catalog.json (the radio list).",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Posts and the fan email skip anything naming a band on the block list; hard rock history posts capped at one a week and only when no metal band has a moment that day",
+  "why": "Heavy: 'Any auto posts and emails follow the music rule in or out', then 'Your thought'. AC/DC got Facebook's best views in 2 weeks (56), but the brand is metal and the radio can't play them",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-09: views on metal history posts vs the AC/DC post; no hard rock post more than once a week"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "24/7 playlist renamed 'HeavyMusix Radio: 24/7 Metal Playlist'; the first line under it no longer names bands: 'All metal, all day. Old school to extreme, big names to bands you haven't heard yet'",
+  "why": "Heavy: 'The playlist is metal. I don't like what u call it as you name old bands'. It keeps the searched words 'metal playlist'",
+  "undo": "only on Heavy's word: no band names in the playlist's name or text",
+  "check_next": "2027-01-09: playlist views from 4,740. This replaces the band-names test of the same day"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Fan questions: the 8:41 PM post now asks a question whenever that day's afternoon post isn't one (queued posts and the famous-band extra were taking the afternoon, leaving Wed/Fri/Sun with no question), and a question posted in the last 14 days is skipped",
+  "why": "Questions are our best Threads posts (19-20 views vs 1-6 for the rest) and feed fan_answers.json; tomorrow had no question, and 'Gateway song' (asked Dec 22) was next in line",
+  "undo": "git revert this commit (scripts/social_plan.py _question and plan night)",
+  "check_next": "2027-01-03: questions posted Dec 27-Jan 2 (should be 6-7, none repeated) and Threads replies/views on them vs the Dec 22-25 questions"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Dec 27 morning: Metallica Master of Puppets history gets a specific hook ('41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS') and a pick-one ask instead of the generic 'TODAY IN METAL HISTORY' / 'Did you know this one?'",
+  "why": "Generic history hooks averaged 6 views a post over 14 days (scorecard); band-first specific hooks got 123-128 on Instagram (Dave Murray, Iron Maiden BBC)",
+  "undo": "delete the 2026-12-27 morning entry in social/queue.json",
+  "check_next": "2026-12-30: Instagram and YouTube views on Dec 27 morning vs the Dec 23 and Dec 26 mornings (81, 432 with a band share)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Rising bands get two of the next morning posts (Praetor Dec 29, Entheos Jan 2) in place of the news headline, using the Bloodstain recipe: one band, a hook a stranger would stop for, a famous name or surprising fact, tag and share invite. Bloodstain thanked in a comment.",
+  "why": "Bloodstain reposted our Dec 26 Reel: 432 views, 20 likes on Instagram, our best ever (next best 128). News mornings got 10-81. A band sharing beats a famous band ignoring us: Metallica's birthday post had 36.",
+  "undo": "remove the Dec 29 and Jan 2 morning entries in social/queue.json",
+  "check_next": "2027-01-05: Instagram views vs. 432 and vs. news mornings, did either band share, new followers. If one of two shares, keep two rising-band mornings a week"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Second Instagram slides post, Jan 14: 'A booker says yes tonight. Is your band ready?' ending with 'send this to the bandmate who has all the files'",
+  "why": "Heavy sent @disc.live's slides: 99 sends against 195 likes. Useful band advice gets passed on",
+  "undo": "remove the Jan 14 entry in social/queue.json",
+  "check_next": "2027-01-18: sends and saves on Jan 14 vs. Jan 5. The better ending goes on the next one"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Instagram can now get swipe-through slides; the Jan 5 band post is the first (7 slides)",
+  "why": "The two most shared posts Heavy sent were slides",
+  "undo": "take \"slides\" out of the queue entry",
+  "check_next": "2027-01-09: saves and sends on Jan 5 vs. our Reels, and that it really posted as slides"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Festival and cruise pages with a Play button each; one friendly note a day to a festival from Dec 27, 70000 Tons first (sails Jan 14); post Jan 10",
+  "why": "Heavy: 'How do we use it to partner up with the festivals'",
+  "undo": "see site_log.json",
+  "check_next": "2027-01-26: festivals that answered or shared, visits to metal-festivals pages"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Collab invites upgraded: Band of the Week's Thursday Reel invites that band, a Jan 31 Reel invites all four, up to 5 per post, and we now record who accepts",
+  "why": "Heavy: 'that share idea. How do we use it wisely'. A shared post reaches the followers of every account on it. The five invites so far had nobody checking them.",
+  "undo": "git revert this commit",
+  "check_next": "2027-02-01: accepted invites, and Instagram views on shared Reels vs. our usual (53 a post)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "'Tag a metal band the world should hear' queued 2027-01-08 evening (Instagram, YouTube, Facebook, Threads, Bluesky)",
+  "why": "Heavy sent a tag-the-artist post with more comments than likes. Tagged bands get a notice, so each answer can bring a band to us. Our last 19 Instagram posts got 1 comment.",
+  "undo": "delete that queue entry",
+  "check_next": "2027-01-12: comments and bands tagged; 5 or more = run it monthly and post 'You said it' with the bands named"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "'Let's make metal fair' posts: five promos on what we give free (band page, fair airplay, deal calculator, band tips, no account); Jan 13 evening post uses the same idea on Instagram and YouTube",
+  "why": "Heavy: 'promote what's free', then 'Not directly attacking just why we are better' (first version compared us to others; rewritten before any went out)",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-23: views and replies per fair-metal promo vs. the other promos"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Anonymous questionnaire 'What would make metal fair for bands?' at heavymusix.com/say; posts Jan 7 (fans) and Jan 12 (bands), a line in Tuesday's email",
+  "why": "Heavy's idea",
+  "undo": "see site_log.json",
+  "check_next": "2027-01-26: number of people who answered; nothing is said or built from it before 25 answers"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "'Comment METAL and we'll DM you' is out of Instagram captions; the ask is now the real question plus 'link in bio'",
+  "why": "Heavy doubted it; the numbers agree: 0 DMs ever, 1 comment on 19 posts",
+  "undo": "\"invite\": true in social/comment_dm.json",
+  "check_next": "2027-01-09: Instagram visitors to the site and comments per post"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Get heard page: 'Tell me when it opens' email button in place of a text link",
+  "why": "Bands visit almost daily and had nothing to do there",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-09: follow_opens and email sign-ups (0 of each on Dec 25)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Band of the Week from Jan 4: Necrot, Konvent, Enforced, Pest Control. Five posts each (Mon, Wed, Fri, Sun 3:41 PM; Thu 8:41 AM, which also reaches Instagram and YouTube), a spot in the Tuesday email, one note to the band on Tuesday.",
+  "why": "Heavy: 'Do it partner'. Bands pay others for this; we give it free, and the band has a reason to share us with its own fans.",
+  "undo": "Empty 'weeks' in social/band_of_week.json",
+  "check_next": "2027-02-01: how many of the 4 bands shared it, and band page visits in their week vs. the week before"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Band post queued Jan 13 evening: three questions to ask before paying for a write-up; ends on 'here, bands never pay'",
+  "why": "Heavy sent a paid-coverage ad with 261 sends and 47 comments: bands want this. We never sell coverage, so we help them judge the offers.",
+  "undo": "delete the Jan 13 evening entry in social/queue.json",
+  "check_next": "2027-01-16: sends, saves and comments vs. the Jan 5 band post"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Fan questions: 5 new ones that teach us something (how fans find bands, shows they missed, what makes them turn a station off, when they listen, what they want in an email), each question gets its own quiet plug and page, answers saved in social/fan_answers.json",
+  "why": "Heavy's idea. Gateway song question: 2 replies, our best Threads post of those days (checked Dec 23).",
+  "undo": "git revert this commit",
+  "check_next": "2027-01-09: replies per question post (before: 0-2) and visits from Threads, Facebook and Bluesky"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Press-play picker (social_plan._hear) skips any band a hand-written queue.json post covers within 3 days, and the famous-band morning never repeats within 3 days (worked out in date order from Dec 20). Black Sabbath's first-album story moved Jan 1 -> Jan 2 afternoon (Cozy Powell's Dec 29 post links Black Sabbath too). 14 days checked: no band repeated within 3 days.",
+  "why": "The 7-day check found Anthrax and Metallica twice in one day (Dec 31, Jan 2), Judas Priest and Black Sabbath two days apart, and Meshuggah two mornings running. Heavy: no duplication. Also 10x faster (bands read once).",
+  "numbers": "n/a (quality fix)",
+  "check_next": "none",
+  "undo": "git revert the 'Growth:' commit of Dec 26 evening"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New page heavymusix.com/metal-2026.html: every song on HeavyMusix Radio with a checked 2026 year (122 songs, 68 bands), one Play for all, famous bands first, one band at a time. Dec 30 night post (Threads, Facebook, Bluesky) leads with Metal Hammer's No. 1 song of 2026 (Anthrax), which is on our radio.",
+  "why": "Year-end lists are out (Metal Hammer Dec 22, Loudwire, Revolver) and people want to hear the year's songs; 5 of Metal Hammer's top 20 are on our radio. Yesterday: 14 visitors, 10 on the home page, 0 play taps. Decision test: songs already on the radio, facts from the list's own publisher, free, no new look (gym.html's design).",
+  "numbers": "Before: page new, 0 visits; site play taps 0 on Dec 25",
+  "check_next": "2027-01-09: visits to metal-2026.html and play taps there (band-top/playband events); under 10 visits = fold it into the weekly email instead",
+  "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html; remove the 2026-12-30 night entry in social/queue.json"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Bands on the radio get their biggest missing songs: 789 ready, up to 35 a day, Arizona first, then Bay Area, LA, everyone else. Big-band hits stay at 15 a day. Two curiosity posts queued (Jan 5, Jan 9).",
+  "why": "Heavy's order. People press Play for songs they know.",
+  "undo": "Remove the fill_tops step in playlist-rotator.yml; delete the two queue entries",
+  "check_next": "2027-01-09: 24/7 playlist views (4,740 on Dec 26) and site listeners; 2027-01-16: curiosity posts vs. band-name posts"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Series 'The people who built metal': five more posts queued every other Thursday, Jan 21 to Mar 18 (Megaforce, Neal Kay, Monte Conner, Earache, Nuclear Blast), each opening with the famous band, one note to each once live.",
+  "why": "Heavy's idea. Famous-band Shorts get 1,053-1,386 views, so the band opens and the pioneer is the answer.",
+  "undo": "Delete those dates in social/queue.json and social/industry_days.json",
+  "check_next": "2027-02-05: views of the first three against 1,000; under 300 = stop"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "The daily videos (up to 3) now also go up as Instagram Stories. The music credit shows on every video's end card.",
+  "why": "Heavy: 'These are good for stories too right?' Free, no extra work. Honest size: Stories mostly reach our 18 followers and can't carry a tappable link from a robot.",
+  "undo": "Delete the 'Instagram Story' block in scripts/autopost.py",
+  "check_next": "2027-01-09: Instagram followers (from 18) and whether any Story was refused (instagram_story_note in social/posted.json)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New series: people behind metal, plus Jinjer. Six posts queued (Metal Blade Jan 7, Jinjer Jan 11, Mar 6, Mar 15, Riki Rachtman Jun 15, Eddie Trunk Aug 8), with one friendly note to each once the post is live.",
+  "why": "Heavy's idea. Our 5 best Shorts (1,053-1,386 views) are all famous names tied to a date. Industry names are less known, so the first one leads with Metallica.",
+  "undo": "Delete the entries in social/queue.json and social/industry_days.json",
+  "check_next": "2027-01-14: views of the Metal Blade and Jinjer Shorts against 1,000; replies or shares from the two notes"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "First longer story video for YouTube: 'He Lost 2 Fingertips on His Last Day at Work. Then Came Black Sabbath.' (4 minutes, our own drawings and on-screen words, licensed music, no voice). New: scripts/yt_story.py, scripts/stories/, workflow 'YouTube story video'.",
+  "why": "Shorts get views but not subscribers (10 from 8,191 views). A creator Heavy sent shows 10.7M views and 1.1M watch hours (about 6 minutes a view): long videos, not Shorts. On YouTube, 'The Band That Invented Heavy Metal' has 605K views and 'Before Metallica, There Was Exodus' 133K in 8 months.",
+  "undo": "Delete or hide the video in YouTube Studio; the robot never uploads the same story twice.",
+  "check_next": "2027-01-09: subscribers gained (from 10), views, average minutes watched. Under 100 views or under 1 minute watched = wait for Heavy's voice before making another"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New radio hook for Jan 6 evening: 'No classic rock. No hair bands. Just heavy.' Rage Against The Machine and Faith No More are blocked from the radio again.",
+  "why": "Heavy's own rule says what makes us different in one line; our promos so far get 8 to 55 views, so they need a stronger hook.",
+  "undo": "Delete the 2027-01-06 evening entry in social/queue.json; edit SKIP in rotator/auto_hits.py",
+  "check_next": "2027-01-09: YouTube views against the older promos (8 to 55)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Hard rock names may appear in news and history posts, one point under metal bands. Classic rock, hard rock and hair bands are blocked from the radio.",
+  "why": "Heavy: \"I'm fine for news posts but not radio\"; classic rock, hard rock and hair bands don't fit. All 225 bands on the radio were read against the rule: none breaks it.",
+  "undo": "Edit HARD_ROCK in scripts/social_plan.py and SKIP in rotator/auto_hits.py",
+  "check_next": "2027-01-02: AC/DC Short views against the metal Shorts (1,053-1,386); if it doesn't beat them, stop hard rock posts"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Band page notes doubled to up to 8 a day; bands with only label, PR or booking contacts are back in play.",
+  "why": "A band sharing its page is the one outreach that has worked (Savage Lands, 1 of 16)",
+  "numbers": "16 written, 1 shared, 170 left",
+  "check_next": "Jan 9, 2027: notes sent, bands that shared, visits from band shares and Instagram",
+  "undo": "Put 4 back in CLAUDE.md"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "The 'today' link in history posts opens the top of the home page, where Listen free is, instead of jumping halfway down past it.",
+  "why": "Visitors come but don't press Play (0-2 listeners a day); the AC/DC post sent people past the button",
+  "numbers": "Before: 0-2 listeners a day, 2 home-hero play taps on the best day",
+  "check_next": "Jan 9, 2027: play-tap/home-hero per day",
+  "undo": "Put #tihist back in today/index.html"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "First post made to be sent to one friend: Disturbed's Sound of Silence, 'For the friend who says metal is just screaming' (Jan 3 afternoon, video). Two gym outreach notes sent with ?ref=mw and ?ref=ddm.",
+  "why": "Only 1 song share in 7 days; Instagram and Facebook push what people send to each other",
+  "numbers": "Before: 1 share in 7 days",
+  "check_next": "Jan 9, 2027: views and shares on the Disturbed post vs other known-band posts; visits with ref mw and ddm",
+  "undo": "Remove the Jan 3 entry from social/queue.json",
+  "verdict": "undone",
+  "result": "Dec 27 auditor: removed before it ran. Disturbed is off the radio (Heavy, Dec 26: 'Just metal. Not hard rock') and has no band page, so 'Hear Disturbed free on HeavyMusix Radio' and its link were false. Redo the send-to-a-friend test with a metal band we play."
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New: metal workout playlist, playable at heavymusix.com/gym and as a public YouTube playlist, made only from songs already on the radio. Posts Dec 31 (3:41 or afternoon slot, video) and Mon Jan 4 evening.",
+  "why": "People search for metal workout playlists and gyms fill up in January; a private person's list is first in that YouTube search, so it can be won",
+  "numbers": "Before: 0 plays, 0 page visits; site listeners 0-2 a day",
+  "check_next": "Jan 9, 2027: gym.html visitors and YouTube playlist views (site plays from this page count under play-tap/band-top with the band pages, so judge by visits). Nothing moved = change the name once, then fold it in",
+  "undo": "Delete gym.html block in build_pages.py, show/gym.json, the two queue entries, and set the YouTube playlist private",
+  "test": "Two hooks: Dec 31 plain offer ('40 heavy songs for the gym. Free.') vs Jan 4 tease ('Your gym's music is too soft. Fix it.'). Compare views and watch time; the winner's style leads the next promo hooks.",
+  "status": "YouTube playlist https://www.youtube.com/playlist?list=PLV76MN0a1bMU: 20 of 40 songs in on Dec 26 (YouTube's daily limit). The rest go in by themselves at 1:40 AM Arizona, Dec 27; the daily growth job checks that it has 40."
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Fixed: 'press play' mornings no longer repeat a band (Black Sabbath was set for Dec 29 and 30). 60 days checked, no repeats within 3 days; famous bands need 4+ songs.",
+  "why": "Heavy: no duplication",
+  "numbers": "n/a",
+  "check_next": "none",
+  "undo": "git revert"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "The 24/7 playlist is now called 'HeavyMusix Radio: Best Metal Songs, 24/7 Metal Playlist' (was 'HeavyMusix Radio: Metal 24/7, Worldwide') and its description opens with the famous bands on it and 'save this playlist'.",
+  "why": "The playlists that win a YouTube search for heavy metal playlists use those searched words in the name and name famous bands first; ours had none of them and was not in the results we saw",
+  "numbers": "Before: 4,740 playlist views, not in the results seen for 'heavy metal playlist'. Checked signed out from a US computer: the songs show. YouTube's own data, Dec 26: 1,074 of 1,092 play in the US, 971 to 1,048 in 16 other countries. A cloud browser that says 'No videos in this playlist yet' is being refused itself; confirm with the Public view screenshots workflow before treating it as a fault.",
+  "check_next": "Jan 9, 2027: playlist views (from 4,740) and whether it shows up for 'best metal playlist'",
+  "undo": "Put the old title and description back in scripts/yt_setup.py and run YouTube setup with what=main"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Every video now opens with the band's name and the hook, big, on the very first frame. Our logo waits small under the words and only fills the screen on the end card. Starts with the 1:41 PM AC/DC Short.",
+  "why": "The first frame was our logo on an empty red screen and the band's name was the smallest line. Instagram Reels were watched about 3-4 of 12 seconds; guides agree the first frame decides whether people swipe.",
+  "numbers": "Before: Instagram average watch 2.8-4.3 s on the four best Reels (123-165 views); YouTube known-band Shorts 1,053-1,386 views",
+  "check_next": "Jan 2, 2027: Instagram average watch time (goal 5 s) and views per known-band Short (goal over 1,390)",
+  "undo": "git revert 'Videos: hook on the first frame'"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New YouTube Short about two days in three at 3:41 PM: 'press play' on a famous band (first: Meshuggah, Dec 27). Title says '<band>: N songs, free, press play'. If a morning has no story, a famous band runs instead of a plain promo.",
+  "why": "Known-band Shorts get about 1,050-1,390 views, promos 8-55, but none of our Shorts ever asked people to listen",
+  "numbers": "site listeners: 1, 2, 2, 0 on Dec 22-25",
+  "check_next": "Jan 9, 2027: views on these Shorts, radio playlist views gained, site listeners. Under 300 views a Short and no more plays = stop them.",
+  "undo": "take 'matinee' out of scripts/yt_short.py"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Facebook Reels: no links in the caption, one tappable link in the first comment",
+  "why": "Captions carried three links; Facebook shows posts with links to fewer people",
+  "numbers": "0 views a post before today (posts were hidden)",
+  "check_next": "Jan 9, 2027: Facebook views per Reel and site visits from Facebook",
+  "undo": "facebook_reel caption in scripts/social_plan.py"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "FIXED Dec 26, 1:00 PM: Facebook robot posts were hidden from the public because the posting app was never published. App switched to Live (with the privacy page added); three robot posts, old and new, now open for a signed-out visitor.",
+  "why": "In Development mode only people with a role on the app see its posts. Facebook's own data still said 'published' and 'public', so the robots never noticed.",
+  "numbers": "Facebook: 27 posts, 4 views, all on hand-made ones",
+  "check_next": "Jan 2, 2027: Facebook views per post (was 0). Health check warns if the newest 8 posts total 0 views.",
+  "undo": "Meta app dashboard > Publish > Unpublish (would hide the posts again)"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Bluesky posts now carry #metalsky and #HeavyMetal",
+  "why": "The biggest metal feed there only collects posts with 'metalsky' in them; ours never had it, so only our 3 followers could come across them",
+  "numbers": "3 followers, 0-1 likes a post",
+  "check_next": "Jan 9, 2027: likes and followers on Bluesky",
+  "undo": "tags line in scripts/autopost.py, Bluesky block"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "heavymusix.com/join (short email address) now in Instagram and TikTok email posts, every YouTube Short's description and our YouTube channel description",
+  "why": "links there can't be tapped, and no post had ever used the short address",
+  "numbers": "0 real email fans, 0 sign-up taps in 7 days",
+  "check_next": "Jan 9, 2027: join-start, join-sent and email subscribers",
+  "undo": "git revert 'Email: use heavymusix.com/join'"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "The radio is now on our YouTube home page, right under the trailer ('Listen now: free metal radio, 24/7'). Videos end with 'Tap our name to listen free'. Radio playlist views are counted daily.",
+  "why": "Shorts bring about 9,000 views but people who tapped our name never saw the radio",
+  "numbers": "Radio playlist: 4,740 views on Dec 26 (Heavy's own plays included)",
+  "check_next": "Jan 2 and Jan 9, 2027: youtube_radio_views gained per day",
+  "undo": "remove the row in YouTube Studio, Customization; git revert the end card line"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "TikTok posts through Buffer (free): 10 famous-band stories scheduled Dec 26 to Jan 2, and a Wed/Sat task refills it and reads the results. The Sunday 'post these by hand' email is off.",
+  "why": "Heavy: 'Use Buffer for this'. TikTok had 4 videos, the last on Dec 20, because it waited for his login.",
+  "numbers": "Dec 26: 0 followers, 0 likes, 4 videos; Buffer reports 0 views on all 4 (one shows 2.4 minutes watched, so its count may be incomplete)",
+  "check_next": "Jan 2, 2027: views per TikTok and visitors from TikTok",
+  "undo": "turn off the TikTok refill task, delete the scheduled posts in Buffer, turn the Sunday pack task back on"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Six posts a day (was three) on Threads, Facebook and Bluesky, every 2-3 hours from 8:41 AM to 8:41 PM. New: a rotating site promo, 'Press play: <band>' (famous and lesser-known on alternate days, by rotation only), and a night question or promo. Promos sell one reason each (your town's shows, the 2-minute email, the band tip kit, your metal birthday, find your band, Fair Deal), not 'join our email'. Instagram stays at 2 and YouTube at 2-3. Weekly video now includes the third Shorts.",
+  "why": "Heavy, Dec 26: post every few hours with promos in rotation. Most 2026 guides say 1-3 a day on Threads and 1-2 on Facebook, so this is above the usual; with 0 followers there we have little to lose and it is easy to undo. Newsletter guides agree a specific reason beats 'sign up for my newsletter'. Baseline: Facebook 4 views from 25 posts, Threads 150 from 25.",
+  "number": "visitors a day from Threads, Facebook and Bluesky (visitors.json top_referrers), then signup_clicks and play_taps",
+  "check": "2027-01-09",
+  "undo": "Remove the 18:41, 22:41 and 03:41 UTC lines from .github/workflows/autopost.yml"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "New Short/Reel format (scripts/make_reel.py): the hook shows alone, facts arrive one sentence at a time, heavymusix.com stays small on screen throughout, and the end card about us is 1.7 s instead of 3.4. The seven stories for Dec 27-Jan 2 now tease in the title and answer in the video.",
+  "why": "Heavy, Dec 26: 'you are not learning adjusting and doing'. Our own numbers: Shorts were watched 10-11 of 12 s on average, close to where the end card came up; that is a hint, not proof. Fliki's faceless-channel test: pictures changing every 2-4 s held people better than 5-7 s. YouTube search Dec 26, metal story Shorts from the last 2 days: 'This Drummer Saved Metallica!' 30K, 'The Metal Band That Inspired METALLICA' 20K: the title holds back the answer. Replaces the look test planned for after Jan 9.",
+  "number": "average % watched (social.json) vs 77-89% on birthday Shorts before; views are the third-Short test's number",
+  "check": "2027-01-09",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Weekly YouTube video: its description now has a tappable link to the free Tuesday email, right under the radio link.",
+  "why": "Heavy, Dec 26: views, listeners and email list. Long-video links can be tapped, Shorts links can't, and the email had no link there. 2 email fans, 0 sign-up taps in 7 days.",
+  "number": "visitors to newsletter.html from utm_campaign=weekly, and signup_clicks",
+  "check": "2027-01-10",
+  "undo": "Remove the 📬 line in describe(), scripts/yt_weekly.py"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Seven true famous-band stories hand-written for Dec 27-Jan 2 (Judas Priest, Lemmy, Slayer, Iron Maiden, Black Sabbath, Dio, Metallica); three run as third Shorts. They fill slots that would have been tips, shows lists or promos, because the history bank had nothing from Dec 28.",
+  "why": "Heavy, Dec 26: 'Explain why we don't post more', 'Get it done'. Supply of famous-band stories, not YouTube, was the limit: true stories don't need an anniversary, so we no longer run out. Part of the third-Short test, same number. Decision test: two sources each, free, good for bands and fans; each ends on hearing the band on our radio.",
+  "number": "average views of these story Shorts vs birthday/anniversary Shorts (1,005-1,380)",
+  "check": "2027-01-09",
+  "undo": "Remove the entries whose note starts 'Dec 26 true metal story' from social/queue.json"
+ },
+ {
+  "date": "2026-12-26",
+  "change": "Third YouTube Short on days with a famous band's history moment the morning and evening posts don't cover (1:41 PM; scripts/social_plan.py _famous_extra, yt_short.py). Other afternoons keep the question or tip and stay off YouTube. First one: AC/DC, Dec 26.",
+  "why": "Heavy, Dec 26: 'Why are we not posting more'. Shorts led by Iron Maiden, Motörhead or Judas Priest got 1,005-1,380 views each; Dec 24 had three Shorts and both famous ones passed 1,300. The rest got 8-875. YouTube's upload limit is not the constraint. Decision test: checked facts, free, good for bands and fans; no filler added.",
+  "number": "views on third Shorts, and YouTube visitors a day in visitors.json (baseline Dec 20-25: 2-7 a day)",
+  "check": "2027-01-09",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-24",
+  "change": "Weekly long YouTube video 'This week in metal' (scripts/yt_weekly.py): Sunday evenings, instead of that evening's Short, the week's news and history clips are stitched into one landscape video whose description has a clickable link to every band page and story.",
+  "why": "Heavy's first goal (100 radio listening hours a week). YouTube is our biggest reach (~500 views a Short) but Shorts links aren't clickable; long-video description links are, and Shorts can point to the long video with YouTube's related-video link (YouTube Creator blog). Decision test: legal (our own clips, credited CC music), free, aims at listeners.",
+  "number": "visitors from utm_campaign=weekly and play taps on the pages it links",
+  "check": "2027-01-10",
+  "undo": "Delete the Sunday branch at the top of scripts/yt_short.py"
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Band tags: Iron Maiden (@ironmaiden) and Black Sabbath (@blacksabbath) added to show/bands.json with ig_ok, so the Dec 24 and Dec 25 Iron Maiden posts and the Dec 29 Cozy Powell / Black Sabbath post @mention the band on Instagram.",
+  "why": "Tagged posts can be seen and reshared by the band's own followers; we have 3 big-name posts in the next week about these bands. Each handle confirmed on two independent sources (Iron Maiden: rockcelebrities.net and melodicmag.com, both linking/citing @ironmaiden posts; Black Sabbath: iheart.com and gigwise.com embeds from @blacksabbath). Decision test: true, free, good for bands, fans and us.",
+  "numbers": "Instagram 17 followers; Instagram Reels 8-36 views each Dec 21-23.",
+  "undo": "Remove ig/ig_ok from iron-maiden and black-sabbath in show/bands.json.",
+  "check_next": "Dec 30: views and reach of the Dec 24/25 Iron Maiden Reels vs the Dec 21-23 Reel average (about 23 views)."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "History posts about a band on HeavyMusix Radio now link to that band's page (Listen box plays the band) instead of today/ (scripts/social_plan.py _band_page). Tue Dec 29 evening hand-written in queue.json: Cozy Powell (Black Sabbath, Rainbow) born Dec 29, 1947, linking to the Black Sabbath page; it would have fallen back to the radio promo. Health check: the afternoon post's missing Instagram is no longer reported as a problem (afternoons skip Instagram on purpose); closes the false alarm in issue #18.",
+  "why": "Weakest step is visitor -> Play: 63 visitors Dec 20-22 gave 1 play tap, 0 listening hours, 0 sign-up clicks. People land on the page the post was about (Leaves' Eyes story: 3 YouTube visitors), so that page must offer the music (message match: Mailchimp, Leadpages; radio guides: Pro Radio, Zeno.fm). Decision test: free, true, good for bands (their page), fans (one tap to their music) and us (listeners). Facts: Louder and Songfacts.",
+  "numbers": "Baseline Dec 20-22: play_taps 1 per ~63 visitors; listening hours 0; history posts 278 views each (scorecard 14 days).",
+  "undo": "git revert the 'Growth:' commit of Dec 23 evening, or in _history set page back to 'today/'. Remove the 2026-12-29 evening entry from social/queue.json.",
+  "check_next": "Dec 30, 2026: play_taps per heavymusix visitor in visitors.json (Dec 24-29) vs 1 in ~63; visitors to bands/ pages from utm autopost; Dec 29 Short views vs history average 278."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Bloodstain: confirmed their Instagram (@bloodstain.official) and queued a Dec 26 morning post about them (Entombed's Alex Hellid producing, Kreator support date), so the post tags them and sends a collab invite.",
+  "why": "Heavy spotted @bloodstain.official resharing a Brazilian radio show's post about Disdained (a song on HeavyMusix Radio): bands reshare stations that feature them, the same pattern as Savage Lands. Decision test: checked facts from bands.json, free, good for band, fans and us.",
+  "numbers": "Baseline: Instagram 17 followers; Bloodstain page visitors before Dec 26.",
+  "undo": "Remove the 2026-12-26 morning Bloodstain entry from social/queue.json.",
+  "check_next": "Jan 2, 2027: Dec 26 post views vs. usual; did Bloodstain reshare or accept the collab?; Bloodstain page visitors."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Band page emails (daily robot): up to 4 a day instead of 2; every note now also asks bands to tag @heavymusix on Instagram; picks bands with their own website contact page first, then well-known musicians who still answer their own email (like Savage Lands); bands with no public email are logged in band_notes.json no_email and skipped for 60 days.",
+  "why": "Heavy, Dec 23: 'I think you contacting bands and such may work well', 'Do your thing to make us grow'. Savage Lands answered within minutes and asked what to repost; 1 reply from 7 notes so far. Bands sharing their page reaches exactly our listeners. Decision test: true facts from bios, free, no asks beyond a share, good for bands, fans and us; cost is a few robot minutes a day.",
+  "numbers": "Baseline Dec 23: 7 band notes sent, 1 reply (Savage Lands); 104 visitors in 7 days; Instagram 17 followers; 0 sign-up taps.",
+  "undo": "Set the 'HeavyMusix band page emails' scheduled task back to 2 a day and drop the tag line from its note.",
+  "check_next": "Jan 6, 2027: notes sent vs replies, any @heavymusix tags or shares, band page visitors from those bands, Instagram followers."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Savage Lands: 10 more songs on HeavyMusix Radio (Heavy's order; 11 total, Blind Architects after Slayer's Raining Blood), Reel moved to Christmas morning with 'Megadeth's drummer's band' first, plus a Dec 27 evening guest-list post so it also goes out as a YouTube Short. Clip and picture-card label is now plain text with red rules instead of a red pill that looked like a button (tapping it only paused the video).",
+  "why": "Heavy: post faster while the band is engaged; band name and Megadeth first grabs attention; a fake button that leads nowhere should go. Decision test: true facts (bands.json bio, two sources), our licensed music, good for band, fans and us.",
+  "numbers": "Baseline: Savage Lands page visitors before Dec 23; Instagram collab with @savagelands_project not yet offered.",
+  "undo": "Remove the two Savage Lands entries from social/queue.json; git revert the label commit for the pill.",
+  "check_next": "Jan 2, 2027: Dec 25 Reel and Dec 27 Short views vs. 76-309; collab accepted?; Savage Lands page visitors and plays."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Test: answered a band's 'which post should we repost?' (Savage Lands) by pointing them to their HeavyMusix band page and asking them to tag @heavymusix on Instagram so we can share it back.",
+  "why": "Heavy said yes (Dec 23). Decision test: free, true, good for the band (page about them), fans (one tap to the radio) and us (new audience); no promise of coverage, no deal.",
+  "numbers": "Baseline: /bands/savage-lands.html visitors before Dec 23.",
+  "undo": "Nothing to undo; stop asking bands to tag us if it doesn't help.",
+  "check_next": "Jan 6, 2027: visitors to /bands/savage-lands.html and any @heavymusix tag from Savage Lands. If it brings people in, end every band note with the same ask.",
+  "result": "Dec 23, 2:09 PM Arizona: Savage Lands (@savagelands_project, verified, about 28K followers) shared their HeavyMusix band page to their Instagram Story with a link sticker and an @heavymusix mention. Early sign the band-page-plus-tag ask works; confirm with visitors on Jan 6. Heavy reshared it to the @heavymusix Story (with their music if available), followed @savagelands_project and thanked Sylvain by DM the same afternoon."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Automatic history videos lead with the band's name instead of a bare year; Sunday evening is history pointing to the email page instead of an email promo; Dec 25, 26 and 31 evenings hand-written (Iron Maiden, Lars Ulrich, Scott Ian); forum pack and daily learning loop added to the playbook and daily report.",
+  "why": "Heavy asked to keep learning and adjusting on posting and forums. Decision test: free, true (two sources each), aimed at our best format.",
+  "numbers": "social.json Dec 23: known-band Shorts 76-1,365 views; Shorts about ourselves 7-29; email promo Short 7. 0 listeners, 88 visitors in 7 days.",
+  "undo": "git revert the 'Social: band name first' commit",
+  "check_next": "Jan 2, 2027: views on the Dec 25, 26, 27 and 31 Shorts vs 76-309; newsletter.html visitors on Dec 27-28."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "New pitch in every auto-post caption, video end card, picture card, YouTube Short description, Facebook first comment, Bluesky card and the YouTube channel description: 'Tired of searching for metal? We put it all in one place' replaces 'Free metal radio 24/7'. Also: Dec 23 and 24 Iron Maiden posts link to the Iron Maiden page (it has a Listen button) instead of a history page; Dec 24 posts hand-written (Maiden's banned No. 1, Lemmy's Christmas Eve birthday); false band tags fixed ('until his death' tagged #Death).",
+  "why": "Heavy's own reason for building it (Dec 22). 'Free metal radio' alone competes with every music app; promos on it got 5-30 views. He asked Dec 23 whether the pitch was being updated everywhere.",
+  "undo": "git revert the 'Social: one-place pitch' commit",
+  "check_next": "Jan 6, 2027 review: visitors from YouTube/Instagram/Facebook (utm) and radio listeners vs Dec 9-22."
+ },
+ {
+  "date": "2026-12-23",
+  "change": "Video end card (scripts/make_reel.py): 'Press play. It's free.' replaced with 'Tap our name, then the link'.",
+  "why": "Heavy tapped 'Press play' at the end of the Wacken Reel and the video just paused: nothing inside a Reel or Short can be tapped. The end card now says what works. Decision test: fix, true, no cost.",
+  "undo": "git revert the 'Fix: video end card' commit",
+  "check_next": "Visitors from Instagram and YouTube in visitors.json, Dec 24-30 vs Dec 17-23."
+ },
+ {
+  "date": "2026-12-22",
+  "change": "Thursday evening now leads with today's most famous metal-history moment; the worldwide hub/city post is only the fallback (it still runs Tue afternoon and Mon evening when there is no shows list). Playbook corrected: news Shorts with a known band in the title now do well on YouTube.",
+  "why": "YouTube is our reach; the hub/city Short got 12 views while news and history Shorts got 152-1,356. Decision test: free, true, aimed at reach that feeds visits.",
+  "numbers": "social.json Dec 22 19:54 UTC: 'Is your city on it?' Short 12 views (IG 32, Threads 2); Soulfly news Short 227; Leaves' Eyes news Short 152 after ~4 h; Judas Priest history 1,356; promos 7-17. visitors.json Dec 21: 13 visitors, YouTube the top referrer (6).",
+  "undo": "git revert the 'Social: Thursday evening history first' commit",
+  "check_next": "Dec 24 evening Short views vs the Dec 21 hub Short (12); YouTube referrals in visitors.json."
+ },
+ {
+  "date": "2026-12-22",
+  "change": "Playbook 'This week': every video copies the Judas Priest hook (famous band + moment + year in the first second), history leads on YouTube as a named daily series, one same ask at the end of every video, effort moved off Facebook/Threads, next promo in the history style.",
+  "why": "14 days: the Judas Priest history Short = 1,343 of 1,486 YouTube views; news under 2 views; site promos 5-30; Facebook 0.3 views/post; 0 listening hours.",
+  "check_next": "Jan 6, 2027 review with Heavy: median views per Short, subscribers, visitors from social, listening hours, email sign-ups."
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Fixed the auto-poster crash: the worldwide shows list gained a 4th field per show today, and social_plan.py's shows post expected 3, so the Mon Dec 21 evening post failed twice (5:41 PM and 7:41 PM runs). Read by position now; the evening post was re-run by hand. Queue post's city count updated 309 -> 315 (world-shows.js today).",
+  "why": "A missed slot costs a day's reach on every platform; and 'We say only what's true' (the queued text had yesterday's count). Decision test: fix only, no cost.",
+  "numbers": "Runs 00:41 and 02:23 UTC Dec 22 both failed with 'too many values to unpack'.",
+  "check_next": "2026-12-21-evening in posted.json; next Monday's shows post builds.",
+  "undo": "git revert the 'Social: fix shows post crash' commit",
+  "result": "Checked Dec 23: 2026-12-21-evening is in posted.json and no Auto-post run has failed since (health check: no robot failed in 24 h). Next Monday's (Dec 28) shows post builds in social_plan.py: '3 shows worldwide'.",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Tuesday afternoon post: the worldwide hub post runs only when Monday evening ran the 'shows this week' list; when Monday fell back to the hub (as today, no checked shows in the next 7 days over the holidays), Tuesday afternoon asks fans a question instead.",
+  "why": "Otherwise Threads, Facebook and Bluesky got two near-identical hub posts within about 20 hours (never the same text twice in a row). Fan questions are the reply-driver for Threads/Facebook.",
+  "numbers": "Threads video posts 0-17 views each (Dec 19-21); Facebook Reels 0 views reported on every post so far.",
+  "check_next": "Replies on the Dec 22 afternoon question (Threads, Facebook) vs the Dec 21 afternoon tip post.",
+  "undo": "git revert the 'Social: fix shows post crash' commit (same commit)",
+  "result": "Checked Dec 23: the Dec 22 afternoon question ('Gateway song') got 2 replies and 13 views on Threads, our best Threads post those two days; the Dec 21 afternoon tip got 0 replies, 5 views. Facebook shows 1 comment on each, which is our own link comment. Small numbers, but the question beat the tip.",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Top YouTube Short (Judas Priest, 1,336 views) retitled band-first ('Judas Priest: Live in London, recorded on this day in 2001') and its description given the 24/7 playlist link on top and 'metal shows in your city worldwide' (was 'Arizona shows').",
+  "why": "Matches the Dec 20 Shorts setup and the worldwide hub; the best-performing Short now sends viewers to the radio first. Decision test: true, professional, no cost.",
+  "undo": "Restore the old title 'On this day: 2001 #Shorts' in YouTube Studio."
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Facebook Reels: the Page now adds the site link as the first comment (tappable), 20 s after each Reel posts.",
+  "why": "Facebook is our #1 source of visitors, but links in Reel descriptions can't be tapped; publishers report link-in-first-comment keeps reach. Decision test: free, honest, no spam (one comment on our own post)",
+  "undo": "git revert the 'Facebook: link in first comment' commit",
+  "check_next": "facebook_link_comment in posted.json; Facebook referrals in visitors.json top_referrers",
+  "result": "Checked Dec 23: facebook_link_comment true on every Facebook post since Dec 22 (posted.json). Facebook referrals: 8+2 on Dec 20, 2+1 on Dec 21, 0 on Dec 22 (visitors.json); Facebook post views stay ~0. Can't tell yet whether the comment helps.",
+  "verdict": "keep (too early to tell)"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Fan question posts Wed/Fri/Sun afternoons (replace promo posts); max-image-preview:large on all indexable pages for Google Discover; research-ranked growth plan added to the playbook. Note: the earlier Shorts-description link change helps little, since Shorts description links aren't clickable; the channel link and a weekly long video are the real route (next).",
+  "why": "Promos were our weakest posts; replies drive Threads/Facebook reach; Discover is ~13% of publisher referrals and needs large images. Decision test: free, honest, aimed at visits and sign-ups",
+  "undo": "git revert the 'Growth: fan questions, Discover images, ranked plan' commit",
+  "check_next": "replies on question posts vs promos (2 weeks); Discover in Search Console"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "YouTube Shorts: first line of every description now points to heavymusix.com (with tracking), the YouTube Music playlist moved lower. Growth playbook 'This week' filled with the first real numbers: history beats promos, real photos beat robot cards, Facebook shares send the most visitors, views aren't converting yet.",
+  "why": "Shorts are ~85% of our views but sent 2 visitors on Dec 20; plays on the YouTube playlist never count as HeavyMusix listeners, which the own-stream and label plans need. Reverses the Dec 20 playlist-on-top choice. Decision test: honest, free, aimed at visits, listeners and sign-ups; #7: our biggest audience was being handed to another site.",
+  "undo": "git revert the 'Growth: Shorts link to the site' commit",
+  "check_next": "top_referrers 'YouTube' count over the next 7 days vs 2/day",
+  "result": "Checked Dec 23: YouTube referrals 2 (Dec 20), 6 (Dec 21), 2+1 (Dec 22): about 3 a day vs 2 before, while YouTube views roughly doubled (1,348 -> 2,244). Slight rise; Shorts descriptions aren't tappable, so most of it is likely the channel link.",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-20",
+  "change": "YouTube numbers now in social.json (reports branch): subscribers, views and per-Short views/likes/comments; band-first Short titles (scripts/yt_short.py) and the 24/7 playlist link on top of every Short description.",
+  "why": "Owner asked how to grow YouTube views; we had no YouTube numbers at all.",
+  "numbers": "First read (Dec 21 04:00 UTC): 5 subscribers, 2 Shorts. 'On this day: 2001' (Judas Priest history, Dec 19 evening) 1,329 views, 16 likes, 1 comment. 'Free weekly email' promo (Dec 20 evening) 3 views after about 3 hours. Watch time is blank until the YouTube Analytics API is turned on in the Google Cloud project (owner action).",
+  "check_next": "One history Short is not a pattern yet. Watch the next history Shorts (Thu and Sat evenings) vs promo Shorts. If history keeps winning on YouTube by a wide margin, make the evening YouTube video a history/news one more nights a week.",
+  "result": "Checked Dec 23: 5 history posts averaged 278 views vs news 41, shows 31, email 11, tips 2.5 (scorecard working_last_14_days). History and known-band news keep winning on YouTube by a wide margin.",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-20",
+  "change": "Mon Dec 21 evening (social/queue.json): worldwide shows post gets a viewer-first question hook, 'IS YOUR CITY ON IT?' + 'What city are you in? Drop it below', instead of the label hook 'YOUR METAL SHOWS, WORLDWIDE'.",
+  "why": "On Instagram the two site-promo Reels that spoke straight to the viewer beat the news Reel; Threads runs on replies, so a question people can answer in one word should pull replies.",
+  "numbers": "IG Reels: Dec 19 promo (V9) 32 views, 25 reach, avg watch 12.1 s; Dec 20 promo Reel 27 views, 21 reach, 9.1 s; Dec 20 news Reel (Primus) 13 views, 9 reach, 7.9 s. IG feed image (history, Dec 19) 12 views. Threads video posts 0-12 views. Facebook: 0 views on every post. Followers IG 17, FB 0, Threads 0.",
+  "check_next": "Dec 22-23: views, reach, avg watch time and replies/comments on the Dec 21 evening post vs Thursday's planned hub post (same content, old hook). Keep the question hook if it gets more views or any replies.",
+  "result": "Checked Dec 23: the 'Is your city on it?' Short got 43 views on YouTube (lowest of the Shorts except promos), 32 on Instagram, 2 on Threads, no replies naming a city. The question hook did not pull replies.",
+  "verdict": "undo (hub posts already moved to fallback-only on Dec 22)"
+ },
+ {
+  "date": "2026-12-20",
+  "change": "Checked official Instagram handles added to show/bands.json (ig + ig_ok) for Metallica, Megadeth, Gojira, Slayer, Judas Priest, Lamb of God (first 6; none were set before).",
+  "why": "Posts about these bands now @mention them on Instagram and Threads and can carry a collab invite, the cheapest way to reach other people's audiences.",
+  "numbers": "0 of 199 radio bands had a checked handle before today. Each handle seen linked on two separate music news/listing sites.",
+  "check_next": "Next posts naming these bands: confirm the @mention shows and whether collab invites are accepted. Continue with Iron Maiden, Mastodon, Trivium, Spiritbox (only one source found so far)."
+ }
 ]
