@@ -110,8 +110,8 @@ def main():
             "made": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "liquid_metal": liquid_metal(), "metal_injection": metal_injection(), "keepers": keepers,
             # Hard rock corner only (Heavy, Dec 28, 2026: "Look everywhere what people listen too"): SiriusXM's hard rock,
-            # glam and grunge channels. Never used for HeavyMusix Radio (metal only); read by the rock playlist work.
-            "rock_xm": {st: liquid_metal(st) for st in ("ozzysboneyard", "hairnation", "lithium")}}
+            # glam, grunge and current hard rock (Octane) channels. Never used for HeavyMusix Radio (metal only); read by the rock playlist work.
+            "rock_xm": {st: liquid_metal(st) for st in ("ozzysboneyard", "hairnation", "lithium", "octane")}}
     if keys is None and os.path.exists(OUT):  # keep last week's list rather than losing it
         feed["radio_keys"] = json.load(open(OUT, encoding="utf-8")).get("radio_keys", [])
     else:
