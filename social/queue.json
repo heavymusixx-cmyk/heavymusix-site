@@ -885,5 +885,19 @@
   "page": "bands/blue-medusa.html",
   "more": "Hear Blue Medusa and the rest of your metal, free, on heavymusix.com",
   "note": "Social manager, Dec 27: Bloodstain recipe (Dec 26 Instagram Reel now 704 views, 41 likes, 2 shares, 5.2 s average watch, our best by far): a newer band introduced through a famous name. Replaces the Megadeth '34 songs. Free.' ad slot (hub plan: stories over ads). Facts: bands.json bio + Wacken tour src; Alissa's new band confirmed on Blabbermouth and Metal Injection. Both radio songs lyrics-checked ok Dec 27. IG = bands.json 'official' (official_ok). Morning slot so the Instagram collab invite goes out."
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "night",
+  "kicker": "Request Friday",
+  "big": "Which metal song should we add?",
+  "body": "Name one metal song you want on HeavyMusix Radio. Heavy reads every request and picks what plays.",
+  "hook": "🤘 REQUEST FRIDAY: WHAT SHOULD WE ADD? 🤘",
+  "text": "It's Request Friday. Tell us one metal song you want on HeavyMusix Radio: any era, any kind of metal. Heavy reads every request, every song gets a lyrics check, and he picks what plays. Once a month we'll post the ones that made it.",
+  "ask": "Band and song, drop it below 👇",
+  "tags": "#RequestFriday #metal #HeavyMusix #metalhead",
+  "page": "radio/",
+  "more": "Hear what's already on HeavyMusix Radio, free, on heavymusix.com",
+  "note": "Dec 28, 2026 (Heavy: 'Do what is best' on song requests): first Request Friday. Answers go into social/fan_answers.json as requests; metal songs that pass the lyrics check and block list are queued to Heavy's review (rotator/add_queue.json, src 'Fan request'). Replaces the merch promo in this slot."
  }
 ]

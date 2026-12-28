@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-28",
+  "idea": "A song request box on the radio page: band and song only, no name or email, counted anonymously like city requests (GoatCounter event song-request/<band>|<song>); robots filter junk, nothing typed is ever shown publicly; requests feed Heavy's review list after the lyrics check.",
+  "research": "Heavy asked about requests on both sides (metal and hard rock), Dec 28, 2026. Starting with weekly Request Friday posts (no build) to see whether fans ask at all.",
+  "would_change": "radio page gets one small form in the current look",
+  "status": "for Heavy: build only if Request Friday posts bring requests; then he decides by name"
+ },
+ {
+  "date": "2026-12-28",
   "idea": "Band pages: put the next show up top. One line under the band's city, e.g. 'Next show: Feb 12, Phoenix · 55 dates', that jumps to the tour dates; nothing else moves.",
   "research": "Our numbers: band pages are the most-opened pages after For bands and home (Dec 27: Testament 4, Judas Priest 4, Cannibal Corpse 3 visitors; their titles promise 'Tour Dates'), and most visitors come from YouTube. On a phone, Testament's tour dates start about 1,560px down, almost 2 screens, below the bio and the Listen box. Nielsen Norman Group: 'Start content with the most important piece of information', because web readers skim and often stop early (https://www.nngroup.com/articles/inverted-pyramid/). The hub plan's door 2 is 'Is your band coming to your city?', so the answer should be visible without scrolling.",
   "changes": "One text line in the band-page header built by scripts/build_pages.py (only for bands with upcoming dates); no new style beyond existing text classes.",
