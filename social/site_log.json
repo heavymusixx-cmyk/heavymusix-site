@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-27",
+  "by": "Site manager (Heavy: \"Do now what you recommend\")",
+  "changed": [
+   "Email offer now leads with shows near you: the Join free box says 'Metal shows and big stories, every Tuesday. Free.', the email tile on built pages says 'Metal shows near you, every Tuesday', and newsletter.html's title, heading, lead and share text lead with adding your city. Words only, same look (growth exception). Number: sign-ups (0 in Dec 17-26). Check Jan 17, 2027. Undo: revert this commit's wording in radio.js, build_pages.py FANMAIL and newsletter.html.",
+   "City show pages: the Google description lists each band once (Phoenix showed Ladrones twice) and names up to 6 bands. scripts/world_shows_part.py.",
+   "YouTube Shorts about one band with upcoming checked dates now carry line two: 'Is <band> coming to your city? Next: <date>, <city>. All dates: <band page>' (scripts/yt_short.py next_show_line). Number: visitors from YouTube (30 in Dec 17-26). Check Jan 17, 2027. Undo: make next_show_line return ''.",
+   "Google check: our Phoenix shows page does not appear for 'heavymusix.com metal shows phoenix', so the gap is indexing, not titles (titles, sitemap, site verification, IndexNow and event data are all in place). Heavy's 5-minute Search Console check added to the Metal list."
+  ],
+  "why": "Decision test: true, free, words only; good for fans (their shows) and bands (their dates seen); aims at the weakest steps (site visits from Shorts, email sign-ups)."
+ },
+ {
+  "date": "2026-12-27",
   "by": "Facts auditor",
   "changed": [
    "200 Stab Wounds' band page showed 4 of 55 tour dates: added the whole Whitechapel European run (30 dates, Jan 22-Mar 2) and the Power Trip North American run (25 dates, incl. Apr 13 Mesa, Nile Theater), sources Blabbermouth, Metal Blade, Live Nation",

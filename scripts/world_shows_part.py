@@ -270,7 +270,7 @@ for _k, _c in W_CITY.items():
     _ld.append(crumbs(("Metal shows worldwide", "metal-shows.html"), (f"Metal shows in {_c['show']}", f"metal-shows/{_k}.html")))
     _yr = sorted({r["d"][:4] for r in _c["rows"]})   # people search "metal concerts in phoenix 2027"; every site above us has the year (Dec 26, 2026)
     page(f"metal-shows/{_k}.html", f"Metal Concerts in {_c['show']} {'-'.join(_yr[:1] + _yr[1:][-1:])}: {len(_c['rows'])} Metal Shows | HeavyMusix",
-         cut(f"Upcoming metal concerts in {_c['show']}: {', '.join(r['bands'] for r in _c['rows'][:4])} and more. Free, updated daily.", 158),
+         cut(f"Upcoming metal concerts in {_c['show']}: {', '.join(list(dict.fromkeys(b.strip() for r in _c['rows'] for b in r['bands'].split(',') if b.strip()))[:6])} and more. Free, updated daily.", 158),
          W_CSS + _body, nav="metal-shows.html", ld=_ld)
     pages.append((f"metal-shows/{_k}.html", TODAY.isoformat()))
 

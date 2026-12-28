@@ -27,7 +27,7 @@
      used to show a menu of links off our site, with the email form one more tap and page away: 2 fans, 0 sign-up taps in a week.
      Sends only the email address to the same confirm-by-email list as newsletter.html; if that fails, the full page opens. */
   var SIGNUP = 'https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==';
-  var JOINBOX = '<form class="joinform panjoin" method="post" novalidate><label for="pj-email">The week in metal, one free email</label>' +
+  var JOINBOX = '<form class="joinform panjoin" method="post" novalidate><label for="pj-email">Metal shows and big stories, every Tuesday. Free.</label>' +
     '<input class="joinin" id="pj-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com">' +
     '<button type="submit" class="joinbtn">Join free</button>' +
     '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +

@@ -68,6 +68,38 @@ def short_title(item):
     return t if len(t) <= 60 else t[:59].rsplit(" ", 1)[0] + "…"
 
 
+def next_show_line(item, today):
+    """Shorts point to shows (Dec 27, 2026, site analysis: Shorts reach 1,400-2,200 people but send a handful to the site;
+    shows give a reason to click, the radio doesn't). When the Short is about one band with an upcoming checked date,
+    line two names its next show and links its band page (all its dates). Number to watch: youtube referrals in
+    visitors.json; check Jan 17, 2027. Undo: return "" here."""
+    import re
+    try:
+        bands = json.load(open("show/bands.json", encoding="utf-8"))
+    except Exception:
+        return ""
+    slug = ""
+    m = re.match(r"bands/([a-z0-9-]+)\.html", item.get("page", "") or "")
+    if m and m.group(1) in bands:
+        slug = m.group(1)
+    else:
+        low = " " + re.sub(r"[^a-z0-9]+", " ", (item.get("text", "") + " " + item.get("big", "") + " " + item.get("kicker", "")).lower()) + " "
+        for k, b in sorted(bands.items(), key=lambda kv: -len(kv[1].get("name", ""))):
+            nm = re.sub(r"[^a-z0-9]+", " ", b.get("name", "").lower()).strip()
+            if len(nm) > 3 and f" {nm} " in low:
+                slug = k; break
+    if not slug:
+        return ""
+    t = sorted([d for d in bands[slug].get("tour", []) if d.get("d", "") >= today.isoformat() and d.get("city")], key=lambda d: d["d"])
+    if not t:
+        return ""
+    d = datetime.date.fromisoformat(t[0]["d"])
+    link = f"https://heavymusix.com/bands/{slug}.html?utm_source=youtube&utm_medium=short&utm_campaign=nextshow"
+    more = f" (+{len(t) - 1} more dates)" if len(t) > 1 else ""
+    return f"🎟️ Is {bands[slug]['name']} coming to your city? Next: {d.strftime('%b')} {d.day}, {t[0]['city']}{more}. All dates: {link}"
+
+
+
 title = item["yt_title"][:60] if item.get("yt_title") else short_title(item)
 RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
 # Dec 21, 2026: Shorts are ~98% of all our views but sent 2 visitors a day, and the first line sent viewers to the
@@ -75,8 +107,9 @@ RADIO = "https://www.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6
 SITE = "https://heavymusix.com/?utm_source=youtube&utm_medium=short&utm_campaign=autopost"
 # Dec 27, 2026 (back office): listeners live on YouTube (24/7 playlist ~71 views a day, site 0 listening hours a week),
 # so the first line is now the one-tap Play on the playlist; the site (shows, news, email) is line two. Check Jan 10.
-desc = (f"▶️ Press play: free 24/7 metal playlist: {RADIO}\n🤘 Shows, news and the free weekly email: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
-        f"{social_plan.PITCH}\n📬 The week in metal, one free email: heavymusix.com/join\n\n{credit}\n\n{item['tags']}").strip()
+SHOWLINE = next_show_line(item, now.date())
+desc = (f"▶️ Press play: free 24/7 metal playlist: {RADIO}\n" + (SHOWLINE + "\n" if SHOWLINE else "") + f"🤘 Shows near you, news and the free Tuesday email: {SITE}\n#Shorts #metal\n\n{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n👉 {social_plan.link(item, 'youtube')}\n\n"
+        f"{social_plan.PITCH}\n📬 Metal shows near you, every Tuesday, free: heavymusix.com/join\n\n{credit}\n\n{item['tags']}").strip()
 
 try:
     from google.oauth2.credentials import Credentials
