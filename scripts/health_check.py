@@ -47,6 +47,17 @@ _wiped = [f for f in glob.glob("*.html") + glob.glob("*/*.html") if not f.starts
 if _wiped:
     problems.append("Pages that are empty or wiped (restore them from git history: git log -- <page>): " + "; ".join(sorted(_wiped)[:15]))
 
+# 2c. The email template keeps its logo and black header (Dec 27, 2026: every email from Dec 20-27 went out
+#     without them, because the Gmail tool strips website pictures and the CSS word "background:")
+_et = open("social/email_template.html", encoding="utf-8").read().split("-->", 1)[-1]
+_bad_et = [w for w, hit in (("a picture linked from a website", re.search(r'<img[^>]+src="http', _et)),
+                            ('"background:" instead of "background-color:"', re.search(r"background\s*:", _et)),
+                            ("no attached logo (cid:att0)", "cid:att0" not in _et),
+                            ("no attached signature (cid:att1)", "cid:att1" not in _et)) if hit]
+_bad_et += [f + " is missing" for f in ("images/brand/email-logo-inline.jpg", "images/brand/heavy-signature.png") if not os.path.exists(f)]
+if _bad_et:
+    problems.append("Email template would lose its look when sent: " + "; ".join(_bad_et) + ". See the comment at the top of social/email_template.html.")
+
 # 3. The robots are keeping things fresh
 newest = max(re.findall(r'date:\s*"(\d{4}-\d\d-\d\d)"', open("news.js", encoding="utf-8").read()))
 age = (now.date() - datetime.date.fromisoformat(newest)).days
