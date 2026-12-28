@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-28",
+  "idea": "Metal or Rock, chosen at the top: a slim 'Metal | Rock' switch at the top of every page once heavymusix.com/rock exists, so a visitor arriving from any post sees which side they're on and can switch. Rock pages carry the rock tagline 'Where the Rockers live.' and its own look accents; metal pages stay exactly as they are.",
+  "research": "Heavy, Dec 28, 2026: 'The site off the top needs to identify metal or rock right so if the click a post they can choose'. Builds on the Dec 27 'signposts, not a choice screen' plan (a line in the menu, footer and one home card). Posts link straight to the right side (rock posts to /rock or the rock playlist, metal posts to metal pages), so most visitors never need to switch; the top switch is for the ones who want the other side.",
+  "would_change": "header on every page (design freeze: mockup first, Heavy decides)",
+  "status": "for Heavy: mockup with the rock page plan; build only after his yes"
+ },
+ {
+  "date": "2026-12-28",
   "idea": "A song request box on the radio page: band and song only, no name or email, counted anonymously like city requests (GoatCounter event song-request/<band>|<song>); robots filter junk, nothing typed is ever shown publicly; requests feed Heavy's review list after the lyrics check.",
   "research": "Heavy asked about requests on both sides (metal and hard rock), Dec 28, 2026. Starting with weekly Request Friday posts (no build) to see whether fans ask at all.",
   "would_change": "radio page gets one small form in the current look",
