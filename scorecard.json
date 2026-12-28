@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 16:21 Arizona",
+ "updated": "2026-12-28 16:46 Arizona",
  "summary": {
   "visitors_last_7_days": 169,
   "listening_hours_last_7_days": 0,
@@ -9,7 +9,7 @@
     "subscribers": 13,
     "subscribers_goal": 500,
     "subscribers_pct": 2.6,
-    "shorts_views_90d": 16080,
+    "shorts_views_90d": 16079,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.5,
     "uploads_90d": 23,
@@ -92,32 +92,32 @@
    }
   },
   "working_last_14_days": {
+   "type:history": {
+    "posts": 2,
+    "views": 1399,
+    "interactions": 18,
+    "views_per_post": 699.5,
+    "interactions_per_post": 9.0
+   },
    "platform:youtube": {
     "posts": 23,
-    "views": 16080,
+    "views": 16079,
     "interactions": 309,
     "views_per_post": 699.1,
     "interactions_per_post": 13.43
    },
-   "type:history": {
-    "posts": 2,
-    "views": 1398,
-    "interactions": 18,
-    "views_per_post": 699.0,
-    "interactions_per_post": 9.0
-   },
    "type:news": {
     "posts": 83,
-    "views": 16324,
+    "views": 16330,
     "interactions": 370,
     "views_per_post": 196.7,
     "interactions_per_post": 4.46
    },
    "platform:instagram": {
     "posts": 22,
-    "views": 1864,
+    "views": 1870,
     "interactions": 77,
-    "views_per_post": 84.7,
+    "views_per_post": 85.0,
     "interactions_per_post": 3.5
    },
    "type:shows": {
@@ -129,9 +129,9 @@
    },
    "type:promo": {
     "posts": 6,
-    "views": 123,
+    "views": 124,
     "interactions": 1,
-    "views_per_post": 20.5,
+    "views_per_post": 20.7,
     "interactions_per_post": 0.17
    },
    "type:email": {
@@ -150,9 +150,9 @@
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 164,
+    "views": 167,
     "interactions": 24,
-    "views_per_post": 5.5,
+    "views_per_post": 5.6,
     "interactions_per_post": 0.8
    },
    "type:tips": {
@@ -172,7 +172,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1529,
+    "views": 1530,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
@@ -184,15 +184,15 @@
    },
    {
     "platform": "youtube",
-    "views": 1383,
-    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
-    "link": "https://youtube.com/shorts/23SH-_W7srE"
+    "views": 1384,
+    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
+    "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
     "views": 1383,
-    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
-    "link": "https://youtube.com/shorts/Sl82yCqL97g"
+    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+    "link": "https://youtube.com/shorts/23SH-_W7srE"
    }
   ]
  },
