@@ -23,16 +23,22 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
 .sy{max-width:720px}
-.sy fieldset{border:0;border-top:1px solid #444;margin:0;padding:22px 0 24px;min-width:0}
-.sy legend{padding:0;float:left;width:100%;font:700 21px/1.3 "Archivo",sans-serif;color:#fff;margin:0 0 6px}
+.sy fieldset{border:0;border-top:2px solid var(--blood);margin:0;padding:22px 0 24px;min-width:0}
+.sy legend{padding:0;float:left;width:100%;font:400 30px/1.2 var(--display);color:var(--bone);margin:0 0 8px}
 .sy legend+*{clear:both}
 .sy-hint{margin:0 0 8px;font-size:16px;color:var(--bone)}
 .sy-o{display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 10px;font-size:18px;line-height:1.35;cursor:pointer;color:var(--bone)}
 .sy-o:hover{background:rgba(255,255,255,.06)}
-.sy-o input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--blood)}
+.sy-o input{-webkit-appearance:none;appearance:none;flex:none;box-sizing:border-box;width:24px;height:24px;margin:0;background:#000;border:2px solid var(--bone);cursor:pointer;display:grid;place-content:center}
+.sy-o input[type=radio]{border-radius:50%}
+.sy-o input::before{content:"";width:12px;height:12px;background:var(--bone);transform:scale(0)}
+.sy-o input[type=radio]::before{border-radius:50%}
+.sy-o input:checked{background:var(--blood)}
+.sy-o input:checked::before{transform:scale(1)}
+@media (forced-colors:active){.sy-o input{-webkit-appearance:auto;appearance:auto}}
 .sy-o:has(input:checked){color:#fff;background:rgba(255,255,255,.09)}
 .sy-o:focus-within{outline:2px solid #fff;outline-offset:-2px}
-.sy h2{margin:26px 0 12px}
+.sy h2{margin:34px 0 16px;font-size:44px}
 .sy-msg{min-height:1.5em;margin:12px 0 0;font-size:17px}
 .sy-fine{font-size:16px;color:var(--bone);max-width:60ch}
 </style>
