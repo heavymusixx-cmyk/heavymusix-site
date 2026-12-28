@@ -867,5 +867,134 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "all_visitors": 66,
+  "heavymusix_visitors": 57,
+  "azmusix_visitors": 1,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 16
+   },
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 13
+   },
+   {
+    "path": "/bands/testament.html",
+    "title": "Testament: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/bands/judas-priest.html",
+    "title": "Judas Priest: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/bands/cannibal-corpse.html",
+    "title": "Cannibal Corpse: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 3
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {
+   "chicago-il": 1
+  },
+  "listeners": 2,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {
+   "join-start/newsletter": 3
+  },
+  "menu_opens": 0,
+  "play_taps": {
+   "band-top": 1,
+   "home-hero": 1
+  },
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 31
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 7
+   },
+   {
+    "name": "heavymusix.com/join",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com/bands/judas-priest.html",
+    "visitors": 3
+   },
+   {
+    "name": "Facebook",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/testament.html",
+    "visitors": 2
+   },
+   {
+    "name": "bluesky",
+    "visitors": 1
+   },
+   {
+    "name": "go.bsky.app",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 58
+   },
+   {
+    "name": "Brazil",
+    "visitors": 3
+   },
+   {
+    "name": "Canada",
+    "visitors": 3
+   },
+   {
+    "name": "Ireland",
+    "visitors": 2
+   },
+   {
+    "name": "Germany",
+    "visitors": 1
+   },
+   {
+    "name": "Finland",
+    "visitors": 1
+   },
+   {
+    "name": "Sweden",
+    "visitors": 1
+   }
+  ]
  }
 ]

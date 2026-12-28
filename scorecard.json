@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-27 19:32 Arizona",
+ "updated": "2026-12-28 00:58 Arizona",
  "summary": {
-  "visitors_last_7_days": 140,
+  "visitors_last_7_days": 169,
   "listening_hours_last_7_days": 0,
   "signup_clicks_last_7_days": 0,
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 23,
-    "vs_7d": 4
+    "now": 57,
+    "vs_7d": 29
    },
    "azmusix_visitors_yesterday": {
-    "now": 0,
-    "vs_7d": -1
+    "now": 1,
+    "vs_7d": 0
    },
    "listeners_yesterday": {
-    "now": 1,
-    "vs_7d": 1
+    "now": 2,
+    "vs_7d": 2
    },
    "listening_hours_yesterday": {
     "now": 0.0,
@@ -31,8 +31,8 @@
     "vs_7d": 3
    },
    "facebook_followers": {
-    "now": 0,
-    "vs_7d": 0
+    "now": 1,
+    "vs_7d": 1
    },
    "threads_followers": {
     "now": 0,
@@ -44,7 +44,7 @@
    },
    "youtube_views": {
     "now": 9733,
-    "vs_7d": 8405
+    "vs_7d": 8385
    },
    "youtube_radio_views": {
     "now": 4811
@@ -82,52 +82,52 @@
     "interactions_per_post": 13.67
    },
    "type:news": {
-    "posts": 74,
-    "views": 14651,
+    "posts": 76,
+    "views": 14707,
     "interactions": 344,
-    "views_per_post": 198.0,
-    "interactions_per_post": 4.65
+    "views_per_post": 193.5,
+    "interactions_per_post": 4.53
    },
    "platform:instagram": {
     "posts": 21,
-    "views": 1701,
+    "views": 1738,
     "interactions": 75,
-    "views_per_post": 81.0,
+    "views_per_post": 82.8,
     "interactions_per_post": 3.57
    },
    "type:shows": {
-    "posts": 13,
-    "views": 524,
+    "posts": 12,
+    "views": 525,
     "interactions": 19,
-    "views_per_post": 40.3,
-    "interactions_per_post": 1.46
+    "views_per_post": 43.8,
+    "interactions_per_post": 1.58
    },
    "type:promo": {
     "posts": 6,
-    "views": 112,
+    "views": 116,
     "interactions": 1,
-    "views_per_post": 18.7,
+    "views_per_post": 19.3,
     "interactions_per_post": 0.17
    },
    "type:email": {
-    "posts": 4,
-    "views": 46,
+    "posts": 3,
+    "views": 40,
     "interactions": 3,
-    "views_per_post": 11.5,
-    "interactions_per_post": 0.75
+    "views_per_post": 13.3,
+    "interactions_per_post": 1.0
    },
    "platform:threads": {
     "posts": 30,
-    "views": 292,
+    "views": 291,
     "interactions": 2,
     "views_per_post": 9.7,
     "interactions_per_post": 0.07
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 115,
+    "views": 134,
     "interactions": 22,
-    "views_per_post": 3.8,
+    "views_per_post": 4.5,
     "interactions_per_post": 0.73
    },
    "type:tips": {
@@ -301,6 +301,24 @@
    "avg_listeners_now": 0.0,
    "instagram_followers": 20,
    "facebook_followers": 0,
+   "threads_followers": 0,
+   "youtube_subscribers": 13,
+   "youtube_views": 9733,
+   "youtube_radio_views": 4811,
+   "email_subscribers": 0,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-28",
+   "visitors_yesterday": 57,
+   "azmusix_visitors_yesterday": 1,
+   "listeners_yesterday": 2,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 20,
+   "facebook_followers": 1,
    "threads_followers": 0,
    "youtube_subscribers": 13,
    "youtube_views": 9733,

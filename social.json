@@ -1,21 +1,18 @@
 {
- "updated": "2026-12-28T02:32+00:00",
+ "updated": "2026-12-28T07:58+00:00",
  "accounts": {
   "instagram": {
    "followers": 20,
    "posts": 23
   },
   "facebook": {
-   "followers": 0,
-   "likes": 0
+   "followers": 1,
+   "likes": 1
   },
   "threads": {
    "followers": 0
   },
   "youtube": {
-   "subscribers": 13,
-   "views": 9733,
-   "videos": 21,
    "radio_playlist_views": 4811,
    "radio_on_home_page": true
   }
@@ -23,9 +20,39 @@
  "errors": [
   "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
   "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
+  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
+  "youtube: The request cannot be completed because you have exceeded your <a href=\"/youtube/data/getting-started#quota\">quota</a>.",
+  "youtube: kept 21 posts' numbers from the last good read"
  ],
  "posts": [
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122107852845589764",
+   "when": "2026-12-28T03:42:51+0000",
+   "kind": "post",
+   "text": "🎂 WHICH METAL ALBUMS CAME OUT THE YEAR YOU WERE BORN?\n\nType in your birthday and find out, then press play on them. Free, no sign-up, and yo",
+   "link": "https://www.facebook.com/122100552981589764/posts/122107852845589764",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "post_media_view": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "threads",
+   "id": "18437711914149066",
+   "when": "2026-12-28T03:42:48+0000",
+   "kind": "image",
+   "text": "🎂 WHICH METAL ALBUMS CAME OUT THE YEAR YOU WERE BORN?\n\nType in your birthday and find out, then press play on them. Free, no sign-up, and yo",
+   "link": "https://www.threads.com/@heavymusix/post/Dhej-PWFfuh",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "platform": "youtube",
    "id": "dwgT2m7Hp5w",
@@ -36,7 +63,8 @@
    "privacy": "public",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -48,9 +76,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 26,
+   "post_media_view": 67,
    "post_clicks": 0,
-   "post_video_views": 5
+   "post_video_views": 11
   },
   {
    "platform": "instagram",
@@ -61,13 +89,13 @@
    "link": "https://www.instagram.com/reel/DheMgXBTxwg/",
    "likes": 0,
    "comments": 0,
-   "views": 71,
-   "reach": 67,
+   "views": 91,
+   "reach": 84,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2033,
-   "ig_reels_video_view_total_time": 138278
+   "ig_reels_avg_watch_time": 2187,
+   "ig_reels_video_view_total_time": 188091
   },
   {
    "platform": "threads",
@@ -76,7 +104,7 @@
    "kind": "video",
    "text": "⚡ JIM CARREY PUT CANNIBAL CORPSE IN ACE VENTURA ⚡\n\nJim Carrey was a Cannibal Corpse fan, and he wanted them in his movie. In Ace Ventura: Pe",
    "link": "https://www.threads.com/@heavymusix/post/DheMX27IhGT",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -93,7 +121,8 @@
    "privacy": "public",
    "views": 18,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -105,9 +134,9 @@
    "likes": 1,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 45,
-   "post_clicks": 0,
-   "post_video_views": 6
+   "post_media_view": 83,
+   "post_clicks": 1,
+   "post_video_views": 12
   },
   {
    "platform": "threads",
@@ -133,9 +162,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 105,
-   "post_clicks": 0,
-   "post_video_views": 23
+   "post_media_view": 129,
+   "post_clicks": 1,
+   "post_video_views": 27
   },
   {
    "platform": "threads",
@@ -189,7 +218,8 @@
    "privacy": "public",
    "views": 1064,
    "likes": 15,
-   "comments": 0
+   "comments": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -201,9 +231,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 75,
+   "post_media_view": 77,
    "post_clicks": 0,
-   "post_video_views": 11
+   "post_video_views": 12
   },
   {
    "platform": "instagram",
@@ -214,13 +244,13 @@
    "link": "https://www.instagram.com/reel/DhdR1hRAN0M/",
    "likes": 0,
    "comments": 0,
-   "views": 48,
-   "reach": 44,
+   "views": 53,
+   "reach": 48,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3256,
-   "ig_reels_video_view_total_time": 149782,
+   "ig_reels_avg_watch_time": 3306,
+   "ig_reels_video_view_total_time": 168656,
    "collabs": {
     "judaspriest": "Pending"
    }
@@ -232,7 +262,7 @@
    "kind": "video",
    "text": "⚡ THOSE MARCHING METAL FEET ARE FORKS AND SPOONS ⚡\n\nNo samples, no computers. For British Steel (1980), Judas Priest shook trays of cutlery ",
    "link": "https://www.threads.com/@heavymusix/post/DhdRqTfMgeI",
-   "views": 29,
+   "views": 31,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -277,7 +307,8 @@
    "privacy": "public",
    "views": 1431,
    "likes": 28,
-   "comments": 4
+   "comments": 4,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -289,7 +320,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 129,
+   "post_media_view": 130,
    "post_clicks": 0,
    "post_video_views": 31
   },
@@ -302,13 +333,13 @@
    "link": "https://www.instagram.com/reel/Dhbl8KWO1_E/",
    "likes": 0,
    "comments": 0,
-   "views": 54,
-   "reach": 44,
+   "views": 55,
+   "reach": 45,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2979,
-   "ig_reels_video_view_total_time": 148995,
+   "ig_reels_avg_watch_time": 2935,
+   "ig_reels_video_view_total_time": 149732,
    "collabs": {
     "metallica": "Pending"
    }
@@ -365,7 +396,8 @@
    "privacy": "public",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "stale": true
   },
   {
    "platform": "youtube",
@@ -377,7 +409,8 @@
    "privacy": "public",
    "views": 2175,
    "likes": 39,
-   "comments": 0
+   "comments": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -445,7 +478,8 @@
    "privacy": "public",
    "views": 248,
    "likes": 5,
-   "comments": 1
+   "comments": 1,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -470,13 +504,13 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 42,
    "comments": 1,
-   "views": 721,
-   "reach": 596,
+   "views": 731,
+   "reach": 603,
    "shares": 2,
    "saved": 0,
    "total_interactions": 49,
-   "ig_reels_avg_watch_time": 5214,
-   "ig_reels_video_view_total_time": 3092350,
+   "ig_reels_avg_watch_time": 5212,
+   "ig_reels_video_view_total_time": 3148095,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -508,7 +542,8 @@
    "comments": 0,
    "avg_view_seconds": 12,
    "avg_percent_watched": 97.05,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -599,7 +634,8 @@
    "comments": 0,
    "avg_view_seconds": 8,
    "avg_percent_watched": 62.74000000000001,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -662,7 +698,8 @@
    "comments": 0,
    "avg_view_seconds": 8,
    "avg_percent_watched": 67.14,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -722,7 +759,8 @@
    "comments": 1,
    "avg_view_seconds": 12,
    "avg_percent_watched": 97.68,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -841,7 +879,8 @@
    "comments": 1,
    "avg_view_seconds": 9,
    "avg_percent_watched": 76,
-   "subscribers_gained": 2
+   "subscribers_gained": 2,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -904,7 +943,8 @@
    "comments": 2,
    "avg_view_seconds": 11,
    "avg_percent_watched": 88.59,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -929,13 +969,13 @@
    "link": "https://www.instagram.com/reel/DhT8YAXtE6Y/",
    "likes": 4,
    "comments": 0,
-   "views": 128,
-   "reach": 109,
+   "views": 129,
+   "reach": 110,
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 3789,
-   "ig_reels_video_view_total_time": 443354
+   "ig_reels_avg_watch_time": 3762,
+   "ig_reels_video_view_total_time": 443988
   },
   {
    "platform": "threads",
@@ -1006,7 +1046,8 @@
    "comments": 0,
    "avg_view_seconds": 9,
    "avg_percent_watched": 71.75,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1018,9 +1059,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 0,
+   "post_media_view": 1,
    "post_clicks": 0,
-   "post_video_views": 0
+   "post_video_views": 1
   },
   {
    "platform": "instagram",
@@ -1066,7 +1107,8 @@
    "comments": 0,
    "avg_view_seconds": 10,
    "avg_percent_watched": 79.08,
-   "subscribers_gained": 3
+   "subscribers_gained": 3,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1154,7 +1196,8 @@
    "comments": 1,
    "avg_view_seconds": 10,
    "avg_percent_watched": 79.68,
-   "subscribers_gained": 1
+   "subscribers_gained": 1,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1184,7 +1227,7 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
+   "ig_reels_avg_watch_time": 2274,
    "ig_reels_video_view_total_time": 84142
   },
   {
@@ -1214,7 +1257,8 @@
    "comments": 0,
    "avg_view_seconds": 10,
    "avg_percent_watched": 79.49,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1244,7 +1288,7 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 0,
+   "ig_reels_avg_watch_time": 4368,
    "ig_reels_video_view_total_time": 152896
   },
   {
@@ -1302,7 +1346,8 @@
    "comments": 0,
    "avg_view_seconds": 11,
    "avg_percent_watched": 90.69,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1314,9 +1359,9 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "post_media_view": 13,
+   "post_media_view": 17,
    "post_clicks": 0,
-   "post_video_views": 7
+   "post_video_views": 8
   },
   {
    "platform": "instagram",
@@ -1362,7 +1407,8 @@
    "comments": 0,
    "avg_view_seconds": 17,
    "avg_percent_watched": 60.31999999999999,
-   "subscribers_gained": 1
+   "subscribers_gained": 1,
+   "stale": true
   },
   {
    "platform": "youtube",
@@ -1377,7 +1423,8 @@
    "comments": 0,
    "avg_view_seconds": 6,
    "avg_percent_watched": 52.2,
-   "subscribers_gained": 0
+   "subscribers_gained": 0,
+   "stale": true
   },
   {
    "platform": "facebook",
@@ -1409,20 +1456,6 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 5947,
    "ig_reels_video_view_total_time": 172481
-  },
-  {
-   "platform": "threads",
-   "id": "17922749283520495",
-   "when": "2026-12-21T00:43:44+0000",
-   "kind": "video",
-   "text": "📬 THE HEAVYMUSIX EMAIL 📬\n\nOne email a week, every Tuesday morning: metal shows, the week's biggest metal news and tips for bands.\n\nFree. Uns",
-   "link": "https://www.threads.com/@heavymusix/post/DhMN69EysiO",
-   "views": 6,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   },
   {
    "platform": "facebook",
@@ -1468,21 +1501,8 @@
    "comments": 2,
    "avg_view_seconds": 10,
    "avg_percent_watched": 79.31,
-   "subscribers_gained": 4
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122100515967589764",
-   "when": "2026-12-20T02:38:37+0000",
-   "kind": "post",
-   "text": "Free metal radio 24/7, metal news & Arizona shows 🤘 Where every Band and MetalHead belongs. Link in bio! #metal #heavymetal #metalhead #ariz",
-   "link": "https://www.facebook.com/reel/2345839692659320/",
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
+   "subscribers_gained": 4,
+   "stale": true
   },
   {
    "platform": "instagram",
