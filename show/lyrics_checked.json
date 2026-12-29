@@ -7136,6 +7136,41 @@
    "verdict": "heavy_keep",
    "date": "2026-12-28",
    "why": "Heavy, Dec 28, 2026: keep, radio version only, without the abuse scene (official music video)"
+  },
+  "rock|Smashing Pumpkins|Bullet With Butterfly Wings": {
+   "band": "Smashing Pumpkins",
+   "song": "Bullet With Butterfly Wings",
+   "verdict": "ok",
+   "date": "2026-12-28",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): frustration and feeling trapped; names Jesus in a bitter line but doesn't mock him"
+  },
+  "rock|Avenged Sevenfold|Nightmare": {
+   "band": "Avenged Sevenfold",
+   "song": "Nightmare",
+   "verdict": "ok",
+   "date": "2026-12-28",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): a story about a man facing hell for his choices; doesn't praise it"
+  },
+  "rock|Audioslave|Show Me How to Live": {
+   "band": "Audioslave",
+   "song": "Show Me How to Live",
+   "verdict": "ok",
+   "date": "2026-12-28",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): a created being asks his maker how to live; a question, not an attack"
+  },
+  "rock|Pearl Jam|Jeremy": {
+   "band": "Pearl Jam",
+   "song": "Jeremy",
+   "verdict": "ok",
+   "date": "2026-12-28",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): about a real boy's death, told with sorrow"
+  },
+  "rock|Ted Nugent|Stranglehold": {
+   "band": "Ted Nugent",
+   "song": "Stranglehold",
+   "verdict": "off",
+   "date": "2026-12-28",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): threatens and controls a person, sung as a boast"
   }
  }
 }

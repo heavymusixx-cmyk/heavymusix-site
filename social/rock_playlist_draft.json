@@ -1510,10 +1510,9 @@
    "spotify_streams": 648643290,
    "siriusxm_plays_week": 36,
    "score": 0.685,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "uses Jesus in an angry line",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): frustration and feeling trapped; names Jesus in a bitter line but doesn't mock him"
   },
   {
    "band": "Saliva",
@@ -1772,10 +1771,9 @@
    "song": "Nightmare",
    "spotify_streams": 553120655,
    "score": 0.599,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "a man in hell",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): a story about a man facing hell for his choices; doesn't praise it"
   },
   {
    "band": "Disturbed",
@@ -1866,10 +1864,9 @@
    "song": "Show Me How to Live",
    "spotify_streams": 490339862,
    "score": 0.566,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "argues with God, with crucifixion images",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): a created being asks his maker how to live; a question, not an attack"
   },
   {
    "band": "Chevelle",
@@ -2037,10 +2034,10 @@
    "song": "Stranglehold",
    "radio_plays_2014": 33,
    "score": 0.526,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "violent toward a person",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "off",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): threatens and controls a person, sung as a boast",
+   "cut": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): threatens and controls a person, sung as a boast"
   },
   {
    "band": "Mötley Crüe",
@@ -2301,10 +2298,9 @@
    "radio_plays_2014": 16,
    "spotify_streams": 463600373,
    "score": 0.448,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "about a suicide at school",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): about a real boy's death, told with sorrow"
   },
   {
    "band": "Boston",
