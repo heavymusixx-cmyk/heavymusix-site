@@ -183,7 +183,10 @@ def tour_event(name, t):
     return {"@type": "MusicEvent", "name": f"{name} live in {t.get('city', '')}",
             "startDate": t["d"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "eventStatus": "https://schema.org/EventScheduled",
-            "performer": {"@type": "MusicGroup", "name": name}, "location": tour_place(t)}
+            "performer": {"@type": "MusicGroup", "name": name}, "location": tour_place(t),
+            # Search Console, Dec 29, 2026: "Missing field description / image" on Events (caretaker).
+            "image": SITE + "og/default.png",
+            "description": f"{name} live" + (f" at {t['venue']}" if t.get("venue") else "") + (f" in {t['city']}" if t.get("city") else "") + "."}
 
 
 def crumbs(*items):

@@ -160,7 +160,8 @@ def _fest_pages():
 <section><div class="wrap"><h2>Bands from {esc(nm)} you can hear now</h2>{_f_bands(f)}{note}
 {go_tiles([("metal-festivals.html", "All festivals and cruises", "&#127758;&#xFE0E;"), ("metal-shows.html", "Shows near you", "&#127758;&#xFE0E;")])}</div></section>{MYSHOWS_JS}"""
         ev = {"@context": "https://schema.org", "@type": "MusicEvent" if f["kind"] == "cruise" else "Festival", "name": f"{nm} {yr}", "startDate": f.get("start") or f["sort"], "endDate": f.get("end") or f["sort"],
-              "location": {"@type": "Place", "name": f["place"], "address": f["place"]}, "performer": [{"@type": "MusicGroup", "name": x} for x in names]}
+              "location": {"@type": "Place", "name": f["place"], "address": f["place"]}, "performer": [{"@type": "MusicGroup", "name": x} for x in names],
+              "image": SITE + "og/default.png", "description": f"{nm} {yr}, {_f_when(f)}, {f['place']}."}
         page(f["page"], f"{nm} {yr} bands: hear {', '.join(names[:3])} and more free | HeavyMusix",
              cut(f"{nm} {yr}, {_f_when(f)}, {f['place']}. Play songs from {len(names)} of its bands free: {', '.join(names[:5])} and more.", 158),
              body, nav="metal-festivals.html", ld=[ev, crumbs(("Metal festivals and cruises", "metal-festivals.html"), (nm, f["page"]))])
