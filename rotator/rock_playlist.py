@@ -281,6 +281,30 @@ def main():
     print(json.dumps(run, ensure_ascii=False))
 
 
+def repair_swaps(order, clash, kind, most):
+    """The song swaps (positions x < y, same pace) that take a list from 'a band too close to itself' to clean, best first."""
+    o, out = order[:], []
+    while len(out) < most and clash(o):
+        now, best = clash(o), None
+        for x in range(len(o)):
+            for y in range(x + 1, len(o)):
+                if kind.get(o[x]) != kind.get(o[y]):
+                    continue
+                o[x], o[y] = o[y], o[x]
+                c = clash(o)
+                o[x], o[y] = o[y], o[x]
+                if c < now and (best is None or c < best[0]):
+                    best = (c, x, y)
+            if best and best[0] == 0:
+                break
+        if not best:
+            break
+        _, x, y = best
+        o[x], o[y] = o[y], o[x]
+        out.append((x, y))
+    return out
+
+
 def self_check(items, target, by_hand, max_adds_hit):
     """Reads the finished playlist back and lists anything wrong, in plain words. Empty list = all good."""
     bad = []
@@ -419,6 +443,18 @@ def build_and_shuffle(yt, d, target, run, a, today):
         kind = {e["videoId"]: "slow" if e.get("tempo") in ("ballad", "slow") else "fast" for e in target}
         tempo = {e["videoId"]: e.get("tempo") for e in target}
         n, used = len(pos_now), set()
+        # First fix what is wrong: a big day of new songs can leave a band too close to itself (Dec 29, 2026: 55 added,
+        # AC/DC, Def Leppard and Scorpions close). The shuffle below only avoids making it worse. Up to 10 swaps a day.
+        def swap(x, y):
+            for vid, dst in sorted(((pos_now[y], x), (pos_now[x], y)), key=lambda q: q[1]):   # top slot first
+                it = items[vid]
+                yt.playlistItems().update(part="snippet", body={"id": it["id"], "snippet": {
+                    "playlistId": pid, "position": dst, "resourceId": it["snippet"]["resourceId"]}}).execute()
+        for pair in repair_swaps(pos_now, clash, kind, 10):
+            swap(*pair)
+            used |= {pos_now[pair[0]], pos_now[pair[1]]}
+            pos_now[pair[0]], pos_now[pair[1]] = pos_now[pair[1]], pos_now[pair[0]]
+            run["moved"] += 1
         tries = 0
         while run["moved"] < a.shuffle and tries < 4000 and n > 12:   # trade places: two songs of the same pace, one of them near the top
             tries += 1
