@@ -13,7 +13,7 @@
      One opens at a time. Close with the X, Escape, a click outside, or by picking something. */
   /* Order = where fans are most likely to follow. Empty href = hidden until the account is live. */
   var FOLLOW = [
-    {k: 'email', name: 'Get the HeavyMusix email', note: 'Free every Tuesday: rock news and shows near you. One-click unsubscribe.', href: '', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
+    {k: 'email', name: 'Get the HeavyMusix email', note: 'Free every Tuesday: rock news and shows near you. One-click unsubscribe.', href: 'newsletter.html#join', icon: 'M3 6h18v12H3zM3 6l9 7 9-7'},
     {k: 'instagram', name: 'Instagram', note: '@heavymusix', href: 'https://www.instagram.com/heavymusix/', icon: 'M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z'},
     {k: 'tiktok', name: 'TikTok', note: '@heavymusix', href: 'https://www.tiktok.com/@heavymusix', icon: 'M14 4v10.5a3.5 3.5 0 1 1-3-3.46M14 4c.5 2.5 2.5 4 5 4'},
     {k: 'youtube', name: 'YouTube', note: '@HeavyMusixRock', href: 'https://www.youtube.com/@HeavyMusixRock', icon: 'M8 5v14l11-7z'},
@@ -27,7 +27,7 @@
   /* Email box inside the Join free panel (Dec 26, 2026; Heavy: "do what has to be done to get ... email list"). Tapping Join free
      used to show a menu of links off our site, with the email form one more tap and page away: 2 fans, 0 sign-up taps in a week.
      Sends only the email address to the same confirm-by-email list as newsletter.html; if that fails, the full page opens. */
-  var SIGNUP = 'https://30fca79f.sibforms.com/serve/MUIFAHFPPTTndp_xDILGvRpWTQeLUCB6yhpGYwt2lPJ2nlMagXgNOg_gE4Wj8abuD9FZaJuwwzyXBbwrtuU7eg7I_xPua-172m60leXIIFm9PpJ0HWMAPMDTgvgyfJIBZ-sA97CYJV2HLJR1pZNuP_FQyW0scEmuEZeZmNm7wIpJKLUEIqo6yPTMrauqfWcwTk8pt6b0xUqERXbLtw==';
+  var SIGNUP = 'https://30fca79f.sibforms.com/serve/MUIFACggR9vH-noIEF7GvcpdmwdZ5vaQ2N01I7zFucVk5331tJ6UatF462llECVEEhB16qpakzBdDGfcHWBMAVVNTdLgGzlphd1Bps6_asNAgmTrxQyVpPIbHt5axhguxqw1hA3F678f655tF30gLmeLloUoxX-S0IXoW8CZU6V2h7MsOE3p1E3CabiQEmfgIWRjQJaYp6fneTN85w==';
   var JOINBOX = '<form class="joinform panjoin" method="post" novalidate><label for="pj-email">Rock shows and big stories, every Tuesday. Free.</label>' +
     '<input class="joinin" id="pj-email" type="email" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="you@email.com">' +
     '<button type="submit" class="joinbtn">Join free</button>' +
@@ -45,6 +45,18 @@
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinBoxes); else joinBoxes();
+  /* The confirm button in the email lands on ?subscribed=1: say it worked (Dec 28, 2026; it used to show the plain home page). */
+  function joinWelcome(){
+    if (!/[?&]subscribed=1/.test(location.search)) return;
+    var m = document.querySelector('main'); if (!m || document.querySelector('.joinwelcome')) return;
+    var p = document.createElement('div'); p.className = 'joinwelcome'; p.setAttribute('role', 'status');
+    p.innerHTML = '<div class="wrap"><strong>You\u2019re in. Welcome to the family.</strong> Your first email comes Tuesday morning.</div>';
+    m.insertBefore(p, m.firstChild);
+    document.querySelectorAll('[data-joinbox]').forEach(function(d){ d.innerHTML = '<p class="joindone"><strong>You\u2019re on the list.</strong> See you Tuesday.</p>'; });
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (x) {}
+    setTimeout(function(){ gcEvent('join-confirmed'); }, 2500);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinWelcome); else joinWelcome();
   /* "Shows near you" box on the show pages (Heavy, Dec 26, 2026): <div data-nearjoin="Phoenix, AZ"></div>. Same list and same one
      Tuesday email; the city is what puts that fan's local shows on top (scripts/fan_email.py). */
   function nearJoin(){
@@ -83,7 +95,7 @@
         var li = f.parentNode; li.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
         li.firstChild.focus();
       } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
-    }).catch(function(){ gcEvent('join-fallback/' + from); location.href = '/newsletter.html#join'; });
+    }).catch(function(){ gcEvent('join-fallback/' + from); location.href = (document.documentElement.getAttribute('data-side') === 'rock' ? '/rock' : '') + '/newsletter.html#join'; });
   });
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){
@@ -95,7 +107,7 @@
     p.setAttribute('role', 'region'); p.setAttribute('aria-labelledby', 'hmx-follow-h');
     var svg = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="' + d + '"/></svg>'; };
     // Only live accounts show; "Coming soon" rows were dead ends (5 of 9 on Nov 29, 2026). Fill in href to make one appear.
-    p.innerHTML = '<p class="followh" id="hmx-follow-h">Follow HeavyMusix Rock, free</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
+    p.innerHTML = '<p class="followh" id="hmx-follow-h">Join HeavyMusix Rock, free</p><ul>' + FOLLOW.filter(function(f){ return f.href; }).map(function(f){
       var inner = svg(f.icon) + '<span><strong>' + f.name + '</strong><small>' + f.note + '</small></span>';
       if (!f.href) return '<li class="f-' + f.k + ' is-soon"><span class="frow" aria-disabled="true">' + inner + '</span></li>';
       if (f.k === 'email') return '<li class="f-email f-join">' + JOINBOX + '</li>';   // the email box itself, not a link to another page

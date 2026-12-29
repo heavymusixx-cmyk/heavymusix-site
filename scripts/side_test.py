@@ -40,6 +40,11 @@ for f in files:
         if 'data-side="rock"' not in t: note("rock page without the rock look", f)
         m = re.search(r"<header class=\"site\">.*?</header>", t, re.S)
         if m and re.search(r'href="(?!/)[^"]*metal', m.group(0)): note("rock menu pointing to metal", f)
+for pat, want in (("news/2*.html", "NewsArticle"), ("bands/*.html", "MusicGroup"), ("rock/bands/*.html", "MusicGroup"), ("rock/news/2*.html", "NewsArticle"), ("metal-shows/*.html", "MusicEvent"), ("rock/shows/*.html", "MusicEvent")):
+    for f in glob.glob(pat):   # labels Google and Bing read (Dec 28, 2026: rock news and bands had none)
+        t = open(f, encoding="utf-8").read()
+        if want not in t and not (f.startswith("rock/news/") and os.path.isfile(f[5:])) and not re.search(r'name="robots" content="noindex', t) and "bands/" + os.path.basename(f) not in ("bands/index.html",):
+            note(f"page without its search label ({want})", f)
 cat = json.load(open("rock/show/catalog.json")); rb = json.load(open("rock/show/bands.json"))
 metal = {s["v"] for s in json.load(open("show/catalog.json"))}
 both = [s["n"] + " - " + s["t"] for s in cat if s["v"] in metal]
@@ -59,6 +64,10 @@ if "--browser" in sys.argv:
              "/rock/", "/rock/news.html", "/rock/shows.html", "/rock/festivals.html", "/rock/bands.html", "/rock/submit.html", "/rock/about.html", "/rock/search.html?q=love", "/rock/series.html",
              "/rock/fair-deal.html", "/rock/ideas.html", "/rock/privacy.html", "/rock/player.html", "/rock/" + sorted(glob.glob("rock/news/*.html"))[-1][5:], "/rock/bands/skid-row.html" if os.path.exists("rock/bands/skid-row.html") else "/rock/bands.html",
              "/rock/" + sorted(glob.glob("rock/shows/*.html"))[0][5:]]
+    EMAIL_PAGES = ["/", "/newsletter.html", "/metal-shows.html", "/" + sorted(glob.glob("news/2*.html"))[-1], "/rock/", "/rock/newsletter.html", "/rock/shows.html", "/rock/" + sorted(glob.glob("rock/news/*.html"))[-1][5:], "/rock/bands/skid-row.html"]
+    PAGES += [u for u in EMAIL_PAGES if u not in PAGES]
+    FORM = {s: re.search(r"var SIGNUP = '([^']+)'", open(f, encoding="utf-8").read()).group(1) for s, f in (("metal", "radio.js"), ("rock", "rock/radio.js"))}
+    if FORM["metal"] == FORM["rock"]: note("rock sign-ups go to the metal list", "rock/radio.js")
     with sync_playwright() as p:
         br = p.chromium.launch(executable_path=exe, args=["--no-sandbox"])
         for dev, kw in (("computer", {"viewport": {"width": 1400, "height": 800}}), ("phone", {"viewport": {"width": 390, "height": 800}, "is_mobile": True, "has_touch": True})):
@@ -81,6 +90,20 @@ if "--browser" in sys.argv:
                     pg.keyboard.press("Escape")
                     pg.click(".followbtn"); pg.wait_for_timeout(200)
                     if not pg.is_visible("#hmx-follow"): er.append("Join free did not open")
+                # Email box (Dec 28, 2026): on the page, sends to its own side's list, says so. The answer is faked here: nobody is ever signed up.
+                if u in EMAIL_PAGES:
+                    sent = []
+                    pg.route(re.compile("sibforms"), lambda r: (sent.append(r.request.url), r.fulfill(status=200, content_type="application/json", headers={"access-control-allow-origin": "*"}, body='{"success":true}')))
+                    pg.keyboard.press("Escape"); pg.reload(); pg.wait_for_timeout(900)
+                    pg.evaluate("document.querySelector('#hmd') && document.querySelector('#hmd').click()")
+                    f = pg.locator("main form.joinform, .fanmail form.joinform").first
+                    if not f.count(): er.append("no email box on the page")
+                    else:
+                        f.locator("input[type=email]").fill("test@example.com"); f.locator(".joinbtn").click(); pg.wait_for_timeout(600)
+                        if not pg.get_by_text("Almost in!").count(): er.append("email box did not answer")
+                        if not sent or FORM["rock" if u.startswith("/rock") else "metal"] not in sent[0]: er.append("email box sent to the wrong list")
+                    pg.goto(url + u.split("?")[0] + "?subscribed=1"); pg.wait_for_timeout(600)
+                    if not pg.locator(".joinwelcome").count(): er.append("no welcome after confirming the email")
                 if u in ("/rock/shows.html", "/metal-shows.html"):
                     pg.reload(); pg.wait_for_timeout(800)
                     n = pg.evaluate("""()=>{const d=document.querySelector('.wcountry');d.open=true;d.querySelectorAll('.wcity').forEach(x=>x.open=true);const r=d.querySelector('.srow');

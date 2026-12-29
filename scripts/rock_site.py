@@ -23,6 +23,9 @@ def rockwords(t):
     return re.sub(r"(?<![\w/.\-#])Metal(?![\w\-/])", "Rock", t)
 
 
+# Rock fans have their own email list and sign-up form (Brevo: "HeavyMusix Rock Fans", made Dec 28, 2026)
+ROCK_SIGNUP = "https://30fca79f.sibforms.com/serve/MUIFACggR9vH-noIEF7GvcpdmwdZ5vaQ2N01I7zFucVk5331tJ6UatF462llECVEEhB16qpakzBdDGfcHWBMAVVNTdLgGzlphd1Bps6_asNAgmTrxQyVpPIbHt5axhguxqw1hA3F678f655tF30gLmeLloUoxX-S0IXoW8CZU6V2h7MsOE3p1E3CabiQEmfgIWRjQJaYp6fneTN85w=="
+
 for _d in ("shows", "news", "bands", "show"):
     shutil.rmtree(f"{_RD}/{_d}", ignore_errors=True)
     os.makedirs(f"{_RD}/{_d}")
@@ -50,7 +53,7 @@ for _a, _b2 in [("PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M", _rk_pid), ("(d.metal || [
                 ("'24/7 metal radio. No sign-up.'", "'24/7 hard rock playlist. No sign-up.'"), ("<small>24/7 metal radio. No sign-up.</small>", "<small>24/7 hard rock playlist. No sign-up.</small>"),
                 ("if (/^\\/rock(\\.html|\\/|$)/.test(u.pathname)) return false;", "if (!/^\\/rock\\//.test(u.pathname)) return false;"),
                 ("'https://www.youtube.com/@HeavyMusix'", "'https://www.youtube.com/@HeavyMusixRock'"), ("note: '@HeavyMusix', href: 'https://www.youtube", "note: '@HeavyMusixRock', href: 'https://www.youtube"),
-                ("href: 'newsletter.html#join'", "href: ''"), ("Join HeavyMusix, free", "Follow HeavyMusix Rock, free"),
+                (re.search(r"var SIGNUP = '([^']+)'", _js).group(1), ROCK_SIGNUP), ("Join HeavyMusix, free", "Join HeavyMusix Rock, free"),
                 ("location.origin + '/s/' + encodeURIComponent(id) + '.html'", "location.origin + '/rock/?song=' + encodeURIComponent(id)")]:
     if _a not in _js:
         print("WARNING: rock side: the player changed, this rock setting no longer fits:", _a[:70])
@@ -106,8 +109,7 @@ def to_rock(html, path, canonical=None, words=False, nav=None, noindex=False):
     h = _H.replace(f'<a href="{nav}">', f'<a href="{nav}" class="on" aria-current="page">', 1) if nav else _H
     html = re.sub(r'(<a class="skip"[^>]*>.*?</a>\s*)?<nav class="sideswitch".*?</header>', lambda m: h.strip(), html, count=1, flags=re.S)
     html = re.sub(r"<footer.*?</footer>", lambda m: _F, html, count=1, flags=re.S)
-    html = html.replace(FANMAIL, "").replace(GOTBAND, rockwords(GOTBAND))
-    html = re.sub(r'<div data-nearjoin="[^"]*"></div>', "", html)
+    html = html.replace(GOTBAND, rockwords(GOTBAND))
     html = re.sub(r'src="radio\.js[^"]*"', f'src="/rock/radio.js?v={_rv}"', html)
     html = re.sub(r'src="hmx\.js[^"]*"', f'src="/rock/hmx.js?v={_rv}"', html)
     html = re.sub(r'src="(news|news-latest|shows)\.js[^"]*"', lambda m: f'src="/rock/{m.group(1)}.js?v={TODAY:%m%d}"', html)
@@ -150,9 +152,7 @@ _ix = _ix.replace("PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M", _rk_pid).replace("Every 
 _mx = [(m["name"], [s["v"] for s in _RCAT if m["id"] in s["m"]]) for m in _rk_moods]
 _mxh = "".join(f'<button type="button" class="btn ghost" data-playband="{esc(",".join(v))}" data-label="{esc(n)} mix">&#9654;&#xFE0E; {esc(n)}</button>' for n, v in _mx if len(v) >= 8)
 _ix = _ix.replace('<section id="hm-grid">', f'<section id="mixes" aria-labelledby="mixes-h"><div class="wrap"><h2 id="mixes-h">Pick a mix</h2><div class="btns rockmix">{_mxh}</div></div></section>\n\n<section id="hm-grid">', 1)
-_ix = re.sub(r'<div><p class="kicker">Join the HeavyMusix family</p>.*?</div>\s*<div class="joinhere" data-joinbox="home"></div>',
-             '<div><p class="kicker">Join the HeavyMusix family</p><h2>Rock out with us every day</h2>\n  <p class="muted">Follow HeavyMusix Rock on YouTube: the 24/7 playlist, new songs added daily and reshuffled every morning.</p>\n  </div>\n'
-             '  <a class="btn" href="https://www.youtube.com/@HeavyMusixRock?sub_confirmation=1" target="_blank" rel="noopener">Follow on YouTube</a>', _ix, count=1, flags=re.S)
+_ix = re.sub(r'(<p class="kicker">Join the HeavyMusix family</p>\s*<h2>).*?(</h2>)', r'\1Never miss the rock that matters\2', _ix, count=1, flags=re.S)
 to_rock(_ix, "index.html", words=True)
 
 # ---- shows: the metal shows builder itself, run on rock rows
@@ -169,7 +169,6 @@ def _rk_filter(rows):
 
 
 _src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "world_shows_part.py"), encoding="utf-8").read()
-_src = re.sub(r"^W_NEAR = .*$", "W_NEAR = ''", _src, flags=re.M)
 _src = _src.replace("W_ROWS.sort(", "W_ROWS[:] = _rk_filter(W_ROWS)\nW_ROWS.sort(", 1)
 _src = re.sub(r'\n  <p>Going to a festival or a cruise\?.*?</p>', '\n  <p>Going to a festival? <a href="festivals.html">Festivals with rock on the bill</a>.</p>', _src)
 _src = re.sub(r'\n  <p>In Arizona\?.*?</p>|\n  <p>Where is metal playing most\?.*?</p>', "", _src)
@@ -221,7 +220,11 @@ for _n in _rk_news:
       {_ch}
     </article>
     <h2 class="sub">More rock news</h2><ul class="morenews">{_mo}</ul>
-</div></section>""", nav="news.html", image=_img)
+</div></section>""", nav="news.html", image=_img,
+              ld=None if _shared else [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": cut(_n["title"], 110), "datePublished": _n["date"] + "T05:00:00-07:00",
+                  "dateModified": _n["date"] + "T05:00:00-07:00", "articleSection": _n["tag"], "description": cut(_n["text"][0], 155), "author": HEAVY, "publisher": ORG,
+                  "isAccessibleForFree": True, "mainEntityOfPage": f"{SITE}rock/news/{_sl}.html", "image": SITE + _img},
+                  crumbs(("Rock", "rock/"), ("News", "rock/news.html"), (_n["title"][:80], f"rock/news/{_sl}.html"))])
     if _shared:
         pages.pop()   # search engines get the one copy
         _q = f"{_RD}/news/{_sl}.html"
@@ -244,7 +247,10 @@ for _k, _b in _RB.items():
              + (f'<section><div class="wrap"><h2>Upcoming shows</h2>{_g["_w_list"](_sh, 8)}</div></section>{MYSHOWS_HTML}{MYSHOWS_JS}' if _sh else "")
              + (f'<section><div class="wrap"><h2>News</h2><ul class="morenews">' + "".join(f'<li><a href="news/{esc(slug_of(n))}.html">{esc(n["title"])}</a><span class="wsrc">{fmt_date(n["date"])}</span></li>' for n in _nw[:5]) + "</ul></div></section>" if _nw else ""))
     rock_page(f"bands/{_k}.html", f'{_b["name"]}: Songs, Shows and News | HeavyMusix Rock', cut(f'Play {_b["name"]} free on HeavyMusix Rock' + (f', from {_where}' if _where else "") + ". Songs, upcoming shows and news, no sign-up.", 158),
-              _g["W_CSS"] + _body, nav="bands.html")
+              _g["W_CSS"] + _body, nav="bands.html",
+              ld=[dict({"@context": "https://schema.org", "@type": "MusicGroup", "name": _b["name"], "url": f"{SITE}rock/bands/{_k}.html", "genre": _b["genre"]},
+                       **({"foundingLocation": {"@type": "Place", "name": _where}} if _where else {})),
+                  crumbs(("Rock", "rock/"), ("Bands", "rock/bands.html"), (_b["name"], f"rock/bands/{_k}.html"))])
 
 # ---- about, search, band pages and the pop-out player
 rock_page("about.html", "About HeavyMusix Rock: Where the Rockers Live", "HeavyMusix Rock is the hard rock side of HeavyMusix: free 24/7 hard rock, rock news and rock shows with club info. Bands never pay to be heard.", '''<section class="hero ab-hero"><div class="wrap">
@@ -272,6 +278,11 @@ rock_page("about.html", "About HeavyMusix Rock: Where the Rockers Live", "HeavyM
   <p>Two sides, one family. The metal side plays only metal, and the rock side plays only rock. Some bands belong to both, like Black Sabbath, Ozzy, Judas Priest, Iron Maiden and Metallica: their songs play on the metal side, and their news and shows are on both. <a href="/">Go to the metal side</a>.</p>
   <p class="lead"><strong>Our community:</strong> everyone who loves loud guitars is welcome. We don&rsquo;t play songs against Christ, songs that praise Satan, racism, or songs that mean harm to people.</p>
 </div></section>''')
+# ---- the email page: same page, rock list
+_nl = _meta(open("newsletter.html", encoding="utf-8").read(), "Get the HeavyMusix Rock email (free)", "Rock shows near you and the week's biggest rock news, free every Tuesday. One click to leave.", "newsletter.html")
+_nl = re.sub(r'var SIGNUP = "[^"]+"', lambda m: f'var SIGNUP = "{ROCK_SIGNUP}"', _nl).replace("metal-shows.html", "shows.html").replace("HeavyMusix Fans list", "HeavyMusix Rock Fans list")
+to_rock(_nl, "newsletter.html", words=True)
+pages.append((f"{_RD}/newsletter.html", TODAY.isoformat()))
 _sr = _meta(open("search.html", encoding="utf-8").read(), "Search HeavyMusix Rock: Bands, Songs, Shows and News", "Search rock bands, songs, shows and news on HeavyMusix Rock.", "search.html").replace('<a href="arizona-metal-shows.html">All Arizona shows, with address and directions</a>', '<a href="shows.html">All rock shows, with address and directions</a>')
 to_rock(_sr, "search.html")
 _pl = open("player.html", encoding="utf-8").read().replace("HeavyMusix Radio", "HeavyMusix Rock")

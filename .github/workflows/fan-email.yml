@@ -41,6 +41,11 @@ jobs:
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
         run: python scripts/fan_email.py ${{ inputs.announce && '--announce' || '' }} ${{ inputs.check && '--check' || '' }}
+      - name: Send "This week in rock" to the HeavyMusix Rock Fans list (its own list, never the metal one)
+        if: ${{ !cancelled() && !inputs.announce }}
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python scripts/fan_email.py --rock ${{ inputs.check && '--check' || '' }}
       - name: Remember which announcement went out (so it is never sent twice)
         if: ${{ inputs.announce }}
         run: |

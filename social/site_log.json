@@ -2,6 +2,17 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Rock side now has its own email: own Brevo list (HeavyMusix Rock Fans) and form, email box on home, stories, bands, shows and the header panel, own /rock/newsletter.html, and its own Tuesday email (scripts/fan_email.py --rock).",
+   "After a fan taps confirm in the email, both sides now say 'You're in. Welcome to the family.' (it used to show the plain home page).",
+   "Rock news and rock band pages now carry the search labels Google and Bing read (NewsArticle, MusicGroup, breadcrumbs), like metal.",
+   "Robots: daily check that both email forms take sign-ups and are not the same list; nightly test fills every email box on both sides, checks the welcome message and the search labels."
+  ],
+  "why": "Heavy: 'Check both rock and metal and fix if not working right', 'you have bots and auditors on it'.",
+  "undo": "git revert this commit; the rock list stays in Brevo."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "The one-field email box now sits right on the metal home page and on every built page (stories, bands, history) instead of a button to another page.",
    "Black Betty kept on the rock playlist (Heavy)."
   ],

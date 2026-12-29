@@ -44,6 +44,18 @@
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinBoxes); else joinBoxes();
+  /* The confirm button in the email lands on ?subscribed=1: say it worked (Dec 28, 2026; it used to show the plain home page). */
+  function joinWelcome(){
+    if (!/[?&]subscribed=1/.test(location.search)) return;
+    var m = document.querySelector('main'); if (!m || document.querySelector('.joinwelcome')) return;
+    var p = document.createElement('div'); p.className = 'joinwelcome'; p.setAttribute('role', 'status');
+    p.innerHTML = '<div class="wrap"><strong>You\u2019re in. Welcome to the family.</strong> Your first email comes Tuesday morning.</div>';
+    m.insertBefore(p, m.firstChild);
+    document.querySelectorAll('[data-joinbox]').forEach(function(d){ d.innerHTML = '<p class="joindone"><strong>You\u2019re on the list.</strong> See you Tuesday.</p>'; });
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (x) {}
+    setTimeout(function(){ gcEvent('join-confirmed'); }, 2500);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinWelcome); else joinWelcome();
   /* "Shows near you" box on the show pages (Heavy, Dec 26, 2026): <div data-nearjoin="Phoenix, AZ"></div>. Same list and same one
      Tuesday email; the city is what puts that fan's local shows on top (scripts/fan_email.py). */
   function nearJoin(){
@@ -82,7 +94,7 @@
         var li = f.parentNode; li.innerHTML = '<p class="joindone" role="status" tabindex="-1"><strong>Almost in! Check your email.</strong> Tap the link we just sent you to finish. Not there? Look in Spam or Promotions.</p>';
         li.firstChild.focus();
       } else { b.disabled = false; m.textContent = (j && (j.message || (j.errors && j.errors.EMAIL))) || 'That didn\u2019t work. Check your email address and try again.'; }
-    }).catch(function(){ gcEvent('join-fallback/' + from); location.href = '/newsletter.html#join'; });
+    }).catch(function(){ gcEvent('join-fallback/' + from); location.href = (document.documentElement.getAttribute('data-side') === 'rock' ? '/rock' : '') + '/newsletter.html#join'; });
   });
   function hdr(){ return document.querySelector('header.site'); }
   function followPanel(){

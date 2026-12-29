@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=182">
+<link rel="stylesheet" href="/style.css?v=183">
 <script src="/skin.js?v=7"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MusicEvent", "name": "Five Finger Death Punch live in Düsseldorf, Germany", "startDate": "2027-01-26", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Five Finger Death Punch"}, "location": {"@type": "Place", "name": "PSD Bank Dome", "address": {"@type": "PostalAddress", "addressLocality": "Düsseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "MusicEvent", "name": "Bullet For My Valentine live in Düsseldorf, Germany", "startDate": "2027-01-27", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Bullet For My Valentine"}, "location": {"@type": "Place", "name": "Mitsubishi Electric Halle", "address": {"@type": "PostalAddress", "addressLocality": "Düsseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "MusicEvent", "name": "Megadeth live in Dusseldorf, Germany", "startDate": "2027-03-25", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Megadeth"}, "location": {"@type": "Place", "name": "Mitsubishi Electric Halle", "address": {"@type": "PostalAddress", "addressLocality": "Dusseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "MusicEvent", "name": "Megadeth, Black Label Society live in Düsseldorf, Germany", "startDate": "2027-03-25", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Megadeth, Black Label Society"}, "location": {"@type": "Place", "name": "Mitsubishi Electric Halle", "address": {"@type": "PostalAddress", "addressLocality": "Düsseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "MusicEvent", "name": "Trivium live in Dusseldorf, Germany", "startDate": "2027-04-17", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Trivium"}, "location": {"@type": "Place", "name": "PSD Bank Dome", "address": {"@type": "PostalAddress", "addressLocality": "Dusseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "MusicEvent", "name": "Bon Jovi live in Düsseldorf, Germany", "startDate": "2027-06-08", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "performer": {"@type": "MusicGroup", "name": "Bon Jovi"}, "location": {"@type": "Place", "name": "Merkur Spielarena", "address": {"@type": "PostalAddress", "addressLocality": "Düsseldorf", "addressCountry": "Germany"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heavymusix.com/"}, {"@type": "ListItem", "position": 2, "name": "Rock shows worldwide", "item": "https://heavymusix.com/shows.html"}, {"@type": "ListItem", "position": 3, "name": "Rock shows in Düsseldorf", "item": "https://heavymusix.com/shows/dusseldorf-germany.html"}]}]</script>
 </head>
@@ -73,7 +73,7 @@
   
   <div class="hm-tiles go-tiles go-wide"><a class="hm-tile hm-go" href="shows.html"><span class="tile-ico" aria-hidden="true">&#127758;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Rock shows worldwide</span></span><span class="tile-arrow" aria-hidden="true"></span></a><a class="hm-tile hm-go" href="index.html#radio"><span class="tile-ico" aria-hidden="true">&#9654;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Play HeavyMusix Rock</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div>
 </div></section>
-<section id="my-shows" class="myshows" aria-labelledby="my-shows-h"><div class="wrap">
+<section class="nearsec" aria-label="Shows near you by email"><div class="wrap"><div data-nearjoin="Düsseldorf, Germany"></div></div></section><section id="my-shows" class="myshows" aria-labelledby="my-shows-h"><div class="wrap">
   <h2 id="my-shows-h">&#9733;&#xFE0E; My shows</h2>
   <div id="my-shows-list"><p class="muted">Going to a show? Tap the &#9734;&#xFE0E; beside any show on this page and it lands here with a countdown. Saved on this phone only, no sign-up.</p></div>
 </div></section>
@@ -186,7 +186,7 @@
   try { var mo, t; mo = window.hmxMS.mo = new MutationObserver(function(){ clearTimeout(t); t = setTimeout(stars, 150); }); mo.observe(document.body, {childList: true, subtree: true}); } catch (x) {}   // rows drawn later (Your city) get stars too
   fetch("/show/catalog.json", {cache: "no-cache"}).then(function(r){ return r.json(); }).then(function(c){ cat = c || []; draw(); }).catch(function(){});
 })();</script>
-
+<section class="gotband fanmail" aria-label="For MetalHeads"><div class="wrap"><div class="joinhere" data-joinbox="page"></div></div></section>
 <section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
 </main>
 <footer class="site"><div class="wrap">
@@ -195,8 +195,8 @@
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="/rock/hmx.js?v=e529e501"></script>
-<script src="/rock/radio.js?v=e529e501"></script>
+<script src="/rock/hmx.js?v=c1b18f73"></script>
+<script src="/rock/radio.js?v=c1b18f73"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -1580,3 +1580,4 @@ html[data-side="rock"][data-skin="blood"]{--blood:#8a4f0c;--blood-hot:#f0a030;--
 .rockmix{display:flex;flex-wrap:wrap;gap:10px}
 /* Email box right on the page (Dec 28, 2026) */
 .joinhere{max-width:560px;width:100%}.joinhere .joinform{margin:0}
+.joinwelcome{background:var(--gold-deep,#7d5f17);color:#fff;padding:14px 0;text-align:center;font-size:17px;line-height:1.4}
