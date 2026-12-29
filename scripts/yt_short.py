@@ -38,7 +38,8 @@ import social_plan
 item = social_plan.plan(now.date(), slot)
 for q in (json.load(open("social/queue.json")) if os.path.exists("social/queue.json") else []):
     if q.get("date") == now.date().isoformat() and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "third_short") and v})
+        item.pop("yt_title", None)   # Dec 28, 2026: a queued story replaces the planned ad, so never keep the ad's "N songs, free, press play" title
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "third_short", "yt_title") and v})
 if slot in ("afternoon", "matinee") and not item.get("third_short"):   # hand-written afternoon posts opt in with "third_short": true
     print("This post is not about a famous band; no extra Short."); sys.exit(0)
 credit = ""

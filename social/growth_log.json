@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-28",
+  "change": "Social manager: (1) the plain 3:41 PM ad ('<band>: N songs. Free. Press play.') no longer becomes a YouTube Short (scripts/social_plan.py third_short False); it still posts as a picture to Bluesky and Discord. (2) Dec 29 3:41 PM DIO ad replaced in social/queue.json by a checked story Short: 'He walked out of Black Sabbath. Then came Holy Diver.' (3) Fix: autopost.py dropped 'third_short' from queued posts, so queued 1:41/3:41 PM stories marked for a Short (Slayer Dec 30) would have gone out with no video; yt_short.py also kept the replaced ad's 'N songs, free, press play' title on a queued story.",
+  "why": "social.json Dec 28: ad Shorts Testament 58 views, Exodus 3; story Shorts the same week 959 (Trivium), 1,179 (Judas Priest), 1,530 (Lars Ulrich), 2,234 (AC/DC). Each upload also spends YouTube daily allowance the playlist reshuffle shares.",
+  "number": "average views per YouTube Short (last 7 days) and youtube_error count in posted.json",
+  "check": "2027-01-04: DIO Dec 29 and Slayer Dec 30 3:41 PM Shorts posted with their story titles and beat 300 views each; no youtube_error from allowance. Undo (1): third_short back to b['name'] in BIG_NAMES."
+ },
+ {
+  "date": "2026-12-28",
   "change": "Posts auditor: (1) scripts/social_plan.py: the 11:41 AM promo is skipped when the same promo went out in the last 7 days or the 1:41 PM post is already a promo (a 'Bands ask' tip or a question runs instead); the 8:41 PM promo only runs when no 11:41 AM promo within 6 days uses it, else a tip or a question; fan questions skip what the 6 days before ask; the Collab invite goes to the band whose page the post links to first. (2) social/queue.json: genre hashtags (#thrashmetal x4, #deathmetal, #groovemetal, #hardcore) taken off 6 upcoming posts; the Jan 6 radio post lost its dig at other stations. (3) TikTok (Buffer): the Jan 1 1:41 PM Black Sabbath post deleted (Black Sabbath also Dec 29 5:41 PM and the Dio story the same Jan 1 evening). (4) scripts/health_check.py 9b4: flags any headline twice within 7 days (counting posted.json) and genre hashtags in queued posts.",
   "why": "Birthday tool Dec 27 night was set again for Jan 2 midday, 'Everything we know about the business' Dec 28 midday again Jan 3 night; Dec 29 had three promos in a row on Bluesky; 'Most-worn shirt' was planned Jan 5 and Jan 6 nights; the Jan 1 Megadeth Reel would have invited @metallica; CLAUDE.md: no genre labels, no digs. Decision test: fewer repeats = less spam, same cost.",
   "numbers": "New check tested: flags the two promo repeats on the old plan, clean on the new one; genre check flags 7 entries on the old queue, 0 now.",

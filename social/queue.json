@@ -955,5 +955,21 @@
   "more": "Hear Lamb of God free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#LambOfGod #metal #HeavyMusix #metalhead",
   "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "matinee",
+  "kicker": "DIO",
+  "big": "He walked out of Black Sabbath. Then came Holy Diver.",
+  "body": "Late 1982: Ronnie James Dio and drummer Vinny Appice left Black Sabbath. In 1983 their new band put out Holy Diver.",
+  "hook": "⚡ HE WALKED OUT OF BLACK SABBATH. THEN CAME HOLY DIVER ⚡",
+  "text": "In late 1982, Ronnie James Dio and drummer Vinny Appice walked out of Black Sabbath and built their own band, with Vivian Campbell on guitar and Jimmy Bain on bass.\n\nTheir 1983 debut, Holy Diver, gave the world the title track and \"Rainbow in the Dark\".",
+  "ask": "Holy Diver or Rainbow in the Dark? Pick one 👇",
+  "tags": "#Dio #RonnieJamesDio #HolyDiver #metal #HeavyMusix",
+  "page": "bands/dio.html",
+  "more": "Hear DIO free on HeavyMusix Radio. Press play on heavymusix.com",
+  "yt_title": "DIO: He walked out of Black Sabbath. Then came Holy Diver",
+  "third_short": true,
+  "note": "Social manager, Dec 28, 2026: replaces the plain 'DIO: 12 songs. Free. Press play.' ad at 3:41 PM (ad Shorts got 58 and 3 views vs 959-2,234 for story Shorts this week). Facts: show/bands.json DIO bio (two sources) and album data (Holy Diver 1983, lineup)."
  }
 ]

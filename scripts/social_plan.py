@@ -636,7 +636,12 @@ def _hear_pick(day, famous):
     return {"kicker": b["name"], "big": f"{songs} songs. Free. Press play.", "body": "On HeavyMusix Radio, all day and all night. No sign-up. Which one do you play first?", "hook": f"▶️ {b['name'].upper()}. {songs} SONGS. FREE.",
             "text": clip(line, 300), "ask": "Best song of theirs? 👇", "page": f"bands/{quote(k)}.html",
             "more": f"Hear {b['name']} free, no sign-up, on heavymusix.com", "tags": " ".join(band_tags(b["name"], 1)) + " " + TAGS,
-            "yt_title": f"{b['name']}: {songs} songs, free, press play", "third_short": b["name"] in BIG_NAMES}
+            "yt_title": f"{b['name']}: {songs} songs, free, press play",
+            # Social manager, Dec 28, 2026: no YouTube Short for the plain "N songs. Free. Press play." ad. Ad Shorts got
+            # 58 (Testament Dec 27) and 3 (Exodus Dec 28) views; story Shorts 959-2,234 the same week, and every upload
+            # spends YouTube daily allowance the playlist needs. The 3:41 PM Short now comes only from a checked story
+            # (queue.json "third_short": true, or _afternoon_story). Undo: put back "third_short": b["name"] in BIG_NAMES.
+            "third_short": False}
 
 
 def week_band(day):

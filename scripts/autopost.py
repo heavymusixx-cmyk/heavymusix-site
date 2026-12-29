@@ -53,7 +53,9 @@ item = social_plan.plan(now.date(), slot)
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
 for q in load("social/queue.json", []):
     if q.get("date") == today and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs", "slides") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs", "slides", "third_short") and v})
+        # Dec 28, 2026: "third_short" was dropped here, so a queued 1:41/3:41 PM story marked for a Short (Slayer Dec 30,
+        # DIO Dec 29) went out as a picture with no video, and yt_short.py then found no video to upload.
         print("Using the hand-written post from social/queue.json")
         break
 item["link"] = social_plan.link(item, "facebook")
