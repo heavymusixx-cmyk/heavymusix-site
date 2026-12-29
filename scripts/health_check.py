@@ -608,8 +608,8 @@ try:
         problems.append("Outreach logs break the rules: " + " | ".join(_op[:6]))
     _under = [l for l in _oc if "band notes while" in l]
     if len(_under) >= 3:
-        problems.append(f"Band notes ran far under 8 a day on {len(_under)} of the last 4 days while 'retry' bands wait in "
-                        "social/band_notes.json: the band-notes task must work 'retry' first and keep going down its list.")
+        problems.append(f"Band notes ran far under 8 a day on {len(_under)} of the last 4 days while unwritten bands wait (see "
+                        "social/band_notes.json): the band-notes task must keep going down its list until 8 are sent or 20 bands tried.")
 except Exception as e:
     problems.append(f"The outreach check could not run ({e}).")
 
@@ -622,14 +622,24 @@ try:
     try:
         _pl = json.load(open("rotator/playlist_items.json", encoding="utf-8")).get("songs", [])
         _added = {o["v"]: o.get("added", "") for o in _pl}
+        _snap = json.load(open("rotator/playlist_items.json", encoding="utf-8")).get("checked_utc", "")[:10]
     except Exception:
-        _pl, _added = [], {}
+        _pl, _added, _snap = [], {}, ""
+    # A song missing from playlist_items.json joined the radio after that snapshot was taken, so it is newer than the
+    # snapshot, not "over 2 days" (auditor, Dec 29, 2026: 59 hits added that morning were reported as 2+ days old).
+    try:
+        _fresh_snap = bool(_snap) and (now.date() - datetime.date.fromisoformat(_snap)).days <= 2
+    except ValueError:
+        _fresh_snap = False
     # The YouTube playlist also holds songs the site can't play (site_ok false); they need the lyrics check too (Dec 27, 2026).
     _rq = {x.get("v") for x in json.load(open("rotator/remove_queue.json", encoding="utf-8")).get("songs", []) if x.get("status") != "cancelled"}
     _have = {s["v"] for s in _cat}
     _cat = _cat + [{"v": o["v"], "n": o.get("c", "").replace(" - Topic", ""), "t": o.get("t", "")} for o in _pl if o["v"] not in _have and o["v"] not in _rq]
     _late = [s for s in _cat if s["v"] not in _lc and
-             (not _added.get(s["v"]) or (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days > 2)]
+             ((not _added.get(s["v"]) and not (_fresh_snap and s["v"] not in _added)) or (_added.get(s["v"]) and (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days > 2))]
+    _new = [s for s in _cat if s["v"] not in _lc and s not in _late]
+    if _new:
+        notes.append(f"Lyrics check: {len(_new)} song(s) new on the radio since the last playlist snapshot, not checked yet (due within 2 days).")
     _ask = [v for v in _lc.values() if v.get("verdict") == "ask"]
     if _late:
         problems.append(f"{len(_late)} song(s) on the radio for over 2 days with no lyrics check (run the 'HeavyMusix lyrics check' task): "

@@ -507,39 +507,34 @@
       "band": "Goya",
       "checked": "2026-12-26",
       "why": "Bandcamp (marijuana.bandcamp.com) and Facebook show no email (Dec 26). Was an Instagram note for Heavy since Dec 20; Heavy Dec 26: 'You send', so no more Instagram notes for him. Retry when an address turns up."
-    }
-  ],
-  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
-  "retry": [
+    },
     {
       "band": "Nuclear Remains",
       "slug": "nuclear-remains",
-      "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email",
-      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
-      "tried_2026-12-28": "Maggot Stomp has only a Bandcamp contact form; Earsplit press release lists no email. Still none."
+      "checked": "2026-12-29",
+      "why": "Bandcamp (label-hosted) contact form only; official is Instagram, no published email; retried after Dec 25 with label, management, PR and booking allowed: Maggot Stomp has only a Bandcamp contact form; Earsplit press release lists no email. Still none. Moved from 'retry' by the auditor, Dec 29, 2026: retry again after 60 days or when an address turns up."
     },
     {
       "band": "Konvent",
       "slug": "konvent",
-      "why": "Bandcamp contact form only; label-run otherwise",
-      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
-      "tried_2026-12-28": "Napalm Records band page and Firesky press info list no email. Still none."
+      "checked": "2026-12-29",
+      "why": "Bandcamp contact form only; label-run otherwise; retried after Dec 25 with label, management, PR and booking allowed: Napalm Records band page and Firesky press info list no email. Still none. Moved from 'retry' by the auditor, Dec 29, 2026: retry again after 60 days or when an address turns up."
     },
     {
       "band": "Chained Saint",
       "slug": "chained-saint",
-      "why": "No band email found on its pages; only third-party booking listings",
-      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
-      "tried_2026-12-29": "Searches found only third-party booking listings (bookingagentinfo, a Google booking form); no band, label or management address published."
+      "checked": "2026-12-29",
+      "why": "No band email found on its pages; only third-party booking listings; retried after Dec 25 with label, management, PR and booking allowed: Searches found only third-party booking listings (bookingagentinfo, a Google booking form); no band, label or management address published. Moved from 'retry' by the auditor, Dec 29, 2026: retry again after 60 days or when an address turns up."
     },
     {
       "band": "Justifications",
       "slug": "justifications",
-      "why": "Only a booking agent found",
-      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
-      "tried_2026-12-28": "Search found no band, label or agent address."
+      "checked": "2026-12-29",
+      "why": "Only a booking agent found; retried after Dec 25 with label, management, PR and booking allowed: Search found no band, label or agent address. Moved from 'retry' by the auditor, Dec 29, 2026: retry again after 60 days or when an address turns up."
     }
   ],
+  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
+  "retry": [],
   "blocked_retry": {
     "date": "2026-12-27",
     "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",

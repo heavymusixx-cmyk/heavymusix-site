@@ -107,10 +107,15 @@ def main():
         if n > LIMITS[lane] and not (lane == "label" and d < "2026-12-29"):
             problems.append(f"{d}: {n} {lane} notes (limit {LIMITS[lane]})")
     waiting = len(bn.get("retry", [])) + len(bn.get("no_email", []))
+    _done = {e.get("slug") for k in ("sent", "no_email", "retry") for e in bn.get(k, []) if isinstance(e, dict)}
+    unwritten = sum(1 for f in os.listdir(os.path.join(ROOT, "bands")) if f.endswith(".html") and f[:-5] not in _done) \
+        if os.path.isdir(os.path.join(ROOT, "bands")) else 0
     for d in sorted({r[0] for r in rows if r[0] >= (today - datetime.timedelta(days=3)).isoformat()}):
         n = per.get((d, "band"), 0)
-        if n < LIMITS["band"] - 2 and bn.get("retry"):
-            notes.append(f"{d}: only {n} of {LIMITS['band']} band notes while {len(bn['retry'])} 'retry' bands wait")
+        # Measured against bands still unwritten, not only 'retry' (auditor, Dec 29, 2026: 'retry' held 4 bands with no
+        # address for days, which kept this alarm on while 170+ band pages were still waiting for a first note).
+        if n < LIMITS["band"] - 2 and (bn.get("retry") or unwritten):
+            notes.append(f"{d}: only {n} of {LIMITS['band']} band notes while {len(bn.get('retry', []))} 'retry' and {unwritten} unwritten bands wait")
         if d >= "2026-12-26" and per.get((d, "venue"), 0) < LIMITS["venue"] and len(mo.get("venue_queue", [])) > 10:
             notes.append(f"{d}: {per.get((d, 'venue'), 0)} of 3 venue notes with {len(mo['venue_queue'])} venues queued")
         # Media and festivals too (outreach auditor, Dec 28, 2026). Only days the media task ran at all.
