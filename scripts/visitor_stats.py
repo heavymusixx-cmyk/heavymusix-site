@@ -91,6 +91,10 @@ def main():
     h5 = sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("listen-5min/")) / 12.0
     row["listening_hours"] = round(max(h30, h5), 1)
     row["avg_listeners_now"] = round(row["listening_hours"] / 24, 2)
+    # Metal or rock (Dec 29, 2026, Heavy: "which playlist gets most listening time?"): radio.js v121+ says which side.
+    for side in ("metal", "rock"):
+        row[side + "_listeners"] = sum(int(h.get("count", 0)) for h in ev if evp(h) == "side-start/" + side)
+        row[side + "_listening_hours"] = round(sum(int(h.get("count", 0)) for h in ev if evp(h).startswith("side-5min/" + side + "/")) / 12.0, 1)
     # Back office (owner, Dec 20, 2026): the steps from visitor to fan, counted with no cookies (radio.js).
     sumpre = lambda pre: sum(int(h.get("count", 0)) for h in ev if evp(h).startswith(pre))
     row["signup_clicks"] = sumpre("signup-click/")

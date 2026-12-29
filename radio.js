@@ -932,14 +932,15 @@
   }
   function trackListening(){
     if (notCounted()) return;
-    if (!listenStarted){ listenStarted = true; gcEvent('listen-start'); }
+    var side = /^\/rock(\.html|\/|$)/.test(location.pathname) ? 'rock' : 'metal';   // Dec 29, 2026: which side the listening is on (Heavy asked)
+    if (!listenStarted){ listenStarted = true; gcEvent('listen-start'); gcEvent('side-start/' + side); }
     if (listenTimer) return;
     listenTimer = setInterval(function(){
       try { if (!player || player.getPlayerState() !== 1) return; } catch (x) { return; }
       listenSecs += 15;
       if (listenSecs % 1800 === 0) gcEvent('listen-30min/' + (listenSecs / 1800));
       // Dec 24, 2026 (Heavy's first goal: 100 listening hours a week): a 5-minute tick too, so short listens count.
-      if (listenSecs % 300 === 0) gcEvent('listen-5min/' + (listenSecs / 300));
+      if (listenSecs % 300 === 0) { gcEvent('listen-5min/' + (listenSecs / 300)); gcEvent('side-5min/' + side + '/' + (listenSecs / 300)); }
     }, 15000);
   }
   /* The short "what you get" videos on our pages (Heavy, Dec 26, 2026): only one thing plays at a time. The video stops the

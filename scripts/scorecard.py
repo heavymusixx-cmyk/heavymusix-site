@@ -97,6 +97,7 @@ def main():
         "youtube_subscribers": (acc.get("youtube") or {}).get("subscribers"),
         "youtube_views": (acc.get("youtube") or {}).get("views"),
         "youtube_radio_views": (acc.get("youtube") or {}).get("radio_playlist_views"),   # the radio playlist on YouTube, all time
+        "youtube_rock_views": (acc.get("youtube") or {}).get("rock_playlist_views"),   # the rock playlist on YouTube, all time
         "email_subscribers": email_subscribers(),
         "signup_clicks_yesterday": last_v.get("signup_clicks"),
         "follow_opens_yesterday": last_v.get("follow_opens"),

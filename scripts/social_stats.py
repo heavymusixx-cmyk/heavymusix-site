@@ -198,6 +198,16 @@ try:
         yt_acc["radio_playlist_views"] = int(m.group(1).replace(",", ""))
     else:
         errors.append("youtube radio: no view count on the playlist page")
+    # The rock playlist too (Dec 29, 2026), so the two sides can be compared. A playlist with no views yet shows no line.
+    rock_pl = json.load(open("show/rock_playlist.json", encoding="utf-8")).get("playlist")
+    if rock_pl:
+        re_, h = _page("https://www.youtube.com/playlist?list=" + rock_pl)
+        m = re_.search(r'"[\d,]+ videos"(?:(?!"[\d,]+ videos").){0,1500}?"([\d,]+|No) views?"', h, re_.S)
+        print("rock page counts:", re_.findall(r'.{0,60}"(?:[\d,.KM]+|No) (?:views?|videos)".{0,20}', h)[:8])
+        if m:
+            yt_acc["rock_playlist_views"] = 0 if m.group(1) == "No" else int(m.group(1).replace(",", ""))
+        else:
+            errors.append("youtube rock playlist: no view count on the playlist page")
     re_, h = _page("https://www.youtube.com/channel/UCDtu6AFy6USA0pGjMvJ-3EQ")
     if "HeavyMusix" in h and "/shorts/" in h:
         yt_acc["radio_on_home_page"] = RADIO_PL in h
