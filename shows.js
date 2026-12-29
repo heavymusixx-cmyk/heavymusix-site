@@ -59,7 +59,7 @@ var SHOWS = [
   {date:"2027-03-06", bands:"Eluveitie, Nini, Illumishade", venue:"Nile Theater", city:"Mesa", age:"All ages"},
   {date:"2027-03-06", bands:"Caskets, Nerv, Point North", venue:"The Rock", city:"Tucson"},
   {date:"2027-03-07", bands:"Dying Fetus, Cryptopsy, Gorgasm", venue:"Rebel Lounge", city:"Phoenix", src:["https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm", "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"]},
-  {date:"2027-03-07", bands:"Firewind, Powerglove", venue:"Rosetta Room", city:"Mesa"},
+  {date:"2027-03-07", bands:"Firewind, Powerglove", venue:"Rosetta Room", city:"Mesa", src:["https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove","https://chaoszine.net/firewind-and-powerglove-announce-co-headlining-tour-for-early-2027/"]},
   {date:"2027-03-07", bands:"Haken, Thank You Scientist, Einar Solberg", venue:"Nile Theater", city:"Mesa", age:"All ages"},
   {date:"2027-03-09", bands:"Currents, Vana, Novelists, Dreamwake", venue:"Marquee Theatre", city:"Tempe", src:["https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour", "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"]},
   {date:"2027-03-10", bands:"Nile, Coroner, Syn Absence", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour","https://www.theniletheater.com/"]},

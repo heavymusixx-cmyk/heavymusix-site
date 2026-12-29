@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "changed": [
+   "Second look: Firewind in Denver (Mar 2) is back on the shows list; fan questions no longer repeat within a week; the Testament numbers post counts the whole tour (56 shows in 89 days); the Jan 6 radio post no longer knocks classic rock; named club rooms stay separate shows; two health check lines corrected."
+  ],
+  "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: Denver page, post plan from Jan 5, health report. Turned down: guessing the band behind 'Transmuted into Gold'.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
   "changed": "City calendar shows metal and rock together: 173 rock shows added from the rock side's checked list (1,555 in all), each marked Rock, with a Metal only choice. It is the only page that mixes the two; metal and rock pages, counts and the metal shows report are unchanged.",
   "why": "Heavy, Dec 29, 2026: \"it works better to see all shows to plan better\". A club plans around both crowds. Turned down: every kind of music, because we don't collect it.",
   "undo": "Revert this commit (scripts/calendar_part.py, scripts/build_pages.py)."

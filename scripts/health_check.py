@@ -285,7 +285,7 @@ try:
             problems.append(f"Auto-post: {', '.join(missed)} missed the latest post ({keys[-1]}) but posted in the days before. "
                             "Check the newest Auto-post run log for the platform's own reason.")
         else:
-            notes.append(f"Latest social post ({keys[-1]}) reached: {', '.join(sorted(recent)) or 'none'}.")
+            notes.append(f"Latest social post ({keys[-1]}) reached: {', '.join(p for p in sorted(recent) if p in posted[keys[-1]]) or 'none'}.")
 except (FileNotFoundError, ValueError) as e:
     notes.append(f"social/posted.json could not be read ({e}).")
 
@@ -583,6 +583,9 @@ try:
         _nsug = sum(1 for x in _fl.get("suggested", []) if x.get("date") == _last)
         if _conf is None:
             problems.append(f"Follow list ran {_last} but logged no 'confirmed' handles in social/follow_list.json (follow-list task: log each run's new Instagram handles, at least 5).")
+        elif len(_conf) < 5 and (_last < "2026-12-29" or len((_fl.get("tried") or {}).get(_last) or []) + len(_conf) >= 15):
+            # Second look, Dec 29, 2026: the rule is "5 confirmed or 15 tried", and the Dec 28 run came before the rule.
+            notes.append(f"Follow list {_last}: {len(_conf)} new Instagram handle(s) confirmed ({_ok} bands have one).")
         elif len(_conf) < 5:
             problems.append(f"Follow list {_last}: only {len(_conf)} new Instagram handle(s) confirmed, 5 a run is the rule ({_ok} bands have one); posts about the rest go out without a Collab invite.")
         else:

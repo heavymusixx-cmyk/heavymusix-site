@@ -378,16 +378,16 @@
   "date": "2027-01-06",
   "slot": "evening",
   "kicker": "HeavyMusix Radio",
-  "big": "No classic rock. No hair bands. Just heavy.",
+  "big": "Old school to extreme. All metal.",
   "body": "Slayer, Lamb of God, Jinjer, Hatebreed and 200+ more bands. 24/7. Free. Just press play.",
-  "hook": "🤘 NO CLASSIC ROCK. NO HAIR BANDS. JUST HEAVY. 🤘",
+  "hook": "🤘 OLD SCHOOL TO EXTREME. ALL METAL. 🤘",
   "text": "Old school to extreme, plus hardcore and some punk: 225 bands, all heavy, 24/7. Free. No sign-up. Just press play.",
   "ask": "Which band has to be on a real metal station? 👇",
   "page": "",
   "more": "Press play at heavymusix.com",
   "tags": "#metalradio #metal #HeavyMusix #metalhead",
-  "yt_title": "No hair bands. Just heavy. Free metal radio 24/7",
-  "note": "Dec 26: Heavy's rule for the radio as a hook; tested against the 'Tired of searching?' promo."
+  "yt_title": "Old school to extreme. Free metal radio 24/7",
+  "note": "Dec 26: Heavy's rule for the radio as a hook; tested against the 'Tired of searching?' promo. Second look, Dec 29: the hook said 'No classic rock. No hair bands.', but this same account now posts our own rock video every day (Heavy: 'One so everyone knows')."
  },
  {
   "date": "2027-01-07",
@@ -976,14 +976,14 @@
   "date": "2027-01-11",
   "slot": "morning",
   "kicker": "Testament, by the numbers",
-  "big": "40 shows in 61 days",
-  "body": "Toronto on February 12. Lisbon on April 13. Boston to Belfast with two days in between.",
-  "hook": "⚡ TESTAMENT: 40 SHOWS IN 61 DAYS ⚡",
-  "text": "Testament start in Toronto on February 12 with Meshuggah and Blood Incantation: 16 shows, ending in Boston on March 6. Three days later they're on stage in Belfast with Megadeth and Black Label Society for 24 more, all the way to Lisbon on April 13.\n\n40 shows. 61 days. Two continents.",
+  "big": "56 shows in 89 days",
+  "body": "Lisbon on April 13. Vancouver on April 15. One day in between.",
+  "hook": "⚡ TESTAMENT: 56 SHOWS IN 89 DAYS ⚡",
+  "text": "Testament start in Toronto on February 12 with Meshuggah and Blood Incantation. Three days after Boston they're on stage in Belfast with Megadeth and Black Label Society, all the way to Lisbon on April 13. Two days later they're in Vancouver, back out with Meshuggah until Greensboro on May 11.\n\n56 shows. 89 days. Two continents.",
   "ask": "Which night are you going to? 👇",
   "page": "bands/testament.html",
   "more": "See every date on Testament's page on heavymusix.com",
   "tags": "#Testament #Megadeth #Meshuggah #metal #HeavyMusix",
-  "note": "First 'by the numbers' post (Dec 29, 2026). Counted from show/bands.json; blabbermouth.net (Aug 3 and Oct 27, 2026) and loudwire.com list the same dates. Re-check the dates before it posts."
+  "note": "First 'by the numbers' post (Dec 29, 2026). Counted from show/bands.json; blabbermouth.net (Aug 3 and Oct 27, 2026) and loudwire.com list the same dates. Re-check the dates before it posts. Second look, Dec 29: was '40 shows in 61 days', which stopped at Lisbon and left out the 16 US and Canada dates from April 15 to May 11 on the same band page (each on Loudwire, Blabbermouth or Live Nation). Milwaukee Metal Fest (May 14-16) is not counted."
  }
 ]

@@ -3,6 +3,142 @@
  "reviews": [
   {
    "date": "2026-12-29",
+   "fix": "World shows task, Dec 28: Firewind and Powerglove at HQ, Denver (Mar 2, 2027) removed for 'no second source' (e8fbff76d)",
+   "real": false,
+   "side_effect": "A true show was lost",
+   "better": "Swap the JamBase link for a second news source. The other side: aggregators never count, so a strict robot removes; but the band's own tour announcement lists this date",
+   "verdict": "undo",
+   "done": "Show is back with Blabbermouth and Chaoszine as sources; the Mesa date of the same tour got its missing sources; CLAUDE.md: swap a weak source before removing a show"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Every-robot auditor, Dec 28: fake bands 'Release' and 'WWE' (355b4d876)",
+   "real": true,
+   "side_effect": "bands/release.html is still live: a second song, 'Transmuted into Gold' (added Dec 27), also sits under YouTube's placeholder name, and its lyrics check was passed without knowing the band",
+   "better": "List all songs under the placeholder name, not one",
+   "verdict": "keep",
+   "done": "The Jinjer and Motorhead fixes are right. The last song's real band could not be confirmed from here, so nothing was guessed. For Heavy: which band is 'Transmuted into Gold'? Pick: tell us the band and we fix the page and redo its lyrics check",
+   "needs_heavy": true
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Posts auditor, Dec 28: no question or promo twice in a week (5b239a80b)",
+   "real": true,
+   "side_effect": "'Loudest show' was still planned two nights running (Jan 6 and 7), the exact fault it set out to fix",
+   "better": "Work out each earlier day in full instead of guessing it. The other side: more code for a small repeat, but questions are our best Threads posts",
+   "verdict": "redo",
+   "done": "scripts/social_plan.py fixed; no question repeats within 7 days over the next 40 days. Promo and hashtag parts kept"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Posts auditor, Dec 28: Jan 6 radio post lost its dig (5b239a80b), then the rock video joined the same account (c8205e806)",
+   "real": true,
+   "side_effect": "The post still shouted 'No classic rock. No hair bands.' on the account that posts our own rock video daily",
+   "better": "Keep the edgy hook? It is true of the metal radio, but it insults the rock fans we now invite",
+   "verdict": "redo",
+   "done": "Hook is now 'Old school to extreme. All metal.'"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Data work, Dec 29: city shows no longer counted twice (2788360dc, 2cca5523e, 961ef1a54)",
+   "real": true,
+   "side_effect": "11 city pages fell under 3 shows and closed; old links go to the shows page. Two different shows in two named rooms of one club (The Masquerade's Heaven and Hell) would have been joined",
+   "better": "Counting high looks bigger, but a wrong total is the first thing press would catch",
+   "verdict": "redo",
+   "done": "Every joined row checked: all true doubles. Named rooms now stay separate"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Every-robot auditor, Dec 28: alarm for under 5 new Instagram handles (5537eeeda)",
+   "real": true,
+   "side_effect": "Raised the same red alarm on every check for a run made before the rule, which nobody could fix, and ignored the rule's own '15 tried' way out",
+   "better": "An alarm only for runs after the rule",
+   "verdict": "redo",
+   "done": "Dec 28 is a note now; '15 tried' counts as done. The removed-robot part is kept"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Data work, Dec 29: weekly 'by the numbers' post, first one Testament (2788360dc)",
+   "real": true,
+   "side_effect": "'40 shows in 61 days' stopped at Lisbon; the band's page here shows 16 more US and Canada dates starting two days later",
+   "better": "Count the whole announced run",
+   "verdict": "redo",
+   "done": "Now 56 shows in 89 days, Feb 12 to May 11; weekly rule kept until its Jan 25 check"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Caretaker, Dec 28: Facebook and Threads cut to two posts a day (ad1e72a8c; Heavy: 'Do what's best')",
+   "real": true,
+   "side_effect": "The health report said night posts reached Facebook, Instagram and Threads when they only went to Bluesky",
+   "better": "More posts could find someone, but about 10 views a post and 1 follower say no",
+   "verdict": "keep",
+   "done": "Report line now names only where the post really went; Jan 17 check stands"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Social manager, Dec 28: no YouTube Short for plain band ads; Dio story moved twice (996232a37, 7c4ba2eb8)",
+   "real": true,
+   "side_effect": "Fewer Shorts on days with no story; the Jan 4 check pointed at a Dio post that had moved to Jan 13",
+   "better": "Keep ad Shorts for volume? 3 to 60 views each against 959 to 2,234 for stories",
+   "verdict": "keep",
+   "done": "Check line corrected to the posts that will exist"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Growth run, Dec 28: four plain ads swapped for band stories; refused emails counted (3adcc2a32)",
+   "real": true,
+   "side_effect": "Its reason 'three people typed and gave up' was wrong: the page counted arrivals, as 798a52391 had found that same day",
+   "better": "Stories match the checked bios; no better use of the slots",
+   "verdict": "keep",
+   "done": "Reason corrected in growth_log.json"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Facts auditor, Dec 28: After The Burial festival days, Alkaloid and Aggression bios (83f11fa59)",
+   "real": true,
+   "side_effect": "Fans no longer see a single day, only the festival dates",
+   "better": "Leave the days as likely? A fan could buy the wrong day ticket",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Design check, Dec 28: hidden player no longer takes keyboard focus (1372389c7)",
+   "real": true,
+   "side_effect": "None found: it is switched back on when the radio starts",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Outreach auditor, Dec 28: use all 4 media and all festival notes, flag short days (178c9a807)",
+   "real": true,
+   "side_effect": "Pushes volume while 27 media notes have 0 real replies",
+   "better": "Wait for Jan 11 before sending more? The lanes are new kinds of contacts and the limits are Heavy's",
+   "verdict": "keep",
+   "done": "Judge after Jan 11, when editors are back"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Site, Dec 28: nightly privacy check and form-delivery line on the privacy page (273b182ec)",
+   "real": true,
+   "side_effect": "Any new box on the site raises an alarm until someone reads the page, which is the point",
+   "better": "None: it states a plain fact and promises nothing new",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-29",
+   "fix": "Site, Dec 29: changed headlines forward their old links; email reports off, then back on (72b1c9390, 82aef124f, d72404c5f)",
+   "real": true,
+   "side_effect": "None left: the 'no email reports' rule is fully gone from CLAUDE.md, and all three old story links forward",
+   "better": "None; the email choice is Heavy's own",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-29",
    "fix": "Facts auditor, Dec 28: blocked band names out of three news headlines (83f11fa)",
    "real": true,
    "side_effect": "The three page addresses changed and the old ones went to the not-found page",

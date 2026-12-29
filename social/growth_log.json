@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-29",
-  "change": "New weekly post type, 'by the numbers': one true count from our own checked tour dates. First: Testament, 40 shows in 61 days, Jan 11 morning (replaces a plain 'press play' ad for Kreator).",
+  "change": "New weekly post type, 'by the numbers': one true count from our own checked tour dates. First: Testament, 56 shows in 89 days (was 40 in 61, which left out the April-May dates), Jan 11 morning (replaces a plain 'press play' ad for Kreator).",
   "why": "A competitor's city and band rankings give people something to repeat. Turned down: several automatic articles a day, genre rankings, and city rankings (our list is complete only in Arizona, so they would be unfair).",
   "number": "views per post against that week's plain band ads",
   "check_on": "2027-01-25",
@@ -12,7 +12,7 @@
   "change": "Social manager: (1) the plain 3:41 PM ad ('<band>: N songs. Free. Press play.') no longer becomes a YouTube Short (scripts/social_plan.py third_short False); it still posts as a picture to Bluesky and Discord. (2) Dec 29 3:41 PM DIO ad replaced in social/queue.json by a checked story Short: 'He walked out of Black Sabbath. Then came Holy Diver.' (3) Fix: autopost.py dropped 'third_short' from queued posts, so queued 1:41/3:41 PM stories marked for a Short (Slayer Dec 30) would have gone out with no video; yt_short.py also kept the replaced ad's 'N songs, free, press play' title on a queued story.",
   "why": "social.json Dec 28: ad Shorts Testament 58 views, Exodus 3; story Shorts the same week 959 (Trivium), 1,179 (Judas Priest), 1,530 (Lars Ulrich), 2,234 (AC/DC). Each upload also spends YouTube daily allowance the playlist reshuffle shares.",
   "number": "average views per YouTube Short (last 7 days) and youtube_error count in posted.json",
-  "check": "2027-01-04: DIO Dec 29 and Slayer Dec 30 3:41 PM Shorts posted with their story titles and beat 300 views each; no youtube_error from allowance. Undo (1): third_short back to b['name'] in BIG_NAMES."
+  "check": "2027-01-04: Slayer Dec 30 and Jan 2 Black Sabbath (DIO moved to Jan 13; check it Jan 16) Shorts posted with their story titles and beat 300 views each; no youtube_error from allowance. Undo (1): third_short back to b['name'] in BIG_NAMES."
  },
  {
   "date": "2026-12-28",
@@ -35,7 +35,7 @@
  {
   "date": "2026-12-28",
   "change": "newsletter.html now counts a sign-up blocked by a bad email address (event join-invalid/newsletter); scripts/visitor_stats.py adds it to join_steps. Measurement only, no change to the look.",
-  "why": "visitors.json Dec 27: 3 people typed in the newsletter email box (join-start/newsletter 3) and 0 tapped through (signup_clicks 0, no join-sent). We could not tell whether they gave up or the form refused their address. Tested at 390 px and 1280 px: a bad address shows the hint and sends the event.",
+  "why": "visitors.json Dec 27: 3 people typed in the newsletter email box (join-start/newsletter 3) and 0 tapped through (signup_clicks 0, no join-sent). We could not tell whether they gave up or the form refused their address. Tested at 390 px and 1280 px: a bad address shows the hint and sends the event. CORRECTION (second look, Dec 29): the 3 'starts' were arrivals the page itself counted, not people typing (fixed at 12:52 PM that day), so nobody was refused; the new count stays, it is harmless.",
   "numbers": "join-start/newsletter 3, signup-click 0, join-sent 0 (Dec 27).",
   "undo": "Remove ev(\"join-invalid/newsletter\"); from newsletter.html and \"join-invalid/\" from visitor_stats.py.",
   "check_next": "2027-01-04",

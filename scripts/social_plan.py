@@ -410,6 +410,9 @@ QUESTIONS = [
 ]
 
 
+_QMEMO = {}
+
+
 def _question(day, night=False, _depth=0):
     # One question a day at most (Tuesday can have two), so walking the list by date never repeats one within two weeks.
     n = len(QUESTIONS)
@@ -430,11 +433,18 @@ def _question(day, night=False, _depth=0):
     except Exception:
         pass
     # Posts auditor, Dec 28, 2026: skipping posted questions made two nights land on the same one ("Most-worn shirt"
-    # Jan 5 and Jan 6). Also skip what the 6 days before would ask (their own walk, one level deep).
-    if not _depth and len(recent) < n - 12:
-        for back in range(1, 7):
-            for nt in (False, True):
-                recent.add(_question(day - datetime.timedelta(days=back), nt, _depth=1)["big"])
+    # Jan 5 and Jan 6). Also skip what the 6 days before would ask.
+    # Second look, Dec 29, 2026: looking one level deep guessed the days before wrongly, so "Loudest show" was still planned
+    # for both Jan 6 and Jan 7. Each day before today is now worked out in full, back to today; older ones are in posted.json.
+    for back in range(1, 7):
+        bd = day - datetime.timedelta(days=back)
+        if bd < datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7))).date():
+            break
+        for nt in (False, True):
+            if (bd, nt) not in _QMEMO:
+                _QMEMO[(bd, nt)] = _question(bd, nt)["big"]
+            if len(recent) < n - 1:
+                recent.add(_QMEMO[(bd, nt)])
     for step in range(n):
         if QUESTIONS[(i + step) % n][0] not in recent:
             i = (i + step) % n

@@ -49,8 +49,9 @@ _w_day = {}
 
 
 def _w_club(venue, city):
-    """The club's name for matching: no "The", no "(with ...)" or festival note, no city at the end. Room notes stay."""
-    v = re.sub(r"\s*\((?![^)]*(?:stairs|room|stage|patio|outdoor|indoor|lounge|bar))[^)]*\)", "", _w_plain(venue)).strip()
+    """The club's name for matching: no "The", no "(with ...)" or festival note, no city at the end. Room notes stay,
+    named rooms too: The Masquerade's Heaven and Hell can hold two different shows on one night (second look, Dec 29, 2026)."""
+    v = re.sub(r"\s*\((?![^)]*(?:stairs|room|stage|patio|outdoor|indoor|lounge|bar|heaven|hell|purgatory|altar|sala|pandora|catacombs|grand theatre))[^)]*\)", "", _w_plain(venue)).strip()
     v = re.sub(r"^the\s+|[^\w]+", "", v)
     c = re.sub(r"[^\w]+", "", _w_plain(city))
     return v[:-len(c)] if v.endswith(c) and len(v) > len(c) + 4 else v
