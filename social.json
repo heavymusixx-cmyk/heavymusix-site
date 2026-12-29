@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T08:17+00:00",
+ "updated": "2026-12-29T20:46+00:00",
  "accounts": {
   "instagram": {
    "followers": 23,
-   "posts": 25
+   "posts": 26
   },
   "facebook": {
    "followers": 2,
@@ -14,8 +14,8 @@
   },
   "youtube": {
    "subscribers": 13,
-   "views": 16101,
-   "videos": 24,
+   "views": 17273,
+   "videos": 25,
    "radio_playlist_views": 4817,
    "rock_playlist_views": 0,
    "radio_on_home_page": true
@@ -29,14 +29,74 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "CbjiNVEYJhk",
+   "when": "2026-12-29T15:45:36Z",
+   "kind": "short",
+   "text": "New on HeavyMusix Radio: Praetor",
+   "link": "https://youtube.com/shorts/CbjiNVEYJhk",
+   "privacy": "public",
+   "views": 32,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122108623881589764",
+   "when": "2026-12-29T15:44:55+0000",
+   "kind": "post",
+   "text": "⚡ A COUNTRY SMALLER THAN RHODE ISLAND GAVE US THIS THRASH BAND ⚡\n\nPraetor started in Luxembourg in 2019: four friends from both sides of the",
+   "link": "https://www.facebook.com/reel/2446723252738516/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 31,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "platform": "instagram",
+   "id": "17979314328187047",
+   "when": "2026-12-29T15:43:44+0000",
+   "kind": "reels",
+   "text": "⚡ A COUNTRY SMALLER THAN RHODE ISLAND GAVE US THIS THRASH BAND ⚡\n\nPraetor started in Luxembourg in 2019: four friends from both sides of the",
+   "link": "https://www.instagram.com/reel/DhibRiTJR4Q/",
+   "likes": 0,
+   "comments": 0,
+   "views": 10,
+   "reach": 7,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2358,
+   "ig_reels_video_view_total_time": 16509,
+   "collabs": {
+    "praetor_thrash": "Pending"
+   }
+  },
+  {
+   "platform": "threads",
+   "id": "18112800326564564",
+   "when": "2026-12-29T15:43:04+0000",
+   "kind": "video",
+   "text": "⚡ A COUNTRY SMALLER THAN RHODE ISLAND GAVE US THIS THRASH BAND ⚡\n\nPraetor started in Luxembourg in 2019: four friends from both sides of the",
+   "link": "https://www.threads.com/@heavymusix/post/DhibM1_B_te",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "ctAzYzs2gtw",
    "when": "2026-12-29T00:21:44Z",
    "kind": "short",
    "text": "Lemmy: Before Motörhead, he hauled a legend's gear",
    "link": "https://youtube.com/shorts/ctAzYzs2gtw",
    "privacy": "public",
-   "views": 970,
-   "likes": 17,
+   "views": 1054,
+   "likes": 18,
    "comments": 0
   },
   {
@@ -46,12 +106,12 @@
    "kind": "post",
    "text": "⚡ BEFORE MOTÖRHEAD, LEMMY HAULED GEAR FOR HENDRIX ⚡\n\nIn 1967, Lemmy worked as a roadie for Jimi Hendrix. Eight years later he started Motörh",
    "link": "https://www.facebook.com/reel/1211061778441571/",
-   "likes": 2,
+   "likes": 3,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 75,
+   "post_media_view": 103,
    "post_clicks": 0,
-   "post_video_views": 17
+   "post_video_views": 29
   },
   {
    "platform": "instagram",
@@ -62,13 +122,13 @@
    "link": "https://www.instagram.com/reel/DhgxiN5pODG/",
    "likes": 10,
    "comments": 3,
-   "views": 131,
-   "reach": 113,
+   "views": 134,
+   "reach": 114,
    "shares": 0,
    "saved": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 4589,
-   "ig_reels_video_view_total_time": 536928,
+   "ig_reels_avg_watch_time": 4646,
+   "ig_reels_video_view_total_time": 552904,
    "collabs": {
     "officialmotorhead": "Pending"
    }
@@ -80,7 +140,7 @@
    "kind": "video",
    "text": "⚡ BEFORE MOTÖRHEAD, LEMMY HAULED GEAR FOR HENDRIX ⚡\n\nIn 1967, Lemmy worked as a roadie for Jimi Hendrix. Eight years later he started Motörh",
    "link": "https://www.threads.com/@heavymusix/post/DhgxcoDKvJ4",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -95,7 +155,7 @@
    "text": "Exodus: 29 songs, free, press play",
    "link": "https://youtube.com/shorts/l4JU2ggusqE",
    "privacy": "public",
-   "views": 27,
+   "views": 52,
    "likes": 1,
    "comments": 0
   },
@@ -148,7 +208,7 @@
    "kind": "image",
    "text": "🤘 BANDS: THIS IS YOURS. FREE. 🤘\n\nThe Band Survival Kit: every booking, money, merch and deal tip we've posted, in one place you can print. I",
    "link": "https://www.threads.com/@heavymusix/post/DhgK-3DCY9h",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -163,7 +223,7 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 997,
+   "views": 1002,
    "likes": 8,
    "comments": 0
   },
@@ -190,13 +250,13 @@
    "link": "https://www.instagram.com/reel/Dhf2dSxhItW/",
    "likes": 0,
    "comments": 0,
-   "views": 60,
-   "reach": 52,
+   "views": 82,
+   "reach": 73,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5084,
-   "ig_reels_video_view_total_time": 284743,
+   "ig_reels_avg_watch_time": 4549,
+   "ig_reels_video_view_total_time": 354849,
    "collabs": {
     "triviumband": "Pending"
    }
@@ -253,7 +313,10 @@
    "privacy": "public",
    "views": 6,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 60,
+   "avg_percent_watched": 34.84,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -308,9 +371,12 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 73,
+   "views": 82,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 89.81,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -404,9 +470,12 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1207,
+   "views": 1234,
    "likes": 17,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 74.57,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -492,11 +561,11 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1549,
-   "likes": 30,
+   "views": 1582,
+   "likes": 31,
    "comments": 10,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 85.98,
+   "avg_percent_watched": 87.88,
    "subscribers_gained": 1
   },
   {
@@ -509,7 +578,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 132,
+   "post_media_view": 133,
    "post_clicks": 0,
    "post_video_views": 32
   },
@@ -585,7 +654,10 @@
    "privacy": "public",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 0,
+   "avg_percent_watched": 0,
+   "subscribers_gained": 0
   },
   {
    "platform": "youtube",
@@ -595,11 +667,11 @@
    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
    "link": "https://youtube.com/shorts/yiGYUdKgNl4",
    "privacy": "public",
-   "views": 2239,
+   "views": 2253,
    "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 85.98,
+   "avg_percent_watched": 86.8,
    "subscribers_gained": 2
   },
   {
@@ -669,8 +741,8 @@
    "views": 291,
    "likes": 5,
    "comments": 2,
-   "avg_view_seconds": 11,
-   "avg_percent_watched": 86.35,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 81.7,
    "subscribers_gained": 0
   },
   {
@@ -694,15 +766,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 45,
+   "likes": 46,
    "comments": 1,
-   "views": 810,
-   "reach": 669,
+   "views": 844,
+   "reach": 692,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 52,
-   "ig_reels_avg_watch_time": 5210,
-   "ig_reels_video_view_total_time": 3522573,
+   "total_interactions": 53,
+   "ig_reels_avg_watch_time": 5211,
+   "ig_reels_video_view_total_time": 3668577,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -729,11 +801,11 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1275,
-   "likes": 16,
+   "views": 1284,
+   "likes": 17,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 96.92,
+   "avg_percent_watched": 95.91,
    "subscribers_gained": 0
   },
   {
@@ -824,7 +896,7 @@
    "likes": 5,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 62.5,
+   "avg_percent_watched": 61.75999999999999,
    "subscribers_gained": 0
   },
   {
@@ -943,11 +1015,11 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1380,
+   "views": 1382,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 85.19,
+   "avg_percent_watched": 84.93,
    "subscribers_gained": 0
   },
   {
@@ -1066,7 +1138,7 @@
    "likes": 17,
    "comments": 2,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 76.04,
+   "avg_percent_watched": 75.86,
    "subscribers_gained": 2
   },
   {
@@ -1129,7 +1201,7 @@
    "likes": 43,
    "comments": 4,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 88.71,
+   "avg_percent_watched": 88.9,
    "subscribers_gained": 0
   },
   {
@@ -1227,11 +1299,11 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 140,
+   "views": 141,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 71.75,
+   "avg_percent_watched": 70.85,
    "subscribers_gained": 0
   },
   {
@@ -1244,7 +1316,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 2,
+   "post_media_view": 3,
    "post_clicks": 0,
    "post_video_views": 2
   },
@@ -1354,20 +1426,6 @@
    "post_video_views": 0
   },
   {
-   "platform": "threads",
-   "id": "18142281589629457",
-   "when": "2026-12-22T21:09:56+0000",
-   "kind": "video",
-   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat song got you into metal? Be honest, we won't judge... much.\n\nCrank HeavyMusix Radio while you think: free meta",
-   "link": "https://www.threads.com/@heavymusix/post/DhQ_Cx-NgX_",
-   "views": 13,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "HPVI-yF7nuc",
    "when": "2026-12-22T15:45:31Z",
@@ -1375,11 +1433,11 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 718,
+   "views": 723,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 79.98,
+   "avg_percent_watched": 79.9,
    "subscribers_gained": 1
   },
   {
@@ -1429,20 +1487,6 @@
    "subscribers_gained": 0
   },
   {
-   "platform": "facebook",
-   "id": "1501072919761452_122102585199589764",
-   "when": "2026-12-22T02:28:06+0000",
-   "kind": "post",
-   "text": "🌍 IS YOUR CITY ON IT? 🌍\n\nHeavyMusix now lists metal shows in 315 cities across 40 countries, plus local metal news.\n\nPick your city once and",
-   "link": "https://www.facebook.com/reel/1163143273124464/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
    "platform": "instagram",
    "id": "18136135831696023",
    "when": "2026-12-22T02:27:36+0000",
@@ -1467,7 +1511,7 @@
    "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
    "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
    "privacy": "public",
-   "views": 334,
+   "views": 340,
    "likes": 10,
    "comments": 0,
    "avg_view_seconds": 11,
@@ -1547,13 +1591,13 @@
    "link": "https://www.instagram.com/reel/DhLQMhICVfX/",
    "likes": 0,
    "comments": 0,
-   "views": 29,
-   "reach": 20,
+   "views": 30,
+   "reach": 21,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6152,
-   "ig_reels_video_view_total_time": 159975
+   "ig_reels_avg_watch_time": 6085,
+   "ig_reels_video_view_total_time": 164300
   },
   {
    "platform": "youtube",
@@ -1579,13 +1623,13 @@
    "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
    "likes": 3,
    "comments": 0,
-   "views": 34,
-   "reach": 28,
+   "views": 35,
+   "reach": 29,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 7630,
-   "ig_reels_video_view_total_time": 236538
+   "ig_reels_avg_watch_time": 7531,
+   "ig_reels_video_view_total_time": 241003
   },
   {
    "platform": "instagram",
@@ -1596,13 +1640,13 @@
    "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
    "likes": 3,
    "comments": 0,
-   "views": 36,
-   "reach": 30,
+   "views": 37,
+   "reach": 31,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 11130,
-   "ig_reels_video_view_total_time": 367299
+   "ig_reels_avg_watch_time": 10868,
+   "ig_reels_video_view_total_time": 369540
   },
   {
    "platform": "instagram",
