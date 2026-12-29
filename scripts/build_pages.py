@@ -351,6 +351,12 @@ news = js_data("news.js", "NEWS")
 _nhw = [n["title"] for n in news if any(_nh(n["title"]).startswith(b) for b in NOT_HERE if len(b) > 3)]   # a story ABOUT the band; a tour of ours that names one is fine
 if _nhw:
     print("WARNING: a story names a band we don't cover (rotator/not_here.json):", _nhw[:5])
+# Facts auditor, Dec 28, 2026: three headlines still named Deicide, Dark Funeral and Immolation (blocked Dec 27) in the
+# middle of the title, which the check above missed. A blocked name anywhere in a headline is now a warning too.
+_nhre = [re.compile(r"(?<![a-z0-9])" + re.escape(b.lower()) + r"(?![a-z0-9])") for b in _nhf["bands"] if len(b) > 3]
+_nhw2 = [n["title"] for n in news if any(r.search(n["title"].lower()) for r in _nhre) and n["title"] not in _nhw]
+if _nhw2:
+    print("WARNING: a headline names a band on rotator/not_here.json (rewrite it without the name):", _nhw2[:5])
 # Faster home page (owner, Dec 7, 2026): news-latest.js carries only the newest 40 stories plus the same helper
 # functions, for pages that just show recent headlines (home, Arizona). The full news.js stays for the news page.
 _nsrc = open("news.js", encoding="utf-8").read()

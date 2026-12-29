@@ -302,9 +302,9 @@ var NEWS = [
   {
     date: "2026-12-12",
     tag: "Tours",
-    title: "Cannibal Corpse bring Deicide and Kataklysm on a 24-date European and UK tour in fall 2027",
+    title: "Cannibal Corpse and Kataklysm book a 24-date European and UK tour for fall 2027",
     text: [
-      "Cannibal Corpse have booked a four-week headline run across Europe for next fall, and they are bringing two heavyweight guests: Deicide and Kataklysm play all 24 shows.",
+      "Cannibal Corpse have booked a four-week headline run across Europe for next fall, and Kataklysm are with them on all 24 shows.",
       "The tour opens September 21, 2027, at the Ancienne Belgique in Brussels and ends October 23 at the Schlachthof in Wiesbaden, Germany. Along the way it hits Paris, Milan, Budapest, Vienna, Prague, Dublin, Berlin, Copenhagen and four UK nights: Glasgow on October 7, London on the 8th, Manchester on the 9th and Birmingham on the 10th.",
       "Tickets go on sale Monday, December 14, at 11 a.m. Central European Time.",
       "Source: Metal Blade Records, Chaoszine"
@@ -589,10 +589,10 @@ var NEWS = [
   {
     date: "2026-12-06",
     tag: "World",
-    title: "Finland's Hellsinki Metal Festival books Edguy, Venom, Dark Funeral, Rotting Christ and Nile for August 2027",
+    title: "Finland's Hellsinki Metal Festival books Edguy, Venom, Rotting Christ and Nile for August 2027",
     text: [
       "Hellsinki Metal Festival returns to Helsinki on August 6 and 7, 2027, and the first 13 names are strong. Edguy and Perturbator lead the list, and Venom (the lineup with Mantas and Abaddon) will play a \"45 Years of Black Metal\" set.",
-      "There are more special sets too: Ensiferum go back to their early years with former singer and guitarist Jari Mäenpää, and Norway's Arcturus play \"Aspera Hiems Symfonia\". Dark Funeral, Rotting Christ, Nile, Akercocke, Bloodred Hourglass, Norther, Havukruunu and Noiduin complete the first wave.",
+      "There are more special sets too: Ensiferum go back to their early years with former singer and guitarist Jari Mäenpää, and Norway's Arcturus play \"Aspera Hiems Symfonia\". Rotting Christ, Nile, Akercocke, Bloodred Hourglass, Norther, Havukruunu and Noiduin are also in the first wave.",
       "The organizers say this is only the first announcement, so more bands are on the way. Tickets are on sale now.",
       "Source: Distorted Sound, GRIMM Gent"
     ]
@@ -1938,9 +1938,9 @@ var NEWS = [
   {
     date: "2026-11-15",
     tag: "Tours",
-    title: "Agalloch, Nevermore and Immolation lead Metal & Beer Fest Philly's 10th year",
+    title: "Agalloch and Nevermore lead Metal & Beer Fest Philly's 10th year",
     text: [
-      "Decibel's Metal & Beer Fest: Philly turns 10 on Saturday, April 10, 2027 at the Fillmore Philadelphia, and the lineup is stacked: Agalloch headline, with Nevermore, Immolation, Solitude Aeturnus, Undeath, Evoken and Anagnorisis.",
+      "Decibel's Metal & Beer Fest: Philly turns 10 on Saturday, April 10, 2027 at the Fillmore Philadelphia, and the lineup is stacked: Agalloch headline, and Nevermore, Solitude Aeturnus, Undeath, Evoken and Anagnorisis are on the bill.",
       "Solitude Aeturnus will play their second album in full for its 35th anniversary. Tickets are on sale now through Ticketmaster, in two kinds: a music-only ticket, and a 21+ ticket with unlimited craft beer samples, capped at 500.",
       "3 Floyds Brewing presents the beer side, with more than a dozen breweries pouring on the Fillmore's mezzanine.",
       "Source: Decibel"

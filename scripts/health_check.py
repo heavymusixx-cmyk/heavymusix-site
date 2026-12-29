@@ -479,6 +479,11 @@ try:
         for _b in _nhb:
             if re.search(r"(?<![A-Za-z])" + re.escape(_b) + r"(?![A-Za-z])", _s):
                 _blk.append(f"{_b} in {_f}")
+    # Dec 28, 2026: news headlines too (Deicide, Dark Funeral and Immolation were still in three titles).
+    _titles = "\n".join(re.findall(r'^\s*title: "(.*)",\s*$', open("news.js", encoding="utf-8").read(), re.M))
+    for _b in _nhb:
+        if re.search(r"(?<![A-Za-z])" + re.escape(_b) + r"(?![A-Za-z])", _titles):
+            _blk.append(f"{_b} in a news.js headline")
     if _blk:
         problems.append("Block list names on the site (rotator/not_here.json; take the line out, never explain why): " + "; ".join(_blk[:10]))
 except Exception as e:
@@ -513,6 +518,35 @@ try:
         notes.append(f"{len(_nosrc)} upcoming Arizona show(s) in shows.js still have no src (world-shows task backfills 5 a run; soonest {min(d for d, b in _nosrc)}).")
 except Exception as e:
     problems.append(f"The show source check could not run ({e}).")
+
+# 9e1c. Festival days on band pages (facts auditor, Dec 28, 2026): After The Burial's page named a single day at six
+# 2027 festivals (e.g. Rockville May 7) that no festival had announced. A band's festival date must fall inside the
+# festival's dates, and a day other than the first needs a "src" naming that day; otherwise use the start date and
+# say "festival <dates>, day not announced" in the venue.
+try:
+    _fests = json.load(open("show/festivals.json", encoding="utf-8"))["festivals"]
+    _bj = json.load(open("show/bands.json", encoding="utf-8"))
+    _today = now.date().isoformat()
+    _out, _nosrc = [], []
+    for _k, _v in _bj.items():
+        for _t in _v.get("tour") or []:
+            _ven, _d = _t.get("venue", ""), _t.get("d", "")
+            if _d < _today:
+                continue
+            for _f in _fests:
+                if _f.get("name") and _f["name"] in _ven and _f.get("start") and _f.get("end") and _d[:4] == _f["start"][:4]:
+                    if not (_f["start"] <= _d <= _f["end"]):
+                        _out.append(f"{_k} {_d} {_f['name']} ({_f['start']}..{_f['end']})")
+                    elif _d != _f["start"] and not _t.get("src"):
+                        _nosrc.append(f"{_k} {_d} {_f['name']}")
+                    break
+    if _out:
+        problems.append(f"{len(_out)} band festival date(s) fall outside the festival's own dates (fix the day in show/bands.json): " + "; ".join(_out[:8]))
+    if _nosrc:
+        notes.append(f"{len(_nosrc)} band festival date(s) name a day after the first with no src (band-bios task: add the source naming that day, "
+                     "or use the start date with 'day not announced'): " + "; ".join(_nosrc[:6]))
+except Exception as e:
+    problems.append(f"The festival day check could not run ({e}).")
 
 # 9e2. Outreach logs keep CLAUDE.md's rules (outreach auditor, Dec 27, 2026): nobody written twice, labels and management
 # once a week, daily limits, a published source for every address, bounced addresses never reused, Jinjer and Band of

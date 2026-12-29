@@ -436,7 +436,7 @@
   "genre": "Thrash metal",
   "unsigned": false,
   "links": {},
-  "bio": "This Aggression is the Barcelona crew formed in 2005, not the Canadian veterans who share the name. Xtreem Music signed them on the strength of their 2008 mini-CD Thrashing Your Brain, and they re-recorded much of it for the full-length MoshPirit in 2009: a fast, riff-first assault in the spirit of the classic Bay Area and German bands. Frontman Pol Luengo sings and plays guitar, with Oscar Reka on second guitar, Carlos Leonardo on bass and Jose Rosendo on drums. Viocracy followed in 2012 and pushed the playing into more technical territory.",
+  "bio": "This Aggression is the Barcelona crew formed in 2005, not the Canadian veterans who share the name. Xtreem Music signed them on the strength of their 2008 mini-CD Thrashing Your Brain, and they re-recorded much of it for the full-length MoshPirit in 2009: a fast, riff-first assault in the spirit of the classic Bay Area and German bands. Viocracy followed in 2012 and pushed the playing into more technical territory, with frontman Pol Luengo on vocals and guitar, Oscar Reka on second guitar, Carlos Leonardo on bass and Jose Rosendo on drums.",
   "songs": 1,
   "albums": [
    {
@@ -475,7 +475,8 @@
   "tour": [],
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "audited": "2026-12-28"
  },
  "spiritbox": {
   "name": "Spiritbox",
@@ -7671,39 +7672,64 @@
   ],
   "tour": [
    {
-    "d": "2027-05-07",
+    "d": "2027-05-06",
     "city": "Daytona Beach, FL",
-    "venue": "Welcome to Rockville (Daytona International Speedway)"
+    "venue": "Welcome to Rockville (Daytona International Speedway; festival May 6-9, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://www.clickorlando.com/news/local/2026/10/29/welcome-to-rockville-2027-announces-full-lineup-major-festival-upgrades/"
+    ]
    },
    {
     "d": "2027-05-13",
     "city": "Columbus, OH",
-    "venue": "Sonic Temple (Historic Crew Stadium)"
+    "venue": "Sonic Temple (Historic Crew Stadium; festival May 13-16, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://blabbermouth.net/news/iron-maiden-blink-182-falling-in-reverse-and-korn-among-nearly-150-artists-confirmed-for-2027-sonic-temple-art-music-festival"
+    ]
    },
    {
-    "d": "2027-06-05",
+    "d": "2027-06-04",
     "city": "Nuremberg, Germany",
-    "venue": "Rock im Park (Zeppelinfeld)"
+    "venue": "Rock im Park (Zeppelinfeld; festival Jun 4-6, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://themosh.net/rock-am-ring-rock-im-park-2027-lineup-additions/"
+    ]
    },
    {
-    "d": "2027-06-06",
+    "d": "2027-06-04",
     "city": "Nürburg, Germany",
-    "venue": "Rock am Ring (Nürburgring)"
+    "venue": "Rock am Ring (Nürburgring; festival Jun 4-6, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://themosh.net/rock-am-ring-rock-im-park-2027-lineup-additions/"
+    ]
    },
    {
-    "d": "2027-06-12",
+    "d": "2027-06-10",
     "city": "Gdańsk, Poland",
-    "venue": "Mystic Festival (Gdańsk Shipyard)"
+    "venue": "Mystic Festival (Gdańsk Shipyard; festival Jun 10-12, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://www.mysticfestival.pl/en/artists/"
+    ]
    },
    {
     "d": "2027-06-17",
     "city": "Dessel, Belgium",
-    "venue": "Graspop Metal Meeting"
+    "venue": "Graspop Metal Meeting (festival Jun 17-20, day not announced)",
+    "src": [
+     "https://www.songkick.com/artists/615198-after-the-burial/calendar",
+     "https://www.grimmgent.com/graspop-metal-meeting-confirmed-102-new-bands-for-its-2027-line-up-tickets-on-sale-right-now/"
+    ]
    }
   ],
   "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "audited": "2026-12-28"
  },
  "psycroptic": {
   "name": "Psycroptic",
@@ -13738,7 +13764,7 @@
   "genre": "Progressive death metal",
   "unsigned": false,
   "links": {},
-  "bio": "Alkaloid hail from Bavaria, Germany. Drummer Hannes Grossmann started the band after leaving Obscura and teamed up with singer-guitarist and composer Morean (Florian Magnus Maier), with Linus Klausenitzer on bass. The Malkuth Grimoire (2015) and Liquid Anatomy (2018) earned a cult following with riffs that twist and mutate and songs soaked in Lovecraftian dread. Numen (2023) went all in: a sprawling two-disc monster on Season of Mist that runs from the vicious \"Clusterfuck\" to a 13-minute closer. With players from Obscura, Dark Fortress and Triptykon, Alkaloid are absurdly technical and still built to crush.",
+  "bio": "Alkaloid formed in Germany in 2013. Drummer Hannes Grossmann started the band after leaving Obscura and teamed up with singer-guitarist and composer Morean (Florian Magnus Maier), with Linus Klausenitzer on bass. The Malkuth Grimoire (2015) and Liquid Anatomy (2018) earned a cult following with riffs that twist and mutate and songs soaked in Lovecraftian dread. Numen (2023) went all in: a sprawling two-disc monster on Season of Mist that runs from the vicious \"Clusterfuck\" to a 13-minute closer. With players from Obscura, Dark Fortress and Triptykon, Alkaloid are absurdly technical and still built to crush.",
   "songs": 1,
   "albums": [
    {
@@ -13824,7 +13850,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.alkaloid-band.com/",
-  "official_ok": true
+  "official_ok": true,
+  "audited": "2026-12-28"
  },
  "protest-the-hero": {
   "name": "Protest The Hero",

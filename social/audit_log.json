@@ -2,6 +2,23 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2026-12-28",
+   "checked": 32,
+   "wrong": 6,
+   "fixed": 6,
+   "items": "5 news stories (Category 7, In Flames, Hellsinki/Milwaukee roundup, TesseracT, venues feature), 11 shows (High On Fire, Neurosis, Conjurer, 3 Dopethrone AZ, 2 Dopethrone West, TesseracT Mesa, Moshcraft Rosetta Room, Brutal Bash 3), 3 band pages (After The Burial, Aggression, Alkaloid), 3 festivals (Milwaukee Metal Fest, Hell's Heroes, Decibel Metal & Beer), 2 merch venues (The Wiltern, Summit Music Hall), block list, 6 pages at 390/1280",
+   "errors": [
+    "After The Burial: 6 festival dates named unannounced days",
+    "Alkaloid bio: 'from Bavaria' unconfirmed",
+    "Aggression bio: past lineup written as current",
+    "Deicide in Cannibal Corpse tour headline/text",
+    "Dark Funeral in Hellsinki headline/text",
+    "Immolation in Metal & Beer Fest headline/text"
+   ],
+   "notes": "Moshcraft (Jan 2) and Brutal Bash 3 (Jan 29) are confirmed only on the venues' own calendars; re-check on a band page next run. Dopethrone Jan 23 Rosetta Room also lists Weapon Of Pride. 23 other band festival dates name a later day with no src (health check note).",
+   "gap_closed": "health_check.py 9e1c (festival days inside festival dates, later days need src) and 9e1 now covers news headlines; build_pages.py warns on blocked names anywhere in a headline; CLAUDE.md 'Festival days and headlines' line"
+  },
+  {
    "date": "2026-12-27",
    "checked": 28,
    "wrong": 9,
