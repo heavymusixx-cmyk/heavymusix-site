@@ -1,0 +1,469 @@
+{
+ "_about": "Written weekly by scripts/band_numbers.py. Public Spotify chart numbers via kworb.net: streams_m = all-time streams (millions), daily_m = streams a day (millions), listeners = monthly listeners. A band not here is too small for the tables, not zero. One-word names can match a namesake: check before use.",
+ "updated": "2026-12-29",
+ "problems": [],
+ "bands": {
+  "AC/DC": {
+   "streams_m": 18071.6,
+   "daily_m": 5.844,
+   "listeners": 36045372
+  },
+  "Aerosmith": {
+   "streams_m": 8731.0,
+   "daily_m": 2.82,
+   "listeners": 28216450
+  },
+  "Alice Cooper": {
+   "streams_m": 1574.1,
+   "daily_m": 0.445,
+   "listeners": 5497530
+  },
+  "Alice in Chains": {
+   "streams_m": 5410.9,
+   "daily_m": 2.498,
+   "listeners": 13108766
+  },
+  "Architects": {
+   "streams_m": 1636.2,
+   "daily_m": 0.702,
+   "listeners": 2990602
+  },
+  "Avenged Sevenfold": {
+   "streams_m": 8479.7,
+   "daily_m": 2.967,
+   "listeners": 12189515
+  },
+  "Bachman-Turner Overdrive": {
+   "listeners": 2231488
+  },
+  "Billy Idol": {
+   "streams_m": 3559.1,
+   "daily_m": 1.911,
+   "listeners": 21436745
+  },
+  "Billy Squier": {
+   "listeners": 4196363
+  },
+  "Black Sabbath": {
+   "streams_m": 6074.6,
+   "daily_m": 2.151,
+   "listeners": 18663539
+  },
+  "Blue Öyster Cult": {
+   "streams_m": 1517.9,
+   "daily_m": 0.41,
+   "listeners": 5660541
+  },
+  "Bon Jovi": {
+   "streams_m": 11555.3,
+   "daily_m": 4.089,
+   "listeners": 35474332
+  },
+  "Boston": {
+   "streams_m": 2322.2,
+   "daily_m": 0.784,
+   "listeners": 10182347
+  },
+  "Breaking Benjamin": {
+   "streams_m": 5089.0,
+   "daily_m": 1.77,
+   "listeners": 9599117
+  },
+  "Bring Me The Horizon": {
+   "streams_m": 10672.2,
+   "daily_m": 2.45,
+   "listeners": 13356097
+  },
+  "Bullet For My Valentine": {
+   "streams_m": 2979.9,
+   "daily_m": 0.998,
+   "listeners": 5951295
+  },
+  "Cheap Trick": {
+   "listeners": 4095079
+  },
+  "Chevelle": {
+   "streams_m": 2136.0,
+   "daily_m": 1.533,
+   "listeners": 9759999
+  },
+  "Cream": {
+   "streams_m": 1493.9,
+   "daily_m": 0.349,
+   "listeners": 4298714
+  },
+  "DIO": {
+   "listeners": 2857978
+  },
+  "Deep Purple": {
+   "streams_m": 2442.4,
+   "daily_m": 0.689,
+   "listeners": 7157298
+  },
+  "Def Leppard": {
+   "streams_m": 3220.2,
+   "daily_m": 1.428,
+   "listeners": 11137834
+  },
+  "Deftones": {
+   "streams_m": 10002.0,
+   "daily_m": 6.009,
+   "listeners": 18194581
+  },
+  "Disturbed": {
+   "streams_m": 8020.5,
+   "daily_m": 1.61,
+   "listeners": 18050979
+  },
+  "DragonForce": {
+   "listeners": 1772307
+  },
+  "Evanescence": {
+   "streams_m": 6342.7,
+   "daily_m": 3.194,
+   "listeners": 28942482
+  },
+  "Faith No More": {
+   "listeners": 3348491
+  },
+  "Falling In Reverse": {
+   "streams_m": 4701.5,
+   "daily_m": 1.497,
+   "listeners": 8848270
+  },
+  "Five Finger Death Punch": {
+   "streams_m": 7611.3,
+   "daily_m": 1.354,
+   "listeners": 6358243
+  },
+  "Foghat": {
+   "listeners": 1734283
+  },
+  "Foo Fighters": {
+   "streams_m": 11146.4,
+   "daily_m": 2.916,
+   "listeners": 23200059
+  },
+  "Foreigner": {
+   "streams_m": 3945.2,
+   "daily_m": 1.435,
+   "listeners": 17809218
+  },
+  "Free": {
+   "listeners": 2389101
+  },
+  "Ghost": {
+   "streams_m": 4738.4,
+   "daily_m": 1.057,
+   "listeners": 7773877
+  },
+  "Godsmack": {
+   "streams_m": 2774.0,
+   "daily_m": 0.97,
+   "listeners": 5860836
+  },
+  "Gojira": {
+   "streams_m": 1517.5,
+   "daily_m": 0.521,
+   "listeners": 2699547
+  },
+  "Golden Earring": {
+   "listeners": 1817779
+  },
+  "Greta Van Fleet": {
+   "streams_m": 2334.6,
+   "daily_m": 0.591,
+   "listeners": 4470075
+  },
+  "Guns N' Roses": {
+   "streams_m": 14676.5,
+   "daily_m": 5.392,
+   "listeners": 39496422
+  },
+  "Halestorm": {
+   "streams_m": 1672.6,
+   "daily_m": 0.433,
+   "listeners": 3188926
+  },
+  "Ice Nine Kills": {
+   "listeners": 2497087
+  },
+  "In Flames": {
+   "streams_m": 1912.5,
+   "daily_m": 0.409,
+   "listeners": 1648576
+  },
+  "Iron Maiden": {
+   "streams_m": 5977.4,
+   "daily_m": 1.642,
+   "listeners": 8576054
+  },
+  "Jimi Hendrix": {
+   "streams_m": 4209.4,
+   "daily_m": 0.681,
+   "listeners": 6322707
+  },
+  "Joe Walsh": {
+   "listeners": 2958192
+  },
+  "Judas Priest": {
+   "streams_m": 2241.9,
+   "daily_m": 0.586,
+   "listeners": 3922707
+  },
+  "Kansas": {
+   "streams_m": 2308.8,
+   "daily_m": 0.672,
+   "listeners": 11413875
+  },
+  "Killswitch Engage": {
+   "streams_m": 1981.8,
+   "daily_m": 0.582,
+   "listeners": 3595113
+  },
+  "Kiss": {
+   "streams_m": 4955.8,
+   "daily_m": 1.632,
+   "listeners": 18376417
+  },
+  "KoRn": {
+   "streams_m": 7510.0,
+   "daily_m": 3.003,
+   "listeners": 14839911
+  },
+  "Lamb of God": {
+   "streams_m": 1612.9,
+   "daily_m": 0.442,
+   "listeners": 1984828
+  },
+  "Led Zeppelin": {
+   "streams_m": 10435.9,
+   "daily_m": 2.645,
+   "listeners": 19146347
+  },
+  "Lynyrd Skynyrd": {
+   "streams_m": 5623.4,
+   "daily_m": 1.991,
+   "listeners": 20033473
+  },
+  "Machine Head": {
+   "listeners": 1842566
+  },
+  "Mastodon": {
+   "listeners": 1619749
+  },
+  "Megadeth": {
+   "streams_m": 3382.3,
+   "daily_m": 0.969,
+   "listeners": 5537133
+  },
+  "Metallica": {
+   "streams_m": 19852.6,
+   "daily_m": 5.885,
+   "listeners": 33501671
+  },
+  "Motörhead": {
+   "streams_m": 2021.7,
+   "daily_m": 0.565,
+   "listeners": 4423324
+  },
+  "Mötley Crüe": {
+   "streams_m": 4322.3,
+   "daily_m": 1.202,
+   "listeners": 10124955
+  },
+  "Nazareth": {
+   "listeners": 4583202
+  },
+  "Nickelback": {
+   "streams_m": 10785.9,
+   "daily_m": 3.925,
+   "listeners": 27394463
+  },
+  "Nightwish": {
+   "streams_m": 2171.9,
+   "daily_m": 0.423,
+   "listeners": 2839842
+  },
+  "Nirvana": {
+   "streams_m": 17360.4,
+   "daily_m": 6.019,
+   "listeners": 38874198
+  },
+  "Ozzy Osbourne": {
+   "streams_m": 5388.7,
+   "daily_m": 1.689,
+   "listeners": 14472175
+  },
+  "Pantera": {
+   "streams_m": 3614.6,
+   "daily_m": 1.451,
+   "listeners": 8166878
+  },
+  "Pat Benatar": {
+   "listeners": 5498064
+  },
+  "Pearl Jam": {
+   "streams_m": 8226.5,
+   "daily_m": 3.097,
+   "listeners": 18198824
+  },
+  "Poison": {
+   "listeners": 4547587
+  },
+  "Queen": {
+   "streams_m": 30748.3,
+   "daily_m": 10.307,
+   "listeners": 65808866
+  },
+  "Queens of the Stone Age": {
+   "streams_m": 4062.3,
+   "daily_m": 1.319,
+   "listeners": 8707362
+  },
+  "Quiet Riot": {
+   "listeners": 2233130
+  },
+  "Rainbow": {
+   "listeners": 2241401
+  },
+  "Rammstein": {
+   "streams_m": 11528.2,
+   "daily_m": 2.911,
+   "listeners": 13569400
+  },
+  "Ratt": {
+   "listeners": 1599741
+  },
+  "Rob Zombie": {
+   "streams_m": 2270.3,
+   "daily_m": 0.847,
+   "listeners": 7428010
+  },
+  "Rolling Stones": {
+   "streams_m": 13207.3,
+   "daily_m": 3.425,
+   "listeners": 26886735
+  },
+  "Rush": {
+   "streams_m": 2163.2,
+   "daily_m": 0.574,
+   "listeners": 3792932
+  },
+  "Scorpions": {
+   "streams_m": 5448.8,
+   "daily_m": 2.278,
+   "listeners": 21194124
+  },
+  "Seether": {
+   "streams_m": 3271.1,
+   "daily_m": 1.097,
+   "listeners": 9093029
+  },
+  "Sepultura": {
+   "listeners": 2227102
+  },
+  "Shinedown": {
+   "streams_m": 4788.4,
+   "daily_m": 1.487,
+   "listeners": 8463033
+  },
+  "Skid Row": {
+   "listeners": 4489182
+  },
+  "Skillet": {
+   "streams_m": 6491.6,
+   "daily_m": 1.931,
+   "listeners": 10776049
+  },
+  "Slayer": {
+   "streams_m": 2026.5,
+   "daily_m": 0.596,
+   "listeners": 3406035
+  },
+  "Slipknot": {
+   "streams_m": 11807.7,
+   "daily_m": 3.435,
+   "listeners": 16650809
+  },
+  "Soundgarden": {
+   "streams_m": 2996.4,
+   "daily_m": 1.125,
+   "listeners": 11886822
+  },
+  "Spiritbox": {
+   "listeners": 3555080
+  },
+  "Steppenwolf": {
+   "listeners": 4927478
+  },
+  "Stone Temple Pilots": {
+   "streams_m": 2932.7,
+   "daily_m": 1.339,
+   "listeners": 10230845
+  },
+  "Sweet": {
+   "listeners": 1943674
+  },
+  "System Of A Down": {
+   "streams_m": 14033.4,
+   "daily_m": 4.804,
+   "listeners": 25796628
+  },
+  "T. Rex": {
+   "listeners": 3518347
+  },
+  "TOOL": {
+   "streams_m": 3576.8,
+   "daily_m": 2.069,
+   "listeners": 7745268
+  },
+  "The Black Crowes": {
+   "listeners": 3206069
+  },
+  "The Cult": {
+   "listeners": 2027554
+  },
+  "The Who": {
+   "streams_m": 3249.4,
+   "daily_m": 0.647,
+   "listeners": 7585371
+  },
+  "Thin Lizzy": {
+   "listeners": 3129148
+  },
+  "Three Days Grace": {
+   "streams_m": 8637.3,
+   "daily_m": 3.236,
+   "listeners": 19989011
+  },
+  "Trivium": {
+   "streams_m": 1513.8,
+   "daily_m": 0.543,
+   "listeners": 2492647
+  },
+  "Twisted Sister": {
+   "listeners": 4136092
+  },
+  "Van Halen": {
+   "streams_m": 5066.1,
+   "daily_m": 1.314,
+   "listeners": 11992538
+  },
+  "WWE": {
+   "streams_m": 1542.3,
+   "daily_m": 0.484,
+   "listeners": 2668281
+  },
+  "Whitesnake": {
+   "streams_m": 1832.3,
+   "daily_m": 0.698,
+   "listeners": 7266155
+  },
+  "ZZ Top": {
+   "streams_m": 3557.2,
+   "daily_m": 1.197,
+   "listeners": 10598470
+  }
+ }
+}
