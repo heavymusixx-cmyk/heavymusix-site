@@ -1904,7 +1904,7 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "not_found"
   },
   {
    "band": "Mortification",
@@ -1912,7 +1912,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "RFPNExnpL4w",
+   "sent_on": "2026-12-29"
   },
   {
    "band": "Norma Jean",
@@ -1920,7 +1922,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "rSLmAu-1k4Q",
+   "sent_on": "2026-12-29"
   },
   {
    "band": "Underoath",
@@ -1928,7 +1932,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "zrvKKC_bTwg",
+   "sent_on": "2026-12-29"
   },
   {
    "band": "For Today",
@@ -2156,6 +2162,186 @@
    "why": "top songs",
    "videoId": "gbAgCdDu9WI",
    "date": "2026-12-28",
+   "status": "hit_added"
+  },
+  {
+   "band": "Killswitch Engage",
+   "song": "Holy Diver",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "sFxLbPG09xI",
+   "date": "2026-12-29",
+   "status": "hit_review"
+  },
+  {
+   "band": "Nightwish",
+   "song": "Bye Bye Beautiful",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "zQp1GOFn_rE",
+   "date": "2026-12-29",
+   "status": "hit_review"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "Hand Of Blood",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Lu6kghq_Tqk",
+   "date": "2026-12-29",
+   "status": "hit_review"
+  },
+  {
+   "band": "Deftones",
+   "song": "Sextape",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "ygSxsbZPG90",
+   "date": "2026-12-29",
+   "status": "hit_review"
+  },
+  {
+   "band": "In Flames",
+   "song": "Stay With Me",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "qFqm2nB-afI",
+   "date": "2026-12-29",
+   "status": "hit_review"
+  },
+  {
+   "band": "Venom",
+   "song": "Welcome to Hell",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Fxv6w_jN2PM",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Motörhead",
+   "song": "Heroes",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "AxEIZFTNCzw",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Arch Enemy",
+   "song": "Poisoned Arrow",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "mks-rmfpEUg",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Opeth",
+   "song": "Harvest",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "MABlVRmvJQ4",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Overkill",
+   "song": "Rotten to the Core",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "kRYhxoeTzRg",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Kreator",
+   "song": "Violent Revolution",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "lp1oO56hnrQ",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Amon Amarth",
+   "song": "Twilight Of The Thunder God",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "_y1j-d6aaIM",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Accept",
+   "song": "Kill the Pain",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "l0BGrFtrmiY",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Down",
+   "song": "They Walk the Night",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "epsCcHYWjgY",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Mastodon",
+   "song": "The Motherload",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "_3_nu2aVsOs",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Sepultura",
+   "song": "Territory",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "BWrnaI7nBUw",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "No More Tears",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "5foQanhdArA",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Anthrax",
+   "song": "Bring Tha Noize",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "roOBZp14TJ4",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "Paranoid",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "xpM59e6lyws",
+   "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Pantera",
+   "song": "Floods",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "R5pr9lDaEyw",
+   "date": "2026-12-29",
    "status": "hit_added"
   }
  ]
