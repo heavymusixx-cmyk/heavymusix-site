@@ -2,6 +2,17 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "Health check flags a radio song with no lyrics check the day after it was added (was after 2 days).",
+   "CLAUDE.md: a lyrics check run must count what is left before it says all fine.",
+   "Diamond Head's manager's new address saved for follow-ups.",
+   "YouTube agent skill reviewed, not installed (growth_playbook.md)."
+  ],
+  "why": "Heavy, Dec 29: \"Fix what needs to be fixed\". The 11:37 AM lyrics run saved nothing while 59 songs waited. Touches: health report, lyrics check task, band notes. Turned down: starting the lyrics check task by hand (needs Heavy to ask for it).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Auditor: the health check called 59 songs that joined the radio this morning (Pantera, Black Sabbath, Ozzy hits) 'on the radio for over 2 days with no lyrics check'. Songs newer than the playlist snapshot now count as new (a note, due within 2 days) instead of a false alarm.",
    "Auditor: the 4 'retry' bands (Nuclear Remains, Konvent, Chained Saint, Justifications), each searched again since Dec 25 with no band, label, management or booking address, moved to 'no_email' (retried after 60 days). The band-notes shortfall alarm now measures against the 150 bands still unwritten, not only 'retry', so a short day is caught even when 'retry' is empty.",
    "Auditor: one line in growth_playbook.md 'This week' from YouTube's Shorts guide for artists (skip #shorts, 2-3 relevant hashtags)."

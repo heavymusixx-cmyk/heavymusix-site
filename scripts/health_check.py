@@ -615,7 +615,8 @@ except Exception as e:
 
 # 9f. Every song on the radio has had its lyrics checked against Heavy's line (Heavy, Dec 27, 2026: "make sure you have
 # this and audited for robots cause I'm adding music but need your review"). The "HeavyMusix lyrics check" task fills
-# show/lyrics_checked.json; a song on the radio for more than 2 days without a check means that task stopped.
+# show/lyrics_checked.json twice a day (11:37 AM, 8:37 PM), so a song added before today has had both runs. Was "more than
+# 2 days" until Dec 29, 2026, when the midday run saved nothing while 59 new songs waited and nothing raised it.
 try:
     _lc = json.load(open("show/lyrics_checked.json", encoding="utf-8")).get("songs", {})
     _cat = json.load(open("show/catalog.json", encoding="utf-8"))
@@ -628,7 +629,7 @@ try:
     # A song missing from playlist_items.json joined the radio after that snapshot was taken, so it is newer than the
     # snapshot, not "over 2 days" (auditor, Dec 29, 2026: 59 hits added that morning were reported as 2+ days old).
     try:
-        _fresh_snap = bool(_snap) and (now.date() - datetime.date.fromisoformat(_snap)).days <= 2
+        _fresh_snap = bool(_snap) and (now.date() - datetime.date.fromisoformat(_snap)).days < 1
     except ValueError:
         _fresh_snap = False
     # The YouTube playlist also holds songs the site can't play (site_ok false); they need the lyrics check too (Dec 27, 2026).
@@ -636,13 +637,13 @@ try:
     _have = {s["v"] for s in _cat}
     _cat = _cat + [{"v": o["v"], "n": o.get("c", "").replace(" - Topic", ""), "t": o.get("t", "")} for o in _pl if o["v"] not in _have and o["v"] not in _rq]
     _late = [s for s in _cat if s["v"] not in _lc and
-             ((not _added.get(s["v"]) and not (_fresh_snap and s["v"] not in _added)) or (_added.get(s["v"]) and (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days > 2))]
+             ((not _added.get(s["v"]) and not (_fresh_snap and s["v"] not in _added)) or (_added.get(s["v"]) and (now.date() - datetime.date.fromisoformat(_added[s["v"]][:10])).days >= 1))]
     _new = [s for s in _cat if s["v"] not in _lc and s not in _late]
     if _new:
-        notes.append(f"Lyrics check: {len(_new)} song(s) new on the radio since the last playlist snapshot, not checked yet (due within 2 days).")
+        notes.append(f"Lyrics check: {len(_new)} song(s) new on the radio since the last playlist snapshot, not checked yet (due by tonight's 8:37 PM run).")
     _ask = [v for v in _lc.values() if v.get("verdict") == "ask"]
     if _late:
-        problems.append(f"{len(_late)} song(s) on the radio for over 2 days with no lyrics check (run the 'HeavyMusix lyrics check' task): "
+        problems.append(f"{len(_late)} song(s) on the radio since before today with no lyrics check (run the 'HeavyMusix lyrics check' task): "
                         + "; ".join(f"{s['n']} - {s['t']}" for s in _late[:8]))
     if _ask:
         notes.append(f"Lyrics check: {len(_ask)} questionable song(s) waiting for Heavy's keep or off.")
