@@ -105,18 +105,44 @@
    "to": "mailing list sign-up",
    "status": "listed us",
    "notes": "covers rock too"
+  },
+  {
+   "date": "2026-12-29",
+   "who": "Adrenaline PR",
+   "side": "metal",
+   "to": "subscribe@adrenalinepr.com",
+   "source": "https://www.adrenalinepr.com/contact/",
+   "status": "sent",
+   "notes": "its own address for joining the email list; named Lamb of God (on its roster)"
+  },
+  {
+   "date": "2026-12-29",
+   "who": "SRO PR",
+   "side": "both",
+   "to": "mschneider@sropr.com",
+   "source": "https://sropr.com/category/better-noise-music/",
+   "status": "sent",
+   "notes": "listed there under press inquiries; named Megadeth and Anthrax (on its client roster); counts as the second metal request"
+  },
+  {
+   "date": "2026-12-29",
+   "who": "earMUSIC (Edel)",
+   "side": "rock",
+   "to": "earmusic@edel.com",
+   "source": "https://www.earmusic.com/contact/",
+   "status": "sent",
+   "notes": "listed as Press; named Alice Cooper and Deep Purple"
   }
  ],
  "targets_metal": [
-  "Napalm Records",
-  "Relapse Records",
+  "Napalm Records (one of its addresses bounced for a Nile band note Dec 29: not before Jan 6, find the current press address)",
   "Roadrunner Records",
   "Spinefarm",
   "Prosthetic (via MNRK, already listed: skip)",
   "Peaceville",
   "Candlelight",
   "AFM Records",
-  "Reigning Phoenix Music",
+  "Reigning Phoenix Music (addresses on reigningphoenixmusic.com/contact are hidden from page readers: open it in a real browser)",
   "Frontiers (metal side)",
   "Listenable",
   "Agonia",
@@ -131,8 +157,7 @@
  ],
  "targets_rock": [
   "Frontiers Music",
-  "Mascot Label Group",
-  "Better Noise Music",
+  "Better Noise Music (SRO PR handled its press as of Jan 2026, asked Dec 29: only write if it has its own press address)",
   "Fearless Records",
   "Sumerian Records",
   "Rise Records",
@@ -143,5 +168,24 @@
   "The PR firms named on our rock bands' own contact pages"
  ],
  "_targets_note": "Names to look up, not confirmed contacts. Check each still exists and publishes a press address before writing.",
- "no_address": []
+ "no_address": [
+  {
+   "date": "2026-12-29",
+   "who": "Relapse Records",
+   "side": "metal",
+   "notes": "contact page is a form only, no press address"
+  },
+  {
+   "date": "2026-12-29",
+   "who": "Mascot Label Group",
+   "side": "rock",
+   "notes": "contact page is a form only, no press address"
+  },
+  {
+   "date": "2026-12-29",
+   "who": "Hold Tight (PR)",
+   "side": "metal",
+   "notes": "about and press pages show no address, form only"
+  }
+ ]
 }
