@@ -436,7 +436,7 @@
    "radio_plays_2014": 138,
    "spotify_streams": 1831268944,
    "score": 0.97,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "SP9t2Iq_zQ8"
@@ -447,7 +447,7 @@
    "radio_plays_2014": 97,
    "spotify_streams": 2356293990,
    "score": 0.964,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "opener": 1,
@@ -470,9 +470,12 @@
    "radio_plays_2014": 105,
    "spotify_streams": 1805880409,
    "score": 0.954,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Guns N' Roses",
@@ -480,7 +483,7 @@
    "radio_plays_2014": 85,
    "spotify_streams": 3018999972,
    "score": 0.951,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "opener": 2,
@@ -492,7 +495,7 @@
    "radio_plays_2014": 95,
    "spotify_streams": 1795235928,
    "score": 0.942,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "opener": 4,
@@ -504,7 +507,7 @@
    "radio_plays_2014": 89,
    "spotify_streams": 1707743516,
    "score": 0.926,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "6eCIQSHY8UI"
@@ -515,7 +518,7 @@
    "radio_plays_2014": 74,
    "spotify_streams": 2488514695,
    "score": 0.92,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "YBdyc1WDlBQ"
@@ -526,7 +529,7 @@
    "radio_plays_2014": 74,
    "spotify_streams": 1833160112,
    "score": 0.905,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "0CNPR2qNzxk"
@@ -537,7 +540,7 @@
    "radio_plays_2014": 111,
    "spotify_streams": 981696379,
    "score": 0.904,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "bSt4myecN_c"
@@ -547,16 +550,19 @@
    "song": "In the End",
    "spotify_streams": 3525812992,
    "score": 0.9,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "why": "Heavy, Nov 24: never Linkin Park"
+   "why": "Heavy, Nov 24: never Linkin Park",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Heavy, Nov 24: never Linkin Park"
   },
   {
    "band": "Jimi Hendrix",
    "song": "All Along the Watchtower",
    "radio_plays_2014": 141,
    "score": 0.899,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
@@ -567,7 +573,7 @@
    "song": "Carry On Wayward Son",
    "radio_plays_2014": 134,
    "score": 0.896,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "tz6u9suVNlY"
@@ -578,7 +584,7 @@
    "radio_plays_2014": 75,
    "spotify_streams": 1567983535,
    "score": 0.892,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "T0ZmErXkbxE"
@@ -588,16 +594,19 @@
    "song": "Numb",
    "spotify_streams": 3045242478,
    "score": 0.892,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "why": "Heavy, Nov 24: never Linkin Park"
+   "why": "Heavy, Nov 24: never Linkin Park",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Heavy, Nov 24: never Linkin Park"
   },
   {
    "band": "Rush",
    "song": "Tom Sawyer",
    "radio_plays_2014": 114,
    "score": 0.886,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "QJ4-9tAf9UQ"
@@ -608,7 +617,7 @@
    "radio_plays_2014": 87,
    "spotify_streams": 1059858361,
    "score": 0.883,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "y8OtzJtp-EM"
@@ -618,7 +627,8 @@
    "song": "Giving In",
    "siriusxm_plays_week": 159,
    "score": 0.882,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok"
   },
   {
    "band": "Rolling Stones",
@@ -626,7 +636,7 @@
    "radio_plays_2014": 96,
    "spotify_streams": 865337957,
    "score": 0.877,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
@@ -638,7 +648,7 @@
    "radio_plays_2014": 120,
    "spotify_streams": 725456068,
    "score": 0.875,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "PAyOcwZggnA"
@@ -648,7 +658,8 @@
    "song": "Dominate",
    "siriusxm_plays_week": 155,
    "score": 0.872,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok"
   },
   {
    "band": "Bon Jovi",
@@ -656,7 +667,7 @@
    "radio_plays_2014": 63,
    "spotify_streams": 1713332089,
    "score": 0.87,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "Aqc3VTpz9HQ"
@@ -666,7 +677,7 @@
    "song": "Bring Me To Life",
    "spotify_streams": 2340812069,
    "score": 0.867,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
@@ -678,9 +689,12 @@
    "radio_plays_2014": 79,
    "spotify_streams": 1077280248,
    "score": 0.866,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Blue Öyster Cult",
@@ -698,7 +712,7 @@
    "song": "All Right Now",
    "radio_plays_2014": 97,
    "score": 0.862,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "7cQ4jNDRTOo"
@@ -708,7 +722,7 @@
    "song": "Jamie's Cryin'",
    "radio_plays_2014": 96,
    "score": 0.859,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "FPk-iJyD7nA"
@@ -718,7 +732,7 @@
    "song": "How You Remind Me",
    "spotify_streams": 1963032891,
    "score": 0.859,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
@@ -730,7 +744,7 @@
    "radio_plays_2014": 119,
    "spotify_streams": 645983475,
    "score": 0.855,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "f-S3X2saSwM"
@@ -740,7 +754,7 @@
    "song": "Over the Hills and Far Away",
    "radio_plays_2014": 94,
    "score": 0.855,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "x5jJIZ8vYqQ"
@@ -751,7 +765,7 @@
    "radio_plays_2014": 106,
    "spotify_streams": 662177276,
    "score": 0.851,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "gkWCLjxQqjU"
@@ -761,7 +775,7 @@
    "song": "Rock and Roll",
    "radio_plays_2014": 92,
    "score": 0.849,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "SRQ7-eSGBWc"
@@ -772,7 +786,7 @@
    "radio_plays_2014": 85,
    "spotify_streams": 787741314,
    "score": 0.845,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
@@ -784,7 +798,7 @@
    "radio_plays_2014": 66,
    "spotify_streams": 1099325260,
    "score": 0.844,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "NhsK5WExrnE"
@@ -794,7 +808,7 @@
    "song": "Rebel Yell",
    "radio_plays_2014": 89,
    "score": 0.84,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "seHlHzYpWBU"
@@ -805,7 +819,7 @@
    "radio_plays_2014": 113,
    "spotify_streams": 611468245,
    "score": 0.84,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "videoId": "p6v6wWmEYvY"
@@ -4226,7 +4240,7 @@
    "radio_plays_2014": 134,
    "spotify_streams": 1258480113,
    "score": 0.94,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
@@ -4252,7 +4266,7 @@
    "radio_plays_2014": 79,
    "spotify_streams": 1428222344,
    "score": 0.892,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "tempo": "ballad",
@@ -4265,7 +4279,7 @@
    "radio_plays_2014": 75,
    "spotify_streams": 1018238105,
    "score": 0.856,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "tempo": "ballad",
@@ -4291,9 +4305,10 @@
    "radio_plays_2014": 119,
    "spotify_streams": 3377260352,
    "score": 0.993,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "why": "too soft for \"Nothing soft\", or lyrics near the line",
+   "verdict": "ok"
   },
   {
    "band": "Rolling Stones",
@@ -4301,7 +4316,7 @@
    "radio_plays_2014": 58,
    "spotify_streams": 1834215111,
    "score": 0.869,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
@@ -4337,7 +4352,7 @@
    "radio_plays_2014": 72,
    "spotify_streams": 1225312025,
    "score": 0.862,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
