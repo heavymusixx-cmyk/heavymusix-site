@@ -235,7 +235,15 @@ try:
     if out.returncode == 0:
         since = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=24)
         fails, recovered, fixed = {}, set(), []
+        # A robot whose workflow file was removed since (a one-off test) can't be rerun: not a live fault.
+        live = set()
+        for wf in glob.glob(".github/workflows/*.yml") + glob.glob(".github/workflows/*.yaml"):
+            m = re.search(r"^name:\s*['\"]?(.+?)['\"]?\s*$", open(wf, encoding="utf-8").read(), re.M)
+            if m:
+                live.add(m.group(1))
         for r in json.loads(out.stdout):  # newest first
+            if live and r["name"] not in live:
+                continue
             when = datetime.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
             if r.get("conclusion") == "success":
                 recovered.add(r["name"])  # a later run worked, so an older failure is already fixed
@@ -559,6 +567,32 @@ try:
                      "or use the start date with 'day not announced'): " + "; ".join(_nosrc[:6]))
 except Exception as e:
     problems.append(f"The festival day check could not run ({e}).")
+
+# 9e1d. Instagram handles for Collab invites (auditor, Dec 28, 2026: the Dec 28 follow-list run confirmed 2 new handles,
+# not the 5 a run CLAUDE.md asks, and sent 16 of 20 follows, and nothing caught it). The follow-list task logs each run's
+# newly confirmed handles in social/follow_list.json "confirmed": {date: [band keys]}; every key must really have ig + ig_ok.
+try:
+    _fl = json.load(open("social/follow_list.json", encoding="utf-8"))
+    _bd = json.load(open("show/bands.json", encoding="utf-8"))
+    _days = sorted({x.get("date", "") for x in _fl.get("suggested", []) if x.get("date", "") >= "2026-12-28"})
+    if _days:
+        _last = _days[-1]
+        _conf = (_fl.get("confirmed") or {}).get(_last)
+        _ok = sum(1 for v in _bd.values() if v.get("ig") and v.get("ig_ok"))
+        _fake = [k for d in (_fl.get("confirmed") or {}).values() for k in d if not (_bd.get(k, {}).get("ig") and _bd.get(k, {}).get("ig_ok"))]
+        _nsug = sum(1 for x in _fl.get("suggested", []) if x.get("date") == _last)
+        if _conf is None:
+            problems.append(f"Follow list ran {_last} but logged no 'confirmed' handles in social/follow_list.json (follow-list task: log each run's new Instagram handles, at least 5).")
+        elif len(_conf) < 5:
+            problems.append(f"Follow list {_last}: only {len(_conf)} new Instagram handle(s) confirmed, 5 a run is the rule ({_ok} bands have one); posts about the rest go out without a Collab invite.")
+        else:
+            notes.append(f"Follow list {_last}: {len(_conf)} new Instagram handles confirmed ({_ok} bands have one).")
+        if _fake:
+            problems.append("follow_list.json 'confirmed' names bands with no ig/ig_ok in show/bands.json: " + ", ".join(_fake[:8]))
+        if _nsug < 20:
+            notes.append(f"Follow list {_last}: {_nsug} of 20 accounts suggested.")
+except Exception as e:
+    problems.append(f"The Instagram handle check could not run ({e}).")
 
 # 9e2. Outreach logs keep CLAUDE.md's rules (outreach auditor, Dec 27, 2026): nobody written twice, labels and management
 # once a week, daily limits, a published source for every address, bounced addresses never reused, Jinjer and Band of

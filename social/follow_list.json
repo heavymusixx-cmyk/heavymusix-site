@@ -1,5 +1,5 @@
 {
- "_about": "HeavyMusix equal sharing (Heavy, Dec 27, 2026: 'Equal sharing follow'). 'suggested': Instagram accounts emailed to Heavy to follow by hand, 20 or fewer a day, never repeated. 'shared_us': bands, venues and pages that shared or tagged us, each thanked with one queued post. Never bulk-follow, never unfollow, never a block-list name.",
+ "_about": "HeavyMusix equal sharing (Heavy, Dec 27, 2026: 'Equal sharing follow'). 'suggested': Instagram accounts emailed to Heavy to follow by hand, 20 or fewer a day, never repeated. 'shared_us': bands, venues and pages that shared or tagged us, each thanked with one queued post. Never bulk-follow, never unfollow, never a block-list name. 'confirmed': {date: [band keys]} = Instagram handles NEWLY confirmed that run (\"ig\" + \"ig_ok\" in show/bands.json, two sources in \"ig_src\"), at least 5 a run, bands in the next 7 days of posts first (auditor, Dec 28, 2026); scripts/health_check.py checks it. 'tried': {date: [band keys]} = looked for but not confirmed (\"ig_tried\").",
  "suggested": [
   {
    "date": "2026-12-27",
@@ -270,5 +270,19 @@
    "followed": "2026-12-28"
   }
  ],
- "shared_us": []
+ "shared_us": [],
+ "confirmed": {
+  "2026-12-28": [
+   "kreator",
+   "dio"
+  ]
+ },
+ "tried": {
+  "2026-12-28": [
+   "vader",
+   "mastodon",
+   "job-for-a-cowboy",
+   "forbidden"
+  ]
+ }
 }

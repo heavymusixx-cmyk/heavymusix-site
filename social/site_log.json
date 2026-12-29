@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Auditor: health check 9 no longer reports a failed robot whose workflow file was since removed (the one-off 'Rock confirmation email' test, deleted in 40ac96f after Brevo refused the key, kept the site's Problems list red)",
+   "Auditor: Instagram handle confirmations are now logged per run in social/follow_list.json 'confirmed'/'tried' (Dec 28 backfilled: Kreator, DIO confirmed; Vader, Mastodon, Job For A Cowboy, Forbidden tried) and health check 9e1d flags a run under the 5-a-run rule; CLAUDE.md line added"
+  ],
+  "why": "The Dec 28 follow-list run confirmed 2 new handles (rule: 5) and sent 16 of 20 follows, and no check caught it; a removed test workflow kept crying wolf. Decision test: no cost, keeps Collab invites growing (the growth plan's bottleneck).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "Outreach covers rock too, metal always first: band emails up to 8 a day (6+ metal, 2 rock), festivals up to 4 a day with follow-ups, labels and press lists up to 3 a weekday (own task), rock venues cleared"
   ],
   "why": "Heavy: 'Make sure we are for both rock and especially metal', 'Metal is always first it's my love', 'So up the festival and stay with them', 'Yes on your answers'",
