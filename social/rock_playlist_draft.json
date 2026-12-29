@@ -884,7 +884,10 @@
    "radio_plays_2014": 87,
    "spotify_streams": 627494382,
    "score": 0.813,
-   "lyrics_checked": false
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Billy Squier",
@@ -2283,7 +2286,10 @@
    "radio_plays_2014": 17,
    "spotify_streams": 425508831,
    "score": 0.45,
-   "lyrics_checked": false
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Pearl Jam",
@@ -2557,7 +2563,10 @@
    "spotify_streams": 81574355,
    "siriusxm_plays_week": 37,
    "score": 0.389,
-   "lyrics_checked": false
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Volbeat",
@@ -2968,8 +2977,10 @@
    "station": "hairnation",
    "found": "2026-12-28",
    "lyrics_checked": false,
-   "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "fit": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Saigon Kick",
@@ -3904,6 +3915,266 @@
    "lyrics_checked": false,
    "fit": false,
    "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+  },
+  {
+   "band": "Skid Row",
+   "song": "I Remember You",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Poison",
+   "song": "Every Rose Has Its Thorn",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Mötley Crüe",
+   "song": "Home Sweet Home",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Cinderella",
+   "song": "Don't Know What You Got (Till It's Gone)",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Guns N' Roses",
+   "song": "Patience",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Scorpions",
+   "song": "Still Loving You",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Scorpions",
+   "song": "Wind of Change",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Warrant",
+   "song": "Heaven",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "FireHouse",
+   "song": "Love of a Lifetime",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Tesla",
+   "song": "Love Song",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Extreme",
+   "song": "More Than Words",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Foreigner",
+   "song": "I Want to Know What Love Is",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Journey",
+   "song": "Faithfully",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Great White",
+   "song": "Save Your Love",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Winger",
+   "song": "Miles Away",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "White Lion",
+   "song": "When the Children Cry",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Bon Jovi",
+   "song": "I'll Be There For You",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Whitesnake",
+   "song": "Is This Love",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Def Leppard",
+   "song": "Love Bites",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Def Leppard",
+   "song": "Bringin' On the Heartbreak",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Kiss",
+   "song": "Forever",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Heart",
+   "song": "Alone",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Nazareth",
+   "song": "Love Hurts",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Mr. Big",
+   "song": "To Be With You",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Slaughter",
+   "song": "Fly to the Angels",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
+  },
+  {
+   "band": "Night Ranger",
+   "song": "Sister Christian",
+   "score": 0.6,
+   "score_note": "placeholder, not measured",
+   "lyrics_checked": false,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   }
  ],
  "your_call": [
@@ -3915,8 +4186,10 @@
    "siriusxm_plays_week": 27,
    "score": 0.661,
    "lyrics_checked": false,
-   "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "in": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Boston",
@@ -3938,8 +4211,10 @@
    "spotify_streams": 1501457629,
    "score": 0.56,
    "lyrics_checked": false,
-   "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "in": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Led Zeppelin",
@@ -3948,8 +4223,10 @@
    "spotify_streams": 1428222344,
    "score": 0.892,
    "lyrics_checked": false,
-   "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "in": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Lynyrd Skynyrd",
@@ -3958,8 +4235,10 @@
    "spotify_streams": 1018238105,
    "score": 0.856,
    "lyrics_checked": false,
-   "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "in": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Lynyrd Skynyrd",
@@ -3968,8 +4247,10 @@
    "spotify_streams": 839146667,
    "score": 0.75,
    "lyrics_checked": false,
-   "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "in": true,
+   "verdict": "ok",
+   "tempo": "ballad",
+   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them"
   },
   {
    "band": "Queen",

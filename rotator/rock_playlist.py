@@ -57,7 +57,7 @@ def metal_radio_bands():
 
 def feed_new(d, today):
     """New songs from SiriusXM's rock channels (scout_feed.json rock_xm) join the waiting list. They go on the playlist
-    only after the lyrics check gives them "verdict": "ok" AND "fit": true (hard rock, not soft, not metal). Returns how many."""
+    only after the lyrics check gives them "verdict": "ok" AND "fit": true (hard rock or a power ballad by a hard rock band, not metal). Returns how many."""
     feed = load(os.path.join(HERE, "scout_feed.json"), {}).get("rock_xm", {})
     metal = {norm(b) for b in metal_radio_bands()}
     blocked = {norm(b) for b in load(os.path.join(HERE, "not_here.json"), {}).get("bands", [])}
@@ -98,6 +98,7 @@ def strategic_order(songs, seed=0):
     songs = sorted(songs, key=lambda e: -(e.get("score") or 0))
     hit_cut = sorted((e.get("score") or 0 for e in songs), reverse=True)[max(0, len(songs) // 3 - 1)] if songs else 0
     is_hit = lambda e: (e.get("score") or 0) >= hit_cut
+    best = None
     for attempt in range(200):
         order, rest = [], songs[:]
         order = sorted([x for x in rest if x.get("opener")], key=lambda x: x["opener"])[:5]
@@ -121,15 +122,33 @@ def strategic_order(songs, seed=0):
                 left[norm(x["band"])] = left.get(norm(x["band"]), 0) + 1
             if order and order[-1].get("tempo") == "slow":   # never two slow songs back to back
                 cands = [x for x in cands if x.get("tempo") != "slow"] or cands
+            # Ballads (Dec 28, 2026) are spread evenly through the whole list, at least 4 songs apart and never next to a slow song
+            fresh = [x for x in rest if norm(x["band"]) not in recent]
+            left_b = sum(1 for x in rest if x.get("tempo") == "ballad")
+            last_b = max([i for i, x in enumerate(order) if x.get("tempo") == "ballad"], default=1)
+            due = left_b and len(order) - last_b >= max(4, len(rest) // left_b)
+            b_ok = [x for x in fresh if x.get("tempo") == "ballad"]
+            if due and b_ok:
+                cands = b_ok
+            else:
+                cands = [x for x in cands if x.get("tempo") != "ballad"] or [x for x in fresh if x.get("tempo") != "ballad"] or cands
+                soon = left_b and len(order) + 1 - last_b >= max(4, len(rest) // left_b)
+                if soon or (order and order[-1].get("tempo") in ("ballad", "slow")):
+                    cands = [x for x in cands if x.get("tempo") != "slow"] or cands
             cands.sort(key=lambda x: (-left[norm(x["band"])], rng.random()))
             pick = cands[0]
             order.append(pick)
             rest.remove(pick)
         n = len(order)
-        if ok and all(norm(order[i]["band"]) != norm(order[(i + k) % n]["band"]) for i in range(n) for k in range(1, min(GAP, n))):
-            return order
+        if ok:
+            bad = 10 * sum(norm(order[i]["band"]) == norm(order[(i + k) % n]["band"]) for i in range(n) for k in range(1, min(GAP, n)))
+            bad += sum(order[i].get("tempo") == "ballad" == order[(i + k) % n].get("tempo") for i in range(n) for k in range(1, min(4, n)))
+            if best is None or bad < best[0]:
+                best = (bad, order)
+            if not bad:
+                return order
         rng = random.Random(seed + attempt + 1)
-    return order  # best effort; the report below says so
+    return best[1] if best else order  # best effort; the report below says so
 
 
 def yt_client():
@@ -315,7 +334,8 @@ def build_and_shuffle(yt, d, target, run, a, today):
     if set(want) <= set(pos_now) and a.shuffle:
         band = {x["videoId"]: norm(x["band"]) or x["videoId"] for x in by_hand}
         band.update({e["videoId"]: norm(e["band"]) for e in target})
-        clash = lambda o: sum(band.get(o[i], o[i]) == band.get(o[(i + k) % len(o)], o[(i + k) % len(o)])
+        slow = {e["videoId"] for e in target if e.get("tempo") == "ballad"}
+        clash = lambda o: sum(o[i] in slow and o[(i + k) % len(o)] in slow for i in range(len(o)) for k in range(1, 4)) + sum(band.get(o[i], o[i]) == band.get(o[(i + k) % len(o)], o[(i + k) % len(o)])
                               for i in range(len(o)) for k in range(1, GAP))
         items = {it["snippet"]["resourceId"]["videoId"]: it for it in playlist_items(yt, pid)}
         rng = random.Random(today)
