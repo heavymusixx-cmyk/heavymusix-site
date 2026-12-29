@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "changed": "City calendar: every month now lists who is playing, the night, the club and the city right under it. Tapping a night narrows the list to that night; a month with more than 10 shows starts with 8 and a 'Show all' button.",
+  "why": "Heavy, Dec 29, 2026: \"It just says how many shows?\" The bands were hidden behind a tap.",
+  "undo": "Revert this commit (scripts/calendar_part.py)."
+ },
+ {
+  "date": "2026-12-29",
   "changed": "City calendar: the city box is now the site's type-to-search box with the drop-down (same one as Your city on the shows page), plus a 'Request it' link for a city that isn't there.",
   "why": "Heavy, Dec 29, 2026: \"typing and dropdown is better like we do on site\". Still a sample: noindex and unlinked.",
   "undo": "Revert this commit (scripts/calendar_part.py)."

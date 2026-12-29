@@ -24,6 +24,18 @@ _cal_js = r"""
   function el(t, c, x){ var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function iso(y, m, d){ return y + "-" + ("0" + (m + 1)).slice(-2) + "-" + ("0" + d).slice(-2); }
   function miles(a, b){ var p = Math.PI / 180, h = Math.pow(Math.sin((b[2] - a[2]) * p / 2), 2) + Math.cos(a[2] * p) * Math.cos(b[2] * p) * Math.pow(Math.sin((b[3] - a[3]) * p / 2), 2); return 7918 * Math.asin(Math.sqrt(h)); }
+  /* Who is playing and where, under each month without a tap (Heavy, Dec 29, 2026: "It just says how many shows?"). A tap on a night narrows it. */
+  function rows(info, title, list, more, fn){
+    info.textContent = ""; info.appendChild(el("p", "cal-t", title)); var u = el("ul");
+    list.forEach(function(x){ var s = x[1], li = el("li"); if (x[0]) li.appendChild(el("span", "cal-w", x[0])); var w = el("div"); w.appendChild(el("strong", "", s[2])); w.appendChild(el("span", "cal-v", (s[3] ? s[3] + ", " : "") + D.cities[s[1]][0])); li.appendChild(w); u.appendChild(li); });
+    info.appendChild(u);
+    if (more){ var b = el("button", "cal-more", more); b.type = "button"; b.addEventListener("click", fn); info.appendChild(b); }
+  }
+  function all(info, month, g, full){
+    g.querySelectorAll("button").forEach(function(q){ q.setAttribute("aria-expanded", "false"); });
+    var cut = !full && month.length > 10;
+    rows(info, "Who\u2019s playing", cut ? month.slice(0, 8) : month, cut ? "Show all " + month.length : "", function(){ all(info, month, g, 1); });
+  }
   function draw(){
     if (!D) return; if (!city.value){ out.textContent = ""; sum.textContent = "Type a city to see its nights."; return; }
     var full = /-az$/.test(city.value), me = D.cities[city.value], lim = +far.value, near = {}, by = {}, n = 0;
@@ -34,7 +46,7 @@ _cal_js = r"""
     for (var i = 0; i < 6; i++){
       var yy = y + Math.floor((m0 + i) / 12), mm = (m0 + i) % 12, last = new Date(yy, mm + 1, 0).getDate(), pad = new Date(yy, mm, 1).getDay();
       var sec = el("div", "cal-m"), h = el("h2", "", MON[mm] + " " + yy), g = el("div", "cal-g"), info = el("div", "cal-i");
-      info.setAttribute("aria-live", "polite");
+      info.setAttribute("aria-live", "polite"); var month = [];
       DAY.forEach(function(d){ var x = el("span", "cal-h", d.slice(0, 3)); x.setAttribute("aria-hidden", "true"); g.appendChild(x); });
       for (var p = 0; p < pad; p++) g.appendChild(el("span", "cal-x"));
       var free = [], wk0 = wk;
@@ -44,19 +56,19 @@ _cal_js = r"""
         if (dw === 5 || dw === 6){ wk++; if (!a.length){ open++; free.push(DAY[dw].slice(0, 3) + " " + d); } }
         var b = el(a.length ? "button" : "span", "cal-d" + (a.length ? " cal-on" : ""), d);
         if (a.length){
+          a.forEach(function(s){ month.push([DAY[dw].slice(0, 3) + " " + d, s]); });
           b.type = "button"; b.appendChild(el("small", "", a.length === 1 ? "1 show" : a.length + " shows"));
           b.setAttribute("aria-label", DAY[dw] + ", " + MON[mm] + " " + d + ": " + (a.length === 1 ? "1 metal show" : a.length + " metal shows")); b.setAttribute("aria-expanded", "false");
-          (function(b, a, info, label, g){ b.addEventListener("click", function(){
+          (function(b, a, info, label, g, month){ b.addEventListener("click", function(){
             var was = b.getAttribute("aria-expanded") === "true";
-            g.querySelectorAll("button").forEach(function(q){ q.setAttribute("aria-expanded", "false"); }); info.textContent = "";
-            if (was) return; b.setAttribute("aria-expanded", "true");
-            info.appendChild(el("p", "cal-t", label)); var u = el("ul");
-            a.forEach(function(s){ var li = el("li"); li.appendChild(el("strong", "", s[2])); li.appendChild(document.createTextNode(" " + (s[3] ? s[3] + ", " : "") + D.cities[s[1]][0])); u.appendChild(li); }); info.appendChild(u);
-          }); })(b, a, info, DAY[dw] + ", " + MON[mm] + " " + d, g);
+            g.querySelectorAll("button").forEach(function(q){ q.setAttribute("aria-expanded", "false"); });
+            if (was){ all(info, month, g, 0); return; } b.setAttribute("aria-expanded", "true");
+            rows(info, label, a.map(function(s){ return ["", s]; }), "Show the whole month", function(){ all(info, month, g, 0); });
+          }); })(b, a, info, DAY[dw] + ", " + MON[mm] + " " + d, g, month);
         }
         g.appendChild(b);
       }
-      sec.appendChild(h); sec.appendChild(g); sec.appendChild(info);
+      sec.appendChild(h); sec.appendChild(g); sec.appendChild(info); if (month.length) all(info, month, g, 0);
       if (wk > wk0) sec.appendChild(el("p", "cal-f", free.length ? (full ? "Weekend nights with no metal show on our list: " : "Weekend nights with nothing on our list yet: ") + free.join(", ") : "Every Friday and Saturday left this month has a metal show on our list."));
       out.appendChild(sec);
     }
@@ -75,11 +87,11 @@ _cal_body = f"""<style>.cal-c{{display:grid;gap:16px;max-width:560px;margin:0 0 
 .cal-m{{padding:0 !important;margin:0 0 2.4rem;max-width:760px;background:none !important;border:0 !important}}.cal-g{{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}}
 .cal-h{{text-align:center;font-size:.85rem;padding:4px 0}}.cal-d{{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;border:1px solid var(--edge);background:#0a090b;color:var(--bone);font:600 16px "Archivo",sans-serif;padding:3px 0;margin:0}}
 .cal-p{{opacity:.45}}.cal-on{{background:var(--blood);color:#fff;border-color:var(--blood);cursor:pointer}}.cal-on small{{font-size:11px;line-height:1.2;color:#fff}}.cal-on[aria-expanded=true]{{outline:2px solid var(--bone);outline-offset:-2px}}
-.cal-i ul{{list-style:none;margin:0;padding:0}}.cal-i li{{padding:.6rem 0;border-bottom:1px solid var(--edge)}}.cal-t{{margin:1rem 0 .2rem;font-weight:700}}.cal-f{{margin:.8rem 0 0}}</style>
+.cal-i ul{{list-style:none;margin:0;padding:0}}.cal-i li{{display:flex;gap:14px;padding:.6rem 0;border-bottom:1px solid var(--edge)}}.cal-w{{flex:0 0 3.6rem;font-weight:700}}.cal-v{{display:block}}.cal-more{{min-height:44px;margin:.8rem 0 0}}.cal-t{{margin:1rem 0 .2rem;font-weight:700}}.cal-f{{margin:.8rem 0 0}}</style>
 <section class="hero"><div class="wrap">
   <p class="kicker">For clubs, promoters, agents and bands</p>
   <h1>Is that night taken?</h1>
-  <p class="lead">Type a city. See which nights already have a metal show, before you book one.</p>
+  <p class="lead">Type a city. See which nights already have a metal show, who is playing and where, before you book one.</p>
 </div></section>
 <section><div class="wrap">
   <div class="cal-c"><div class="wpick"><label for="cal-city">City</label><select id="cal-city" data-citysearch><option value="">Choose a city</option>{_cal_opts}</select></div>
