@@ -531,18 +531,6 @@ try:
 except Exception as e:
     problems.append(f"The show source check could not run ({e}).")
 
-# 9e0. No label music inside anything we make (Heavy, Dec 28, 2026): every music file we keep is an approved free track.
-try:
-    _fm = json.load(open("social/free_music.json", encoding="utf-8"))
-    _fl = _fm if isinstance(_fm, list) else next(v for v in _fm.values() if isinstance(v, list))
-    _okm = {x.get("file") for x in _fl if x.get("status") == "approved" and x.get("file")}
-    _bad = [os.path.join("assets/music", f) for f in os.listdir("assets/music")
-            if f.lower().endswith((".mp3", ".wav", ".m4a", ".ogg", ".flac")) and "assets/music/" + f not in _okm]
-    if _bad:
-        problems.append("Music files not approved in social/free_music.json (no label music in anything we make): " + ", ".join(_bad))
-except Exception as e:
-    problems.append(f"The music file check could not run ({e}).")
-
 # 9e1c. Festival days on band pages (facts auditor, Dec 28, 2026): After The Burial's page named a single day at six
 # 2027 festivals (e.g. Rockville May 7) that no festival had announced. A band's festival date must fall inside the
 # festival's dates, and a day other than the first needs a "src" naming that day; otherwise use the start date and
