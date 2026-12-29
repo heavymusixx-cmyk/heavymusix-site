@@ -83,6 +83,16 @@ def collab_handles(item, n=5):
         except Exception:
             return []
         return [bands[k]["ig"].lstrip("@") for k in item["collabs"] if bands.get(k, {}).get("ig") and bands[k].get("ig_ok")][:n]
+    # Posts auditor, Dec 28, 2026: the Jan 1 Megadeth post ("Metallica fired Dave Mustaine...") invited @metallica, the
+    # first band its text names. The band whose page the post links to comes first.
+    pg = str(item.get("page", ""))
+    if pg.startswith("bands/"):
+        try:
+            b = json.load(open("show/bands.json", encoding="utf-8")).get(pg[6:].split(".html")[0], {})
+        except Exception:
+            b = {}
+        if b.get("ig") and b.get("ig_ok"):
+            return [b["ig"].lstrip("@")]
     return [m.lstrip("@") for m in band_mentions(item.get("text", ""), 1)]
 
 
@@ -398,7 +408,7 @@ QUESTIONS = [
 ]
 
 
-def _question(day, night=False):
+def _question(day, night=False, _depth=0):
     # One question a day at most (Tuesday can have two), so walking the list by date never repeats one within two weeks.
     n = len(QUESTIONS)
     # Auditor, Dec 27, 2026: the old walk (one step a day) gave the 1:41 PM and the 8:41 PM question the same start, so the
@@ -417,6 +427,12 @@ def _question(day, night=False):
                 recent.add(w[len("MetalHeads, tell us: "):])
     except Exception:
         pass
+    # Posts auditor, Dec 28, 2026: skipping posted questions made two nights land on the same one ("Most-worn shirt"
+    # Jan 5 and Jan 6). Also skip what the 6 days before would ask (their own walk, one level deep).
+    if not _depth and len(recent) < n - 12:
+        for back in range(1, 7):
+            for nt in (False, True):
+                recent.add(_question(day - datetime.timedelta(days=back), nt, _depth=1)["big"])
     for step in range(n):
         if QUESTIONS[(i + step) % n][0] not in recent:
             i = (i + step) % n
@@ -748,16 +764,56 @@ def _night_promo(day):
     taken = _words(near)
     for off in (6, 5, 7, 4, 8):
         p = _promo(day, off)
-        if not (_words(p["kicker"]) & taken):
+        if not (_words(p["kicker"]) & taken) and not _promo_near(p, day):
             return p
-    return _promo(day, 6)
+    # Posts auditor, Dec 28, 2026: with 12 promos at 11:41 AM, every night promo repeats a midday one within 6 days
+    # (birthday tool Dec 27 night and Jan 2 midday; "Everything we know about the business" Dec 28 midday and Jan 3 night).
+    # No promo free of that = None, so the night falls back to a tip or a question instead of a repeat.
+    return None
+
+
+def _promo_posted(p, day, days=7):
+    """True when this promo's headline really went out in the `days` days before `day` (posted.json "what")."""
+    try:
+        posted = json.load(open("social/posted.json", encoding="utf-8"))
+    except Exception:
+        return False
+    cut = (day - datetime.timedelta(days=days)).isoformat()
+    return any(p["big"] in str(v.get("what", "")) for k, v in posted.items() if cut <= k[:10] < day.isoformat())
+
+
+def _promo_near(p, day):
+    """True when the same promo runs at 11:41 AM within 6 days either side, or went out in the last 7 days."""
+    if any(_promo(day + datetime.timedelta(days=i))["big"] == p["big"] for i in range(-6, 7)):
+        return True
+    return _promo_posted(p, day)
+
+
+def _is_promo(it):
+    """A post that sells HeavyMusix itself (a site promo, the radio promo, a fair-metal promo) rather than a story or question."""
+    if not it:
+        return False
+    k = str(it.get("kicker", ""))
+    kick = {p["kicker"] for p in _site_promos()} | {p["kicker"] for p in PROMOS.values()}
+    return k in kick or k.startswith(("Fair to bands", "Let's make metal fair", "Metal, no strings"))
+
+
+def _night_tip(day):
+    """A tip for bands at 8:41 PM, unless the 5:41 PM post that day is already a tip."""
+    ev = _queued(day, "evening") or plan(day, "evening") or {}
+    return None if ev.get("kicker") in ("Tip for bands", "Bands ask") else _tip(day)
 
 
 def _plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
     if slot == "midday":
-        order = [lambda: _promo(day)]
+        # Posts auditor, Dec 28, 2026: skip the promo when the same one went out in the last 7 days (an older night
+        # promo); a tip runs instead, unless that day's afternoon is already a tip, then a question.
+        # Same run: no two promos back to back on Bluesky/Discord, so a promo-type 1:41 PM post (queue or plan) skips it too.
+        order = [lambda: None if (_promo_posted(_promo(day), day) or _is_promo(_queued(day, "afternoon") or plan(day, "afternoon"))) else _promo(day),
+                 lambda: None if (_queued(day, "afternoon") or plan(day, "afternoon") or {}).get("kicker") in ("Tip for bands", "Bands ask") else _tip(day),
+                 lambda: _question(day), lambda: _promo(day)]
     elif slot == "matinee":
         order = [lambda: _week_band(day) if wd != 3 else None, lambda: _hear(day), lambda: _promo(day, 2)]
     elif slot == "night":   # a question on the days the afternoon post isn't one (Wed, Fri, Sun), else a second, different promo
@@ -772,7 +828,7 @@ def _plan(day, slot):
         # post as a midday one within 6 days (birthday tool Dec 27 night and Jan 2 midday; Fair business Dec 28 and Jan 3).
         # So the night after a question runs one of today's metal history stories (hub plan: stories first) and the
         # promo is only the fallback when today has no unused story.
-        order = [lambda: _night_story(day), lambda: _night_promo(day)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
+        order = [lambda: _night_story(day), lambda: _night_promo(day), lambda: _night_tip(day), lambda: _question(day, night=True)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
     elif slot == "morning":
         order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":

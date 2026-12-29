@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-28",
+  "change": "Posts auditor: (1) scripts/social_plan.py: the 11:41 AM promo is skipped when the same promo went out in the last 7 days or the 1:41 PM post is already a promo (a 'Bands ask' tip or a question runs instead); the 8:41 PM promo only runs when no 11:41 AM promo within 6 days uses it, else a tip or a question; fan questions skip what the 6 days before ask; the Collab invite goes to the band whose page the post links to first. (2) social/queue.json: genre hashtags (#thrashmetal x4, #deathmetal, #groovemetal, #hardcore) taken off 6 upcoming posts; the Jan 6 radio post lost its dig at other stations. (3) TikTok (Buffer): the Jan 1 1:41 PM Black Sabbath post deleted (Black Sabbath also Dec 29 5:41 PM and the Dio story the same Jan 1 evening). (4) scripts/health_check.py 9b4: flags any headline twice within 7 days (counting posted.json) and genre hashtags in queued posts.",
+  "why": "Birthday tool Dec 27 night was set again for Jan 2 midday, 'Everything we know about the business' Dec 28 midday again Jan 3 night; Dec 29 had three promos in a row on Bluesky; 'Most-worn shirt' was planned Jan 5 and Jan 6 nights; the Jan 1 Megadeth Reel would have invited @metallica; CLAUDE.md: no genre labels, no digs. Decision test: fewer repeats = less spam, same cost.",
+  "numbers": "New check tested: flags the two promo repeats on the old plan, clean on the new one; genre check flags 7 entries on the old queue, 0 now.",
+  "undo": "git revert this commit (the Buffer post can be re-made by the TikTok refill task from the Jan 2 afternoon queue post).",
+  "check_next": "2027-01-04",
+  "check_number": "Health check 'Spam guard' line stays clean for 7 days"
+ },
+ {
+  "date": "2026-12-28",
   "change": "Four plain ads in the next 7 days replaced by checked band stories in social/queue.json: Jan 1 morning Megadeth (fired by Metallica in 1983, a Grammy in 2017), Jan 3 morning Gojira (two brothers from Ondres), Jan 3 evening Sepultura (42 years, last show in Sao Paulo on Nov 7, 2026; replaces the 'Free weekly email' promo fallback), Jan 4 morning Lamb of God (Burn the Priest to No. 2). Each band has a confirmed Instagram, so each Reel carries a Collab invite.",
   "why": "social.json, Dec 28: ad-style Shorts ('Testament: 12 songs, free, press play' 60 views after a day; 'Free weekly email' 8; 'Is your city on it?' 55) against band-story Shorts 959-2,234 (Trivium, Judas Priest, Lars Ulrich, AC/DC). Scorecard 14 days: promo 20.5 views a post, news/story 196.7. Facts from the checked bios in show/bands.json; Sepultura's final-show date also on Nuclear Blast and Blabbermouth.",
   "numbers": "Ad Shorts 7-60 views; story Shorts 959-2,234 (Dec 26-28).",

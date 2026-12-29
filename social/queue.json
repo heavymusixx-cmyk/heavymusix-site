@@ -381,11 +381,11 @@
   "big": "No classic rock. No hair bands. Just heavy.",
   "body": "Slayer, Lamb of God, Jinjer, Hatebreed and 200+ more bands. 24/7. Free. Just press play.",
   "hook": "🤘 NO CLASSIC ROCK. NO HAIR BANDS. JUST HEAVY. 🤘",
-  "text": "Tired of metal stations that keep sneaking in soft stuff? Not here.\n\nOld school, extreme, hardcore, some punk: 225 bands, all heavy, 24/7. Free. No sign-up. Just press play.",
+  "text": "Old school to extreme, plus hardcore and some punk: 225 bands, all heavy, 24/7. Free. No sign-up. Just press play.",
   "ask": "Which band has to be on a real metal station? 👇",
   "page": "",
   "more": "Press play at heavymusix.com",
-  "tags": "#metalradio #metal #HeavyMusix #metalhead #hardcore",
+  "tags": "#metalradio #metal #HeavyMusix #metalhead",
   "yt_title": "No hair bands. Just heavy. Free metal radio 24/7",
   "note": "Dec 26: Heavy's rule for the radio as a hook; tested against the 'Tired of searching?' promo."
  },
@@ -811,7 +811,7 @@
   "hook": "⚡ A COUNTRY SMALLER THAN RHODE ISLAND GAVE US THIS THRASH BAND ⚡",
   "text": "Praetor started in Luxembourg in 2019: four friends from both sides of the French border playing fast, sharp thrash. Their second album, The Spiral of Addiction, came out in May 2025, and they've played from Portugal to the Czech Republic. You can hear them on HeavyMusix Radio.",
   "ask": "What's the smallest place a band you love comes from? 👇",
-  "tags": "#Praetor #thrashmetal #Luxembourg #HeavyMusix #metal",
+  "tags": "#Praetor #Luxembourg #HeavyMusix #metal",
   "page": "bands/praetor.html",
   "more": "Hear Praetor and the rest of your metal, free, on heavymusix.com",
   "note": "Same recipe as Bloodstain (Dec 26: 432 Instagram views, our best, the band reposted it). Facts: bands.json. IG on two sources (Rockhal, their booking agency). This invite is not their one email; that note still follows the lead in band_notes.json."
@@ -825,7 +825,7 @@
   "hook": "⚡ THAT VOICE IS ONE PERSON. MEET ENTHEOS ⚡",
   "text": "Entheos started in Santa Cruz in 2015 with vocalist Chaney Crabb and drummer Navene Koperweis, once of Animals as Leaders. Their fourth album, Empty on the Inside, came out in October 2026. They're on the road from January 7 in New York, with a stop at the Nile Theater in Mesa, Arizona on January 22. Hear them on HeavyMusix Radio.",
   "ask": "Which January show are you going to? 👇",
-  "tags": "#Entheos #ChaneyCrabb #metal #HeavyMusix #deathmetal",
+  "tags": "#Entheos #ChaneyCrabb #metal #HeavyMusix",
   "page": "bands/entheos.html",
   "more": "Hear Entheos and the rest of your metal, free, on heavymusix.com",
   "note": "Same recipe as Bloodstain. Tour checked Dec 26 on JamBase (15 dates, with TesseracT) and bands.json. IG on two sources (Metal Blade, Time For Metal)."
@@ -839,7 +839,7 @@
   "hook": "🤘 TWO THRASH LEGENDS. ONE BUS. 26 NIGHTS. 🤘",
   "text": "Overkill are taking Forbidden and Kryn across Europe in fall 2027: 26 shows from La Riviera in Madrid on October 14 to Musis in Arnhem on November 13, through Spain, Germany, Belgium, Switzerland, Italy, Croatia, Hungary, Poland and the Netherlands.\n\nEvery date is on their HeavyMusix band pages. Hear both bands on HeavyMusix Radio.",
   "ask": "Which city are you catching them in? 👇",
-  "tags": "#Overkill #Forbidden #Kryn #thrashmetal #metal #HeavyMusix",
+  "tags": "#Overkill #Forbidden #Kryn #metal #HeavyMusix",
   "page": "bands/overkill.html",
   "more": "See all 26 dates and hear Overkill free on heavymusix.com",
   "note": "Heavy shared Forbidden guitarist Craig Locicero's tour poster Dec 27, 2026. Dates match Blabbermouth's announcement date for date; both band pages updated the same day."
@@ -911,7 +911,7 @@
   "ask": "Best Megadeth song? 👇",
   "page": "bands/megadeth.html",
   "more": "Hear Megadeth free on HeavyMusix Radio. Press play on heavymusix.com",
-  "tags": "#Megadeth #metal #HeavyMusix #metalhead #thrashmetal",
+  "tags": "#Megadeth #metal #HeavyMusix #metalhead",
   "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
  },
  {
@@ -953,7 +953,7 @@
   "ask": "Laid to Rest or Redneck? 👇",
   "page": "bands/lamb-of-god.html",
   "more": "Hear Lamb of God free on HeavyMusix Radio. Press play on heavymusix.com",
-  "tags": "#LambOfGod #metal #HeavyMusix #metalhead #groovemetal",
+  "tags": "#LambOfGod #metal #HeavyMusix #metalhead",
   "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
  }
 ]

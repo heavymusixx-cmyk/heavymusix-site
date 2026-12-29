@@ -374,6 +374,17 @@ try:
         for _b in range(_a + 1, len(_ads)):
             if _ads[_a][2] == _ads[_b][2] and _ads[_a][:2] != _ads[_b][:2] and 0 < abs((_ads[_b][0] - _ads[_a][0]).days) < 7:
                 _rep.add(f"'{_ads[_a][2]}' band ad: {_ads[_a][0]} {_ads[_a][1]} and {_ads[_b][0]} {_ads[_b][1]}")
+    # Posts auditor, Dec 28, 2026: a night promo came back as an 11:41 AM promo 6 days later (birthday tool Dec 27 night,
+    # Jan 2 midday; "Everything we know about the business" Dec 28 midday, Jan 3 night). Any headline twice within 7 days,
+    # counting what really went out.
+    _heads = [(datetime.date.fromisoformat(k[:10]), k[11:] or "posted", str(v.get("what", "")).split(":", 1)[-1].strip())
+              for k, v in _posted.items() if re.match(r"\d{4}-\d\d-\d\d-", k) and ":" in str(v.get("what", ""))
+              and 0 < (_d0 - datetime.date.fromisoformat(k[:10])).days <= 7]
+    _heads += [(_pd, _ps, str(_pk[1]).strip()) for _pd, _ps, _pk in _seen if _pk[1]]
+    for _a in range(len(_heads)):
+        for _b in range(_a + 1, len(_heads)):
+            if _heads[_a][2] == _heads[_b][2] and not _heads[_a][2].endswith("songs. Free. Press play.") and _heads[_a][:2] != _heads[_b][:2] and 0 < abs((_heads[_b][0] - _heads[_a][0]).days) < 7:
+                _rep.add(f"'{_heads[_a][2]}': {_heads[_a][0]} {_heads[_a][1]} and {_heads[_b][0]} {_heads[_b][1]}")
     if _rep:
         problems.append("Spam guard: the same post comes back too soon (" + "; ".join(sorted(_rep)) +
                         "). Fix the rotation in scripts/social_plan.py or the entry in social/queue.json.")
@@ -386,6 +397,12 @@ try:
         _pg = str(_e.get("page", "")).split("#")[0].split("?")[0]
         if _pg and not _pg.startswith("http") and not os.path.exists(_up.unquote(_pg)):
             _bad.append(f"{_e['date']} {_e.get('slot')}: page {_pg} doesn't exist")
+        # Posts auditor, Dec 28, 2026: genre hashtags (#thrashmetal, #deathmetal, #groovemetal, #hardcore) sorted posts by
+        # genre, against "No genre labels anywhere". Plain #metal, #metalhead and band names only.
+        _g = re.findall(r"#(thrashmetal|deathmetal|groovemetal|hardcore|blackmetal|doommetal|metalcore|deathcore|powermetal|numetal|sludgemetal|progmetal)\b",
+                        str(_e.get("tags", "")), re.I)
+        if _g:
+            _bad.append(f"{_e['date']} {_e.get('slot')}: genre hashtag #{_g[0]}")
         _m = re.search(r"Hear (.+?) free on HeavyMusix Radio", str(_e.get("more", "")) + " " + str(_e.get("text", "")))
         if _m and _m.group(1).lower() not in ("it all", "bands", "them") and _m.group(1).lower() not in _cat:
             _bad.append(f"{_e['date']} {_e.get('slot')}: says hear {_m.group(1)} on the radio, but it has no songs there")
