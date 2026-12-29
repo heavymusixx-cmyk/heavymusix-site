@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-29",
+    "changed": "Rule: no new projects until Jan 31, 2027 (fans, first unsigned bands, legal basics only); show data collection keeps running.",
+    "why": "Heavy said yes on Dec 29. Views doubled since Dec 26 but YouTube subscribers stayed at 13 and there are 0 real email fans. Touches: every task that adds features. Turned down: pausing the data work (Heavy wants it kept).",
+    "undo": "Remove the NO NEW PROJECTS line in CLAUDE.md"
+  },
+  {
+    "date": "2026-12-29",
     "changed": "\"Remove songs now\" has its own waiting line and waits for a running reshuffle.",
     "why": "Heavy took Venom 'Welcome to Hell' and Kerry King 'Where I Reign' off at 1:22 PM, but both removal runs were cancelled by page rebuilds waiting in the same line. Touches: only that workflow. Turned down: moving page rebuilds out of the shared line (they write the same pages as other robots). Same weak spot remains for other site-robots jobs: a waiting one can be bumped by a newer one, and their next scheduled run makes it good.",
     "undo": "git revert this commit"
