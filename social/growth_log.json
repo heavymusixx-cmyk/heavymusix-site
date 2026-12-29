@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Every video now asks people to subscribe or follow (end card and YouTube description, metal and rock). Five morning band ads (Jan 5, 6, 8, 9, 10) replaced with true stories: Judas Priest, Slayer, Anthrax, Iron Maiden, Motörhead.",
+  "why": "YouTube views went from 1,328 to 17,273 in nine days but subscribers only from 5 to 13, flat since Dec 26, and no video had ever asked. Band stories mostly get 1,000-2,200 views, plain ads mostly under 100. Turned down: more posts a day (views are not the weak step). Also touches: the end card no longer says 'Tap our name to listen free'; the web address and the playlist link stay.",
+  "number": "new YouTube subscribers per 1,000 new views (13 subscribers on 17,273 views at the start), and views on the five stories against 100 for an ad",
+  "check_on": "2027-01-12",
+  "undo": "Put 'Tap our name to listen free' back in make_reel.py, the old end line in make_clip_hook.py, take the bell line out of yt_short.py and rock_short.py, and remove the five morning entries from social/queue.json."
+ },
+ {
+  "date": "2026-12-29",
   "change": "New weekly post type, 'by the numbers': one true count from our own checked tour dates. First: Testament, 56 shows in 89 days (was 40 in 61, which left out the April-May dates), Jan 11 morning (replaces a plain 'press play' ad for Kreator).",
   "why": "A competitor's city and band rankings give people something to repeat. Turned down: several automatic articles a day, genre rankings, and city rankings (our list is complete only in Arizona, so they would be unfair).",
   "number": "views per post against that week's plain band ads",
