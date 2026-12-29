@@ -1,0 +1,25 @@
+{
+ "2026-12-29 22:05Z": {
+  "why": "layout ran under the apps' buttons",
+  "result": {
+   "youtube": "removed l1WDWGGThUI",
+   "facebook": "removed 1398140135651534",
+   "instagram": "NOT removed: HTTP 400 (#10) Insufficient permissions to access this data",
+   "threads": "NOT removed: HTTP 403 Application does not have permission for this action",
+   "bluesky": "removed 3n5tlt5oshc2r"
+  },
+  "old": {
+   "key": "news|2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-",
+   "title": "Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August",
+   "page": "rock/news/2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-.html",
+   "youtube": "https://youtube.com/shorts/l1WDWGGThUI",
+   "threads": "https://www.threads.com/@heavymusix/post/DhjCPiHByPx",
+   "instagram": "https://www.instagram.com/reel/DhjCcvGh-W0/",
+   "facebook": "https://www.facebook.com/reel/1398140135651534",
+   "facebook_link_comment": true,
+   "bluesky": "https://bsky.app/profile/heavymusix.com/post/3n5tlt5oshc2r",
+   "what": "ROCK: Rock news: Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in…",
+   "site_link": "https://heavymusix.com/rock/news/2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-.html?utm_source=facebook&utm_medium=social&utm_campaign=autopost"
+  }
+ }
+}
