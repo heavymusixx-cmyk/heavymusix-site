@@ -1,37 +1,38 @@
 {
  "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "by_type": {
   "band": {
-   "sent": 24,
-   "replied": 1,
+   "sent": 30,
+   "replied": 2,
    "shared_or_tagged": 2,
-   "bounced": 1,
-   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26 (Heavy's Instagram note). 1 bounce: Symphony X mail@symphonyx.com (550, Dec 28), band in retry."
+   "bounced": 3,
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address)."
   },
   "media": {
-   "sent": 27,
+   "sent": 30,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
    "bounced": 2,
-   "auto_reply": 1
+   "auto_reply": 2,
+   "creators_lane": "1 sent (Metal Guy Reacts, Dec 29), 0 replies"
   },
   "festival": {
-   "sent": 2,
-   "replied": 0,
-   "shared_or_tagged": 0,
-   "listed_us": 0,
-   "bounced": 0,
-   "auto_reply": 0
-  },
-  "venue": {
    "sent": 6,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
    "bounced": 0,
-   "auto_reply": 2
+   "auto_reply": 1
+  },
+  "venue": {
+   "sent": 8,
+   "replied": 0,
+   "shared_or_tagged": 0,
+   "listed_us": 0,
+   "bounced": 0,
+   "auto_reply": 3
   },
   "gym/community": {
    "sent": 2,
@@ -42,7 +43,7 @@
    "auto_reply": 0
   },
   "label_press_lists": {
-   "asked": "see social manager HMX/Press lists",
+   "asked": "3 more Dec 29 (Adrenaline PR, SRO PR, earMUSIC rock); total listed us 3",
    "listed_us": 3,
    "note": "MNRK Heavy, eOne and Atom Splitter PR added us to their press lists (Dec 20-23); Atom Splitter releases became 2 stories."
   },
@@ -59,25 +60,25 @@
    "bounced": 1
   },
   "band: label or management address": {
-   "sent": 9,
-   "replied": 0,
+   "sent": 15,
+   "replied": 1,
    "shared_or_tagged": 0,
-   "bounced": 0
+   "bounced": 2
   },
   "media: city show page for their readers + credit-and-link offer": {
-   "sent": 27,
+   "sent": 30,
    "replied": 0,
    "listed_us": 0,
    "bounced": 2,
    "note": "no real replies yet; holiday week, student papers and many editors away to Jan 11"
   },
   "venue: their shows on our free city page, share or tag": {
-   "sent": 6,
+   "sent": 8,
    "replied": 0,
    "shared_or_tagged": 0
   },
   "festival: free hear-the-bands page": {
-   "sent": 2,
+   "sent": 6,
    "replied": 0,
    "shared_or_tagged": 0
   },
@@ -87,10 +88,17 @@
   }
  },
  "first_signals": [
+  "2026-12-29: band notes passed 20 sends (30). Own address: 15 sent, 2 shares. Label/management/booking: 15 sent, 0 shares, 1 polite reply, 2 dead addresses. Change: when a band publishes both, write to its own address first (band_notes.json note). Number: shares per 10 band notes, check Jan 12, 2027.",
   "2026-12-27: both band shares so far came from bands reached at their OWN address (2 of 13); label and management addresses: 0 of 6, all sent Dec 25-27, too early to judge. Compare at 20+ sends each; if it holds, put own addresses first.",
   "2026-12-27: media 0 real replies from 25 notes in the Christmas week; 2 bounced (Ghost Cult, Lambgoat). Judge after Jan 11 when editors are back, not before."
  ],
  "log": [
+  {
+   "date": "2026-12-29",
+   "checked": "19 outreach emails in 24h (6 band notes incl. 1 bounce, 4 media incl. 1 creator, 4 festivals, 2 venues, 3 label press-list requests) plus 3 insurance replies/follow-ups; Heavy's own attorney inquiry (sent from his phone, not a robot) not audited",
+   "found": "facts, links, asks, sources and the email template right on all 18 robot outreach notes; nobody written twice; no domain twice in 7 days. Faults: (1) Diamond Head's management inbox answered with a dead-address auto-reply and the log said 'do not send again'; (2) band notes 5 of 8 with the rock lane never used since it started Dec 28, and the shortfall alarm counted the bounce as a sent note so it stayed quiet; (3) venues 1-2 of 3 four days running because 10 no-email venues stayed at the top of venue_queue; (4) the insurance reply to Blake and follow-ups to ProInsGroup and Risk Specialty went out without the template pictures or plain text. Insurance: Blake handed the quote to Insurify (an agent will call or email); Risk Specialty Group says it only insures architects and engineers (not a fit); ProInsGroup no answer. No label or PR releases in 2 days (holiday week).",
+   "fixed": "Diamond Head marked bounced and put in retry with Adam Parsons' new address; Symphony X logged as replied; 10 dead-end venues moved to venue_no_email (retry after 30 days) with the rule written into the venue pace; band_notes note: rock lane is part of the 8 and own address first; email_template.html: business replies carry the pictures too; scripts/outreach_check.py: shortfall counts delivered notes, flags an unused rock lane and dead-end venues left in the queue."
+  },
   {
    "date": "2026-12-28",
    "checked": "12 outreach emails (5 band notes, 3 media incl. HM Magazine in the Christian lane, 3 venues, 1 festival) plus the 3 insurance quote requests of Dec 27",
@@ -111,8 +119,8 @@
    "number": "replies and links per 10 media notes",
    "check": "2027-01-18",
    "so_far": {
-    "show": "Bark at the News, HM Magazine (Dec 28): 0 replies yet",
-    "offer": "Unforgettable Concerts (Dec 28): 0 replies yet"
+    "show": "Bark at the News, HM Magazine (Dec 28): 0 replies yet; Toilet ov Hell, Riff Relevant (Dec 29): 0 replies (Riff Relevant auto-reply)",
+    "offer": "Unforgettable Concerts (Dec 28): 0 replies yet; Forgotten Scroll, Metal Guy Reacts (Dec 29): 0 replies"
    }
   }
  ]

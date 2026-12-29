@@ -111,7 +111,9 @@ def main():
     unwritten = sum(1 for f in os.listdir(os.path.join(ROOT, "bands")) if f.endswith(".html") and f[:-5] not in _done) \
         if os.path.isdir(os.path.join(ROOT, "bands")) else 0
     for d in sorted({r[0] for r in rows if r[0] >= (today - datetime.timedelta(days=3)).isoformat()}):
-        n = per.get((d, "band"), 0)
+        # Delivered notes only (outreach auditor, Dec 29, 2026: 5 band notes plus 1 bounce counted as 6, so the
+        # 5-of-8 day slipped under the alarm).
+        n = sum(1 for e in bn.get("sent", []) if e.get("date") == d and e.get("status") != "bounced")
         # Measured against bands still unwritten, not only 'retry' (auditor, Dec 29, 2026: 'retry' held 4 bands with no
         # address for days, which kept this alarm on while 170+ band pages were still waiting for a first note).
         if n < LIMITS["band"] - 2 and (bn.get("retry") or unwritten):
@@ -124,6 +126,24 @@ def main():
             notes.append(f"{d}: {per.get((d, 'media'), 0)} of 4 media notes with {len(mo['targets'])} targets on file")
         if ran and d >= "2026-12-28" and per.get((d, "festival"), 0) < LIMITS["festival"] and len(mo.get("festival_queue", [])) > 5:
             notes.append(f"{d}: {per.get((d, 'festival'), 0)} of 4 festival notes with {len(mo['festival_queue'])} festivals queued")
+
+    # Rock lane (CLAUDE.md, Dec 28, 2026: up to 2 of the 8 band notes go to a rock band). Outreach auditor, Dec 29, 2026:
+    # the lane was never used on Dec 28 or 29 while 100+ rock band pages waited and the metal notes stopped at 5.
+    rock_dir = os.path.join(ROOT, "rock", "bands")
+    if os.path.isdir(rock_dir):
+        rock_pages = sum(1 for f in os.listdir(rock_dir) if f.endswith(".html"))
+        recent = [str(today - datetime.timedelta(days=i)) for i in range(0, 2)]
+        ran = [d for d in recent if any(e.get("date") == d for e in bn.get("sent", []))]
+        rock = [e for e in bn.get("sent", []) if e.get("side") == "rock" and e.get("date") in recent]
+        if len(ran) == 2 and not rock and rock_pages > 10:
+            notes.append(f"rock lane unused on {', '.join(sorted(ran))} with {rock_pages} rock band pages (up to 2 rock notes a day)")
+
+    # Venues already found to have no published email must leave venue_queue (outreach auditor, Dec 29, 2026: 12 such
+    # venues sat at the top of the queue and each run spent its 10 tries on them again, so only 1-2 of 3 went out).
+    qn = mo.get("queue_notes", {})
+    clogged = [v for v in mo.get("venue_queue", []) if any(k.split(" | ")[0] == v.split(" | ")[0] and "no published" in str(t).lower() for k, t in qn.items())]
+    if clogged:
+        notes.append(f"{len(clogged)} venues with no published email still in venue_queue (move them to venue_no_email): {', '.join(c.split(' | ')[0] for c in clogged[:5])}")
 
     # Stay with the festivals (Heavy, Dec 28, 2026): follow-ups on time, never more than 3 emails without an answer.
     for e in mo.get("sent", []):

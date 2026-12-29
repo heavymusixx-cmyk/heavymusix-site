@@ -623,7 +623,7 @@
    "type": "venue",
    "contact": "find each venue's own published contact",
    "angle": "VENUE PLUG, WORLDWIDE (Heavy, Dec 26, 2026: 'That's all venues world wide right?'): up to 3 venues a day on top of the 4 media notes, working down venue_queue in this file: two venues outside the US, then one in the US or Canada. Show them their shows on our free city page (?ref=<venue>), ask for a share or tag, share theirs back. Write in English, short and simple; for a non-English country add one friendly line in their language only if you are sure it is right.",
-   "notes": "One note per venue or owner, ever, plus one follow-up. Only a contact the venue publishes itself. Arenas and stadiums run by big promoters: skip, clubs share more. Never invite a venue to play our radio out loud (YouTube terms: personal use only); bring that back when we have our own licensed stream. Remove a venue from venue_queue when written to or ruled out. USE THE 3 (outreach auditor, Dec 27, 2026): Dec 26 sent 1 venue and Dec 27 sent 2 with 89 queued. A venue with no published email goes in queue_notes and the next one is tried, until 3 are sent or 10 are tried. Same for festivals (2 a day, festival_queue). Search first (WebSearch '<venue> contact email'), then WebFetch the result link."
+   "notes": "One note per venue or owner, ever, plus one follow-up. Only a contact the venue publishes itself. Arenas and stadiums run by big promoters: skip, clubs share more. Never invite a venue to play our radio out loud (YouTube terms: personal use only); bring that back when we have our own licensed stream. Remove a venue from venue_queue when written to or ruled out. USE THE 3 (outreach auditor, Dec 27, 2026): Dec 26 sent 1 venue and Dec 27 sent 2 with 89 queued. A venue with no published email goes in queue_notes and the next one is tried, until 3 are sent or 10 are tried. Then take it OUT of venue_queue into venue_no_email ({venue, why, moved, retry_after = 30 days later}) the same run (outreach auditor, Dec 29, 2026: 10 dead-end venues sat at the top of the queue and ate each run's tries, so only 1-2 of 3 went out four days running; scripts/outreach_check.py flags it). Same for festivals (2 a day, festival_queue). Search first (WebSearch '<venue> contact email'), then WebFetch the result link."
   },
   {
    "outlet": "Christian metal media (lane)",
@@ -856,18 +856,10 @@
   }
  ],
  "venue_queue": [
-  "Barba Negra | Budapest, Hungary | 6 shows",
-  "Slay | Glasgow, UK | 6 shows",
-  "Come and Take It Live | Austin, TX | 8 shows",
   "AFAS Live | Amsterdam, Netherlands | 5 shows",
   "3Arena | Dublin, Ireland | 4 shows",
-  "Summit Music Hall | Denver, CO | 6 shows",
-  "Filmstudion | Gothenburg, Sweden | 4 shows",
   "Rockhal | Esch-sur-Alzette, Luxembourg | 4 shows",
-  "The Usual Place | Las Vegas, NV | 5 shows",
-  "John Dee | Oslo, Norway | 4 shows",
   "Hellfest | Clisson, France | 4 shows",
-  "Gagarin 205 | Athens, Greece | 3 shows",
   "Irving Plaza | New York, NY | 5 shows",
   "La Riviera | Madrid, Spain | 3 shows",
   "Sagres Campo Pequeno | Lisbon, Portugal | 3 shows",
@@ -876,7 +868,6 @@
   "Stadthalle | Vienna, Austria | 3 shows",
   "Arizona Financial Theatre | Phoenix, AZ | 5 shows",
   "Große Freiheit 36 | Hamburg, Germany | 5 shows",
-  "Saint Vitus | Brooklyn, NY | 4 shows",
   "Forest National | Brussels, Belgium | 3 shows",
   "K.B. Hallen | Copenhagen, Denmark | 3 shows",
   "The Belasco | Los Angeles, CA | 4 shows",
@@ -885,7 +876,6 @@
   "Hollywood Palladium | Los Angeles, CA | 4 shows",
   "TivoliVredenburg | Utrecht, Netherlands | 3 shows",
   "The Academy | Dublin, Ireland | 3 shows",
-  "Baltimore Soundstage | Baltimore, MD | 4 shows",
   "Fållan | Stockholm, Sweden | 3 shows",
   "Zenith | Munich, Germany | 5 shows",
   "Truliant Amphitheater | Charlotte, NC | 4 shows",
@@ -1003,6 +993,68 @@
    "start": "when heavymusix.com/rock is live and lists its rock shows",
    "status": "ready",
    "ready": "2026-12-28: heavymusix.com/rock is live with its shows. Counts inside the 3 venue notes a day; link the rock city page and check the show dates first."
+  }
+ ],
+ "venue_no_email": [
+  {
+   "venue": "Barba Negra | Budapest, Hungary | 6 shows",
+   "why": "Dec 27 and Dec 28: no published email found (only ticket and directory sites); skip until one turns up",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Slay | Glasgow, UK | 6 shows",
+   "why": "Dec 27 and Dec 28: no published email found",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Come and Take It Live | Austin, TX | 8 shows",
+   "why": "Dec 27: no published email found (not retried Dec 28)",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Summit Music Hall | Denver, CO | 6 shows",
+   "why": "Dec 28: no published email found (ticket sites only)",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Filmstudion | Gothenburg, Sweden | 4 shows",
+   "why": "Dec 28: no published email found",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "The Usual Place | Las Vegas, NV | 5 shows",
+   "why": "Dec 28: no published email found",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "John Dee | Oslo, Norway | 4 shows",
+   "why": "Dec 29: no published email found (Live Nation run)",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Gagarin 205 | Athens, Greece | 3 shows",
+   "why": "Dec 29: no published email found",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Saint Vitus | Brooklyn, NY | 4 shows",
+   "why": "Dec 29: no published email found",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "Baltimore Soundstage | Baltimore, MD | 4 shows",
+   "why": "Dec 29: no published email found (ticket and directory sites only)",
+   "moved": "2026-12-29",
+   "retry_after": "2027-01-28"
   }
  ]
 }
