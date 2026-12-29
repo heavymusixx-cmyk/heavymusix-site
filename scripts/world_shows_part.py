@@ -61,6 +61,11 @@ def _w_like(a, b, city):
     return bool(a and b) and (a in b or b in a or a[:6] == b[:6])
 
 
+def _w_band(x):
+    """A band's name for matching: "Brutal Bash 3: Nuclear Remains" is Nuclear Remains (Dec 29, 2026: listed twice on one bill)."""
+    return x.split(": ", 1)[-1].strip().lower()
+
+
 def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     p, bill = world_place(city_txt), clean_bill(bill)
     if not p or not bill or _nh(venue) in NOT_FEST or d < TODAY.isoformat():
@@ -76,7 +81,7 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     old = _w_seen.get(k) if venue else None
     mine = [x.strip() for x in bill.split(",") if x.strip()]
     if not old:
-        old = next((r for r in _w_day.get(k[:3], []) if {x.strip().lower() for x in r["bands"].split(",")} & {x.lower() for x in mine}), None)
+        old = next((r for r in _w_day.get(k[:3], []) if {_w_band(x) for x in r["bands"].split(",")} & {_w_band(x) for x in mine}), None)
         if old and venue and old["venue"] and not _w_like(old["venue"], venue, name):
             print(f"NOTE: {d} {city_txt}: {bill[:40]} is listed at both {old['venue']} and {venue}; shown once, check the club")
     if old:
@@ -84,7 +89,7 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
         first, second = (mine, theirs) if len(mine) > len(theirs) else (theirs, mine)   # the fuller bill's order wins
         full = []
         for x in first + second:
-            if x.lower() not in {y.lower() for y in full}:
+            if _w_band(x) not in {_w_band(y) for y in full}:
                 full.append(x)
         if len(full) > 1:
             old["band"] = ""
@@ -95,10 +100,10 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
             _w_seen.setdefault(k, old)
         # The full bill can link two rows that shared no band before (Testament's date and Meshuggah's, then the tour's
         # own row): fold the leftover one in too (Dec 29, 2026).
-        have = {x.lower() for x in full}
-        for r in [r for r in _w_day.get(k[:3], []) if r is not old and {x.strip().lower() for x in r["bands"].split(",")} & have]:
+        have = {_w_band(x) for x in full}
+        for r in [r for r in _w_day.get(k[:3], []) if r is not old and {_w_band(x) for x in r["bands"].split(",")} & have]:
             for x in (x.strip() for x in r["bands"].split(",")):
-                if x and x.lower() not in {y.lower() for y in full}:
+                if x and _w_band(x) not in {_w_band(y) for y in full}:
                     full.append(x)
             old["bands"], old["band"] = ", ".join(full), "" if len(full) > 1 else old["band"]
             old["venue"], old["age"] = old["venue"] or r["venue"], old["age"] or r["age"]

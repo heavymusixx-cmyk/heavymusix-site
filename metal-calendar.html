@@ -51,7 +51,7 @@
 .cal-m{padding:0 !important;margin:0 0 2.4rem;max-width:760px;background:none !important;border:0 !important}.cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
 .cal-h{text-align:center;font-size:.85rem;padding:4px 0}.cal-d{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;border:1px solid var(--edge);background:#0a090b;color:var(--bone);font:600 16px "Archivo",sans-serif;padding:3px 0;margin:0}
 .cal-p{opacity:.45}.cal-on{background:var(--blood);color:#fff;border-color:var(--blood);cursor:pointer}.cal-on small{font-size:11px;line-height:1.2;color:#fff}.cal-on[aria-expanded=true]{outline:2px solid var(--bone);outline-offset:-2px}
-.cal-i ul{list-style:none;margin:0;padding:0}.cal-i li{display:flex;gap:14px;padding:.6rem 0;border-bottom:1px solid var(--edge)}.cal-w{flex:0 0 3.6rem;font-weight:700}.cal-v{display:block}.cal-more{min-height:44px;margin:.8rem 0 0}.cal-t{margin:1rem 0 .2rem;font-weight:700}.cal-f{margin:.8rem 0 0}</style>
+.cal-i ul{list-style:none;margin:0;padding:0}.cal-i li{display:flex;gap:14px;padding:.6rem 0;border-bottom:1px solid var(--edge)}.cal-w{flex:0 0 4rem;font-weight:700;white-space:nowrap}.cal-v{display:block}.cal-more{min-height:44px;margin:.8rem 0 0}.cal-t{margin:1rem 0 .2rem;font-weight:700}.cal-f{margin:.8rem 0 0}</style>
 <section class="hero"><div class="wrap">
   <p class="kicker">For clubs, promoters, agents and bands</p>
   <h1>Is that night taken?</h1>
@@ -118,8 +118,9 @@
         }
         g.appendChild(b);
       }
-      sec.appendChild(h); sec.appendChild(g); sec.appendChild(info); if (month.length) all(info, month, g, 0);
+      sec.appendChild(h); sec.appendChild(g); if (month.length) all(info, month, g, 0);
       if (wk > wk0) sec.appendChild(el("p", "cal-f", free.length ? (full ? "Weekend nights with no metal show on our list: " : "Weekend nights with nothing on our list yet: ") + free.join(", ") : "Every Friday and Saturday left this month has a metal show on our list."));
+      sec.appendChild(info);
       out.appendChild(sec);
     }
     var c = Object.keys(near).length;
