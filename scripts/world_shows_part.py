@@ -39,14 +39,20 @@ def w_slug(s):
 W_ROWS, _w_seen = [], {}
 
 
+def _w_plain(s):
+    """No accents, lower case: "Zénith" and "Zenith", "Düsseldorf" and "Dusseldorf" are one place."""
+    import unicodedata
+    return unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower() or (s or "").lower()
+
+
 _w_day = {}
 
 
 def _w_club(venue, city):
     """The club's name for matching: no "The", no "(with ...)" or festival note, no city at the end. Room notes stay."""
-    v = re.sub(r"\s*\((?![^)]*(?:stairs|room|stage|patio|outdoor|indoor|lounge|bar))[^)]*\)", "", (venue or "").lower()).strip()
+    v = re.sub(r"\s*\((?![^)]*(?:stairs|room|stage|patio|outdoor|indoor|lounge|bar))[^)]*\)", "", _w_plain(venue)).strip()
     v = re.sub(r"^the\s+|[^\w]+", "", v)
-    c = re.sub(r"[^\w]+", "", city.lower())
+    c = re.sub(r"[^\w]+", "", _w_plain(city))
     return v[:-len(c)] if v.endswith(c) and len(v) > len(c) + 4 else v
 
 
@@ -66,7 +72,7 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     # Phoenix listed Ladrones and Polyphia's Feb 5 bill twice).
     # "House of Blues" and "House of Blues Dallas" are one club, and a band plays a city once a night, so two rows that
     # share a band are one show too (Dec 29, 2026: Clutch's Dallas date and Judas Priest's Las Vegas date were listed twice).
-    k = (d, name.lower(), region, _w_club(venue, name))
+    k = (d, _w_plain(name), region if region else country, _w_club(venue, name))
     old = _w_seen.get(k) if venue else None
     mine = [x.strip() for x in bill.split(",") if x.strip()]
     if not old:
@@ -87,6 +93,19 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
         old["age"] = old["age"] or age
         if venue:
             _w_seen.setdefault(k, old)
+        # The full bill can link two rows that shared no band before (Testament's date and Meshuggah's, then the tour's
+        # own row): fold the leftover one in too (Dec 29, 2026).
+        have = {x.lower() for x in full}
+        for r in [r for r in _w_day.get(k[:3], []) if r is not old and {x.strip().lower() for x in r["bands"].split(",")} & have]:
+            for x in (x.strip() for x in r["bands"].split(",")):
+                if x and x.lower() not in {y.lower() for y in full}:
+                    full.append(x)
+            old["bands"], old["band"] = ", ".join(full), "" if len(full) > 1 else old["band"]
+            old["venue"], old["age"] = old["venue"] or r["venue"], old["age"] or r["age"]
+            W_ROWS[:] = [x for x in W_ROWS if x is not r]
+            _w_day[k[:3]].remove(r)
+            for kk in [kk for kk, v in _w_seen.items() if v is r]:
+                _w_seen[kk] = old
         return
     W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
                    "key": w_slug(name + ("-" + region if region else "") + ("" if region else "-" + country)),

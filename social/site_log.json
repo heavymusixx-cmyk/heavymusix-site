@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "changed": "Four more double listings folded into one show (accents: Zenith/Zénith, Düsseldorf/Dusseldorf; and half-listings linked only by the full bill): 1,386 to 1,382 shows, no band lost. The health check now flags any band listed twice in a city on one night. The band pages task re-checks 25 bands every run instead of stopping when nothing is overdue.",
+  "why": "The show count has to be true before anyone can rely on it.",
+  "undo": "Revert this commit (scripts/world_shows_part.py, CLAUDE.md)."
+ },
+ {
+  "date": "2026-12-29",
   "changed": [
    "City shows no longer count one show twice: scripts/world_shows_part.py joins rows for the same city and night when the club is the same under two spellings or a band is on both. 1,408 shows became 1,386; no band lost a date."
   ],
