@@ -2,6 +2,14 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "Email reports to Heavy are off except the Sunday end-of-week report (CLAUDE.md, email template note, task instructions). Urgent items come as a short phone alert."
+  ],
+  "why": "Heavy: 'Remove all other email reports'.",
+  "undo": "git revert this commit and put the email step back in the tasks."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Three news stories whose headlines changed on Dec 28 had dead old links; the old addresses now forward to the stories.",
    "scripts/build_pages.py forwards any story whose headline changes, by itself (news/moved.json); scripts/side_test.py skips forwarding pages.",
    "New second look on every fix (social/fix_reviews.json), one end-of-week report instead of daily auditor notes, cancelled runs count as failures (CLAUDE.md)."
