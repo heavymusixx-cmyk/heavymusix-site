@@ -674,6 +674,13 @@ try:
             _rk.append(f"the rock radio charts file could not be read ({_e})")
     elif _dr.get("picks_done"):
         _rk.append("the rock picks are in but the playlist was never built (run rock-playlist.yml)")
+    # The rock page and the Metal | Rock switch (live Dec 28, 2026)
+    _rp = open("rock.html", encoding="utf-8").read() if os.path.exists("rock.html") else ""
+    if not _rp or "radio.js" in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
+        _rk.append("rock.html is missing, loads the metal radio, or its song list is short (scripts/rock_part.py, show/rock_playlist.json)")
+    _nosw = [f for f in glob.glob("*.html") + glob.glob("bands/*.html") + glob.glob("news/*.html") if 'class="wip"' in (_h := open(f, encoding="utf-8").read()) and "sideswitch" not in _h]
+    if _nosw:
+        _rk.append(f"{len(_nosw)} page(s) without the Metal | Rock switch: " + ", ".join(_nosw[:5]))
     # (c) Held pages stay off the site until Heavy says go
     _held = [f for f in ("royalty-check.html", "band-welcome.html", "band-form-help.html") if os.path.exists(f)]
     if _held:

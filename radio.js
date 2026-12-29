@@ -601,6 +601,18 @@
     a.href = 'bands/' + bk + '.html'; a.hidden = false;
     a.textContent = 'Who\u2019s this?'; a.setAttribute('aria-label', 'Who\u2019s this? Open the page for ' + (BANDS[bk].name || 'this band'));
   }
+  /* More in the scroll on computers (Heavy, Dec 28, 2026: "should we add anything more"): the top metal story and today's
+     shows after Up next. Built daily into show/scroll.json; phones keep the song and the next one only. */
+  var SCROLL = null, wideBar = window.matchMedia ? matchMedia('(min-width: 1000px)') : {matches: false};
+  if (!POPOUT && wideBar.matches) fetch('/show/scroll.json', {cache: 'no-cache'}).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+    .then(function(d){ SCROLL = d; refreshNow(); }).catch(function(){});
+  function scrollExtra(copy){
+    if (!SCROLL || !wideBar.matches) return '';
+    var d = new Date(), day = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    var s = (SCROLL.shows || {})[day], n = SCROLL.news;
+    return (n ? '<span class="tick-next tick-x"><span class="tick-label">Metal news</span> <a href="' + esc(n.u) + '"' + (copy ? ' tabindex="-1"' : '') + '>' + esc(n.t) + '</a></span>' : '') +
+      (s && s.length ? '<span class="tick-next tick-x"><span class="tick-label">Playing today</span> ' + esc(s.join(' \u00b7 ')) + '</span>' : '');
+  }
   function setTicker(text, next, live, bk){
     setWho(bk);
     var on = document.getElementById('onair-now'), onx = document.getElementById('onair-next');   // home page on-air box (Dec 2, 2026)
@@ -616,7 +628,7 @@
     var line = function(copy){
       return '<button type="button" class="tick-live"' + (copy ? ' tabindex="-1"' : '') + ' aria-label="' + esc(hint) + '">' +
         '<span class="tick-label">Now playing</span> ' + esc(text) + '</button>' +
-        (next ? '<span class="tick-next"><span class="tick-label">Up next</span> ' + esc(next) + '</span>' : '');
+        (next ? '<span class="tick-next"><span class="tick-label">Up next</span> ' + esc(next) + '</span>' : '') + scrollExtra(copy);
     };
     parts[0].innerHTML = line(false); parts[1].innerHTML = line(true);
     tk.hidden = false;
@@ -674,6 +686,7 @@
       setTimeout(syncActs, 300); setTimeout(syncActs, 1500);
       return;
     }
+    if (e.target.closest('.tick-x a')) return;   // a story in the scroll opens the story, it doesn't start the radio
     var lv = e.target.closest('#hmx-now .hmx-tick, [data-playradio]');
     if (lv && !(mode && player)) gcEvent('play-tap/' + (lv.closest('#hmx-now') ? 'scroll' : lv.closest('nav.main') ? 'menu' : 'button'));   // a tap anywhere on the scroll plays the radio (or shows the player)
     if (lv){
@@ -1159,6 +1172,7 @@
     if (!a || !a.href || a.target === '_blank' || a.hasAttribute('download')) return false;
     var u = new URL(a.href, location.href);
     if (u.origin !== location.origin) return false;
+    if (/^\/rock(\.html|\/|$)/.test(u.pathname)) return false;   // the rock side is its own page with its own player: metal and rock never mix (Dec 28, 2026)
     if (u.pathname === location.pathname && u.search === location.search && u.hash) return false;
     return /(\.html|\/)$/.test(u.pathname);
   }

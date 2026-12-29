@@ -2,6 +2,17 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "rock.html (new, built by scripts/rock_part.py every rebuild): HeavyMusix Rock page with the 24/7 hard rock playlist, its own player and song scroll, rock and crossover shows and news.",
+   "Metal | Rock switch on the first line of every page (the design Heavy approved Dec 28).",
+   "Now-playing scroll on computers also shows the top metal story and today's metal shows (show/scroll.json).",
+   "All of it follows the 11 skins."
+  ],
+  "why": "Heavy: \"Like to see if we can add Metal and Rock so people know we offer both\", \"even cross over\", \"should we add anything more\", \"Should work for all the skins\". The rock playlist and YouTube channel are live, which the switch waited for.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "show/bands.json: After The Burial's six 2027 festival dates named days no festival has announced; now each festival's first day with 'festival <dates>, day not announced' and two sources (band calendar listing + festival lineup).",
    "show/bands.json: Alkaloid bio no longer says 'from Bavaria' (only 'Germany', founded 2013, is confirmed by label and band); Aggression bio no longer presents the Viocracy-era lineup as the current one.",
    "news.js: three headlines (Cannibal Corpse fall tour, Hellsinki first wave, Metal & Beer Fest Philly) no longer name blocked bands; old story pages removed (their URLs change with the title).",

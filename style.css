@@ -1566,3 +1566,10 @@ h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"
 .bandposter .nextshow a{display:inline-block;min-height:24px;padding:4px 0;color:var(--bone);text-underline-offset:3px}
 #hmx-now .hmx-tick .tick-move{flex:none}   /* the moving song line keeps its full width (Dec 28, 2026) */
 #hmx-now .hmx-tick .tick-text{box-sizing:border-box}
+
+/* Metal | Rock switch (Heavy, Dec 28, 2026: approved design). First line of every page; rock.html carries its own copy. */
+.sideswitch{display:flex;justify-content:center;background:#050506;border-bottom:1px solid #26252a}
+.sideswitch a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 26px;font:700 13px/1 var(--text);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:#a39f95;border-bottom:3px solid transparent}
+.sideswitch a:hover,.sideswitch a:focus-visible{color:#fff}.sideswitch a[aria-current]{color:var(--bone);border-bottom-color:var(--blood-text)}
+@media(max-width:600px){.sideswitch a{flex:1 1 0}}
+#hmx-now .tick-x a{color:var(--bone);text-decoration:none}#hmx-now .tick-x a:hover,#hmx-now .tick-x a:focus-visible{text-decoration:underline}

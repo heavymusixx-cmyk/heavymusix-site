@@ -23,6 +23,7 @@ import argparse, datetime as dt, json, os, random, re, sys, time, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DRAFT = os.path.join(ROOT, "social", "rock_playlist_draft.json")
+SITE_LIST = os.path.join(ROOT, "show", "rock_playlist.json")
 LOG = os.path.join(ROOT, "social", "rock_playlist_log.json")
 TOKEN = os.path.join(HERE, "rock_token.json")
 NAME = "HeavyMusix Rock: 24/7 Hard Rock Playlist"
@@ -338,6 +339,16 @@ def build_and_shuffle(yt, d, target, run, a, today):
     run["songs_on_it"] = len(final)
     run["by_heavy"] = len(by_hand)
     run["problems"] = self_check(final, target, by_hand, run["added"] >= a.max_adds)
+
+    known = {e["videoId"]: e for e in target}
+    songs = []   # what heavymusix.com/rock plays, in this exact order
+    for it in sorted(final, key=lambda x: x["snippet"]["position"]):
+        sn, v = it["snippet"], it["snippet"]["resourceId"]["videoId"]
+        name = known[v]["band"] if v in known else re.sub(r"( - Topic|VEVO)$", "", sn.get("videoOwnerChannelTitle", "")).strip()
+        title = known[v]["song"] if v in known else re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", sn["title"]).strip()
+        songs.append({"v": v, "n": name, "t": title})
+    with open(SITE_LIST, "w", encoding="utf-8") as f:
+        json.dump({"updated": today, "playlist": pid, "songs": songs}, f, indent=0, ensure_ascii=False)
     d["now_playing"] = [it["snippet"]["title"] + " / " + re.sub(r" - Topic$", "", it["snippet"].get("videoOwnerChannelTitle", ""))
                         for it in sorted(final, key=lambda x: x["snippet"]["position"])]
 

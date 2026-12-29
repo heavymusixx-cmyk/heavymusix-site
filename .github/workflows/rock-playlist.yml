@@ -40,7 +40,7 @@ jobs:
         run: |
           rm -f rotator/rock_token.json
           git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
-          git add social/rock_playlist_draft.json social/rock_playlist_log.json
+          git add social/rock_playlist_draft.json social/rock_playlist_log.json show/rock_playlist.json
           git diff --cached --quiet && exit 0
           git commit -m "Rock playlist: daily update"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
