@@ -687,10 +687,11 @@
    "song": "(Don't Fear) The Reaper",
    "radio_plays_2014": 99,
    "score": 0.864,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "often read as a suicide song; the writer says it is about eternal love",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Heavy, Dec 28, 2026: keep. The writer says it is about love lasting after death",
+   "heavy_keep": true,
+   "tempo": "slow"
   },
   {
    "band": "Free",
