@@ -281,6 +281,11 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     p.stdin.close()
     if p.wait() != 0:
         raise SystemExit("ffmpeg failed")
+    import video_check   # Dec 29, 2026: a clip with words where the apps put their buttons is never posted
+    bad = video_check.problems(out)
+    if bad:
+        os.remove(out)
+        raise RuntimeError("video check failed: " + "; ".join(bad[:3]))
     return out
 
 

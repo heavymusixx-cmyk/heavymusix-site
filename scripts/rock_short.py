@@ -148,7 +148,20 @@ def main():
     raw = os.environ.get("YT_ROCK_TOKEN", "").strip()
     if not raw:
         sys.exit("No YT_ROCK_TOKEN: the rock channel is not signed in.")
-    credit = make(x, "/tmp/rock-short.mp4")
+    skipped = {}
+    for _ in range(3):   # a clip that fails the video check is not posted; the next story gets its turn
+        try:
+            credit = make(x, "/tmp/rock-short.mp4"); break
+        except subprocess.CalledProcessError:
+            print("Not posted, the clip failed its check:", x["title"])
+            skipped["0000-" + x["key"]] = {"key": x["key"], "title": ""}
+            x = pick(TODAY, {**done, **skipped})
+            if not x:
+                break
+    else:
+        x = None
+    if not x:
+        sys.exit("No rock clip passed the video check today.")
     json.dump(social_item(x, credit), open("social/rock_today.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     pid = json.load(open("social/rock_playlist_draft.json", encoding="utf-8"))["playlist_id"] if "playlist_id" in json.load(open("social/rock_playlist_draft.json", encoding="utf-8")) else ""
     utm = "?utm_source=youtube&utm_medium=short&utm_campaign=rockshort"

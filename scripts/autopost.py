@@ -118,8 +118,9 @@ def image_ok(u):
 img = vid = None
 try:
     import ig_card
-    card_path = f"social/cards/{key}.jpg"
-    reel_path = f"social/cards/{key}.mp4"
+    # CARD_SUFFIX: a redone post gets a new file name, because the old video's address stays cached for minutes (Dec 29, 2026)
+    card_path = f"social/cards/{key}{os.getenv('CARD_SUFFIX', '')}.jpg"
+    reel_path = f"social/cards/{key}{os.getenv('CARD_SUFFIX', '')}.mp4"
     # A finished promo video named in the queue (owner, Dec 19, 2026: "I am ok with you creating videos like V9 and
     # posting") is posted instead of the daily reel; its music credit comes from the queue entry.
     if item.get("video") and os.path.exists(item["video"]) and not os.path.exists(reel_path):
