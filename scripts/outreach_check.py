@@ -19,7 +19,7 @@ import collections, datetime, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FREE = {"gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "icloud.com", "aol.com",
         "protonmail.com", "proton.me", "gmx.de", "gmx.net", "web.de", "live.com", "msn.com", "mail.com"}
-LIMITS = {"band": 8, "media": 4, "venue": 3, "festival": 2, "community": 99}
+LIMITS = {"band": 8, "media": 4, "venue": 3, "festival": 2, "community": 99, "label": 3}
 SOURCE_FROM = "2026-12-24"  # older rows were logged before "source" was required
 
 
@@ -56,6 +56,15 @@ def main():
     for e in mo.get("sent", []):
         rows.append((e.get("date", ""), kind(e), e.get("outlet", ""), (e.get("to") or "").strip().lower(),
                      e.get("to_type") or "", e.get("source") or "", e.get("status") or "sent", "email"))
+
+    # Labels and press lists (Dec 28, 2026: asked once on Dec 20, then nobody owned the job for 8 days).
+    lp = load("label_press.json")
+    for e in lp.get("sent", []):
+        rows.append((e.get("date", ""), "label", e.get("who", ""), (e.get("to") or "").strip().lower() if "@" in (e.get("to") or "") else "",
+                     "label", e.get("source") or ("log" if e.get("date", "") < "2026-12-29" else ""), e.get("status") or "sent", "email"))
+    last = max((e.get("date", "") for e in lp.get("sent", [])), default="")
+    if today >= datetime.date(2027, 1, 6) and last < str(today - datetime.timedelta(days=5)):
+        problems.append(f"no label or PR firm asked for its press list since {last}, with {len(lp['targets_metal'])} metal and {len(lp['targets_rock'])} rock names waiting")
 
     # Same address twice (a follow-up in the same thread is not a new log row, so any repeat row is a fault).
     seen = collections.defaultdict(list)
@@ -94,7 +103,7 @@ def main():
     # Daily limits, and days well under them.
     per = collections.Counter((r[0], r[1]) for r in rows if r[0] >= since.isoformat())
     for (d, lane), n in sorted(per.items()):
-        if n > LIMITS[lane]:
+        if n > LIMITS[lane] and not (lane == "label" and d < "2026-12-29"):
             problems.append(f"{d}: {n} {lane} notes (limit {LIMITS[lane]})")
     waiting = len(bn.get("retry", [])) + len(bn.get("no_email", []))
     for d in sorted({r[0] for r in rows if r[0] >= (today - datetime.timedelta(days=3)).isoformat()}):

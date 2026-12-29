@@ -504,6 +504,7 @@
     "rule": "Up to 2 of the 8 notes a day go to a rock band. Pick from bands on show/rock_playlist.json that have a built page in rock/bands/, smaller current bands first (they answer; the giants don't). Never a crossover band in social/crossover.json (they get the metal note), never a band already in 'sent', never one on rotator/not_here.json.",
     "wording": "Same template, same one ask (a share with a tag). Say 'on the HeavyMusix Rock playlist' and link https://heavymusix.com/rock/bands/<slug>.html. Never say HeavyMusix Radio: rock is not on it.",
     "address": "Same rule as metal: only an address the band, its label or its management publishes.",
-    "log": "Add \"side\": \"rock\" to its row in 'sent'."
+    "log": "Add \"side\": \"rock\" to its row in 'sent'.",
+    "metal_first": "Heavy, Dec 28, 2026: 'Metal is always first it's my love'. Send the metal notes first; rock only after at least 3 metal notes are out that run."
   }
 }

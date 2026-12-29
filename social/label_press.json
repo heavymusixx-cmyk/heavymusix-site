@@ -1,0 +1,146 @@
+{
+ "_about": "Labels and PR firms asked to put HeavyMusix on their press lists, metal and rock. Heavy, Dec 28, 2026: 'Make sure we are for both rock and especially metal please don't miss these and labels press lists etc'. The scheduled task for new requests waits for Heavy's OK (Dec 28, 2026), so nothing new is sent yet; checked by scripts/outreach_check.py and the outreach auditor.",
+ "rules": [
+  "Up to 3 new requests a weekday: 2 metal, 1 rock. Metal comes first when only one good contact is found.",
+  "One request per company, ever, plus one follow-up after 10 days, never before Jan 4, 2027 (offices closed for the holidays).",
+  "Only a press, promo or media address the company publishes itself. No published address = 'no_address' with the date, try again after 60 days.",
+  "Same company (domain) at most once in 7 days across this file, band_notes.json and media_outreach.json.",
+  "One ask: add info@heavymusix.com to the press list. Never ask for a follow, money, a deal, music for the radio or an interview.",
+  "Never a label tied to hate, never one whose roster is mostly on rotator/not_here.json."
+ ],
+ "sent": [
+  {
+   "date": "2026-12-20",
+   "who": "MNRK Heavy (also Prosthetic)",
+   "side": "metal",
+   "to": "gmelchiorre@mnrk.com",
+   "status": "listed us",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Atom Splitter PR",
+   "side": "metal",
+   "to": "press@atomsplitterpr.com",
+   "status": "listed us",
+   "notes": "3 releases became stories"
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Rajko Dolhar",
+   "side": "metal",
+   "to": "rajko84@hotmail.com",
+   "status": "listed us",
+   "notes": "Heavy Psych Sounds releases arrive"
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Nuclear Blast USA",
+   "side": "metal",
+   "to": "kristin@nuclearblastusa.com",
+   "status": "sent",
+   "notes": "asked twice, Dec 20 and Dec 21: no more until she answers"
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Nuclear Blast Germany",
+   "side": "metal",
+   "to": "arne@nuclearblast.de",
+   "status": "bounced",
+   "notes": "dead address; find the current one"
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Metal Blade",
+   "side": "metal",
+   "to": "metalblade@metalblade.com",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Season of Mist",
+   "side": "metal",
+   "to": "presseu@season-of-mist.com",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Freeman Promotions",
+   "side": "metal",
+   "to": "freeman@freemanpromotions.com",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Century Media",
+   "side": "metal",
+   "to": "promotion@centurymedia.de",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Svart Records",
+   "side": "metal",
+   "to": "jarkko@svartrecords.com",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-20",
+   "who": "Earsplit PR",
+   "side": "metal",
+   "to": "pr@earsplitcompound.com",
+   "status": "sent",
+   "notes": ""
+  },
+  {
+   "date": "2026-12-23",
+   "who": "eOne Music Rock and Metal",
+   "side": "both",
+   "to": "mailing list sign-up",
+   "status": "listed us",
+   "notes": "covers rock too"
+  }
+ ],
+ "targets_metal": [
+  "Napalm Records",
+  "Relapse Records",
+  "Roadrunner Records",
+  "Spinefarm",
+  "Prosthetic (via MNRK, already listed: skip)",
+  "Peaceville",
+  "Candlelight",
+  "AFM Records",
+  "Reigning Phoenix Music",
+  "Frontiers (metal side)",
+  "Listenable",
+  "Agonia",
+  "Willowtip",
+  "20 Buck Spin",
+  "Profound Lore",
+  "Southern Lord",
+  "Closed Casket Activities",
+  "Pure Noise",
+  "Nuclear Blast Germany (new address)",
+  "The PR firms named on our metal bands' own contact pages"
+ ],
+ "targets_rock": [
+  "Frontiers Music",
+  "Mascot Label Group",
+  "Better Noise Music",
+  "Fearless Records",
+  "Sumerian Records",
+  "Rise Records",
+  "Earache (rock roster)",
+  "BMG (rock press)",
+  "Big Machine Rock",
+  "Thirty Tigers",
+  "The PR firms named on our rock bands' own contact pages"
+ ],
+ "_targets_note": "Names to look up, not confirmed contacts. Check each still exists and publishes a press address before writing.",
+ "no_address": []
+}
