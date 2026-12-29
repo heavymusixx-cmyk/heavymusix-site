@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "changed": "City calendar: the city box is now the site's type-to-search box with the drop-down (same one as Your city on the shows page), plus a 'Request it' link for a city that isn't there.",
+  "why": "Heavy, Dec 29, 2026: \"typing and dropdown is better like we do on site\". Still a sample: noindex and unlinked.",
+  "undo": "Revert this commit (scripts/calendar_part.py)."
+ },
+ {
+  "date": "2026-12-29",
   "changed": "Four more double listings folded into one show (accents: Zenith/Zénith, Düsseldorf/Dusseldorf; and half-listings linked only by the full bill): 1,386 to 1,382 shows, no band lost. The health check now flags any band listed twice in a city on one night. The band pages task re-checks 25 bands every run instead of stopping when nothing is overdue.",
   "why": "The show count has to be true before anyone can rely on it.",
   "undo": "Revert this commit (scripts/world_shows_part.py, CLAUDE.md)."

@@ -25,7 +25,7 @@ _cal_js = r"""
   function iso(y, m, d){ return y + "-" + ("0" + (m + 1)).slice(-2) + "-" + ("0" + d).slice(-2); }
   function miles(a, b){ var p = Math.PI / 180, h = Math.pow(Math.sin((b[2] - a[2]) * p / 2), 2) + Math.cos(a[2] * p) * Math.cos(b[2] * p) * Math.pow(Math.sin((b[3] - a[3]) * p / 2), 2); return 7918 * Math.asin(Math.sqrt(h)); }
   function draw(){
-    if (!D) return; if (!city.value){ out.textContent = ""; sum.textContent = "Choose a city to see its nights."; return; }
+    if (!D) return; if (!city.value){ out.textContent = ""; sum.textContent = "Type a city to see its nights."; return; }
     var full = /-az$/.test(city.value), me = D.cities[city.value], lim = +far.value, near = {}, by = {}, n = 0;
     Object.keys(D.cities).forEach(function(k){ var c = D.cities[k]; if (k === city.value || (lim && me.length > 3 && c.length > 3 && miles(me, c) <= lim)) near[k] = 1; });
     D.shows.forEach(function(s){ if (near[s[1]]){ (by[s[0]] = by[s[0]] || []).push(s); n++; } });
@@ -66,11 +66,11 @@ _cal_js = r"""
   }
   city.addEventListener("change", draw); far.addEventListener("change", draw);
   fetch("/show/calendar.json").then(function(r){ return r.json(); }).then(function(j){
-    D = j; var q = new URLSearchParams(location.search), w = q.get("city"); if (w && D.cities[w]) city.value = w; if (q.get("far")) far.value = q.get("far"); if (!far.value) far.value = "40"; draw();
+    D = j; var q = new URLSearchParams(location.search), w = q.get("city"); if (w && D.cities[w]) city.value = w; if (q.get("far")) far.value = q.get("far"); if (!far.value) far.value = "40"; city.dispatchEvent(new Event("change", {bubbles: true}));
   }).catch(function(){ sum.textContent = "The calendar didn\u2019t load. Try again in a minute."; });
 })();
 """
-_cal_body = f"""<style>.cal-c{{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));max-width:620px;margin:0 0 1rem}}
+_cal_body = f"""<style>.cal-c{{display:grid;gap:16px;max-width:560px;margin:0 0 1rem}}.cal-c .wpick{{margin:0}}
 .cal-c label{{display:block;margin:0 0 6px}}.cal-c select{{width:100%;min-height:48px;font-size:17px;padding:8px 10px}}
 .cal-m{{padding:0 !important;margin:0 0 2.4rem;max-width:760px;background:none !important;border:0 !important}}.cal-g{{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}}
 .cal-h{{text-align:center;font-size:.85rem;padding:4px 0}}.cal-d{{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;border:1px solid var(--edge);background:#0a090b;color:var(--bone);font:600 16px "Archivo",sans-serif;padding:3px 0;margin:0}}
@@ -79,11 +79,12 @@ _cal_body = f"""<style>.cal-c{{display:grid;gap:12px;grid-template-columns:repea
 <section class="hero"><div class="wrap">
   <p class="kicker">For clubs, promoters, agents and bands</p>
   <h1>Is that night taken?</h1>
-  <p class="lead">Pick a city. See which nights already have a metal show, before you book one.</p>
+  <p class="lead">Type a city. See which nights already have a metal show, before you book one.</p>
 </div></section>
 <section><div class="wrap">
-  <div class="cal-c"><div><label for="cal-city">City</label><select id="cal-city"><option value="">Choose a city</option>{_cal_opts}</select></div>
+  <div class="cal-c"><div class="wpick"><label for="cal-city">City</label><select id="cal-city" data-citysearch><option value="">Choose a city</option>{_cal_opts}</select></div>
   <div><label for="cal-far">Count shows within</label><select id="cal-far"><option value="0">This city only</option><option value="25">25 miles (40 km)</option><option value="40" selected>40 miles (65 km)</option><option value="100">100 miles (160 km)</option></select></div></div>
+  <p class="muted small">City not there? <a href="metal-shows.html#cityreq">Request it</a>.</p>
   <p id="cal-sum" role="status" aria-live="polite">Loading the calendar&hellip;</p>
   <div id="cal-out"></div>
   <p class="muted small">This is our list, not every show. In Arizona we list every metal show we can confirm. Everywhere else it is the tour dates of the bands on HeavyMusix plus checked listings in the big metal cities, so a night with nothing here may still have a show. It never means a room is free: ask the club. Updated every day.</p>
