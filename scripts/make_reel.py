@@ -226,9 +226,10 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
         d.text((W / 2, 880), "heavymusix.com", font=C._font(ROCKER, 108), fill=INK, anchor="mm")
         d.rectangle([W / 2 - 50, 975, W / 2 + 50, 979], fill=RED)
         # A video can't hold a button: "Press play" made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
-        # Dec 29, 2026: 17,000 Shorts views had brought 13 subscribers, and no video had ever asked for one. One ask: follow us.
-        d.text((W / 2, 1060), "SUBSCRIBE OR FOLLOW", font=C._font(C.BOLD, 66), fill=RED, anchor="mm")
-        d.text((W / 2, 1135), "A true metal story every day", font=C._font(C.BOLD, 40), fill=INK, anchor="mm")
+        # Dec 29, 2026: 17,000 Shorts views had brought 13 subscribers, and no video had ever asked for one.
+        # Keep WHERE to tap in it (Heavy, same day): tapping the video only pauses it; our name opens the page with Subscribe and the links.
+        d.text((W / 2, 1060), "TAP OUR NAME", font=C._font(C.BOLD, 84), fill=RED, anchor="mm")
+        d.text((W / 2, 1135), "to subscribe, or listen free", font=C._font(C.BOLD, 46), fill=INK, anchor="mm")
         if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
             d.text((W / 2, 1205), credit, font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
     end_l = _layer(endl)

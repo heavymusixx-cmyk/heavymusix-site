@@ -93,7 +93,7 @@ for i in range(FPS * SECS):
         im.paste(logo, ((W - logo.width) // 2, 520), logo)
         shadow_text(d, (W // 2, 900), CTA, fm(110 if len(CTA) < 14 else 84), BONE, anchor="mm")
         shadow_text(d, (W // 2, 1040), link, fb(int(58 + 8 * a)), HOT, anchor="mm")
-        d.text((W // 2, 1230), "Subscribe or follow: rock every day" if ROCK else "Subscribe or follow: metal every day", font=fb(52), fill=BONE, anchor="mm")
+        d.text((W // 2, 1230), "Tap our name to subscribe or listen", font=fb(52), fill=BONE, anchor="mm")
         shadow_text(d, (W // 2, 1420), "Where the" if ROCK else "Where every Band", fm(84), HOT, anchor="mm")
         shadow_text(d, (W // 2, 1520), "Rockers live." if ROCK else "and MetalHead belongs.", fm(84), HOT, anchor="mm")
     if t < 0.15:  # red flash on the first hit
