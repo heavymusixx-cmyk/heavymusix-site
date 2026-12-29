@@ -601,25 +601,26 @@
     a.href = 'bands/' + bk + '.html'; a.hidden = false;
     a.textContent = 'Who\u2019s this?'; a.setAttribute('aria-label', 'Who\u2019s this? Open the page for ' + (BANDS[bk].name || 'this band'));
   }
-  /* Rotation in the scroll on computers (Heavy, Dec 28, 2026: "Add more to computer scroll ... like a rotation ... promoting us
-     as well both Rock and Metal"). After the song and Up next come 4 lines from show/scroll.json (built daily: news, shows and our
-     own promos); each time the scroll comes around it moves on to the next 4. Phones keep the song and the next one only. */
+  /* Rotation in the scroll (Heavy, Dec 28, 2026: "Add more to computer scroll ... like a rotation ... promoting us
+     as well both Rock and Metal"). After the song and Up next come 4 lines (2 on phones) from show/scroll.json (built daily: news, shows and our
+     own promos); each time the scroll comes around it moves on to the next ones. */
   var SCROLL = [], scrollAt = 0, scrollLast = null, wideBar = window.matchMedia ? matchMedia('(min-width: 1000px)') : {matches: false};
-  if (!POPOUT && wideBar.matches) fetch('/show/scroll.json', {cache: 'no-cache'}).then(function(r){ if (!r.ok) throw 0; return r.json(); })
+  function scrollN(){ return wideBar.matches ? 4 : 2; }   // phones rotate two lines at a time (Heavy, Dec 28, 2026: "Does the scroll add this info as well on the phone?")
+  if (!POPOUT) fetch('/show/scroll.json', {cache: 'no-cache'}).then(function(r){ if (!r.ok) throw 0; return r.json(); })
     .then(function(d){
       var n = new Date(), day = n.getFullYear() + '-' + ('0' + (n.getMonth() + 1)).slice(-2) + '-' + ('0' + n.getDate()).slice(-2);
       SCROLL = (d.metal || []).filter(function(x){ return !x.d || x.d >= day; }); refreshNow();
     }).catch(function(){});
   function scrollExtra(copy){
-    if (!SCROLL.length || !wideBar.matches) return '';
+    if (!SCROLL.length) return '';
     var h = '';
-    for (var k = 0; k < Math.min(4, SCROLL.length); k++){ var x = SCROLL[(scrollAt + k) % SCROLL.length];
+    for (var k = 0; k < Math.min(scrollN(), SCROLL.length); k++){ var x = SCROLL[(scrollAt + k) % SCROLL.length];
       h += '<span class="tick-next tick-x"><span class="tick-label">' + esc(x.k) + '</span> <a href="' + esc(x.u) + '"' + (copy ? ' tabindex="-1"' : '') + '>' + esc(x.t) + '</a></span>'; }
     return h;
   }
   document.addEventListener('animationiteration', function(e){
     if (e.animationName !== 'hmx-tick' || SCROLL.length < 5 || !scrollLast || !e.target.closest('#hmx-now')) return;
-    scrollAt = (scrollAt + 4) % SCROLL.length; lastTick = ''; setTicker.apply(null, scrollLast);
+    scrollAt = (scrollAt + scrollN()) % SCROLL.length; lastTick = ''; setTicker.apply(null, scrollLast);
   });
   function setTicker(text, next, live, bk){
     if (text) scrollLast = [text, next, live, bk];

@@ -60,7 +60,7 @@ _rk_html = f"""<!DOCTYPE html>
 <link rel="canonical" href="{SITE}rock.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HeavyMusix">
-<meta property="og:title" content="HeavyMusix Rock: 24/7 hard rock, free">
+<meta property="og:title" content="HeavyMusix Rock | Free 24/7 Hard Rock Playlist, Rock News and Shows">
 <meta property="og:description" content="{esc(_rk_desc)}">
 <meta property="og:url" content="{SITE}rock.html">
 <meta property="og:image" content="{SITE}images/brand/rock-share.jpg">
@@ -82,6 +82,11 @@ a{{color:#ece9e1}}a:hover{{color:#fff}}:focus-visible{{outline:3px solid #fff;ou
 .sideswitch{{display:flex;justify-content:center;background:#050506;border-bottom:1px solid #26252a}}
 .sideswitch a{{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 26px;font:700 13px/1 Archivo,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:#a39f95;border-bottom:3px solid transparent}}
 .sideswitch a[aria-current]{{color:#ece9e1;border-color:var(--a)}}
+.bar{{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:-12px auto 0;text-align:left}}.dd summary{{list-style:none;display:flex;align-items:center;gap:10px;min-height:44px;color:#ece9e1;font:700 13px/1 Archivo,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}}.dd summary::-webkit-details-marker{{display:none}}.dd summary.join{{background:var(--a);color:var(--ai);padding:0 18px;font-size:12px}}
+.top{{position:relative}}.pan{{position:absolute;z-index:20;left:16px;right:16px;top:58px;max-width:860px;margin:0 auto;padding:18px;background:#101015;border:1px solid #57525e;border-top:2px solid var(--a)}}.r .pan{{left:auto;width:min(360px,calc(100vw - 32px))}}
+.pan p{{margin:8px 0 2px;color:var(--at);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}}.cols{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 20px;margin-top:10px}}.cols a{{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700}}.cols a:hover{{text-decoration:underline}}.r .btn{{width:100%;margin:6px 0}}.sm{{font-size:14px;color:#b9b3a6}}
+.pan form{{display:flex;gap:8px}}.pan input{{flex:1;min-width:0;min-height:44px;padding:0 12px;background:#0a0a0d;color:#ece9e1;border:1px solid #57525e;font:inherit}}.pan button{{min-height:44px;padding:0 16px;background:var(--a);color:var(--ai);border:0;font:700 14px/1 Archivo,system-ui,sans-serif;cursor:pointer}}
+@media(min-width:900px){{.top>a{{margin-top:-34px;display:inline-block}}}}
 .top{{text-align:center;padding:22px 16px 0}}.top img{{width:min(270px,64vw);height:auto;display:block;margin:0 auto}}
 .rk{{font-weight:700;font-size:15px;letter-spacing:.6em;padding-left:.6em;color:var(--at)}}.tag{{margin:8px 0 0;font-weight:700;font-size:13px;letter-spacing:.14em;color:#b9b3a6;text-transform:uppercase}}
 .pages{{display:flex;justify-content:center;gap:clamp(14px,4vw,48px);margin-top:12px;font-weight:700;font-size:clamp(12px,3.3vw,15px);letter-spacing:.12em;text-transform:uppercase}}.pages a{{display:flex;align-items:center;min-height:44px;text-decoration:none}}
@@ -107,7 +112,15 @@ summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-wei
 <!-- Built by scripts/rock_part.py. Do not edit by hand. -->
 <a class="skip" href="#main">Skip to content</a>
 <nav class="sideswitch" aria-label="Metal or rock"><a href="/">Metal</a><a href="rock.html" aria-current="page">Rock</a></nav>
-<header class="top"><a href="rock.html" aria-label="HeavyMusix Rock"><img src="images/doors/logo.webp" alt="HeavyMusix" width="1000" height="231"></a><div class="rk">ROCK</div><p class="tag">Where the Rockers live.&trade;</p>
+<header class="top"><div class="bar">
+<details class="dd" name="top"><summary><svg aria-hidden="true" width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 2h20M1 12h20"/></svg>Menu</summary><div class="pan">
+<form action="search.html" role="search"><input type="search" name="q" placeholder="Band, song, city or story" aria-label="Search HeavyMusix"><button type="submit">Search</button></form>
+<div class="cols"><div><p>Rock side</p><a href="rock.html#main">Listen free</a><a href="rock.html#shows">Rock shows</a><a href="rock.html#news">Rock news</a><a href="rock.html#bands">On the playlist</a></div>
+<div><p>For bands</p><a href="submit.html">Get heard</a><a href="series.html">Band Survival Kit</a><a href="fair-deal.html">Fair Deal calculator</a></div>
+<div><p>Metal side</p><a href="/">Metal home</a><a href="metal-shows.html">Metal shows</a><a href="metal-festivals.html">Festivals</a><a href="news.html">Metal news</a></div>
+<div><p>HeavyMusix</p><a href="about.html">About</a><a href="ideas.html">Share an idea</a></div></div></div></details>
+<details class="dd r" name="top"><summary class="join">Join free</summary><div class="pan"><p>Follow the rock side</p><a class="btn y" href="https://www.youtube.com/@HeavyMusixRock?sub_confirmation=1" target="_blank" rel="noopener">HeavyMusix Rock on YouTube</a>
+<p>Get the free email</p><a class="btn" href="newsletter.html">The HeavyMusix email, every Tuesday</a><span class="sm">Metal news and shows, crossover bands included. One-click unsubscribe.</span></div></details></div><a href="rock.html" aria-label="HeavyMusix Rock"><img src="images/doors/logo.webp" alt="HeavyMusix" width="1000" height="231"></a><div class="rk">ROCK</div><p class="tag">Where the Rockers live.&trade;</p>
 <nav class="pages" aria-label="On this page"><a href="rock.html#shows">Shows</a><a href="rock.html#news">News</a><a href="rock.html#bands">Bands</a><a href="rock.html#heard">Get heard</a></nav></header>
 <div class="tick" id="tick" hidden><div class="move"><span></span><span aria-hidden="true"></span></div></div>
 <div class="deco" aria-hidden="true"></div>
@@ -131,11 +144,11 @@ summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-wei
   var P, S=[], M={{}}, bad=0, el=function(i){{return document.getElementById(i);}};
   function ev(p){{try{{goatcounter.count({{path:p,title:p,event:true}});}}catch(e){{}}}}
   function line(b,s,l){{var o=document.createElement('i'),k=document.createElement('b');k.textContent=l;o.appendChild(k);o.appendChild(document.createTextNode(b+' \\u00b7 '+s));return o;}}
-  var X=[],xi=0,cur=0,wide=innerWidth>=1000;
-  function extra(x){{if(!wide||!X.length)return;for(var k=0;k<4;k++){{var o=X[(xi+k)%X.length],s=line('','',o.k),a=document.createElement('a');s.lastChild.textContent='';a.href=o.u;a.textContent=o.t;if(/^https/.test(o.u)){{a.target='_blank';a.rel='noopener';}}s.appendChild(a);x.appendChild(s);}}}}
+  var X=[],xi=0,cur=0,CN=innerWidth>=1000?4:2;
+  function extra(x){{if(!X.length)return;for(var k=0;k<CN;k++){{var o=X[(xi+k)%X.length],s=line('','',o.k),a=document.createElement('a');s.lastChild.textContent='';a.href=o.u;a.textContent=o.t;if(/^https/.test(o.u)){{a.target='_blank';a.rel='noopener';}}s.appendChild(a);x.appendChild(s);}}}}
   function speed(){{var m=document.querySelector('.move'),w=m.firstElementChild.offsetWidth;if(w)m.style.animationDuration=Math.max(12,Math.round(w/45))+'s';}}
-  if(wide)fetch('show/scroll.json',{{cache:'no-cache'}}).then(function(r){{return r.json();}}).then(function(d){{var t=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);X=(d.rock||[]).filter(function(o){{return !o.d||o.d>=t;}});show(cur);}}).catch(function(){{}});
-  document.querySelector('.move').addEventListener('animationiteration',function(){{if(X.length<5)return;xi=(xi+4)%X.length;var m=this;m.style.animation='none';show(cur);void m.offsetWidth;m.style.animation='';speed();}});
+  fetch('show/scroll.json',{{cache:'no-cache'}}).then(function(r){{return r.json();}}).then(function(d){{var t=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);X=(d.rock||[]).filter(function(o){{return !o.d||o.d>=t;}});show(cur);}}).catch(function(){{}});
+  document.querySelector('.move').addEventListener('animationiteration',function(){{if(X.length<5)return;xi=(xi+CN)%X.length;var m=this;m.style.animation='none';show(cur);void m.offsetWidth;m.style.animation='';speed();}});
   function show(i){{cur=i;if(!S.length)return;var a=S[i%S.length],b=S[(i+1)%S.length];[].forEach.call(document.querySelectorAll('.move>span'),function(x){{x.textContent='';x.appendChild(line(a.n,a.t,'Now playing'));x.appendChild(line(b.n,b.t,'Up next'));extra(x);}});el('tick').hidden=false;speed();}}
   var start=0, ready=fetch('show/rock_playlist.json',{{cache:'no-cache'}}).then(function(r){{return r.json();}}).then(function(d){{
     ALL=d.songs||[];moods();S=ALL.slice();start=Math.floor(Math.random()*S.length);S=S.slice(start).concat(S.slice(0,start));S.forEach(function(s,i){{M[s.v]=i;}});show(0);
@@ -159,6 +172,7 @@ summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-wei
     var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=function(){{el('say').textContent='The player is blocked here. Use the playlist link below.';el('golab').textContent='Listen free';P=null;}};document.head.appendChild(s);
   }}
   function toggle(){{if(P&&P.getPlayerState&&P.getPlayerState()===1)P.pauseVideo();else play();}}
+  document.addEventListener('click',function(e){{[].forEach.call(document.querySelectorAll('.dd[open]'),function(d){{if(!d.contains(e.target)||e.target.closest('.pan a'))d.open=false;}});}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')[].forEach.call(document.querySelectorAll('.dd[open]'),function(d){{d.open=false;d.querySelector('summary').focus();}});}});
   el('go').onclick=toggle;el('st').onclick=toggle;el('nx').onclick=function(){{if(P&&P.nextVideo)P.nextVideo();}};el('pv').onclick=function(){{if(P&&P.previousVideo)P.previousVideo();}};
 }})();
 </script>
