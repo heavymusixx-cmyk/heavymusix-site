@@ -2,6 +2,16 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "Data gaps: show/capacity_queue.json (110 venues, Arizona first) and a CLAUDE.md rule giving the nightly world-shows task a nightly share of club sizes, age limits and source links. No page changed."
+  ],
+  "why": "Heavy: 'We should compete. I'm not afraid'. Turned down: chasing more bands and shows, since the big databases can't be beaten on size.",
+  "number": "club sizes tried (0 today, goal 100) and source links on upcoming tour dates (65% today, goal 90%)",
+  "check_on": "2027-01-12",
+  "undo": "Remove the CLAUDE.md bullet and show/capacity_queue.json."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Quarterly touring trends report: show/trend_panel.json (239 bands, frozen), scripts/quarter_stats.py, show/removed_shows.json (why a date came off). Rules in CLAUDE.md. No page changed."
   ],
   "why": "Heavy: 'let's build data for real good trends quarterly report'. Turned down: counting every band, because adding bands would look like growth.",
