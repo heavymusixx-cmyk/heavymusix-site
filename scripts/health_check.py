@@ -790,6 +790,28 @@ try:
 except Exception as e:
     problems.append(f"The metal and rock rules check could not run ({e}).")
 
+# 9g. The data work (Heavy, Dec 29, 2026: "Make sure all this happens and works flawlessly"): the numbers behind the weekly trends
+# report stay fresh, the city calendar is built every day, and both sides' listening is really being counted.
+try:
+    _dw, _days = [], lambda d: (now.date() - datetime.date.fromisoformat(d)).days
+    _bn = json.load(open("social/band_numbers.json", encoding="utf-8"))
+    if _days(_bn["updated"]) > 8 or len(_bn["bands"]) < 60 or _bn.get("problems"):
+        _dw.append(f"band streaming numbers are from {_bn['updated']} with {len(_bn['bands'])} bands (run band-numbers.yml) {_bn.get('problems') or ''}")
+    _cj = json.load(open("show/calendar.json", encoding="utf-8"))
+    if _days(_cj["made"]) > 2 or len(_cj["shows"]) < 500:
+        _dw.append(f"the city calendar was last built {_cj['made']} with {len(_cj['shows'])} shows (calendar_part.py in build_pages.py)")
+    if "cal-city" not in open("metal-calendar.html", encoding="utf-8").read():
+        _dw.append("metal-calendar.html lost its city picker")
+    for _f, _w in (("radio.js", "side-start/"), ("rock/radio.js", "side-start/"), ("have-your-say.html", 'name="ind-time"')):
+        if _w not in open(_f, encoding="utf-8").read():
+            _dw.append(f"{_f} no longer has {_w}")
+    if _dw:
+        problems.append("Data work: " + "; ".join(_dw) + ".")
+    else:
+        notes.append(f"Data work: {len(_bn['bands'])} bands with streaming numbers, {len(_cj['shows'])} shows in the city calendar.")
+except Exception as e:
+    problems.append(f"The data work check could not run ({e}).")
+
 report = ["# HeavyMusix health check", f"Checked {now.strftime('%Y-%m-%d %H:%M')} Arizona time.", ""]
 report += ["## Problems"] + [f"- {p}" for p in problems] + [""] if problems else ["All good."]
 report += ["## Details"] + [f"- {n}" for n in notes]

@@ -25,7 +25,7 @@ _cal_js = r"""
   function iso(y, m, d){ return y + "-" + ("0" + (m + 1)).slice(-2) + "-" + ("0" + d).slice(-2); }
   function miles(a, b){ var p = Math.PI / 180, h = Math.pow(Math.sin((b[2] - a[2]) * p / 2), 2) + Math.cos(a[2] * p) * Math.cos(b[2] * p) * Math.pow(Math.sin((b[3] - a[3]) * p / 2), 2); return 7918 * Math.asin(Math.sqrt(h)); }
   function draw(){
-    if (!D || !city.value) return;
+    if (!D) return; if (!city.value){ out.textContent = ""; sum.textContent = "Choose a city to see its nights."; return; }
     var full = /-az$/.test(city.value), me = D.cities[city.value], lim = +far.value, near = {}, by = {}, n = 0;
     Object.keys(D.cities).forEach(function(k){ var c = D.cities[k]; if (k === city.value || (lim && me.length > 3 && c.length > 3 && miles(me, c) <= lim)) near[k] = 1; });
     D.shows.forEach(function(s){ if (near[s[1]]){ (by[s[0]] = by[s[0]] || []).push(s); n++; } });
@@ -82,7 +82,7 @@ _cal_body = f"""<style>.cal-c{{display:grid;gap:12px;grid-template-columns:repea
   <p class="lead">Pick a city. See which nights already have a metal show, before you book one.</p>
 </div></section>
 <section><div class="wrap">
-  <div class="cal-c"><div><label for="cal-city">City</label><select id="cal-city">{_cal_opts}</select></div>
+  <div class="cal-c"><div><label for="cal-city">City</label><select id="cal-city"><option value="">Choose a city</option>{_cal_opts}</select></div>
   <div><label for="cal-far">Count shows within</label><select id="cal-far"><option value="0">This city only</option><option value="25">25 miles (40 km)</option><option value="40" selected>40 miles (65 km)</option><option value="100">100 miles (160 km)</option></select></div></div>
   <p id="cal-sum" role="status" aria-live="polite">Loading the calendar&hellip;</p>
   <div id="cal-out"></div>

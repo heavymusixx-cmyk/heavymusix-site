@@ -12,7 +12,7 @@ COUNTRY_FIX = {"UK": "United Kingdom", "England": "United Kingdom", "Scotland": 
                "Czechia": "Czech Republic", "Holland": "Netherlands", "The Netherlands": "Netherlands"}
 CITY_ALIAS = {"Frankfurt am Main": "Frankfurt", "Montréal": "Montreal", "Köln": "Cologne", "München": "Munich", "Wien": "Vienna",
               "Praha": "Prague", "Kraków": "Krakow", "Lisboa": "Lisbon", "New York City": "New York", "NYC": "New York",
-              "Québec City": "Quebec City", "Zürich": "Zurich", "Göteborg": "Gothenburg", "København": "Copenhagen"}
+              "Québec City": "Quebec City", "Zürich": "Zurich", "Göteborg": "Gothenburg", "København": "Copenhagen", "Łódź": "Lodz"}
 NEWS_SKIP_CITY = {"Nice", "Reading", "Mobile", "Orange", "Normal", "Wolf", "Hell", "Sale", "Bath", "Split", "Commerce"}
 
 
