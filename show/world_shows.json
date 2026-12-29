@@ -438,6 +438,18 @@
    "ok": true
   },
   {
+   "d": "2027-02-20",
+   "bands": "U.D.O., Striker",
+   "venue": "Tavara-asema",
+   "city": "Tampere, Finland",
+   "src": [
+    "https://chaoszine.net/u-d-o-announce-triple-anniversary-tour-2027/",
+    "https://tavara-asema.fi/en/events/triple-anniversary-tour-2027-20-02-2027/"
+   ],
+   "ok": true,
+   "age": "18+"
+  },
+  {
    "d": "2027-02-21",
    "bands": "Dying Fetus, Cryptopsy, Gorgasm",
    "venue": "Mahall's",
@@ -679,17 +691,6 @@
   },
   {
    "d": "2027-03-02",
-   "bands": "Firewind, Powerglove",
-   "venue": "HQ",
-   "city": "Denver, CO",
-   "src": [
-    "https://www.jambase.com/show/firewind-hq-20270302",
-    "https://blabbermouth.net/news/firewind-announces-firepower-usa-tour-2027-featuring-co-headliner-powerglove"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-03-02",
    "bands": "Currents",
    "venue": "Summit Music Hall",
    "city": "Denver, CO",
@@ -794,7 +795,7 @@
    "city": "New York, NY",
    "src": [
     "https://season-of-mist.com/live",
-    "https://songkick.com/concerts/43540201-beyond-creation-at-le-poisson-rouge"
+    "https://donyc.com/events/2027/3/4/beyond-creation-the-aura-15th-anniversary-tour-w-decrepit-birth-vulvodynia-tickets"
    ],
    "ok": true
   },
@@ -1626,8 +1627,8 @@
    "venue": "Summit Music Hall",
    "city": "Denver, CO",
    "src": [
-    "https://www.jambase.com/show/sevendust-summit-music-hall-20270322",
-    "https://blabbermouth.net/news/sevendust-to-celebrate-30th-anniversary-of-debut-album-with-u-s-headline-tour-in-march-april-2027"
+    "https://blabbermouth.net/news/sevendust-to-celebrate-30th-anniversary-of-debut-album-with-u-s-headline-tour-in-march-april-2027",
+    "https://metalinjection.net/tour-dates/sevendust-announces-30th-anniversary-tour-for-self-titled-debut-album"
    ],
    "ok": true
   },
@@ -2180,7 +2181,7 @@
    "city": "New York, NY",
    "src": [
     "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour",
-    "https://songkick.com/concerts/43488177-plot-in-you-at-terminal-5"
+    "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour"
    ],
    "ok": true
   },
@@ -2400,7 +2401,7 @@
    "city": "Seattle, WA",
    "src": [
     "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu",
-    "https://songkick.com/metro-areas/2846-us-seattle/genre/metal"
+    "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates"
    ],
    "ok": true
   },
@@ -2539,23 +2540,23 @@
   },
   {
    "d": "2027-04-16",
-   "bands": "Moonspell, Iotunn, TodoMal",
-   "venue": "Gruenspan",
-   "city": "Hamburg, Germany",
-   "src": [
-    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
-    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
-   ],
-   "ok": true
-  },
-  {
-   "d": "2027-04-16",
    "bands": "Dragonforce, Visions of Atlantis, Wings of Steel",
    "venue": "Große Freiheit 36",
    "city": "Hamburg, Germany",
    "src": [
     "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
     "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-16",
+   "bands": "Moonspell, Iotunn, TodoMal",
+   "venue": "Gruenspan",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/moonspell-announces-march-april-2027-god-is-a-vampire-european-tour",
+    "https://lambgoat.com/news/55182/moonspell-announce-2027-european-tour-with-iotunn-and-todomal-as-support"
    ],
    "ok": true
   },
@@ -2657,6 +2658,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-20",
+   "bands": "Unto Others, Pallbearer, Wayfarer",
+   "venue": "Come and Take It Live",
+   "city": "Austin, TX",
+   "src": [
+    "https://metalinjection.net/tour-dates/unto-others-2027-north-american-tour-dates",
+    "https://www.comeandtakeitproductions.com/"
    ],
    "ok": true
   },
@@ -2797,5 +2809,5 @@
    "ok": true
   }
  ],
- "rotation": "Denver, CO"
+ "rotation": "Austin, TX"
 }
