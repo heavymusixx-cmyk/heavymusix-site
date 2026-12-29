@@ -267,7 +267,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.ronniejamesdio.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "_ronniejamesdio",
+  "ig_ok": true,
+  "ig_src": [
+   "https://ronniejamesdio.com",
+   "https://www.speakrj.com/audit/report/_ronniejamesdio/instagram"
+  ]
  },
  "job-for-a-cowboy": {
   "name": "Job For A Cowboy",
@@ -419,7 +425,8 @@
   "tour_checked": "2026-12-22",
   "official": "https://www.facebook.com/jobforacowboy",
   "official_ok": true,
-  "lineups_checked": "2026-12-05"
+  "lineups_checked": "2026-12-05",
+  "ig_tried": "2026-12-28"
  },
  "aggression": {
   "name": "Aggression",
@@ -4199,7 +4206,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.kreator-terrorzone.de/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "kreatorofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://shop.nuclearblast.com/collections/kreator",
+   "https://kreator.bandcamp.com/community"
+  ]
  },
  "sepultura": {
   "name": "Sepultura",
@@ -26639,7 +26652,8 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.vader.pl/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-28"
  },
  "the-haunted": {
   "name": "The Haunted",
@@ -33747,7 +33761,8 @@
   ],
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-08",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "ig_tried": "2026-12-28"
  },
  "crown-magnetar": {
   "name": "Crown Magnetar",
@@ -35827,7 +35842,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.mastodonrocks.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-28"
  },
  "no-cure": {
   "name": "NO CURE",
