@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "change": "(1) Morning 'New on HeavyMusix Radio' posts for Blue Medusa (Dec 31) and Entheos (Jan 2) in social/queue.json now carry their hook on screen and in the YouTube title ('Blue Medusa: She left Arch Enemy. This is her new band.') instead of a bare band name. (2) scripts/social_plan.py preview warns when a morning or evening 'big' is 3 words or fewer. (3) Fix: first_sentence() in social_plan.py cut bios at an initial; Coroner's Bluesky post today ended 'Tommy T.' (Sepultura, Dr. Living Dead!, Avenged Sevenfold had the same cut waiting).",
+  "why": "Stranger check: today's 8:41 AM Short opened on just 'Praetor' under 'New on HeavyMusix Radio', and its YouTube title was 'New on HeavyMusix Radio: Praetor': 32 views by afternoon. Same week, Shorts with the story on frame 0 and in the title: Lemmy 1,054, Trivium 1,002, Judas Priest 1,234. Ad-style or name-only Shorts: Exodus 52, Testament 82. Rendered the new Blue Medusa reel and looked at frames 0, 1 and 9 s: hook big and readable, video check passed. Decision test: same look, true text already checked by the queue writer, only moved. Also touches: Instagram/Facebook first frame of those two posts (same card). Turned down: changing the 'New on radio' template itself (a smaller unknown band still needs its name somewhere; the kicker keeps it).",
+  "number": "YouTube views of the Dec 31 Blue Medusa and Jan 2 Entheos Shorts after 48 hours, vs Praetor (32 at about 8 hours).",
+  "undo": "git revert this commit, or put kicker 'New on HeavyMusix Radio' and big = band name back on those two queue entries.",
+  "check_next": "2027-01-04"
+ },
+ {
+  "date": "2026-12-29",
   "change": "Video endings point an arrow at our real name in the bottom left corner. Rock and daily-clip layout shrunk clear of the apps' buttons. New check blocks any bad video before it posts. Alice Cooper video taken down (YouTube, Facebook, Bluesky) and reposted; Instagram and Threads don't let robots delete. Six TikTok videos and the monthly promo remade.",
   "why": "Heavy: 'Video on cooper is too big' and 'Still tried to click name in cooper video and just video stops'. Turned down: remaking and reposting every old video (repeats look like spam and lose their views; old ones never repeat as they are).",
   "number": "new YouTube subscribers per 1,000 new views (start: 13 on 17,273)",
@@ -174,7 +182,9 @@
   "change": "8 bands (Slipknot, Trivium, Bullet For My Valentine, Killswitch Engage, Deftones, Nightwish, In Flames, Children Of Bodom) now go to Heavy's private Big Hits review playlist, 5 songs a day at most, never straight onto the radio; their 3 robot songs move from the radio to his review",
   "why": "Heavy: 'Add to my review'",
   "undo": "empty REVIEW_ONLY in rotator/auto_hits.py",
-  "check_next": "2026-12-28: songs show up in 'PRIVATE: Heavy's Review (Big Hits)' and the 3 moved songs are off the 24/7 playlist"
+  "check_next": "2026-12-28: songs show up in 'PRIVATE: Heavy's Review (Big Hits)' and the 3 moved songs are off the 24/7 playlist",
+  "result": "Dec 29: rotator/add_queue.json shows 18 songs marked hit_review (sent to the private Big Hits review playlist). The YouTube playlist itself can't be read from here, so whether the 3 moved songs are off the 24/7 playlist is not confirmed.",
+  "verdict": "keep"
  },
  {
   "date": "2026-12-26",

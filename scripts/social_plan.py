@@ -59,8 +59,14 @@ def clip(s, n):
 
 
 def first_sentence(s, n=220):
-    m = re.match(r"(.+?[.!?])(\s|$)", s)
-    return clip(m.group(1) if m else s, n)
+    # Growth, Dec 29, 2026: Coroner's post stopped at "Tommy T." (the initial in "Tommy T. Baron"). An initial or a short
+    # title (Dr., St., Mr., Jr., vs.) is not the end of a sentence.
+    for m in re.finditer(r"[.!?](?=\s|$)", s):
+        before = s[:m.start()].rsplit(" ", 1)[-1]
+        if m.group() == "." and (re.fullmatch(r"[A-Z]", before) or before.lower() in ("dr", "st", "mr", "mrs", "ms", "jr", "sr", "vs", "no", "mt", "ft")):
+            continue
+        return clip(s[:m.end()], n)
+    return clip(s, n)
 
 
 _BANDS = None
@@ -974,3 +980,7 @@ if __name__ == "__main__":
         if not it.get("hook"):
             continue
         print(f"=== {d:%a %b %d} {s} ({src}): {it.get('kicker', '')} | {it.get('big', '')}\n{caption(it, 'instagram')}\n")
+        # Growth, Dec 29, 2026: "big" is the video's first frame and the YouTube title. A bare band name there
+        # ("New on HeavyMusix Radio: Praetor") got 32 views; the same kind of story with its hook in "big" (Trivium) got 1,002.
+        if len(str(it.get("big", "")).split()) <= 3 and s in ("morning", "evening"):
+            print(f"WARNING: {s} 'big' is only '{it.get('big')}': put the hook there (the band name goes in 'kicker').\n")
