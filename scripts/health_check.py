@@ -743,7 +743,7 @@ try:
         _rk.append("held pages are on the live site: " + ", ".join(_held) + " (take them off; they live on their held branches)")
     # (d) Rock venue notes (Sphere and other main venues) wait for the rock page
     _mo = json.load(open("social/media_outreach.json", encoding="utf-8"))
-    if not os.path.exists("rock.html") and any(v.get("status") == "sent" for v in _mo.get("rock_venue_queue", [])):
+    if not (os.path.exists("rock.html") or os.path.exists("rock/index.html")) and any(v.get("status") == "sent" for v in _mo.get("rock_venue_queue", [])):
         _rk.append("a rock venue note went out before heavymusix.com/rock is live")
     # (e) Crossover bands are never on the block list
     _nh = {b.lower() for b in json.load(open("rotator/not_here.json", encoding="utf-8")).get("bands", [])}

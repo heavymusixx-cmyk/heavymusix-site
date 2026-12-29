@@ -497,5 +497,13 @@
       "note_2026-12-28": "Tried, no address: Blue Medusa, PeelingFlesh, Eternity's End (Bandcamp form only), Decapitated, Cattle Decapitation, Dying Fetus (site form only), Converge, Primal Fear (contacts page hides emails behind JavaScript: management L10, booking ITM, label Reigning Phoenix Music)."
     },
     "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use."
+  },
+  "rock_lane": {
+    "since": "2026-12-28",
+    "why": "Heavy, Dec 28, 2026: rock is run with the same process as metal; the outreach only covered metal bands.",
+    "rule": "Up to 2 of the 8 notes a day go to a rock band. Pick from bands on show/rock_playlist.json that have a built page in rock/bands/, smaller current bands first (they answer; the giants don't). Never a crossover band in social/crossover.json (they get the metal note), never a band already in 'sent', never one on rotator/not_here.json.",
+    "wording": "Same template, same one ask (a share with a tag). Say 'on the HeavyMusix Rock playlist' and link https://heavymusix.com/rock/bands/<slug>.html. Never say HeavyMusix Radio: rock is not on it.",
+    "address": "Same rule as metal: only an address the band, its label or its management publishes.",
+    "log": "Add \"side\": \"rock\" to its row in 'sent'."
   }
 }
