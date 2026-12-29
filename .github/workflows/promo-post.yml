@@ -24,7 +24,7 @@ jobs:
           python3 - <<'PY'
           import json, os, time, urllib.request, urllib.parse
           T = os.environ["T"].strip(); IG = os.environ["IG"].strip(); TH = (os.environ.get("TH") or "").strip()
-          VIDEO = "https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/social/promo/heavymusix-promo-v9.mp4"
+          VIDEO = "https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/social/promo/heavymusix-promo-v9-safe.mp4"  # Dec 29, 2026: same video, pulled in so the apps do not cover the logo
           import datetime
           now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-7)))
           if os.getenv("GITHUB_EVENT_NAME") == "schedule" and now.weekday() != 5:

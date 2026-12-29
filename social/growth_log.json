@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Video endings point an arrow at our real name in the bottom left corner. Rock and daily-clip layout shrunk clear of the apps' buttons. New check blocks any bad video before it posts. Alice Cooper video taken down (YouTube, Facebook, Bluesky) and reposted; Instagram and Threads don't let robots delete. Six TikTok videos and the monthly promo remade.",
+  "why": "Heavy: 'Video on cooper is too big' and 'Still tried to click name in cooper video and just video stops'. Turned down: remaking and reposting every old video (repeats look like spam and lose their views; old ones never repeat as they are).",
+  "number": "new YouTube subscribers per 1,000 new views (start: 13 on 17,273)",
+  "check_on": "2027-01-12",
+  "undo": "git revert the Dec 29 commits to make_reel.py and make_clip_hook.py; promo-post.yml back to heavymusix-promo-v9.mp4"
+ },
+ {
+  "date": "2026-12-29",
   "change": "Tested and undone the same afternoon: opening Shorts descriptions with @HeavyMusix so people could tap it. On the first real Short (rock, Alice Cooper) it came out as plain text: names typed by our robots don't become links. The playlist line is first again; line 2 says to tap our name beside the Subscribe button.",
   "why": "Heavy: 'It's hard for anyone to easily click off of vids ... we need a better way and easy.' YouTube's help page lists web addresses in Shorts descriptions as not clickable, and @mentions as clickable. Turned down: hand-setting the related video link on every Short as the main route (robots can't set it). Also touches: the Jan 10 check on the playlist line, which now sits on line 2.",
   "number": "none: the test failed. What works in the Shorts player: our name, our small logo, Subscribe, and the Related video link (set by hand in YouTube Studio)",

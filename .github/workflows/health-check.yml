@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Tools for the video look check
+        run: pip install --quiet pillow; which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null) || true
       - name: Check the site
         id: check
         continue-on-error: true

@@ -692,6 +692,26 @@ try:
 except Exception as e:
     problems.append(f"Could not check the site's security certificate ({e}).")
 
+# 9g. Every video we made since Dec 30, 2026 passes the look check (Heavy, Dec 29: "Need to make sure this is all good before posting so
+# add your bot audits to review"). The makers already refuse a bad clip; this catches one that got around them, and any queued promo.
+try:
+    import glob, shutil
+    sys.path.insert(0, "scripts")
+    import video_check
+    if shutil.which("ffmpeg") and shutil.which("ffprobe"):
+        _since = max("2026-12-30", (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"))
+        _q = [x["video"] for x in json.load(open("social/queue.json", encoding="utf-8")) if x.get("video") and x.get("date", "") >= _since]
+        _vids = [f for f in sorted(glob.glob("social/cards/*.mp4")) if os.path.basename(f)[:10] >= _since] + [f for f in _q if os.path.exists(f)]
+        _badv = [(f, video_check.problems(f)) for f in _vids]
+        for f, b in _badv:
+            if b:
+                problems.append(f"Video {f} has words or the logo where the apps put their buttons: " + "; ".join(b[:3]))
+        notes.append(f"Video look check: {len(_vids)} recent videos, {sum(1 for _, b in _badv if b)} bad.")
+    else:
+        notes.append("Video look check skipped: no ffmpeg on this computer.")
+except Exception as e:
+    problems.append(f"The video look check could not run ({e}).")
+
 # 9f. Dec 28, 2026 decisions (Heavy: "Make sure you have audits to check and fix like everything else").
 try:
     _rk = []

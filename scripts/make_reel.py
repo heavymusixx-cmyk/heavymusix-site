@@ -109,6 +109,12 @@ def _wrap_keep(d, text, font, width):
     return lines + ([cur] if cur else [])
 
 
+def corner_arrow(d, color):
+    """A thick arrow from the words down to the bottom left corner, where every app shows our name."""
+    d.line([(330, 1010), (190, 1010), (190, 1370)], fill=color, width=18, joint="curve")
+    d.polygon([(130, 1350), (250, 1350), (190, 1450)], fill=color)
+
+
 def _bg_black():
     """Quiet and black, like the site: near-black with one soft red glow behind the headline and a dark edge."""
     bg = Image.new("RGBA", (W, H), (9, 8, 9, 255))
@@ -219,19 +225,19 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
 
     def endl(im):
         im.alpha_composite(Image.new("RGBA", (W, H), (6, 5, 6, 235)))
-        im.alpha_composite(endlogo, ((W - lw) // 2, 330))
+        el = endlogo.resize((520, int(endlogo.height * 520 / lw)), Image.LANCZOS)
+        im.alpha_composite(el, ((W - 520) // 2, 330))
         d = ImageDraw.Draw(im)
-        _spaced(d, (W / 2, 640), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 44), INK, 5)
-        d.text((W / 2, 715), "Free 24/7 radio  ·  News  ·  Shows worldwide", font=C._font(C.BOLD, 34), fill=GREY, anchor="mm")
-        d.text((W / 2, 880), "heavymusix.com", font=C._font(ROCKER, 108), fill=INK, anchor="mm")
-        d.rectangle([W / 2 - 50, 975, W / 2 + 50, 979], fill=RED)
-        # A video can't hold a button: "Press play" made viewers tap the video, which only pauses it (owner, Dec 23, 2026).
-        # Dec 29, 2026: 17,000 Shorts views had brought 13 subscribers, and no video had ever asked for one.
-        # Keep WHERE to tap in it (Heavy, same day): tapping the video only pauses it; our name opens the page with Subscribe and the links.
-        d.text((W / 2, 1060), "TAP OUR NAME", font=C._font(C.BOLD, 84), fill=RED, anchor="mm")
-        d.text((W / 2, 1135), "to subscribe, or listen free", font=C._font(C.BOLD, 46), fill=INK, anchor="mm")
+        _spaced(d, (W / 2, 560), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 38), INK, 5)
+        # Nothing in a video can be a button. Heavy tapped the name in the picture twice and it only paused (Dec 23 and 29, 2026), so the
+        # card points at the real one: YouTube Shorts, Instagram and Facebook Reels and TikTok all show our name at the bottom left.
+        d.text((W / 2, 740), "WANT MORE?", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
+        d.text((W / 2, 840), "TAP OUR NAME", font=C._font(C.BOLD, 88), fill=RED, anchor="mm")
+        d.text((W / 2, 930), "in the bottom left corner", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
+        corner_arrow(d, RED)
+        d.text((W / 2 + 60, 1090), "or go to heavymusix.com", font=C._font(C.BOLD, 34), fill=GREY, anchor="mm")
         if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
-            d.text((W / 2, 1205), credit, font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
+            d.text((W / 2 + 60, 1160), credit, font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
     end_l = _layer(endl)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
