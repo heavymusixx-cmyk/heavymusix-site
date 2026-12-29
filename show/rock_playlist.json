@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "playlist": "PLMVUlTBKM2zw",
 "songs": [
 {
@@ -50,9 +50,17 @@
 ]
 },
 {
-"v": "dN1NnCp0TVE",
-"n": "Molly Hatchet",
-"t": "Flirtin' With Disaster",
+"v": "yZR4zH9Zy34",
+"n": "Aerosmith",
+"t": "Dream On",
+"m": [
+"ballads"
+]
+},
+{
+"v": "wPBinohXHLc",
+"n": "Rush",
+"t": "The Spirit of Radio",
 "m": [
 "road"
 ]
@@ -73,34 +81,60 @@
 ]
 },
 {
-"v": "yFMVvSAeVO4",
-"n": "Thin Lizzy",
-"t": "Jailbreak",
+"v": "pAf1KF9brXg",
+"n": "Shinedown",
+"t": "Sound of Madness",
+"m": [
+"gym",
+"new"
+]
+},
+{
+"v": "4jA-_g_iSY0",
+"n": "Foreigner",
+"t": "I Want to Know What Love Is",
+"m": [
+"ballads"
+]
+},
+{
+"v": "8-hM3bTmV48",
+"n": "Joan Jett",
+"t": "I Love Rock 'n Roll",
+"m": [
+"party"
+]
+},
+{
+"v": "5KOUEX_oG9k",
+"n": "Billy Squier",
+"t": "The Stroke",
 "m": []
 },
 {
-"v": "orsonBB3Lf4",
-"n": "Twisted Sister",
-"t": "We're Not Gonna Take It",
+"v": "BMMGwtklEeE",
+"n": "Foo Fighters",
+"t": "The Pretender",
+"m": [
+"gym",
+"grunge"
+]
+},
+{
+"v": "h1WItDnFtTk",
+"n": "The Black Crowes",
+"t": "Hard To Handle",
 "m": [
 "party",
-"glam"
+"grunge"
 ]
 },
 {
-"v": "rIbMbXjbW98",
-"n": "The Who",
-"t": "Baba O'Riley",
+"v": "_p85otVLTXg",
+"n": "Kiss",
+"t": "Forever",
 "m": [
-"road"
-]
-},
-{
-"v": "akoYOyky_3c",
-"n": "Seether",
-"t": "Fake It",
-"m": [
-"new"
+"ballads"
 ]
 },
 {
@@ -121,19 +155,31 @@
 ]
 },
 {
-"v": "tz6u9suVNlY",
-"n": "Kansas",
-"t": "Carry On Wayward Son",
+"v": "Ug1qRiLUwac",
+"n": "Foreigner",
+"t": "Hot Blooded",
+"m": []
+},
+{
+"v": "cbG7HEEPE1o",
+"n": "Jimi Hendrix",
+"t": "Purple Haze",
+"m": []
+},
+{
+"v": "l-5aPNxv-pU",
+"n": "Lynyrd Skynyrd",
+"t": "Simple Man",
 "m": [
-"road"
+"ballads"
 ]
 },
 {
-"v": "f-S3X2saSwM",
-"n": "Kiss",
-"t": "Rock And Roll All Nite",
+"v": "hComisqDS1I",
+"n": "Halestorm",
+"t": "I Miss the Misery",
 "m": [
-"party"
+"new"
 ]
 },
 {
@@ -151,10 +197,21 @@
 "m": []
 },
 {
-"v": "_zO6lWfvM0g",
-"n": "Deep Purple",
-"t": "Smoke On The Water",
-"m": []
+"v": "z25xrCoTdZI",
+"n": "Montrose",
+"t": "Rock Candy",
+"m": [
+"party"
+]
+},
+{
+"v": "GMGvaMAnC3k",
+"n": "Def Leppard",
+"t": "Bringin' On the Heartbreak",
+"m": [
+"ballads",
+"glam"
+]
 },
 {
 "v": "OaanvLgGQUk",
@@ -173,19 +230,28 @@
 ]
 },
 {
-"v": "igvP806798U",
-"n": "Steppenwolf",
-"t": "Born to Be Wild",
+"v": "szuKMQcNYqI",
+"n": "Three Days Grace",
+"t": "Dominate",
 "m": [
-"road"
+"new"
 ]
 },
 {
-"v": "PAyOcwZggnA",
-"n": "ZZ Top",
-"t": "Sharp Dressed Man",
+"v": "UtdkE-G9D-0",
+"n": "Sleep Theory",
+"t": "Giving In",
 "m": [
-"party"
+"new"
+]
+},
+{
+"v": "w0sV8GDpJr8",
+"n": "Skid Row",
+"t": "I Remember You",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -195,27 +261,44 @@
 "m": []
 },
 {
-"v": "D3aaeGgxC8I",
-"n": "Mötley Crüe",
-"t": "Dr. Feelgood",
+"v": "xCmA1uC0r9A",
+"n": "Smashing Pumpkins",
+"t": "Bullet With Butterfly Wings",
 "m": [
-"gym",
-"glam"
+"grunge"
 ]
 },
 {
-"v": "-Oh6hNFZ2KA",
-"n": "Van Halen",
-"t": "You Really Got Me",
-"m": []
+"v": "wgwAENmHgBk",
+"n": "Starset",
+"t": "a n n 1 h 1 l a t 1 0 n",
+"m": [
+"new"
+]
 },
 {
-"v": "H0r_tHgUUZ8",
-"n": "Slaughter",
-"t": "Up All Night",
+"v": "l3kg5lTswA0",
+"n": "Greta Van Fleet",
+"t": "Highway Tune",
 "m": [
-"party",
-"glam"
+"road",
+"new"
+]
+},
+{
+"v": "nW8O5CtnRvk",
+"n": "Mr. Big",
+"t": "To Be With You",
+"m": [
+"ballads"
+]
+},
+{
+"v": "ph9KP2_lT5Q",
+"n": "Three Days Grace",
+"t": "I Hate Everything About You",
+"m": [
+"new"
 ]
 },
 {
@@ -227,12 +310,10 @@
 ]
 },
 {
-"v": "-eGM0IJc70Y",
-"n": "Evanescence",
-"t": "Bring Me To Life",
-"m": [
-"new"
-]
+"v": "VbP4qf8PjfI",
+"n": "Mountain",
+"t": "Mississippi Queen",
+"m": []
 },
 {
 "v": "YlYkUMdOdXw",
@@ -240,6 +321,22 @@
 "t": "Fire Woman",
 "m": [
 "gym"
+]
+},
+{
+"v": "DJsSCIewEio",
+"n": "Nazareth",
+"t": "Love Hurts",
+"m": [
+"ballads"
+]
+},
+{
+"v": "09LTT0xwdfw",
+"n": "Disturbed",
+"t": "Down with the Sickness",
+"m": [
+"new"
 ]
 },
 {
@@ -251,6 +348,32 @@
 ]
 },
 {
+"v": "XZU5XyqnuyM",
+"n": "Mötley Crüe",
+"t": "Girls, Girls, Girls",
+"m": [
+"party",
+"glam"
+]
+},
+{
+"v": "igvP806798U",
+"n": "Steppenwolf",
+"t": "Born to Be Wild",
+"m": [
+"road"
+]
+},
+{
+"v": "fdPtxQ9hHSs",
+"n": "Slaughter",
+"t": "Fly to the Angels",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "seHlHzYpWBU",
 "n": "Billy Idol",
 "t": "Rebel Yell",
@@ -259,9 +382,9 @@
 ]
 },
 {
-"v": "wPBinohXHLc",
-"n": "Rush",
-"t": "The Spirit of Radio",
+"v": "dN1NnCp0TVE",
+"n": "Molly Hatchet",
+"t": "Flirtin' With Disaster",
 "m": [
 "road"
 ]
@@ -281,6 +404,15 @@
 "t": "T.N.T.",
 "m": [
 "gym"
+]
+},
+{
+"v": "it9bXaOYqVE",
+"n": "Scorpions",
+"t": "Still Loving You",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -319,9 +451,25 @@
 ]
 },
 {
+"v": "ArUxhUQZaQs",
+"n": "Heart",
+"t": "Alone",
+"m": [
+"ballads"
+]
+},
+{
 "v": "9kIv6vVRKpw",
 "n": "Soundgarden",
 "t": "Black Hole Sun",
+"m": [
+"grunge"
+]
+},
+{
+"v": "8eGY-4OALgM",
+"n": "Nirvana",
+"t": "Heart-Shaped Box",
 "m": [
 "grunge"
 ]
@@ -339,17 +487,25 @@
 "m": []
 },
 {
+"v": "iXQUu5Dti4g",
+"n": "Led Zeppelin",
+"t": "Stairway to Heaven",
+"m": [
+"ballads"
+]
+},
+{
 "v": "tMhZizgTnj0",
 "n": "ZZ Top",
 "t": "Gimme All Your Lovin'",
 "m": []
 },
 {
-"v": "hComisqDS1I",
-"n": "Halestorm",
-"t": "I Miss the Misery",
+"v": "f-S3X2saSwM",
+"n": "Kiss",
+"t": "Rock And Roll All Nite",
 "m": [
-"new"
+"party"
 ]
 },
 {
@@ -359,10 +515,21 @@
 "m": []
 },
 {
-"v": "cbG7HEEPE1o",
-"n": "Jimi Hendrix",
-"t": "Purple Haze",
-"m": []
+"v": "tz6u9suVNlY",
+"n": "Kansas",
+"t": "Carry On Wayward Son",
+"m": [
+"road"
+]
+},
+{
+"v": "cuOlZggAvKw",
+"n": "Poison",
+"t": "Every Rose Has Its Thorn",
+"m": [
+"ballads",
+"glam"
+]
 },
 {
 "v": "4L56DPmFl8w",
@@ -400,6 +567,14 @@
 ]
 },
 {
+"v": "IGLVMBTIAPE",
+"n": "Lynyrd Skynyrd",
+"t": "Free Bird",
+"m": [
+"ballads"
+]
+},
+{
 "v": "ufQUxoidxkM",
 "n": "Boston",
 "t": "More Than a Feeling",
@@ -416,10 +591,25 @@
 ]
 },
 {
+"v": "FS8p_F0Stog",
+"n": "Blue Öyster Cult",
+"t": "(Don't Fear) The Reaper",
+"m": []
+},
+{
 "v": "hkG0P6OuTVM",
 "n": "Def Leppard",
 "t": "Photograph",
 "m": [
+"glam"
+]
+},
+{
+"v": "T4gplNA3ewQ",
+"n": "Whitesnake",
+"t": "Is This Love",
+"m": [
+"ballads",
 "glam"
 ]
 },
@@ -458,6 +648,15 @@
 ]
 },
 {
+"v": "Ukh1zoiV304",
+"n": "Scorpions",
+"t": "Wind of Change",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "6eCIQSHY8UI",
 "n": "Queen",
 "t": "We Will Rock You",
@@ -466,12 +665,11 @@
 ]
 },
 {
-"v": "h1WItDnFtTk",
-"n": "The Black Crowes",
-"t": "Hard To Handle",
+"v": "p6v6wWmEYvY",
+"n": "Heart",
+"t": "Barracuda",
 "m": [
-"party",
-"grunge"
+"gym"
 ]
 },
 {
@@ -491,6 +689,21 @@
 ]
 },
 {
+"v": "mxXdatsBkd4",
+"n": "Tesla",
+"t": "Love Song",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
+"v": "wWk-uDrGxL0",
+"n": "Ram Jam",
+"t": "Black Betty",
+"m": []
+},
+{
 "v": "bX9RMdcFQAw",
 "n": "Van Halen",
 "t": "Jump",
@@ -499,13 +712,32 @@
 ]
 },
 {
-"v": "pAf1KF9brXg",
-"n": "Shinedown",
-"t": "Sound of Madness",
+"v": "j2R6uT7uLFg",
+"n": "Papa Roach",
+"t": "Last Resort",
 "m": [
-"gym",
 "new"
 ]
+},
+{
+"v": "yFMVvSAeVO4",
+"n": "Thin Lizzy",
+"t": "Jailbreak",
+"m": []
+},
+{
+"v": "MkoeqtKUUe4",
+"n": "Guns N' Roses",
+"t": "Patience",
+"m": [
+"ballads"
+]
+},
+{
+"v": "MRj5KT3742o",
+"n": "Ted Nugent",
+"t": "Stranglehold",
+"m": []
 },
 {
 "v": "bSt4myecN_c",
@@ -531,12 +763,20 @@
 ]
 },
 {
-"v": "BMMGwtklEeE",
-"n": "Foo Fighters",
-"t": "The Pretender",
+"v": "vrXNGQ5WQU0",
+"n": "Steelheart",
+"t": "I'll Never Let You Go",
 "m": [
-"gym",
-"grunge"
+"ballads",
+"glam"
+]
+},
+{
+"v": "akoYOyky_3c",
+"n": "Seether",
+"t": "Fake It",
+"m": [
+"new"
 ]
 },
 {
@@ -560,6 +800,24 @@
 "n": "Led Zeppelin",
 "t": "Rock and Roll",
 "m": []
+},
+{
+"v": "vSxkLHWPAjk",
+"n": "Mötley Crüe",
+"t": "Home Sweet Home",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
+"v": "UCskpE9KGQU",
+"n": "AC/DC",
+"t": "Highway To Hell",
+"m": [
+"road",
+"gym"
+]
 },
 {
 "v": "KdSQA3SgWqk",
@@ -587,6 +845,23 @@
 ]
 },
 {
+"v": "EAvtkdQqusY",
+"n": "Warrant",
+"t": "Heaven",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
+"v": "PAyOcwZggnA",
+"n": "ZZ Top",
+"t": "Sharp Dressed Man",
+"m": [
+"party"
+]
+},
+{
 "v": "j-pcvD03sBA",
 "n": "Nazareth",
 "t": "Hair Of The Dog",
@@ -601,6 +876,23 @@
 "m": [
 "gym",
 "new"
+]
+},
+{
+"v": "ieWykOc3eXk",
+"n": "Breaking Benjamin",
+"t": "Something Wicked",
+"m": [
+"new"
+]
+},
+{
+"v": "BgpqOd9fNes",
+"n": "Cinderella",
+"t": "Don't Know What You Got (Till It's Gone)",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -638,11 +930,48 @@
 ]
 },
 {
-"v": "XZU5XyqnuyM",
-"n": "Mötley Crüe",
-"t": "Girls, Girls, Girls",
+"v": "D7S2qCKb6XE",
+"n": "Night Ranger",
+"t": "Sister Christian",
 "m": [
-"party",
+"ballads",
+"glam"
+]
+},
+{
+"v": "rLoAwVaC7QQ",
+"n": "Staind",
+"t": "Ghosts",
+"m": []
+},
+{
+"v": "KAljnUezZFk",
+"n": "Avenged Sevenfold",
+"t": "Nightmare",
+"m": [
+"new"
+]
+},
+{
+"v": "w3ay-dSVjZU",
+"n": "Queen",
+"t": "Fat Bottomed Girls",
+"m": []
+},
+{
+"v": "8D9c0OAQ6pU",
+"n": "Shinedown",
+"t": "Young Again",
+"m": [
+"new"
+]
+},
+{
+"v": "ZLwwIe_PjhE",
+"n": "Skid Row",
+"t": "18 And Life",
+"m": [
+"ballads",
 "glam"
 ]
 },
@@ -671,6 +1000,15 @@
 "m": [
 "road",
 "grunge"
+]
+},
+{
+"v": "Z8Oy2SUZjKc",
+"n": "White Lion",
+"t": "When the Children Cry",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -704,6 +1042,15 @@
 ]
 },
 {
+"v": "_o9e-660Np0",
+"n": "Winger",
+"t": "Miles Away",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "x5jJIZ8vYqQ",
 "n": "Led Zeppelin",
 "t": "Over the Hills and Far Away",
@@ -729,6 +1076,15 @@
 "t": "Hit Me With Your Best Shot",
 "m": [
 "party"
+]
+},
+{
+"v": "pxRHH5X0nIc",
+"n": "Def Leppard",
+"t": "Love Bites",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -764,6 +1120,15 @@
 ]
 },
 {
+"v": "xNRaDavYo1M",
+"n": "Bon Jovi",
+"t": "Wanted Dead or Alive",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "T0ZmErXkbxE",
 "n": "Guns N' Roses",
 "t": "Paradise City",
@@ -794,6 +1159,15 @@
 ]
 },
 {
+"v": "82SJBqFcrag",
+"n": "Extreme",
+"t": "More Than Words",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "4okh7Y25dmQ",
 "n": "Kiss",
 "t": "Detroit Rock City",
@@ -802,12 +1176,10 @@
 ]
 },
 {
-"v": "z25xrCoTdZI",
-"n": "Montrose",
-"t": "Rock Candy",
-"m": [
-"party"
-]
+"v": "_zO6lWfvM0g",
+"n": "Deep Purple",
+"t": "Smoke On The Water",
+"m": []
 },
 {
 "v": "eb3kAUQxinQ",
@@ -832,6 +1204,15 @@
 "t": "Welcome to the Jungle",
 "m": [
 "gym"
+]
+},
+{
+"v": "L1NGEsZrEg4",
+"n": "Great White",
+"t": "Save Your Love",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -864,12 +1245,21 @@
 "m": []
 },
 {
-"v": "l3kg5lTswA0",
-"n": "Greta Van Fleet",
-"t": "Highway Tune",
+"v": "H0r_tHgUUZ8",
+"n": "Slaughter",
+"t": "Up All Night",
 "m": [
-"road",
-"new"
+"party",
+"glam"
+]
+},
+{
+"v": "jEzsLSo5PzM",
+"n": "Damn Yankees",
+"t": "High Enough",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -888,10 +1278,12 @@
 ]
 },
 {
-"v": "5KOUEX_oG9k",
-"n": "Billy Squier",
-"t": "The Stroke",
-"m": []
+"v": "rIbMbXjbW98",
+"n": "The Who",
+"t": "Baba O'Riley",
+"m": [
+"road"
+]
 },
 {
 "v": "n-pC3ncVjEw",
@@ -900,11 +1292,21 @@
 "m": []
 },
 {
-"v": "8-hM3bTmV48",
-"n": "Joan Jett",
-"t": "I Love Rock 'n Roll",
+"v": "orsonBB3Lf4",
+"n": "Twisted Sister",
+"t": "We're Not Gonna Take It",
 "m": [
-"party"
+"party",
+"glam"
+]
+},
+{
+"v": "i_RLpEfMs1g",
+"n": "FireHouse",
+"t": "Love of a Lifetime",
+"m": [
+"ballads",
+"glam"
 ]
 },
 {
@@ -914,6 +1316,12 @@
 "m": [
 "glam"
 ]
+},
+{
+"v": "-Oh6hNFZ2KA",
+"n": "Van Halen",
+"t": "You Really Got Me",
+"m": []
 },
 {
 "v": "rmiy9aMcbB4",
@@ -929,6 +1337,22 @@
 "t": "The Red",
 "m": [
 "new"
+]
+},
+{
+"v": "bQtPzo-7AHs",
+"n": "Pearl Jam",
+"t": "Jeremy",
+"m": [
+"grunge"
+]
+},
+{
+"v": "vCVUW10LmFs",
+"n": "Journey",
+"t": "Faithfully",
+"m": [
+"ballads"
 ]
 },
 {
@@ -958,11 +1382,36 @@
 ]
 },
 {
+"v": "D3aaeGgxC8I",
+"n": "Mötley Crüe",
+"t": "Dr. Feelgood",
+"m": [
+"gym",
+"glam"
+]
+},
+{
 "v": "T4287tw_dwk",
 "n": "Foghat",
 "t": "Slow Ride",
 "m": [
 "road"
+]
+},
+{
+"v": "y6lfK3bH4z8",
+"n": "Guns N' Roses",
+"t": "November Rain",
+"m": [
+"ballads"
+]
+},
+{
+"v": "DDg2mSOmeIA",
+"n": "Audioslave",
+"t": "Show Me How to Live",
+"m": [
+"new"
 ]
 },
 {
@@ -1002,6 +1451,15 @@
 ]
 },
 {
+"v": "fhnfcHSPrfw",
+"n": "Bon Jovi",
+"t": "I'll Be There For You",
+"m": [
+"ballads",
+"glam"
+]
+},
+{
 "v": "KNkyQVe1MKw",
 "n": "Lita Ford",
 "t": "Kiss Me Deadly",
@@ -1011,10 +1469,12 @@
 ]
 },
 {
-"v": "VbP4qf8PjfI",
-"n": "Mountain",
-"t": "Mississippi Queen",
-"m": []
+"v": "-eGM0IJc70Y",
+"n": "Evanescence",
+"t": "Bring Me To Life",
+"m": [
+"new"
+]
 },
 {
 "v": "MJFIzb1PMW4",
