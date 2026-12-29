@@ -1,7 +1,7 @@
 {
  "_about": "What the site collects and which outside services it uses, as of the last time privacy.html and terms.html were read against it (scripts/legal_check.py).",
- "reviewed": "2026-12-28",
- "note": "Dec 28, 2026: both email lists, optional city, YouTube players on both sides, visit counter, idea and survey forms, outside form delivery service",
+ "reviewed": "2026-12-29",
+ "note": "Dec 29, 2026: one more anonymous tick question for people who work in metal (ind-time); the Have your say line in privacy.html already covers it",
  "found": [
   "metal email sign-up form MUIFAHFPPTTndp",
   "outside service: formsubmit.co",
@@ -38,6 +38,7 @@
   "visitors can fill in: ind-future",
   "visitors can fill in: ind-help",
   "visitors can fill in: ind-hurts",
+  "visitors can fill in: ind-time",
   "visitors can fill in: ind-works",
   "visitors can fill in: music",
   "visitors can fill in: name",

@@ -2,6 +2,17 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "metal-calendar.html (sample, unlinked, noindex): pick any city, see which nights already have a metal show on our list. scripts/calendar_part.py, scripts/city_geo.py (weekly).",
+   "have-your-say.html: people who work in metal now also get 'What eats most of your time?', before the Jan 5 invitations."
+  ],
+  "why": "Heavy: 'Best idea go', 'Why just local?'. Top need in our business research (clubs compete with whatever went on sale last week). Privacy page read again: its Have your say line already covers the new question.",
+  "number": "answers to say/<role>/time by Jan 31; calendar opens once it is linked",
+  "check_on": "2027-01-31",
+  "undo": "revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "scripts/data_archive.py: rebuilds the history of every show, festival and venue we ever listed (from Nov 15, 2026) out of git. Writes nothing in the repo."
   ],
   "why": "Heavy: 'Yes' to a weekly saved copy of our own tour, festival and venue data. The site only keeps what is ahead; trends need the past.",

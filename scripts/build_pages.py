@@ -1282,6 +1282,7 @@ if not os.path.exists("show/albums.json") or open("show/albums.json", encoding="
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "world_shows_part.py"), encoding="utf-8").read())   # metal shows worldwide (owner, Dec 20, 2026)
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "shows_report_part.py"), encoding="utf-8").read())   # metal shows report (Heavy, Dec 28, 2026)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "calendar_part.py"), encoding="utf-8").read())   # city calendar of metal shows (Heavy, Dec 29, 2026)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rock_part.py"), encoding="utf-8").read())   # HeavyMusix Rock (Heavy, Dec 28, 2026)
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rock_site.py"), encoding="utf-8").read())   # the whole /rock/ side, built from the metal side
