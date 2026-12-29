@@ -426,6 +426,19 @@ try:
         _m = re.search(r"Hear (.+?) free on HeavyMusix Radio", str(_e.get("more", "")) + " " + str(_e.get("text", "")))
         if _m and _m.group(1).lower() not in ("it all", "bands", "them") and _m.group(1).lower() not in _cat:
             _bad.append(f"{_e['date']} {_e.get('slot')}: says hear {_m.group(1)} on the radio, but it has no songs there")
+        # Posts auditor, Dec 29, 2026: the Dec 31 and Jan 4 "Metal workout" posts named Rammstein and Disturbed as songs on
+        # the gym playlist; neither is on it (show/gym.json), and both are bands robots never add to the metal radio.
+        # A post that points at gym.html may name only bands that are really on that playlist.
+        if _pg == "gym.html":
+            _gb = {str(x.get("b", "")).lower() for x in json.load(open("show/gym.json", encoding="utf-8")).get("songs", [])}
+            _txt = " ".join(str(_e.get(k, "")) for k in ("big", "body", "hook", "text", "yt_title"))
+            # Band names as written (case kept), so a plain word like "death" in the text never counts as the band Death.
+            _names = {str(x.get("n", "")) for x in json.load(open("show/catalog.json", encoding="utf-8"))} | {
+                "Rammstein", "Disturbed", "Five Finger Death Punch", "Avenged Sevenfold", "Tool", "Rob Zombie",
+                "White Zombie", "System Of A Down", "Ministry", "Korn", "Ghost", "BABYMETAL", "Linkin Park"}
+            for _n in sorted(_names):
+                if len(_n) > 3 and _n.lower() not in _gb and re.search(r"(?<![\w])" + re.escape(_n) + r"(?![\w])", _txt):
+                    _bad.append(f"{_e['date']} {_e.get('slot')}: names {_n} but it isn't on the gym playlist")
     if _bad:
         problems.append("Queued posts promise what isn't there: " + "; ".join(_bad) + ". Fix them in social/queue.json.")
     elif not _rep:

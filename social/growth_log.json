@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Posts auditor: (1) The Dec 31 and Jan 4 'Metal workout' posts in social/queue.json named Rammstein (both) and Disturbed (Jan 4) as songs on the gym playlist; neither is on it (show/gym.json) and both are bands robots never add. Bodies now name only bands really on it (Slipknot, Metallica, Pantera, Megadeth, Slayer). (2) Dec 31 had three promos in a row on Bluesky/Discord (11:41 site promo, 1:41 gym playlist, 3:41 'Kreator: 5 songs' ad); the 3:41 slot is now a checked Kreator story (drummer Ventor sang lead on songs on their first two albums), with a Short. (3) New check in scripts/health_check.py 9b4: a queued post pointing at gym.html may name only bands on show/gym.json (would have caught both).",
+  "why": "A false claim on screen and in captions (the body is printed on the video), plus the spam guard (no two promos back to back on one platform).",
+  "touches": "Only those three queue entries and one health check; the Kreator ad comes back on its normal rotation. Turned down: deleting the gym posts (they're the January gym-traffic test).",
+  "number": "Dec 31 3:41 PM Short views vs the Dec 28 Exodus ad Short (52)",
+  "check_next": "2027-01-02",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
   "change": "(1) Morning 'New on HeavyMusix Radio' posts for Blue Medusa (Dec 31) and Entheos (Jan 2) in social/queue.json now carry their hook on screen and in the YouTube title ('Blue Medusa: She left Arch Enemy. This is her new band.') instead of a bare band name. (2) scripts/social_plan.py preview warns when a morning or evening 'big' is 3 words or fewer. (3) Fix: first_sentence() in social_plan.py cut bios at an initial; Coroner's Bluesky post today ended 'Tommy T.' (Sepultura, Dr. Living Dead!, Avenged Sevenfold had the same cut waiting).",
   "why": "Stranger check: today's 8:41 AM Short opened on just 'Praetor' under 'New on HeavyMusix Radio', and its YouTube title was 'New on HeavyMusix Radio: Praetor': 32 views by afternoon. Same week, Shorts with the story on frame 0 and in the title: Lemmy 1,054, Trivium 1,002, Judas Priest 1,234. Ad-style or name-only Shorts: Exodus 52, Testament 82. Rendered the new Blue Medusa reel and looked at frames 0, 1 and 9 s: hook big and readable, video check passed. Decision test: same look, true text already checked by the queue writer, only moved. Also touches: Instagram/Facebook first frame of those two posts (same card). Turned down: changing the 'New on radio' template itself (a smaller unknown band still needs its name somewhere; the kicker keeps it).",
   "number": "YouTube views of the Dec 31 Blue Medusa and Jan 2 Entheos Shorts after 48 hours, vs Praetor (32 at about 8 hours).",

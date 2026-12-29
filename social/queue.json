@@ -332,7 +332,7 @@
   "slot": "afternoon",
   "kicker": "Metal workout",
   "big": "40 heavy songs for the gym. Free.",
-  "body": "Slipknot, Metallica, Pantera, Rammstein, Megadeth, Slayer and more. No sign-up. Just press play.",
+  "body": "Slipknot, Metallica, Pantera, Megadeth, Slayer and more. No sign-up. Just press play.",
   "hook": "🏋️ YOUR GYM'S MUSIC IS TOO SOFT 🤘",
   "text": "Back in the gym this week? We built the playlist: 40 heavy songs, starting with Slipknot, Metallica, Pantera and Megadeth.\n\nFree. No sign-up. Just press play.",
   "third_short": true,
@@ -341,14 +341,15 @@
   "tags": "#metalworkout #gymmetal #metal #HeavyMusix #metalhead",
   "more": "Free metal gym playlist, no sign-up: heavymusix.com/gym",
   "ask": "What song gets you through the last rep? 👇",
-  "note": "Dec 26: January gym traffic; page and playlist show/gym.json."
+  "note": "Dec 26: January gym traffic; page and playlist show/gym.json.",
+  "fixed": "Posts auditor Dec 29: body named Rammstein, which isn't on the gym playlist (show/gym.json)"
  },
  {
   "date": "2027-01-04",
   "slot": "evening",
   "kicker": "Metal workout",
   "big": "Your gym's music is too soft. Fix it.",
-  "body": "40 heavy songs, free: Slipknot, Metallica, Pantera, Rammstein, Disturbed, Megadeth. Just press play.",
+  "body": "40 heavy songs, free: Slipknot, Metallica, Pantera, Slayer, Megadeth. Just press play.",
   "hook": "🏋️ FIRST MONDAY BACK AT THE GYM 🤘",
   "text": "First Monday of the year and the gym is packed. Drown out the pop: 40 heavy songs, one Play button.\n\nFree. No sign-up.",
   "yt_title": "Your gym's music is too soft",
@@ -356,7 +357,8 @@
   "tags": "#metalworkout #gymmetal #metal #HeavyMusix #metalhead",
   "more": "Free metal gym playlist, no sign-up: heavymusix.com/gym",
   "ask": "What song gets you through the last rep? 👇",
-  "note": "Dec 26: January gym traffic; page and playlist show/gym.json."
+  "note": "Dec 26: January gym traffic; page and playlist show/gym.json.",
+  "fixed": "Posts auditor Dec 29: body named Rammstein and Disturbed, neither on the gym playlist (show/gym.json)"
  },
  {
   "date": "2027-01-05",
@@ -1060,5 +1062,21 @@
   "tags": "#Motorhead #AceOfSpades #metal #HeavyMusix #metalhead #metalhistory",
   "yt_title": "Motörhead: That desert on Ace of Spades? Not a desert.",
   "note": "Replaces a plain ad. Facts: Loudwire, Wikipedia, Lemmy quoted by Raw Music TV."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "matinee",
+  "kicker": "Kreator",
+  "big": "Their drummer sang too",
+  "body": "On Endless Pain (1985) and Pleasure to Kill (1986), drummer Ventor sang lead on some songs. Mille Petrozza sang the rest.",
+  "hook": "⚡ KREATOR'S DRUMMER SANG ON THEIR FIRST TWO ALBUMS ⚡",
+  "text": "Kreator started in Essen, Germany, in 1982. On their first two albums, Endless Pain (1985) and Pleasure to Kill (1986), drummer Ventor took lead vocals on some songs, with Mille Petrozza singing the rest.\n\nForty-plus years later, the two of them are still in the band.",
+  "ask": "Drummers who sing: who's the best? 👇",
+  "page": "bands/kreator.html",
+  "more": "Hear Kreator free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Kreator #metal #HeavyMusix #metalhead #metalhistory",
+  "third_short": true,
+  "yt_title": "Kreator: their drummer sang too",
+  "note": "Posts auditor Dec 29: replaces the planned 'Kreator: 5 songs. Free. Press play.' ad, which made three promos in a row on Bluesky/Discord after the 11:41 site promo and the 1:41 gym playlist post. Facts: show/bands.json (bio, album lineups 'drums, vocals' checked on two sources); Wikipedia Endless Pain and Jürgen Reil; Sputnikmusic."
  }
 ]
