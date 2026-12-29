@@ -1446,10 +1446,10 @@
    "song": "Black Betty",
    "radio_plays_2014": 57,
    "score": 0.705,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "an old folk song with a racial history; drew a boycott in 1977",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Heavy, Dec 28, 2026: keep. Old folk song; no hate in the words",
+   "heavy_keep": true
   },
   {
    "band": "The Who",

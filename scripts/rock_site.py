@@ -150,7 +150,7 @@ _ix = _ix.replace("PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M", _rk_pid).replace("Every 
 _mx = [(m["name"], [s["v"] for s in _RCAT if m["id"] in s["m"]]) for m in _rk_moods]
 _mxh = "".join(f'<button type="button" class="btn ghost" data-playband="{esc(",".join(v))}" data-label="{esc(n)} mix">&#9654;&#xFE0E; {esc(n)}</button>' for n, v in _mx if len(v) >= 8)
 _ix = _ix.replace('<section id="hm-grid">', f'<section id="mixes" aria-labelledby="mixes-h"><div class="wrap"><h2 id="mixes-h">Pick a mix</h2><div class="btns rockmix">{_mxh}</div></div></section>\n\n<section id="hm-grid">', 1)
-_ix = re.sub(r'<div><p class="kicker">Join the HeavyMusix family</p>.*?</div>\s*<a class="btn" href="newsletter.html">.*?</a>',
+_ix = re.sub(r'<div><p class="kicker">Join the HeavyMusix family</p>.*?</div>\s*<div class="joinhere" data-joinbox="home"></div>',
              '<div><p class="kicker">Join the HeavyMusix family</p><h2>Rock out with us every day</h2>\n  <p class="muted">Follow HeavyMusix Rock on YouTube: the 24/7 playlist, new songs added daily and reshuffled every morning.</p>\n  </div>\n'
              '  <a class="btn" href="https://www.youtube.com/@HeavyMusixRock?sub_confirmation=1" target="_blank" rel="noopener">Follow on YouTube</a>', _ix, count=1, flags=re.S)
 to_rock(_ix, "index.html", words=True)

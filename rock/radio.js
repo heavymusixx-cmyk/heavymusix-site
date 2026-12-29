@@ -34,6 +34,17 @@
     '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="joinhp" aria-label="Leave this empty"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">' +
     '<p class="joinfine">Every Tuesday: big stories and shows near you. Leave in one click. We never sell or share your email. <a href="privacy.html">Privacy</a></p>' +
     '<p class="joinmsg" role="status" aria-live="polite"></p></form>';
+  /* The email box itself, right on the page, not a link to another page (Dec 28, 2026: nobody was signing up because the box sat
+     one page away; the "3 started, 0 finished" of Dec 27 was our own counter, not people). <div data-joinbox="story"></div> */
+  function joinBoxes(){
+    document.querySelectorAll('[data-joinbox]').forEach(function(d){
+      if (d.firstChild) return;
+      var k = d.getAttribute('data-joinbox');
+      d.innerHTML = JOINBOX.replace(/pj-email/g, 'jb-' + k);
+      var f = d.querySelector('form'); f.dataset.from = k; f.dataset.s = '1';
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinBoxes); else joinBoxes();
   /* "Shows near you" box on the show pages (Heavy, Dec 26, 2026): <div data-nearjoin="Phoenix, AZ"></div>. Same list and same one
      Tuesday email; the city is what puts that fan's local shows on top (scripts/fan_email.py). */
   function nearJoin(){
@@ -1255,7 +1266,7 @@
       var target = hash && document.getElementById(hash.slice(1));
       if (target) openAround(target);
       if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
-      return runScripts(scripts).then(function(){ markHome(); citySearch(); nearJoin(); });
+      return runScripts(scripts).then(function(){ markHome(); citySearch(); nearJoin(); joinBoxes(); });
     }).catch(function(){ location.href = url; });
   }
 

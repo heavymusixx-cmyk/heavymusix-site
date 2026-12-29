@@ -1578,3 +1578,5 @@ h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"
 html[data-side="rock"][data-skin="blood"]{--blood:#8a4f0c;--blood-hot:#f0a030;--blood-text:#f5b24a;--glow:232,150,42;--glow-deep:110,60,10}
 .brand-rock{display:block;text-align:center;font:700 14px/1 var(--text);letter-spacing:.6em;padding-left:.6em;margin:2px 0 4px;color:var(--blood-text);text-transform:uppercase}
 .rockmix{display:flex;flex-wrap:wrap;gap:10px}
+/* Email box right on the page (Dec 28, 2026) */
+.joinhere{max-width:560px;width:100%}.joinhere .joinform{margin:0}

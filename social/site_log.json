@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "The one-field email box now sits right on the metal home page and on every built page (stories, bands, history) instead of a button to another page.",
+   "Black Betty kept on the rock playlist (Heavy)."
+  ],
+  "why": "Almost nobody tried to sign up because the box was one page away. The Dec 27 '3 started, 0 finished' most likely came from our own counter counting arrivals.",
+  "undo": "index.html: put back the Sign up free button; build_pages.py: put back the FANMAIL button; radio.js: remove joinBoxes()."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "/rock/ is now the full twin of the metal side: home, shows by city (club info, ages, directions, My shows), festivals, news, bands A-Z with band pages, search, menu, About, Get heard, player and pop-out. Built by scripts/rock_site.py from the metal files with rock data.",
    "173 rock arena, stadium and Sphere dates added (Def Leppard, Foo Fighters, Bon Jovi, Rush, Creed and Shinedown, Lynyrd Skynyrd and Foreigner), two sources each.",
    "Band form asks Metal, Rock or Both.",
