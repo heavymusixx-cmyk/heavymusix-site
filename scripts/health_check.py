@@ -678,6 +678,18 @@ try:
     _rp = open("rock.html", encoding="utf-8").read() if os.path.exists("rock.html") else ""
     if not _rp or "radio.js" in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
         _rk.append("rock.html is missing, loads the metal radio, or its song list is short (scripts/rock_part.py, show/rock_playlist.json)")
+    # The rotating scroll and the mood mixes (Dec 28, 2026)
+    _sc = json.load(open("show/scroll.json", encoding="utf-8"))
+    for _side in ("metal", "rock"):
+        if len(_sc.get(_side, [])) < 6:
+            _rk.append(f"the {_side} scroll has only {len(_sc.get(_side, []))} rotating lines (show/scroll.json, scripts/rock_part.py)")
+        _dead = [x["u"] for x in _sc.get(_side, []) if x["u"].startswith("/") and x["u"] != "/" and not os.path.exists(x["u"].split("#")[0].lstrip("/"))]
+        if _dead:
+            _rk.append("dead link in the scroll: " + ", ".join(_dead[:4]))
+    _rsongs = json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])
+    _thin = [m["name"] for m in json.load(open("social/rock_moods.json", encoding="utf-8")).get("moods", []) if sum(m["id"] in s.get("m", []) for s in _rsongs) < 8]
+    if len(_thin) > 1:   # one may be waiting for its songs
+        _rk.append("rock mixes with under 8 songs, so hidden on the page: " + ", ".join(_thin))
     _nosw = [f for f in glob.glob("*.html") + glob.glob("bands/*.html") + glob.glob("news/*.html") if 'class="wip"' in (_h := open(f, encoding="utf-8").read()) and "sideswitch" not in _h]
     if _nosw:
         _rk.append(f"{len(_nosw)} page(s) without the Metal | Rock switch: " + ", ".join(_nosw[:5]))
