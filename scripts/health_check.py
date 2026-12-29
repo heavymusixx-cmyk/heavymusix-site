@@ -809,6 +809,21 @@ try:
     for _f, _w in (("radio.js", "side-start/"), ("rock/radio.js", "side-start/"), ("have-your-say.html", 'name="ind-time"')):
         if _w not in open(_f, encoding="utf-8").read():
             _dw.append(f"{_f} no longer has {_w}")
+    # Dec 29, 2026 promises kept: club sizes looked up every night, one "by the numbers" post a week, no show listed twice.
+    _cq = json.load(open("show/capacity_queue.json", encoding="utf-8"))["venues"]
+    _tried, _nights = sum(v.get("status") != "todo" for v in _cq), _days("2026-12-29")
+    if _nights >= 3 and _tried < len(_cq) and _tried < 3 * (_nights - 1):
+        _dw.append(f"only {_tried} club sizes looked up in {_nights} nights (the nightly world-shows task does 5 a night from show/capacity_queue.json)")
+    _nq = [q["date"] for q in json.load(open("social/queue.json", encoding="utf-8")) if "by the numbers" in (q.get("kicker") or "").lower()]
+    if now.date() >= datetime.date(2027, 1, 14) and not any(-7 <= _days(d) <= 7 for d in _nq):
+        _dw.append("no 'by the numbers' post within a week either side of today (the social manager writes one a week in social/queue.json)")
+    _once = {}
+    for _d, _k, _b, _v in _cj["shows"]:
+        for _x in {x.strip().lower() for x in _b.split(",")}:
+            _once[(_d, _k, _x)] = _once.get((_d, _k, _x), 0) + 1
+    _twice = sorted(k for k, n in _once.items() if n > 1)
+    if _twice:
+        _dw.append(f"{len(_twice)} band(s) listed twice in one city on one night: " + "; ".join(" ".join(k) for k in _twice[:4]))
     if _dw:
         problems.append("Data work: " + "; ".join(_dw) + ".")
     else:
