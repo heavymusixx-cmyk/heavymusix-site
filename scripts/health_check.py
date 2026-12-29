@@ -34,6 +34,8 @@ for f in glob.glob("*.html") + glob.glob("*/*.html"):
     for href in re.findall(r'href="([^"#:?]+\.html)', open(f, encoding="utf-8").read()):
         if "'" in href or "+" in href or href.startswith("//"):
             continue
+        if f.startswith("rock/") and os.path.exists("rock/" + href):   # rock pages read links from /rock/
+            continue
         if not os.path.exists(href.lstrip("/")):
             broken.add(f"{f} -> {href}")
 if broken:
@@ -675,9 +677,9 @@ try:
     elif _dr.get("picks_done"):
         _rk.append("the rock picks are in but the playlist was never built (run rock-playlist.yml)")
     # The rock page and the Metal | Rock switch (live Dec 28, 2026)
-    _rp = open("rock.html", encoding="utf-8").read() if os.path.exists("rock.html") else ""
-    if not _rp or "radio.js" in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
-        _rk.append("rock.html is missing, loads the metal radio, or its song list is short (scripts/rock_part.py, show/rock_playlist.json)")
+    _rp = open("rock/index.html", encoding="utf-8").read() if os.path.exists("rock/index.html") else ""
+    if "/rock/radio.js" not in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
+        _rk.append("the rock home page is missing, loads the wrong player, or its song list is short (scripts/rock_site.py, show/rock_playlist.json)")
     # The rotating scroll and the mood mixes (Dec 28, 2026)
     _sc = json.load(open("show/scroll.json", encoding="utf-8"))
     for _side in ("metal", "rock"):
@@ -693,6 +695,14 @@ try:
     _nosw = [f for f in glob.glob("*.html") + glob.glob("bands/*.html") + glob.glob("news/*.html") if 'class="wip"' in (_h := open(f, encoding="utf-8").read()) and "sideswitch" not in _h]
     if _nosw:
         _rk.append(f"{len(_nosw)} page(s) without the Metal | Rock switch: " + ", ".join(_nosw[:5]))
+    # Every link, picture and file on both sides, and nothing mixed between them (Heavy, Dec 28, 2026: "flawless for Rock and Metal")
+    import subprocess as _spx
+    _st = _spx.run([sys.executable, "scripts/side_test.py"], capture_output=True, text=True, timeout=600)
+    if _st.returncode:
+        _rk.append("side test: " + " ".join(_st.stdout.split())[:500])
+    _rsh = [s for s in json.load(open("show/rock_shows.json", encoding="utf-8")).get("shows", []) if s.get("d", "") >= now.strftime("%Y-%m-%d")]
+    if len(_rsh) < 25:
+        _rk.append(f"only {len(_rsh)} rock tour dates left in show/rock_shows.json: the rock shows task needs to add new tours")
     # (c) Held pages stay off the site until Heavy says go
     _held = [f for f in ("royalty-check.html", "band-welcome.html", "band-form-help.html") if os.path.exists(f)]
     if _held:

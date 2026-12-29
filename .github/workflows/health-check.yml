@@ -37,8 +37,9 @@ jobs:
           set +e
           pip install --quiet playwright
           python scripts/click_test.py https://heavymusix.com; a=$?
-          python scripts/build_pages.py > /dev/null; python scripts/radio_test.py .; r=$?   # does Listen free make sound (Dec 23, 2026)
-          exit $((a + r))
+          python scripts/build_pages.py > /dev/null; python scripts/radio_test.py .; r=$?
+          (python -m http.server 8123 > /dev/null 2>&1 &); sleep 2; python scripts/side_test.py --browser http://localhost:8123; s=$?   # menu, search, mixes, shows on both sides, computer and phone (Dec 28, 2026)   # does Listen free make sound (Dec 23, 2026)
+          exit $((a + r + s))
       - name: Open or update the alert
         if: steps.check.outcome == 'failure' || steps.click.outcome == 'failure'
         env:

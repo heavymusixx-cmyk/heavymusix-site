@@ -17,14 +17,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Pirata+One&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=180">
+<link rel="stylesheet" href="style.css?v=181">
 <script src="skin.js?v=7"></script>
 <meta property="og:image" content="https://heavymusix.com/og/default.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav class="sideswitch" aria-label="Metal or rock"><a href="/" aria-current="true">Metal</a><a href="/rock.html">Rock</a></nav>
+<nav class="sideswitch" aria-label="Metal or rock"><a href="/" aria-current="true">Metal</a><a href="/rock/">Rock</a></nav>
 <div class="wip"><button type="button" class="wipplay" data-playradio>Free 24/7 metal radio. <span aria-hidden="true">&#9654;&#xFE0E;</span> Press play.</button></div>
 <header class="site"><div class="wrap">
   <div class="brand"><a class="logo" href="index.html">Heavy<span>Musix</span><sup class="tm" aria-hidden="true">&trade;</sup></a><span class="brand-tag">Where every Band and MetalHead belongs.&trade;</span></div><nav class="topnav" aria-label="Main pages"><a href="metal-shows.html">Shows</a><a href="metal-festivals.html">Festivals</a><a href="news.html">News</a><a href="bands.html">Bands</a><a href="submit.html">Get heard</a></nav>
@@ -120,6 +120,11 @@
   <fieldset disabled style="border:0;padding:0;margin:0;display:grid;gap:14px">
   <legend class="muted">Closed until submissions open</legend>
     <label>Band name <input name="band" required></label>
+    <fieldset class="sidepick" style="border:1px solid #555;padding:10px 14px;margin:0"><legend>What do you play?</legend>
+      <label class="chk"><input type="radio" name="side" value="Metal" checked> Metal</label>
+      <label class="chk"><input type="radio" name="side" value="Rock"> Rock</label>
+      <label class="chk"><input type="radio" name="side" value="Both"> Both: we cross over</label>
+    </fieldset>
     <label>City and country <input name="where" required placeholder="Phoenix, USA"></label>
     <label>Music links (Bandcamp, Spotify, YouTube; at least 4 songs) <textarea name="music" rows="3" required></textarea></label>
     <label>Short bio <textarea name="bio" rows="5" required placeholder="Who you are, when you started, what you sound like, what you've released"></textarea></label>
@@ -173,9 +178,9 @@ function sendBand(e){
   e.preventDefault(); return false; // submissions closed until legal setup is done; remove this line to reopen
   e.preventDefault();
   var d=new FormData(document.getElementById('bandform'));
-  var body='Band: '+d.get('band')+'\nFrom: '+d.get('where')+'\n\nMusic:\n'+d.get('music')+'\n\nBio:\n'+d.get('bio')+'\n\nPhotos and logo: '+d.get('photos')+'\nContact: '+d.get('contact')+'\nSocial and merch: '+(d.get('social')||'-')+'\n\nRights: We, the band members and songwriters, own this music. If our band is selected, HeavyMusix may play it on the radio, streams and clips and feature our band.';
+  var body='Band: '+d.get('band')+'\nSide: '+(d.get('side')||'Metal')+'\nFrom: '+d.get('where')+'\n\nMusic:\n'+d.get('music')+'\n\nBio:\n'+d.get('bio')+'\n\nPhotos and logo: '+d.get('photos')+'\nContact: '+d.get('contact')+'\nSocial and merch: '+(d.get('social')||'-')+'\n\nRights: We, the band members and songwriters, own this music. If our band is selected, HeavyMusix may play it on the radio, streams and clips and feature our band.';
   var c=String(d.get('contact')||''), em=(c.match(/[^\s<>,;]+@[^\s<>,;]+\.[a-z]{2,}/i)||[''])[0];
-  hmxSend(document.getElementById('bandform'),'submit@heavymusix.com','Band submission: '+d.get('band')+' ('+d.get('where')+')',body,em);
+  hmxSend(document.getElementById('bandform'),'submit@heavymusix.com','Band submission ('+(d.get('side')||'Metal')+'): '+d.get('band')+' ('+d.get('where')+')',body,em);
   return false;
 }
 </script>
@@ -188,7 +193,7 @@ function sendBand(e){
   <p class="footlinks"><a href="submit.html">For bands</a><a href="about.html">About</a><a href="ideas.html">Share an idea</a><a href="privacy.html">Privacy</a><a href="mailto:info@heavymusix.com">Contact</a><button type="button" class="linkbtn" data-follow>Follow us</button></p>
   <p class="footfine">Free to express, never to harm. Hate and racism are not welcome here.<br>&copy; 2026 HeavyMusix, Phoenix, Arizona. All rights reserved. HeavyMusix&trade; and our slogans are trademarks of HeavyMusix.</p>
 </div></footer>
-<script src="radio.js?v=117"></script>
+<script src="radio.js?v=118"></script>
 <script data-goatcounter="https://heavymusix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

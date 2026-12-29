@@ -13,7 +13,7 @@
   var SPEED = 1.5;  // Heavy, Dec 28, 2026: "too long"; the push is now about 2 s. Before:  // owner, Dec 20, 2026: the push plays a little faster (about 2.6 s instead of 3)
   var HOLD = 700;   // Heavy, Dec 28, 2026: "too long" (was 1500). Before:   // owner, Dec 20, 2026: "a little bit too long" (was 1800 from Dec 18); a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
-  if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
+  if (!ON || !/^\/(rock\/)?(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there
   var nav = 'navigate'; try { nav = performance.getEntriesByType('navigation')[0].type; } catch (e) {}
   if (!force && (nav === 'back_forward' || (nav !== 'reload' && document.referrer.indexOf(location.origin + '/') === 0))) return;   // already inside the site (the logo, a menu link, Back): straight to the page
@@ -37,9 +37,9 @@
     '#hmd canvas{position:absolute;pointer-events:none}';
   document.head.appendChild(css); D.classList.add('hmd');
 
-  var logo = new Image(); logo.src = 'images/doors/logo.webp';
+  var logo = new Image(); logo.src = '/images/doors/logo.webp';
   var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'auto';
-  v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = 'images/doors/' + skin + '.mp4'; v.load();
+  v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.src = '/images/doors/' + skin + '.mp4'; v.load();
   var root, L, R, cv, gl, lc = [], done = false, raf = 0, start = 0, own = 0, holdEnd = 0, kicked = false, bad = false;
   var safety = setTimeout(end, 9000 + HOLD);                                    // whatever happens, the page is free
 

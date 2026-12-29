@@ -1,0 +1,1908 @@
+{
+"_about": "Rock tour dates for the rock side only (Heavy, Dec 28, 2026: 'Rock should also include the big arenas and stuff for the Rock bands'): arenas, stadiums, amphitheaters, clubs, Sphere. Same shape and rule as show/world_shows.json: two sources each, ok true, never guessed. The metal side never reads this file.",
+"shows": [
+{
+"d": "2027-01-15",
+"bands": "Rush",
+"venue": "Movistar Arena",
+"city": "Buenos Aires, Argentina",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-01-22",
+"bands": "Rush",
+"venue": "Arena da Baixada",
+"city": "Curitiba, Brazil",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-01-24",
+"bands": "Rush",
+"venue": "Allianz Parque",
+"city": "São Paulo, Brazil",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-01-30",
+"bands": "Rush",
+"venue": "Estádio Nilton Santos (Engenhão)",
+"city": "Rio de Janeiro, Brazil",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-01",
+"bands": "Rush",
+"venue": "Estádio Mineirão",
+"city": "Belo Horizonte, Brazil",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-04",
+"bands": "Rush",
+"venue": "Arena BRB",
+"city": "Brasília, Brazil",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-19",
+"bands": "Rush",
+"venue": "La Défense Arena",
+"city": "Paris, France",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-21",
+"bands": "Rush",
+"venue": "Uber Arena",
+"city": "Berlin, Germany",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-23",
+"bands": "Rush",
+"venue": "Ziggo Dome",
+"city": "Amsterdam, Netherlands",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-25",
+"bands": "Bon Jovi",
+"venue": "Tokyo Dome",
+"city": "Tokyo, Japan",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-02-25",
+"bands": "Rush",
+"venue": "Olympiahalle",
+"city": "Munich, Germany",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-02-27",
+"bands": "Bon Jovi",
+"venue": "Tokyo Dome",
+"city": "Tokyo, Japan",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-02-28",
+"bands": "Rush",
+"venue": "LANXESS Arena",
+"city": "Cologne, Germany",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-02",
+"bands": "Def Leppard",
+"venue": "PPL Center",
+"city": "Allentown, PA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-02",
+"bands": "Rush",
+"venue": "Barclays Arena",
+"city": "Hamburg, Germany",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-04",
+"bands": "Bon Jovi",
+"venue": "Marvel Stadium",
+"city": "Melbourne, Australia",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-03-04",
+"bands": "Rush",
+"venue": "Hanns-Martin-Schleyer-Halle",
+"city": "Stuttgart, Germany",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-05",
+"bands": "Def Leppard",
+"venue": "Bell Centre",
+"city": "Montreal, QC",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-07",
+"bands": "Def Leppard",
+"venue": "Little Caesars Arena",
+"city": "Detroit, MI",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-08",
+"bands": "Rush",
+"venue": "OVO Hydro",
+"city": "Glasgow, UK",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-09",
+"bands": "Def Leppard",
+"venue": "Scotiabank Arena",
+"city": "Toronto, ON",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-11",
+"bands": "Bon Jovi",
+"venue": "Accor Stadium",
+"city": "Sydney, Australia",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-03-11",
+"bands": "Def Leppard",
+"venue": "Centre Vidéotron",
+"city": "Quebec City, QC",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-12",
+"bands": "Rush",
+"venue": "Co-op Live",
+"city": "Manchester, UK",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-13",
+"bands": "Def Leppard",
+"venue": "Prudential Center",
+"city": "Newark, NJ",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-16",
+"bands": "Rush",
+"venue": "The O2",
+"city": "London, UK",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-17",
+"bands": "Def Leppard",
+"venue": "TD Garden",
+"city": "Boston, MA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-18",
+"bands": "Rush",
+"venue": "The O2",
+"city": "London, UK",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-19",
+"bands": "Def Leppard",
+"venue": "Bridgestone Arena",
+"city": "Nashville, TN",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-21",
+"bands": "Def Leppard",
+"venue": "Capital One Arena",
+"city": "Washington, DC",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-23",
+"bands": "Def Leppard",
+"venue": "PPG Paints Arena",
+"city": "Pittsburgh, PA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-25",
+"bands": "Def Leppard",
+"venue": "United Center",
+"city": "Chicago, IL",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-27",
+"bands": "Def Leppard",
+"venue": "Target Center",
+"city": "Minneapolis, MN",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-27",
+"bands": "Rush",
+"venue": "TAURON Arena Kraków",
+"city": "Kraków, Poland",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-29",
+"bands": "Def Leppard",
+"venue": "Ball Arena",
+"city": "Denver, CO",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-30",
+"bands": "Rush",
+"venue": "Unipol Dome",
+"city": "Milan, Italy",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-03-31",
+"bands": "Def Leppard",
+"venue": "Delta Center",
+"city": "Salt Lake City, UT",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-01",
+"bands": "Rush",
+"venue": "St. Jakobshalle",
+"city": "Basel, Switzerland",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-04",
+"bands": "Rush",
+"venue": "Royal Arena",
+"city": "Copenhagen, Denmark",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-06",
+"bands": "Rush",
+"venue": "Unity Arena",
+"city": "Oslo, Norway",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-08",
+"bands": "Rush",
+"venue": "Avicii Arena",
+"city": "Stockholm, Sweden",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-10",
+"bands": "Rush",
+"venue": "Veikkaus Arena",
+"city": "Helsinki, Finland",
+"src": [
+"https://www.kerrang.com/rush-2027-live-dates-south-america-uk-europe-geddy-lee-alex-lifeson-fifty-something-tour",
+"https://www.musicradar.com/artists/rush-announce-2027-uk-europe-south-america-live-shows-fifty-something-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-13",
+"bands": "Def Leppard",
+"venue": "Moody Center",
+"city": "Austin, TX",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-16",
+"bands": "Def Leppard",
+"venue": "Simmons Bank Arena",
+"city": "North Little Rock, AR",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-18",
+"bands": "Def Leppard",
+"venue": "Dickies Arena",
+"city": "Fort Worth, TX",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-20",
+"bands": "Def Leppard",
+"venue": "Regions Arena",
+"city": "Mobile, AL",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-22",
+"bands": "Def Leppard",
+"venue": "INTRUST Bank Arena",
+"city": "Wichita, KS",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-24",
+"bands": "Def Leppard",
+"venue": "Pinnacle Bank Arena",
+"city": "Lincoln, NE",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-26",
+"bands": "Def Leppard",
+"venue": "T-Mobile Center",
+"city": "Kansas City, MO",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-29",
+"bands": "Def Leppard",
+"venue": "Desert Diamond Arena",
+"city": "Glendale, AZ",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-01",
+"bands": "Def Leppard",
+"venue": "Hollywood Bowl",
+"city": "Los Angeles, CA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-05",
+"bands": "Def Leppard",
+"venue": "Chase Center",
+"city": "San Francisco, CA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-07",
+"bands": "Def Leppard",
+"venue": "Golden 1 Center",
+"city": "Sacramento, CA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-09",
+"bands": "Def Leppard",
+"venue": "Climate Pledge Arena",
+"city": "Seattle, WA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-11",
+"bands": "Def Leppard",
+"venue": "Numerica Veterans Arena",
+"city": "Spokane, WA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-11",
+"bands": "Foo Fighters",
+"venue": "American Family Field",
+"city": "Milwaukee, WI",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-14",
+"bands": "Def Leppard",
+"venue": "Rogers Arena",
+"city": "Vancouver, BC",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-14",
+"bands": "Foo Fighters",
+"venue": "Kauffman Stadium",
+"city": "Kansas City, MO",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-16",
+"bands": "Def Leppard",
+"venue": "Rogers Place",
+"city": "Edmonton, AB",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-16",
+"bands": "Foo Fighters",
+"venue": "Roaming Hills",
+"city": "Saint Charles, IA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-19",
+"bands": "Foo Fighters",
+"venue": "Target Field",
+"city": "Minneapolis, MN",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-21",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-05-22",
+"bands": "Foo Fighters",
+"venue": "Daikin Park",
+"city": "Houston, TX",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-23",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-05-24",
+"bands": "Foo Fighters",
+"venue": "Truist Park",
+"city": "Atlanta, GA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-26",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-05-28",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-05-29",
+"bands": "Def Leppard",
+"venue": "Frost Bank Center",
+"city": "San Antonio, TX",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-05-30",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-01",
+"bands": "Bon Jovi",
+"venue": "Goffertpark",
+"city": "Nijmegen, Netherlands",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-01",
+"bands": "Def Leppard",
+"venue": "Toyota Center",
+"city": "Houston, TX",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-02",
+"bands": "Creed, Shinedown",
+"venue": "KFC Yum! Center",
+"city": "Louisville, KY",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-03",
+"bands": "Def Leppard",
+"venue": "Paycom Center",
+"city": "Oklahoma City, OK",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-04",
+"bands": "Creed, Shinedown",
+"venue": "Acrisure Amphitheater",
+"city": "Grand Rapids, MI",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-05",
+"bands": "Creed, Shinedown",
+"venue": "Blossom Music Center",
+"city": "Cuyahoga Falls, OH",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-05",
+"bands": "Def Leppard",
+"venue": "Fiserv Forum",
+"city": "Milwaukee, WI",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-07",
+"bands": "Def Leppard",
+"venue": "Enterprise Center",
+"city": "St. Louis, MO",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-08",
+"bands": "Bon Jovi",
+"venue": "Merkur Spielarena",
+"city": "Düsseldorf, Germany",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-08",
+"bands": "Creed, Shinedown",
+"venue": "Hollywood Casino Amphitheater",
+"city": "St. Louis, MO",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-09",
+"bands": "Creed, Shinedown",
+"venue": "Morton Amphitheater",
+"city": "Kansas City, MO",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-09",
+"bands": "Def Leppard",
+"venue": "KFC Yum! Center",
+"city": "Louisville, KY",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-11",
+"bands": "Bon Jovi",
+"venue": "Ernst Happel Stadion",
+"city": "Vienna, Austria",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-11",
+"bands": "Creed, Shinedown",
+"venue": "Fiddler's Green Amphitheater",
+"city": "Denver, CO",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-11",
+"bands": "Def Leppard",
+"venue": "Enmarket Arena",
+"city": "Savannah, GA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-13",
+"bands": "Creed, Shinedown",
+"venue": "Utah First Credit Union Amphitheatre",
+"city": "West Valley City, UT",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-13",
+"bands": "Def Leppard",
+"venue": "Benchmark International Arena",
+"city": "Tampa, FL",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-15",
+"bands": "Creed, Shinedown",
+"venue": "Toyota Amphitheatre",
+"city": "Wheatland, CA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-15",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-16",
+"bands": "Bon Jovi",
+"venue": "Allianz Arena",
+"city": "Munich, Germany",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-16",
+"bands": "Creed, Shinedown",
+"venue": "Shoreline Amphitheatre",
+"city": "Mountain View, CA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-17",
+"bands": "Def Leppard",
+"venue": "State Farm Arena",
+"city": "Atlanta, GA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-17",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-18",
+"bands": "Creed, Shinedown",
+"venue": "North Island Credit Union Amphitheatre",
+"city": "Chula Vista, CA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-19",
+"bands": "Creed, Shinedown",
+"venue": "Glen Helen Amphitheater",
+"city": "San Bernardino, CA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-19",
+"bands": "Def Leppard",
+"venue": "Schottenstein Center",
+"city": "Columbus, OH",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-19",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-21",
+"bands": "Creed, Shinedown",
+"venue": "Talking Stick Resort Amphitheatre",
+"city": "Phoenix, AZ",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-21",
+"bands": "Def Leppard",
+"venue": "Rocket Arena",
+"city": "Cleveland, OH",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-23",
+"bands": "Def Leppard",
+"venue": "Madison Square Garden",
+"city": "New York, NY",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-24",
+"bands": "Bon Jovi",
+"venue": "Hyde Park",
+"city": "London, UK",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-24",
+"bands": "Creed, Shinedown",
+"venue": "Moody Center",
+"city": "Austin, TX",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-24",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-25",
+"bands": "Def Leppard",
+"venue": "Mohegan Sun Arena",
+"city": "Uncasville, CT",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-26",
+"bands": "Creed, Shinedown",
+"venue": "The Cynthia Woods Mitchell Pavilion",
+"city": "The Woodlands, TX",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-26",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-27",
+"bands": "Creed, Shinedown",
+"venue": "Dos Equis Pavilion",
+"city": "Dallas, TX",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-27",
+"bands": "Def Leppard",
+"venue": "Xfinity Mobile Arena",
+"city": "Philadelphia, PA",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-06-29",
+"bands": "Creed, Shinedown",
+"venue": "Coca-Cola Amphitheater",
+"city": "Birmingham, AL",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-29",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-30",
+"bands": "Creed, Shinedown",
+"venue": "SCANA Energy Amphitheatre at Lakewood",
+"city": "Atlanta, GA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-06-30",
+"bands": "Def Leppard",
+"venue": "Spectrum Center",
+"city": "Charlotte, NC",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-07-01",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-07-02",
+"bands": "Creed, Shinedown",
+"venue": "MIDFLORIDA Credit Union Amphitheatre",
+"city": "Tampa, FL",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-02",
+"bands": "Def Leppard",
+"venue": "Gainbridge Fieldhouse",
+"city": "Indianapolis, IN",
+"src": [
+"https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
+"https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-07-03",
+"bands": "Creed, Shinedown",
+"venue": "iTHINK Financial Amphitheatre",
+"city": "West Palm Beach, FL",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-03",
+"bands": "Rush",
+"venue": "Sphere",
+"city": "Las Vegas, NV",
+"src": [
+"https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
+"https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-07-06",
+"bands": "Creed, Shinedown",
+"venue": "Truliant Amphitheater",
+"city": "Charlotte, NC",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-07",
+"bands": "Creed, Shinedown",
+"venue": "Coastal Credit Union Music Park",
+"city": "Raleigh, NC",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-09",
+"bands": "Creed, Shinedown",
+"venue": "Veterans United Home Loans Amphitheater",
+"city": "Virginia Beach, VA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-10",
+"bands": "Creed, Shinedown",
+"venue": "Jiffy Lube Live",
+"city": "Bristow, VA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-13",
+"bands": "Creed, Shinedown",
+"venue": "Pine Knob Music Theatre",
+"city": "Clarkston, MI",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-15",
+"bands": "Bon Jovi",
+"venue": "MetLife Stadium",
+"city": "East Rutherford, NJ",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-15",
+"bands": "Creed, Shinedown",
+"venue": "Ottawa Bluesfest",
+"city": "Ottawa, ON",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-16",
+"bands": "Foo Fighters",
+"venue": "Citi Field",
+"city": "New York, NY",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-17",
+"bands": "Bon Jovi",
+"venue": "Nationals Park",
+"city": "Washington, DC",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-17",
+"bands": "Creed, Shinedown",
+"venue": "RBC Amphitheatre",
+"city": "Toronto, ON",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-18",
+"bands": "Creed, Shinedown",
+"venue": "Darien Lake Amphitheater",
+"city": "Darien Center, NY",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-18",
+"bands": "Foo Fighters",
+"venue": "PNC Park",
+"city": "Pittsburgh, PA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-20",
+"bands": "Creed, Shinedown",
+"venue": "The Pavilion at Star Lake",
+"city": "Burgettstown, PA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-20",
+"bands": "Foo Fighters",
+"venue": "Maine Savings Amphitheater",
+"city": "Bangor, ME",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-21",
+"bands": "Bon Jovi",
+"venue": "Soldier Field",
+"city": "Chicago, IL",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-21",
+"bands": "Creed, Shinedown",
+"venue": "Northwell at Jones Beach Theater",
+"city": "Wantagh, NY",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-22",
+"bands": "Foo Fighters",
+"venue": "Croix-Bleue Medavie Stadium",
+"city": "Moncton, NB",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-23",
+"bands": "Creed, Shinedown",
+"venue": "Xfinity Center",
+"city": "Mansfield, MA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-24",
+"bands": "Bon Jovi",
+"venue": "Truist Park",
+"city": "Atlanta, GA",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-24",
+"bands": "Foo Fighters",
+"venue": "Parc Jean-Drapeau",
+"city": "Montreal, QC",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-25",
+"bands": "Creed, Shinedown",
+"venue": "Albany Med Health System at SPAC",
+"city": "Saratoga Springs, NY",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-27",
+"bands": "Creed, Shinedown",
+"venue": "The Meadows Music Theatre",
+"city": "Hartford, CT",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-27",
+"bands": "Foo Fighters",
+"venue": "Fenway Park",
+"city": "Boston, MA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-28",
+"bands": "Bon Jovi",
+"venue": "Gillette Stadium",
+"city": "Foxborough, MA",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-28",
+"bands": "Creed, Shinedown",
+"venue": "PNC Bank Arts Center",
+"city": "Holmdel, NJ",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-30",
+"bands": "Creed, Shinedown",
+"venue": "Freedom Mortgage Pavilion",
+"city": "Camden, NJ",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-31",
+"bands": "Bon Jovi",
+"venue": "Nissan Stadium",
+"city": "Nashville, TN",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-31",
+"bands": "Creed, Shinedown",
+"venue": "Hersheypark Stadium",
+"city": "Hershey, PA",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-08-04",
+"bands": "Bon Jovi",
+"venue": "Rogers Stadium",
+"city": "Toronto, ON",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-08-07",
+"bands": "Bon Jovi",
+"venue": "Rogers Stadium",
+"city": "Toronto, ON",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-08-12",
+"bands": "Foo Fighters",
+"venue": "Washington-Grizzly Stadium",
+"city": "Missoula, MT",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-14",
+"bands": "Foo Fighters",
+"venue": "America First Field",
+"city": "Sandy, UT",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-16",
+"bands": "Foo Fighters",
+"venue": "Shoreline Amphitheatre",
+"city": "Mountain View, CA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-17",
+"bands": "Creed, Shinedown",
+"venue": "The Farmer Music Center",
+"city": "Cincinnati, OH",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-08-18",
+"bands": "Creed, Shinedown",
+"venue": "American Family Insurance Amphitheater",
+"city": "Milwaukee, WI",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-08-18",
+"bands": "Foo Fighters",
+"venue": "Shoreline Amphitheatre",
+"city": "Mountain View, CA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-20",
+"bands": "Creed, Shinedown",
+"venue": "Ruoff Music Center",
+"city": "Noblesville, IN",
+"src": [
+"https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
+"https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-08-20",
+"bands": "Foo Fighters",
+"venue": "Chase Field",
+"city": "Phoenix, AZ",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-20",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Empower Federal Credit Union Amphitheater at Lakeview",
+"city": "Syracuse, NY",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-08-21",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Darien Lake Amphitheater",
+"city": "Darien Center, NY",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-08-22",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Blossom Music Center",
+"city": "Cuyahoga Falls, OH",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-08-25",
+"bands": "Foo Fighters",
+"venue": "T-Mobile Park",
+"city": "Seattle, WA",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-27",
+"bands": "Foo Fighters",
+"venue": "Providence Park",
+"city": "Portland, OR",
+"src": [
+"https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
+"https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-27",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "The Pavilion at Star Lake",
+"city": "Burgettstown, PA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-08-28",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Veterans United Home Loans Amphitheater",
+"city": "Virginia Beach, VA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-08-29",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Coastal Credit Union Music Park",
+"city": "Raleigh, NC",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-03",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "FirstBank Amphitheater",
+"city": "Franklin, TN",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-04",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "The Wharf Amphitheater",
+"city": "Orange Beach, AL",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-05",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Coca-Cola Amphitheater",
+"city": "Birmingham, AL",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-09",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Ariat Arena",
+"city": "Fort Worth, TX",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-10",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Brandon Amphitheater",
+"city": "Brandon, MS",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-16",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "F&M Bank Amphitheater",
+"city": "Long Beach, CA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-17",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Toyota Amphitheatre",
+"city": "Wheatland, CA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-19",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Shoreline Amphitheatre",
+"city": "Mountain View, CA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-24",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Hayden Homes Amphitheater",
+"city": "Bend, OR",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-09-25",
+"bands": "Lynyrd Skynyrd, Foreigner",
+"venue": "Cascades Amphitheater",
+"city": "Ridgefield, WA",
+"src": [
+"https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
+"https://hit-channel.com/lynyrd-skynyrd-foreigner-2027-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-10-02",
+"bands": "Bon Jovi",
+"venue": "Notre Dame Stadium",
+"city": "South Bend, IN",
+"src": [
+"https://www.bonjovi.com/updates",
+"https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+}
+]
+}

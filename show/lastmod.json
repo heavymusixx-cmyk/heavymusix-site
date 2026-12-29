@@ -4,8 +4,8 @@
 "2026-12-26"
 ],
 "about.html": [
-"13dea06bf6df",
-"2026-12-27"
+"0f96b1a24a49",
+"2026-12-28"
 ],
 "album-anniversaries.html": [
 "a6cff1bda40b",
@@ -1779,8 +1779,500 @@
 "8b0b8b466a09",
 "2026-12-26"
 ],
-"rock.html": [
-"61c91cfae425",
+"rock/": [
+"",
+"2026-12-28"
+],
+"rock/about.html": [
+"e20cbf4eb4f9",
+"2026-12-28"
+],
+"rock/bands/ac-dc.html": [
+"9baa3acc3d11",
+"2026-12-28"
+],
+"rock/bands/aerosmith.html": [
+"4e801426caa8",
+"2026-12-28"
+],
+"rock/bands/alice-cooper.html": [
+"2421ae44b217",
+"2026-12-28"
+],
+"rock/bands/alice-in-chains.html": [
+"7477ac241751",
+"2026-12-28"
+],
+"rock/bands/autograph.html": [
+"c8b24f760189",
+"2026-12-28"
+],
+"rock/bands/avenged-sevenfold.html": [
+"c4be5564f2e3",
+"2026-12-28"
+],
+"rock/bands/bachman-turner-overdrive.html": [
+"544cdbe732d0",
+"2026-12-28"
+],
+"rock/bands/billy-idol.html": [
+"6d1f03a81631",
+"2026-12-28"
+],
+"rock/bands/billy-squier.html": [
+"879189555d1d",
+"2026-12-28"
+],
+"rock/bands/blue-oyster-cult.html": [
+"994597ca1bd3",
+"2026-12-28"
+],
+"rock/bands/bon-jovi.html": [
+"43eb5c2f8042",
+"2026-12-28"
+],
+"rock/bands/boston.html": [
+"4b11db76f086",
+"2026-12-28"
+],
+"rock/bands/breaking-benjamin.html": [
+"4a07437fe3ce",
+"2026-12-28"
+],
+"rock/bands/cheap-trick.html": [
+"1e1d781ba8b7",
+"2026-12-28"
+],
+"rock/bands/chevelle.html": [
+"7c480c063282",
+"2026-12-28"
+],
+"rock/bands/cream.html": [
+"31060a622a96",
+"2026-12-28"
+],
+"rock/bands/deep-purple.html": [
+"5b11251aa922",
+"2026-12-28"
+],
+"rock/bands/def-leppard.html": [
+"b79d829d3c3a",
+"2026-12-28"
+],
+"rock/bands/dokken.html": [
+"72f8e765fdd3",
+"2026-12-28"
+],
+"rock/bands/edgar-winter-group.html": [
+"0a74c64b4c20",
+"2026-12-28"
+],
+"rock/bands/evanescence.html": [
+"11ecc10e4bbe",
+"2026-12-28"
+],
+"rock/bands/faith-no-more.html": [
+"39cddc212b9b",
+"2026-12-28"
+],
+"rock/bands/foghat.html": [
+"80977060e624",
+"2026-12-28"
+],
+"rock/bands/foo-fighters.html": [
+"b71b18fa0b59",
+"2026-12-28"
+],
+"rock/bands/foreigner.html": [
+"379e3dc80f8b",
+"2026-12-28"
+],
+"rock/bands/free.html": [
+"265ca8452a65",
+"2026-12-28"
+],
+"rock/bands/george-thorogood.html": [
+"efb9c0e8a728",
+"2026-12-28"
+],
+"rock/bands/godsmack.html": [
+"9b414f491a9a",
+"2026-12-28"
+],
+"rock/bands/golden-earring.html": [
+"5b2f185e4a9f",
+"2026-12-28"
+],
+"rock/bands/grand-funk-railroad.html": [
+"62a5d95705ef",
+"2026-12-28"
+],
+"rock/bands/greta-van-fleet.html": [
+"6e4419daaccf",
+"2026-12-28"
+],
+"rock/bands/guns-n-roses.html": [
+"d4380d9bcedb",
+"2026-12-28"
+],
+"rock/bands/halestorm.html": [
+"a5e5252c91bf",
+"2026-12-28"
+],
+"rock/bands/jimi-hendrix.html": [
+"ef077a77696d",
+"2026-12-28"
+],
+"rock/bands/joan-jett.html": [
+"2e258d8e6ccd",
+"2026-12-28"
+],
+"rock/bands/joe-walsh.html": [
+"32e4fbbd247a",
+"2026-12-28"
+],
+"rock/bands/kansas.html": [
+"34c0bad83ac8",
+"2026-12-28"
+],
+"rock/bands/kiss.html": [
+"704d01070f79",
+"2026-12-28"
+],
+"rock/bands/led-zeppelin.html": [
+"2b85b272d496",
+"2026-12-28"
+],
+"rock/bands/lita-ford.html": [
+"a90f9d1d2270",
+"2026-12-28"
+],
+"rock/bands/lynyrd-skynyrd.html": [
+"2bc6aacb9776",
+"2026-12-28"
+],
+"rock/bands/molly-hatchet.html": [
+"6c9664f9afcd",
+"2026-12-28"
+],
+"rock/bands/montrose.html": [
+"cccdee4ff84f",
+"2026-12-28"
+],
+"rock/bands/motley-crue.html": [
+"ff6a07f219fd",
+"2026-12-28"
+],
+"rock/bands/mountain.html": [
+"04b157d10655",
+"2026-12-28"
+],
+"rock/bands/nazareth.html": [
+"aa11ae1498c9",
+"2026-12-28"
+],
+"rock/bands/nickelback.html": [
+"5b8ae1a32304",
+"2026-12-28"
+],
+"rock/bands/nirvana.html": [
+"07913b93f667",
+"2026-12-28"
+],
+"rock/bands/pat-benatar.html": [
+"ba668e9ac55a",
+"2026-12-28"
+],
+"rock/bands/pearl-jam.html": [
+"cf2e1bbfebf7",
+"2026-12-28"
+],
+"rock/bands/poison.html": [
+"49f02db8b58a",
+"2026-12-28"
+],
+"rock/bands/queen.html": [
+"3bbc5e945673",
+"2026-12-28"
+],
+"rock/bands/queens-of-the-stone-age.html": [
+"b651ed93d368",
+"2026-12-28"
+],
+"rock/bands/queensryche.html": [
+"cbdd7fef8e87",
+"2026-12-28"
+],
+"rock/bands/quiet-riot.html": [
+"c609a7853e29",
+"2026-12-28"
+],
+"rock/bands/rainbow.html": [
+"0394b786d73d",
+"2026-12-28"
+],
+"rock/bands/ratt.html": [
+"b7a24a432fdd",
+"2026-12-28"
+],
+"rock/bands/rick-derringer.html": [
+"77e50918b411",
+"2026-12-28"
+],
+"rock/bands/rolling-stones.html": [
+"289589e70c98",
+"2026-12-28"
+],
+"rock/bands/rush.html": [
+"0e521cab5eb5",
+"2026-12-28"
+],
+"rock/bands/sammy-hagar.html": [
+"d01dc081569c",
+"2026-12-28"
+],
+"rock/bands/scorpions.html": [
+"f5e616533027",
+"2026-12-28"
+],
+"rock/bands/seether.html": [
+"953411a28a7b",
+"2026-12-28"
+],
+"rock/bands/shinedown.html": [
+"b405e6b3937d",
+"2026-12-28"
+],
+"rock/bands/skid-row.html": [
+"fddae713a6ff",
+"2026-12-28"
+],
+"rock/bands/skillet.html": [
+"5d72b081d65b",
+"2026-12-28"
+],
+"rock/bands/slaughter.html": [
+"80d65fe8ef23",
+"2026-12-28"
+],
+"rock/bands/soundgarden.html": [
+"9cb1c34309d7",
+"2026-12-28"
+],
+"rock/bands/steppenwolf.html": [
+"3838660db892",
+"2026-12-28"
+],
+"rock/bands/stone-temple-pilots.html": [
+"7dcbda9d0376",
+"2026-12-28"
+],
+"rock/bands/sweet.html": [
+"cfa5b2ee9d11",
+"2026-12-28"
+],
+"rock/bands/t-rex.html": [
+"1525b2ee6f27",
+"2026-12-28"
+],
+"rock/bands/tesla.html": [
+"5f209fca5463",
+"2026-12-28"
+],
+"rock/bands/the-black-crowes.html": [
+"1f2f4f3e466d",
+"2026-12-28"
+],
+"rock/bands/the-cult.html": [
+"b336eabe071c",
+"2026-12-28"
+],
+"rock/bands/the-who.html": [
+"a9ae4cd0f516",
+"2026-12-28"
+],
+"rock/bands/thin-lizzy.html": [
+"a52779dc81e7",
+"2026-12-28"
+],
+"rock/bands/three-days-grace.html": [
+"fd3b8dfac3f1",
+"2026-12-28"
+],
+"rock/bands/triumph.html": [
+"61d8b8c59f4a",
+"2026-12-28"
+],
+"rock/bands/twisted-sister.html": [
+"d2e278645078",
+"2026-12-28"
+],
+"rock/bands/van-halen.html": [
+"eb1eee6d0b6f",
+"2026-12-28"
+],
+"rock/bands/whitesnake.html": [
+"48bb14cf7b59",
+"2026-12-28"
+],
+"rock/bands/zz-top.html": [
+"de767c00dc25",
+"2026-12-28"
+],
+"rock/festivals.html": [
+"e2bcbbed23a0",
+"2026-12-28"
+],
+"rock/shows.html": [
+"d99caf6bd983",
+"2026-12-28"
+],
+"rock/shows/amsterdam-netherlands.html": [
+"2d5dd33764f5",
+"2026-12-28"
+],
+"rock/shows/atlanta-ga.html": [
+"af198384df74",
+"2026-12-28"
+],
+"rock/shows/berlin-germany.html": [
+"ba7be0fe8a99",
+"2026-12-28"
+],
+"rock/shows/birmingham-united-kingdom.html": [
+"a0eed6ce143f",
+"2026-12-28"
+],
+"rock/shows/boston-ma.html": [
+"ced3c56d7f48",
+"2026-12-28"
+],
+"rock/shows/brussels-belgium.html": [
+"9ab4ca2a3283",
+"2026-12-28"
+],
+"rock/shows/charlotte-nc.html": [
+"5fe42397680f",
+"2026-12-28"
+],
+"rock/shows/chula-vista-ca.html": [
+"b167cf37882f",
+"2026-12-28"
+],
+"rock/shows/copenhagen-denmark.html": [
+"eab76f05af59",
+"2026-12-28"
+],
+"rock/shows/dusseldorf-germany.html": [
+"f5cc8f36370c",
+"2026-12-28"
+],
+"rock/shows/glasgow-united-kingdom.html": [
+"daba482fa69e",
+"2026-12-28"
+],
+"rock/shows/hamburg-germany.html": [
+"3f4834bfab17",
+"2026-12-28"
+],
+"rock/shows/helsinki-finland.html": [
+"166cd1539ee4",
+"2026-12-28"
+],
+"rock/shows/indianapolis-in.html": [
+"8fb21fd7606d",
+"2026-12-28"
+],
+"rock/shows/kansas-city-mo.html": [
+"0ac96cd9876b",
+"2026-12-28"
+],
+"rock/shows/las-vegas-nv.html": [
+"8730d2f92ed6",
+"2026-12-28"
+],
+"rock/shows/london-united-kingdom.html": [
+"fd18d47606cf",
+"2026-12-28"
+],
+"rock/shows/manchester-united-kingdom.html": [
+"21a9c80820bb",
+"2026-12-28"
+],
+"rock/shows/milan-italy.html": [
+"3f546a2717c3",
+"2026-12-28"
+],
+"rock/shows/milwaukee-wi.html": [
+"59fa5d864cbd",
+"2026-12-28"
+],
+"rock/shows/mountain-view-ca.html": [
+"f598d1731fda",
+"2026-12-28"
+],
+"rock/shows/munich-germany.html": [
+"40df5faa8bc1",
+"2026-12-28"
+],
+"rock/shows/oslo-norway.html": [
+"c9b668a48191",
+"2026-12-28"
+],
+"rock/shows/paris-france.html": [
+"2ee8fc0e2cbd",
+"2026-12-28"
+],
+"rock/shows/phoenix-az.html": [
+"fb6658aab1c4",
+"2026-12-28"
+],
+"rock/shows/prague-czech-republic.html": [
+"3e5164f430ea",
+"2026-12-28"
+],
+"rock/shows/raleigh-nc.html": [
+"ca7c70c5e662",
+"2026-12-28"
+],
+"rock/shows/salt-lake-city-ut.html": [
+"6b183a1792ef",
+"2026-12-28"
+],
+"rock/shows/st-louis-mo.html": [
+"d9ac69e40eeb",
+"2026-12-28"
+],
+"rock/shows/stockholm-sweden.html": [
+"ec2a70514e29",
+"2026-12-28"
+],
+"rock/shows/stuttgart-germany.html": [
+"3b95d5d8f3c4",
+"2026-12-28"
+],
+"rock/shows/tampa-fl.html": [
+"053c642f567a",
+"2026-12-28"
+],
+"rock/shows/tokyo-japan.html": [
+"10627f915ada",
+"2026-12-28"
+],
+"rock/shows/toronto-canada.html": [
+"025e6d294ebf",
+"2026-12-28"
+],
+"rock/shows/vancouver-canada.html": [
+"2acf1e07e3d2",
+"2026-12-28"
+],
+"rock/shows/vienna-austria.html": [
+"47723171d597",
+"2026-12-28"
+],
+"rock/shows/wheatland-ca.html": [
+"2c95300674fe",
 "2026-12-28"
 ],
 "search.html": [
@@ -1800,7 +2292,7 @@
 "2026-12-27"
 ],
 "submit.html": [
-"cd06f12a7a5b",
+"ad36752976fa",
 "2026-12-28"
 ],
 "terms.html": [

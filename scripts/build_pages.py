@@ -1254,8 +1254,9 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "world_shows_
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "shows_report_part.py"), encoding="utf-8").read())   # metal shows report (Heavy, Dec 28, 2026)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rock_part.py"), encoding="utf-8").read())   # HeavyMusix Rock (Heavy, Dec 28, 2026)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rock_site.py"), encoding="utf-8").read())   # the whole /rock/ side, built from the metal side
 # ---------------------------------------------------------------- sitemap
-MAIN = ["", "rock.html", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
+MAIN = ["", "rock/", "news.html", "show.html", "bands.html", "arizona.html", "series.html",
         "arizona-metal-history.html", "submit.html", "shop.html", "about.html", "checklist-ep1.html", "search.html", "ideas.html", "fair-deal.html", "birthday.html", "have-your-say.html", "privacy.html", "terms.html", "newsletter.html"]
 
 # Full lists with plain links (Dec 26, 2026): the Bands and News pages fill in by script, so search engines found no links to our

@@ -2,6 +2,17 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "/rock/ is now the full twin of the metal side: home, shows by city (club info, ages, directions, My shows), festivals, news, bands A-Z with band pages, search, menu, About, Get heard, player and pop-out. Built by scripts/rock_site.py from the metal files with rock data.",
+   "173 rock arena, stadium and Sphere dates added (Def Leppard, Foo Fighters, Bon Jovi, Rush, Creed and Shinedown, Lynyrd Skynyrd and Foreigner), two sources each.",
+   "Band form asks Metal, Rock or Both.",
+   "scripts/side_test.py: total link and file review of both sides, daily. Found and fixed a dead link on the metal About page."
+  ],
+  "why": "Heavy: \"exactly the same, same process. Its just different music\", \"big arenas\", \"forms may need to be updated for Metal or Rock\", \"flawless for Rock and Metal\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "rock.html: mood mixes (Road trip, Workout, Party, 80s glam, Grunge and 90s, 2000s to now; Power ballads shows once 8 are on the playlist). Lists in social/rock_moods.json.",
    "Now-playing scroll on computers rotates news, upcoming shows and our own promos for Metal and Rock."
   ],

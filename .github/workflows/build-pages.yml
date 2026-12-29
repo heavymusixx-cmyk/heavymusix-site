@@ -5,7 +5,7 @@ name: Build pages
 on:
   push:
     branches: [main]
-    paths: ["news.js", "shows.js", "venues.js", "show/**", "history.js", "article.html", "search.html", "style.css", "scripts/build_pages.py", "rotator/not_here.json", "scripts/festivals_part.py", "scripts/world_shows_part.py", "scripts/rock_part.py"]
+    paths: ["news.js", "shows.js", "venues.js", "show/**", "history.js", "article.html", "search.html", "style.css", "scripts/build_pages.py", "rotator/not_here.json", "scripts/festivals_part.py", "scripts/world_shows_part.py", "scripts/rock_part.py", "scripts/rock_site.py", "radio.js", "hmx.js", "index.html", "submit.html"]
   schedule:
     - cron: "41 7 * * *"     # every night at 12:41 AM Arizona time (rolls the shows page to the new day)
   workflow_dispatch: {}
@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Page Bot"
           git config user.email "page-bot@users.noreply.github.com"
-          git add -A rock.html show/scroll.json news bands episodes og history this-week-in-metal.html feed.xml sitemap.xml news-sitemap.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js bands-a-z.html news-archive.html show/lastmod.json s
+          git add -A rock rock.html show/scroll.json news bands episodes og history this-week-in-metal.html feed.xml sitemap.xml news-sitemap.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js bands-a-z.html news-archive.html show/lastmod.json s
           if git diff --cached --quiet; then
             echo "Pages already up to date."
           else
@@ -52,7 +52,7 @@ jobs:
                 git rebase --abort || true
                 git fetch origin main && git reset --hard origin/main
                 python scripts/build_pages.py
-                git add -A rock.html show/scroll.json news bands episodes og history this-week-in-metal.html feed.xml sitemap.xml news-sitemap.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js bands-a-z.html news-archive.html show/lastmod.json s
+                git add -A rock rock.html show/scroll.json news bands episodes og history this-week-in-metal.html feed.xml sitemap.xml news-sitemap.xml arizona-metal-shows.html news-latest.js album-anniversaries.html arizona-metal-tours.html unsigned-picks.html metal-shows metal-shows.html metal-festivals metal-festivals.html world-shows.js bands-a-z.html news-archive.html show/lastmod.json s
                 git diff --cached --quiet && { echo "Pages already up to date."; exit 0; }
                 git commit -m "Pages: rebuild $(date -u '+%F %H:%M')"
                 git push && break

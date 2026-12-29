@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tools
-        run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi
+        run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi pillow
       - name: Rock sign-in (from the YT_ROCK_TOKEN secret)
         env:
           YT_ROCK_TOKEN: ${{ secrets.YT_ROCK_TOKEN }}
@@ -40,7 +40,9 @@ jobs:
         run: |
           rm -f rotator/rock_token.json
           git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
-          git add social/rock_playlist_draft.json social/rock_playlist_log.json show/rock_playlist.json
+          python scripts/build_pages.py || echo "pages rebuild tonight instead"   # new songs, mixes and band pages reach heavymusix.com/rock right away
+          git checkout -- og 2>/dev/null || true
+          git add social/rock_playlist_draft.json social/rock_playlist_log.json show/rock_playlist.json rock
           git diff --cached --quiet && exit 0
           git commit -m "Rock playlist: daily update"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done

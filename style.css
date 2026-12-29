@@ -452,26 +452,26 @@ body.popout #hmx-dock .dock-top{height:40px}body.popout #hmx-dock .dock-top .now
 html[data-skin="christmas"]{--blood:#8f0d16;--blood-hot:#e0262f;--blood-text:#ff5a5f;--rust:#14532d;--bone:#f1ece2;--ash:#0b130e;--glow:224,38,47;--glow-deep:20,83,45;--display:"Metal Mania","Pirata One",Georgia,serif}
 html[data-skin="newyear"]{--blood:#7a5a10;--blood-hot:#f2c94c;--blood-text:#f2c94c;--rust:#2b2b30;--bone:#ece9e1;--ash:#0d0d10;--glow:242,201,76;--glow-deep:110,80,10;--display:"Metal Mania","Pirata One",Georgia,serif}
 html[data-skin="july4"]{--blood:#1d3f8f;--blood-hot:#e0262f;--blood-text:#ff5a5f;--rust:#8f0d16;--bone:#f4f1ea;--ash:#070912;--glow:224,38,47;--glow-deep:29,63,143;--display:"Metal Mania","Pirata One",Georgia,serif}
-html[data-skin="halloween"]{--deco:url("images/skins/evil-pumpkin.svg");--deco-glow:255,138,31}
-html[data-skin="christmas"]{--deco:url("images/skins/skull-ornament.svg");--deco-glow:224,38,47}
-html[data-skin="newyear"]{--deco:url("images/skins/burst-skull.svg");--deco-glow:242,201,76}
-html[data-skin="july4"]{--deco:url("images/skins/star-skull.svg");--deco-glow:91,140,255}
+html[data-skin="halloween"]{--deco:url("/images/skins/evil-pumpkin.svg");--deco-glow:255,138,31}
+html[data-skin="christmas"]{--deco:url("/images/skins/skull-ornament.svg");--deco-glow:224,38,47}
+html[data-skin="newyear"]{--deco:url("/images/skins/burst-skull.svg");--deco-glow:242,201,76}
+html[data-skin="july4"]{--deco:url("/images/skins/star-skull.svg");--deco-glow:91,140,255}
 /* Holiday art (decorative only): next to the logo, a row along the footer, and on the home page on computers */
 html[data-skin="halloween"] .logo::before,html[data-skin="christmas"] .logo::before,html[data-skin="newyear"] .logo::before,html[data-skin="july4"] .logo::before,html[data-skin="thanksgiving"] .logo::before,html[data-skin="valentine"] .logo::before,html[data-skin="stpatrick"] .logo::before{content:"";display:inline-block;width:1.05em;height:.95em;margin-right:.18em;vertical-align:-.12em;background:var(--deco) no-repeat center/contain;filter:drop-shadow(0 0 6px rgba(var(--deco-glow),.7))}
 html[data-skin="halloween"] footer.site,html[data-skin="christmas"] footer.site,html[data-skin="newyear"] footer.site,html[data-skin="july4"] footer.site,html[data-skin="thanksgiving"] footer.site,html[data-skin="valentine"] footer.site,html[data-skin="stpatrick"] footer.site{background-image:var(--deco);background-repeat:repeat-x;background-size:58px auto;background-position:left 12px top 10px;padding-top:80px}
 @media (max-width:600px){html[data-skin="halloween"] .logo,html[data-skin="christmas"] .logo,html[data-skin="newyear"] .logo,html[data-skin="july4"] .logo,html[data-skin="thanksgiving"] .logo,html[data-skin="valentine"] .logo,html[data-skin="stpatrick"] .logo{font-size:36px}html[data-skin="halloween"] .logo::before,html[data-skin="christmas"] .logo::before,html[data-skin="newyear"] .logo::before,html[data-skin="july4"] .logo::before,html[data-skin="thanksgiving"] .logo::before,html[data-skin="valentine"] .logo::before,html[data-skin="stpatrick"] .logo::before{width:.85em;height:.8em;margin-right:.1em}}
 @media (min-width:900px){html[data-skin="halloween"] body:not(.az) section.hero .wrap,html[data-skin="christmas"] body:not(.az) section.hero .wrap,html[data-skin="newyear"] body:not(.az) section.hero .wrap,html[data-skin="july4"] body:not(.az) section.hero .wrap,html[data-skin="thanksgiving"] body:not(.az) section.hero .wrap,html[data-skin="valentine"] body:not(.az) section.hero .wrap,html[data-skin="stpatrick"] body:not(.az) section.hero .wrap{position:relative}html[data-skin="halloween"] body:not(.az) section.hero .wrap::after,html[data-skin="christmas"] body:not(.az) section.hero .wrap::after,html[data-skin="newyear"] body:not(.az) section.hero .wrap::after,html[data-skin="july4"] body:not(.az) section.hero .wrap::after,html[data-skin="thanksgiving"] body:not(.az) section.hero .wrap::after,html[data-skin="valentine"] body:not(.az) section.hero .wrap::after,html[data-skin="stpatrick"] body:not(.az) section.hero .wrap::after{content:"";position:absolute;right:0;bottom:-70px;width:260px;height:160px;pointer-events:none;background:var(--deco) no-repeat right bottom/150px,var(--deco) no-repeat left 10px bottom/95px;filter:drop-shadow(0 0 18px rgba(var(--deco-glow),.45))}}
-html[data-skin="thanksgiving"]{--blood:#8a3a08;--blood-hot:#e08a1e;--blood-text:#f0a23a;--rust:#4a2a0e;--bone:#f1e6d6;--ash:#120c07;--glow:224,138,30;--glow-deep:110,50,10;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("images/skins/turkey-skull.svg");--deco-glow:224,138,30}
-html[data-skin="valentine"]{--blood:#8f0d2a;--blood-hot:#ff4f6a;--blood-text:#ff6b84;--rust:#3b0412;--bone:#f3e6e8;--ash:#120609;--glow:255,79,106;--glow-deep:110,6,30;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("images/skins/dagger-heart.svg");--deco-glow:255,79,106}
-html[data-skin="stpatrick"]{--blood:#14532d;--blood-hot:#3fd47a;--blood-text:#4fe08a;--rust:#2a3a12;--bone:#e8efe4;--ash:#07110b;--glow:63,212,122;--glow-deep:20,83,45;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("images/skins/clover-skull.svg");--deco-glow:63,212,122}
+html[data-skin="thanksgiving"]{--blood:#8a3a08;--blood-hot:#e08a1e;--blood-text:#f0a23a;--rust:#4a2a0e;--bone:#f1e6d6;--ash:#120c07;--glow:224,138,30;--glow-deep:110,50,10;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("/images/skins/turkey-skull.svg");--deco-glow:224,138,30}
+html[data-skin="valentine"]{--blood:#8f0d2a;--blood-hot:#ff4f6a;--blood-text:#ff6b84;--rust:#3b0412;--bone:#f3e6e8;--ash:#120609;--glow:255,79,106;--glow-deep:110,6,30;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("/images/skins/dagger-heart.svg");--deco-glow:255,79,106}
+html[data-skin="stpatrick"]{--blood:#14532d;--blood-hot:#3fd47a;--blood-text:#4fe08a;--rust:#2a3a12;--bone:#e8efe4;--ash:#07110b;--glow:63,212,122;--glow-deep:20,83,45;--display:"Metal Mania","Pirata One",Georgia,serif;--deco:url("/images/skins/clover-skull.svg");--deco-glow:63,212,122}
 /* Holiday look, part 2: hat-wearing skulls and a garland under the banner on every page */
-html[data-skin="thanksgiving"]{--deco:url("images/skins/turkey-skull.svg");--deco2:url("images/skins/turkey-skull.svg");--strip:url("images/skins/strip-leaves.svg")}
-html[data-skin="christmas"]{--deco:url("images/skins/santa-skull.svg");--deco2:url("images/skins/skull-ornament.svg");--strip:url("images/skins/strip-lights.svg")}
-html[data-skin="newyear"]{--deco:url("images/skins/newyear-skull.svg");--deco2:url("images/skins/burst-skull.svg");--strip:url("images/skins/strip-confetti.svg")}
-html[data-skin="valentine"]{--deco2:url("images/skins/dagger-heart.svg");--strip:url("images/skins/strip-hearts.svg")}
-html[data-skin="stpatrick"]{--deco:url("images/skins/clover-skull.svg");--deco2:url("images/skins/clover-skull.svg");--strip:url("images/skins/strip-shamrocks.svg")}
-html[data-skin="july4"]{--deco:url("images/skins/star-skull.svg");--deco2:url("images/skins/star-skull.svg");--strip:url("images/skins/strip-bunting.svg")}
-html[data-skin="halloween"]{--deco2:url("images/skins/evil-pumpkin.svg");--strip:url("images/skins/strip-bats.svg")}
+html[data-skin="thanksgiving"]{--deco:url("/images/skins/turkey-skull.svg");--deco2:url("/images/skins/turkey-skull.svg");--strip:url("/images/skins/strip-leaves.svg")}
+html[data-skin="christmas"]{--deco:url("/images/skins/santa-skull.svg");--deco2:url("/images/skins/skull-ornament.svg");--strip:url("/images/skins/strip-lights.svg")}
+html[data-skin="newyear"]{--deco:url("/images/skins/newyear-skull.svg");--deco2:url("/images/skins/burst-skull.svg");--strip:url("/images/skins/strip-confetti.svg")}
+html[data-skin="valentine"]{--deco2:url("/images/skins/dagger-heart.svg");--strip:url("/images/skins/strip-hearts.svg")}
+html[data-skin="stpatrick"]{--deco:url("/images/skins/clover-skull.svg");--deco2:url("/images/skins/clover-skull.svg");--strip:url("/images/skins/strip-shamrocks.svg")}
+html[data-skin="july4"]{--deco:url("/images/skins/star-skull.svg");--deco2:url("/images/skins/star-skull.svg");--strip:url("/images/skins/strip-bunting.svg")}
+html[data-skin="halloween"]{--deco2:url("/images/skins/evil-pumpkin.svg");--strip:url("/images/skins/strip-bats.svg")}
 html[data-skin="halloween"] header.site::after,html[data-skin="christmas"] header.site::after,html[data-skin="newyear"] header.site::after,html[data-skin="july4"] header.site::after,html[data-skin="thanksgiving"] header.site::after,html[data-skin="valentine"] header.site::after,html[data-skin="stpatrick"] header.site::after{content:"";display:block;height:26px;background:var(--strip) repeat-x left center/auto 26px}
 html[data-skin="halloween"] footer.site,html[data-skin="christmas"] footer.site,html[data-skin="newyear"] footer.site,html[data-skin="july4"] footer.site,html[data-skin="thanksgiving"] footer.site,html[data-skin="valentine"] footer.site,html[data-skin="stpatrick"] footer.site{background-image:var(--deco2,var(--deco))}
 @media (min-width:900px){html[data-skin="halloween"] body:not(.az) section.hero .wrap::after,html[data-skin="christmas"] body:not(.az) section.hero .wrap::after,html[data-skin="newyear"] body:not(.az) section.hero .wrap::after,html[data-skin="july4"] body:not(.az) section.hero .wrap::after,html[data-skin="thanksgiving"] body:not(.az) section.hero .wrap::after,html[data-skin="valentine"] body:not(.az) section.hero .wrap::after,html[data-skin="stpatrick"] body:not(.az) section.hero .wrap::after{background:var(--deco) no-repeat right bottom/150px,var(--deco2,var(--deco)) no-repeat left 10px bottom/95px}}
@@ -1033,7 +1033,7 @@ body.home section.hero.hm-hero{position:relative;isolation:isolate}
 @keyframes hmBeam{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
 .hm-stage s{position:absolute;left:-50%;right:-50%;bottom:0;height:70%;background:radial-gradient(ellipse 22% 40% at 20% 70%,rgba(160,60,60,.22),transparent 70%),radial-gradient(ellipse 26% 45% at 55% 80%,rgba(160,60,60,.18),transparent 70%),radial-gradient(ellipse 20% 35% at 85% 65%,rgba(160,60,60,.2),transparent 70%);animation:hmHaze 26s linear infinite alternate}
 @keyframes hmHaze{from{transform:translateX(-12%)}to{transform:translateX(12%)}}
-.hm-stage b{position:absolute;left:-2%;right:-2%;bottom:-4px;height:96px;background:url("images/crowd.svg") 50% 100%/auto 100% repeat-x;animation:hmPit .48s ease-in-out infinite alternate}
+.hm-stage b{position:absolute;left:-2%;right:-2%;bottom:-4px;height:96px;background:url("/images/crowd.svg") 50% 100%/auto 100% repeat-x;animation:hmPit .48s ease-in-out infinite alternate}
 @keyframes hmPit{from{transform:translateY(0)}to{transform:translateY(5px)}}
 body.home section.hero.hm-hero{padding-bottom:110px}
 @media (max-width:640px){
@@ -1267,7 +1267,7 @@ ul.morenews li.srow{position:relative}
 .wipplay:hover{text-decoration:underline}
 /* The real logo (horns hand) in the header and footer; the name stays as text for screen readers and search.
    (owner, Dec 22, 2026: "Put it back as it was after the metal person question was removed. One xtra change after, replace logo") */
-.logo,footer.site a.footlogo{display:inline-block;position:relative;font-size:0 !important;color:transparent;width:250px;aspect-ratio:720/166;background:url("images/brand/logo-header.webp") left center/contain no-repeat;filter:drop-shadow(0 1px 1px #000) drop-shadow(0 0 5px #000);text-shadow:none !important}
+.logo,footer.site a.footlogo{display:inline-block;position:relative;font-size:0 !important;color:transparent;width:250px;aspect-ratio:720/166;background:url("/images/brand/logo-header.webp") left center/contain no-repeat;filter:drop-shadow(0 1px 1px #000) drop-shadow(0 0 5px #000);text-shadow:none !important}
 .logo span,footer.site a.footlogo span{color:transparent;text-shadow:none !important}
 .logo .tm{position:absolute;left:100%;top:4%;margin:0 0 0 2px;font:600 12px/1 var(--text) !important;color:var(--bone)}
 .logo:focus-visible{outline:3px solid #fff;outline-offset:3px}
@@ -1573,3 +1573,8 @@ h1,h2,h3,#hmx-dock .dock-title,.hm-shared-kick,.myshows h2,.lk1-h2{font-family:"
 .sideswitch a:hover,.sideswitch a:focus-visible{color:#fff}.sideswitch a[aria-current]{color:var(--bone);border-bottom-color:var(--blood-text)}
 @media(max-width:600px){.sideswitch a{flex:1 1 0}}
 #hmx-now .tick-x a{color:var(--bone);text-decoration:none}#hmx-now .tick-x a:hover,#hmx-now .tick-x a:focus-visible{text-decoration:underline}
+
+/* The rock side (Dec 28, 2026): same look, amber instead of blood red; every other skin keeps its own colors on both sides. */
+html[data-side="rock"][data-skin="blood"]{--blood:#8a4f0c;--blood-hot:#f0a030;--blood-text:#f5b24a;--glow:232,150,42;--glow-deep:110,60,10}
+.brand-rock{display:block;text-align:center;font:700 14px/1 var(--text);letter-spacing:.6em;padding-left:.6em;margin:2px 0 4px;color:var(--blood-text);text-transform:uppercase}
+.rockmix{display:flex;flex-wrap:wrap;gap:10px}
