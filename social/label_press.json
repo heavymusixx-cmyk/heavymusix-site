@@ -1,12 +1,13 @@
 {
- "_about": "Labels and PR firms asked to put HeavyMusix on their press lists, metal and rock. Heavy, Dec 28, 2026: 'Make sure we are for both rock and especially metal please don't miss these and labels press lists etc'. The scheduled task for new requests waits for Heavy's OK (Dec 28, 2026), so nothing new is sent yet; checked by scripts/outreach_check.py and the outreach auditor.",
+ "_about": "Labels and PR firms asked to put HeavyMusix on their press lists, metal and rock. Heavy, Dec 28, 2026: 'Make sure we are for both rock and especially metal please don't miss these and labels press lists etc'. Owned by the scheduled task 'HeavyMusix labels and press lists (metal and rock)' (Heavy said yes Dec 28, 2026), weekdays 2:09 PM Arizona; checked by scripts/outreach_check.py and the outreach auditor.",
  "rules": [
   "Up to 3 new requests a weekday: 2 metal, 1 rock. Metal comes first when only one good contact is found.",
   "One request per company, ever, plus one follow-up after 10 days, never before Jan 4, 2027 (offices closed for the holidays).",
   "Only a press, promo or media address the company publishes itself. No published address = 'no_address' with the date, try again after 60 days.",
   "Same company (domain) at most once in 7 days across this file, band_notes.json and media_outreach.json.",
   "One ask: add info@heavymusix.com to the press list. Never ask for a follow, money, a deal, music for the radio or an interview.",
-  "Never a label tied to hate, never one whose roster is mostly on rotator/not_here.json."
+  "Never a label tied to hate, never one whose roster is mostly on rotator/not_here.json.",
+  "Follow-ups: at most 4 a day."
  ],
  "sent": [
   {

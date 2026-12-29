@@ -2,6 +2,14 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Outreach covers rock too, metal always first: band emails up to 8 a day (6+ metal, 2 rock), festivals up to 4 a day with follow-ups, labels and press lists up to 3 a weekday (own task), rock venues cleared"
+  ],
+  "why": "Heavy: 'Make sure we are for both rock and especially metal', 'Metal is always first it's my love', 'So up the festival and stay with them', 'Yes on your answers'",
+  "undo": "Turn off the labels task; put the old limits back in CLAUDE.md, social/media_outreach.json and scripts/outreach_check.py"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "New nightly check (scripts/legal_check.py): anything the site newly collects or any new outside service must be matched against the privacy page and terms.",
    "Privacy page now says forms on the site are delivered by an outside form service (it was missing)."
   ],
