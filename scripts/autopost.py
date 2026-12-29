@@ -47,7 +47,16 @@ def load(path, default):
 # ---------- what to post (owner, Dec 19, 2026: every post sells heavymusix.com; plan in scripts/social_plan.py)
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 import social_plan
-item = social_plan.plan(now.date(), slot)
+# "rock" slot (Heavy, Dec 28, 2026: one HeavyMusix account for metal and rock, "One so everyone knows"): the day's rock video, marked ROCK,
+# made by scripts/rock_short.py. It has its own list of what went out, so it never touches the metal plan.
+ROCK = slot == "rock"
+POSTED = "social/rock_social.json" if ROCK else "social/posted.json"
+if ROCK:
+    item = load("social/rock_today.json", {})
+    if item.get("date") != today:
+        print("No rock video for today yet."); sys.exit(0)
+else:
+    item = social_plan.plan(now.date(), slot)
 # The daily social review may hand-write a slot in social/queue.json ({"date","slot", and any of kicker, big, body,
 # hook, text, ask, page, more, tags}): a better hook, a band-focused post, or a repost of a past winner. Its fields
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
@@ -60,7 +69,7 @@ for q in load("social/queue.json", []):
         break
 item["link"] = social_plan.link(item, "facebook")
 key = f"{today}-{slot}"
-posted = load("social/posted.json", {})
+posted = load(POSTED, {})
 done = posted.get(key, {})
 # Afternoon slot (owner, Dec 20, 2026: "post as much as possible" without looking spammy): a third post only where
 # more posts a day help (Threads, Facebook, Bluesky, Discord). Instagram stays at 2 a day and TikTok is posted by hand.
@@ -70,7 +79,7 @@ SKIP = {"instagram", "tiktok"} if slot == "afternoon" or EXTRA else set()
 # Dec 28, 2026 (Heavy: "Do what's best"): Facebook (1 follower) and Threads (about 10 views a post) get only the two
 # video slots, morning and evening; the other four slots went where nobody looked. Effort goes to YouTube Shorts
 # (about 700 views a post). Bluesky and Discord keep every slot (no cost). Undo: delete these two lines. Check Jan 17.
-if slot not in ("morning", "evening", "special"):
+if slot not in ("morning", "evening", "special", "rock"):
     SKIP |= {"facebook", "threads"}
 
 
@@ -346,7 +355,7 @@ if os.getenv("META_PAGE_TOKEN") and "facebook" not in done and "facebook" not in
             try:
                 time.sleep(20)
                 call(f"https://graph.facebook.com/v21.0/{reel_id}/comments",
-                     {"message": "👉 Tap here for more, plus all your metal in one place (radio, news, shows): " + item["link"], "access_token": ftok})
+                     {"message": "👉 Tap here for more, plus all your " + ("rock" if ROCK else "metal") + " in one place (music, news, shows): " + item["link"], "access_token": ftok})
                 results["facebook_link_comment"] = True
             except Exception as e:
                 results["facebook_link_comment_error"] = str(e)[:200]
@@ -394,10 +403,10 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
         auth = {"Authorization": "Bearer " + ses["accessJwt"]}
         # Dec 26, 2026: Bluesky's metal feeds only pick up certain words. "Metalsky" (the biggest) takes #metalsky,
         # "Metal Community" takes #HeavyMetal, and two others take the horns emoji already in the line below.
-        tags = "#metalsky #HeavyMetal #HeavyMusix"
-        tail = "\n\n🤘 heavymusix.com " + tags
+        tags = "#rock #hardrock #HeavyMusix" if ROCK else "#metalsky #HeavyMetal #HeavyMusix"
+        tail = "\n\n🤘 heavymusix.com" + ("/rock " if ROCK else " ") + tags
         text = clip(item["hook"] + "\n\n" + item["text"], 300 - len(tail)) + tail
-        card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " All your metal in one place: radio, news and shows.", 300)}
+        card = {"uri": social_plan.link(item, "bluesky"), "title": clip(title, 300), "description": clip(blurb + " All your " + ("rock" if ROCK else "metal") + " in one place: music, news and shows.", 300)}
         if img:
             try:
                 with urllib.request.urlopen(img, timeout=30) as r:
@@ -445,7 +454,7 @@ if os.getenv("TIKTOK_CLIENT_SECRET") and os.path.exists("social/tiktok.enc") and
 if os.getenv("DISCORD_WEBHOOK_URL") and "discord" not in done:
     try:
         emb = {"title": clip(title, 250), "url": social_plan.link(item, "discord"), "description": clip(blurb, 1000), "color": 0xA3121B,
-               "footer": {"text": "HeavyMusix: Where every Band and MetalHead belongs"}}
+               "footer": {"text": "HeavyMusix Rock: Where the Rockers live" if ROCK else "HeavyMusix: Where every Band and MetalHead belongs"}}
         if img:
             emb["image"] = {"url": img}
         m = call_json(os.environ["DISCORD_WEBHOOK_URL"] + "?wait=true",
@@ -464,6 +473,6 @@ posted[key] = done
 cutoff = (now.date() - datetime.timedelta(days=60)).isoformat()
 posted = {k: v for k, v in posted.items() if k[:10] >= cutoff}
 os.makedirs("social", exist_ok=True)
-json.dump(posted, open("social/posted.json", "w"), indent=1)
+json.dump(posted, open(POSTED, "w"), indent=1)
 print(json.dumps(results, indent=1))
 sys.exit(1 if any(k.endswith("_error") for k in results) else 0)

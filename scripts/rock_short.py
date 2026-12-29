@@ -117,6 +117,19 @@ def make(x, path):
     return tr["credit"]
 
 
+def social_item(x, credit):
+    """The same video for Instagram, Facebook, Threads, Bluesky and Discord (scripts/autopost.py rock), marked ROCK so everyone knows."""
+    ask = {"news": "What do you think? 👇", "tour": "Which city are you hitting? 👇", "city": "Which one are you going to? 👇", "mix": "What song has to be on it? 👇"}[x["key"].split("|")[0]]
+    text = x["text"]
+    if x["key"].split("|")[0] in ("tour", "city"):   # one date a line, easy to read on a phone
+        head, _, rest = text.partition(": ")
+        rows = [r.strip(" .") for r in rest.split("; ") if not r.startswith("and ")]
+        text = head + ":\n" + "\n".join("🎟️ " + r.replace(f", {TODAY.year + 1}", "") for r in rows[:6]) + ("\n...and more on our site" if x["n"] > 6 else "")
+    return {"date": str(TODAY), "side": "rock", "kicker": "ROCK: " + x["kicker"], "big": short_title(x["big"], 90), "body": x["b1"] or x["text"][:160], "hook": "🎸 ROCK: " + x["title"].split(" | ")[0],
+            "text": text if len(text) < 480 else text[:480].rsplit(" ", 1)[0] + "...", "ask": ask, "page": x["page"], "more": "Metal and rock, both free, on heavymusix.com", "cta": "follow",
+            "tags": " ".join(dict.fromkeys(["#rock", "#hardrock"] + [t for t in x["tags"] if len(t) > 2] + ["#HeavyMusix"])), "video": "/tmp/rock-short.mp4", "music_credit": credit}
+
+
 def main():
     done = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
     if "--plan" in sys.argv:
@@ -129,13 +142,14 @@ def main():
     if not x:
         sys.exit("No rock Short left to make that has not been posted already.")
     if "--make" in sys.argv:
-        print(x["title"]); make(x, sys.argv[sys.argv.index("--make") + 1]); return
+        print(x["title"]); print(json.dumps(social_item(x, make(x, sys.argv[sys.argv.index("--make") + 1])), ensure_ascii=False)); return
     if str(TODAY) in done:
         print("Today's rock Short already went out:", done[str(TODAY)].get("youtube")); return
     raw = os.environ.get("YT_ROCK_TOKEN", "").strip()
     if not raw:
         sys.exit("No YT_ROCK_TOKEN: the rock channel is not signed in.")
     credit = make(x, "/tmp/rock-short.mp4")
+    json.dump(social_item(x, credit), open("social/rock_today.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     pid = json.load(open("social/rock_playlist_draft.json", encoding="utf-8"))["playlist_id"] if "playlist_id" in json.load(open("social/rock_playlist_draft.json", encoding="utf-8")) else ""
     utm = "?utm_source=youtube&utm_medium=short&utm_campaign=rockshort"
     desc = (f"▶️ Press play: free 24/7 rock playlist: {PLAY}{pid}\n🎟️ {x['cta']}: https://heavymusix.com/{x['page']}{utm}\n#Shorts #rock\n\n{x['text']}\n\n"

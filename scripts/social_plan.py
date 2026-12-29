@@ -77,6 +77,8 @@ def collab_handles(item, n=5):
     """Who is invited to share this Reel on their own profile (Instagram's collab invite, up to 5; Heavy, Dec 26, 2026: "that share
     idea. How do we use it wisely"). "collabs" in a queue entry lists band slugs from show/bands.json; else the one band the text is
     about. Only accounts confirmed on two sources."""
+    if item.get("side") == "rock":
+        return []   # rock bands' accounts are not confirmed yet: never invite a guess
     if item.get("collabs"):
         try:
             bands = json.load(open("show/bands.json", encoding="utf-8"))
@@ -898,6 +900,12 @@ def plan(day, slot):
 
 
 def ask_for(item):
+    if item.get("side") == "rock":
+        return "➕ Follow HeavyMusix: metal and rock, every day"
+    return _ask_for(item)
+
+
+def _ask_for(item):
     k = item.get("cta")
     if k not in ASKS:
         k = "email" if str(item.get("page", "")).startswith("newsletter") else \
@@ -910,18 +918,18 @@ def caption(item, source):
     if source == "facebook_reel":
         # Dec 26, 2026: no links in a Facebook Reel's words (it can't be tapped there and Facebook shows link posts to
         # fewer people). autopost.py puts the tappable link in the first comment.
-        return f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n🎧 Free metal radio, 24/7. Link in the first comment 👇\n\n{item['tags'].strip()}"
+        return f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n🎧 Free {'rock' if item.get('side') == 'rock' else 'metal radio'}, 24/7. Link in the first comment 👇\n\n{item['tags'].strip()}"
     where = "👉 Link in bio" if source in ("instagram", "tiktok") else "👉 " + link(item, source)
     # Links in these captions can't be tapped, so an email post gives an address short enough to type (Heavy, Dec 26, 2026:
     # "How do we build to get email and get to the site? Do we add the different links").
     if source in ("instagram", "tiktok") and item.get("page", "").startswith("newsletter"):
         where = "📬 Free weekly email: heavymusix.com/join\n" + where
-    tags = ig_tags(item["tags"]) if source == "instagram" else item["tags"].strip()
+    tags = ig_tags(item["tags"]) if source == "instagram" and item.get("side") != "rock" else item["tags"].strip()
     if source in ("instagram", "threads"):
         m = band_mentions(item.get("text", ""))
         if m:
             tags = " ".join(m) + "\n" + tags
-    if source == "instagram" and dm_live():
+    if source == "instagram" and dm_live() and item.get("side") != "rock":   # the DM robot sends the metal radio link
         where = "💬 Comment METAL and we'll DM you the free radio link 🤘\n" + where
     return (f"{item['hook']}\n\n{item['text']}\n\n{item['ask']}\n\n{item['more']}\n{where}\n\n{ask_for(item)}\n\n{tags}")
 

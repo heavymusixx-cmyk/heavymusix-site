@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "The daily rock video also goes to Instagram, Facebook, Threads, Bluesky and Discord on the one HeavyMusix account, marked ROCK.",
+   "Privacy page and terms: now cover both email lists (metal and rock), say city and country are optional, and describe the sign-up boxes as they work today."
+  ],
+  "why": "Heavy: 'One so everyone knows'. The privacy page still described one metal list and an older sign-up form.",
+  "undo": "rock-short.yml: remove the autopost.py rock step; git revert for the pages."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "Rock YouTube channel: one new Short every day, never repeated (scripts/rock_short.py, rock-short.yml, 3:07 PM Arizona): rock news, tours, shows by city, mixes. First one Dec 29. The health check watches it.",
    "Moved the Dio post to Dec 30 so Black Sabbath doesn't lead two posts on Dec 29."
   ],

@@ -698,6 +698,11 @@ try:
     _ks = [v.get("key") for v in _rs.values()]
     if len(_ks) != len(set(_ks)):
         _rk.append("a rock Short was posted twice (social/rock_posted.json)")
+    _so = json.load(open("social/rock_social.json", encoding="utf-8")) if os.path.exists("social/rock_social.json") else {}
+    if _so and not {"instagram", "facebook", "threads"} <= set(_so[max(_so)]):
+        _rk.append(f"the last rock video ({max(_so)}) missed " + ", ".join(sorted({"instagram", "facebook", "threads"} - set(_so[max(_so)]))) + " (rock-short.yml)")
+    if str(_az) > "2026-12-30" and (not _so or (_az - type(_az).fromisoformat(max(_so)[:10])).days > 2):
+        _rk.append("no rock video on Instagram, Facebook and Threads for 2 days (rock-short.yml)")
     _pv = [k for k, v in _rs.items() if v.get("youtube_note")]
     if _pv:
         _rk.append(f"YouTube locked {len(_pv)} rock Short(s) as private: the rock Google project needs YouTube's free audit form")
