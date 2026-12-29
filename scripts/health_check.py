@@ -818,7 +818,7 @@ try:
     if now.date() >= datetime.date(2027, 1, 14) and not any(-7 <= _days(d) <= 7 for d in _nq):
         _dw.append("no 'by the numbers' post within a week either side of today (the social manager writes one a week in social/queue.json)")
     _once = {}
-    for _d, _k, _b, _v in _cj["shows"]:
+    for _d, _k, _b, _v, *_ in _cj["shows"]:
         for _x in {x.strip().lower() for x in _b.split(",")}:
             _once[(_d, _k, _x)] = _once.get((_d, _k, _x), 0) + 1
     _twice = sorted(k for k, n in _once.items() if n > 1)

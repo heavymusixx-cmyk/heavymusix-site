@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "changed": "City calendar shows metal and rock together: 173 rock shows added from the rock side's checked list (1,555 in all), each marked Rock, with a Metal only choice. It is the only page that mixes the two; metal and rock pages, counts and the metal shows report are unchanged.",
+  "why": "Heavy, Dec 29, 2026: \"it works better to see all shows to plan better\". A club plans around both crowds. Turned down: every kind of music, because we don't collect it.",
+  "undo": "Revert this commit (scripts/calendar_part.py, scripts/build_pages.py)."
+ },
+ {
+  "date": "2026-12-29",
   "changed": "City calendar: every month now lists who is playing, the night, the club and the city right under it. Tapping a night narrows the list to that night; a month with more than 10 shows starts with 8 and a 'Show all' button.",
   "why": "Heavy, Dec 29, 2026: \"It just says how many shows?\" The bands were hidden behind a tap.",
   "undo": "Revert this commit (scripts/calendar_part.py)."
