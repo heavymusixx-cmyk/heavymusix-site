@@ -601,19 +601,28 @@
     a.href = 'bands/' + bk + '.html'; a.hidden = false;
     a.textContent = 'Who\u2019s this?'; a.setAttribute('aria-label', 'Who\u2019s this? Open the page for ' + (BANDS[bk].name || 'this band'));
   }
-  /* More in the scroll on computers (Heavy, Dec 28, 2026: "should we add anything more"): the top metal story and today's
-     shows after Up next. Built daily into show/scroll.json; phones keep the song and the next one only. */
-  var SCROLL = null, wideBar = window.matchMedia ? matchMedia('(min-width: 1000px)') : {matches: false};
+  /* Rotation in the scroll on computers (Heavy, Dec 28, 2026: "Add more to computer scroll ... like a rotation ... promoting us
+     as well both Rock and Metal"). After the song and Up next come 4 lines from show/scroll.json (built daily: news, shows and our
+     own promos); each time the scroll comes around it moves on to the next 4. Phones keep the song and the next one only. */
+  var SCROLL = [], scrollAt = 0, scrollLast = null, wideBar = window.matchMedia ? matchMedia('(min-width: 1000px)') : {matches: false};
   if (!POPOUT && wideBar.matches) fetch('/show/scroll.json', {cache: 'no-cache'}).then(function(r){ if (!r.ok) throw 0; return r.json(); })
-    .then(function(d){ SCROLL = d; refreshNow(); }).catch(function(){});
+    .then(function(d){
+      var n = new Date(), day = n.getFullYear() + '-' + ('0' + (n.getMonth() + 1)).slice(-2) + '-' + ('0' + n.getDate()).slice(-2);
+      SCROLL = (d.metal || []).filter(function(x){ return !x.d || x.d >= day; }); refreshNow();
+    }).catch(function(){});
   function scrollExtra(copy){
-    if (!SCROLL || !wideBar.matches) return '';
-    var d = new Date(), day = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
-    var s = (SCROLL.shows || {})[day], n = SCROLL.news;
-    return (n ? '<span class="tick-next tick-x"><span class="tick-label">Metal news</span> <a href="' + esc(n.u) + '"' + (copy ? ' tabindex="-1"' : '') + '>' + esc(n.t) + '</a></span>' : '') +
-      (s && s.length ? '<span class="tick-next tick-x"><span class="tick-label">Playing today</span> ' + esc(s.join(' \u00b7 ')) + '</span>' : '');
+    if (!SCROLL.length || !wideBar.matches) return '';
+    var h = '';
+    for (var k = 0; k < Math.min(4, SCROLL.length); k++){ var x = SCROLL[(scrollAt + k) % SCROLL.length];
+      h += '<span class="tick-next tick-x"><span class="tick-label">' + esc(x.k) + '</span> <a href="' + esc(x.u) + '"' + (copy ? ' tabindex="-1"' : '') + '>' + esc(x.t) + '</a></span>'; }
+    return h;
   }
+  document.addEventListener('animationiteration', function(e){
+    if (e.animationName !== 'hmx-tick' || SCROLL.length < 5 || !scrollLast || !e.target.closest('#hmx-now')) return;
+    scrollAt = (scrollAt + 4) % SCROLL.length; lastTick = ''; setTicker.apply(null, scrollLast);
+  });
   function setTicker(text, next, live, bk){
+    if (text) scrollLast = [text, next, live, bk];
     setWho(bk);
     var on = document.getElementById('onair-now'), onx = document.getElementById('onair-next');   // home page on-air box (Dec 2, 2026)
     if (on && text) on.textContent = text;

@@ -335,7 +335,11 @@ def build_and_shuffle(yt, d, target, run, a, today):
                     pos_now = trial
                     run["moved"] += 1
                     break
-    final = playlist_items(yt, pid)
+    for wait in (15, 30, 45):   # right after moving songs YouTube's list can skip one for a moment: read it again before judging
+        time.sleep(wait)
+        final = playlist_items(yt, pid)
+        if {e["videoId"] for e in target} <= {it["snippet"]["resourceId"]["videoId"] for it in final}:
+            break
     run["songs_on_it"] = len(final)
     run["by_heavy"] = len(by_hand)
     run["problems"] = self_check(final, target, by_hand, run["added"] >= a.max_adds)

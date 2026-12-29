@@ -86,7 +86,7 @@ a{{color:#ece9e1}}a:hover{{color:#fff}}:focus-visible{{outline:3px solid #fff;ou
 .pages{{display:flex;justify-content:center;gap:clamp(14px,4vw,48px);margin-top:12px;font-weight:700;font-size:clamp(12px,3.3vw,15px);letter-spacing:.12em;text-transform:uppercase}}.pages a{{display:flex;align-items:center;min-height:44px;text-decoration:none}}
 .tick{{border-top:1px solid #26252a;border-bottom:1px solid #26252a;overflow:hidden;white-space:nowrap;margin-top:10px;font-weight:700;font-size:15px}}
 .move{{display:inline-flex;animation:mv 34s linear infinite}}.move>span{{flex:none;min-width:100vw;padding:11px 40px 11px 14px}}.tick:hover .move{{animation-play-state:paused}}
-.move b{{color:var(--at);letter-spacing:.16em;font-size:12px;margin-right:8px;text-transform:uppercase}}.move i{{font-style:normal;margin-right:40px}}
+.move b{{color:var(--at);letter-spacing:.16em;font-size:12px;margin-right:8px;text-transform:uppercase}}.move i{{font-style:normal;margin-right:40px}}.move a{{text-decoration:none}}.move a:hover{{text-decoration:underline}}
 @keyframes mv{{to{{transform:translateX(-50%)}}}}@media(prefers-reduced-motion:reduce){{.move{{animation:none}}.move>span+span{{display:none}}html{{scroll-behavior:auto}}}}
 .hero{{text-align:center;padding:26px 16px 30px;background:radial-gradient(60% 80% at 50% 100%,rgba(var(--ag),.2),transparent)}}
 h1,h2{{font-family:'New Rocker',Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}}h1{{font-size:clamp(34px,6vw,58px);margin:0 auto 18px;max-width:900px}}h2{{font-size:clamp(28px,4.4vw,40px);margin:0 0 10px}}
@@ -128,7 +128,12 @@ summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-wei
   var P, S=[], M={{}}, bad=0, el=function(i){{return document.getElementById(i);}};
   function ev(p){{try{{goatcounter.count({{path:p,title:p,event:true}});}}catch(e){{}}}}
   function line(b,s,l){{var o=document.createElement('i'),k=document.createElement('b');k.textContent=l;o.appendChild(k);o.appendChild(document.createTextNode(b+' \\u00b7 '+s));return o;}}
-  function show(i){{if(!S.length)return;var a=S[i%S.length],b=S[(i+1)%S.length];[].forEach.call(document.querySelectorAll('.move>span'),function(x){{x.textContent='';x.appendChild(line(a.n,a.t,'Now playing'));x.appendChild(line(b.n,b.t,'Up next'));if(innerWidth>=1000)[2,3].forEach(function(k){{var c=S[(i+k)%S.length];x.appendChild(line(c.n,c.t,k===2?'Then':'And then'));}});}});el('tick').hidden=false;}}
+  var X=[],xi=0,cur=0,wide=innerWidth>=1000;
+  function extra(x){{if(!wide||!X.length)return;for(var k=0;k<4;k++){{var o=X[(xi+k)%X.length],s=line('','',o.k),a=document.createElement('a');s.lastChild.textContent='';a.href=o.u;a.textContent=o.t;if(/^https/.test(o.u)){{a.target='_blank';a.rel='noopener';}}s.appendChild(a);x.appendChild(s);}}}}
+  function speed(){{var m=document.querySelector('.move'),w=m.firstElementChild.offsetWidth;if(w)m.style.animationDuration=Math.max(12,Math.round(w/45))+'s';}}
+  if(wide)fetch('show/scroll.json',{{cache:'no-cache'}}).then(function(r){{return r.json();}}).then(function(d){{var t=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);X=(d.rock||[]).filter(function(o){{return !o.d||o.d>=t;}});show(cur);}}).catch(function(){{}});
+  document.querySelector('.move').addEventListener('animationiteration',function(){{if(X.length<5)return;xi=(xi+4)%X.length;var m=this;m.style.animation='none';show(cur);void m.offsetWidth;m.style.animation='';speed();}});
+  function show(i){{cur=i;if(!S.length)return;var a=S[i%S.length],b=S[(i+1)%S.length];[].forEach.call(document.querySelectorAll('.move>span'),function(x){{x.textContent='';x.appendChild(line(a.n,a.t,'Now playing'));x.appendChild(line(b.n,b.t,'Up next'));extra(x);}});el('tick').hidden=false;speed();}}
   var start=0, ready=fetch('show/rock_playlist.json',{{cache:'no-cache'}}).then(function(r){{return r.json();}}).then(function(d){{
     S=d.songs||[];start=Math.floor(Math.random()*S.length);S=S.slice(start).concat(S.slice(0,start));S.forEach(function(s,i){{M[s.v]=i;}});show(0);
     var seen={{}},n=[];S.forEach(function(s){{if(!seen[s.n]){{seen[s.n]=1;n.push(s.n);}}}});n.sort();if(n.length)el('bandlist').textContent=n.join(', ')+'.';}}).catch(function(){{}});
@@ -152,16 +157,54 @@ summary{{cursor:pointer;min-height:44px;display:flex;align-items:center;font-wei
 </body>
 </html>
 """
-# Extra lines for the now-playing scroll on computers (Heavy, Dec 28, 2026: "should we add anything more"): the top metal
-# story and today's metal shows. radio.js reads show/scroll.json; the shows line only appears on its own date.
-_sc_days = {}
-for _r in W_ROWS:
-    if (datetime.date.fromisoformat(_r["d"]) - TODAY).days <= 3:
-        _sc_days.setdefault(_r["d"], []).append(cut(_r["bands"].split(",")[0].strip(), 40) + ", " + _r["name"])
-_sc_top = next((n for n in news if not re.match(r"On this day", n["title"], re.I)), None)
+# The rotating lines in the now-playing scroll on computers (Heavy, Dec 28, 2026: "Add more to computer scroll so people can
+# read others ... like a rotation ... promoting us as well both Rock and Metal"). radio.js and rock.html read show/scroll.json.
+# Each line: k = small label, t = text, u = link, d = the last day it is true (shows only).
+def _sc_news(lst):
+    return [{"k": "News", "t": cut(n["title"], 95), "u": "/news/" + slug_of(n) + ".html"} for n in lst]
+
+
+def _sc_shows(rows, url, names):
+    out, seen = [], set()
+    for r in rows:
+        who = names(r)
+        if who in seen or not who:
+            continue
+        seen.add(who)
+        d = datetime.date.fromisoformat(r["d"])
+        out.append({"k": "Upcoming show", "t": f'{who} · {r["name"]} · {d.strftime("%a, %b %-d")}', "u": url, "d": r["d"]})
+        if len(out) == 8:
+            break
+    return out
+
+
+def _sc_mix(a, b, c):   # news, promo, show, news, promo, show ...
+    out = []
+    for i in range(max(len(a), len(b), len(c))):
+        out += [x[i % len(x)] for x in (a, b, c) if x and (i < len(x) or x is b)]
+    return out
+
+
+_sc_fresh = [n for n in news if not re.match(r"On this day|New Metal Friday|New metal releases|Big week", n["title"], re.I)
+             and (TODAY - datetime.date.fromisoformat(n["date"])).days <= 10][:8]
+_sc_metal_promo = [
+    {"k": "HeavyMusix Rock", "t": "Love hard rock too? Our rock side plays free, 24/7", "u": "/rock.html"},
+    {"k": "For bands", "t": "Got a band? Get heard free. Never exclusive", "u": "/submit.html"},
+    {"k": "Your city", "t": "Find the next metal shows near you", "u": "/metal-shows.html"},
+    {"k": "Free email", "t": "The big metal news and shows, every Tuesday", "u": "/newsletter.html"},
+    {"k": "Band tips", "t": "3 free business tips for bands, new every day", "u": "/series.html"},
+    {"k": "Find a band", "t": "Every band on HeavyMusix Radio, from legends to underground", "u": "/bands.html"}]
+_sc_rock_promo = [
+    {"k": "HeavyMusix Metal", "t": "Want it heavier? Metal radio, news and shows, free, 24/7", "u": "/"},
+    {"k": "YouTube", "t": "Follow HeavyMusix Rock on YouTube", "u": "https://www.youtube.com/@HeavyMusixRock"},
+    {"k": "For bands", "t": "Got a rock band? Free for bands, never exclusive", "u": "/submit.html"}]
 with open("show/scroll.json", "w", encoding="utf-8") as f:
-    json.dump({"news": {"t": cut(_sc_top["title"], 110), "u": "/news/" + slug_of(_sc_top) + ".html"} if _sc_top else None,
-               "shows": {k: v[:3] for k, v in _sc_days.items()}}, f, indent=0, ensure_ascii=False)
+    json.dump({"metal": _sc_mix(_sc_news(_sc_fresh), _sc_metal_promo,
+                                _sc_shows(sorted(W_ROWS, key=lambda r: r["d"]), "/metal-shows.html", lambda r: cut(r["bands"].split(",")[0].strip(), 40))),
+               "rock": _sc_mix(_sc_news(_rk_news), _sc_rock_promo,
+                               _sc_shows([r for r, m in _rk_rows], "/rock.html#shows",
+                                         lambda r: next((_rk_bands[_nh(x.strip())] for x in r["bands"].split(",") if _nh(x.strip()) in _rk_bands), "")))},
+              f, indent=0, ensure_ascii=False)
 
 if _rk_pid:   # only once the playlist is real
     with open("rock.html", "w", encoding="utf-8") as f:
