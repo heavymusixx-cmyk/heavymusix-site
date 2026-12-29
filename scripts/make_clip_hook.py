@@ -85,8 +85,14 @@ for i in range(FPS * SECS):
             if top + 210 > H - 170: continue   # never cover the link at the bottom
             d.rectangle([x, top, x + W - 120, top + 210], fill=(22, 16, 16), outline=HOT, width=5)
             yy = top + 28
-            for ln in wrap(d, beat, fb(44), W - 200)[:3]:
-                d.text((x + 40, yy), ln, font=fb(44), fill=BONE); yy += 54
+            # Dec 29, 2026: the box showed 3 lines and dropped the rest, so a sentence stopped halfway. Smaller type first; if it
+            # still doesn't fit, end on a whole word with an ellipsis.
+            fs = next((z for z in (44, 40, 36, 32) if len(wrap(d, beat, fb(z), W - 200)) * z * 1.22 <= 164), 32)
+            ls = wrap(d, beat, fb(fs), W - 200); most = int(164 // (fs * 1.22))
+            if len(ls) > most:
+                ls = ls[:most]; ls[-1] = ls[-1].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+            for ln in ls:
+                d.text((x + 40, yy), ln, font=fb(fs), fill=BONE); yy += int(fs * 1.22)
         d.text((W // 2, H - 120), link, font=fb(52), fill=BONE, anchor="mm")
     else:  # end card
         a = ease((t - 10) / 0.6)

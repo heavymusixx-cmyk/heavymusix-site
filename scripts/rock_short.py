@@ -152,7 +152,7 @@ def main():
     json.dump(social_item(x, credit), open("social/rock_today.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     pid = json.load(open("social/rock_playlist_draft.json", encoding="utf-8"))["playlist_id"] if "playlist_id" in json.load(open("social/rock_playlist_draft.json", encoding="utf-8")) else ""
     utm = "?utm_source=youtube&utm_medium=short&utm_campaign=rockshort"
-    desc = (f"👉 Tap @HeavyMusixRock to subscribe or listen free: hard rock every day\n▶️ Press play: free 24/7 rock playlist: {PLAY}{pid}\n🎟️ {x['cta']}: https://heavymusix.com/{x['page']}{utm}\n#Shorts #rock\n\n{x['text']}\n\n"
+    desc = (f"▶️ Press play: free 24/7 rock playlist: {PLAY}{pid}\n👉 New here? Tap our name beside the Subscribe button: hard rock every day\n🎟️ {x['cta']}: https://heavymusix.com/{x['page']}{utm}\n#Shorts #rock\n\n{x['text']}\n\n"
             f"Free: 24/7 rock, rock news and rock shows near you with club info and directions. Want it heavier? Metal: https://heavymusix.com/{utm}\n"
             f"📬 Rock shows near you, every Tuesday, free: https://heavymusix.com/rock/newsletter.html{utm}\n\nAlways check with the venue before you go.\n\n{credit}\n\n" + " ".join(dict.fromkeys(["#rock", "#hardrock"] + [t for t in x["tags"] if len(t) > 2])))
     from google.oauth2.credentials import Credentials

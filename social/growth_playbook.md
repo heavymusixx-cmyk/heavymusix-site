@@ -265,7 +265,7 @@ Dec 21, 2026 (first numbers, folded Dec 23; still true):
 - Fan questions run Wed/Fri/Sun afternoons instead of promos; the email form sits on newsletter.html and on every story/band/history page.
 
 Research, Dec 21, 2026 (what works for small publishers, newsletters and creators in 2025-26; ranked; do in order):
-1. YouTube: Shorts links are NOT clickable (YouTube removed them, Aug 2023). Routes that work: the channel link next to
+1. YouTube: Shorts links are NOT clickable (YouTube removed them, Aug 2023). An @name in the description, uploaded by our robots, is plain text too (tested Dec 29, 2026). Routes that work: the channel link next to
    Subscribe (must be heavymusix.com), and each Short's "related video" pointing to a weekly long "This week in metal
    history" video whose description link IS clickable. Build that weekly video (robot); owner checks advanced features.
 2. Facebook: native video/photo posts, site link in the FIRST COMMENT, not the post (link posts get little reach and

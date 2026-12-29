@@ -1,11 +1,11 @@
 [
  {
   "date": "2026-12-29",
-  "change": "Every YouTube Short's description now opens with a name people can tap: @HeavyMusix (metal) or @HeavyMusixRock (rock). The playlist web address moved to line 2.",
+  "change": "Tested and undone the same afternoon: opening Shorts descriptions with @HeavyMusix so people could tap it. On the first real Short (rock, Alice Cooper) it came out as plain text: names typed by our robots don't become links. The playlist line is first again; line 2 says to tap our name beside the Subscribe button.",
   "why": "Heavy: 'It's hard for anyone to easily click off of vids ... we need a better way and easy.' YouTube's help page lists web addresses in Shorts descriptions as not clickable, and @mentions as clickable. Turned down: hand-setting the related video link on every Short as the main route (robots can't set it). Also touches: the Jan 10 check on the playlist line, which now sits on line 2.",
-  "number": "new YouTube subscribers per 1,000 new views, and YouTube visits in visitors.json",
+  "number": "none: the test failed. What works in the Shorts player: our name, our small logo, Subscribe, and the Related video link (set by hand in YouTube Studio)",
   "check_on": "2027-01-12",
-  "undo": "Put the playlist line first again in yt_short.py and rock_short.py."
+  "undo": "Nothing to undo."
  },
  {
   "date": "2026-12-29",
