@@ -459,7 +459,9 @@
 "y": 2011
 },
 "4mskEmSDrao": {
-"miss": "2026-12-27"
+"al": "Plead for Mercy",
+"ok": true,
+"y": 2025
 },
 "4oCPEzm4z5I": {
 "miss": "2026-12-08"
@@ -1452,9 +1454,9 @@
 "y": 2025
 },
 "GOersUHXS4Q": {
-"al": "Inception EP",
-"chk": "2026-12-27",
-"y": 2015
+"al": "Plead for Mercy",
+"ok": true,
+"y": 2025
 },
 "GRILQcq4DZg": {
 "al": "Evisceration Plague",
@@ -4937,7 +4939,9 @@
 "y": 2012
 },
 "sztfYk_JM_s": {
-"miss": "2026-12-28"
+"al": "Corpus Hermeticum",
+"ok": true,
+"y": 2024
 },
 "t0KUzIZggIs": {
 "al": "Immutable",
@@ -5337,7 +5341,9 @@
 "y": 2021
 },
 "wrbaMhnamu4": {
-"miss": "2026-12-28"
+"al": "Plead for Mercy",
+"ok": true,
+"y": 2025
 },
 "wsM6VKYgAaM": {
 "al": "MoshPirit",
@@ -5589,5 +5595,15 @@
 "al": "Cloud Factory",
 "ok": true,
 "y": 2014
+},
+"M3GL0hp_C8Q": {
+"al": "Plead for Mercy",
+"ok": true,
+"y": 2025
+},
+"xabi3Fiy678": {
+"al": "Plead for Mercy",
+"ok": true,
+"y": 2025
 }
 }

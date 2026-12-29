@@ -46195,17 +46195,6 @@
   "official": "https://napalmdeath.org/",
   "official_ok": true
  },
- "release": {
-  "name": "Release",
-  "city": "",
-  "region": "",
-  "country": "",
-  "genre": "",
-  "unsigned": false,
-  "links": {},
-  "bio": "",
-  "songs": 1
- },
  "memoriam": {
   "name": "Memoriam",
   "city": "Birmingham",
@@ -53557,5 +53546,23 @@
   "links": {},
   "bio": "",
   "songs": 1
+ },
+ "inception-brazil": {
+  "name": "Inception (Brazil)",
+  "city": "",
+  "region": "",
+  "country": "Brazil",
+  "genre": "",
+  "unsigned": false,
+  "links": {},
+  "bio": "",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Corpus Hermeticum",
+    "y": 2024
+   }
+  ]
  }
 }

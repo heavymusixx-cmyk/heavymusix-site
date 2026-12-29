@@ -2,6 +2,16 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "The band called \"Release\" is now Inception (Brazil), album Corpus Hermeticum, 2024. Kept apart from the Norwegian INCEPTION.",
+   "Five INCEPTION (Norway) songs now show Plead for Mercy, 2025 (one said 2015).",
+   "Its lyrics check was cleared, because it was passed without knowing the band; the lyrics check task does it again."
+  ],
+  "why": "Heavy, Dec 29: did not know the band, so Claude traced it. Sources: YouTube Music, Deezer, Apple Music, Underground Extremo review; Bandcamp and Metal Archives for Norway. Touches: band page address, A-Z list. Turned down: putting it on the Norwegian band page.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Health check flags a radio song with no lyrics check the day after it was added (was after 2 days).",
    "CLAUDE.md: a lyrics check run must count what is left before it says all fine.",
    "Diamond Head's manager's new address saved for follow-ups.",

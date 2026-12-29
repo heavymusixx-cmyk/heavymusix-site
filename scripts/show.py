@@ -51,7 +51,8 @@ PLACEHOLDERS = {"Release", "Various Artists"}
 # Songs whose YouTube channel is a placeholder even in the owner's view, checked by hand (auditor, Dec 28, 2026:
 # "No Hoard of Value" is Jinjer's, from Cloud Factory, 2014, but showed on the site as a band called "Release")
 # Also songs filed under a non-band channel ("WWE" for Motorhead's "The Game"): band and, if set, the clean title.
-VIDEO_BAND = {"eNKWC1aVKt4": "Jinjer", "GH6790tufGI": ("Motörhead", "The Game")}
+# "Transmuted into Gold" is the Brazilian Inception (Corpus Hermeticum, 2024), not the Norwegian INCEPTION (Dec 29, 2026).
+VIDEO_BAND = {"eNKWC1aVKt4": "Jinjer", "sztfYk_JM_s": "Inception (Brazil)", "GH6790tufGI": ("Motörhead", "The Game")}
 # Uploader channels (labels, fan channels): take the band from the video title instead
 UPLOADERS = {"Napalm Records", "Prosthetic Records", "MetalSinPantalones", "AGNT Thrasher",
              "Ola Englund", "Nathan Cejas", "Ektonorth", "Nuclear Blast Records", "Century Media Records", "Metal Blade Records"}
