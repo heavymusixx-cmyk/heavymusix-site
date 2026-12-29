@@ -12,8 +12,8 @@ What it does, once a day (workflow rock-playlist.yml):
   4. Builds the playlist "HeavyMusix Rock: 24/7 Hard Rock Playlist" in the strategic order (big hits first, a big
      hit at least every third song, the same band never closer than 8 songs, also across the loop), adding up to
      --max-adds songs a day until all are in.
-  5. Daily shuffle once it is full: up to --shuffle moves a day, bringing songs that have sat lowest longest up
-     near the top, while the first 5 stay big hits and no band comes within 8 songs of itself.
+  5. Daily shuffle once it is full: --shuffle trades a day, a song near the top changing places with one of the same pace
+     further down, while the first 5 stay big hits and no band comes within 8 songs of itself.
   6. New songs: SiriusXM's rock channels feed the waiting list; the lyrics check clears them; next morning they go on.
      Songs Heavy adds by hand on YouTube stay on and join the shuffle; the robot only removes songs it added itself.
 Never touches HeavyMusix Radio or any metal playlist. Log: social/rock_playlist_log.json.
@@ -339,22 +339,27 @@ def build_and_shuffle(yt, d, target, run, a, today):
                               for i in range(len(o)) for k in range(1, GAP))
         items = {it["snippet"]["resourceId"]["videoId"]: it for it in playlist_items(yt, pid)}
         rng = random.Random(today)
-        for _ in range(a.shuffle):
-            n = len(pos_now)
-            src = rng.randrange(max(30, n - 60), n) if n > 40 else None
-            if src is None:
-                break
-            vid = pos_now[src]
-            for dst in rng.sample(range(5, min(30, n)), k=min(25, n - 5)):
-                trial = pos_now[:src] + pos_now[src + 1:]
-                trial.insert(dst, vid)
-                if clash(trial) <= clash(pos_now):   # a hand-added song may start close to its own band; never make it worse
-                    it = items[vid]
-                    yt.playlistItems().update(part="snippet", body={"id": it["id"], "snippet": {
-                        "playlistId": pid, "position": dst, "resourceId": it["snippet"]["resourceId"]}}).execute()
-                    pos_now = trial
-                    run["moved"] += 1
-                    break
+        kind = {e["videoId"]: "slow" if e.get("tempo") in ("ballad", "slow") else "fast" for e in target}
+        tempo = {e["videoId"]: e.get("tempo") for e in target}
+        n, used = len(pos_now), set()
+        tries = 0
+        while run["moved"] < a.shuffle and tries < 4000 and n > 12:   # trade places: two songs of the same pace, one of them near the top
+            tries += 1
+            x, y = rng.randrange(5, min(45, n)), rng.randrange(5, n)
+            vx, vy = pos_now[x], pos_now[y]
+            if abs(x - y) < 10 or vx in used or vy in used or kind.get(vx) != kind.get(vy) or tempo.get(vx) != tempo.get(vy):
+                continue
+            trial = pos_now[:]
+            trial[x], trial[y] = vy, vx
+            if clash(trial) > clash(pos_now):   # never closer than the rules allow; a hand-added song may start close
+                continue
+            for vid, dst in sorted(((vy, x), (vx, y)), key=lambda q: q[1]):   # top slot first, so the second lands exactly right
+                it = items[vid]
+                yt.playlistItems().update(part="snippet", body={"id": it["id"], "snippet": {
+                    "playlistId": pid, "position": dst, "resourceId": it["snippet"]["resourceId"]}}).execute()
+            pos_now = trial
+            used |= {vx, vy}
+            run["moved"] += 1
     for wait in (15, 30, 45):   # right after moving songs YouTube's list can skip one for a moment: read it again before judging
         time.sleep(wait)
         final = playlist_items(yt, pid)
