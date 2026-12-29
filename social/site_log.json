@@ -2,6 +2,14 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "Email reports to Heavy are back on, all of them (CLAUDE.md, email template note, three task instructions)."
+  ],
+  "why": "Heavy: 'Keep email', 'All email it stays'.",
+  "undo": "git revert this commit and take the email step out of the tasks."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Email reports to Heavy are off except the Sunday end-of-week report (CLAUDE.md, email template note, task instructions). Urgent items come as a short phone alert."
   ],
   "why": "Heavy: 'Remove all other email reports'.",
