@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-29",
+    "changed": "\"Remove songs now\" has its own waiting line and waits for a running reshuffle.",
+    "why": "Heavy took Venom 'Welcome to Hell' and Kerry King 'Where I Reign' off at 1:22 PM, but both removal runs were cancelled by page rebuilds waiting in the same line. Touches: only that workflow. Turned down: moving page rebuilds out of the shared line (they write the same pages as other robots). Same weak spot remains for other site-robots jobs: a waiting one can be bumped by a newer one, and their next scheduled run makes it good.",
+    "undo": "git revert this commit"
+  },
+  {
+    "date": "2026-12-29",
     "changed": [
       "Every show and festival's Google event data now carries a short description and a picture (2,692 events on band pages, city pages, Arizona tours and festival pages)."
     ],

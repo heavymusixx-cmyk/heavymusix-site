@@ -15,15 +15,27 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
+# Its own line (Dec 29, 2026): "site-robots" keeps only ONE waiting job, so a page rebuild pushed two removals
+# Heavy had asked for out of the line and the songs kept playing. The wait step below keeps it clear of the reshuffle.
 concurrency:
-  group: site-robots
+  group: remove-songs
   cancel-in-progress: false
 
 jobs:
   remove:
     runs-on: ubuntu-latest
     steps:
+      - name: Wait while the playlist reshuffle is running (up to 20 minutes)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/playlist-rotator.yml/runs?status=in_progress&per_page=1" --jq .total_count || echo 0)
+            [ "$n" = "0" ] && break
+            echo "Reshuffle is running; waiting."; sleep 30
+          done
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
