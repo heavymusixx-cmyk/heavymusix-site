@@ -39,6 +39,22 @@ def w_slug(s):
 W_ROWS, _w_seen = [], {}
 
 
+_w_day = {}
+
+
+def _w_club(venue, city):
+    """The club's name for matching: no "The", no "(with ...)" or festival note, no city at the end. Room notes stay."""
+    v = re.sub(r"\s*\((?![^)]*(?:stairs|room|stage|patio|outdoor|indoor|lounge|bar))[^)]*\)", "", (venue or "").lower()).strip()
+    v = re.sub(r"^the\s+|[^\w]+", "", v)
+    c = re.sub(r"[^\w]+", "", city.lower())
+    return v[:-len(c)] if v.endswith(c) and len(v) > len(c) + 4 else v
+
+
+def _w_like(a, b, city):
+    a, b = _w_club(a, city), _w_club(b, city)
+    return bool(a and b) and (a in b or b in a or a[:6] == b[:6])
+
+
 def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     p, bill = world_place(city_txt), clean_bill(bill)
     if not p or not bill or _nh(venue) in NOT_FEST or d < TODAY.isoformat():
@@ -48,19 +64,35 @@ def _w_add(d, bill, venue, city_txt, band_key="", age=""):
     # (Dec 26, 2026). The fuller bill wins. The city is part of the check, so House of Blues in two cities stays two shows.
     # A "(with ...)" note after the club ("Arizona Financial Theatre (with Polyphia)") is not part of its name (Dec 28, 2026:
     # Phoenix listed Ladrones and Polyphia's Feb 5 bill twice).
-    k = (d, name.lower(), region, re.sub(r"^the\s+|[^\w]+", "", re.sub(r"\s*\(with [^)]*\)", "", (venue or "").lower()).strip()))
+    # "House of Blues" and "House of Blues Dallas" are one club, and a band plays a city once a night, so two rows that
+    # share a band are one show too (Dec 29, 2026: Clutch's Dallas date and Judas Priest's Las Vegas date were listed twice).
+    k = (d, name.lower(), region, _w_club(venue, name))
     old = _w_seen.get(k) if venue else None
+    mine = [x.strip() for x in bill.split(",") if x.strip()]
+    if not old:
+        old = next((r for r in _w_day.get(k[:3], []) if {x.strip().lower() for x in r["bands"].split(",")} & {x.lower() for x in mine}), None)
+        if old and venue and old["venue"] and not _w_like(old["venue"], venue, name):
+            print(f"NOTE: {d} {city_txt}: {bill[:40]} is listed at both {old['venue']} and {venue}; shown once, check the club")
     if old:
-        if len(bill) > len(old["bands"]) and old["bands"].lower() in bill.lower():
-            old["bands"], old["band"] = bill, ""
-        elif bill.lower() not in old["bands"].lower():   # a band on the same bill isn't dropped (Dec 28, 2026)
-            old["bands"], old["band"] = old["bands"] + ", " + bill, ""
+        theirs = [x.strip() for x in old["bands"].split(",") if x.strip()]
+        first, second = (mine, theirs) if len(mine) > len(theirs) else (theirs, mine)   # the fuller bill's order wins
+        full = []
+        for x in first + second:
+            if x.lower() not in {y.lower() for y in full}:
+                full.append(x)
+        if len(full) > 1:
+            old["band"] = ""
+        old["bands"] = ", ".join(full)
+        old["venue"] = old["venue"] or venue or ""
         old["age"] = old["age"] or age
+        if venue:
+            _w_seen.setdefault(k, old)
         return
     W_ROWS.append({"d": d, "bands": bill, "venue": venue or "", "name": name, "region": region, "country": country,
                    "key": w_slug(name + ("-" + region if region else "") + ("" if region else "-" + country)),
                    "show": name + (", " + region if region else ""), "band": band_key, "age": age})
     _w_seen[k] = W_ROWS[-1]
+    _w_day.setdefault(k[:3], []).append(W_ROWS[-1])
 
 
 for _s in shows:                                             # Arizona (full bills, already checked daily)

@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-29",
+  "change": "New weekly post type, 'by the numbers': one true count from our own checked tour dates. First: Testament, 40 shows in 61 days, Jan 11 morning (replaces a plain 'press play' ad for Kreator).",
+  "why": "A competitor's city and band rankings give people something to repeat. Turned down: several automatic articles a day, genre rankings, and city rankings (our list is complete only in Arizona, so they would be unfair).",
+  "number": "views per post against that week's plain band ads",
+  "check_on": "2027-01-25",
+  "undo": "Remove the Jan 11 morning entry from social/queue.json and the 'By the numbers' line in CLAUDE.md."
+ },
+ {
   "date": "2026-12-28",
   "change": "Social manager: (1) the plain 3:41 PM ad ('<band>: N songs. Free. Press play.') no longer becomes a YouTube Short (scripts/social_plan.py third_short False); it still posts as a picture to Bluesky and Discord. (2) Dec 29 3:41 PM DIO ad replaced in social/queue.json by a checked story Short: 'He walked out of Black Sabbath. Then came Holy Diver.' (3) Fix: autopost.py dropped 'third_short' from queued posts, so queued 1:41/3:41 PM stories marked for a Short (Slayer Dec 30) would have gone out with no video; yt_short.py also kept the replaced ad's 'N songs, free, press play' title on a queued story.",
   "why": "social.json Dec 28: ad Shorts Testament 58 views, Exodus 3; story Shorts the same week 959 (Trivium), 1,179 (Judas Priest), 1,530 (Lars Ulrich), 2,234 (AC/DC). Each upload also spends YouTube daily allowance the playlist reshuffle shares.",

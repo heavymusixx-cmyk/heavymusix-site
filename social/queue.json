@@ -971,5 +971,19 @@
   "yt_title": "DIO: He walked out of Black Sabbath. Then came Holy Diver",
   "third_short": true,
   "note": "Social manager, Dec 28, 2026: replaces the plain 'DIO: 12 songs. Free. Press play.' ad at 3:41 PM (ad Shorts got 58 and 3 views vs 959-2,234 for story Shorts this week). Facts: show/bands.json DIO bio (two sources) and album data (Holy Diver 1983, lineup)."
+ },
+ {
+  "date": "2027-01-11",
+  "slot": "morning",
+  "kicker": "Testament, by the numbers",
+  "big": "40 shows in 61 days",
+  "body": "Toronto on February 12. Lisbon on April 13. Boston to Belfast with two days in between.",
+  "hook": "⚡ TESTAMENT: 40 SHOWS IN 61 DAYS ⚡",
+  "text": "Testament start in Toronto on February 12 with Meshuggah and Blood Incantation: 16 shows, ending in Boston on March 6. Three days later they're on stage in Belfast with Megadeth and Black Label Society for 24 more, all the way to Lisbon on April 13.\n\n40 shows. 61 days. Two continents.",
+  "ask": "Which night are you going to? 👇",
+  "page": "bands/testament.html",
+  "more": "See every date on Testament's page on heavymusix.com",
+  "tags": "#Testament #Megadeth #Meshuggah #metal #HeavyMusix",
+  "note": "First 'by the numbers' post (Dec 29, 2026). Counted from show/bands.json; blabbermouth.net (Aug 3 and Oct 27, 2026) and loudwire.com list the same dates. Re-check the dates before it posts."
  }
 ]

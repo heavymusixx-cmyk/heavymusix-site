@@ -2,6 +2,16 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "City shows no longer count one show twice: scripts/world_shows_part.py joins rows for the same city and night when the club is the same under two spellings or a band is on both. 1,408 shows became 1,386; no band lost a date."
+  ],
+  "why": "Found while checking our numbers before publishing any. Side effect: the shows total drops a little on the shows report and city pages.",
+  "number": "double-counted shows: 22 to 0 found",
+  "check_on": "2027-01-05",
+  "undo": "Revert this commit's change to scripts/world_shows_part.py."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "Data gaps: show/capacity_queue.json (110 venues, Arizona first) and a CLAUDE.md rule giving the nightly world-shows task a nightly share of club sizes, age limits and source links. No page changed."
   ],
   "why": "Heavy: 'We should compete. I'm not afraid'. Turned down: chasing more bands and shows, since the big databases can't be beaten on size.",
