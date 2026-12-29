@@ -617,6 +617,29 @@ try:
         _last = (_log.get("runs") or [{}])[0].get("date", "")
         if _last < (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"):
             _rk.append(f"the rock playlist robot last ran {_last or 'never'} (rock-playlist.yml; check the YT_ROCK_TOKEN secret)")
+        _run = (_log.get("runs") or [{}])[0]
+        if _run.get("error"):
+            _rk.append("the rock robot stopped part-way: " + _run["error"][:160])
+        for _p in _run.get("problems", []):
+            _rk.append("rock playlist: " + _p)
+        if len(_run.get("no_video", [])) > 10:
+            _rk.append(f"{len(_run['no_video'])} rock songs have no video found")
+        if _run.get("songs_on_it", 99) < 60:
+            _rk.append(f"the rock playlist has only {_run['songs_on_it']} songs")
+        _notok = {e.get("videoId") for e in _dr.get("ranked", []) + _dr.get("your_call", []) if e.get("verdict") in ("off", "ask")} & set(_dr.get("robot_added", []))
+        if _notok and _last != now.strftime("%Y-%m-%d"):
+            _rk.append(f"{len(_notok)} rock song(s) without an ok lyrics verdict may still be on the playlist (run rock-playlist.yml)")
+        _wait = [e for e in _dr.get("ranked", []) if e.get("found") and not e.get("cut") and not e.get("lyrics_checked") and e["found"] < (now - datetime.timedelta(days=5)).strftime("%Y-%m-%d")]
+        if len(_wait) > 60:
+            _rk.append(f"{len(_wait)} new rock songs waiting over 5 days for the lyrics check")
+        try:
+            _made = json.load(open("rotator/scout_feed.json", encoding="utf-8")).get("made", "")[:10]
+            if _made < (now - datetime.timedelta(days=3)).strftime("%Y-%m-%d"):
+                _rk.append(f"the rock radio charts were last read {_made} (scout-feed.yml), so no new songs are coming in")
+        except Exception as _e:
+            _rk.append(f"the rock radio charts file could not be read ({_e})")
+    elif _dr.get("picks_done"):
+        _rk.append("the rock picks are in but the playlist was never built (run rock-playlist.yml)")
     # (c) Held pages stay off the site until Heavy says go
     _held = [f for f in ("royalty-check.html", "band-welcome.html", "band-form-help.html") if os.path.exists(f)]
     if _held:

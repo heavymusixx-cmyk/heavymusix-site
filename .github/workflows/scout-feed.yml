@@ -5,6 +5,7 @@ name: Song scout feed
 # HeavyMusix Radio, and the monthly keeper score. Writes rotator/scout_feed.json only; touches no playlist.
 on:
   schedule:
+    - cron: "43 11 * * *"   # daily 4:43 AM Arizona, so new rock radio songs reach the rock playlist robot (Heavy, Dec 28, 2026: "Add songs daily")
     - cron: "15 17 * * 6"   # Saturdays 17:15 UTC = 10:15 AM Arizona (Arizona has no daylight saving)
   workflow_dispatch: {}
 
