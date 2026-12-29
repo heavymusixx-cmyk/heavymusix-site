@@ -832,10 +832,10 @@
    "song": "Last Resort",
    "spotify_streams": 1710494483,
    "score": 0.829,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "about suicide",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Heavy, Dec 28, 2026: keep. A cry for help, not telling anyone to do it",
+   "heavy_keep": true
   },
   {
    "band": "Boston",
