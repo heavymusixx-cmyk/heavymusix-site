@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-29",
+    "run": "midday",
+    "stories_added": [],
+    "skipped": [
+      {
+        "item": "Brevo campaign notices, our own fan-email test copies, Feedspot digest (other blogs' premieres: Witness, Requiem PHDM), Search Console notices, Google account and family-group notices, GitHub run notice, Reddit digest, Microsoft Advertising and Etsy promos, AI Lounge invite, Ancienne Belgique auto-reply, out-of-office replies, two band-note bounces (Napalm Records press address for Nile)",
+        "why": "Not press releases sent to us. No label or PR releases arrived in the last 2 days (holiday week)."
+      },
+      {
+        "item": "Adam Parsons (Diamond Head management) auto-reply: new address adam@adamparsonsentertainment.com",
+        "why": "Not press. For the band-notes task: use the new address for any Diamond Head follow-up."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Heavy Psych Sounds Fest Switzerland 2027, June 11-12, Basel and Martigny (Heavy Psych Sounds, Dec 23)",
+        "why": "Searched again Dec 29: label fests page and independent coverage still show earlier editions only. Retry tomorrow; check each band against the music rule first."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds, new album spring 2027 (Dec 22)",
+        "why": "Still unconfirmed. Hard-rock leaning: rock corner (social/rock_news.json) only if confirmed."
+      },
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4",
+        "why": "Still unconfirmed. Hard-rock leaning, same rule."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: no stories ran this run."
+    ]
+  },
+  {
     "date": "2026-12-28",
     "run": "midday",
     "stories_added": [],
