@@ -2,6 +2,16 @@
  {
   "date": "2026-12-29",
   "changed": [
+   "Quarterly touring trends report: show/trend_panel.json (239 bands, frozen), scripts/quarter_stats.py, show/removed_shows.json (why a date came off). Rules in CLAUDE.md. No page changed."
+  ],
+  "why": "Heavy: 'let's build data for real good trends quarterly report'. Turned down: counting every band, because adding bands would look like growth.",
+  "number": "share of dates with a source link (63% of Jan-June 2027 dates today); first report April 4, 2027",
+  "check_on": "2027-04-04",
+  "undo": "revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
    "metal-calendar.html (sample, unlinked, noindex): pick any city, see which nights already have a metal show on our list. scripts/calendar_part.py, scripts/city_geo.py (weekly).",
    "have-your-say.html: people who work in metal now also get 'What eats most of your time?', before the Jan 5 invitations."
   ],
