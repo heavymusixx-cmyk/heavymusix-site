@@ -278,6 +278,13 @@ var HISTORY = {
   "12-29": [
     {year: 1947, type: "Born", text: "Cozy Powell is born in Cirencester, England. The hard-hitting drummer played with Rainbow, Whitesnake and Michael Schenker Group, and with Black Sabbath on \"Headless Cross\", \"Tyr\" and \"Forbidden\".", band: "black-sabbath", source: "I Love Heavy Metal Radio, Wikipedia"},
     {year: 1967, type: "Born", text: "Chris Barnes is born in Buffalo, New York. He was the first singer of Cannibal Corpse, from 1988 to 1995, and has fronted Six Feet Under ever since.", band: "", source: "I Love Heavy Metal Radio, Wikipedia"},
-    {year: 2020, type: "Remembering", text: "Remembering Alexi Laiho, founding guitarist and singer of Children of Bodom, who died at his home in Helsinki, Finland, at 41.", band: "", source: "Blabbermouth, I Love Heavy Metal Radio"}
+    {year: 2020, type: "Remembering", text: "Remembering Alexi Laiho, founding guitarist and singer of Children of Bodom, who died at his home in Helsinki, Finland, at 41.", band: "", source: "Blabbermouth, I Love Heavy Metal Radio"},
+    {year: 2021, type: "Album", text: "Japan's Loudness release \"Sunburst\", their 28th studio album and first double album, made for the band's 40th anniversary on their own label. It reaches No. 5 on Japan's Oricon chart, their best showing since 1992.", band: "", source: "Wikipedia, JaME"}
+  ],
+  "12-30": [
+    {year: 1956, type: "Born", text: "Joe Hasselvander is born. The drummer played on Pentagram's \"Be Forewarned\" and \"Sub-Basement\" and pounded the kit for Raven from 1987 to 2017.", band: "", source: "Wikipedia, I Love Heavy Metal Radio"},
+    {year: 1978, type: "Event", text: "Iron Maiden start a two-day New Year's weekend session at Spaceward Studios in Cambridge, England, cutting the four-song demo that became \"The Soundhouse Tapes\": \"Prowler\", \"Invasion\", \"Iron Maiden\" and \"Strange World\".", band: "iron-maiden", source: "Wikipedia, Louder"},
+    {year: 1979, type: "Born", text: "Tommy Clufetos is born in Detroit, Michigan. He drummed for Ted Nugent, Alice Cooper and Rob Zombie, joined Ozzy Osbourne's band in 2010 and toured with Black Sabbath on the \"13\" run and the farewell tour, \"The End\".", band: "black-sabbath", source: "Wikipedia, BraveWords"},
+    {year: 2023, type: "Event", text: "Arch Enemy and guitarist Jeff Loomis part ways after about nine years, on friendly terms. Joey Concepcion, who had filled in for Loomis at European festivals in 2018, takes his place.", band: "arch-enemy", source: "Wikipedia, Antimusic"}
   ]
 };
