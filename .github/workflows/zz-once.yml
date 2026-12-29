@@ -1,0 +1,16 @@
+name: One-time check
+on: {push: {paths: [".github/workflows/zz-once.yml"]}}
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install --quiet ytmusicapi google-api-python-client google-auth-oauthlib
+      - run: |
+          cd rotator && python -c "
+          import json, rock_playlist as r
+          e=next(x for x in json.load(open('../social/rock_playlist_draft.json'))['ranked'] if x.get('max_seconds'))
+          print('RESULT', r.short_version(e))
+          from ytmusicapi import YTMusic
+          for v in YTMusic().search('Disturbed Down with the Sickness official music video', filter='videos', limit=12)[:12]: print('SEEN', v['videoId'], v.get('duration'), v['title'], [a['name'] for a in v['artists']])
+          "

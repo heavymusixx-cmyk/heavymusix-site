@@ -1089,10 +1089,11 @@
    "song": "Down with the Sickness",
    "spotify_streams": 1097678824,
    "score": 0.771,
-   "lyrics_checked": false,
-   "verdict": "ask",
-   "why": "child abuse scene",
-   "cut": true
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "why": "Heavy, Dec 28, 2026: keep, radio version only, without the abuse scene (official music video)",
+   "heavy_keep": true,
+   "max_seconds": 255
   },
   {
    "band": "Foo Fighters",

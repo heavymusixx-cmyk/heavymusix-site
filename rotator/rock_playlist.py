@@ -193,6 +193,22 @@ def find_playlist(yt, known=None):
     return None
 
 
+def short_version(e):
+    """The official music video no longer than max_seconds, from the band's own channel; None when there isn't one (then the song stays off)."""
+    try:
+        from ytmusicapi import YTMusic
+        for r in YTMusic().search(f"{e['band']} {e['song']} official music video", filter="videos", limit=20):
+            who = [a.get("name", "").lower() for a in (r.get("artists") or [])]
+            title, sec = r.get("title", "").lower(), r.get("duration_seconds") or 0
+            if (e["band"].lower() in who and e["song"].lower() in title and 120 < sec <= e["max_seconds"]
+                    and not re.search(r"\blive\b|cover|karaoke|lyric|remix|demo|audio|sped|slowed", title)):
+                print("   short version:", e["band"], "-", r.get("title"), r["videoId"], sec, "seconds")
+                return r["videoId"]
+    except Exception as x:
+        print("   short version not found:", x)
+    return None
+
+
 def playlist_items(yt, pid):
     items, req = [], yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50)
     while req:
@@ -227,7 +243,8 @@ def main():
         from add_songs import find_video, ytmusic_search
         search = ytmusic_search()
         for e in missing:
-            vid, _ = find_video(search, e["band"], e["song"])
+            # Heavy kept the song only without one scene (Disturbed, Dec 28, 2026): only the band's own music video, and only a short enough one
+            vid = short_version(e) if e.get("max_seconds") else find_video(search, e["band"], e["song"])[0]
             if vid and vid not in used and vid != e.get("dead_video"):
                 e["videoId"] = vid
                 used.add(vid)
