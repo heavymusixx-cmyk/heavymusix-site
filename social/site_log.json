@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "changed": [
+   "scripts/data_archive.py: rebuilds the history of every show, festival and venue we ever listed (from Nov 15, 2026) out of git. Writes nothing in the repo."
+  ],
+  "why": "Heavy: 'Yes' to a weekly saved copy of our own tour, festival and venue data. The site only keeps what is ahead; trends need the past.",
+  "undo": "delete the script"
+ },
+ {
+  "date": "2026-12-29",
   "why": "Heavy asked which playlist gets the most listening time; both sides were counted in one pile. Touches: visitor stats and scorecard only, no look change. Turned down: guessing from page visits.",
   "undo": "revert this commit",
   "what": "Listening is now counted for metal and rock separately (radio.js v121: side-start, side-5min), and the rock playlist's YouTube views are read beside the metal one. New weekly robot 'Band numbers' saves public Spotify numbers for our bands (social/band_numbers.json).",
