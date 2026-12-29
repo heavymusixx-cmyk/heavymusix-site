@@ -53483,25 +53483,116 @@
  },
  "channel-zero": {
   "name": "Channel ZERO",
-  "city": "",
+  "city": "Brussels",
   "region": "",
-  "country": "",
+  "country": "Belgium",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Channel Zero blasted out of Brussels in 1990 and became one of Belgium's biggest metal names, naming themselves after a Public Enemy track and mixing thrash fury with hard-hitting groove. Unsafe (1994) and Black Fuel (1996) took them across Europe before they called it quits in 1997 after a last run with Body Count. Fans brought them back: a campaign led to reunion shows at Brussels' Ancienne Belgique in 2010, and Feed 'Em with a Brick, Kill All Kings and Exit Humanity followed, with ex-Soulfly guitarist Mikey Doling on board. They kept going after drummer Phil Baheux died in 2013, and signed off with farewell shows in December 2026. A Belgian legend, loud to the last note.",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Channel Zero",
+    "y": 1992,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Stigmatized for Life",
+    "y": 1993,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Unsafe",
+    "y": 1994,
+    "top": true,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Black Fuel",
+    "y": 1996,
+    "top": true,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Feed 'Em with a Brick",
+    "y": 2011,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Kill All Kings",
+    "y": 2014,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Exit Humanity",
+    "y": 2017,
+    "rd": "2017-10-27",
+    "m_tried": "2026-12-29"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official": "https://www.channel-zero.be",
+  "official_ok": true
  },
  "eths": {
   "name": "Eths",
-  "city": "",
+  "city": "Marseille",
   "region": "",
-  "country": "",
+  "country": "France",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Eths came out of Marseille in the late '90s, led by guitarist Stéphane \"Staif\" Bihl, and built one of France's most unhinged heavy sounds: jagged riffs, eerie samples and a singer who could whisper and shriek in the same breath. The early EPs Autopsie and Samantha made their name at home, and the 2004 debut Sôma, fronted by Candice Clot, became the record fans still swear by. Tératologie and III followed, then Rachel Aspe took the mic for 2016's Ankaa on Season of Mist. The band split at the end of 2016 and said goodbye with two farewell shows in 2017, Candice back up front. Raw, strange and brutally emotional.",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Sôma",
+    "y": 2004,
+    "top": true,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Tératologie",
+    "y": 2007,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "III",
+    "y": 2012,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Ankaa",
+    "y": 2016,
+    "rd": "2016-04-22",
+    "m": [
+     {
+      "n": "Rachel Aspe",
+      "r": "vocals"
+     },
+     {
+      "n": "Staif Bihl",
+      "r": "guitar, keyboards, vocals"
+     },
+     {
+      "n": "Damien Rivoal",
+      "r": "bass"
+     },
+     {
+      "n": "Dirk Verbeuren",
+      "r": "drums (guest)"
+     }
+    ]
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official": "https://www.facebook.com/EthsPage",
+  "official_ok": true
  },
  "lucky-shot": {
   "name": "Lucky Shot",
@@ -53527,25 +53618,98 @@
  },
  "aisagasu-eye-shadow": {
   "name": "aisagasu eye shadow",
-  "city": "",
+  "city": "Tokyo",
   "region": "",
-  "country": "",
+  "country": "Japan",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "aisagasu eye shadow is the Tokyo project of singer and songwriter Yukina, started in 2023 and now a full live band onstage. The sound slams electronics into heavy, down-tuned guitars, with clean hooks one second and raw screams the next. The 2024 album Hadal Zone -10911- set the tone, and 2026 brought the Aches and Affects releases plus a sold-out headline show at Shibuya WWW X. One of the music videos has passed a million views on YouTube. Digital, heavy and heart-on-sleeve.",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Hadal Zone -10911-",
+    "y": 2024,
+    "top": true,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Aches (EP)",
+    "y": 2026,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Affects (EP)",
+    "y": 2026,
+    "rd": "2026-11-27",
+    "m_tried": "2026-12-29"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official": "https://x.com/aisagasu_es",
+  "official_ok": true
  },
  "allegaeon": {
   "name": "ALLEGAEON",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Fort Collins",
+  "region": "Colorado",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "ALLEGAEON come out of Fort Collins, Colorado, and they play death metal like a science lecture delivered at blast-beat speed. Guitarist Greg Burgess has steered the band from the start, and every one of their seven full-lengths has come out on Metal Blade Records, from Fragments of Form and Function in 2010 through Elements of the Infinite, Apoptosis and Damnum. Singer Ezra Haynes left after Elements of the Infinite and came back for 2025's The Ossuary Lens, rejoining Burgess, guitarist Michael Stancel, bassist Brandon Michael and drummer Jeff Saltzman. Expect razor-sharp technical riffs, neoclassical lead work and grooves that still hit like a landslide. Brainy, brutal and built to shred.",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Fragments of Form and Function",
+    "y": 2010,
+    "rd": "2010-07-20",
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Formshifter",
+    "y": 2012,
+    "rd": "2012-05-08",
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Elements of the Infinite",
+    "y": 2014,
+    "rd": "2014-06-24",
+    "top": true,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Proponent for Sentience",
+    "y": 2016,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Apoptosis",
+    "y": 2019,
+    "rd": "2019-04-19",
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Damnum",
+    "y": 2022,
+    "rd": "2022-02-25",
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "The Ossuary Lens",
+    "y": 2025,
+    "rd": "2025-04-04",
+    "m_tried": "2026-12-29"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official": "https://www.facebook.com/allegaeon",
+  "official_ok": true
  },
  "inception-brazil": {
   "name": "Inception (Brazil)",
@@ -53555,14 +53719,29 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
+  "bio": "Inception are a Brazilian band that plays technical, progressive death metal: twisting riffs, shifting time and serious muscle. The current lineup lists Victor Bonno on vocals, João Pedro Feu and Rafael Pacheco on guitars and Rômulo Pacheco on bass. Their debut Inherent Afflictions came out in 2018, Apotheosis followed in 2020, and the third album Corpus Hermeticum arrived in 2024, its song titles drawing on alchemy and ancient myth. An underground crew that rewards a close listen.",
   "songs": 1,
   "country_checked": "2026-12-29",
   "albums": [
    {
+    "t": "Inherent Afflictions",
+    "y": 2018,
+    "m_tried": "2026-12-29"
+   },
+   {
+    "t": "Apotheosis",
+    "y": 2020,
+    "m_tried": "2026-12-29"
+   },
+   {
     "t": "Corpus Hermeticum",
-    "y": 2024
+    "y": 2024,
+    "top": true,
+    "m_tried": "2026-12-29"
    }
-  ]
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official_tried": "2026-12-29"
  }
 }
