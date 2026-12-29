@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Every YouTube Short's description now opens with a name people can tap: @HeavyMusix (metal) or @HeavyMusixRock (rock). The playlist web address moved to line 2.",
+  "why": "Heavy: 'It's hard for anyone to easily click off of vids ... we need a better way and easy.' YouTube's help page lists web addresses in Shorts descriptions as not clickable, and @mentions as clickable. Turned down: hand-setting the related video link on every Short as the main route (robots can't set it). Also touches: the Jan 10 check on the playlist line, which now sits on line 2.",
+  "number": "new YouTube subscribers per 1,000 new views, and YouTube visits in visitors.json",
+  "check_on": "2027-01-12",
+  "undo": "Put the playlist line first again in yt_short.py and rock_short.py."
+ },
+ {
+  "date": "2026-12-29",
   "change": "Every video now asks people to subscribe or follow (end card and YouTube description, metal and rock). Five morning band ads (Jan 5, 6, 8, 9, 10) replaced with true stories: Judas Priest, Slayer, Anthrax, Iron Maiden, Motörhead. Corrected the same afternoon after Heavy pointed out that tapping a video only stops it: the ending now says where to tap, 'TAP OUR NAME to subscribe, or listen free'.",
   "why": "YouTube views went from 1,328 to 17,273 in nine days but subscribers only from 5 to 13, flat since Dec 26, and no video had ever asked. Band stories mostly get 1,000-2,200 views, plain ads mostly under 100. Turned down: more posts a day (views are not the weak step). Also touches: the end card first dropped 'Tap our name', which was a mistake, now back; the web address and the playlist link stay.",
   "number": "new YouTube subscribers per 1,000 new views (13 subscribers on 17,273 views at the start), and views on the five stories against 100 for an ad",
