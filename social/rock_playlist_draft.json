@@ -2049,9 +2049,9 @@
    "radio_plays_2014": 33,
    "score": 0.526,
    "lyrics_checked": true,
-   "verdict": "off",
-   "why": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): threatens and controls a person, sung as a boast",
-   "cut": "Claude's call, Dec 28, 2026 (Heavy: \"Just list the songs if I have a q I'll let ya know\"): threatens and controls a person, sung as a boast"
+   "verdict": "ok",
+   "why": "Heavy, Dec 28, 2026: keep",
+   "heavy_keep": true
   },
   {
    "band": "Mötley Crüe",
