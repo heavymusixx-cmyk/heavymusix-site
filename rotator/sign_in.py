@@ -17,7 +17,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROCK = len(sys.argv) > 1 and sys.argv[1].lower() == "rock"
 SECRETS = os.path.join(HERE, "client_secret_rock.json" if ROCK else "client_secret.json")
 SCOPES = ["https://www.googleapis.com/auth/youtube",
-          "https://www.googleapis.com/auth/youtube.force-ssl"]  # the second one lets the comment alerts read comment text (Dec 27, 2026)
+          "https://www.googleapis.com/auth/youtube.force-ssl",  # lets the comment alerts read comment text (Dec 27, 2026)
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]  # read-only plays and watch time for our playlists (Dec 28, 2026: "Are people listening from yt?")
 
 if not os.path.exists(SECRETS):
     sys.exit(os.path.basename(SECRETS) + " is not in this folder. Put it next to this file and try again.")
