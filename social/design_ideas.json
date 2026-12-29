@@ -1,86 +1,94 @@
 [
- {
-  "date": "2026-12-28",
-  "idea": "A second, quiet way to listen next to every 'Listen free' / 'Play <band>' button: 'or open the 24/7 playlist on YouTube' (a plain text link, counted as play-tap/yt-out). Visitors who already live in YouTube can press play where it just works, and those plays count for the hub plan's 'music where people already listen'.",
-  "numbers": "Dec 27: 57 visitors, 2 listeners, 0.0 listening hours, 2 play taps (home-hero 1, band-top 1); 169 visitors and 0 listening hours in 7 days. 31 of 57 visitors came from YouTube. The 24/7 playlist has 4,817 views on YouTube, so people do press play there.",
-  "research": "On iPhones, sound only starts after a tap on the video itself (WebKit's video policy, https://webkit.org/blog/6784/new-video-policies-for-ios/), which is the extra step our site player needs (tapHint in radio.js). CLAUDE.md hub plan (Heavy, Dec 27, 2026): listening counts wherever it happens, not only on heavymusix.com.",
-  "would_change": "one small text link under the existing Listen/Play buttons (home hero, band pages, radio page); no new button, color or layout",
-  "status": "for discussion with Heavy"
- },
- {
-  "date": "2026-12-28",
-  "idea": "Metal or Rock, chosen at the top: a slim 'Metal | Rock' switch at the top of every page once heavymusix.com/rock exists, so a visitor arriving from any post sees which side they're on and can switch. Rock pages carry the rock tagline 'Where the Rockers live.' and its own look accents; metal pages stay exactly as they are.",
-  "research": "Heavy, Dec 28, 2026: 'The site off the top needs to identify metal or rock right so if the click a post they can choose'. Builds on the Dec 27 'signposts, not a choice screen' plan (a line in the menu, footer and one home card). Posts link straight to the right side (rock posts to /rock or the rock playlist, metal posts to metal pages), so most visitors never need to switch; the top switch is for the ones who want the other side.",
-  "would_change": "header on every page (design freeze: mockup first, Heavy decides)",
-  "status": "approved by Heavy Dec 28, 2026 ('I like the metal rock design implement when playlist is ready and we are ready with new accounts'): build on held-rock-pages, go live when the rock playlist is public and the rock accounts exist"
- },
- {
-  "date": "2026-12-28",
-  "idea": "A song request box on the radio page: band and song only, no name or email, counted anonymously like city requests (GoatCounter event song-request/<band>|<song>); robots filter junk, nothing typed is ever shown publicly; requests feed Heavy's review list after the lyrics check.",
-  "research": "Heavy asked about requests on both sides (metal and hard rock), Dec 28, 2026. Starting with weekly Request Friday posts (no build) to see whether fans ask at all.",
-  "would_change": "radio page gets one small form in the current look",
-  "status": "for Heavy: build only if Request Friday posts bring requests; then he decides by name"
- },
- {
-  "date": "2026-12-28",
-  "idea": "Band pages: put the next show up top. One line under the band's city, e.g. 'Next show: Feb 12, Phoenix · 55 dates', that jumps to the tour dates; nothing else moves.",
-  "research": "Our numbers: band pages are the most-opened pages after For bands and home (Dec 27: Testament 4, Judas Priest 4, Cannibal Corpse 3 visitors; their titles promise 'Tour Dates'), and most visitors come from YouTube. On a phone, Testament's tour dates start about 1,560px down, almost 2 screens, below the bio and the Listen box. Nielsen Norman Group: 'Start content with the most important piece of information', because web readers skim and often stop early (https://www.nngroup.com/articles/inverted-pyramid/). The hub plan's door 2 is 'Is your band coming to your city?', so the answer should be visible without scrolling.",
-  "changes": "One text line in the band-page header built by scripts/build_pages.py (only for bands with upcoming dates); no new style beyond existing text classes.",
-  "number": "taps on the line (GoatCounter event) and city-pick events from band pages; check 14 days after",
-  "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
- },
- {
-  "date": "2026-12-28",
-  "idea": "For bands page: the 'Tell me when it opens' button goes to a band landing page (newsletter.html with a short Band Survival Kit sample), not the general Join panel. Builds on the Dec 24 landing-page idea.",
-  "research": "Our numbers: submit.html was the most-opened page on Dec 27 (16 visitors), yet 0 sign-up clicks all week; its only call to action opens the same general Join panel as every other page, though the box promises band news and the Band Survival Kit. NextAfter tested this on a public radio station's site (89,767 visitors): a button leading to a separate sign-up page beat an embedded form, 0.97% vs 0.62% (+55%) (https://www.nextafter.com/experiments/how-does-a-button-on-a-slide-out-impact-email-acquisitions/). Caution: newsletter.html had 3 join-starts and no finished sign-up on Dec 27, so its form should be checked on a real phone first.",
-  "changes": "One button's link on submit.html; newsletter.html content per the Dec 24 idea.",
-  "number": "join-sent from submit.html and newsletter.html; check 14 days after",
-  "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
- },
- {
-  "date": "2026-12-27",
-  "idea": "HeavyMusix Rock signposts, not a choose-your-door home page: when the rock side launches, heavymusix.com stays the metal home exactly as it is, with one small line 'Into hard and classic rock? HeavyMusix Rock' in the menu, footer and one home card; heavymusix.com/rock gets the same line back ('Metal fan? HeavyMusix'); social bios point each way.",
-  "research": "Heavy, Dec 27, 2026: 'We specify that for metal go here for hard classic Rock go here. Maybe a new site screen selection home page?' Against a selection screen: it adds a tap before any content (each extra step loses visitors, and we already lose most between Shorts and the site); Google ranks the home page on what is on it, and a two-button gate has almost nothing; the doors opening already plays on the home page, so a gate would stack a second wait; most visitors arrive on show, band and news pages, not the home page, so a gate only some see does little. Signposts give the same 'metal here, rock there' with no extra step.",
-  "changes": "Menu (one link), footer (one link), one home card; plus the new /rock pages. A new look: Heavy sees a mockup first, after the Jan 24, 2027 hard rock post numbers say go.",
-  "number": "visitors who reach the rock pages from the metal site, and the reverse",
-  "status": "for Heavy to discuss; not built"
- },
- {
-  "date": "2026-12-24",
-  "idea": "Make the player's Share button say what it does: a labeled \"Share with a MetalHead\" button instead of the bare arrow icon, so fans notice they can send the song playing to a friend (the friend gets \"A MetalHead sent you a song\" with a Play button).",
-  "research": "Heavy, Dec 24, 2026: \"Share with your friends METALHEADS? I'm just trying to figure out how.\" The share feature exists (radio.js shareSong, counted as share-song / share-open / share-play) but was used once in 7 days (Dec 22); it's an unlabeled arrow icon in the player bar. Nielsen Norman Group: icons without text labels are often not understood; a visible text label makes the action clear (https://www.nngroup.com/articles/icon-usability/). Friend referrals bring the most loyal listeners, and every share lands someone straight on a Play button.",
-  "changes": "radio.js player bar (one button's text), style.css for that button",
-  "number": "song shares per week and share-play; check 14 days after",
-  "status": "for discussion with Heavy"
- },
- {
-  "date": "2026-12-24",
-  "idea": "Send sign-ups to a real landing page with a sample issue: every 'Sign up free' link from news stories, band pages and social posts goes to newsletter.html, and newsletter.html shows a short sample of last Tuesday's email (3 headlines, 3 shows, 1 band tip) above the one-box form.",
-  "research": "Our numbers: 133 visitors and 0 sign-up clicks in the last 7 days; 2 email subscribers; newsletter.html is already the 3rd most-opened page (6 visits this week) even though little links to it. Omnisend's signup-form data: dedicated landing pages convert about 6.5% on average (7-9% on phones), pop-ups 3.8%, forms embedded in a page about 0.1-0.2% (https://www.omnisend.com/blog/best-signup-forms-conversions/). Nielsen Norman Group's newsletter usability studies: people subscribe when they can see exactly what they'll get and how often, and a sample issue is the clearest way to show it (https://www.nngroup.com/articles/e-mail-newsletters-usability/).",
-  "changes": "newsletter.html (adds a sample issue block); the sign-up link target in story and band page footers; social post links. No new form fields: still the one-box form.",
-  "number": "sign-up clicks and email subscribers; check 14 days after",
-  "status": "for discussion with Heavy"
- },
- {
-  "date": "2026-12-24",
-  "idea": "'Use my location' on Your metal shows: one small button beside the 'Type your city' box that finds the nearest city with listed shows, so a fan sees shows near them in one tap instead of typing.",
-  "research": "Songkick built its app around this: it detects where you are and lists concerts in your area, which TechCrunch called the crucial feature (https://techcrunch.com/?p=34932); Bandsintown's app does the same (https://apps.apple.com/us/app/id471394851). Our metal-shows.html makes every first-time visitor type a city first; metal-shows.html and arizona-metal-shows.html are among our most-opened pages this week. The location would stay on the device (browser asks permission only when tapped, nothing sent to us), matching the current 'remembered on this device only' promise, but it is a new privacy prompt, so it's Heavy's call and the privacy page would say so.",
-  "changes": "metal-shows.html city picker (one button), world-shows.js, privacy.html line",
-  "number": "shows-page visitors who open a city; check 14 days after",
-  "status": "for discussion with Heavy"
- },
- {
-  "date": "2026-12-23",
-  "idea": "\"Vault or Cut\" (Heavy's idea, Dec 23, 2026: \"Clean up song voting on or off radio. I play songs that Heavy not sure about, they vote to keep in vault\"): a weekly segment where Heavy plays songs he's unsure about and listeners vote to keep them on HeavyMusix Radio (the Vault) or cut them. Heavy still makes the final call (CLAUDE.md: songs on the radio are always his decision).",
-  "research": "Plan: test it on social first with no site change: an Instagram Story poll (Vault / Cut) with the song on the music sticker, and a Threads post asking the same. If people vote, build a small vote on the band page or Radio Show page later (needs Heavy's OK under the design freeze; the parked Song of the Week vote is the related idea). Votes are anonymous counts only, no sign-in or personal data. Rules: real music only, no hate; a cut song comes off only when Heavy says so; never a paid vote.",
-  "changes": "Social first (Story poll, Threads post, Radio Show talk break: 'you decide'); later a vote button on the site",
-  "status": "parked: Heavy, Dec 25, 2026: \"vault we can think of things later\""
- },
- {
-  "date": "2026-12-22",
-  "idea": "One control strip instead of three: Play/Stop, the now-playing scroll, and band info opened by tapping the band name in the scroll, so the separate \"Who's this?\" button goes away",
-  "research": "Music players people know (Spotify, Apple Music, YouTube Music) keep one bar with play and the song; tapping the song or artist opens the details, with no separate info button. Fewer separate buttons in a small strip = less crowding (owner: 'too crowded').",
-  "changes": "radio.js now-playing strip; header buttons",
-  "status": "for discussion with Heavy"
- }
+  {
+    "date": "2026-12-29",
+    "idea": "On newsletter.html, people start the email box but never press Join. Before the box, one short real sample of what lands on Tuesday (3 headlines and 3 shows from last week's email, as plain text lines), so the reason to press is right where they are typing. Builds on the Dec 24 'sample issue' idea with new numbers.",
+    "numbers": "join-start/newsletter: 3 on Dec 27 and 4 on Dec 28, but signup-click 0 and join-sent 0 both days; 0 sign-up clicks in 7 days on 181 visitors; email fans: 1. The sign-up form itself passes the daily health check (signup_test.py), so it is not broken: people stop before pressing.",
+    "research": "Forms lose people when the value of finishing isn't clear at the moment of asking; showing the benefit next to the field helps (Nielsen Norman Group, Website Forms Usability: https://www.nngroup.com/articles/web-form-design/). Our own numbers: the box gets focus, the button gets no taps.",
+    "would_change": "newsletter.html only: a few lines of text above the existing email box; same fonts, colors and layout",
+    "status": "for discussion with Heavy"
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "A second, quiet way to listen next to every 'Listen free' / 'Play <band>' button: 'or open the 24/7 playlist on YouTube' (a plain text link, counted as play-tap/yt-out). Visitors who already live in YouTube can press play where it just works, and those plays count for the hub plan's 'music where people already listen'.",
+    "numbers": "Dec 27: 57 visitors, 2 listeners, 0.0 listening hours, 2 play taps (home-hero 1, band-top 1); 169 visitors and 0 listening hours in 7 days. 31 of 57 visitors came from YouTube. The 24/7 playlist has 4,817 views on YouTube, so people do press play there.",
+    "research": "On iPhones, sound only starts after a tap on the video itself (WebKit's video policy, https://webkit.org/blog/6784/new-video-policies-for-ios/), which is the extra step our site player needs (tapHint in radio.js). CLAUDE.md hub plan (Heavy, Dec 27, 2026): listening counts wherever it happens, not only on heavymusix.com.",
+    "would_change": "one small text link under the existing Listen/Play buttons (home hero, band pages, radio page); no new button, color or layout",
+    "status": "for discussion with Heavy"
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "Metal or Rock, chosen at the top: a slim 'Metal | Rock' switch at the top of every page once heavymusix.com/rock exists, so a visitor arriving from any post sees which side they're on and can switch. Rock pages carry the rock tagline 'Where the Rockers live.' and its own look accents; metal pages stay exactly as they are.",
+    "research": "Heavy, Dec 28, 2026: 'The site off the top needs to identify metal or rock right so if the click a post they can choose'. Builds on the Dec 27 'signposts, not a choice screen' plan (a line in the menu, footer and one home card). Posts link straight to the right side (rock posts to /rock or the rock playlist, metal posts to metal pages), so most visitors never need to switch; the top switch is for the ones who want the other side.",
+    "would_change": "header on every page (design freeze: mockup first, Heavy decides)",
+    "status": "approved by Heavy Dec 28, 2026 ('I like the metal rock design implement when playlist is ready and we are ready with new accounts'): build on held-rock-pages, go live when the rock playlist is public and the rock accounts exist"
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "A song request box on the radio page: band and song only, no name or email, counted anonymously like city requests (GoatCounter event song-request/<band>|<song>); robots filter junk, nothing typed is ever shown publicly; requests feed Heavy's review list after the lyrics check.",
+    "research": "Heavy asked about requests on both sides (metal and hard rock), Dec 28, 2026. Starting with weekly Request Friday posts (no build) to see whether fans ask at all.",
+    "would_change": "radio page gets one small form in the current look",
+    "status": "for Heavy: build only if Request Friday posts bring requests; then he decides by name"
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "Band pages: put the next show up top. One line under the band's city, e.g. 'Next show: Feb 12, Phoenix · 55 dates', that jumps to the tour dates; nothing else moves.",
+    "research": "Our numbers: band pages are the most-opened pages after For bands and home (Dec 27: Testament 4, Judas Priest 4, Cannibal Corpse 3 visitors; their titles promise 'Tour Dates'), and most visitors come from YouTube. On a phone, Testament's tour dates start about 1,560px down, almost 2 screens, below the bio and the Listen box. Nielsen Norman Group: 'Start content with the most important piece of information', because web readers skim and often stop early (https://www.nngroup.com/articles/inverted-pyramid/). The hub plan's door 2 is 'Is your band coming to your city?', so the answer should be visible without scrolling.",
+    "changes": "One text line in the band-page header built by scripts/build_pages.py (only for bands with upcoming dates); no new style beyond existing text classes.",
+    "number": "taps on the line (GoatCounter event) and city-pick events from band pages; check 14 days after",
+    "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
+  },
+  {
+    "date": "2026-12-28",
+    "idea": "For bands page: the 'Tell me when it opens' button goes to a band landing page (newsletter.html with a short Band Survival Kit sample), not the general Join panel. Builds on the Dec 24 landing-page idea.",
+    "research": "Our numbers: submit.html was the most-opened page on Dec 27 (16 visitors), yet 0 sign-up clicks all week; its only call to action opens the same general Join panel as every other page, though the box promises band news and the Band Survival Kit. NextAfter tested this on a public radio station's site (89,767 visitors): a button leading to a separate sign-up page beat an embedded form, 0.97% vs 0.62% (+55%) (https://www.nextafter.com/experiments/how-does-a-button-on-a-slide-out-impact-email-acquisitions/). Caution: newsletter.html had 3 join-starts and no finished sign-up on Dec 27, so its form should be checked on a real phone first.",
+    "changes": "One button's link on submit.html; newsletter.html content per the Dec 24 idea.",
+    "number": "join-sent from submit.html and newsletter.html; check 14 days after",
+    "status": "built Dec 28, 2026 (Heavy: \"I like the ideas\"); check numbers Jan 11, 2027"
+  },
+  {
+    "date": "2026-12-27",
+    "idea": "HeavyMusix Rock signposts, not a choose-your-door home page: when the rock side launches, heavymusix.com stays the metal home exactly as it is, with one small line 'Into hard and classic rock? HeavyMusix Rock' in the menu, footer and one home card; heavymusix.com/rock gets the same line back ('Metal fan? HeavyMusix'); social bios point each way.",
+    "research": "Heavy, Dec 27, 2026: 'We specify that for metal go here for hard classic Rock go here. Maybe a new site screen selection home page?' Against a selection screen: it adds a tap before any content (each extra step loses visitors, and we already lose most between Shorts and the site); Google ranks the home page on what is on it, and a two-button gate has almost nothing; the doors opening already plays on the home page, so a gate would stack a second wait; most visitors arrive on show, band and news pages, not the home page, so a gate only some see does little. Signposts give the same 'metal here, rock there' with no extra step.",
+    "changes": "Menu (one link), footer (one link), one home card; plus the new /rock pages. A new look: Heavy sees a mockup first, after the Jan 24, 2027 hard rock post numbers say go.",
+    "number": "visitors who reach the rock pages from the metal site, and the reverse",
+    "status": "for Heavy to discuss; not built"
+  },
+  {
+    "date": "2026-12-24",
+    "idea": "Make the player's Share button say what it does: a labeled \"Share with a MetalHead\" button instead of the bare arrow icon, so fans notice they can send the song playing to a friend (the friend gets \"A MetalHead sent you a song\" with a Play button).",
+    "research": "Heavy, Dec 24, 2026: \"Share with your friends METALHEADS? I'm just trying to figure out how.\" The share feature exists (radio.js shareSong, counted as share-song / share-open / share-play) but was used once in 7 days (Dec 22); it's an unlabeled arrow icon in the player bar. Nielsen Norman Group: icons without text labels are often not understood; a visible text label makes the action clear (https://www.nngroup.com/articles/icon-usability/). Friend referrals bring the most loyal listeners, and every share lands someone straight on a Play button.",
+    "changes": "radio.js player bar (one button's text), style.css for that button",
+    "number": "song shares per week and share-play; check 14 days after",
+    "status": "for discussion with Heavy"
+  },
+  {
+    "date": "2026-12-24",
+    "idea": "Send sign-ups to a real landing page with a sample issue: every 'Sign up free' link from news stories, band pages and social posts goes to newsletter.html, and newsletter.html shows a short sample of last Tuesday's email (3 headlines, 3 shows, 1 band tip) above the one-box form.",
+    "research": "Our numbers: 133 visitors and 0 sign-up clicks in the last 7 days; 2 email subscribers; newsletter.html is already the 3rd most-opened page (6 visits this week) even though little links to it. Omnisend's signup-form data: dedicated landing pages convert about 6.5% on average (7-9% on phones), pop-ups 3.8%, forms embedded in a page about 0.1-0.2% (https://www.omnisend.com/blog/best-signup-forms-conversions/). Nielsen Norman Group's newsletter usability studies: people subscribe when they can see exactly what they'll get and how often, and a sample issue is the clearest way to show it (https://www.nngroup.com/articles/e-mail-newsletters-usability/).",
+    "changes": "newsletter.html (adds a sample issue block); the sign-up link target in story and band page footers; social post links. No new form fields: still the one-box form.",
+    "number": "sign-up clicks and email subscribers; check 14 days after",
+    "status": "for discussion with Heavy"
+  },
+  {
+    "date": "2026-12-24",
+    "idea": "'Use my location' on Your metal shows: one small button beside the 'Type your city' box that finds the nearest city with listed shows, so a fan sees shows near them in one tap instead of typing.",
+    "research": "Songkick built its app around this: it detects where you are and lists concerts in your area, which TechCrunch called the crucial feature (https://techcrunch.com/?p=34932); Bandsintown's app does the same (https://apps.apple.com/us/app/id471394851). Our metal-shows.html makes every first-time visitor type a city first; metal-shows.html and arizona-metal-shows.html are among our most-opened pages this week. The location would stay on the device (browser asks permission only when tapped, nothing sent to us), matching the current 'remembered on this device only' promise, but it is a new privacy prompt, so it's Heavy's call and the privacy page would say so.",
+    "changes": "metal-shows.html city picker (one button), world-shows.js, privacy.html line",
+    "number": "shows-page visitors who open a city; check 14 days after",
+    "status": "for discussion with Heavy"
+  },
+  {
+    "date": "2026-12-23",
+    "idea": "\"Vault or Cut\" (Heavy's idea, Dec 23, 2026: \"Clean up song voting on or off radio. I play songs that Heavy not sure about, they vote to keep in vault\"): a weekly segment where Heavy plays songs he's unsure about and listeners vote to keep them on HeavyMusix Radio (the Vault) or cut them. Heavy still makes the final call (CLAUDE.md: songs on the radio are always his decision).",
+    "research": "Plan: test it on social first with no site change: an Instagram Story poll (Vault / Cut) with the song on the music sticker, and a Threads post asking the same. If people vote, build a small vote on the band page or Radio Show page later (needs Heavy's OK under the design freeze; the parked Song of the Week vote is the related idea). Votes are anonymous counts only, no sign-in or personal data. Rules: real music only, no hate; a cut song comes off only when Heavy says so; never a paid vote.",
+    "changes": "Social first (Story poll, Threads post, Radio Show talk break: 'you decide'); later a vote button on the site",
+    "status": "parked: Heavy, Dec 25, 2026: \"vault we can think of things later\""
+  },
+  {
+    "date": "2026-12-22",
+    "idea": "One control strip instead of three: Play/Stop, the now-playing scroll, and band info opened by tapping the band name in the scroll, so the separate \"Who's this?\" button goes away",
+    "research": "Music players people know (Spotify, Apple Music, YouTube Music) keep one bar with play and the song; tapping the song or artist opens the details, with no separate info button. Fewer separate buttons in a small strip = less crowding (owner: 'too crowded').",
+    "changes": "radio.js now-playing strip; header buttons",
+    "status": "for discussion with Heavy"
+  }
 ]
