@@ -1,0 +1,14 @@
+{
+ "_about": "Second look: one entry per reviewed fix, newest first. verdict = keep, redo or undo. Written by the daily second look task; the Sunday end-of-week report counts these.",
+ "reviews": [
+  {
+   "date": "2026-12-29",
+   "fix": "Facts auditor, Dec 28: blocked band names out of three news headlines (83f11fa)",
+   "real": true,
+   "side_effect": "The three page addresses changed and the old ones went to the not-found page",
+   "better": "Forward the old address in the same commit",
+   "verdict": "redo",
+   "done": "Headlines kept, old addresses forwarded, and the build now forwards changed headlines by itself"
+  }
+ ]
+}

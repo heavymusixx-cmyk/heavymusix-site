@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-29",
+  "changed": [
+   "Three news stories whose headlines changed on Dec 28 had dead old links; the old addresses now forward to the stories.",
+   "scripts/build_pages.py forwards any story whose headline changes, by itself (news/moved.json); scripts/side_test.py skips forwarding pages.",
+   "New second look on every fix (social/fix_reviews.json), one end-of-week report instead of daily auditor notes, cancelled runs count as failures (CLAUDE.md)."
+  ],
+  "why": "Heavy: 'Is anyone auditing the error decisions Bot fixes?', then 'Yes. No need to see every report just a final review report and stats'.",
+  "undo": "git revert this commit; turn off the second look and end-of-week report tasks."
+ },
+ {
   "date": "2026-12-28",
   "changed": [
    "Auditor: health check 9 no longer reports a failed robot whose workflow file was since removed (the one-off 'Rock confirmation email' test, deleted in 40ac96f after Brevo refused the key, kept the site's Problems list red)",

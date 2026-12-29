@@ -10,7 +10,7 @@ Builds real, search-friendly pages from the site's data files:
 
 Never edit the generated files by hand; edit news.js, shows.js or show/*.json instead.
 """
-import datetime, html, json, os, re, shutil, subprocess, hashlib
+import datetime, difflib, html, json, os, re, shutil, subprocess, hashlib
 from email.utils import format_datetime
 from urllib.parse import quote
 
@@ -411,6 +411,8 @@ def src_links(line):
         out.append(f'<a href="{url}" target="_blank" rel="noopener">{esc(nm)}</a>' if url else esc(nm))
     return esc(m.group(1)) + ", ".join(out)
 
+_old_news = {f[:-5] for f in os.listdir("news") if f.endswith(".html")} if os.path.isdir("news") else set()
+_moved = load_json("news/moved.json", {})   # kept in news/ so every robot that saves the stories saves it too
 fresh_dir("news")
 for i, n in enumerate(news):
     slug = slug_of(n)
@@ -450,6 +452,34 @@ for i, n in enumerate(news):
     page(f"news/{slug}.html", f"{n['title']} | HeavyMusix", desc, body, nav="news.html",
          ld=[ld, crumbs(("News", "news.html"), (n["title"][:80], f"news/{slug}.html"))], image=f"og/{slug}.png")
     pages.append((f"news/{slug}.html", n["date"]))
+
+# Moved stories (Dec 29, 2026): a story's address comes from its headline, so a changed headline used to leave the old
+# address dead. news/moved.json maps old address -> new one and each old address gets a small forwarding page.
+# A headline changed on the same date is noticed here and added by itself; a story taken off on purpose gets none.
+def _moved_stories():
+    moved = dict(_moved)
+    live = {slug_of(n) for n in news}
+    fresh = live - _old_news
+    for old in sorted(_old_news - live - set(moved)):
+        near = [(difflib.SequenceMatcher(None, old[11:], s[11:]).ratio(), s) for s in fresh if s[:10] == old[:10]]
+        if near and max(near)[0] >= 0.6:
+            moved[old] = max(near)[1]
+    for old, new in list(moved.items()):
+        hops = 0
+        while new not in live and new in moved and hops < 10:   # renamed twice: go straight to the newest
+            new, hops = moved[new], hops + 1
+        moved[old] = new
+        if old in live or new not in live:
+            continue
+        with open(f"news/{old}.html", "w", encoding="utf-8") as f:
+            f.write('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>This story moved | HeavyMusix</title>'
+                    '<meta name="viewport" content="width=device-width, initial-scale=1">'
+                    f'<link rel="canonical" href="{SITE}news/{new}.html"><meta http-equiv="refresh" content="0; url=/news/{new}.html">'
+                    f'</head><body><main><h1>This story moved</h1><p><a href="/news/{new}.html">Read it here</a></p></main></body></html>\n')
+    with open("news/moved.json", "w", encoding="utf-8") as f:
+        json.dump(moved, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+_moved_stories()
 
 # ---------------------------------------------------------------- RSS feed
 items = []

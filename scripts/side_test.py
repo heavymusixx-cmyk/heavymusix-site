@@ -43,6 +43,7 @@ for f in files:
 for pat, want in (("news/2*.html", "NewsArticle"), ("bands/*.html", "MusicGroup"), ("rock/bands/*.html", "MusicGroup"), ("rock/news/2*.html", "NewsArticle"), ("metal-shows/*.html", "MusicEvent"), ("rock/shows/*.html", "MusicEvent")):
     for f in glob.glob(pat):   # labels Google and Bing read (Dec 28, 2026: rock news and bands had none)
         t = open(f, encoding="utf-8").read()
+        if 'http-equiv="refresh"' in t: continue   # forwarding page for a story whose headline changed
         if want not in t and not (f.startswith("rock/news/") and os.path.isfile(f[5:])) and not re.search(r'name="robots" content="noindex', t) and "bands/" + os.path.basename(f) not in ("bands/index.html",):
             note(f"page without its search label ({want})", f)
 cat = json.load(open("rock/show/catalog.json")); rb = json.load(open("rock/show/bands.json"))
