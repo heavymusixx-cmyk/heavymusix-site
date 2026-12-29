@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "New nightly check (scripts/legal_check.py): anything the site newly collects or any new outside service must be matched against the privacy page and terms.",
+   "Privacy page now says forms on the site are delivered by an outside form service (it was missing)."
+  ],
+  "why": "Heavy: 'Good catch something to audit and review as we build'.",
+  "undo": "Remove the legal_check block in scripts/health_check.py."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "The daily rock video also goes to Instagram, Facebook, Threads, Bluesky and Discord on the one HeavyMusix account, marked ROCK.",
    "Privacy page and terms: now cover both email lists (metal and rock), say city and country are optional, and describe the sign-up boxes as they work today."
   ],

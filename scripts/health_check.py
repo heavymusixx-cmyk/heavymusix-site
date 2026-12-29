@@ -184,6 +184,16 @@ try:
         notes.append("Every Arizona show's venue has an address and Directions.")
 except Exception as e:
     notes.append(f"Venue check skipped ({e})")
+# Privacy page and terms still match what the site collects (Heavy, Dec 28, 2026: "something to audit and review as we build")
+try:
+    import legal_check
+    _lg = legal_check.problems()
+    if _lg:
+        problems.append("Privacy page and terms need a read: " + "; ".join(_lg[:5]) + ". Correct the facts on privacy.html / terms.html if needed, then run scripts/legal_check.py --reviewed \"what was checked\".")
+    else:
+        notes.append("Privacy page and terms match what the site collects.")
+except Exception as e:
+    problems.append(f"The privacy and terms check could not run ({e})")
 # Radio scroll data (owner: band, song, year, country; blank when unknown). Not a problem, a to-do list:
 # the Song info robot retries missing years every 30 days; the Saturday caretaker fills countries from real sources.
 try:
