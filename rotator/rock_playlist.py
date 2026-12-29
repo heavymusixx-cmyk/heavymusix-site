@@ -148,7 +148,10 @@ def yt_client():
     return yt
 
 
-def find_playlist(yt):
+def find_playlist(yt, known=None):
+    if known:   # the id saved from last time, so a slow YouTube list can never lead to a second playlist
+        if yt.playlists().list(part="snippet", id=known).execute().get("items"):
+            return known
     req = yt.playlists().list(part="snippet,status", mine=True, maxResults=50)
     while req:
         res = req.execute()
@@ -252,13 +255,21 @@ def self_check(items, target, by_hand, max_adds_hit):
 
 
 def build_and_shuffle(yt, d, target, run, a, today):
-    pid = find_playlist(yt)
+    pid = find_playlist(yt, d.get("playlist_id"))
     if not pid:
         privacy = d.get("playlist_privacy", "public")
         pid = yt.playlists().insert(part="snippet,status", body={
             "snippet": {"title": NAME, "description": DESC},
             "status": {"privacyStatus": privacy}}).execute()["id"]
         print("Created", NAME, privacy)
+        for wait in (5, 10, 20, 30, 45):   # a brand new playlist takes YouTube a moment to show up
+            time.sleep(wait)
+            try:
+                playlist_items(yt, pid)
+                break
+            except Exception as e:
+                if "playlistNotFound" not in str(e) and "404" not in str(e):
+                    raise
     d["playlist_id"] = pid
     items = playlist_items(yt, pid)
     for it in items[:]:   # dead videos come off; the song gets a fresh video on the next run
