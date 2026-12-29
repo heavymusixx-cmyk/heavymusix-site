@@ -829,17 +829,20 @@
    "song": "Ghosts",
    "siriusxm_plays_week": 118,
    "score": 0.84,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Rolling Stones",
    "song": "Honky Tonk Women",
    "radio_plays_2014": 87,
    "score": 0.831,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "GZe6LiLyDaw"
+   "videoId": "GZe6LiLyDaw",
+   "fit": true
   },
   {
    "band": "Papa Roach",
@@ -856,10 +859,11 @@
    "song": "Don't Look Back",
    "radio_plays_2014": 86,
    "score": 0.827,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "KvmNRXdb2ng"
+   "videoId": "KvmNRXdb2ng",
+   "fit": true
   },
   {
    "band": "Led Zeppelin",
@@ -867,20 +871,24 @@
    "radio_plays_2014": 72,
    "spotify_streams": 850476705,
    "score": 0.824,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "opener": 3,
-   "videoId": "0bcIjILqORM"
+   "videoId": "0bcIjILqORM",
+   "fit": true
   },
   {
    "band": "Linkin Park",
    "song": "What I've Done",
    "spotify_streams": 1613668381,
    "score": 0.823,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "why": "Heavy, Nov 24: never Linkin Park"
+   "why": "Heavy, Nov 24: never Linkin Park",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Linkin Park is on the metal radio's blocked bands (Nov 24, 2026); kept off unless Heavy says yes for rock"
   },
   {
    "band": "Thin Lizzy",
@@ -888,10 +896,11 @@
    "radio_plays_2014": 106,
    "spotify_streams": 564448724,
    "score": 0.822,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "56b4TTT609c"
+   "videoId": "56b4TTT609c",
+   "fit": true
   },
   {
    "band": "Bon Jovi",
@@ -899,42 +908,46 @@
    "radio_plays_2014": 87,
    "spotify_streams": 627494382,
    "score": 0.813,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "xNRaDavYo1M"
+   "videoId": "xNRaDavYo1M",
+   "fit": true
   },
   {
    "band": "Billy Squier",
    "song": "The Stroke",
    "radio_plays_2014": 83,
    "score": 0.812,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "5KOUEX_oG9k"
+   "videoId": "5KOUEX_oG9k",
+   "fit": true
   },
   {
    "band": "Foreigner",
    "song": "Double Vision",
    "radio_plays_2014": 83,
    "score": 0.812,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "KDP1JCV7jDo"
+   "videoId": "KDP1JCV7jDo",
+   "fit": true
   },
   {
    "band": "The Black Crowes",
    "song": "Hard To Handle",
    "radio_plays_2014": 83,
    "score": 0.812,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "h1WItDnFtTk"
+   "videoId": "h1WItDnFtTk",
+   "fit": true
   },
   {
    "band": "Van Halen",
@@ -942,46 +955,53 @@
    "radio_plays_2014": 89,
    "spotify_streams": 579547777,
    "score": 0.809,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "opener": 5,
-   "videoId": "YRFKU6QvBJY"
+   "videoId": "YRFKU6QvBJY",
+   "fit": true
   },
   {
    "band": "Foreigner",
    "song": "Hot Blooded",
    "radio_plays_2014": 82,
    "score": 0.807,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Joan Jett",
    "song": "I Love Rock 'n Roll",
    "radio_plays_2014": 82,
    "score": 0.807,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "8-hM3bTmV48"
+   "videoId": "8-hM3bTmV48",
+   "fit": true
   },
   {
    "band": "T. Rex",
    "song": "Bang a Gong (Get It On)",
    "radio_plays_2014": 82,
    "score": 0.807,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "EzACZW65rpE"
+   "videoId": "EzACZW65rpE",
+   "fit": true
   },
   {
    "band": "Three Days Grace",
    "song": "I Hate Everything About You",
    "spotify_streams": 1425651026,
    "score": 0.807,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Nirvana",
@@ -989,38 +1009,45 @@
    "radio_plays_2014": 39,
    "spotify_streams": 2277018294,
    "score": 0.803,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
    "video_note": "not found 2026-12-29",
-   "videoId": "f1IdyrhOrGs"
+   "videoId": "f1IdyrhOrGs",
+   "fit": true
   },
   {
    "band": "Metallica",
    "song": "Master of Puppets",
    "spotify_streams": 1363116217,
    "score": 0.802,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Pat Benatar",
    "song": "Heartbreaker",
    "radio_plays_2014": 80,
    "score": 0.799,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "9JtlCuIqcrM"
+   "videoId": "9JtlCuIqcrM",
+   "fit": true
   },
   {
    "band": "Evanescence",
    "song": "Tell Me When You've Had Enough",
    "siriusxm_plays_week": 92,
    "score": 0.799,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Def Leppard",
@@ -1028,65 +1055,74 @@
    "radio_plays_2014": 70,
    "spotify_streams": 700858883,
    "score": 0.796,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "Rqs4cMyMLnY"
+   "videoId": "Rqs4cMyMLnY",
+   "fit": true
   },
   {
    "band": "Skillet",
    "song": "Monster",
    "spotify_streams": 1244729132,
    "score": 0.793,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "4KDaRcplcJ0"
+   "videoId": "4KDaRcplcJ0",
+   "fit": true
   },
   {
    "band": "Three Days Grace",
    "song": "Animal I Have Become",
    "spotify_streams": 1237426936,
    "score": 0.791,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "ysho2xTWUYo"
+   "videoId": "ysho2xTWUYo",
+   "fit": true
   },
   {
    "band": "Foreigner",
    "song": "Juke Box Hero",
    "radio_plays_2014": 75,
    "score": 0.786,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "W_TOsFvnmeQ"
+   "videoId": "W_TOsFvnmeQ",
+   "fit": true
   },
   {
    "band": "Golden Earring",
    "song": "Twilight Zone",
    "radio_plays_2014": 75,
    "score": 0.786,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "z2xsbmBn09g"
+   "videoId": "z2xsbmBn09g",
+   "fit": true
   },
   {
    "band": "Nirvana",
    "song": "Heart-Shaped Box",
    "spotify_streams": 1233348460,
    "score": 0.785,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Breaking Benjamin",
    "song": "Something Wicked",
    "siriusxm_plays_week": 77,
    "score": 0.785,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Metallica",
@@ -1094,9 +1130,12 @@
    "radio_plays_2014": 34,
    "spotify_streams": 2335950938,
    "score": 0.779,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Disturbed",
@@ -1114,35 +1153,41 @@
    "song": "The Pretender",
    "spotify_streams": 1097490197,
    "score": 0.769,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "BMMGwtklEeE"
+   "videoId": "BMMGwtklEeE",
+   "fit": true
   },
   {
    "band": "Shinedown",
    "song": "Young Again",
    "siriusxm_plays_week": 73,
    "score": 0.767,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Joe Walsh",
    "song": "Rocky Mountain Way",
    "radio_plays_2014": 70,
    "score": 0.76,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "zdTjzYOqhTo"
+   "videoId": "zdTjzYOqhTo",
+   "fit": true
   },
   {
    "band": "Queen",
    "song": "Fat Bottomed Girls",
    "radio_plays_2014": 70,
    "score": 0.76,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Scorpions",
@@ -1150,68 +1195,76 @@
    "radio_plays_2014": 69,
    "spotify_streams": 571477775,
    "score": 0.76,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "bNawbNsx52A"
+   "videoId": "bNawbNsx52A",
+   "fit": true
   },
   {
    "band": "Van Halen",
    "song": "You Really Got Me",
    "radio_plays_2014": 70,
    "score": 0.76,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "-Oh6hNFZ2KA"
+   "videoId": "-Oh6hNFZ2KA",
+   "fit": true
   },
   {
    "band": "Bachman-Turner Overdrive",
    "song": "You Ain't Seen Nothin' Yet",
    "radio_plays_2014": 69,
    "score": 0.756,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "video_note": "not found 2026-12-29"
+   "video_note": "not found 2026-12-29",
+   "fit": true
   },
   {
    "band": "Starset",
    "song": "a n n 1 h 1 l a t 1 0 n",
    "siriusxm_plays_week": 69,
    "score": 0.753,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Cream",
    "song": "White Room",
    "radio_plays_2014": 68,
    "score": 0.748,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "xGxhECBbw08"
+   "videoId": "xGxhECBbw08",
+   "fit": true
   },
   {
    "band": "Jimi Hendrix",
    "song": "Purple Haze",
    "radio_plays_2014": 67,
    "score": 0.746,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "cbG7HEEPE1o"
+   "videoId": "cbG7HEEPE1o",
+   "fit": true
   },
   {
    "band": "Golden Earring",
    "song": "Radar Love",
    "radio_plays_2014": 66,
    "score": 0.744,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "OaanvLgGQUk"
+   "videoId": "OaanvLgGQUk",
+   "fit": true
   },
   {
    "band": "Aerosmith",
@@ -4292,12 +4345,13 @@
    "radio_plays_2014": 47,
    "spotify_streams": 839146667,
    "score": 0.75,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "l-5aPNxv-pU"
+   "videoId": "l-5aPNxv-pU",
+   "fit": true
   },
   {
    "band": "Queen",
@@ -4329,9 +4383,11 @@
    "radio_plays_2014": 81,
    "spotify_streams": 778916717,
    "score": 0.832,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": false,
-   "why": "too soft for \"Nothing soft\", or lyrics near the line"
+   "why": "too soft for \"Nothing soft\", or lyrics near the line",
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Stone Temple Pilots",
