@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "radio.js, style.css: the now-playing song bar always moves now; it sat still on wide computer screens because short song names fit without moving.",
+   "doors.js: the opening is shorter: logo hold 0.7 s (was 1.5), push at 1.5x speed (about 2 s, was 2.6)."
+  ],
+  "why": "Heavy: \"Scroll ... its just a stagnet\" and \"opening page too is too long for the dude opening through the wall or door\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "history.js: today's 'This day in metal' moments for Jimmy \"The Rev\" Sullivan (Avenged Sevenfold) and Alexi Laiho (Children of Bodom) linked 'Listen on HeavyMusix Radio' to band pages that don't exist (neither band is on the radio). The moments stay; the dead link is gone (band: \"\").",
    "scripts/health_check.py 4b: flags any history.js band link whose bands/<slug>.html doesn't exist, so it can't happen silently again.",
    "scripts/world_shows_part.py: one show listed twice when a tour date wrote the club as 'Arizona Financial Theatre (with Polyphia)' (Phoenix, Feb 5: Ladrones alone and Polyphia, Ladrones, RJ Pasin). A '(with ...)' note no longer splits a show, and when two rows of the same show merge, a band missing from the bill is added instead of dropped (Lima: Slipknot, Hatebreed). Count is now 1,407 real shows (was 1,449 with doubles); 9 city pages fell under the 3-show minimum and go away (old links fall to metal-shows.html through 404.html)."

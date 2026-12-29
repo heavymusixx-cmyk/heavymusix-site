@@ -10,8 +10,8 @@
    Preview any time: heavymusix.com/?doors=1 (add &skin=halloween and so on). Turn it all off: set ON to false. */
 (function(){
   var ON = true;
-  var SPEED = 1.15;  // owner, Dec 20, 2026: the push plays a little faster (about 2.6 s instead of 3)
-  var HOLD = 1500;   // owner, Dec 20, 2026: "a little bit too long" (was 1800 from Dec 18); a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
+  var SPEED = 1.5;  // Heavy, Dec 28, 2026: "too long"; the push is now about 2 s. Before:  // owner, Dec 20, 2026: the push plays a little faster (about 2.6 s instead of 3)
+  var HOLD = 700;   // Heavy, Dec 28, 2026: "too long" (was 1500). Before:   // owner, Dec 20, 2026: "a little bit too long" (was 1800 from Dec 18); a moment to read the logo on the closed doors before they burst open (ms, counted once the logo shows)
   var D = document.documentElement, q = location.search, force = /[?&]doors=1/.test(q);
   if (!ON || !/^\/(index\.html)?$/.test(location.pathname) || /[?&]popout=/.test(q)) return;
   if (!force && location.hash) return;                                   // a link to one section goes straight there

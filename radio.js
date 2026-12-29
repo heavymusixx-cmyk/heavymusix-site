@@ -624,8 +624,9 @@
     if (liveEl && live) liveEl.textContent = 'Live now: ' + text + (next ? '. Next: ' + next : '');
     tk.classList.remove('scroll');
     requestAnimationFrame(function(){
+      parts[0].style.minWidth = parts[1].style.minWidth = tk.clientWidth + 'px';   // Heavy, Dec 28, 2026: it sat still on wide computer screens; short lines now fill the bar so it always moves
       var w = parts[0].offsetWidth;
-      if (w > tk.clientWidth - 16){ tk.style.setProperty('--dur', Math.max(12, Math.round(w / 45)) + 's'); tk.classList.add('scroll'); }
+      if (w){ tk.style.setProperty('--dur', Math.max(12, Math.round(w / 45)) + 's'); tk.classList.add('scroll'); }
     });
   }
 
