@@ -690,6 +690,17 @@ try:
         _rk.append("the rock news and shows desk has not worked for 2 days (the 'HeavyMusix Rock: news and shows' task)")
     # The rotating scroll and the mood mixes (Dec 28, 2026)
     _sc = json.load(open("show/scroll.json", encoding="utf-8"))
+    # One rock Short a day, never the same twice (Dec 28, 2026)
+    _rs = json.load(open("social/rock_posted.json", encoding="utf-8")) if os.path.exists("social/rock_posted.json") else {}
+    _az = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=7)).date() if hasattr(datetime, "datetime") else (datetime.now(timezone.utc) - timedelta(hours=7)).date()
+    if str(_az) > "2026-12-30" and (not _rs or (_az - type(_az).fromisoformat(max(_rs))).days > 2):
+        _rk.append(f"no rock Short since {max(_rs) if _rs else 'the start'} (rock-short.yml; YouTube limit or the YT_ROCK_TOKEN secret)")
+    _ks = [v.get("key") for v in _rs.values()]
+    if len(_ks) != len(set(_ks)):
+        _rk.append("a rock Short was posted twice (social/rock_posted.json)")
+    _pv = [k for k, v in _rs.items() if v.get("youtube_note")]
+    if _pv:
+        _rk.append(f"YouTube locked {len(_pv)} rock Short(s) as private: the rock Google project needs YouTube's free audit form")
     for _side in ("metal", "rock"):
         if len(_sc.get(_side, [])) < 6:
             _rk.append(f"the {_side} scroll has only {len(_sc.get(_side, []))} rotating lines (show/scroll.json, scripts/rock_part.py)")

@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "Rock YouTube channel: one new Short every day, never repeated (scripts/rock_short.py, rock-short.yml, 3:07 PM Arizona): rock news, tours, shows by city, mixes. First one Dec 29. The health check watches it.",
+   "Moved the Dio post to Dec 30 so Black Sabbath doesn't lead two posts on Dec 29."
+  ],
+  "why": "Heavy: 'What about postings for Rock?', 'make new videos not repeating'.",
+  "undo": "Disable rock-short.yml."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "Rock side now has its own email: own Brevo list (HeavyMusix Rock Fans) and form, email box on home, stories, bands, shows and the header panel, own /rock/newsletter.html, and its own Tuesday email (scripts/fan_email.py --rock).",
    "After a fan taps confirm in the email, both sides now say 'You're in. Welcome to the family.' (it used to show the plain home page).",
    "Rock news and rock band pages now carry the search labels Google and Bing read (NewsArticle, MusicGroup, breadcrumbs), like metal.",

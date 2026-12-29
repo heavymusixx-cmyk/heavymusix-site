@@ -205,7 +205,7 @@ def playlist_items(yt, pid):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--max-adds", type=int, default=140)   # about 7,000 of the rock project's 10,000 daily units
+    ap.add_argument("--max-adds", type=int, default=120)   # about 6,000 of the rock project's 10,000 daily units; 1,600 are kept for the daily rock Short
     ap.add_argument("--shuffle", type=int, default=20)
     ap.add_argument("--setup-only", action="store_true")
     a = ap.parse_args()
