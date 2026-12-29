@@ -1001,5 +1001,124 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "all_visitors": 33,
+  "heavymusix_visitors": 25,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 8
+   },
+   {
+    "path": "/bands/trivium.html",
+    "title": "Trivium: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 3
+   },
+   {
+    "path": "/rock",
+    "title": "HeavyMusix Rock | Free 24/7 Hard Rock, Rock News and Rock Shows",
+    "visitors": 2
+   },
+   {
+    "path": "/bands/mot%C3%B6rhead.html",
+    "title": "Mot\u00f6rhead: Bio, Albums & Songs | HeavyMusix",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 1,
+  "listening_hours": 1.0,
+  "avg_listeners_now": 0.04,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {
+   "join-start/newsletter": 4
+  },
+  "menu_opens": 0,
+  "play_taps": {
+   "home-hero": 1
+  },
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "shirt_want": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 8
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 7
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 4
+   },
+   {
+    "name": "heavymusix.com/bands/trivium.html",
+    "visitors": 3
+   },
+   {
+    "name": "Facebook",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/exodus.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/rock",
+    "visitors": 2
+   },
+   {
+    "name": "email",
+    "visitors": 1
+   },
+   {
+    "name": "mtalk",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 70
+   },
+   {
+    "name": "Brazil",
+    "visitors": 3
+   },
+   {
+    "name": "Sweden",
+    "visitors": 2
+   },
+   {
+    "name": "United Kingdom",
+    "visitors": 1
+   },
+   {
+    "name": "Ireland",
+    "visitors": 1
+   }
+  ]
  }
 ]

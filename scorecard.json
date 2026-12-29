@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28 16:46 Arizona",
+ "updated": "2026-12-29 01:06 Arizona",
  "summary": {
-  "visitors_last_7_days": 169,
-  "listening_hours_last_7_days": 0,
+  "visitors_last_7_days": 181,
+  "listening_hours_last_7_days": 1.0,
   "youtube_radio_plays_last_7_days": null,
   "money_milestones": {
    "youtube_entry_tier": {
     "subscribers": 13,
     "subscribers_goal": 500,
     "subscribers_pct": 2.6,
-    "shorts_views_90d": 16079,
+    "shorts_views_90d": 17184,
     "shorts_views_goal": 3000000,
-    "shorts_views_pct": 0.5,
-    "uploads_90d": 23,
+    "shorts_views_pct": 0.6,
+    "uploads_90d": 24,
     "uploads_goal": 3
    },
    "youtube_full_tier": {
@@ -22,9 +22,9 @@
     "shorts_views_pct": 0.2
    },
    "email_fans": {
-    "now": 0,
+    "now": 1,
     "goal": 1000,
-    "pct": 0.0
+    "pct": 0.1
    },
    "note": "Shorts views are lifetime views of Shorts posted in the last 90 days; watch hours are not readable here."
   },
@@ -32,32 +32,32 @@
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 57,
-    "vs_7d": 29
+    "now": 25,
+    "vs_7d": 12
    },
    "azmusix_visitors_yesterday": {
-    "now": 1,
+    "now": 0,
     "vs_7d": 0
    },
    "listeners_yesterday": {
-    "now": 2,
-    "vs_7d": 2
-   },
-   "listening_hours_yesterday": {
-    "now": 0.0,
-    "vs_7d": 0.0
-   },
-   "avg_listeners_now": {
-    "now": 0.0,
-    "vs_7d": 0.0
-   },
-   "instagram_followers": {
-    "now": 22,
-    "vs_7d": 5
-   },
-   "facebook_followers": {
     "now": 1,
     "vs_7d": 1
+   },
+   "listening_hours_yesterday": {
+    "now": 1.0,
+    "vs_7d": 1.0
+   },
+   "avg_listeners_now": {
+    "now": 0.04,
+    "vs_7d": 0.04
+   },
+   "instagram_followers": {
+    "now": 23,
+    "vs_7d": 6
+   },
+   "facebook_followers": {
+    "now": 2,
+    "vs_7d": 2
    },
    "threads_followers": {
     "now": 0,
@@ -68,15 +68,15 @@
     "vs_7d": 8
    },
    "youtube_views": {
-    "now": 14910,
-    "vs_7d": 13562
+    "now": 16101,
+    "vs_7d": 14530
    },
    "youtube_radio_views": {
     "now": 4817
    },
    "email_subscribers": {
-    "now": 0,
-    "vs_7d": -2
+    "now": 1,
+    "vs_7d": -1
    },
    "signup_clicks_yesterday": {
     "now": 0,
@@ -92,39 +92,39 @@
    }
   },
   "working_last_14_days": {
+   "platform:youtube": {
+    "posts": 24,
+    "views": 17184,
+    "interactions": 328,
+    "views_per_post": 716.0,
+    "interactions_per_post": 13.67
+   },
    "type:history": {
     "posts": 2,
-    "views": 1399,
+    "views": 1400,
     "interactions": 18,
-    "views_per_post": 699.5,
+    "views_per_post": 700.0,
     "interactions_per_post": 9.0
    },
-   "platform:youtube": {
-    "posts": 23,
-    "views": 16079,
-    "interactions": 309,
-    "views_per_post": 699.1,
-    "interactions_per_post": 13.43
-   },
    "type:news": {
-    "posts": 83,
-    "views": 16330,
-    "interactions": 370,
-    "views_per_post": 196.7,
-    "interactions_per_post": 4.46
+    "posts": 86,
+    "views": 17611,
+    "interactions": 406,
+    "views_per_post": 204.8,
+    "interactions_per_post": 4.72
    },
    "platform:instagram": {
-    "posts": 22,
-    "views": 1870,
-    "interactions": 77,
-    "views_per_post": 85.0,
-    "interactions_per_post": 3.5
+    "posts": 23,
+    "views": 2024,
+    "interactions": 91,
+    "views_per_post": 88.0,
+    "interactions_per_post": 3.96
    },
    "type:shows": {
     "posts": 8,
-    "views": 515,
+    "views": 517,
     "interactions": 19,
-    "views_per_post": 64.4,
+    "views_per_post": 64.6,
     "interactions_per_post": 2.38
    },
    "type:promo": {
@@ -143,54 +143,54 @@
    },
    "platform:threads": {
     "posts": 30,
-    "views": 297,
+    "views": 302,
     "interactions": 2,
-    "views_per_post": 9.9,
+    "views_per_post": 10.1,
     "interactions_per_post": 0.07
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 167,
-    "interactions": 24,
-    "views_per_post": 5.6,
-    "interactions_per_post": 0.8
+    "views": 189,
+    "interactions": 26,
+    "views_per_post": 6.3,
+    "interactions_per_post": 0.87
    },
    "type:tips": {
-    "posts": 4,
-    "views": 5,
-    "interactions": 1,
-    "views_per_post": 1.2,
-    "interactions_per_post": 0.25
+    "posts": 3,
+    "views": 7,
+    "interactions": 0,
+    "views_per_post": 2.3,
+    "interactions_per_post": 0.0
    }
   },
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2234,
+    "views": 2239,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1530,
+    "views": 1553,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
    {
     "platform": "youtube",
-    "views": 1466,
+    "views": 1467,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
    },
    {
     "platform": "youtube",
-    "views": 1384,
+    "views": 1385,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
    },
    {
     "platform": "youtube",
-    "views": 1383,
+    "views": 1384,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    }
@@ -349,6 +349,24 @@
    "youtube_views": 14910,
    "youtube_radio_views": 4817,
    "email_subscribers": 0,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-29",
+   "visitors_yesterday": 25,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 1,
+   "listening_hours_yesterday": 1.0,
+   "avg_listeners_now": 0.04,
+   "instagram_followers": 23,
+   "facebook_followers": 2,
+   "threads_followers": 0,
+   "youtube_subscribers": 13,
+   "youtube_views": 16101,
+   "youtube_radio_views": 4817,
+   "email_subscribers": 1,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
    "song_shares_yesterday": 0
