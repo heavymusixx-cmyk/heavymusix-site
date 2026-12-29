@@ -31420,7 +31420,8 @@
   ],
   "tour": [],
   "tour_checked": "2026-12-27",
-  "official_tried": "2026-12-09"
+  "official_tried": "2026-12-09",
+  "country_checked": "2026-12-28"
  },
  "distant": {
   "name": "DISTANT",
@@ -40581,7 +40582,7 @@
   "name": "Savage Lands",
   "city": "",
   "region": "",
-  "country": "",
+  "country": "Costa Rica",
   "genre": "",
   "unsigned": false,
   "links": {},
@@ -40622,7 +40623,8 @@
   "official": "https://savagelands.org",
   "official_ok": true,
   "ig": "savagelands_project",
-  "ig_ok": true
+  "ig_ok": true,
+  "country_checked": "2026-12-28"
  },
  "the-halo-effect": {
   "name": "The Halo Effect",
