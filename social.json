@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:06+00:00",
+ "updated": "2026-12-29T08:17+00:00",
  "accounts": {
   "instagram": {
    "followers": 23,
@@ -17,14 +17,14 @@
    "views": 16101,
    "videos": 24,
    "radio_playlist_views": 4817,
+   "rock_playlist_views": 0,
    "radio_on_home_page": true
   }
  },
  "errors": [
   "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
   "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type.",
-  "post_media_view: Page Insights is temporarily rate limited. Please try again later."
+  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
  ],
  "posts": [
   {
@@ -95,7 +95,7 @@
    "text": "Exodus: 29 songs, free, press play",
    "link": "https://youtube.com/shorts/l4JU2ggusqE",
    "privacy": "public",
-   "views": 20,
+   "views": 27,
    "likes": 1,
    "comments": 0
   },
@@ -163,7 +163,7 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 988,
+   "views": 997,
    "likes": 8,
    "comments": 0
   },
@@ -308,7 +308,7 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 75,
+   "views": 73,
    "likes": 1,
    "comments": 0
   },
@@ -404,7 +404,7 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1210,
+   "views": 1207,
    "likes": 17,
    "comments": 0
   },
@@ -492,7 +492,7 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1553,
+   "views": 1549,
    "likes": 30,
    "comments": 10,
    "avg_view_seconds": 11,
@@ -746,6 +746,7 @@
    "likes": 0,
    "comments": 0,
    "shares": 0,
+   "post_media_view": 0,
    "post_clicks": 0,
    "post_video_views": 0
   },

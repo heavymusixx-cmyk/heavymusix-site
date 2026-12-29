@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 01:06 Arizona",
+ "updated": "2026-12-29 01:17 Arizona",
  "summary": {
   "visitors_last_7_days": 181,
   "listening_hours_last_7_days": 1.0,
@@ -9,7 +9,7 @@
     "subscribers": 13,
     "subscribers_goal": 500,
     "subscribers_pct": 2.6,
-    "shorts_views_90d": 17184,
+    "shorts_views_90d": 17191,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.6,
     "uploads_90d": 24,
@@ -74,6 +74,9 @@
    "youtube_radio_views": {
     "now": 4817
    },
+   "youtube_rock_views": {
+    "now": 0
+   },
    "email_subscribers": {
     "now": 1,
     "vs_7d": -1
@@ -94,9 +97,9 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 24,
-    "views": 17184,
+    "views": 17191,
     "interactions": 328,
-    "views_per_post": 716.0,
+    "views_per_post": 716.3,
     "interactions_per_post": 13.67
    },
    "type:history": {
@@ -108,9 +111,9 @@
    },
    "type:news": {
     "posts": 86,
-    "views": 17611,
+    "views": 17618,
     "interactions": 406,
-    "views_per_post": 204.8,
+    "views_per_post": 204.9,
     "interactions_per_post": 4.72
    },
    "platform:instagram": {
@@ -172,7 +175,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1553,
+    "views": 1549,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
@@ -366,6 +369,7 @@
    "youtube_subscribers": 13,
    "youtube_views": 16101,
    "youtube_radio_views": 4817,
+   "youtube_rock_views": 0,
    "email_subscribers": 1,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,
