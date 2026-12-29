@@ -639,7 +639,7 @@ except Exception as e:
 # 10. Brand watch (owner, Nov 26, 2026): every HeavyMusix domain stays paid and locked,
 # and the site's security certificate stays valid. Expiry soon = problem; unlocked = note.
 DOMAINS = ["heavymusix.com", "heavymusix.net", "heavymetalworld.com", "heavymetalworld.net",
-           "heavymusicworld.com"]  # heavymusicworld.net is not registered (checked Nov 26, 2026)
+           "heavymusicworld.com", "azmusix.com", "azmusix.net"]  # heavymusicworld.net is not registered (checked Nov 26, 2026)
 utcnow = datetime.datetime.now(datetime.timezone.utc)
 unlocked = []
 for d in DOMAINS:
@@ -653,6 +653,10 @@ for d in DOMAINS:
             days = (datetime.datetime.fromisoformat(exp.replace("Z", "+00:00")) - utcnow).days
             if days < 45:
                 problems.append(f"Domain {d} expires in {days} days: renew it in GoDaddy (turn Auto-renew on).")
+            elif days <= 100:
+                notes.append(f"HEADS-UP: domain {d} runs out {exp[:10]} ({days} days).")
+            else:
+                notes.append(f"Domain {d} paid through {exp[:10]}.")
         if "client transfer prohibited" not in info.get("status", []):
             unlocked.append(d)
     except Exception as e:
@@ -811,6 +815,21 @@ try:
         notes.append(f"Data work: {len(_bn['bands'])} bands with streaming numbers, {len(_cj['shows'])} shows in the city calendar.")
 except Exception as e:
     problems.append(f"The data work check could not run ({e}).")
+
+# 11. Room to grow (Heavy, Dec 29, 2026: tell him about upgrades about three months ahead).
+# The web host allows 1 GB for the whole site; 201 MB on Dec 29, 2026, growing about 57 MB a week.
+try:
+    import subprocess
+    _files = [f for f in subprocess.run(["git", "ls-files", "-z"], capture_output=True, text=True).stdout.split("\0") if f and os.path.exists(f)]
+    _mb = sum(os.path.getsize(f) for f in _files) / 1e6
+    if not _files:
+        notes.append("Site size could not be measured.")
+    elif _mb > 800:
+        problems.append(f"The site is {_mb:.0f} MB of the 1,000 MB the host allows: clear out old share pictures and cards, or move host, now.")
+    else:
+        notes.append(("HEADS-UP: " if _mb > 450 else "") + f"Site size {_mb:.0f} MB of 1,000 MB, {len(_files)} files.")
+except Exception as e:
+    problems.append(f"The site size check could not run ({e}).")
 
 report = ["# HeavyMusix health check", f"Checked {now.strftime('%Y-%m-%d %H:%M')} Arizona time.", ""]
 report += ["## Problems"] + [f"- {p}" for p in problems] + [""] if problems else ["All good."]
