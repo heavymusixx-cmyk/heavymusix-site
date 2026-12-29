@@ -74,7 +74,8 @@ def main():
     for addr, rs in seen.items():
         if len(rs) > 1:
             problems.append(f"{addr} was written to {len(rs)} times ({', '.join(f'{x[0]} {x[2]}' for x in rs)})")
-    bands = collections.Counter(e.get("slug") or e.get("band", "").lower() for e in bn.get("sent", []))
+    # A bounced note never arrived, so a resend to another published address is not a second contact (CLAUDE.md, Dec 28, 2026).
+    bands = collections.Counter(e.get("slug") or e.get("band", "").lower() for e in bn.get("sent", []) if e.get("status") != "bounced")
     for b, n in bands.items():
         if n > 1:
             problems.append(f"band {b} has {n} band notes (one note per band, ever)")

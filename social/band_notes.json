@@ -2,6 +2,68 @@
   "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days.",
   "sent": [
     {
+      "band": "Nile",
+      "slug": "nile",
+      "side": "metal",
+      "channel": "email",
+      "to": "info@soundtalentgroup.com",
+      "to_type": "booking",
+      "date": "2026-12-29",
+      "source": "nile-official.com/contact: 'USA Booking (Sound Talent Group)'; resend after the Napalm Records press address bounced"
+    },
+    {
+      "band": "Symphony X",
+      "slug": "symphony-x",
+      "side": "metal",
+      "channel": "email",
+      "to": "Gunter@worldentertainmentinc.com",
+      "to_type": "management",
+      "date": "2026-12-29",
+      "source": "symphonyx.com/site/contact (Management: World Entertainment, Gunter Ford); retry after mail@symphonyx.com bounced Dec 28"
+    },
+    {
+      "band": "Napalm Death",
+      "slug": "napalm-death",
+      "side": "metal",
+      "channel": "email",
+      "to": "marc@mad-tourbooking.de",
+      "to_type": "management",
+      "date": "2026-12-29",
+      "source": "napalmdeath.org contacts section: 'Booking & Management'"
+    },
+    {
+      "band": "Nile",
+      "slug": "nile",
+      "side": "metal",
+      "channel": "email",
+      "to": "natalie.camillo@napalmrecords.com",
+      "to_type": "label",
+      "date": "2026-12-29",
+      "source": "nile-official.com/contact: 'Press Inquiries (Napalm Records)'",
+      "status": "bounced",
+      "bounce": "2026-12-29: 'Address not found' within seconds; resent the same run to info@soundtalentgroup.com"
+    },
+    {
+      "band": "Diamond Head",
+      "slug": "diamond-head",
+      "side": "metal",
+      "channel": "email",
+      "to": "adam@sirenmanagement.com",
+      "to_type": "management",
+      "date": "2026-12-29",
+      "source": "diamondheadofficial.com/contact: Management, Adam Parsons. NOTE: Adam Parsons also manages Lita Ford (litafordonline.com), so no Lita Ford note to him before Jan 5"
+    },
+    {
+      "band": "Hatebreed",
+      "slug": "hatebreed",
+      "side": "metal",
+      "channel": "email",
+      "to": "amy@atomsplitterpr.com",
+      "to_type": "management",
+      "date": "2026-12-29",
+      "source": "hatebreed.com contact section: 'Hatebreed Media / Press Inquiries' (Atom Splitter PR)"
+    },
+    {
       "band": "Saxon",
       "slug": "saxon",
       "channel": "email",
@@ -467,7 +529,8 @@
       "band": "Chained Saint",
       "slug": "chained-saint",
       "why": "No band email found on its pages; only third-party booking listings",
-      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one."
+      "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
+      "tried_2026-12-29": "Searches found only third-party booking listings (bookingagentinfo, a Google booking form); no band, label or management address published."
     },
     {
       "band": "Justifications",
@@ -475,12 +538,6 @@
       "why": "Only a booking agent found",
       "now": "Label, management, PR or booking contacts are allowed since Dec 25, 2026: write to that one.",
       "tried_2026-12-28": "Search found no band, label or agent address."
-    },
-    {
-      "band": "Symphony X",
-      "slug": "symphony-x",
-      "why": "mail@symphonyx.com bounced Dec 28, 2026 (550 5.1.1); the note never arrived, so this is not a second contact",
-      "now": "Find the band's current management, label (Nuclear Blast) or PR address on a published page and send the one note there."
     }
   ],
   "blocked_retry": {
@@ -496,7 +553,8 @@
       "Harlott, Lazarus A.D., The Zenith Passage, Heathen": "their Facebook About pages (Bandcamp shows only a contact form)",
       "note_2026-12-28": "Tried, no address: Blue Medusa, PeelingFlesh, Eternity's End (Bandcamp form only), Decapitated, Cattle Decapitation, Dying Fetus (site form only), Converge, Primal Fear (contacts page hides emails behind JavaScript: management L10, booking ITM, label Reigning Phoenix Music)."
     },
-    "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use."
+    "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use.",
+    "note_2026-12-29": "Tried, no address found: Riffobia, Vader, Revocation, DevilDriver (Bandcamp forms only); Walls Of Blood, Cryptosis, Carnifex, The Halo Effect, Municipal Waste, Testament, Death Angel, Kreator, Fear Factory, Exodus, Sylosis, Ingested (no published address found by search). Pages the cloud fetcher refused (retry from a browser): whitechapelband.com, devildriver.com, www.benighted.fr, vader.pl, carnifexmetal.com, municipalwaste.net, thehaloeffect.band, teslatheband.com. Gorod: only its booking agent's own page lists dan@continentaltouring.us; confirm on the band's own pages before use. Iced Earth skipped (doubtful under No hate / guitarist's 2021 conviction; Heavy's call). Rock lane: Tesla, Autograph, Slaughter, Lita Ford, Halestorm tried, no published address (Lita Ford lists only agency websites)."
   },
   "rock_lane": {
     "since": "2026-12-28",
