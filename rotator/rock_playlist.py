@@ -315,7 +315,7 @@ def channel_setup(yt, d):
 
     def cover():
         from googleapiclient.http import MediaFileUpload
-        yt.playlistImages().insert(part="snippet", body={"snippet": {"playlistId": pid, "type": "hero", "width": 1280, "height": 1280}},
+        yt.playlistImages().insert(part="snippet", body={"snippet": {"playlistId": pid, "type": "hero"}},
                                    media_body=MediaFileUpload(os.path.join(ROOT, "images", "brand", "rock-playlist.png"), mimetype="image/png")).execute()
 
     def home():
