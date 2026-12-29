@@ -77,6 +77,17 @@ def feed_new(d, today):
     return n
 
 
+def moods_of(band, song, tempo=None):
+    """Mood mixes this song belongs to (social/rock_moods.json), for the buttons on heavymusix.com/rock."""
+    out = []
+    for m in load(os.path.join(ROOT, "social", "rock_moods.json"), {}).get("moods", []):
+        slow = tempo == "ballad"
+        if (m.get("tempo") and m["tempo"] == tempo) or norm(song) in {norm(x) for x in m.get("songs", [])} \
+                or (not slow or m["id"] == "glam") and norm(band) in {norm(x) for x in m.get("bands", [])}:
+            out.append(m["id"])
+    return out
+
+
 def picks(d):
     metal = metal_radio_bands()
     out, per_band = [], {}
@@ -375,7 +386,7 @@ def build_and_shuffle(yt, d, target, run, a, today):
         sn, v = it["snippet"], it["snippet"]["resourceId"]["videoId"]
         name = known[v]["band"] if v in known else re.sub(r"( - Topic|VEVO)$", "", sn.get("videoOwnerChannelTitle", "")).strip()
         title = known[v]["song"] if v in known else re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", sn["title"]).strip()
-        songs.append({"v": v, "n": name, "t": title})
+        songs.append({"v": v, "n": name, "t": title, "m": moods_of(name, title, known.get(v, {}).get("tempo"))})
     with open(SITE_LIST, "w", encoding="utf-8") as f:
         json.dump({"updated": today, "playlist": pid, "songs": songs}, f, indent=0, ensure_ascii=False)
     d["now_playing"] = [it["snippet"]["title"] + " / " + re.sub(r" - Topic$", "", it["snippet"].get("videoOwnerChannelTitle", ""))

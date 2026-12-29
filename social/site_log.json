@@ -2,6 +2,15 @@
  {
   "date": "2026-12-28",
   "changed": [
+   "rock.html: mood mixes (Road trip, Workout, Party, 80s glam, Grunge and 90s, 2000s to now; Power ballads shows once 8 are on the playlist). Lists in social/rock_moods.json.",
+   "Now-playing scroll on computers rotates news, upcoming shows and our own promos for Metal and Rock."
+  ],
+  "why": "Heavy: \"add more playlist for Metal or Rock like you did work out, or driving ... More choices\", \"Add more to computer scroll ... like a rotation\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
    "rock.html (new, built by scripts/rock_part.py every rebuild): HeavyMusix Rock page with the 24/7 hard rock playlist, its own player and song scroll, rock and crossover shows and news.",
    "Metal | Rock switch on the first line of every page (the design Heavy approved Dec 28).",
    "Now-playing scroll on computers also shows the top metal story and today's metal shows (show/scroll.json).",
