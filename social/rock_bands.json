@@ -391,10 +391,15 @@
 "genre": "Hard rock"
 },
 "Ratt": {
-"city": "",
-"region": "",
+"city": "Los Angeles",
+"region": "California",
 "country": "United States",
-"genre": "Glam metal"
+"genre": "Glam metal",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/Ratt",
+"https://www.sandiegoreader.com/bands/ratt/"
+]
 },
 "Rick Derringer": {
 "city": "",
@@ -535,10 +540,15 @@
 "genre": "Hard rock"
 },
 "Twisted Sister": {
-"city": "",
-"region": "",
+"city": "Ho-Ho-Kus",
+"region": "New Jersey",
 "country": "United States",
-"genre": "Glam metal"
+"genre": "Glam metal",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/Twisted_Sister",
+"https://longisland.com/articles/01-18-23/crazy-facts-about-twisted-sister.html"
+]
 },
 "Van Halen": {
 "city": "Pasadena",

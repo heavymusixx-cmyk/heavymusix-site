@@ -1792,8 +1792,8 @@
 "2026-12-28"
 ],
 "rock/bands/alice-cooper.html": [
-"2421ae44b217",
-"2026-12-28"
+"5c7fb6583df6",
+"2026-12-29"
 ],
 "rock/bands/alice-in-chains.html": [
 "7477ac241751",
@@ -1820,8 +1820,8 @@
 "2026-12-28"
 ],
 "rock/bands/blue-oyster-cult.html": [
-"994597ca1bd3",
-"2026-12-28"
+"33a7e079d3a6",
+"2026-12-29"
 ],
 "rock/bands/bon-jovi.html": [
 "43eb5c2f8042",
@@ -1904,8 +1904,8 @@
 "2026-12-28"
 ],
 "rock/bands/greta-van-fleet.html": [
-"6e4419daaccf",
-"2026-12-28"
+"551110314158",
+"2026-12-29"
 ],
 "rock/bands/guns-n-roses.html": [
 "d4380d9bcedb",
@@ -1956,8 +1956,8 @@
 "2026-12-28"
 ],
 "rock/bands/motley-crue.html": [
-"ff6a07f219fd",
-"2026-12-28"
+"595d3d7471cb",
+"2026-12-29"
 ],
 "rock/bands/mountain.html": [
 "04b157d10655",
@@ -1968,8 +1968,8 @@
 "2026-12-28"
 ],
 "rock/bands/nickelback.html": [
-"5b8ae1a32304",
-"2026-12-28"
+"75c10acb0b0c",
+"2026-12-29"
 ],
 "rock/bands/nirvana.html": [
 "07913b93f667",
@@ -2008,8 +2008,8 @@
 "2026-12-28"
 ],
 "rock/bands/ratt.html": [
-"b7a24a432fdd",
-"2026-12-28"
+"e043c53ede1b",
+"2026-12-29"
 ],
 "rock/bands/rick-derringer.html": [
 "77e50918b411",
@@ -2028,8 +2028,8 @@
 "2026-12-28"
 ],
 "rock/bands/scorpions.html": [
-"f5e616533027",
-"2026-12-28"
+"3dc655e7b390",
+"2026-12-29"
 ],
 "rock/bands/seether.html": [
 "953411a28a7b",
@@ -2100,8 +2100,8 @@
 "2026-12-28"
 ],
 "rock/bands/twisted-sister.html": [
-"d2e278645078",
-"2026-12-28"
+"4f72b7eee221",
+"2026-12-29"
 ],
 "rock/bands/van-halen.html": [
 "eb1eee6d0b6f",
@@ -2119,161 +2119,313 @@
 "e2bcbbed23a0",
 "2026-12-28"
 ],
+"rock/news/2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-.html": [
+"0a70ae44bb33",
+"2026-12-29"
+],
+"rock/news/2026-12-29-blue-yster-cult-and-uriah-heep-share-eight-us-stages-in-earl.html": [
+"5d97927df53c",
+"2026-12-29"
+],
 "rock/newsletter.html": [
 "9a74a1819c96",
 "2026-12-28"
 ],
 "rock/shows.html": [
-"9c10d976ec01",
+"1ade21e52773",
 "2026-12-29"
 ],
 "rock/shows/amsterdam-netherlands.html": [
-"2d5dd33764f5",
-"2026-12-28"
+"455137d0ea15",
+"2026-12-29"
 ],
 "rock/shows/atlanta-ga.html": [
-"af198384df74",
-"2026-12-28"
+"d2889ea7e551",
+"2026-12-29"
+],
+"rock/shows/austin-tx.html": [
+"3ae73d71e9f8",
+"2026-12-29"
+],
+"rock/shows/barcelona-spain.html": [
+"c8c582dfce6e",
+"2026-12-29"
 ],
 "rock/shows/berlin-germany.html": [
-"fd8321e5bce2",
+"e96a931e369e",
 "2026-12-29"
 ],
 "rock/shows/birmingham-united-kingdom.html": [
-"734aab8564a9",
+"7763f9623a4d",
 "2026-12-29"
 ],
 "rock/shows/boston-ma.html": [
-"ced3c56d7f48",
-"2026-12-28"
+"3dd43bf75174",
+"2026-12-29"
 ],
 "rock/shows/brussels-belgium.html": [
-"1da99d6e405e",
+"2e9af24e34df",
+"2026-12-29"
+],
+"rock/shows/budapest-hungary.html": [
+"1030e0d81d6a",
 "2026-12-29"
 ],
 "rock/shows/charlotte-nc.html": [
-"5fe42397680f",
-"2026-12-28"
+"83bff829faf4",
+"2026-12-29"
+],
+"rock/shows/chicago-il.html": [
+"7fc70f10ee23",
+"2026-12-29"
 ],
 "rock/shows/chula-vista-ca.html": [
 "b167cf37882f",
 "2026-12-28"
 ],
+"rock/shows/cincinnati-oh.html": [
+"e2c984ec47af",
+"2026-12-29"
+],
+"rock/shows/clarkston-mi.html": [
+"29f53f7d4499",
+"2026-12-29"
+],
+"rock/shows/cleveland-oh.html": [
+"f2065e239e71",
+"2026-12-29"
+],
+"rock/shows/columbus-oh.html": [
+"462850e4b10c",
+"2026-12-29"
+],
 "rock/shows/copenhagen-denmark.html": [
-"44b91ca74f4d",
+"1747dcef7543",
+"2026-12-29"
+],
+"rock/shows/cuyahoga-falls-oh.html": [
+"21f5eba4e992",
+"2026-12-29"
+],
+"rock/shows/dallas-tx.html": [
+"9fb5177e1aa6",
+"2026-12-29"
+],
+"rock/shows/denver-co.html": [
+"78ef7014c1dd",
+"2026-12-29"
+],
+"rock/shows/detroit-mi.html": [
+"0952b4018d7b",
+"2026-12-29"
+],
+"rock/shows/dublin-ireland.html": [
+"df78298129a3",
 "2026-12-29"
 ],
 "rock/shows/dusseldorf-germany.html": [
 "0ea52de58d01",
 "2026-12-29"
 ],
+"rock/shows/edmonton-canada.html": [
+"f32ce695c831",
+"2026-12-29"
+],
+"rock/shows/fort-worth-tx.html": [
+"1fc736d605c5",
+"2026-12-29"
+],
+"rock/shows/frankfurt-germany.html": [
+"42b51595daed",
+"2026-12-29"
+],
 "rock/shows/glasgow-united-kingdom.html": [
-"2734d7ae5d07",
+"6d7b9267b46e",
+"2026-12-29"
+],
+"rock/shows/grand-rapids-mi.html": [
+"7df8ad454698",
 "2026-12-29"
 ],
 "rock/shows/hamburg-germany.html": [
-"7dfb007294a8",
+"2db4909a81a6",
 "2026-12-29"
 ],
 "rock/shows/helsinki-finland.html": [
-"166cd1539ee4",
-"2026-12-28"
+"219fed16c2f1",
+"2026-12-29"
+],
+"rock/shows/houston-tx.html": [
+"78ed840d48d6",
+"2026-12-29"
 ],
 "rock/shows/indianapolis-in.html": [
-"8fb21fd7606d",
-"2026-12-28"
+"44480dae163a",
+"2026-12-29"
 ],
 "rock/shows/kansas-city-mo.html": [
 "0ac96cd9876b",
 "2026-12-28"
 ],
+"rock/shows/krakow-poland.html": [
+"d016e4d3569c",
+"2026-12-29"
+],
 "rock/shows/las-vegas-nv.html": [
-"0c0517acc98c",
+"5129e680c352",
 "2026-12-29"
 ],
 "rock/shows/london-united-kingdom.html": [
-"5f579fe29d9a",
+"2b04027c9228",
+"2026-12-29"
+],
+"rock/shows/louisville-ky.html": [
+"5206458e2feb",
+"2026-12-29"
+],
+"rock/shows/madrid-spain.html": [
+"24cc642cacf7",
 "2026-12-29"
 ],
 "rock/shows/manchester-united-kingdom.html": [
-"6d6f616d3094",
+"b98a4779f78d",
+"2026-12-29"
+],
+"rock/shows/melbourne-australia.html": [
+"df5034469775",
 "2026-12-29"
 ],
 "rock/shows/milan-italy.html": [
-"4344428bfaf4",
+"1d40e5aec463",
 "2026-12-29"
 ],
 "rock/shows/milwaukee-wi.html": [
-"59fa5d864cbd",
-"2026-12-28"
+"df4a7a695272",
+"2026-12-29"
+],
+"rock/shows/minneapolis-mn.html": [
+"830910ec89f8",
+"2026-12-29"
+],
+"rock/shows/montreal-canada.html": [
+"2530c8bca21f",
+"2026-12-29"
 ],
 "rock/shows/mountain-view-ca.html": [
 "f598d1731fda",
 "2026-12-28"
 ],
 "rock/shows/munich-germany.html": [
-"ef8414823f47",
+"84864912dedf",
+"2026-12-29"
+],
+"rock/shows/nashville-tn.html": [
+"b09034daadab",
 "2026-12-29"
 ],
 "rock/shows/oslo-norway.html": [
-"6d1f515f84f1",
+"578ad825f545",
 "2026-12-29"
 ],
 "rock/shows/paris-france.html": [
-"3f50af0dcbad",
+"3cecf01048f9",
 "2026-12-29"
 ],
 "rock/shows/phoenix-az.html": [
-"fb6658aab1c4",
-"2026-12-28"
+"a9f345618f33",
+"2026-12-29"
+],
+"rock/shows/pittsburgh-pa.html": [
+"413a325ff61b",
+"2026-12-29"
+],
+"rock/shows/portland-or.html": [
+"1850b8ad9c51",
+"2026-12-29"
 ],
 "rock/shows/prague-czech-republic.html": [
-"3e5164f430ea",
-"2026-12-28"
+"0433889fa110",
+"2026-12-29"
 ],
 "rock/shows/raleigh-nc.html": [
-"ca7c70c5e662",
-"2026-12-28"
+"517d7766b86b",
+"2026-12-29"
+],
+"rock/shows/ridgefield-wa.html": [
+"f2beabb6d42a",
+"2026-12-29"
+],
+"rock/shows/sacramento-ca.html": [
+"6c2af9448749",
+"2026-12-29"
 ],
 "rock/shows/salt-lake-city-ut.html": [
-"6b183a1792ef",
-"2026-12-28"
+"4457d22fe891",
+"2026-12-29"
+],
+"rock/shows/san-antonio-tx.html": [
+"151095914ceb",
+"2026-12-29"
+],
+"rock/shows/seattle-wa.html": [
+"7304adedfb9f",
+"2026-12-29"
 ],
 "rock/shows/st-louis-mo.html": [
-"d9ac69e40eeb",
-"2026-12-28"
+"442186f9c988",
+"2026-12-29"
 ],
 "rock/shows/stockholm-sweden.html": [
 "ec2a70514e29",
 "2026-12-28"
 ],
 "rock/shows/stuttgart-germany.html": [
-"3b95d5d8f3c4",
-"2026-12-28"
+"d55968d97939",
+"2026-12-29"
+],
+"rock/shows/sydney-australia.html": [
+"29f07abe969c",
+"2026-12-29"
 ],
 "rock/shows/tampa-fl.html": [
-"053c642f567a",
-"2026-12-28"
+"23b2d915305c",
+"2026-12-29"
 ],
 "rock/shows/tokyo-japan.html": [
 "10627f915ada",
 "2026-12-28"
 ],
 "rock/shows/toronto-canada.html": [
-"025e6d294ebf",
-"2026-12-28"
+"d134537b03e9",
+"2026-12-29"
+],
+"rock/shows/uncasville-ct.html": [
+"deccf6da9d82",
+"2026-12-29"
 ],
 "rock/shows/vancouver-canada.html": [
-"2acf1e07e3d2",
-"2026-12-28"
+"45c18b12c4ac",
+"2026-12-29"
 ],
 "rock/shows/vienna-austria.html": [
-"47723171d597",
-"2026-12-28"
+"a265bc05214a",
+"2026-12-29"
+],
+"rock/shows/washington-dc.html": [
+"8ddf8fe85375",
+"2026-12-29"
+],
+"rock/shows/west-valley-city-ut.html": [
+"32d7bca590f8",
+"2026-12-29"
 ],
 "rock/shows/wheatland-ca.html": [
 "2c95300674fe",
 "2026-12-28"
+],
+"rock/shows/zurich-switzerland.html": [
+"1ce4b8ea9de7",
+"2026-12-29"
 ],
 "search.html": [
 "e80eef78cd22",

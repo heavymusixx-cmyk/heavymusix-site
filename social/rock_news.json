@@ -1,4 +1,27 @@
 {
  "_about": "Rock-only news for heavymusix.com/rock (Heavy, Dec 28, 2026: 'Rock should be rock, Metal should be metal'). Same shape and rules as a story in news.js: date, tag, title, text (paragraphs, last one 'Source: ...' with links). Our own words, facts checked on two sources. Never shown on the metal side. Newest first. Stories in news.js about crossover bands show on the rock side by themselves: don't repeat them here.",
- "stories": []
+ "stories": [
+  {
+   "date": "2026-12-29",
+   "tag": "Tours",
+   "title": "Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August",
+   "text": [
+    "Phoenix's own Alice Cooper has his first US date of 2027: he headlines the Buffalo Chip in Sturgis, South Dakota, during the August motorcycle rally. Ultimate Classic Rock lists his night as August 11 and says he is the first headliner named for the event, which runs August 6 to 15.",
+    "It is his only US show on the books so far. Before that he has a busy summer in Europe: the run starts at Sweden Rock Festival, which takes place June 9 to 12, and closes on July 9 in Córdoba, Spain. In between come stops in Denmark, the Netherlands, Poland, Germany and France, plus Barcelona Rock Fest on July 4.",
+    "We have not found an Arizona date for 2027 yet. When one is confirmed, it goes on our shows page.",
+    "Source: Ultimate Classic Rock, That Eric Alper, Chaoszine"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "Tours",
+   "title": "Blue Öyster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27",
+   "text": [
+    "Two bands with more than 50 years of riffs each are sharing the bill this winter. Blue Öyster Cult and Uriah Heep play eight US shows together, starting February 18 at the Pantages in Tacoma, Washington, and ending March 9 at the Royal Oak Music Theatre outside Detroit.",
+    "Arizona gets one: Saturday, February 27, at the Celebrity Theatre in Phoenix. The other stops are Thousand Oaks, California (February 28), Denver (March 2), Rockford, Illinois (March 5), St. Charles, Missouri (March 6) and Nashville, Indiana (March 7).",
+    "For Uriah Heep, the shows are part of their North American farewell tour. Blue Öyster Cult, still led by Buck Dharma and Eric Bloom, are marking 55 years on the road.",
+    "Source: Ultimate Classic Rock, Chaoszine"
+   ]
+  }
+ ]
 }
