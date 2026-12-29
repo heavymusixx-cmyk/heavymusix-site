@@ -207,6 +207,7 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--max-adds", type=int, default=140)   # about 7,000 of the rock project's 10,000 daily units
     ap.add_argument("--shuffle", type=int, default=20)
+    ap.add_argument("--setup-only", action="store_true")
     a = ap.parse_args()
     today = dt.date.today().isoformat()
     d = load(DRAFT, {})
@@ -245,6 +246,11 @@ def main():
         print("(dry run: add --apply)")
         return
     yt = yt_client()
+    channel_setup(yt, d)
+    if a.setup_only:
+        with open(DRAFT, "w", encoding="utf-8") as f:
+            json.dump(d, f, indent=1, ensure_ascii=False)
+        return
     try:
         build_and_shuffle(yt, d, target, run, a, today)
     except Exception as e:   # YouTube said no part-way (daily limit, hiccup): keep what was done, finish tomorrow
@@ -283,6 +289,46 @@ def self_check(items, target, by_hand, max_adds_hit):
     if crossed:
         bad.append("Heavy added metal-radio band(s) by hand, ask him if he wants them here: " + ", ".join(crossed[:5]))
     return bad
+
+
+BIO = ("Hard rock, classic rock, glam, grunge, power ballads and today's rock. Free, 24/7. Where the Rockers live.\u2122\n\n"
+       "Play the 24/7 playlist: new songs added daily, reshuffled every morning.\n"
+       "Rock news and rock shows near you: https://heavymusix.com/rock/\n\n"
+       "Want it heavier? Metal lives on @HeavyMusix.\n\nContact: info@heavymusix.com")
+
+
+def channel_setup(yt, d):
+    """Once each: playlist cover, playlist at the top of the channel page, channel bio (Heavy, Dec 28, 2026: "make the playlist
+    and the art whatever, description"). A step YouTube refuses is tried again the next morning; it never stops the playlist."""
+    done, pid = d.setdefault("channel_setup", {}), d.get("playlist_id")
+    if not pid:
+        return
+    def step(name, fn):
+        if done.get(name) == "done":
+            return
+        try:
+            fn()
+            done[name] = "done"
+        except Exception as e:
+            done[name] = "tried " + dt.date.today().isoformat() + ": " + str(e)[:200]
+        print("channel setup:", name, done[name])
+
+    def cover():
+        from googleapiclient.http import MediaFileUpload
+        yt.playlistImages().insert(part="snippet", body={"snippet": {"playlistId": pid, "type": "hero", "width": 1280, "height": 1280}},
+                                   media_body=MediaFileUpload(os.path.join(ROOT, "images", "brand", "rock-playlist.png"), mimetype="image/png")).execute()
+
+    def home():
+        yt.channelSections().insert(part="snippet,contentDetails", body={"snippet": {"type": "singlePlaylist", "position": 0},
+                                                                         "contentDetails": {"playlists": [pid]}}).execute()
+
+    def bio():
+        ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+        b = ch["brandingSettings"]
+        b.setdefault("channel", {})["description"] = BIO
+        yt.channels().update(part="brandingSettings", body={"id": ch["id"], "brandingSettings": {"channel": b["channel"]}}).execute()
+    for n, f in (("cover", cover), ("home", home), ("bio", bio)):
+        step(n, f)
 
 
 def build_and_shuffle(yt, d, target, run, a, today):

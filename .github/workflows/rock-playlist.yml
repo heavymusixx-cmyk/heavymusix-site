@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "17 13 * * *"   # 6:17 AM Arizona
   workflow_dispatch:
+    inputs:
+      setup_only:
+        description: "Only the channel page: cover, front page, bio"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,7 +39,7 @@ jobs:
           printf '%s' "$YT_ROCK_TOKEN" > rotator/rock_token.json
       - name: Build and shuffle the rock playlist
         if: env.SKIP != '1'
-        run: python rotator/rock_playlist.py --apply
+        run: python rotator/rock_playlist.py --apply ${{ inputs.setup_only && '--setup-only' || '' }}
       - name: Save what changed
         if: env.SKIP != '1'
         run: |
