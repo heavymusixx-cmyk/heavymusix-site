@@ -8,7 +8,7 @@ Reads social/band_notes.json and social/media_outreach.json and prints:
 Rules checked (CLAUDE.md "Every task: today's settings" and "Outreach is Claude's job"):
   - nobody is written to twice, on any channel (same address, or same band in band_notes)
   - a label, management or PR address (same domain) at most once in 7 days, across both logs
-  - daily limits: band notes 8, media notes 4, venues 3, festivals 2
+  - daily limits: band notes 8, media notes 4, venues 3, festivals 4
   - every entry names its source (the published page the address came from)
   - an address marked bounced is never used again
   - Jinjer only on Jan 11; Band of the Week bands not before the Tuesday of their week
@@ -19,7 +19,7 @@ import collections, datetime, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FREE = {"gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "icloud.com", "aol.com",
         "protonmail.com", "proton.me", "gmx.de", "gmx.net", "web.de", "live.com", "msn.com", "mail.com"}
-LIMITS = {"band": 8, "media": 4, "venue": 3, "festival": 2, "community": 99, "label": 3}
+LIMITS = {"band": 8, "media": 4, "venue": 3, "festival": 4, "community": 99, "label": 3}
 SOURCE_FROM = "2026-12-24"  # older rows were logged before "source" was required
 
 
@@ -117,7 +117,18 @@ def main():
         if ran and d >= "2026-12-28" and per.get((d, "media"), 0) < LIMITS["media"] and len(mo.get("targets", [])) > 10:
             notes.append(f"{d}: {per.get((d, 'media'), 0)} of 4 media notes with {len(mo['targets'])} targets on file")
         if ran and d >= "2026-12-28" and per.get((d, "festival"), 0) < LIMITS["festival"] and len(mo.get("festival_queue", [])) > 5:
-            notes.append(f"{d}: {per.get((d, 'festival'), 0)} of 2 festival notes with {len(mo['festival_queue'])} festivals queued")
+            notes.append(f"{d}: {per.get((d, 'festival'), 0)} of 4 festival notes with {len(mo['festival_queue'])} festivals queued")
+
+    # Stay with the festivals (Heavy, Dec 28, 2026): follow-ups on time, never more than 3 emails without an answer.
+    for e in mo.get("sent", []):
+        if kind(e) != "festival":
+            continue
+        st, touches = e.get("status") or "sent", len(e.get("touches", [])) or 1
+        if st in ("sent", "followed up") and touches > 3:
+            problems.append(f"{e.get('outlet')} got {touches} emails without answering (3 is the most)")
+        due = e.get("follow_up_after") if st == "sent" and touches == 1 else e.get("last_note_after") if st == "followed up" and touches == 2 else None
+        if due and str(today - datetime.timedelta(days=3)) > max(due, "2027-01-04"):
+            notes.append(f"{e.get('outlet')}: festival follow-up was due {due}")
 
     # Source named.
     for r in rows:
