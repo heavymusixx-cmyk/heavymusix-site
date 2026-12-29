@@ -680,6 +680,14 @@ try:
     _rp = open("rock/index.html", encoding="utf-8").read() if os.path.exists("rock/index.html") else ""
     if "/rock/radio.js" not in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
         _rk.append("the rock home page is missing, loads the wrong player, or its song list is short (scripts/rock_site.py, show/rock_playlist.json)")
+    for _n, _v in (_dr.get("channel_setup") or {}).items():   # cover, front page, bio: retried every morning
+        if _v != "done" and now.strftime("%Y-%m-%d") > "2026-12-31":
+            _rk.append(f"the rock channel's {_n} still isn't set after 3 days: {_v[:120]}")
+    if _dr.get("robot_added") and _dr.get("last_run", "") < (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"):
+        _rk.append("the rock robot runs but its notes are not being saved (the Save step in rock-playlist.yml)")
+    _dsk = json.load(open("social/rock_shows_checked.json", encoding="utf-8")) if os.path.exists("social/rock_shows_checked.json") else {}
+    if now.strftime("%Y-%m-%d") > "2026-12-31" and max(_dsk.values(), default="") < (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"):
+        _rk.append("the rock news and shows desk has not worked for 2 days (the 'HeavyMusix Rock: news and shows' task)")
     # The rotating scroll and the mood mixes (Dec 28, 2026)
     _sc = json.load(open("show/scroll.json", encoding="utf-8"))
     for _side in ("metal", "rock"):

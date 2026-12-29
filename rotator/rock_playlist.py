@@ -319,6 +319,9 @@ def channel_setup(yt, d):
                                    media_body=MediaFileUpload(os.path.join(ROOT, "images", "brand", "rock-playlist.png"), mimetype="image/png")).execute()
 
     def home():
+        for s in yt.channelSections().list(part="contentDetails", mine=True).execute().get("items", []):
+            if pid in s.get("contentDetails", {}).get("playlists", []):
+                return   # already on the front page
         yt.channelSections().insert(part="snippet,contentDetails", body={"snippet": {"type": "singlePlaylist", "position": 0},
                                                                          "contentDetails": {"playlists": [pid]}}).execute()
 
