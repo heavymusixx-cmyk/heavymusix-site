@@ -369,6 +369,8 @@ with open("news-latest.js", "w", encoding="utf-8") as _f:
 # your pieces, we credit and link you"). Known outlet names in a "Source:" line become links to the
 # outlet's home page; unknown names stay plain text. Add outlets here as the news robot uses them.
 SOURCE_SITES = {
+    "Toilet ov Hell": "https://www.toiletovhell.com/", "Forgotten Scroll": "https://forgotten-scroll.net/",
+    "Riff Relevant": "https://riffrelevant.com/",
     "Rockmagazine.net": "https://rockmagazine.net/",
     "LA Metal Media": "https://www.lametalmedia.com/", "DC Heavy Metal": "https://dcheavymetal.com/",
     "Blabbermouth": "https://blabbermouth.net/", "Metal Injection": "https://metalinjection.net/",

@@ -3,6 +3,131 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself. USE THE 4 (outreach auditor, Dec 28, 2026): Dec 28 sent 3 media notes with 20+ untouched targets and the Metal creators lane never used. Each run: keep going down 'targets' until 4 media notes are sent or 10 outlets are tried; when no creator note has gone out in the last 3 days, make the creators lane one of the 4 (a smaller metal reaction YouTuber or Twitch streamer with a published business email). scripts/outreach_check.py notes short media and festival days.",
  "sent": [
   {
+   "date": "2026-12-29",
+   "outlet": "Toilet ov Hell",
+   "type": "metal blog/webzine, Austin TX",
+   "to": "toiletovhell@gmail.com",
+   "source": "toiletovhell.com 'Send Your Shit to the Toilet ov Hell' page (submissions, tips, general inquiries)",
+   "angle": "Austin city page (13 shows: Wolves in the Throne Room Feb 3, Nile Mar 7, Dying Fetus/Cryptopsy Mar 10) + worldwide finder; mention/link; credit-and-link offer",
+   "subject": "Wolves in the Throne Room, Nile and 11 more Austin metal shows, free list",
+   "thread": "1a2c38182bc005b1",
+   "subject_style": "show",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Forgotten Scroll",
+   "type": "traditional metal webzine and print fanzine (Greece)",
+   "to": "promo@forgotten-scroll.net",
+   "source": "forgotten-scroll.net/metal-news/contact-promo (news from artists, labels, event organizers)",
+   "angle": "Athens city page: Up the Hammers XXI at Gagarin 205 Mar 5-6 (Cirith Ungol, Armored Saint, Pagan Altar), Moonspell Mar 31; mention/link; credit-and-link offer",
+   "subject": "A free Athens metal show list for Forgotten Scroll readers",
+   "thread": "1a2c381feb185efb",
+   "subject_style": "offer",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Riff Relevant",
+   "type": "heavy music news site (Albany NY)",
+   "to": "News@riffrelevant.com",
+   "source": "riffrelevant.com/about (music news, press releases; no paid posts)",
+   "angle": "worldwide finder + New York page (Entheos Jan 7, Boundaries/Spite Feb 20 at Irving Plaza) + festival search; mention/link; credit-and-link offer",
+   "subject": "Entheos, Spite and 9 more New York metal shows, free list",
+   "thread": "1a2c382038ce3469",
+   "subject_style": "show",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Metal Guy Reacts",
+   "type": "metal reaction YouTuber (creators lane)",
+   "lane": "creators",
+   "to": "metalguyreacts@gmail.com",
+   "source": "metalguyreacts.com (only email on the channel's own site)",
+   "angle": "free show finder + daily news + 24/7 playlist; ask only a look and a share",
+   "subject": "A free metal show finder for your viewers",
+   "thread": "1a2c38204db97982",
+   "subject_style": "offer",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Sweden Rock Festival",
+   "type": "festival (Sölvesborg, June 9-12, 2027)",
+   "to": "info@swedenrock.com",
+   "source": "swedenrock.com/en/about-sweden-rock-festival/contact-us (general contact; no press email published)",
+   "angle": "hear-the-bands page (9 bands, 19 songs); share/link",
+   "subject": "A free \"hear the bands\" page for Sweden Rock Festival 2027",
+   "thread": "1a2c382b2f5be120",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Mystic Festival",
+   "type": "festival (Gdańsk, June 10-12, 2027)",
+   "to": "info@mysticfestival.pl",
+   "source": "mysticfestival.pl/en/contact (general information; no press email published)",
+   "angle": "hear-the-bands page (10 bands, 19 songs); share/link",
+   "subject": "A free \"hear the bands\" page for Mystic Festival 2027",
+   "thread": "1a2c382b7896f9f9",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Graspop Metal Meeting",
+   "type": "festival (Dessel, June 17-20, 2027)",
+   "to": "press@gmm.be",
+   "source": "press.graspop.be (GMM Press Office)",
+   "angle": "hear-the-bands page (19 bands, 45 songs); share/link",
+   "subject": "A free \"hear the bands\" page for Graspop Metal Meeting 2027",
+   "thread": "1a2c382b9b3e6b94",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Copenhell",
+   "type": "festival (Copenhagen, June 23-26, 2027)",
+   "to": "info@copenhell.dk",
+   "source": "copenhell.dk/en/contact (general inquiries; presse@ is for accreditation only)",
+   "angle": "hear-the-bands page (8 bands, 19 songs); share/link",
+   "subject": "A free \"hear the bands\" page for Copenhell 2027",
+   "thread": "1a2c382bd8c34a4b",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "The Tivoli (Brisbane)",
+   "type": "venue",
+   "to": "hello@thetivoli.com.au",
+   "source": "thetivoli.com.au/your-visit (Contact)",
+   "angle": "4 shows on Brisbane page (Paleface Swiss, thrown x2, Periphery)",
+   "subject": "Your metal shows on a free Brisbane page",
+   "thread": "1a2c382be4a8f4e4",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "The Fleece (Bristol)",
+   "type": "venue",
+   "to": "info@thefleece.co.uk",
+   "source": "thefleece.co.uk/contact-us (Promotion / Office)",
+   "angle": "4 shows on Bristol page (Ingested, PeelingFlesh, Revocation/Gorod, Prong)",
+   "subject": "Your metal shows on a free Bristol page",
+   "thread": "1a2c382c20031c0d",
+   "status": "sent",
+   "follow_up_after": "2027-01-08"
+  },
+  {
    "date": "2026-12-28",
    "outlet": "Bark at the News",
    "type": "metal and rock news/history site with a newsletter",
@@ -51,7 +176,8 @@
    "subject": "Your metal shows on a free Brussels page",
    "status": "sent",
    "follow_up_after": "2027-01-07",
-   "thread": "1a2be6007e63822e"
+   "thread": "1a2be6007e63822e",
+   "notes": "Dec 28: automated receipt from ticketshop@abconcerts.be; address works"
   },
   {
    "date": "2026-12-28",
@@ -716,6 +842,17 @@
   {
    "outlet": "The Colosseum at Caesars Palace (Las Vegas)",
    "reason": "Dec 28, 2026: casino theater run by a big promoter; venue rule says skip, clubs share more"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Ever Metal",
+   "to": "contact@ever-metal.com",
+   "reason": "ever-metal.com/contact-me: no news postings or singles, albums/EPs and UK gigs only"
+  },
+  {
+   "date": "2026-12-29",
+   "outlet": "Jesus Freak Hideout",
+   "reason": "only web forms (no published email); mostly non-metal Christian music"
   }
  ],
  "venue_queue": [
@@ -730,7 +867,6 @@
   "The Usual Place | Las Vegas, NV | 5 shows",
   "John Dee | Oslo, Norway | 4 shows",
   "Hellfest | Clisson, France | 4 shows",
-  "The Tivoli | Brisbane, Australia | 4 shows",
   "Gagarin 205 | Athens, Greece | 3 shows",
   "Irving Plaza | New York, NY | 5 shows",
   "La Riviera | Madrid, Spain | 3 shows",
@@ -740,7 +876,6 @@
   "Stadthalle | Vienna, Austria | 3 shows",
   "Arizona Financial Theatre | Phoenix, AZ | 5 shows",
   "Große Freiheit 36 | Hamburg, Germany | 5 shows",
-  "The Fleece | Bristol, UK | 5 shows",
   "Saint Vitus | Brooklyn, NY | 4 shows",
   "Forest National | Brussels, Belgium | 3 shows",
   "K.B. Hallen | Copenhagen, Denmark | 3 shows",
@@ -811,11 +946,7 @@
   "Northwest Terror Fest | metal-festivals.html#f-northwest-terror-fest | 2027-05-06 | festival | 29 announced bands searchable, 3 playable",
   "Milwaukee Metal Fest | metal-festivals/milwaukee-metal-fest.html | 2027-05-14 | festival | 51 announced bands searchable, 11 playable",
   "Maryland Deathfest | metal-festivals/maryland-deathfest.html | 2027-05-27 | festival | 92 announced bands searchable, 5 playable",
-  "Sweden Rock Festival | metal-festivals/sweden-rock-festival.html | 2027-06-09 | festival | 68 announced bands searchable, 11 playable",
-  "Mystic Festival | metal-festivals/mystic-festival.html | 2027-06-10 | festival | 58 announced bands searchable, 12 playable",
   "Hellfest | metal-festivals/hellfest.html | 2027-06-17 | festival | 304 announced bands searchable, 30 playable",
-  "Graspop Metal Meeting | metal-festivals/graspop-metal-meeting.html | 2027-06-17 | festival | 109 announced bands searchable, 21 playable",
-  "Copenhell | metal-festivals/copenhell.html | 2027-06-23 | festival | 60 announced bands searchable, 8 playable",
   "Jera On Air | metal-festivals/jera-on-air.html | 2027-06-24 | festival | 54 announced bands searchable, 5 playable",
   "Resurrection Fest | metal-festivals/resurrection-fest.html | 2027-06-30 | festival | 72 announced bands searchable, 8 playable",
   "Tuska Festival | metal-festivals/tuska-festival.html | 2027-07-02 | festival | 47 announced bands searchable, 6 playable",
@@ -854,7 +985,15 @@
   "The Usual Place | Las Vegas": "Dec 28: no published email found",
   "Welcome to Rockville / Sonic Temple (Danny Wimmer Presents)": "Dec 28: no press address found; DWP contact page couldn't be opened from here",
   "Northwest Terror Fest": "Dec 28: no published address found",
-  "festival_queue order": "Dec 28, 2026: metal festivals first, soonest first, then the mixed rock and metal ones. ShipRocked stays near the top only because it sails Jan 24, 2027."
+  "festival_queue order": "Dec 28, 2026: metal festivals first, soonest first, then the mixed rock and metal ones. ShipRocked stays near the top only because it sails Jan 24, 2027.",
+  "Maryland Deathfest": "Dec 29: no address on its own site; FAQ says don't email for press passes. Skip until a published contact turns up",
+  "Milwaukee Metal Fest": "Dec 29: the Rave's page lists only a contact form, no email",
+  "Hellfest": "Dec 29: only an obfuscated general address and an accreditation form; skip",
+  "John Dee | Oslo": "Dec 29: no published email found (Live Nation run)",
+  "Gagarin 205 | Athens": "Dec 29: no published email found",
+  "Saint Vitus | Brooklyn": "Dec 29: no published email found",
+  "Baltimore Soundstage | Baltimore": "Dec 29: no published email found (ticket and directory sites only)",
+  "Sphere | Las Vegas (rock)": "Dec 29: no published press address found; corporate press only"
  },
  "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test.",
  "rock_venue_queue": [
