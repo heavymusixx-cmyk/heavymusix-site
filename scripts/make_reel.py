@@ -233,7 +233,11 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
         _spaced(d, (W / 2, 560), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 38), INK, 5)
         # Nothing in a video can be a button. Heavy tapped the name in the picture twice and it only paused (Dec 23 and 29, 2026), so the
         # card points at the real one: YouTube Shorts, Instagram and Facebook Reels and TikTok all show our name at the bottom left.
-        d.text((W / 2, 740), "WANT MORE?", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
+        # A specific reason beats "want more?" (Dec 30, 2026, Heavy: "turn views to audience subscribers"): Shorts were watched
+        # 75-96% but brought about 0.8 subscribers per 1,000 views; guides on Shorts conversion say a CTA naming what comes
+        # next converts better than a generic one. Check Jan 13 in social/growth_log.json. Undo: put back "WANT MORE?" at 740.
+        d.text((W / 2, 692), "A TRUE METAL STORY", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
+        d.text((W / 2, 752), "EVERY DAY", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
         d.text((W / 2, 840), "TAP OUR NAME", font=C._font(C.BOLD, 88), fill=RED, anchor="mm")
         d.text((W / 2, 930), "in the bottom left corner", font=C._font(C.BOLD, 50), fill=INK, anchor="mm")
         corner_arrow(d, RED)
