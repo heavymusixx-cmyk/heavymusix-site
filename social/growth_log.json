@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30",
+  "change": "Three plain 'N songs. Free. Press play.' ads swapped for checked story posts in social/queue.json (3:41 PM slot, with a Short): Meshuggah Dec 30 (drummer didn't play on Catch Thirtythree), Necrophagist Jan 1 (one man made Onset of Putrefaction), Venom Jan 2 (Welcome to Hell was meant as demos). Undo: delete those three queue entries and the ads come back.",
+  "why": "Last 14 days: promo posts 20.7 views a post, history stories 415, news 207; Heavy: 'Get to work!'. Each fact on two sources (in each entry's note). Touches: those three slots on every platform. Turned down: a new feature or new idea (new projects wait until Jan 31; new ideas need Heavy's OK).",
+  "check": "Jan 6: these three Shorts' views vs the last three plain-ad Shorts (Praetor 32, Exodus 52); expect 200+ each."
+ },
+ {
   "date": "2026-12-29",
   "change": "Every new daily video (scripts/make_reel.py, make_clip_hook.py, metal and rock) now shows the song name and artist on screen the whole time, with a small music note (scripts/song_line.py), and bigger on the end card. Heavy said yes. Undo: remove the song_line.draw lines.",
   "why": "A fan asked 'Que tema es este' on the Cozy Powell Short (QOP-gQyXEEY): the credit was tiny, up under 2 seconds, and the screen named Black Sabbath and Rainbow. Touches: all new clips; already-made clips are unchanged. Turned down: music credit in the caption only (few people open it).",
