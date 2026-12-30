@@ -1559,7 +1559,13 @@
   "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://nile-official.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "nile_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://nile-official.com",
+   "https://shop.nuclearblast.com/collections/nile"
+  ]
  },
  "jinjer": {
   "name": "Jinjer",
@@ -3047,7 +3053,13 @@
   "tour_checked": "2026-12-23",
   "country_checked": "2026-12-01",
   "official": "https://www.carnifexmetal.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "carnifex",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.carnifexmetal.com",
+   "https://shop.nuclearblast.com/collections/carnifex"
+  ]
  },
  "veil-of-maya": {
   "name": "Veil of Maya",
@@ -5479,7 +5491,8 @@
   "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
   "official": "https://www.crisixband.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "iced-earth": {
   "name": "Iced Earth",
@@ -7510,7 +7523,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://pantera.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "panteraofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://pantera.com/",
+   "Pantera official store Instagram (verified) tags @panteraofficial"
+  ]
  },
  "after-the-burial": {
   "name": "After The Burial",
@@ -9040,7 +9059,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://down-nola.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "as-blood-runs-black": {
   "name": "As Blood Runs Black",
@@ -13851,7 +13871,8 @@
   "country_checked": "2026-11-30",
   "official": "https://www.alkaloid-band.com/",
   "official_ok": true,
-  "audited": "2026-12-28"
+  "audited": "2026-12-28",
+  "ig_tried": "2026-12-29"
  },
  "protest-the-hero": {
   "name": "Protest The Hero",
@@ -16188,7 +16209,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.cradleoffilth.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "havok": {
   "name": "Havok",
@@ -20355,7 +20377,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.archenemy.net",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "overt-enemy": {
   "name": "Overt Enemy",
@@ -20903,7 +20926,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://kerrykingofficial.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "opeth": {
   "name": "Opeth",
@@ -23675,7 +23699,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://beyondcreationofficial.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "whitechapel": {
   "name": "Whitechapel",
@@ -31056,7 +31081,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-05",
   "official": "https://blackspikes.lt/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "blackspikes_band",
+  "ig_ok": true,
+  "ig_src": [
+   "https://blackspikes.lt/",
+   "https://blackspikes.bandcamp.com"
+  ]
  },
  "boundaries": {
   "name": "Boundaries",
@@ -33378,7 +33409,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-08",
   "official": "https://www.chainedsaint.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "forbidden": {
   "name": "Forbidden",
@@ -35215,7 +35247,8 @@
   "tour": [],
   "tour_checked": "2026-12-19",
   "country_checked": "2026-11-30",
-  "official_tried": "2026-12-09"
+  "official_tried": "2026-12-09",
+  "ig_tried": "2026-12-29"
  },
  "castle-rat": {
   "name": "Castle Rat",
@@ -36761,7 +36794,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-05",
   "official": "https://www.instagram.com/thrownband",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "paleface-swiss": {
   "name": "PALEFACE SWISS",
@@ -37724,7 +37758,13 @@
   "albums": [],
   "albums_checked": "2026-12-08",
   "official": "https://www.instagram.com/decessus_official/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "decessus_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://decessus.bandcamp.com/community",
+   "https://lambgoat.com/bands/2028/decessus/"
+  ]
  },
  "architects": {
   "name": "Architects",
@@ -40031,7 +40071,8 @@
    }
   ],
   "tour_checked": "2026-12-27",
-  "official_tried": "2026-12-09"
+  "official_tried": "2026-12-09",
+  "ig_tried": "2026-12-29"
  },
  "prong": {
   "name": "Prong",
@@ -41247,7 +41288,13 @@
     "venue": "John Dee"
    }
   ],
-  "tour_checked": "2026-12-08"
+  "tour_checked": "2026-12-08",
+  "ig": "frozensoultx",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.frozensoultx.com/",
+   "https://frozensoultx.bandcamp.com/"
+  ]
  },
  "monstrosity": {
   "name": "Monstrosity",
@@ -43528,7 +43575,8 @@
    }
   ],
   "tour_checked": "2026-12-19",
-  "official_tried": "2026-12-19"
+  "official_tried": "2026-12-19",
+  "ig_tried": "2026-12-29"
  },
  "nuclear-remains": {
   "name": "Nuclear Remains",
@@ -43727,7 +43775,8 @@
   "tour": [],
   "tour_checked": "2026-12-26",
   "official": "https://atthegates.se",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-29"
  },
  "narcotic-wasteland": {
   "name": "Narcotic Wasteland",
@@ -43920,7 +43969,8 @@
    }
   ],
   "tour_checked": "2026-12-21",
-  "official_tried": "2026-12-21"
+  "official_tried": "2026-12-21",
+  "ig_tried": "2026-12-29"
  },
  "crucifyce": {
   "name": "Crucifyce",

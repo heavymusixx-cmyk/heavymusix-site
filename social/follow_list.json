@@ -268,6 +268,146 @@
    "kind": "page",
    "why": "metal radio and news on our media list",
    "followed": "2026-12-28"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "nile_official",
+   "name": "Nile",
+   "kind": "band",
+   "why": "on our radio, Greenville, USA"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "carnifex",
+   "name": "Carnifex",
+   "kind": "band",
+   "why": "on our radio, San Diego, USA"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "panteraofficial",
+   "name": "Pantera",
+   "kind": "band",
+   "why": "on our radio, Arlington, USA"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "blackspikes_band",
+   "name": "Black Spikes",
+   "kind": "band",
+   "why": "on our radio, Vilnius, Lithuania"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "decessus_official",
+   "name": "Decessus",
+   "kind": "band",
+   "why": "on our radio, Santiago, Chile"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "frozensoultx",
+   "name": "Frozen Soul",
+   "kind": "band",
+   "why": "band page on our site, Fort Worth, USA"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "arizonafinancialtheatre",
+   "name": "Arizona Financial Theatre",
+   "kind": "venue",
+   "why": "7 upcoming metal shows on our site, Phoenix"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "summitden",
+   "name": "Summit Music Hall",
+   "kind": "venue",
+   "why": "9 upcoming metal shows on our site, Denver"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "roselandpdx",
+   "name": "Roseland Theater",
+   "kind": "venue",
+   "why": "8 upcoming metal shows on our site, Portland"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "hollywoodpalladium",
+   "name": "Hollywood Palladium",
+   "kind": "venue",
+   "why": "7 upcoming metal shows on our site, Los Angeles"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "irvingplaza",
+   "name": "Irving Plaza",
+   "kind": "venue",
+   "why": "7 upcoming metal shows on our site, New York"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "huxleysberlin",
+   "name": "Huxleys Neue Welt",
+   "kind": "venue",
+   "why": "7 upcoming metal shows on our site, Berlin"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "standrewshall",
+   "name": "Saint Andrew's Hall",
+   "kind": "venue",
+   "why": "6 upcoming metal shows on our site, Detroit"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "showbox",
+   "name": "The Showbox",
+   "kind": "venue",
+   "why": "5 upcoming metal shows on our site, Seattle"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "masquerade_atl",
+   "name": "The Masquerade",
+   "kind": "venue",
+   "why": "5 upcoming metal shows on our site, Atlanta"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "thedanforthmusichall",
+   "name": "Danforth Music Hall",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site, Toronto"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "theaztectheatre",
+   "name": "The Aztec Theatre",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site, San Antonio"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "atxmetalpodcast",
+   "name": "ATX Metal Podcast",
+   "kind": "page",
+   "why": "Austin metal podcast, new episode Dec 4"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "zrockr",
+   "name": "ZRockR Magazine",
+   "kind": "page",
+   "why": "Las Vegas rock and metal site, posting this week"
+  },
+  {
+   "date": "2026-12-29",
+   "handle": "thecosmicclashofficial",
+   "name": "The Cosmic Clash",
+   "kind": "page",
+   "why": "Austin metal and hardcore live coverage"
   }
  ],
  "shared_us": [],
@@ -275,6 +415,14 @@
   "2026-12-28": [
    "kreator",
    "dio"
+  ],
+  "2026-12-29": [
+   "pantera",
+   "frozen-soul",
+   "black-spikes",
+   "decessus",
+   "nile",
+   "carnifex"
   ]
  },
  "tried": {
@@ -283,6 +431,22 @@
    "mastodon",
    "job-for-a-cowboy",
    "forbidden"
+  ],
+  "2026-12-29": [
+   "crisix",
+   "chained-saint",
+   "cradle-of-filth",
+   "arch-enemy",
+   "kerry-king",
+   "immolation",
+   "alkaloid",
+   "at-the-gates",
+   "thrown",
+   "empty-shell-casing",
+   "comeback-kid",
+   "beyond-creation",
+   "crowquill",
+   "down"
   ]
  }
 }
