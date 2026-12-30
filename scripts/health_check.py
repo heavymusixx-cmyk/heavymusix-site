@@ -504,6 +504,14 @@ try:
 except (FileNotFoundError, ValueError) as e:
     notes.append(f"Growth test check skipped ({e}).")
 
+# 9d4. Studying the rest of the music industry (Heavy, Dec 30, 2026: "examine what other sites do ... Everyone on the music industry").
+try:
+    _st = re.findall(r"Studied \((\d{4}-\d{2}-\d{2})\)", open("social/growth_playbook.md", encoding="utf-8").read())
+    if not _st or (now.date() - datetime.date.fromisoformat(max(_st))).days > 2:
+        problems.append(f"No 'Studied (date)' entry in social/growth_playbook.md since {max(_st) if _st else 'ever'}: the daily growth task must study one other music-industry player a day (CLAUDE.md 'Study everyone in the music industry').")
+except (FileNotFoundError, ValueError) as e:
+    notes.append(f"Industry study check skipped ({e}).")
+
 # 9d2. A new place every day (CLAUDE.md "A new place every day"). Auditor, Dec 27, 2026: social/places.json had no new
 # place for Dec 27 and nothing caught it. Every new place carries "date" (the day it was worked); a gap over 1 day is a fault.
 try:
