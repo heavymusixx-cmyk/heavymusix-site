@@ -42,6 +42,20 @@
       var k = d.getAttribute('data-joinbox');
       d.innerHTML = JOINBOX.replace(/pj-email/g, 'jb-' + k);
       var f = d.querySelector('form'); f.dataset.from = k; f.dataset.s = '1';
+      /* Ask in the words of the page the fan is on (Dec 30, 2026; Heavy: "Our goal is audience ... learn and adjust"). Publishers
+         grew sign-ups most by matching the ask to what the reader is looking at. Every line stays true to what the Tuesday email
+         holds (the week's big stories, new tours, shows near you). Counted as join-start/join-sent by page type below.
+         Check Jan 13 in social/growth_log.json. Undo: delete this block. */
+      try {
+        var lb = f.querySelector('label'), path = location.pathname, gen = document.documentElement.getAttribute('data-side') === 'rock' ? 'rock' : 'metal', h1 = document.querySelector('main h1'), nm = h1 ? h1.textContent.trim() : '';
+        if (/\/bands\/[^\/]+\.html$/.test(path) && nm && nm.length < 40){
+          lb.textContent = 'Into ' + nm + '? Get the week\u2019s biggest ' + gen + ' stories and new tours, free every Tuesday.'; f.dataset.from = 'band';
+        } else if (/\/news\//.test(path)){
+          lb.textContent = 'Liked this story? Get the week\u2019s best ones in one free email, every Tuesday.'; f.dataset.from = 'story';
+        } else if (/(rock|rock)-(shows|festivals)/.test(path)){
+          lb.textContent = 'New ' + gen + ' shows and festival news, in one free email every Tuesday.'; f.dataset.from = 'shows';
+        }
+      } catch (x) {}
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', joinBoxes); else joinBoxes();
