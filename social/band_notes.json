@@ -2,6 +2,87 @@
   "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days. | ROCK LANE IS PART OF THE 8 (outreach auditor, Dec 29, 2026): Dec 28 and 29 sent 0 rock notes and stopped at 5 metal while 105 rock band pages waited. Once 3 metal notes are out, send the 2 rock notes ('rock_lane'), then keep going on metal until 8 are sent or 20 bands are tried. scripts/outreach_check.py flags 2 days with no rock note. | OWN ADDRESS FIRST (outreach auditor, Dec 29, 2026, at 30 band sends): both shares came from bands written at their OWN address (2 of 15) and none from label, management or booking addresses (0 of 15, 1 polite reply). When a band publishes both, write to the band's own; use label or management only when it's the only published one. Number: shares per 10 band notes, check Jan 12, 2027.",
   "sent": [
     {
+      "band": "Diamond Head",
+      "slug": "diamond-head",
+      "side": "metal",
+      "channel": "email",
+      "to": "adam@adamparsonsentertainment.com",
+      "to_type": "management",
+      "date": "2026-12-30",
+      "source": "Adam Parsons' own auto-reply (Dec 29, 2026) from adam@sirenmanagement.com, the management address on diamondheadofficial.com/contact, gives this as his address; resend of the Dec 29 note that never reached him"
+    },
+    {
+      "band": "Enforced",
+      "slug": "enforced",
+      "side": "metal",
+      "channel": "email",
+      "to": "enforcedrva@gmail.com",
+      "to_type": "band",
+      "date": "2026-12-30",
+      "source": "enforced.bandcamp.com (band's own Bandcamp: 'other inquiries')"
+    },
+    {
+      "band": "Slaughter To Prevail",
+      "slug": "slaughter-to-prevail",
+      "side": "metal",
+      "channel": "email",
+      "to": "foster@5bam.com",
+      "to_type": "management",
+      "date": "2026-12-30",
+      "source": "slaughtertoprevail.com/contact (band's own site lists Adam Foster, management; no band address published)"
+    },
+    {
+      "band": "Accept",
+      "slug": "accept",
+      "side": "metal",
+      "channel": "email",
+      "to": "management@acceptworldwide.com",
+      "to_type": "management",
+      "date": "2026-12-30",
+      "source": "acceptworldwide.com/contact (band's own site, management; no band address published)"
+    },
+    {
+      "band": "Meshuggah",
+      "slug": "meshuggah",
+      "side": "metal",
+      "channel": "email",
+      "to": "ronnie@meshuggah.net",
+      "to_type": "management",
+      "date": "2026-12-30",
+      "source": "meshuggah.net/contact (band's own site, Ronnie Backlund, Headlight Productions, management; no band address published)"
+    },
+    {
+      "band": "Periphery",
+      "slug": "periphery",
+      "side": "metal",
+      "channel": "email",
+      "to": "info@flysouthmusic.com",
+      "to_type": "management",
+      "date": "2026-12-30",
+      "source": "periphery.net #contact (band's own site, Wayne Pighini, Fly South Music Group, management; no band address published)"
+    },
+    {
+      "band": "Steelheart",
+      "slug": "steelheart",
+      "side": "rock",
+      "channel": "email",
+      "to": "contact@steelheart.com",
+      "to_type": "band",
+      "date": "2026-12-30",
+      "source": "steelheart.com/contact (band's own site, 'For All Inquiries')"
+    },
+    {
+      "band": "Night Ranger",
+      "slug": "night-ranger",
+      "side": "rock",
+      "channel": "email",
+      "to": "freeman@freemanpromotions.com",
+      "to_type": "pr",
+      "date": "2026-12-30",
+      "source": "nightranger.com/press (band's own site, press contact Jon Freeman; no band or management address published)",
+      "note": "MISTAKE: this address already got the label/press-list request on Dec 20 (social/label_press.json), so it has now been written twice; outreach_check flags it. Out of office until Jan 4. Never write it again from any task."
+    },
+    {
       "band": "Nile",
       "slug": "nile",
       "side": "metal",
@@ -535,18 +616,70 @@
       "slug": "justifications",
       "checked": "2026-12-29",
       "why": "Only a booking agent found; retried after Dec 25 with label, management, PR and booking allowed: Search found no band, label or agent address. Moved from 'retry' by the auditor, Dec 29, 2026: retry again after 60 days or when an address turns up."
+    },
+    {
+      "band": "Extol",
+      "slug": "extol",
+      "checked": "2026-12-30",
+      "why": "Bandcamp contact form only; no site or published address"
+    },
+    {
+      "band": "Pitiful Reign",
+      "slug": "pitiful-reign",
+      "checked": "2026-12-30",
+      "why": "only old MySpace and Facebook links; no published address found; newest release 2008"
+    },
+    {
+      "band": "Halvar",
+      "slug": "halvar-thrash",
+      "checked": "2026-12-30",
+      "why": "no official site, Bandcamp or address found by search"
+    },
+    {
+      "band": "NO CURE",
+      "slug": "no-cure",
+      "checked": "2026-12-30",
+      "why": "nocurexxx.bandcamp.com: contact form only"
+    },
+    {
+      "band": "Left to Suffer",
+      "slug": "left-to-suffer",
+      "checked": "2026-12-30",
+      "why": "lefttosuffer.bandcamp.com: contact form only"
+    },
+    {
+      "band": "Make Them Suffer",
+      "slug": "make-them-suffer",
+      "checked": "2026-12-30",
+      "why": "makethemsuffer.bandcamp.com: contact form only"
+    },
+    {
+      "band": "Fulci",
+      "slug": "fulci",
+      "checked": "2026-12-30",
+      "why": "fulcicult.bandcamp.com: no address, no label or management named"
+    },
+    {
+      "band": "Eths",
+      "slug": "eths",
+      "checked": "2026-12-30",
+      "why": "eths.bandcamp.com: contact form only; Season of Mist page says the band split in 2016"
+    },
+    {
+      "band": "The Haunted",
+      "slug": "the-haunted",
+      "checked": "2026-12-30",
+      "why": "thehaunted.bandcamp.com: contact form only; the-haunted.com not found by search"
+    },
+    {
+      "band": "Overkill",
+      "slug": "overkill",
+      "checked": "2026-12-30",
+      "why": "overkillmetal.bandcamp.com: contact form only"
     }
   ],
   "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
-  "retry": [
-    {
-      "band": "Diamond Head",
-      "slug": "diamond-head",
-      "why": "2026-12-29 note to adam@sirenmanagement.com hit a dead-address auto-reply; not a second contact",
-      "now": "Send the one note to adam@adamparsonsentertainment.com (Adam Parsons' own auto-reply, Dec 29, 2026, gives it as his address for all communication). Lita Ford also goes through him: not before Jan 5.",
-      "source": "auto-reply from adam@sirenmanagement.com, 2026-12-29"
-    }
-  ],
+  "retry": [],
   "blocked_retry": {
     "date": "2026-12-27",
     "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
@@ -561,7 +694,8 @@
       "note_2026-12-28": "Tried, no address: Blue Medusa, PeelingFlesh, Eternity's End (Bandcamp form only), Decapitated, Cattle Decapitation, Dying Fetus (site form only), Converge, Primal Fear (contacts page hides emails behind JavaScript: management L10, booking ITM, label Reigning Phoenix Music)."
     },
     "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use.",
-    "note_2026-12-29": "Tried, no address found: Riffobia, Vader, Revocation, DevilDriver (Bandcamp forms only); Walls Of Blood, Cryptosis, Carnifex, The Halo Effect, Municipal Waste, Testament, Death Angel, Kreator, Fear Factory, Exodus, Sylosis, Ingested (no published address found by search). Pages the cloud fetcher refused (retry from a browser): whitechapelband.com, devildriver.com, www.benighted.fr, vader.pl, carnifexmetal.com, municipalwaste.net, thehaloeffect.band, teslatheband.com. Gorod: only its booking agent's own page lists dan@continentaltouring.us; confirm on the band's own pages before use. Iced Earth skipped (doubtful under No hate / guitarist's 2021 conviction; Heavy's call). Rock lane: Tesla, Autograph, Slaughter, Lita Ford, Halestorm tried, no published address (Lita Ford lists only agency websites)."
+    "note_2026-12-29": "Tried, no address found: Riffobia, Vader, Revocation, DevilDriver (Bandcamp forms only); Walls Of Blood, Cryptosis, Carnifex, The Halo Effect, Municipal Waste, Testament, Death Angel, Kreator, Fear Factory, Exodus, Sylosis, Ingested (no published address found by search). Pages the cloud fetcher refused (retry from a browser): whitechapelband.com, devildriver.com, www.benighted.fr, vader.pl, carnifexmetal.com, municipalwaste.net, thehaloeffect.band, teslatheband.com. Gorod: only its booking agent's own page lists dan@continentaltouring.us; confirm on the band's own pages before use. Iced Earth skipped (doubtful under No hate / guitarist's 2021 conviction; Heavy's call). Rock lane: Tesla, Autograph, Slaughter, Lita Ford, Halestorm tried, no published address (Lita Ford lists only agency websites).",
+    "note_2026-12-30": "Tried, not used: Allegaeon (only its booking agency's own page lists steph@continentaltouring.us; confirm on the band's pages first), Kittie (management j.mageau/r.hacken@culturewave.la only on the management company's page, and culturewave.la got Ladrones on Dec 28), Channel ZERO (hello@channel-zero.be is only the privacy contact; channel-zero.be/contact needs a browser), At the Gates and Between the Buried and Me (atthegates.se, betweentheburiedandme.com refused by the fetcher), Arch Enemy (archenemy.net contact pages error), Kerry King, Machine Head, TBDM (no address on site), Opeth (management Northern Music by website only), Sepultura (contact page error), Clutch (pro-rock.com unreachable). Skipped: Cradle of Filth (doubtful under Heavy's belief line; his call). Rock: Sleep Theory, Firehouse, Great White (greatwhiteband.com is for sale), Winger: no published address."
   },
   "rock_lane": {
     "since": "2026-12-28",
