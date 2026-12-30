@@ -80,6 +80,17 @@ def main():
         if n > 1:
             problems.append(f"band {b} has {n} band notes (one note per band, ever)")
 
+    # Band-note bounce rate (auditor, Dec 29, 2026): CLAUDE.md says more than 2 band-note bounces in a week means going
+    # back to 4 a day, and nothing counted them (Symphony X Dec 28, Nile Dec 29 = 2 real bounces). A dead-inbox
+    # auto-reply (Diamond Head, Dec 29) was delivered, so it is shown but not counted toward the limit.
+    week_ago = (today - datetime.timedelta(days=6)).isoformat()
+    bounced = [e for e in bn.get("sent", []) if e.get("status") == "bounced" and e.get("date", "") >= week_ago]
+    hard = [e for e in bounced if "auto-reply" not in (e.get("bounce") or "").lower()]
+    if len(hard) > 2:
+        problems.append(f"{len(hard)} band-note bounces in 7 days ({', '.join(e.get('band', '?') for e in hard)}): CLAUDE.md says go back to 4 band notes a day and fix where the addresses come from")
+    elif bounced:
+        notes.append(f"band-note bounces in 7 days: {len(hard)} real ({', '.join(e.get('band', '?') for e in hard) or 'none'}), {len(bounced) - len(hard)} dead-inbox auto-replies; at 3 real ones the pace drops to 4 a day")
+
     # Label/management/PR domain once a week (shared company domains only; free mail is per person).
     by_dom = collections.defaultdict(list)
     for r in rows:

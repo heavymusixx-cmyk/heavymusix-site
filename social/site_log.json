@@ -2,6 +2,17 @@
   {
     "date": "2026-12-29",
     "changed": [
+      "Auditor (11:26 PM): band-note bounces were never counted, so CLAUDE.md's 'more than 2 bounces in a week = back to 4 a day' could not trigger by itself. scripts/outreach_check.py now counts real bounces in 7 days (a PROBLEM at 3, shown in the health check); dead-inbox auto-replies are listed but not counted. Now: 2 real (Symphony X Dec 28, Nile Dec 29) plus Diamond Head's auto-reply, so the pace stays at 8. Tested against the real files and with a made-up third bounce.",
+      "Auditor: Dec 29 had no new place in social/places.json (the growth task's own prompt never names the file). Added one checked free place (metal starter packs on Bluesky, status next) and a CLAUDE.md line naming the growth task as owner of the place-a-day log.",
+      "Auditor: checked, nothing to fix: all 40 enabled scheduled tasks last ran SUCCEEDED; no GitHub workflow failed in 26 hours; all 6 slots posted Dec 29 on the right platforms; rock video out Dec 29; 0 radio songs without a lyrics check; tour_check 0 MISSING, 0 stale; build clean; radio test passes; home and band page fine at 390 and 1280; no past, duplicate or aggregator-only world shows; launch-gate pages off main; 6 new Instagram handles confirmed Dec 29; next 7 days of posts pass the spam guard. The rock playlist's 'same band closer than 8 songs' was already fixed in code at 3:52 PM (repair swaps); tested offline (11 clashes to 0 in 6 swaps, 12 s); the 6:17 AM run is its first live test.",
+      "Growth playbook: one line on Shorts length (under 15 s often skipped, 30-45 s best) as a test for the growth task."
+    ],
+    "why": "Auditor run, Dec 29 night. Decision test: checks and logs only, no cost, no design change.",
+    "undo": "Revert the auditor commit; the bounce check is the block marked 'Band-note bounce rate' in scripts/outreach_check.py."
+  },
+  {
+    "date": "2026-12-29",
+    "changed": [
       "Facts auditor fixed 3 errors: Bleeding Through story said 'Christmas Day post' (sources say only a holiday post, Metal Injection Dec 28) and implied Doc Coyle still fills in (he played the Dec 3-5 shows); aisagasu eye shadow bio claimed a Tokyo base, a sold-out WWW X show and a million-view video, none confirmed on two sources (rewritten to confirmed facts); Planet Desert Rock Weekend VII night 4 (Jan 31, Las Vegas) listed Carson, no longer on the official ticket page."
     ],
     "why": "Daily facts audit, 31 items checked. Gap closed: CLAUDE.md 'Only what the source says'. Touches: story text, one bio, one festival-night bill; no dates or links removed. Turned down: adding Faerie Ring to Jan 31 (one source only).",

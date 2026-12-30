@@ -2,6 +2,13 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "Metal starter packs on Bluesky",
+   "kind": "app",
+   "status": "next",
+   "date": "2026-12-29",
+   "note": "Free, no new account (added by the auditor, Dec 29, 2026, when the day had no new place). Bluesky starter packs are lists of accounts new users follow in one tap (TechCrunch, June 27, 2024); a Lancaster University / City St George's study (June 2025) found they played a central role in Bluesky's growth. Next run: search Bluesky for metal and metal-news starter packs, note which list news pages and who made them, and make sure our profile and posts would fit. Never DM a pack's maker to add us. A HeavyMusix starter pack of our own is a new idea: one line for Heavy, waits for his yes (no new projects until Jan 31)."
+  },
+  {
    "place": "Bluesky custom feeds for metal",
    "kind": "app",
    "status": "next",
