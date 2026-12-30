@@ -68,6 +68,31 @@ for q in load("social/queue.json", []):
         print("Using the hand-written post from social/queue.json")
         break
 item["link"] = social_plan.link(item, "facebook")
+
+# "METAL TRUTH #N" on every true-story video (Dec 30, 2026; Heavy: "It's your job to learn and adjust and find out what works"):
+# research on Shorts says a named, numbered series brings viewers back and converts more of them to subscribers. Only stories
+# (news, history, hand-written band stories) get a number; ads, questions, tips and site promos do not. A redone post keeps
+# its number. Check Jan 13: subscribers per 1,000 views vs 0.8 before (growth_log.json). Undo: make truth_label return "".
+TRUTH = "social/metal_truth.json"
+NOT_STORY = {"MetalHeads, tell us", "Bands ask", "Tip for bands", "Got a band?", "One free email", "Never miss a show",
+             "Request Friday", "Tired of searching?"}
+
+
+def truth_label(key, item):
+    try:
+        k = str(item.get("kicker", ""))
+        if ("press play" in str(item.get("big", "")).lower() or k in NOT_STORY or social_plan._is_promo(item)
+                or k.startswith(("From the HeavyMusix family", "You said it", "You asked"))):
+            return ""
+        t = load(TRUTH, {"next": 1, "posts": {}})
+        if key not in t["posts"]:
+            t["posts"][key] = t["next"]; t["next"] += 1
+            json.dump(t, open(TRUTH, "w", encoding="utf-8"), indent=1)
+        return f"Metal truth #{t['posts'][key]}"
+    except Exception as e:
+        print("No series label:", str(e)[:120])
+        return ""
+
 key = f"{today}-{slot}"
 posted = load(POSTED, {})
 done = posted.get(key, {})
@@ -142,7 +167,7 @@ try:
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
             if parts and not item.get("video") and not NO_VIDEO:   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
-                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"])
+                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"], truth_label(key, item))
                 item["music_credit"] = t["credit"]
                 json.dump({"credit": t["credit"], "credit_on_screen": True}, open(reel_path + ".json", "w"))
         except Exception as e:
@@ -154,6 +179,8 @@ try:
         subprocess.run(["git", "config", "user.name", "HeavyMusix Social Bot"], check=False)
         subprocess.run(["git", "config", "user.email", "social-bot@users.noreply.github.com"], check=False)
         subprocess.run(["git", "add", "-A", "social/cards"], check=True)
+        if os.path.exists(TRUTH):
+            subprocess.run(["git", "add", TRUTH], check=False)
         subprocess.run(["git", "commit", "-qm", f"Social card and video {key}"], check=False)
         for _ in range(4):
             if subprocess.run(["git", "push", "-q"]).returncode == 0:

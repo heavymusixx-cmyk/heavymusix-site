@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-30",
+  "change": "'Metal truth #N' label (small grey capitals under the logo) on every true-story video: news, history and hand-written band stories; ads, questions, tips and site promos get none. Numbered in order in social/metal_truth.json; a redone post keeps its number. Rendered and checked (first frame, middle, end card; video_check passed). Undo: make truth_label in scripts/autopost.py return \"\".",
+  "why": "Heavy, Dec 30: 'It's your job to learn and adjust ... Do what you learned if it is worth doing.' Shorts guides agree a named, numbered series gives viewers a reason to come back and subscribe (one cites +67%, a loose number). Costs nothing. Touches: every story Short, Reel and video post. Turned down: the series name in YouTube titles (eats 18 of 60 title characters).",
+  "check": "Jan 13: subscribers_gained per 1,000 views on Shorts after Dec 30 vs 0.8 before (together with the new end card); keep both if higher; if flat, try the series name in the title next."
+ },
+ {
+  "date": "2026-12-30",
   "change": "Shorts end card (scripts/make_reel.py): 'WANT MORE?' replaced by 'A TRUE METAL STORY / EVERY DAY' above 'TAP OUR NAME'. Rendered and checked (first frame, middle, end card; video_check passed). Undo: put back the one 'WANT MORE?' line at y=740.",
   "why": "Shorts watched 75-96% but only ~0.8 subscribers per 1,000 views (guides: ~1.7-2.3). A specific reason to follow beats a generic ask. Touches: every new story Short and Reel from autopost. Turned down: a named series title (new series waits for Heavy until Jan 31).",
   "check": "Jan 13: subscribers_gained per 1,000 views (reports social.json) on Shorts after Dec 30 vs 0.8 before; keep if higher, try a second wording if not."

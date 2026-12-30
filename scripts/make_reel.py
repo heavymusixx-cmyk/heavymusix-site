@@ -128,7 +128,7 @@ def _bg_black():
     return bg
 
 
-def make(out, kicker, big, body, music=None, start=0.0, credit=""):
+def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
     """The look since Dec 27, 2026 (Heavy: "none look good", then "Just do what is best"): quiet and black like the site,
     one big headline in the site's title font with its last sentence in red, the band in spaced red capitals, small facts
     that arrive one at a time, every word inside the safe zone, and a short end card. Replaces the red stage-light look."""
@@ -221,6 +221,8 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
     def frame_l(im):
         d = ImageDraw.Draw(im)
         im.alpha_composite(small, ((W - sw) // 2, 215))
+        if series:   # "METAL TRUTH #12" (Dec 30, 2026; Heavy: "It's your job to learn and adjust"): a named series gives a reason
+            _spaced(d, (W / 2, 312), series.upper(), C._font(C.BOLD, 28), GREY, 6)   # to come back; check Jan 13 (growth_log.json)
         _spaced(d, (W / 2, SAFE_BOTTOM - 20), "HEAVYMUSIX.COM", C._font(C.BOLD, 30), GREY, 7)
         song_line.draw(d, W / 2, SAFE_BOTTOM + 45, credit, lambda z: C._font(C.BOLD, z), INK)   # what is playing, the whole time
     frame_ly = _layer(frame_l)
@@ -306,4 +308,4 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None, float(a[5]) if len(a) > 5 else 0.0)
+    make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None, float(a[5]) if len(a) > 5 else 0.0, "", os.environ.get("HMX_SERIES", ""))
