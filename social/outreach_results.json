@@ -1,16 +1,17 @@
 {
  "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "by_type": {
   "band": {
-   "sent": 30,
-   "replied": 2,
+   "sent": 38,
+   "replied": 3,
    "shared_or_tagged": 2,
    "bounced": 3,
-   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address)."
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address). Dec 30: 8 more (6 metal, 2 rock); Diamond Head's resend to Adam Parsons' new address got 'We do not represent Diamond Head' (wrong_contact; back in retry, needs an address the band publishes itself).",
+   "wrong_contact": 1
   },
   "media": {
-   "sent": 30,
+   "sent": 31,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -19,7 +20,7 @@
    "creators_lane": "1 sent (Metal Guy Reacts, Dec 29), 0 replies"
   },
   "festival": {
-   "sent": 6,
+   "sent": 9,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -27,7 +28,7 @@
    "auto_reply": 1
   },
   "venue": {
-   "sent": 8,
+   "sent": 10,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -43,7 +44,7 @@
    "auto_reply": 0
   },
   "label_press_lists": {
-   "asked": "3 more Dec 29 (Adrenaline PR, SRO PR, earMUSIC rock); total listed us 3",
+   "asked": "3 more Dec 29 (Adrenaline PR, SRO PR, earMUSIC rock); total listed us 3; 2 more Dec 30 (Sure Shot Worx, CMM: CMM out until Jan 4)",
    "listed_us": 3,
    "note": "MNRK Heavy, eOne and Atom Splitter PR added us to their press lists (Dec 20-23); Atom Splitter releases became 2 stories."
   },
@@ -54,31 +55,32 @@
  },
  "by_angle": {
   "band: band's own address": {
-   "sent": 15,
+   "sent": 17,
    "replied": 1,
    "shared_or_tagged": 2,
    "bounced": 1
   },
   "band: label or management address": {
-   "sent": 15,
+   "sent": 21,
    "replied": 1,
    "shared_or_tagged": 0,
-   "bounced": 2
+   "bounced": 2,
+   "wrong_contact": 1
   },
   "media: city show page for their readers + credit-and-link offer": {
-   "sent": 30,
+   "sent": 31,
    "replied": 0,
    "listed_us": 0,
    "bounced": 2,
    "note": "no real replies yet; holiday week, student papers and many editors away to Jan 11"
   },
   "venue: their shows on our free city page, share or tag": {
-   "sent": 8,
+   "sent": 10,
    "replied": 0,
    "shared_or_tagged": 0
   },
   "festival: free hear-the-bands page": {
-   "sent": 6,
+   "sent": 9,
    "replied": 0,
    "shared_or_tagged": 0
   },
@@ -93,6 +95,13 @@
   "2026-12-27: media 0 real replies from 25 notes in the Christmas week; 2 bounced (Ghost Cult, Lambgoat). Judge after Jan 11 when editors are back, not before."
  ],
  "log": [
+  {
+   "date": "2026-12-30",
+   "checked": "21 outreach emails in 24h: 8 band notes (6 metal, 2 rock), 1 media (MetalBite), 2 venues, 3 festivals, 2 label press-list requests, 1 request to The MLC for public API credentials; plus reports to Heavy",
+   "found": "Facts, links, asks, sources and the template right on the robot notes checked (Periphery, Slaughter To Prevail, Diamond Head, MetalBite Tampa shows, CMM). Faults: (1) Diamond Head resend went to an address taken from the manager's auto-reply; that office answered 'We do not represent Diamond Head'. (2) Symphony X management's Dec 29 'thanks for the support' sat unanswered over a day. (3) Enforced (Band of the Week Jan 18) got its note early (already logged by the every-robot auditor). (4) Night Ranger's PR address written twice (already logged). (5) Media 1 of 4, venues 2 of 3, festivals 3 of 4: the media robot logged ~15 outlets/venues tried with no published address (holiday week, hidden addresses). (6) The MLC API-credentials email (sent 2:17 PM AZ) is in no log and names the held royalty guide; origin unknown (no robot commit), left for Heavy's own record. No releases from labels or PR in 2 days; no bounces, complaints or unsubscribes today.",
+   "fixed": "Diamond Head marked wrong_contact, both Parsons addresses barred, band back in retry for an address it publishes itself; thanked Michele the same day. Thanked Gunter Ford (Symphony X), no new ask. band_notes.json rule: an auto-reply address is a lead, never a source. outreach_check.py: wrong_contact addresses count as dead, and a note whose address came from an auto-reply is flagged.",
+   "learned": "Band notes 38: own address 17 sent, 2 shares; label/management 21 sent, 0 shares, 2 dead plus 1 wrong office. Dec 29's 'own address first' rule stands (check Jan 12); no new change today."
+  },
   {
    "date": "2026-12-29",
    "checked": "19 outreach emails in 24h (6 band notes incl. 1 bounce, 4 media incl. 1 creator, 4 festivals, 2 venues, 3 label press-list requests) plus 3 insurance replies/follow-ups; Heavy's own attorney inquiry (sent from his phone, not a robot) not audited",

@@ -178,7 +178,13 @@ def main():
             problems.append(f"{r[0]} {r[2]}: no source for {r[3]} (addresses must come from a published page)")
 
     # Bounced addresses never reused.
-    dead = {r[3]: r[0] for r in rows if r[6] == "bounced"}
+    # "wrong_contact" (the office says it doesn't represent the band) counts as dead too (outreach auditor, Dec 30, 2026).
+    dead = {r[3]: r[0] for r in rows if r[6] in ("bounced", "wrong_contact")}
+    # An address read off an auto-reply is not a published page: Diamond Head's manager's auto-reply gave a
+    # new address on Dec 29 and that office said on Dec 30 it does not represent the band.
+    for r in rows:
+        if r[0] >= "2026-12-31" and "auto-reply" in (r[5] or "").lower() and "/contact" not in (r[5] or ""):
+            problems.append(f"{r[0]} {r[2]}: address {r[3]} came from an auto-reply; confirm it on the band's own published page first")
     for r in rows:
         if r[3] in dead and r[0] > dead[r[3]]:
             problems.append(f"{r[3]} bounced on {dead[r[3]]} but was used again on {r[0]}")

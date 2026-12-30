@@ -1,5 +1,5 @@
 {
-  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days. | ROCK LANE IS PART OF THE 8 (outreach auditor, Dec 29, 2026): Dec 28 and 29 sent 0 rock notes and stopped at 5 metal while 105 rock band pages waited. Once 3 metal notes are out, send the 2 rock notes ('rock_lane'), then keep going on metal until 8 are sent or 20 bands are tried. scripts/outreach_check.py flags 2 days with no rock note. | OWN ADDRESS FIRST (outreach auditor, Dec 29, 2026, at 30 band sends): both shares came from bands written at their OWN address (2 of 15) and none from label, management or booking addresses (0 of 15, 1 polite reply). When a band publishes both, write to the band's own; use label or management only when it's the only published one. Number: shares per 10 band notes, check Jan 12, 2027. | RESERVED (auditor, Dec 30, 2026, after Enforced, Band of the Week Jan 18, got its first note Dec 30): never write to a band in 'reserved' before its 'until' date. Whoever adds a Band of the Week adds it here too; scripts/outreach_check.py flags a missing one.",
+  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days. | ROCK LANE IS PART OF THE 8 (outreach auditor, Dec 29, 2026): Dec 28 and 29 sent 0 rock notes and stopped at 5 metal while 105 rock band pages waited. Once 3 metal notes are out, send the 2 rock notes ('rock_lane'), then keep going on metal until 8 are sent or 20 bands are tried. scripts/outreach_check.py flags 2 days with no rock note. | OWN ADDRESS FIRST (outreach auditor, Dec 29, 2026, at 30 band sends): both shares came from bands written at their OWN address (2 of 15) and none from label, management or booking addresses (0 of 15, 1 polite reply). When a band publishes both, write to the band's own; use label or management only when it's the only published one. Number: shares per 10 band notes, check Jan 12, 2027. | RESERVED (auditor, Dec 30, 2026, after Enforced, Band of the Week Jan 18, got its first note Dec 30): never write to a band in 'reserved' before its 'until' date. Whoever adds a Band of the Week adds it here too; scripts/outreach_check.py flags a missing one. | AUTO-REPLIES (outreach auditor, Dec 30, 2026): an address read off an auto-reply or out-of-office is only a lead, never a source. Use it only when the band's own published page names that person or company for the band today (Diamond Head: the manager's auto-reply gave a new address, and that office answered it does not represent the band). A reply saying 'we do not represent' = status 'wrong_contact', never used again.",
   "reserved": [
     {
       "band": "Necrot",
@@ -41,7 +41,9 @@
       "to": "adam@adamparsonsentertainment.com",
       "to_type": "management",
       "date": "2026-12-30",
-      "source": "Adam Parsons' own auto-reply (Dec 29, 2026) from adam@sirenmanagement.com, the management address on diamondheadofficial.com/contact, gives this as his address; resend of the Dec 29 note that never reached him"
+      "source": "Adam Parsons' own auto-reply (Dec 29, 2026) from adam@sirenmanagement.com, the management address on diamondheadofficial.com/contact, gives this as his address; resend of the Dec 29 note that never reached him",
+      "status": "wrong_contact",
+      "reply": "2026-12-30: Michele Coombe (assistant to Adam Parsons): 'We do not represent Diamond Head.' Outreach auditor thanked her the same day and said we won't write about Diamond Head there again. Never use adam@adamparsonsentertainment.com or adam@sirenmanagement.com for Diamond Head."
     },
     {
       "band": "Enforced",
@@ -134,7 +136,8 @@
       "date": "2026-12-29",
       "source": "symphonyx.com/site/contact (Management: World Entertainment, Gunter Ford); retry after mail@symphonyx.com bounced Dec 28",
       "status": "replied",
-      "reply": "2026-12-29: Gunter Ford (management, also Morbid Angel and others): 'thanks for the support'. Engaged: next step per the rules is a short thank-you and, after a share, a soft follow ask; a free premiere offer when there is new music. Not a door to pitch his other bands in the same thread."
+      "reply": "2026-12-29: Gunter Ford (management, also Morbid Angel and others): 'thanks for the support'. Engaged: next step per the rules is a short thank-you and, after a share, a soft follow ask; a free premiere offer when there is new music. Not a door to pitch his other bands in the same thread.",
+      "answered": "2026-12-30: outreach auditor thanked him (no new ask); next ask only after a share."
     },
     {
       "band": "Napalm Death",
@@ -711,7 +714,14 @@
     }
   ],
   "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
-  "retry": [],
+  "retry": [
+    {
+      "band": "Diamond Head",
+      "slug": "diamond-head",
+      "added": "2026-12-30",
+      "why": "Both Adam Parsons addresses failed (old inbox dead Dec 29; his office says Dec 30 it does not represent Diamond Head). The band has never received a note. Find a DIFFERENT address the band itself publishes now (diamondheadofficial.com contact page, its official Facebook 'Contact' or a current label page); if diamondheadofficial.com still lists Adam Parsons, put the band in no_email instead. Never either Parsons address."
+    }
+  ],
   "blocked_retry": {
     "date": "2026-12-27",
     "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
