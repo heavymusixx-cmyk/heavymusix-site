@@ -585,5 +585,59 @@
 "region": "Texas",
 "country": "United States",
 "genre": "Blues rock"
+},
+"Audioslave": {
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Disturbed": {
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Papa Roach": {
+"city": "Vacaville",
+"region": "California",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Ram Jam": {
+"city": "New York",
+"region": "New York",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Sleep Theory": {
+"city": "Memphis",
+"region": "Tennessee",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Smashing Pumpkins": {
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
+"genre": "Alternative rock"
+},
+"Staind": {
+"city": "Springfield",
+"region": "Massachusetts",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Starset": {
+"city": "Columbus",
+"region": "Ohio",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Ted Nugent": {
+"city": "Detroit",
+"region": "Michigan",
+"country": "United States",
+"genre": "Hard rock"
 }
 }

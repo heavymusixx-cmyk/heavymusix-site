@@ -226,9 +226,9 @@
 },
 "sleep-theory": {
 "name": "Sleep Theory",
-"city": "",
-"region": "",
-"country": "",
+"city": "Memphis",
+"region": "Tennessee",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -253,18 +253,18 @@
 },
 "smashing-pumpkins": {
 "name": "Smashing Pumpkins",
-"city": "",
-"region": "",
-"country": "",
-"genre": "Hard rock",
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
+"genre": "Alternative rock",
 "songs": 1,
 "unsigned": false
 },
 "starset": {
 "name": "Starset",
-"city": "",
-"region": "",
-"country": "",
+"city": "Columbus",
+"region": "Ohio",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -325,9 +325,9 @@
 },
 "disturbed": {
 "name": "Disturbed",
-"city": "",
-"region": "",
-"country": "",
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -586,27 +586,27 @@
 },
 "ram-jam": {
 "name": "Ram Jam",
-"city": "",
-"region": "",
-"country": "",
+"city": "New York",
+"region": "New York",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
 "papa-roach": {
 "name": "Papa Roach",
-"city": "",
-"region": "",
-"country": "",
+"city": "Vacaville",
+"region": "California",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
 "ted-nugent": {
 "name": "Ted Nugent",
-"city": "",
-"region": "",
-"country": "",
+"city": "Detroit",
+"region": "Michigan",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -703,9 +703,9 @@
 },
 "staind": {
 "name": "Staind",
-"city": "",
-"region": "",
-"country": "",
+"city": "Springfield",
+"region": "Massachusetts",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -892,9 +892,9 @@
 },
 "audioslave": {
 "name": "Audioslave",
-"city": "",
-"region": "",
-"country": "",
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
