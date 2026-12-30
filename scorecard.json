@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 00:52 Arizona",
+ "updated": "2026-12-30 13:15 Arizona",
  "summary": {
   "visitors_last_7_days": 196,
   "listening_hours_last_7_days": 1.0,
@@ -9,10 +9,10 @@
     "subscribers": 15,
     "subscribers_goal": 500,
     "subscribers_pct": 3.0,
-    "shorts_views_90d": 18642,
+    "shorts_views_90d": 18826,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.6,
-    "uploads_90d": 26,
+    "uploads_90d": 27,
     "uploads_goal": 3
    },
    "youtube_full_tier": {
@@ -68,8 +68,8 @@
     "vs_7d": 7
    },
    "youtube_views": {
-    "now": 17552,
-    "vs_7d": 15308
+    "now": 18710,
+    "vs_7d": 16466
    },
    "youtube_radio_views": {
     "now": 4878
@@ -96,46 +96,46 @@
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 26,
-    "views": 18642,
-    "interactions": 356,
-    "views_per_post": 717.0,
-    "interactions_per_post": 13.69
+    "posts": 27,
+    "views": 18826,
+    "interactions": 359,
+    "views_per_post": 697.3,
+    "interactions_per_post": 13.3
    },
    "type:history": {
     "posts": 6,
-    "views": 2489,
-    "interactions": 46,
-    "views_per_post": 414.8,
-    "interactions_per_post": 7.67
+    "views": 2579,
+    "interactions": 48,
+    "views_per_post": 429.8,
+    "interactions_per_post": 8.0
    },
    "type:news": {
-    "posts": 88,
-    "views": 18240,
-    "interactions": 416,
-    "views_per_post": 207.3,
-    "interactions_per_post": 4.73
+    "posts": 87,
+    "views": 18342,
+    "interactions": 421,
+    "views_per_post": 210.8,
+    "interactions_per_post": 4.84
    },
    "platform:instagram": {
-    "posts": 26,
-    "views": 2184,
-    "interactions": 94,
-    "views_per_post": 84.0,
-    "interactions_per_post": 3.62
+    "posts": 27,
+    "views": 2232,
+    "interactions": 99,
+    "views_per_post": 82.7,
+    "interactions_per_post": 3.67
    },
    "type:shows": {
-    "posts": 7,
-    "views": 527,
-    "interactions": 18,
-    "views_per_post": 75.3,
-    "interactions_per_post": 2.57
+    "posts": 11,
+    "views": 582,
+    "interactions": 20,
+    "views_per_post": 52.9,
+    "interactions_per_post": 1.82
    },
    "type:promo": {
-    "posts": 6,
-    "views": 124,
+    "posts": 5,
+    "views": 105,
     "interactions": 1,
-    "views_per_post": 20.7,
-    "interactions_per_post": 0.17
+    "views_per_post": 21.0,
+    "interactions_per_post": 0.2
    },
    "type:email": {
     "posts": 2,
@@ -146,16 +146,16 @@
    },
    "platform:threads": {
     "posts": 30,
-    "views": 333,
-    "interactions": 6,
-    "views_per_post": 11.1,
-    "interactions_per_post": 0.2
+    "views": 323,
+    "interactions": 7,
+    "views_per_post": 10.8,
+    "interactions_per_post": 0.23
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 269,
+    "views": 275,
     "interactions": 28,
-    "views_per_post": 9.0,
+    "views_per_post": 9.2,
     "interactions_per_post": 0.93
    },
    "type:tips": {
@@ -169,13 +169,13 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2267,
+    "views": 2270,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1590,
+    "views": 1594,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
@@ -187,7 +187,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1386,
+    "views": 1387,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
@@ -386,7 +386,7 @@
    "facebook_followers": 2,
    "threads_followers": 1,
    "youtube_subscribers": 15,
-   "youtube_views": 17552,
+   "youtube_views": 18710,
    "youtube_radio_views": 4878,
    "youtube_rock_views": 1,
    "email_subscribers": 1,
