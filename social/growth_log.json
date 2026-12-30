@@ -3,19 +3,22 @@
   "date": "2026-12-30",
   "change": "'Metal truth #N' label (small grey capitals under the logo) on every true-story video: news, history and hand-written band stories; ads, questions, tips and site promos get none. Numbered in order in social/metal_truth.json; a redone post keeps its number. Rendered and checked (first frame, middle, end card; video_check passed). Undo: make truth_label in scripts/autopost.py return \"\".",
   "why": "Heavy, Dec 30: 'It's your job to learn and adjust ... Do what you learned if it is worth doing.' Shorts guides agree a named, numbered series gives viewers a reason to come back and subscribe (one cites +67%, a loose number). Costs nothing. Touches: every story Short, Reel and video post. Turned down: the series name in YouTube titles (eats 18 of 60 title characters).",
-  "check": "Jan 13: subscribers_gained per 1,000 views on Shorts after Dec 30 vs 0.8 before (together with the new end card); keep both if higher; if flat, try the series name in the title next."
+  "check": "Jan 13: subscribers_gained per 1,000 views on Shorts after Dec 30 vs 0.8 before (together with the new end card); keep both if higher; if flat, try the series name in the title next.",
+  "check_on": "2027-01-13"
  },
  {
   "date": "2026-12-30",
   "change": "Shorts end card (scripts/make_reel.py): 'WANT MORE?' replaced by 'A TRUE METAL STORY / EVERY DAY' above 'TAP OUR NAME'. Rendered and checked (first frame, middle, end card; video_check passed). Undo: put back the one 'WANT MORE?' line at y=740.",
   "why": "Shorts watched 75-96% but only ~0.8 subscribers per 1,000 views (guides: ~1.7-2.3). A specific reason to follow beats a generic ask. Touches: every new story Short and Reel from autopost. Turned down: a named series title (new series waits for Heavy until Jan 31).",
-  "check": "Jan 13: subscribers_gained per 1,000 views (reports social.json) on Shorts after Dec 30 vs 0.8 before; keep if higher, try a second wording if not."
+  "check": "Jan 13: subscribers_gained per 1,000 views (reports social.json) on Shorts after Dec 30 vs 0.8 before; keep if higher, try a second wording if not.",
+  "check_on": "2027-01-13"
  },
  {
   "date": "2026-12-30",
   "change": "Three plain 'N songs. Free. Press play.' ads swapped for checked story posts in social/queue.json (3:41 PM slot, with a Short): Meshuggah Dec 30 (drummer didn't play on Catch Thirtythree), Necrophagist Jan 1 (one man made Onset of Putrefaction), Venom Jan 2 (Welcome to Hell was meant as demos). Undo: delete those three queue entries and the ads come back.",
   "why": "Last 14 days: promo posts 20.7 views a post, history stories 415, news 207; Heavy: 'Get to work!'. Each fact on two sources (in each entry's note). Touches: those three slots on every platform. Turned down: a new feature or new idea (new projects wait until Jan 31; new ideas need Heavy's OK).",
-  "check": "Jan 6: these three Shorts' views vs the last three plain-ad Shorts (Praetor 32, Exodus 52); expect 200+ each."
+  "check": "Jan 6: these three Shorts' views vs the last three plain-ad Shorts (Praetor 32, Exodus 52); expect 200+ each.",
+  "check_on": "2027-01-06"
  },
  {
   "date": "2026-12-29",

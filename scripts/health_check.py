@@ -477,6 +477,33 @@ try:
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/daily_questions.json is missing or broken: the daily growth questions are not being answered.")
 
+# 9d3. Audience building is audited too (Heavy, Dec 30, 2026: "Audit it as well"; CLAUDE.md "Building the audience is Claude's job").
+# (a) the daily growth answer measures subscribers per 1,000 Shorts views, not only views; (b) story Shorts get their
+# "Metal truth #N" number (scripts/autopost.py truth_label); (c) no growth test passes its check_on date without a verdict.
+try:
+    _dql = sorted(json.load(open("social/daily_questions.json", encoding="utf-8")), key=lambda x: x.get("date", ""))
+    _new = _dql[-1] if _dql else {}
+    if _new.get("date", "") >= "2026-12-31" and not re.search(r"per 1,?000", str(_new.get("views", ""))):
+        problems.append(f"The daily growth answer of {_new.get('date')} does not give subscribers per 1,000 Shorts views: views alone are not the goal (CLAUDE.md 'Building the audience is Claude's job').")
+except (FileNotFoundError, ValueError) as e:
+    notes.append(f"Subscriber-rate check skipped ({e}).")
+try:
+    _since = (now.date() - datetime.timedelta(days=2)).isoformat()
+    _shorts = [k for k, v in json.load(open("social/posted.json", encoding="utf-8")).items()
+               if re.match(r"\d{4}-\d{2}-\d{2}-(morning|evening|matinee)$", k) and k[:10] >= max(_since, "2026-12-31") and isinstance(v, dict) and v.get("youtube")]
+    _nums = json.load(open("social/metal_truth.json", encoding="utf-8")).get("posts", {}) if os.path.exists("social/metal_truth.json") else {}
+    if len(_shorts) >= 3 and not any(k in _nums for k in _shorts):
+        problems.append(f"{len(_shorts)} Shorts in the last 2 days and none carries a 'Metal truth #N' number: the series label stopped working (scripts/autopost.py truth_label, social/metal_truth.json).")
+except (FileNotFoundError, ValueError) as e:
+    notes.append(f"Series label check skipped ({e}).")
+try:
+    _late = [f"{x.get('date')}: {str(x.get('change', ''))[:60]}" for x in json.load(open("social/growth_log.json", encoding="utf-8"))
+             if x.get("check_on") and x["check_on"] < (now.date() - datetime.timedelta(days=1)).isoformat() and not x.get("verdict")]
+    if _late:
+        problems.append(f"{len(_late)} growth test(s) passed their check date with no verdict (write keep, fix or undo in \"verdict\" with the number): " + "; ".join(_late[:5]))
+except (FileNotFoundError, ValueError) as e:
+    notes.append(f"Growth test check skipped ({e}).")
+
 # 9d2. A new place every day (CLAUDE.md "A new place every day"). Auditor, Dec 27, 2026: social/places.json had no new
 # place for Dec 27 and nothing caught it. Every new place carries "date" (the day it was worked); a gap over 1 day is a fault.
 try:
