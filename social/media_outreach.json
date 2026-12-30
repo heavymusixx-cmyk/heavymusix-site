@@ -3,6 +3,100 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself. USE THE 4 (outreach auditor, Dec 28, 2026): Dec 28 sent 3 media notes with 20+ untouched targets and the Metal creators lane never used. Each run: keep going down 'targets' until 4 media notes are sent or 10 outlets are tried; when no creator note has gone out in the last 3 days, make the creators lane one of the 4 (a smaller metal reaction YouTuber or Twitch streamer with a published business email). scripts/outreach_check.py notes short media and festival days.",
  "sent": [
   {
+   "date": "2026-12-30",
+   "outlet": "MetalBite",
+   "type": "metal website and magazine (Florida, since 2001)",
+   "to": "info@metalbite.com",
+   "source": "metalbite.com/contact (only published address)",
+   "angle": "Tampa city page (Cryptopsy/Dying Fetus Mar 14 Orpheum; Iron Maiden/BFMV May 1) + worldwide finder (1,420 shows, 396 cities, 42 countries); mention/link; credit-and-link offer",
+   "subject": "Cryptopsy, Dying Fetus and Iron Maiden: Tampa metal shows, free list",
+   "thread": "1a2c8b73dbdb06c1",
+   "subject_style": "show",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Rockhouse (Salzburg)",
+   "type": "venue",
+   "to": "service@rockhouse.at",
+   "source": "rockhouse.at/en/imprint (contact in imprint and footer)",
+   "angle": "Salzburg page: Obscura Jan 28, The Black Dahlia Murder Jan 30, Prong Jul 27, 2027; share/tag ask",
+   "subject": "Your metal shows on a free Salzburg page",
+   "thread": "1a2c8b7daae450f1",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Reggies (Chicago)",
+   "type": "venue",
+   "to": "info@reggieslive.com",
+   "source": "reggieslive.com (published general/info address)",
+   "angle": "Chicago page (19 shows): Beyond Creation Feb 8, Firewind/Powerglove Feb 27, 2027; share/tag ask",
+   "subject": "Your metal shows on a free Chicago page",
+   "thread": "1a2c8b7dfc9c91ea",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Brutal Assault",
+   "type": "festival (Jaromer, Aug 4-7, 2027)",
+   "to": "vojtech.sedlak@obscure.cz",
+   "source": "brutalassault.cz/en/press (press contact, press mailing list)",
+   "angle": "hear-the-bands page: 11 radio bands, 17 songs, 99 announced searchable; share/link ask",
+   "subject": "A free \"hear the bands\" page for Brutal Assault 2027",
+   "thread": "1a2c8b7e0be96034",
+   "touches": [
+    {
+     "date": "2026-12-30",
+     "what": "first note"
+    }
+   ],
+   "last_note_after": "2027-07-14",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Alcatraz Festival",
+   "type": "festival (Kortrijk, Aug 5-8, 2027)",
+   "to": "press@alcatraz.be",
+   "source": "alcatraz.be/en/info/festival (Contact: Press)",
+   "angle": "hear-the-bands page: 16 radio bands, 25 songs, 119 announced searchable; share/link ask",
+   "subject": "A free \"hear the bands\" page for Alcatraz 2027",
+   "thread": "1a2c8b7e4f629857",
+   "touches": [
+    {
+     "date": "2026-12-30",
+     "what": "first note"
+    }
+   ],
+   "last_note_after": "2027-07-15",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Tolminator",
+   "type": "festival (Tolmin, Jul 28-Aug 1, 2027)",
+   "to": "info@tolminator.com",
+   "source": "tolminator.com/en/festival-abc (info@ for general questions; press@ is only for sending coverage after publication)",
+   "angle": "hear-the-bands page: 4 radio bands, 7 songs, 65 announced searchable; share/link ask",
+   "subject": "A free \"hear the bands\" page for Tolminator 2027",
+   "thread": "1a2c8b7e6247cdbf",
+   "touches": [
+    {
+     "date": "2026-12-30",
+     "what": "first note"
+    }
+   ],
+   "last_note_after": "2027-07-07",
+   "status": "sent",
+   "follow_up_after": "2027-01-09"
+  },
+  {
    "date": "2026-12-29",
    "outlet": "Toilet ov Hell",
    "type": "metal blog/webzine, Austin TX",
@@ -39,7 +133,8 @@
    "thread": "1a2c382038ce3469",
    "subject_style": "show",
    "status": "sent",
-   "follow_up_after": "2027-01-08"
+   "follow_up_after": "2027-01-08",
+   "notes": "Dec 29: auto-response only; address works."
   },
   {
    "date": "2026-12-29",
@@ -113,7 +208,8 @@
    "subject": "Your metal shows on a free Brisbane page",
    "thread": "1a2c382be4a8f4e4",
    "status": "sent",
-   "follow_up_after": "2027-01-08"
+   "follow_up_after": "2027-01-08",
+   "notes": "Dec 29: canned auto-reply (business hours); address works."
   },
   {
    "date": "2026-12-29",
@@ -630,7 +726,7 @@
    "type": "Christian metal magazines, sites, podcasts and radio",
    "contact": "find each outlet's own published contact; candidates to check first: HM Magazine, Jesus Freak Hideout, Indie Vision Music",
    "angle": "CHRISTIAN METAL LANE (Heavy, Dec 27, 2026: \"Yes\" to including Christian metal outlets): at most ONE a day, inside the 4 media notes. Pitch the site like any outlet: free radio, worldwide show finder, festival pages, band pages; name only believer bands that really are on the radio or in our shows (check the built pages). Never preach or add faith messages of our own, never call HeavyMusix a Christian site, no genre labels; Heavy witnesses in his own words when he chooses. Same rules: active outlet, published address only, no pay-to-play, guest pitches still on hold.",
-   "notes": "Added Dec 27, 2026. Log each send in 'sent' with type starting 'Christian metal'."
+   "notes": "Added Dec 27, 2026. Log each send in 'sent' with type starting 'Christian metal'. Dec 30: Heaven's Metal publishes only radio-submission and interview addresses; Rock On Purpose (rockonpurpose.com/contact) and XS Rock pages could not be opened from here, retry; Indie Vision Music no address found."
   },
   {
    "outlet": "Native Dave Talks",
@@ -819,7 +915,14 @@
     "Use the one email template, signed Heavy."
    ],
    "why": "Studied Dec 30, 2026: publishers and newsletter platforms name peer recommendations and swaps among the top ways to grow sign-ups (piano.io 2026 newsletter tactics; beehiiv '5 tactics for gaining more subscriber signups'). We have 1 email fan; borrowing other metal newsletters' readers is the cheapest way up.",
-   "check": "2027-01-31: swaps agreed and email fans gained the week after each mention."
+   "check": "2027-01-31: swaps agreed and email fans gained the week after each mention.",
+   "tries": [
+    {
+     "date": "2026-12-30",
+     "tried": "To The Teeth (totheteeth.substack.com), Apotheosis (apotheosis.substack.com)",
+     "result": "no published contact email; Substack only"
+    }
+   ]
   }
  ],
  "not_a_fit": [
@@ -869,34 +972,25 @@
    "date": "2026-12-29",
    "outlet": "Jesus Freak Hideout",
    "reason": "only web forms (no published email); mostly non-metal Christian music"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "deathmetal.org",
+   "reason": "Dec 30: site run by a writer tied to far-right politics; comments with slurs; No hate rule, skip"
+  },
+  {
+   "date": "2026-12-30",
+   "outlet": "Mystification Zine",
+   "reason": "Dec 30: one-person review zine (releases with EPK only); not for a site pitch"
   }
  ],
  "venue_queue": [
-  "AFAS Live | Amsterdam, Netherlands | 5 shows",
-  "3Arena | Dublin, Ireland | 4 shows",
-  "Rockhal | Esch-sur-Alzette, Luxembourg | 4 shows",
-  "Hellfest | Clisson, France | 4 shows",
-  "Irving Plaza | New York, NY | 5 shows",
-  "La Riviera | Madrid, Spain | 3 shows",
-  "Sagres Campo Pequeno | Lisbon, Portugal | 3 shows",
-  "Talking Stick Resort Amphitheatre | Phoenix, AZ | 5 shows",
-  "Futurum Music Bar | Prague, Czech Republic | 3 shows",
-  "Stadthalle | Vienna, Austria | 3 shows",
   "Arizona Financial Theatre | Phoenix, AZ | 5 shows",
-  "Große Freiheit 36 | Hamburg, Germany | 5 shows",
-  "Forest National | Brussels, Belgium | 3 shows",
   "K.B. Hallen | Copenhagen, Denmark | 3 shows",
-  "The Belasco | Los Angeles, CA | 4 shows",
-  "Rockhouse | Salzburg, Austria | 3 shows",
-  "Le Rex | Toulouse, France | 3 shows",
   "Hollywood Palladium | Los Angeles, CA | 4 shows",
   "TivoliVredenburg | Utrecht, Netherlands | 3 shows",
-  "The Academy | Dublin, Ireland | 3 shows",
   "Fållan | Stockholm, Sweden | 3 shows",
-  "Zenith | Munich, Germany | 5 shows",
   "Truliant Amphitheater | Charlotte, NC | 4 shows",
-  "Rebellion | Manchester, UK | 4 shows",
-  "Graspop Metal Meeting | Dessel, Belgium | 3 shows",
   "The Underground | Charlotte, NC | 4 shows",
   "Gasometer | Vienna, Austria | 3 shows",
   "Garage | Saarbrücken, Germany | 5 shows",
@@ -918,7 +1012,6 @@
   "Roseland Theater | Portland, OR | 3 shows",
   "Velodrom | Berlin, Germany | 3 shows",
   "Batschkapp | Frankfurt, Germany | 3 shows",
-  "Reggies | Chicago, IL | 3 shows",
   "Essigfabrik | Cologne, Germany | 3 shows",
   "Substage | Karlsruhe, Germany | 3 shows",
   "HQ | Denver, CO | 3 shows",
@@ -932,9 +1025,7 @@
   "MGM Music Hall at Fenway | Boston, MA | 3 shows",
   "Whisky a Go Go | West Hollywood, CA | 3 shows",
   "The Forge | Joliet, IL | 3 shows",
-  "The Machine Shop | Flint, MI | 3 shows",
   "Mercury Music Lounge | Lakewood, OH | 3 shows",
-  "Preserving Underground | New Kensington, PA | 3 shows",
   "Tally Ho Theater | Leesburg, VA | 3 shows",
   "First Financial Credit Union Amphitheater | Albuquerque, NM | 3 shows",
   "Cascades Amphitheater | Ridgefield, WA | 3 shows",
@@ -947,26 +1038,10 @@
   "Mohegan Sun Arena | Uncasville, CT | 3 shows"
  ],
  "festival_queue": [
-  "Froth & Fury Festival | metal-festivals/froth-fury-festival.html | 2027-01-30 | festival | 28 announced bands searchable, 4 playable",
-  "ShipRocked | metal-festivals.html#f-shiprocked | 2027-01-24 | cruise | 34 announced bands searchable, 1 playable",
-  "Northwest Terror Fest | metal-festivals.html#f-northwest-terror-fest | 2027-05-06 | festival | 29 announced bands searchable, 3 playable",
-  "Milwaukee Metal Fest | metal-festivals/milwaukee-metal-fest.html | 2027-05-14 | festival | 51 announced bands searchable, 11 playable",
-  "Maryland Deathfest | metal-festivals/maryland-deathfest.html | 2027-05-27 | festival | 92 announced bands searchable, 5 playable",
-  "Hellfest | metal-festivals/hellfest.html | 2027-06-17 | festival | 304 announced bands searchable, 30 playable",
-  "Jera On Air | metal-festivals/jera-on-air.html | 2027-06-24 | festival | 54 announced bands searchable, 5 playable",
-  "Resurrection Fest | metal-festivals/resurrection-fest.html | 2027-06-30 | festival | 72 announced bands searchable, 8 playable",
-  "Tuska Festival | metal-festivals/tuska-festival.html | 2027-07-02 | festival | 47 announced bands searchable, 6 playable",
-  "Rockharz | metal-festivals/rockharz.html | 2027-07-07 | festival | 49 announced bands searchable, 7 playable",
   "Rockstadt Extreme Fest | metal-festivals.html#f-rockstadt-extreme-fest | 2027-07-26 | festival | 11 announced bands searchable, 3 playable",
   "Wacken Open Air | metal-festivals/wacken-open-air.html | 2027-07-28 | festival | 90 announced bands searchable, 15 playable",
-  "Tolminator | metal-festivals/tolminator.html | 2027-07-28 | festival | 65 announced bands searchable, 5 playable",
-  "Brutal Assault | metal-festivals/brutal-assault.html | 2027-08-04 | festival | 99 announced bands searchable, 13 playable",
-  "Bloodstock Open Air | metal-festivals/bloodstock-open-air.html | 2027-08-05 | festival | 62 announced bands searchable, 16 playable",
-  "Alcatraz Festival | metal-festivals/alcatraz-festival.html | 2027-08-05 | festival | 119 announced bands searchable, 17 playable",
   "Leyendas del Rock | metal-festivals/leyendas-del-rock.html | 2027-08-11 | festival | 59 announced bands searchable, 9 playable",
   "Reload Festival | metal-festivals/reload-festival.html | 2027-08-12 | festival | 51 announced bands searchable, 12 playable",
-  "Dynamo Metalfest | metal-festivals/dynamo-metalfest.html | 2027-08-13 | festival | 32 announced bands searchable, 13 playable",
-  "Summer Breeze Open Air | metal-festivals/summer-breeze-open-air.html | 2027-08-18 | festival | 92 announced bands searchable, 10 playable",
   "Headbangers Boat | metal-festivals.html#f-headbangers-boat | 2028-05-27 | cruise | 6 announced bands searchable, 3 playable",
   "Welcome to Rockville | metal-festivals/welcome-to-rockville.html | 2027-05-06 | festival | 143 announced bands searchable, 17 playable",
   "Sonic Temple | metal-festivals/sonic-temple.html | 2027-05-13 | festival | 147 announced bands searchable, 18 playable",
@@ -999,7 +1074,8 @@
   "Gagarin 205 | Athens": "Dec 29: no published email found",
   "Saint Vitus | Brooklyn": "Dec 29: no published email found",
   "Baltimore Soundstage | Baltimore": "Dec 29: no published email found (ticket and directory sites only)",
-  "Sphere | Las Vegas (rock)": "Dec 29: no published press address found; corporate press only"
+  "Sphere | Las Vegas (rock)": "Dec 29: no published press address found; corporate press only",
+  "Media tries 2026-12-30": "Tried, no usable published address: The Twisted Metalhead (no email), Live Music Phoenix Beat Map (AI-made podcast, skip), To The Teeth and Apotheosis newsletters (no email; Substack only), Heaven's Metal (only radio-submission and interview-series addresses), Rock On Purpose and XS Rock (pages could not be opened from here; retry), Indie Vision Music (no address found), Horror Metal Sounds (no email), Dead Rhetoric and V13 (addresses hidden), Metal Reviews (last news Feb 2026), Archaic Metallurgy (news@archaicmetallurgy.com published, activity not confirmed; retry), Metal Odyssey (no email), Metal Obsession (activity still not confirmed). Only MetalBite went out."
  },
  "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test.",
  "rock_venue_queue": [
@@ -1071,6 +1147,196 @@
    "why": "Dec 29: no published email found (ticket and directory sites only)",
    "moved": "2026-12-29",
    "retry_after": "2027-01-28"
+  },
+  {
+   "venue": "AFAS Live | Amsterdam, Netherlands | 5 shows",
+   "why": "Dec 28: email hidden; big promoter-run hall",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Rockhal | Esch-sur-Alzette, Luxembourg | 4 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "La Riviera | Madrid, Spain | 3 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Futurum Music Bar | Prague, Czech Republic | 3 shows",
+   "why": "Dec 30: only a tourism-directory address (futurum@musicbar.cz), not on its own pages; recheck its Info & kontakty page",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Große Freiheit 36 | Hamburg, Germany | 5 shows",
+   "why": "Dec 30: no email found; own site could not be opened from here",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Le Rex | Toulouse, France | 3 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "The Academy | Dublin, Ireland | 3 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Rebellion | Manchester, UK | 4 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "The Machine Shop | Flint, MI | 3 shows",
+   "why": "Dec 30: no published email found (ticket sites only)",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Preserving Underground | New Kensington, PA | 3 shows",
+   "why": "Dec 30: no published email found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Froth & Fury Festival | metal-festivals/froth-fury-festival.html | 2027-01-30 | festival | 28 announced bands searchable, 4 playable",
+   "why": "Dec 27-30: no published address found (site would not load)",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "ShipRocked | metal-festivals.html#f-shiprocked | 2027-01-24 | cruise | 34 announced bands searchable, 1 playable",
+   "why": "Dec 27-30: no press address found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Northwest Terror Fest | metal-festivals.html#f-northwest-terror-fest | 2027-05-06 | festival | 29 announced bands searchable, 3 playable",
+   "why": "Dec 28-30: no published address found",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Milwaukee Metal Fest | metal-festivals/milwaukee-metal-fest.html | 2027-05-14 | festival | 51 announced bands searchable, 11 playable",
+   "why": "Dec 29: contact form only",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Maryland Deathfest | metal-festivals/maryland-deathfest.html | 2027-05-27 | festival | 92 announced bands searchable, 5 playable",
+   "why": "Dec 29: no address on own site; FAQ says no press emails",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Hellfest | metal-festivals/hellfest.html | 2027-06-17 | festival | 304 announced bands searchable, 30 playable",
+   "why": "Dec 29: obfuscated address and accreditation form only",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Jera On Air | metal-festivals/jera-on-air.html | 2027-06-24 | festival | 54 announced bands searchable, 5 playable",
+   "why": "Dec 30: no email on its pages; contact page could not be opened from here",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Resurrection Fest | metal-festivals/resurrection-fest.html | 2027-06-30 | festival | 72 announced bands searchable, 8 playable",
+   "why": "Dec 30: press page has no email (accreditation closed)",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Tuska Festival | metal-festivals/tuska-festival.html | 2027-07-02 | festival | 47 announced bands searchable, 6 playable",
+   "why": "Dec 30: no published email found (newsroom lists no contacts)",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Rockharz | metal-festivals/rockharz.html | 2027-07-07 | festival | 49 announced bands searchable, 7 playable",
+   "why": "Dec 30: no email found; official site could not be opened from here",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Bloodstock Open Air | metal-festivals/bloodstock-open-air.html | 2027-08-05 | festival | 62 announced bands searchable, 16 playable",
+   "why": "Dec 30: forms only",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Dynamo Metalfest | metal-festivals/dynamo-metalfest.html | 2027-08-13 | festival | 32 announced bands searchable, 13 playable",
+   "why": "Dec 30: address hidden (protected) on festival directory; own site not checked",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "Summer Breeze Open Air | metal-festivals/summer-breeze-open-air.html | 2027-08-18 | festival | 92 announced bands searchable, 10 playable",
+   "why": "Dec 30: press page has no email, form only",
+   "moved": "2026-12-30",
+   "retry_after": "2027-01-29"
+  }
+ ],
+ "venue_skipped": [
+  {
+   "venue": "3Arena | Dublin, Ireland | 4 shows",
+   "why": "arena run by a big promoter",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Hellfest | Clisson, France | 4 shows",
+   "why": "festival, not a venue (in festival list)",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Irving Plaza | New York, NY | 5 shows",
+   "why": "Live Nation run",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Sagres Campo Pequeno | Lisbon, Portugal | 3 shows",
+   "why": "arena",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Talking Stick Resort Amphitheatre | Phoenix, AZ | 5 shows",
+   "why": "Live Nation amphitheatre",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Stadthalle | Vienna, Austria | 3 shows",
+   "why": "arena",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Forest National | Brussels, Belgium | 3 shows",
+   "why": "arena",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "The Belasco | Los Angeles, CA | 4 shows",
+   "why": "Live Nation run (checked Dec 30)",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Zenith | Munich, Germany | 5 shows",
+   "why": "arena",
+   "date": "2026-12-30"
+  },
+  {
+   "venue": "Graspop Metal Meeting | Dessel, Belgium | 3 shows",
+   "why": "festival, already written Dec 29",
+   "date": "2026-12-30"
   }
  ]
 }

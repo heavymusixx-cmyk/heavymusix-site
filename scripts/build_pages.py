@@ -401,6 +401,7 @@ SOURCE_SITES = {
     "Mesa Legend": "https://mesalegend.com/",
     "Metal-Roos": "https://metal-roos.com.au/", "Metal Roos": "https://metal-roos.com.au/",
     "Bark at the News": "https://barkatthenews.com/", "HM Magazine": "https://hmmagazine.com/",
+    "MetalBite": "https://www.metalbite.com/",
 }
 
 
