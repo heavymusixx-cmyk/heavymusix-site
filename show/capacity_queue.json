@@ -8,47 +8,64 @@
   {
    "venue": "Nile Theater | Mesa, AZ",
    "shows": 5,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "Talking Stick Resort Amphitheatre | Phoenix, AZ",
    "shows": 4,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "The Van Buren | Phoenix, AZ",
    "shows": 3,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-29",
+   "cap": 1500,
+   "src": "https://www.thevanburenphx.com/private-events"
   },
   {
    "venue": "Arizona Financial Theatre (with Polyphia) | Phoenix, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-29",
+   "cap": 5000,
+   "src": "https://specialevents.livenation.com/comerica-theatre"
   },
   {
    "venue": "Arizona Financial Theatre | Phoenix, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-29",
+   "cap": 5000,
+   "src": "https://specialevents.livenation.com/comerica-theatre"
   },
   {
    "venue": "Chase Field | Phoenix, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-29",
+   "cap": 48633,
+   "src": "https://www.mlb.com/dbacks/ballpark/information/facts-figures"
   },
   {
    "venue": "Talking Stick Resort Amphitheatre (with Iron Maiden) | Phoenix, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "The Nile | Mesa, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "The Rebel Lounge | Phoenix, AZ",
    "shows": 1,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "The Rosetta Room | Mesa, AZ",
@@ -83,7 +100,8 @@
   {
    "venue": "Ancienne Belgique | Brussels, Belgium",
    "shows": 5,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-29"
   },
   {
    "venue": "Backstage | Munich, Germany",

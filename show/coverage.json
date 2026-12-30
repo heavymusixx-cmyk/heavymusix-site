@@ -1,6 +1,6 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "missing_cities": [
   "Athens, Greece (Dec 24, 2026: 3 checked shows at Gagarin 205: Up the Hammers XXI Mar 5-6, Moonspell Mar 31; still to check Kyttaro Live, An Club, Gazarte, Fuzz Club calendars; lead: Brujeria Mar 21 at Gazarte needs a second source; Dec 26: Brujeria and Criminal Mar 21 at Gazarte Ground Stage still on Lambgoat's listing only); Dec 28: still no second source for Brujeria Mar 21; leads needing a band or second source: Onslaught Jan 10 and Athens Extreme Festival Jan 9 at Kyttaro, Mammothfest Athens Feb 6 at Gazarte (Grand Magus), Suicidal Angels Apr 10 at Fuzz Club, Black Veil Brides Feb 11 at Floyd)",
   "Rio de Janeiro, Brazil (Dec 23, 2026: 1 checked show, System of a Down + Faith No More at Maracanã Jan 15; leads: Hellripper Jan 14 at Experience Music, Alcest Feb 19 at Teatro Rival, Angra Apr 30 at Vivo Rio, just past 120 days) (Dec 28: Hellripper and Alcest leads still on aggregators only)",
@@ -29,7 +29,8 @@
   "Saskatoon, SK (Dec 27, 2026: 1 checked show, August Burns Red at Coors Event Centre Apr 20; Louis' and Amigos host touring metal: check their calendars)",
   "Laval / Quebec City, QC (Dec 27, 2026: Meshuggah, Testament, Blood Incantation at Place Bell, Laval, Feb 13 checked; Quebec City leads: Týr Mar 11 at Salle Montaigne, August Burns Red May 2 at Théâtre Capitole)",
   "Salt Lake City, UT (Dec 27, 2026: metal tours route through it: Meshuggah Apr 19 at The Union Event Center, Shadow of Intent Apr 24 at Soundwell, Dayseeker Mar 31 at The Complex; The Depot is a no-merch-fee club)",
-  "Turku, Finland (Dec 28, 2026: Finland's next city after Helsinki and Tampere; find its touring metal clubs and check their calendars)"
+  "Turku, Finland (Dec 28, 2026: Finland's next city after Helsinki and Tampere; find its touring metal clubs and check their calendars)",
+  "Dessel, Belgium (Dec 29, 2026: Graspop Metal Meeting's host town; check its festival dates and any club shows nearby in Antwerp province)"
  ],
  "thin_countries": [
   "Finland (Dec 28, 2026: Tampere checked: U.D.O. Feb 20 at Tavara-asema added; Whitechapel Feb 26 and The Halo Effect Mar 18 already on band pages; leads: Bloodred Hourglass + Brymir Mar 12 Tavara-asema, Signs of the Swarm Feb 13 (venue unclear: Olympia or F54), In Flames & Trivium May 3 Nokia Arena (past 120 days); next: Turku, Oulu)",
@@ -53,7 +54,8 @@
   "Phoenix and Tempe small rooms that book local metal (check each is open and books metal before adding)"
  ],
  "covered": [
-  "Las Vegas, NV (priority deep pass closed Dec 27, 2026: every listed club checked on its own calendar or official seller from Dec 21-27; 12 checked metal shows. Griffin and Eagle Aerie Hall (Henderson) show no confirmed upcoming metal; Backstage Bar & Billiards' ticket page still stale. Open leads with no band or second source yet: As I Lay Dying Mar 4 at Backstage, Metal Church & Armored Saint Apr 10 at House of Blues, Scary Kids Scaring Kids Jan 19 at Backstage (not on the band's own dates list), Black Flag Jan 26 at The Portal (aggregator only). Re-check these clubs in the normal rotation.)"
+  "Las Vegas, NV (priority deep pass closed Dec 27, 2026: every listed club checked on its own calendar or official seller from Dec 21-27; 12 checked metal shows. Griffin and Eagle Aerie Hall (Henderson) show no confirmed upcoming metal; Backstage Bar & Billiards' ticket page still stale. Open leads with no band or second source yet: As I Lay Dying Mar 4 at Backstage, Metal Church & Armored Saint Apr 10 at House of Blues, Scary Kids Scaring Kids Jan 19 at Backstage (not on the band's own dates list), Black Flag Jan 26 at The Portal (aggregator only). Re-check these clubs in the normal rotation.)",
+  "San Antonio, TX (Dec 29, 2026 deep pass: Aztec Theatre, The Rock Box, Vibes Event Center and Paper Tiger checked; Northlane Feb 17 at Vibes added; TesseracT Jan 20 and Power Trip Apr 11 at the Aztec already on band pages. Leads needing the band or a second source: Boundaries Mar 2 at Vibes (Metal Injection only), Caskets Mar 9 at The Rock Box, Chamber Mar 23, Siaynoq Mar 6 and Oh, Sleeper Jan 28 at Paper Tiger)"
  ],
  "priority_cities": [],
  "clubs": {
@@ -75,7 +77,9 @@
   "San Antonio, TX": [
    "The Aztec Theatre",
    "The Rock Box",
-   "Vibes Event Center"
+   "Vibes Event Center",
+   "Paper Tiger",
+   "Boeing Center at Tech Port"
   ],
   "Portland, OR": [
    "Hawthorne Theater",

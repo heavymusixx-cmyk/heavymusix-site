@@ -63,7 +63,7 @@ var SHOWS = [
   {date:"2027-03-07", bands:"Haken, Thank You Scientist, Einar Solberg", venue:"Nile Theater", city:"Mesa", age:"All ages"},
   {date:"2027-03-09", bands:"Currents, Vana, Novelists, Dreamwake", venue:"Marquee Theatre", city:"Tempe", src:["https://blabbermouth.net/news/currents-announce-february-march-2027-our-fates-lie-in-tandem-north-american-tour", "https://metalinjection.net/tour-dates/currents-announce-2027-headlining-tour-with-vanna-vana-and-more"]},
   {date:"2027-03-10", bands:"Nile, Coroner, Syn Absence", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour","https://www.theniletheater.com/"]},
-  {date:"2027-03-15", bands:"Starset, Anberlin, Set It Off, Zero 9:36", venue:"The Van Buren", city:"Phoenix"},
+  {date:"2027-03-15", bands:"Starset, Anberlin, Set It Off, Zero 9:36", venue:"The Van Buren", city:"Phoenix", src:["https://blabbermouth.net/news/starset-announces-march-april-2027-u-s-tour", "https://metalinjection.net/tour-dates/starset-2027-tour-dates"]},
   {date:"2027-03-15", bands:"SOiL", venue:"Rosetta Room", city:"Mesa"},
   {date:"2027-03-20", bands:"Chamber, concealer., Dream Fatigue", venue:"Nile Theater", city:"Mesa", age:"All ages"},
   {date:"2027-03-21", bands:"Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan", venue:"The Van Buren", city:"Phoenix", src:["https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan", "https://www.ticketnews.com/2026/11/clutch-set-give-the-people-what-they-want-tour-for-2027/"]},
