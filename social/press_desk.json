@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-30",
+    "run": "midday",
+    "stories_added": [],
+    "skipped": [
+      {
+        "item": "Arizona Corporation Commission filing notices and receipt, LegalShield cancellation replies, Chase Lawyers consultation reply, insurance replies (Blake Insurance Group via Insurify, Risk Specialty Group declined), Bandsintown weekly list, Etsy/Buffer/Reddit/Feedspot digests, Search Console notice, our own Brevo and fan-email test copies, out-of-office replies (Freeman Promotions for Night Ranger, Riff Relevant, The Tivoli), Gunter Ford (Symphony X management) 'thanks for the support', Napalm Records bounce for Nile, Adam Parsons new-address notice",
+        "why": "Not press releases sent to us. No label or PR releases arrived in the last 2 days (holiday week). Business and legal mail is for the back-office tasks, not the press desk."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Heavy Psych Sounds Fest Switzerland 2027, June 11-12, Basel and Martigny (Heavy Psych Sounds, Dec 23)",
+        "why": "Searched again Dec 30: the label's fests page and independent coverage still show earlier editions only. Retry tomorrow; check each band against the music rule first."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds, new album spring 2027 (Dec 22)",
+        "why": "Searched again Dec 30: nothing found beyond the release. Hard-rock leaning: rock corner (social/rock_news.json) only if confirmed."
+      },
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4",
+        "why": "Still unconfirmed. Hard-rock leaning, same rule."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: no stories ran this run."
+    ]
+  },
+  {
     "date": "2026-12-29",
     "run": "midday",
     "stories_added": [],
