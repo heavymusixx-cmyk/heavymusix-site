@@ -1408,7 +1408,11 @@
    {
     "d": "2027-03-03",
     "city": "Nashville, TN",
-    "venue": "The Basement East"
+    "venue": "The Basement East",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-03-05",
@@ -1443,7 +1447,11 @@
    {
     "d": "2027-03-13",
     "city": "Spokane, WA",
-    "venue": "Knitting Factory"
+    "venue": "Knitting Factory",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-03-14",
@@ -1468,17 +1476,29 @@
    {
     "d": "2027-03-19",
     "city": "Santa Ana, CA",
-    "venue": "The Observatory"
+    "venue": "The Observatory",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-03-20",
     "city": "West Hollywood, CA",
-    "venue": "Whisky a Go Go"
+    "venue": "Whisky a Go Go",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-03-21",
     "city": "San Diego, CA",
-    "venue": "House of Blues"
+    "venue": "House of Blues",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-03-23",
@@ -1513,7 +1533,11 @@
    {
     "d": "2027-03-31",
     "city": "Lakewood, OH",
-    "venue": "Mercury Music Lounge"
+    "venue": "Mercury Music Lounge",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-04-02",
@@ -1523,7 +1547,11 @@
    {
     "d": "2027-04-03",
     "city": "New York, NY",
-    "venue": "Gramercy Theatre"
+    "venue": "Gramercy Theatre",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-04-04",
@@ -1533,12 +1561,21 @@
    {
     "d": "2027-04-06",
     "city": "Lititz, PA",
-    "venue": "Mickey's Black Box"
+    "venue": "Mickey's Black Box",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    },
    {
     "d": "2027-04-07",
     "city": "Baltimore, MD",
-    "venue": "Baltimore Soundstage"
+    "venue": "Baltimore Soundstage",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events",
+     "https://baltimore.org/event/nile-and-coroner/"
+    ]
    },
    {
     "d": "2027-04-09",
@@ -1553,7 +1590,11 @@
    {
     "d": "2027-04-11",
     "city": "Leesburg, VA",
-    "venue": "Tally Ho Theater"
+    "venue": "Tally Ho Theater",
+    "src": [
+     "https://blabbermouth.net/news/nile-and-coroner-announce-march-april-2027-usa-co-headlining-tour",
+     "https://www.livenation.com/artist/K8vZ9171mmf/nile-events"
+    ]
    }
   ],
   "tour_checked": "2026-12-25",
@@ -8373,10 +8414,14 @@
    {
     "d": "2027-06-18",
     "city": "Clisson, France",
-    "venue": "Hellfest"
+    "venue": "Hellfest",
+    "src": [
+     "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/93202-hellfest-2027-308-bands-for-the-20th-edition-full-lineup-by-day-and-stage",
+     "https://www.themetalverse.net/hellfest-2027-lineup/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -11605,200 +11650,655 @@
    {
     "d": "2027-02-24",
     "city": "Tokyo, Japan",
-    "venue": "Nippon Budokan"
+    "venue": "Nippon Budokan",
+    "src": [
+     "https://l-tike.com/megadeth-live/",
+     "https://metropolisjapan.com/events/megadeth-tokyo-2027/"
+    ]
    },
    {
     "d": "2027-02-25",
     "city": "Tokyo, Japan",
-    "venue": "Nippon Budokan"
+    "venue": "Nippon Budokan",
+    "src": [
+     "https://l-tike.com/megadeth-live/",
+     "https://metropolisjapan.com/events/megadeth-tokyo-2027/"
+    ]
    },
    {
     "d": "2027-03-09",
     "city": "Belfast, UK",
-    "venue": "The O2 Belfast"
+    "venue": "The O2 Belfast",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-03-11",
     "city": "London, UK",
-    "venue": "OVO Arena Wembley"
+    "venue": "OVO Arena Wembley",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Nottingham, UK",
-    "venue": "Motorpoint Arena"
+    "venue": "Motorpoint Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Manchester, UK",
-    "venue": "Co-op Live"
+    "venue": "Co-op Live",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-15",
     "city": "Cardiff, UK",
-    "venue": "Utilita Arena"
+    "venue": "Utilita Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-16",
     "city": "Glasgow, UK",
-    "venue": "OVO Hydro"
+    "venue": "OVO Hydro",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-18",
     "city": "Birmingham, UK",
-    "venue": "BP Pulse Live"
+    "venue": "BP Pulse Live",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-19",
     "city": "Leeds, UK",
-    "venue": "First Direct Bank Arena"
+    "venue": "First Direct Bank Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-21",
     "city": "Paris, France",
-    "venue": "Zenith Paris - La Villette"
+    "venue": "Zenith Paris - La Villette",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Brussels, Belgium",
-    "venue": "Forest National"
+    "venue": "Forest National",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-24",
     "city": "Amsterdam, Netherlands",
-    "venue": "AFAS Live"
+    "venue": "AFAS Live",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.afaslive.nl/en/agenda/megadeth",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-25",
     "city": "Dusseldorf, Germany",
-    "venue": "Mitsubishi Electric Halle"
+    "venue": "Mitsubishi Electric Halle",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-03-27",
     "city": "Copenhagen, Denmark",
-    "venue": "K.B. Hallen"
+    "venue": "K.B. Hallen",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-03-28",
     "city": "Oslo, Norway",
-    "venue": "Oslo Spektrum"
+    "venue": "Oslo Spektrum",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-03-30",
     "city": "Hamburg, Germany",
-    "venue": "Sporthalle"
+    "venue": "Sporthalle",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-04-01",
     "city": "Berlin, Germany",
-    "venue": "Velodrom"
+    "venue": "Velodrom",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-04-02",
     "city": "Krakow, Poland",
-    "venue": "Tauron Arena"
+    "venue": "Tauron Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-04",
     "city": "Munich, Germany",
-    "venue": "Zenith"
+    "venue": "Zenith",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-04-05",
     "city": "Bern, Switzerland",
-    "venue": "Festhalle Bern"
+    "venue": "Festhalle Bern",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-06",
     "city": "Milan, Italy",
-    "venue": "Unipol Forum"
+    "venue": "Unipol Forum",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-08",
     "city": "Lyon, France",
-    "venue": "Halle Tony Garnier"
+    "venue": "Halle Tony Garnier",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Badalona, Spain",
-    "venue": "Olimpic Arena"
+    "venue": "Olimpic Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-12",
     "city": "Madrid, Spain",
-    "venue": "Movistar Arena"
+    "venue": "Movistar Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-04-13",
     "city": "Lisbon, Portugal",
-    "venue": "Sagres Campo Pequeno"
+    "venue": "Sagres Campo Pequeno",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
+     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+    ]
    },
    {
     "d": "2027-05-14",
     "city": "Albuquerque, NM",
-    "venue": "First Financial Credit Union Amphitheater"
+    "venue": "First Financial Credit Union Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-15",
     "city": "Phoenix, AZ",
-    "venue": "Talking Stick Resort Amphitheatre"
+    "venue": "Talking Stick Resort Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-18",
     "city": "Chula Vista, CA",
-    "venue": "North Island Credit Union Amphitheatre"
+    "venue": "North Island Credit Union Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-19",
     "city": "Inglewood, CA",
-    "venue": "Kia Forum"
+    "venue": "Kia Forum",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-21",
     "city": "Ridgefield, WA",
-    "venue": "Cascades Amphitheater"
+    "venue": "Cascades Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-22",
     "city": "Auburn, WA",
-    "venue": "White River Amphitheatre"
+    "venue": "White River Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-24",
     "city": "West Valley City, UT",
-    "venue": "Utah First Credit Union Amphitheatre"
+    "venue": "Utah First Credit Union Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-26",
     "city": "Morrison, CO",
-    "venue": "Red Rocks Amphitheatre"
+    "venue": "Red Rocks Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-28",
     "city": "Tinley Park, IL",
-    "venue": "Credit Union 1 Amphitheatre"
+    "venue": "Credit Union 1 Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-29",
     "city": "Shakopee, MN",
-    "venue": "Mystic Lake Amphitheater"
+    "venue": "Mystic Lake Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-05-31",
     "city": "Kansas City, MO",
-    "venue": "Morton Amphitheater"
+    "venue": "Morton Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-06-02",
     "city": "Grand Rapids, MI",
-    "venue": "Acrisure Amphitheater"
+    "venue": "Acrisure Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
    },
    {
     "d": "2027-06-04",
     "city": "Clarkston, MI",
-    "venue": "Pine Knob Music Theatre"
+    "venue": "Pine Knob Music Theatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-05",
+    "city": "Cincinnati, OH",
+    "venue": "Riverbend Music Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-07",
+    "city": "Burgettstown, PA",
+    "venue": "The Pavilion at Star Lake",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-08",
+    "city": "Bristow, VA",
+    "venue": "Jiffy Lube Live",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-10",
+    "city": "Toronto, ON",
+    "venue": "RBC Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-12",
+    "city": "Mansfield, MA",
+    "venue": "Xfinity Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-13",
+    "city": "Camden, NJ",
+    "venue": "Freedom Mortgage Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-15",
+    "city": "New York, NY",
+    "venue": "Madison Square Garden",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-17",
+    "city": "Charlotte, NC",
+    "venue": "Truliant Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-18",
+    "city": "Alpharetta, GA",
+    "venue": "Ameris Bank Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-20",
+    "city": "The Woodlands, TX",
+    "venue": "The Cynthia Woods Mitchell Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-22",
+    "city": "Irving, TX",
+    "venue": "The Pavilion at Toyota Music Factory",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-06-23",
+    "city": "Austin, TX",
+    "venue": "Germania Insurance Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-06",
+    "city": "North Little Rock, AR",
+    "venue": "Simmons Bank Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-07",
+    "city": "Biloxi, MS",
+    "venue": "Mississippi Coast Coliseum",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-09",
+    "city": "Nashville, TN",
+    "venue": "Bridgestone Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-11",
+    "city": "Virginia Beach, VA",
+    "venue": "Veterans United Home Loans Amphitheater at Virginia Beach",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-12",
+    "city": "Allentown, PA",
+    "venue": "PPL Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-14",
+    "city": "Laval, QC",
+    "venue": "Place Bell",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-16",
+    "city": "Buffalo, NY",
+    "venue": "KeyBank Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-18",
+    "city": "Toledo, OH",
+    "venue": "Huntington Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-19",
+    "city": "Columbus, OH",
+    "venue": "Schottenstein Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king",
+     "https://www.livenation.com/artist/K8vZ9171G97/megadeth-events"
+    ]
+   },
+   {
+    "d": "2027-09-21",
+    "city": "Milwaukee, WI",
+    "venue": "BMO Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-22",
+    "city": "Fargo, ND",
+    "venue": "Fargodome",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-24",
+    "city": "Lincoln, NE",
+    "venue": "Pinnacle Bank Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-25",
+    "city": "Wichita, KS",
+    "venue": "INTRUST Bank Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-28",
+    "city": "Nampa, ID",
+    "venue": "Ford Idaho Center Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-29",
+    "city": "Missoula, MT",
+    "venue": "Adams Center",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
+   },
+   {
+    "d": "2027-09-30",
+    "city": "Spokane, WA",
+    "venue": "Numerica Veterans Arena",
+    "src": [
+     "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+     "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
+    ]
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-02",
   "official": "https://www.megadeth.com/",
   "official_ok": true,
@@ -12631,130 +13131,230 @@
    {
     "d": "2027-03-20",
     "city": "Lawrence, KS",
-    "venue": "Granada Theater"
+    "venue": "Granada Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-21",
     "city": "St. Louis, MO",
-    "venue": "The Pageant"
+    "venue": "The Pageant",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Chicago, IL",
-    "venue": "Concord Music Hall"
+    "venue": "Concord Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-24",
     "city": "Pontiac, MI",
-    "venue": "The Crofoot Ballroom"
+    "venue": "The Crofoot Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-25",
     "city": "Lakewood, OH",
-    "venue": "The Roxy"
+    "venue": "The Roxy",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-26",
     "city": "Toronto, Canada",
-    "venue": "Danforth Music Hall"
+    "venue": "Danforth Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-28",
     "city": "Boston, MA",
-    "venue": "Big Night Live!"
+    "venue": "Big Night Live!",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-29",
     "city": "Brooklyn, NY",
-    "venue": "Warsaw"
+    "venue": "Warsaw",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-01",
     "city": "Philadelphia, PA",
-    "venue": "Brooklyn Bowl Philadelphia"
+    "venue": "Brooklyn Bowl Philadelphia",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-02",
     "city": "Baltimore, MD",
-    "venue": "Nevermore Hall"
+    "venue": "Nevermore Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-03",
     "city": "Richmond, VA",
-    "venue": "The National"
+    "venue": "The National",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-05",
     "city": "Asheville, NC",
-    "venue": "The Orange Peel"
+    "venue": "The Orange Peel",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-06",
     "city": "Atlanta, GA",
-    "venue": "The Masquerade (Heaven Stage)"
+    "venue": "The Masquerade (Heaven Stage)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-08",
     "city": "New Orleans, LA",
-    "venue": "The Joy Theater"
+    "venue": "The Joy Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-09",
     "city": "Houston, TX",
-    "venue": "White Oak Music Hall (Downstairs)"
+    "venue": "White Oak Music Hall (Downstairs)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Dallas, TX",
-    "venue": "Southside Ballroom"
+    "venue": "Southside Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-11",
     "city": "San Antonio, TX",
-    "venue": "The Aztec Theatre"
+    "venue": "The Aztec Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-13",
     "city": "Mesa, AZ",
-    "venue": "The Nile"
+    "venue": "The Nile",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-15",
     "city": "Los Angeles, CA",
-    "venue": "Hollywood Palladium"
+    "venue": "Hollywood Palladium",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-16",
     "city": "Berkeley, CA",
-    "venue": "The UC Theatre"
+    "venue": "The UC Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-19",
     "city": "Portland, OR",
-    "venue": "Roseland Theater"
+    "venue": "Roseland Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-20",
     "city": "Seattle, WA",
-    "venue": "The Showbox"
+    "venue": "The Showbox",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-22",
     "city": "Boise, ID",
-    "venue": "Treefort Music Hall"
+    "venue": "Treefort Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-23",
     "city": "Salt Lake City, UT",
-    "venue": "Metro Music Hall"
+    "venue": "Metro Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-24",
     "city": "Denver, CO",
-    "venue": "Summit Theater"
+    "venue": "Summit Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://powertripsl.bandcamp.com/",
   "official_ok": true
@@ -14090,10 +14690,14 @@
    {
     "d": "2027-05-15",
     "city": "Milwaukee, WI",
-    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)"
+    "venue": "The Rave/Eagles Club (Milwaukee Metal Fest)",
+    "src": [
+     "https://therave.com/MetalFest",
+     "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement"
+    ]
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://www.protestthehero.ca/",
   "official_ok": true
@@ -19105,150 +19709,266 @@
    {
     "d": "2027-01-14",
     "city": "Frankfurt, Germany",
-    "venue": "Batschkapp"
+    "venue": "Batschkapp",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-15",
     "city": "Cologne, Germany",
-    "venue": "Essigfabrik"
+    "venue": "Essigfabrik",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-16",
     "city": "Bochum, Germany",
-    "venue": "Matrix"
+    "venue": "Matrix",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-17",
     "city": "Berlin, Germany",
-    "venue": "Columbia Theater"
+    "venue": "Columbia Theater",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-18",
     "city": "Hamburg, Germany",
-    "venue": "Grünspan"
+    "venue": "Grünspan",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-20",
     "city": "Copenhagen, Denmark",
-    "venue": "Pumpehuset"
+    "venue": "Pumpehuset",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-21",
     "city": "Stockholm, Sweden",
-    "venue": "Debaser"
+    "venue": "Debaser",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-22",
     "city": "Oslo, Norway",
-    "venue": "John Dee"
+    "venue": "John Dee",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-23",
     "city": "Gothenburg, Sweden",
-    "venue": "Filmstudion"
+    "venue": "Filmstudion",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-24",
     "city": "Hannover, Germany",
-    "venue": "Faust"
+    "venue": "Faust",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-25",
     "city": "Prague, Czech Republic",
-    "venue": "Futurum"
+    "venue": "Futurum",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-26",
     "city": "Krakow, Poland",
-    "venue": "Kwadrat"
+    "venue": "Kwadrat",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-27",
     "city": "Budapest, Hungary",
-    "venue": "Dürer Kert"
+    "venue": "Dürer Kert",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-28",
     "city": "Ljubljana, Slovenia",
-    "venue": "Kino Siska"
+    "venue": "Kino Siska",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-29",
     "city": "Vienna, Austria",
-    "venue": "Flex"
+    "venue": "Flex",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-30",
     "city": "Salzburg, Austria",
-    "venue": "Rockhouse"
+    "venue": "Rockhouse",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Munich, Germany",
-    "venue": "Backstage"
+    "venue": "Backstage",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-02",
     "city": "Paris, France",
-    "venue": "Petit Bain"
+    "venue": "Petit Bain",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-03",
     "city": "Wasquehal, France",
-    "venue": "The Black Lab"
+    "venue": "The Black Lab",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-04",
     "city": "London, UK",
-    "venue": "The Dome"
+    "venue": "The Dome",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-05",
     "city": "Tilburg, Netherlands",
-    "venue": "O13 Next Stage"
+    "venue": "O13 Next Stage",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-06",
     "city": "Drachten, Netherlands",
-    "venue": "Drachten Deathfest"
+    "venue": "Drachten Deathfest",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-08",
     "city": "Nantes, France",
-    "venue": "Le Ferrailleur"
+    "venue": "Le Ferrailleur",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Toulouse, France",
-    "venue": "Le Rex"
+    "venue": "Le Rex",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-10",
     "city": "Fribourg, Switzerland",
-    "venue": "Fri-Son"
+    "venue": "Fri-Son",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-11",
     "city": "Winterthur, Switzerland",
-    "venue": "Gaswerk"
+    "venue": "Gaswerk",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Audincourt, France",
-    "venue": "Le Moloco"
+    "venue": "Le Moloco",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Metz, France",
-    "venue": "Haunting The Chapel"
+    "venue": "Haunting The Chapel",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Karlsruhe, Germany",
-    "venue": "Substage"
+    "venue": "Substage",
+    "src": [
+     "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/",
+     "https://blabbermouth.net/news/the-black-dahlia-murder-announces-2027-european-tour-celebrating-20th-anniversary-of-nocturnal"
+    ]
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-02",
   "official": "https://www.tbdmofficial.com",
   "official_ok": true,
@@ -21515,195 +22235,317 @@
    {
     "d": "2027-01-20",
     "city": "Aschaffenburg, Germany",
-    "venue": "Colos-Saal"
+    "venue": "Colos-Saal",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-21",
     "city": "Utrecht, Netherlands",
-    "venue": "TivoliVredenburg"
+    "venue": "TivoliVredenburg",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-22",
     "city": "Dresden, Germany",
-    "venue": "Club Puschkin"
+    "venue": "Club Puschkin",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-23",
     "city": "Dortmund, Germany",
-    "venue": "Junkyard"
+    "venue": "Junkyard",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-24",
     "city": "Berlin, Germany",
-    "venue": "Lido"
+    "venue": "Lido",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-25",
     "city": "Warsaw, Poland",
-    "venue": "Proxima"
+    "venue": "Proxima",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-26",
     "city": "Ostrava, Czech Republic",
-    "venue": "Barrák Music Club"
+    "venue": "Barrák Music Club",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-27",
     "city": "Vienna, Austria",
-    "venue": "Szene"
+    "venue": "Szene",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-28",
     "city": "Salzburg, Austria",
-    "venue": "Rockhouse"
+    "venue": "Rockhouse",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-29",
     "city": "Frauenfeld, Switzerland",
-    "venue": "Eisenwerk"
+    "venue": "Eisenwerk",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-30",
     "city": "Geneva, Switzerland",
-    "venue": "Usine"
+    "venue": "Usine",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Treviso, Italy",
-    "venue": "New Age"
+    "venue": "New Age",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-01",
     "city": "Rome, Italy",
-    "venue": "Orion"
+    "venue": "Orion",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-02",
     "city": "Milan, Italy",
-    "venue": "Legend Club"
+    "venue": "Legend Club",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-03",
     "city": "Grenoble, France",
-    "venue": "L'Ilyade"
+    "venue": "L'Ilyade",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-04",
     "city": "Montpellier, France",
-    "venue": "Victoire 2"
+    "venue": "Victoire 2",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-05",
     "city": "Barcelona, Spain",
-    "venue": "Wolf"
+    "venue": "Wolf",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-06",
     "city": "Madrid, Spain",
-    "venue": "Revi Live"
+    "venue": "Revi Live",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-07",
     "city": "Seville, Spain",
-    "venue": "Sala Custom"
+    "venue": "Sala Custom",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-08",
     "city": "Lisbon, Portugal",
-    "venue": "República da Música"
+    "venue": "República da Música",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Porto, Portugal",
-    "venue": "Mouco"
+    "venue": "Mouco",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-10",
     "city": "Pamplona, Spain",
-    "venue": "Totem"
+    "venue": "Totem",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-11",
     "city": "Toulouse, France",
-    "venue": "Le Rex"
+    "venue": "Le Rex",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Limoges, France",
+    "venue": "CCO John Lennon",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Angers, France",
-    "venue": "Le Chabada"
+    "venue": "Le Chabada",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Paris, France",
-    "venue": "Petit Bain"
+    "venue": "Petit Bain",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-15",
     "city": "Southampton, UK",
-    "venue": "The Engine Rooms"
+    "venue": "The Engine Rooms",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Birmingham, UK",
-    "venue": "O2 Institute"
+    "venue": "O2 Institute",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Dublin, Ireland",
-    "venue": "Opium"
+    "venue": "Opium",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-18",
     "city": "Glasgow, UK",
-    "venue": "Slay"
+    "venue": "Slay",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Manchester, UK",
-    "venue": "Rebellion"
+    "venue": "Rebellion",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "London, UK",
-    "venue": "The Underworld"
+    "venue": "The Underworld",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-21",
     "city": "Kortrijk, Belgium",
-    "venue": "DVG Club"
+    "venue": "DVG Club",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-22",
     "city": "Nancy, France",
-    "venue": "L'Autre Canal"
+    "venue": "L'Autre Canal",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Leeuwarden, Netherlands",
-    "venue": "Neushoorn"
+    "venue": "Neushoorn",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Hamburg, Germany",
-    "venue": "Uebel & Gefährlich"
+    "venue": "Uebel & Gefährlich",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-25",
     "city": "Trockau, Germany",
-    "venue": "Music Center"
+    "venue": "Music Center",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Lindau, Germany",
-    "venue": "Club Vaudeville"
+    "venue": "Club Vaudeville",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "Munich, Germany",
-    "venue": "Feierwerk"
+    "venue": "Feierwerk",
+    "src": [
+     "https://realmofobscura.com/?p=15612"
+    ]
    }
   ],
-  "tour_checked": "2026-12-25",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://www.realmofobscura.com/",
   "official_ok": true
@@ -22476,160 +23318,313 @@
    {
     "d": "2027-04-29",
     "city": "Boston, MA",
-    "venue": "MGM Music Hall at Fenway"
+    "venue": "MGM Music Hall at Fenway",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-04-30",
     "city": "Atlantic City, NJ",
-    "venue": "Ovation Hall"
+    "venue": "Ovation Hall",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-02",
     "city": "Uncasville, CT",
-    "venue": "Mohegan Sun Arena"
+    "venue": "Mohegan Sun Arena",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-04",
     "city": "Youngstown, OH",
-    "venue": "Covelli Center"
+    "venue": "Covelli Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-05",
     "city": "Johnstown, PA",
-    "venue": "1st Summit Arena"
+    "venue": "1st Summit Arena",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-07",
     "city": "Daytona Beach, FL",
-    "venue": "Welcome to Rockville"
+    "venue": "Welcome to Rockville",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-05-08",
     "city": "Cherokee, NC",
-    "venue": "Harrah's Cherokee Casino Resort Event Center"
+    "venue": "Harrah's Cherokee Casino Resort Event Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-10",
     "city": "St. Louis, MO",
-    "venue": "Saint Louis Music Park"
+    "venue": "Saint Louis Music Park",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-11",
     "city": "Cincinnati, OH",
-    "venue": "PNC Pavilion"
+    "venue": "PNC Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-13",
     "city": "Indianapolis, IN",
-    "venue": "Everwise Amphitheater at White River State Park"
+    "venue": "Everwise Amphitheater at White River State Park",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-15",
     "city": "Charlotte, NC",
-    "venue": "Truliant Amphitheater"
+    "venue": "Truliant Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-16",
     "city": "Ocean City, MD",
-    "venue": "Boardwalk Rock"
+    "venue": "Boardwalk Rock",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-05-18",
     "city": "Pikeville, KY",
-    "venue": "Appalachian Wireless Arena"
+    "venue": "Appalachian Wireless Arena",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-19",
     "city": "Saginaw, MI",
-    "venue": "Dow Events Center"
+    "venue": "Dow Events Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-21",
     "city": "Toledo, OH",
-    "venue": "Huntington Center"
+    "venue": "Huntington Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-23",
     "city": "Moline, IL",
-    "venue": "Vibrant Arena"
+    "venue": "Vibrant Arena",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-25",
     "city": "Waukee, IA",
-    "venue": "Vibrant Music Hall"
+    "venue": "Vibrant Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-27",
     "city": "Salt Lake City, UT",
-    "venue": "Maverick Center"
+    "venue": "Maverik Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-28",
     "city": "Reno, NV",
-    "venue": "Reno Events Center"
+    "venue": "Reno Events Center",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-05-30",
     "city": "Las Vegas, NV",
-    "venue": "Fontainebleau"
+    "venue": "Fontainebleau",
+    "src": [
+     "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
+     "https://metalinjection.net/tour-dates/judas-priest-announces-2027-north-american-tour-with-in-this-moment",
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/"
+    ]
    },
    {
     "d": "2027-06-22",
     "city": "Groningen, Netherlands",
-    "venue": "Martinihal"
+    "venue": "Martinihal",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
+   },
+   {
+    "d": "2027-06-23",
+    "city": "Oslo, Norway",
+    "venue": "Tons of Rock (festival Jun 23-26, day not announced)",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/",
+     "https://ultimateclassicrock.com/judas-priest-2027-concerts/"
+    ]
    },
    {
     "d": "2027-06-24",
     "city": "Copenhagen, Denmark",
-    "venue": "Copenhell"
+    "venue": "Copenhell",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-06-30",
     "city": "Gothenburg, Sweden",
-    "venue": "Gothenburg Burning"
+    "venue": "Gothenburg Burning",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-01",
     "city": "Uppsala, Sweden",
-    "venue": "Botanical Garden"
+    "venue": "Botanical Garden",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
-    "d": "2027-07-03",
+    "d": "2027-07-02",
     "city": "Helsinki, Finland",
-    "venue": "Tuska Festival"
+    "venue": "Tuska Festival (festival Jul 2-4, day not announced)",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/",
+     "https://ultimateclassicrock.com/judas-priest-2027-concerts/"
+    ]
    },
    {
     "d": "2027-07-06",
     "city": "Riga, Latvia",
-    "venue": "Wondersala"
+    "venue": "Wondersala",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-08",
     "city": "Gliwice, Poland",
-    "venue": "PreZero Arena Gliwice"
+    "venue": "PreZero Arena Gliwice",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-10",
     "city": "Sperken, Austria",
-    "venue": "Burg Clam"
+    "venue": "Burg Clam",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-11",
     "city": "Vizovice, Czech Republic",
-    "venue": "Masters of Rock"
+    "venue": "Masters of Rock",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-14",
     "city": "Markopoulo, Greece",
-    "venue": "Release Athens"
+    "venue": "Release Athens",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    },
    {
     "d": "2027-07-17",
     "city": "Istanbul, Turkey",
-    "venue": "KucukCiftlik Park"
+    "venue": "KucukCiftlik Park",
+    "src": [
+     "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
+     "https://ultimateclassicrock.com/judas-priest-extended-2027-tour/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-02",
   "official": "https://judaspriest.com/",
   "official_ok": true,
@@ -24006,155 +25001,276 @@
    {
     "d": "2027-01-22",
     "city": "Leipzig, Germany",
-    "venue": "Hellraiser"
+    "venue": "Hellraiser",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-23",
     "city": "Frankfurt am Main, Germany",
-    "venue": "Batschkapp"
+    "venue": "Batschkapp",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-24",
     "city": "Antwerp, Belgium",
-    "venue": "Trix"
+    "venue": "Trix",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-26",
     "city": "Dublin, Ireland",
-    "venue": "The Academy"
+    "venue": "Olympia Theatre",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds",
+     "https://www.mcd.ie/artists/whitechapel-sylosis"
+    ]
    },
    {
     "d": "2027-01-28",
     "city": "Glasgow, UK",
-    "venue": "SWG3 Galvanizers"
+    "venue": "SWG3 Galvanizers",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-29",
     "city": "London, UK",
-    "venue": "Electric Ballroom"
+    "venue": "Electric Ballroom",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-30",
     "city": "Manchester, UK",
-    "venue": "Manchester Academy 2"
+    "venue": "Manchester Academy 2",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Bristol, UK",
-    "venue": "O2 Academy"
+    "venue": "O2 Academy",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-01",
     "city": "Birmingham, UK",
-    "venue": "XOYO"
+    "venue": "XOYO",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-03",
     "city": "Paris, France",
-    "venue": "Trabendo"
+    "venue": "Trabendo",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-05",
     "city": "Madrid, Spain",
-    "venue": "Sala Lab/Wagon"
+    "venue": "Sala Lab/Wagon",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-06",
     "city": "Barcelona, Spain",
-    "venue": "Razzmatazz 2"
+    "venue": "Razzmatazz 2",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-07",
     "city": "Lyon, France",
-    "venue": "Rayonne"
+    "venue": "Rayonne",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Milan, Italy",
-    "venue": "Magazzini Generali"
+    "venue": "Magazzini Generali",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-10",
     "city": "Pratteln, Switzerland",
-    "venue": "Z7 Konzertfabrik"
+    "venue": "Z7 Konzertfabrik",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Cologne, Germany",
-    "venue": "Live Music Hall"
+    "venue": "Live Music Hall",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Hamburg, Germany",
-    "venue": "Große Freiheit 36"
+    "venue": "Große Freiheit 36",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Utrecht, Netherlands",
-    "venue": "Tivoli Vredenburg - Ronda"
+    "venue": "Tivoli Vredenburg - Ronda",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Prague, Czech Republic",
-    "venue": "Roxy"
+    "venue": "Roxy",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Vienna, Austria",
-    "venue": "Arena"
+    "venue": "Arena",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Munich, Germany",
-    "venue": "Backstage"
+    "venue": "Backstage",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "Berlin, Germany",
-    "venue": "Metropol"
+    "venue": "Metropol",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-21",
     "city": "Copenhagen, Denmark",
-    "venue": "Amager Bio"
+    "venue": "Amager Bio",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Oslo, Norway",
-    "venue": "Rockefeller"
+    "venue": "Rockefeller",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Stockholm, Sweden",
-    "venue": "Fållan"
+    "venue": "Fållan",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Tampere, Finland",
-    "venue": "Tavara-asema"
+    "venue": "Tavara-asema",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "Helsinki, Finland",
-    "venue": "Ääniwalli"
+    "venue": "Ääniwalli",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-02-28",
     "city": "Tallinn, Estonia",
-    "venue": "Helitehas"
+    "venue": "Helitehas",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-03-01",
     "city": "Riga, Latvia",
-    "venue": "Spelet"
+    "venue": "Spelet",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    },
    {
     "d": "2027-03-02",
     "city": "Warsaw, Poland",
-    "venue": "Progresja"
+    "venue": "Progresja",
+    "src": [
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/",
+     "https://blabbermouth.net/news/whitechapel-announces-2027-european-tour-with-sylosis-and-200-stab-wounds"
+    ]
    }
   ],
-  "tour_checked": "2026-12-25",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://whitechapelband.com",
   "official_ok": true
@@ -27300,12 +28416,20 @@
    {
     "d": "2027-07-28",
     "city": "Wacken, Germany",
-    "venue": "Wacken Open Air"
+    "venue": "Wacken Open Air",
+    "src": [
+     "https://metalinjection.net/?p=682503",
+     "https://www.loudersound.com/news/limp-bizkit-killswitch-engage-slash-myles-kennedy-added-wacken-open-air-lineup-2027"
+    ]
    },
    {
     "d": "2027-08-04",
     "city": "Jaromer, Czech Republic",
-    "venue": "Brutal Assault"
+    "venue": "Brutal Assault",
+    "src": [
+     "https://metalinjection.net/?p=682503",
+     "https://brutalassault.cz/en/band/make-them-suffer"
+    ]
    },
    {
     "d": "2027-08-12",
@@ -27313,7 +28437,7 @@
     "venue": "Reload Festival"
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://www.facebook.com/makethemsufferau",
   "official_ok": true
@@ -28213,135 +29337,239 @@
    {
     "d": "2027-03-08",
     "city": "Perth, Australia",
-    "venue": "Astor Theatre"
+    "venue": "Astor Theatre",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-03-10",
     "city": "Adelaide, Australia",
-    "venue": "The Gov"
+    "venue": "The Gov",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Melbourne, Australia",
-    "venue": "Forum"
+    "venue": "Forum",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-03-13",
     "city": "Sydney, Australia",
-    "venue": "Metro Theatre"
+    "venue": "Metro Theatre",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-03-15",
     "city": "Canberra, Australia",
-    "venue": "The Basement"
+    "venue": "The Basement",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-03-17",
     "city": "Brisbane, Australia",
-    "venue": "The Tivoli"
+    "venue": "The Tivoli",
+    "src": [
+     "https://www.destroyalllines.com/tours/periphery",
+     "https://www.thenote.com.au/news/periphery-announce-2027-australian-tour"
+    ]
    },
    {
     "d": "2027-09-29",
     "city": "Copenhagen, Denmark",
-    "venue": "KB Hallen"
+    "venue": "KB Hallen",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-01",
     "city": "Rotterdam, Netherlands",
-    "venue": "RTM Stage Rotterdam Ahoy"
+    "venue": "RTM Stage Rotterdam Ahoy",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-02",
     "city": "Cologne, Germany",
-    "venue": "Palladium"
+    "venue": "Palladium",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-05",
     "city": "Frankfurt, Germany",
-    "venue": "Jahrhunderthalle"
+    "venue": "Jahrhunderthalle",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-06",
     "city": "Esch-sur-Alzette, Luxembourg",
-    "venue": "Rockhal"
+    "venue": "Rockhal",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-07",
     "city": "Hamburg, Germany",
-    "venue": "Inselpark Arena"
+    "venue": "Inselpark Arena",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-09",
     "city": "Berlin, Germany",
-    "venue": "Uber Eats Music Hall"
+    "venue": "Uber Eats Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-10",
     "city": "Warsaw, Poland",
-    "venue": "COS Torwar"
+    "venue": "COS Torwar",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-12",
     "city": "Prague, Czech Republic",
-    "venue": "Forum Karlin"
+    "venue": "Forum Karlin",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-13",
     "city": "Budapest, Hungary",
-    "venue": "Barba Negra"
+    "venue": "Barba Negra",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-14",
     "city": "Vienna, Austria",
-    "venue": "Gasometer"
+    "venue": "Gasometer",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-16",
     "city": "Munich, Germany",
-    "venue": "Zenith"
+    "venue": "Zenith",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-17",
     "city": "Padova, Italy",
-    "venue": "Gran Teatro Geox"
+    "venue": "Gran Teatro Geox",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-19",
     "city": "Lyon, France",
-    "venue": "Halle Tony Garnier"
+    "venue": "Halle Tony Garnier",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-21",
     "city": "Madrid, Spain",
-    "venue": "Palacio Vistalegre"
+    "venue": "Palacio Vistalegre",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-22",
     "city": "Lisbon, Portugal",
-    "venue": "Sagres Campo Pequeno"
+    "venue": "Sagres Campo Pequeno",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-24",
     "city": "Paris, France",
-    "venue": "La Seine Musicale"
+    "venue": "La Seine Musicale",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-27",
     "city": "Dublin, Ireland",
-    "venue": "3Arena"
+    "venue": "3Arena",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-29",
     "city": "Manchester, UK",
-    "venue": "Aviva Studios"
+    "venue": "Aviva Studios",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    },
    {
     "d": "2027-10-30",
     "city": "London, UK",
-    "venue": "OVO Arena Wembley"
+    "venue": "OVO Arena Wembley",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "official": "https://periphery.net/",
   "official_ok": true
  },
@@ -31276,130 +32504,230 @@
    {
     "d": "2027-03-20",
     "city": "Lawrence, KS",
-    "venue": "Granada Theater"
+    "venue": "Granada Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-21",
     "city": "St. Louis, MO",
-    "venue": "The Pageant"
+    "venue": "The Pageant",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Chicago, IL",
-    "venue": "Concord Music Hall"
+    "venue": "Concord Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-24",
     "city": "Pontiac, MI",
-    "venue": "The Crofoot Ballroom"
+    "venue": "The Crofoot Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-25",
     "city": "Lakewood, OH",
-    "venue": "The Roxy"
+    "venue": "The Roxy",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-26",
     "city": "Toronto, Canada",
-    "venue": "Danforth Music Hall"
+    "venue": "Danforth Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-28",
     "city": "Boston, MA",
-    "venue": "Big Night Live!"
+    "venue": "Big Night Live!",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-03-29",
     "city": "Brooklyn, NY",
-    "venue": "Warsaw"
+    "venue": "Warsaw",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-01",
     "city": "Philadelphia, PA",
-    "venue": "Brooklyn Bowl Philadelphia"
+    "venue": "Brooklyn Bowl Philadelphia",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-02",
     "city": "Baltimore, MD",
-    "venue": "Nevermore Hall"
+    "venue": "Nevermore Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-03",
     "city": "Richmond, VA",
-    "venue": "The National"
+    "venue": "The National",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-05",
     "city": "Asheville, NC",
-    "venue": "The Orange Peel"
+    "venue": "The Orange Peel",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-06",
     "city": "Atlanta, GA",
-    "venue": "The Masquerade (Heaven Stage)"
+    "venue": "The Masquerade (Heaven Stage)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-08",
     "city": "New Orleans, LA",
-    "venue": "The Joy Theater"
+    "venue": "The Joy Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-09",
     "city": "Houston, TX",
-    "venue": "White Oak Music Hall (Downstairs)"
+    "venue": "White Oak Music Hall (Downstairs)",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Dallas, TX",
-    "venue": "Southside Ballroom"
+    "venue": "Southside Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-11",
     "city": "San Antonio, TX",
-    "venue": "The Aztec Theatre"
+    "venue": "The Aztec Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-13",
     "city": "Mesa, AZ",
-    "venue": "The Nile"
+    "venue": "The Nile",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-15",
     "city": "Los Angeles, CA",
-    "venue": "Hollywood Palladium"
+    "venue": "Hollywood Palladium",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-16",
     "city": "Berkeley, CA",
-    "venue": "The UC Theatre"
+    "venue": "The UC Theatre",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-19",
     "city": "Portland, OR",
-    "venue": "Roseland Theater"
+    "venue": "Roseland Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-20",
     "city": "Seattle, WA",
-    "venue": "The Showbox"
+    "venue": "The Showbox",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-22",
     "city": "Boise, ID",
-    "venue": "Treefort Music Hall"
+    "venue": "Treefort Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-23",
     "city": "Salt Lake City, UT",
-    "venue": "Metro Music Hall"
+    "venue": "Metro Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    },
    {
     "d": "2027-04-24",
     "city": "Denver, CO",
-    "venue": "Summit Theater"
+    "venue": "Summit Theater",
+    "src": [
+     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-08"
  },
@@ -33977,32 +35305,57 @@
    {
     "d": "2027-03-15",
     "city": "Brussels, Belgium",
-    "venue": "Forest National"
+    "venue": "Forest National",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://www.livenation.be/event/ice-nine-kills-2027-march-in-silence-tour-brussels-tickets-edp1678461"
+    ]
    },
    {
     "d": "2027-03-17",
     "city": "Gliwice, Poland",
-    "venue": "Arena Gliwice"
+    "venue": "Arena Gliwice",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://www.ebilet.pl/now/ice-nine-kills-szykuje-powrot-do-polski-nadchodzi-march-in-silence-tour-2027/"
+    ]
    },
    {
     "d": "2027-03-18",
     "city": "Vienna, Austria",
-    "venue": "Wiener Stadthalle"
+    "venue": "Wiener Stadthalle",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://www.impericon.com/blogs/magazine/ice-nine-kills-european-tour-dates-announced-for-2027",
+     "https://www.barracudamusic.at/72356/"
+    ]
    },
    {
     "d": "2027-03-20",
     "city": "Munich, Germany",
-    "venue": "Zenith"
+    "venue": "Zenith",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://www.impericon.com/blogs/magazine/ice-nine-kills-european-tour-dates-announced-for-2027"
+    ]
    },
    {
     "d": "2027-03-22",
     "city": "Düsseldorf, Germany",
-    "venue": "Mitsubishi Electric Halle"
+    "venue": "Mitsubishi Electric Halle",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://www.impericon.com/blogs/magazine/ice-nine-kills-european-tour-dates-announced-for-2027"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Esch-sur-Alzette, Luxembourg",
-    "venue": "Rockhal"
+    "venue": "Rockhal",
+    "src": [
+     "https://chaoszine.net/ice-nine-kills-reveal-headlining-european-tour-in-2027/",
+     "https://rockhal.lu/shows/ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-03-26",
@@ -34012,155 +35365,305 @@
    {
     "d": "2027-05-11",
     "city": "Biloxi, MS",
-    "venue": "Mississippi Coast Coliseum"
+    "venue": "Mississippi Coast Coliseum",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-13",
     "city": "Alpharetta, GA",
-    "venue": "Ameris Bank Amphitheatre"
+    "venue": "Ameris Bank Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-15",
     "city": "Tampa, FL",
-    "venue": "MIDFLORIDA Credit Union Amphitheatre"
+    "venue": "MIDFLORIDA Credit Union Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-16",
     "city": "Miami, FL",
-    "venue": "FPL Solar Amphitheatre"
+    "venue": "FPL Solar Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-18",
     "city": "Charlotte, NC",
-    "venue": "Truliant Amphitheater"
+    "venue": "Truliant Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-19",
     "city": "Baltimore, MD",
-    "venue": "The Paramount Baltimore"
+    "venue": "The Paramount Baltimore",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-21",
     "city": "Brooklyn, NY",
-    "venue": "Barclays Center"
+    "venue": "Barclays Center",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-22",
     "city": "Uncasville, CT",
-    "venue": "Mohegan Sun Arena"
+    "venue": "Mohegan Sun Arena",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-24",
     "city": "Pittsburgh, PA",
-    "venue": "Citizens Live at The Wylie"
+    "venue": "Citizens Live at The Wylie",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-26",
     "city": "Indianapolis, IN",
-    "venue": "Everwise Amphitheater at White River State Park"
+    "venue": "Everwise Amphitheater at White River State Park",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-27",
     "city": "Milwaukee, WI",
-    "venue": "BMO Pavilion"
+    "venue": "BMO Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-29",
     "city": "Cincinnati, OH",
-    "venue": "Riverbend Music Center"
+    "venue": "Riverbend Music Center",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-05-30",
     "city": "Clarkston, MI",
-    "venue": "Pine Knob Music Theatre"
+    "venue": "Pine Knob Music Theatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-02",
     "city": "Boston, MA",
-    "venue": "Leader Bank Pavilion"
+    "venue": "Leader Bank Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-03",
     "city": "Camden, NJ",
-    "venue": "Freedom Mortgage Pavilion"
+    "venue": "Freedom Mortgage Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-05",
     "city": "Scranton, PA",
-    "venue": "The Pavilion at Montage Mountain"
+    "venue": "The Pavilion at Montage Mountain",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-06",
     "city": "Cuyahoga Falls, OH",
-    "venue": "Blossom Music Center"
+    "venue": "Blossom Music Center",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-08",
     "city": "Chicago, IL",
-    "venue": "The Pavilion at Northerly Island"
+    "venue": "The Pavilion at Northerly Island",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-09",
     "city": "St. Louis, MO",
-    "venue": "Saint Louis Music Park"
+    "venue": "Saint Louis Music Park",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-12",
     "city": "Austin, TX",
-    "venue": "Moody Center"
+    "venue": "Moody Center",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-13",
     "city": "The Woodlands, TX",
-    "venue": "The Cynthia Woods Mitchell Pavilion"
+    "venue": "The Cynthia Woods Mitchell Pavilion",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-15",
     "city": "Albuquerque, NM",
-    "venue": "First Financial Credit Union Amphitheater"
+    "venue": "First Financial Credit Union Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-16",
     "city": "Phoenix, AZ",
-    "venue": "Talking Stick Resort Amphitheatre"
+    "venue": "Talking Stick Resort Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-18",
     "city": "Ontario, CA",
-    "venue": "Toyota Arena"
+    "venue": "Toyota Arena",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-19",
     "city": "Las Vegas, NV",
-    "venue": "PH Live at Planet Hollywood Resort & Casino"
+    "venue": "PH Live at Planet Hollywood Resort & Casino",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-21",
     "city": "Morrison, CO",
-    "venue": "Red Rocks Amphitheatre"
+    "venue": "Red Rocks Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-22",
     "city": "West Valley City, UT",
-    "venue": "Utah First Credit Union Amphitheatre"
+    "venue": "Utah First Credit Union Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-24",
     "city": "Sacramento, CA",
-    "venue": "Golden 1 Center"
+    "venue": "Golden 1 Center",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-26",
     "city": "Ridgefield, WA",
-    "venue": "Cascades Amphitheater"
+    "venue": "Cascades Amphitheater",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    },
    {
     "d": "2027-06-27",
     "city": "Auburn, WA",
-    "venue": "White River Amphitheatre"
+    "venue": "White River Amphitheatre",
+    "src": [
+     "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+     "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills",
+     "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-03",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-03",
   "official": "https://iceninekills.com/",
   "official_ok": true
@@ -36866,170 +38369,312 @@
    {
     "d": "2027-01-27",
     "city": "Perth, Australia",
-    "venue": "The Astor"
+    "venue": "The Astor",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Adelaide, Australia",
+    "venue": "Froth & Fury Fest, Adelaide Showground",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/",
+     "https://www.thenote.com.au/news/froth-fury-fest-2027-lineup"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Melbourne, Australia",
-    "venue": "The Forum"
+    "venue": "The Forum",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
    },
    {
     "d": "2027-02-02",
     "city": "Canberra, Australia",
-    "venue": "UC Hub"
+    "venue": "UC Hub",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
    },
    {
     "d": "2027-02-05",
     "city": "Sydney, Australia",
-    "venue": "Roundhouse"
+    "venue": "Roundhouse",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
    },
    {
     "d": "2027-02-06",
     "city": "Brisbane, Australia",
-    "venue": "The Tivoli"
+    "venue": "The Tivoli",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
    },
    {
     "d": "2027-02-07",
     "city": "Townsville, Australia",
-    "venue": "The Warehouse"
+    "venue": "The Warehouse",
+    "src": [
+     "https://musicfeeds.com.au/?p=574958",
+     "https://mixdownmag.com.au/features/australia-is-one-of-the-best-places-for-heavy-music-paleface-swiss-are-ready-for-their-return/"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Auckland, New Zealand",
-    "venue": "Powerstation"
+    "venue": "Powerstation",
+    "src": [
+     "https://www.powerstation.net.nz/shows/paleface-swiss-feb-2027",
+     "https://www.aucklandnz.com/events/all-events/paleface-swiss"
+    ]
    },
    {
     "d": "2027-03-29",
     "city": "Dublin, Ireland",
-    "venue": "3Arena"
+    "venue": "3Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-03-31",
     "city": "Glasgow, UK",
-    "venue": "OVO Hydro"
+    "venue": "OVO Hydro",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-02",
     "city": "Manchester, UK",
-    "venue": "Co-op Live"
+    "venue": "Co-op Live",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-03",
     "city": "London, UK",
-    "venue": "Alexandra Palace"
+    "venue": "Alexandra Palace",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-04",
     "city": "Cardiff, UK",
-    "venue": "Utilita Arena Cardiff"
+    "venue": "Utilita Arena Cardiff",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-06",
     "city": "Brussels, Belgium",
-    "venue": "Lotto Arena"
+    "venue": "Lotto Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-07",
     "city": "Paris, France",
-    "venue": "Zénith"
+    "venue": "Zénith",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-09",
     "city": "Hamburg, Germany",
-    "venue": "Sporthalle"
+    "venue": "Sporthalle",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Dresden, Germany",
-    "venue": "Messe Dresden"
+    "venue": "Messe Dresden",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-11",
     "city": "Berlin, Germany",
-    "venue": "Velodrom"
+    "venue": "Velodrom",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-13",
     "city": "Esch-sur-Alzette, Luxembourg",
-    "venue": "Rockhal"
+    "venue": "Rockhal",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-14",
     "city": "Bern, Switzerland",
-    "venue": "Festhalle"
+    "venue": "Festhalle",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-16",
     "city": "Frankfurt, Germany",
-    "venue": "Festhalle"
+    "venue": "Festhalle",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-17",
     "city": "Düsseldorf, Germany",
-    "venue": "PSD Bank Dome"
+    "venue": "PSD Bank Dome",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-18",
     "city": "Amsterdam, Netherlands",
-    "venue": "AFAS Live"
+    "venue": "AFAS Live",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-20",
     "city": "Prague, Czech Republic",
-    "venue": "O2 Universum"
+    "venue": "O2 Universum",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-21",
     "city": "Vienna, Austria",
-    "venue": "Stadthalle"
+    "venue": "Stadthalle",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-23",
     "city": "Stuttgart, Germany",
-    "venue": "Schleyer-Halle"
+    "venue": "Schleyer-Halle",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-24",
     "city": "Munich, Germany",
-    "venue": "Zenith"
+    "venue": "Zenith",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-25",
     "city": "Bamberg, Germany",
-    "venue": "Brose Arena"
+    "venue": "Brose Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-27",
     "city": "Copenhagen, Denmark",
-    "venue": "K.B. Hallen"
+    "venue": "K.B. Hallen",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-04-29",
     "city": "Oslo, Norway",
-    "venue": "Spektrum"
+    "venue": "Spektrum",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-05-01",
     "city": "Stockholm, Sweden",
-    "venue": "Avicii Arena"
+    "venue": "Avicii Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-05-03",
     "city": "Tampere, Finland",
-    "venue": "Nokia Arena"
+    "venue": "Nokia Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-05-05",
     "city": "Riga, Latvia",
-    "venue": "Xiaomi Arena"
+    "venue": "Xiaomi Arena",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    },
    {
     "d": "2027-05-07",
     "city": "Katowice, Poland",
-    "venue": "Spodek"
+    "venue": "Spodek",
+    "src": [
+     "https://metalinjection.net/tour-dates/in-flames-and-trivium-announce-2027-uk-european-tour-with-paleface-swiss-vola",
+     "https://www.loudersound.com/news/trivium-in-flames-announce-european-uk-co-headline-tour-paleface-swiss-vola-2026"
+    ]
    }
   ],
-  "tour_checked": "2026-12-20",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-08",
   "official_tried": "2026-12-08"
  },
@@ -42573,7 +44218,11 @@
    {
     "d": "2027-06-20",
     "city": "Clisson, France",
-    "venue": "Hellfest"
+    "venue": "Hellfest",
+    "src": [
+     "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/93202-hellfest-2027-308-bands-for-the-20th-edition-full-lineup-by-day-and-stage",
+     "https://www.themetalverse.net/hellfest-2027-lineup/"
+    ]
    }
   ],
   "albums": [
@@ -42721,7 +44370,7 @@
    }
   ],
   "country_checked": "2026-12-17",
-  "tour_checked": "2026-12-18"
+  "tour_checked": "2026-12-29"
  },
  "nervosa": {
   "name": "NERVOSA",
@@ -43166,80 +44815,150 @@
    {
     "d": "2027-01-07",
     "city": "New York, NY",
-    "venue": "Irving Plaza"
+    "venue": "Irving Plaza",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-08",
     "city": "Boston, MA",
-    "venue": "Paradise Rock Club"
+    "venue": "Paradise Rock Club",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-09",
     "city": "Montreal, QC",
-    "venue": "Théâtre Beanfield"
+    "venue": "Théâtre Beanfield",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-10",
     "city": "Toronto, ON",
-    "venue": "The Concert Hall"
+    "venue": "The Concert Hall",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events",
+     "https://www.livenation.com/artist/K8vZ9172wd7/entheos-events"
+    ]
    },
    {
     "d": "2027-01-12",
     "city": "Baltimore, MD",
-    "venue": "Baltimore Soundstage"
+    "venue": "Baltimore Soundstage",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-13",
     "city": "Charlotte, NC",
-    "venue": "The Underground"
+    "venue": "The Underground",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
+   },
+   {
+    "d": "2027-01-15",
+    "city": "Atlanta, GA",
+    "venue": "Buckhead Theatre",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-18",
     "city": "Houston, TX",
-    "venue": "House of Blues"
+    "venue": "House of Blues",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-19",
     "city": "Dallas, TX",
-    "venue": "The Echo Lounge & Music Hall"
+    "venue": "The Echo Lounge & Music Hall",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-20",
     "city": "San Antonio, TX",
-    "venue": "Aztec Theatre"
+    "venue": "Aztec Theatre",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-22",
     "city": "Mesa, AZ",
-    "venue": "Nile Theater"
+    "venue": "Nile Theater",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-23",
     "city": "Los Angeles, CA",
-    "venue": "The Belasco"
+    "venue": "The Belasco",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-24",
     "city": "San Francisco, CA",
-    "venue": "The Fillmore"
+    "venue": "The Fillmore",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-27",
     "city": "Seattle, WA",
-    "venue": "Neptune Theatre"
+    "venue": "Neptune Theatre",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-29",
     "city": "Salt Lake City, UT",
-    "venue": "The Depot"
+    "venue": "The Depot",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Denver, CO",
-    "venue": "Summit Music Hall"
+    "venue": "Summit Music Hall",
+    "src": [
+     "https://metalinjection.net/?p=682668",
+     "https://www.livenation.com/artist/K8vZ917GOVf/tesseract-events"
+    ]
    }
   ],
-  "tour_checked": "2026-12-18",
+  "tour_checked": "2026-12-29",
   "official": "https://www.facebook.com/entheosband",
   "official_ok": true,
   "ig": "entheosofficial",
@@ -43572,10 +45291,14 @@
    {
     "d": "2027-04-10",
     "city": "Philadelphia, PA",
-    "venue": "Decibel Metal & Beer Fest"
+    "venue": "Decibel Metal & Beer Fest",
+    "src": [
+     "https://decibelmagazine.com/events/metalandbeerfest",
+     "https://blabbermouth.net/news/nevermore-solitude-aeturnus-agalloch-others-confirmed-for-2027-decibel-magazine-metal-beer-fest-philly"
+    ]
    }
   ],
-  "tour_checked": "2026-12-19",
+  "tour_checked": "2026-12-29",
   "official_tried": "2026-12-19",
   "ig_tried": "2026-12-29"
  },
@@ -46728,14 +48451,58 @@
     "venue": "Club Puschkin"
    },
    {
+    "d": "2027-02-05",
+    "city": "Barcelona, Spain",
+    "venue": "Wolf",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.madnesslive.es/en/pagina/362-shred-fest-nos-trae-a-obscura-y-pestilence-en-2027"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Madrid, Spain",
+    "venue": "Revi Live",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.madnesslive.es/en/pagina/362-shred-fest-nos-trae-a-obscura-y-pestilence-en-2027"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Seville, Spain",
+    "venue": "Sala Custom",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.madnesslive.es/en/pagina/362-shred-fest-nos-trae-a-obscura-y-pestilence-en-2027"
+    ]
+   },
+   {
     "d": "2027-02-08",
     "city": "Lisbon, Portugal",
-    "venue": "República da Música"
+    "venue": "República da Música",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.theblackplanet.org/shred-fest-2027-portugal/"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Porto, Portugal",
-    "venue": "Mouco"
+    "venue": "Mouco",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.theblackplanet.org/shred-fest-2027-portugal/"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Pamplona, Spain",
+    "venue": "Totem",
+    "src": [
+     "https://realmofobscura.com/?p=15612",
+     "https://www.madnesslive.es/en/pagina/362-shred-fest-nos-trae-a-obscura-y-pestilence-en-2027"
+    ]
    },
    {
     "d": "2027-02-27",
@@ -46743,7 +48510,7 @@
     "venue": "Feierwerk"
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-24",
   "official_tried": "2026-12-24"
  },
@@ -46925,155 +48692,294 @@
    {
     "d": "2027-01-22",
     "city": "Leipzig, Germany",
-    "venue": "Hellraiser"
+    "venue": "Hellraiser",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-01-23",
     "city": "Frankfurt, Germany",
-    "venue": "Batschkapp"
+    "venue": "Batschkapp",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-01-24",
     "city": "Antwerp, Belgium",
-    "venue": "Trix"
+    "venue": "Trix",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-01-26",
     "city": "Dublin, Ireland",
-    "venue": "The Academy"
+    "venue": "Olympia Theatre",
+    "src": [
+     "https://www.mcd.ie/artists/whitechapel-sylosis",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1"
+    ]
    },
    {
     "d": "2027-01-28",
     "city": "Glasgow, UK",
-    "venue": "SWG3 Galvanizers"
+    "venue": "SWG3 Galvanizers",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1"
+    ]
    },
    {
     "d": "2027-01-29",
     "city": "London, UK",
-    "venue": "Electric Ballroom"
+    "venue": "Electric Ballroom",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1"
+    ]
    },
    {
     "d": "2027-01-30",
     "city": "Manchester, UK",
-    "venue": "O2 Ritz"
+    "venue": "O2 Ritz",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1",
+     "https://www.livenation.co.uk/event/sylosis-and-whitechapel-manchester-tickets-edp1658109"
+    ]
    },
    {
     "d": "2027-01-31",
     "city": "Bristol, UK",
-    "venue": "O2 Academy"
+    "venue": "O2 Academy",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1"
+    ]
    },
    {
     "d": "2027-02-01",
     "city": "Birmingham, UK",
-    "venue": "XOYO"
+    "venue": "XOYO",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1"
+    ]
    },
    {
     "d": "2027-02-03",
     "city": "Paris, France",
-    "venue": "Trabendo"
+    "venue": "Trabendo",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-05",
     "city": "Madrid, Spain",
-    "venue": "Sala Lab/Wagon"
+    "venue": "Sala Lab/Wagon",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-06",
     "city": "Barcelona, Spain",
-    "venue": "Razzmatazz 2"
+    "venue": "Razzmatazz 2",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-07",
     "city": "Lyon, France",
-    "venue": "Rayonne"
+    "venue": "Rayonne",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-09",
     "city": "Milan, Italy",
-    "venue": "Magazzini Generali"
+    "venue": "Magazzini Generali",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-10",
     "city": "Pratteln, Switzerland",
-    "venue": "Z7 Konzertfabrik"
+    "venue": "Z7 Konzertfabrik",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-12",
     "city": "Cologne, Germany",
-    "venue": "Live Music Hall"
+    "venue": "Live Music Hall",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-13",
     "city": "Hamburg, Germany",
-    "venue": "Große Freiheit 36"
+    "venue": "Große Freiheit 36",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Utrecht, Netherlands",
-    "venue": "TivoliVredenburg Ronda"
+    "venue": "TivoliVredenburg Ronda",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Prague, Czech Republic",
-    "venue": "Roxy"
+    "venue": "Roxy",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Vienna, Austria",
-    "venue": "Arena"
+    "venue": "Arena",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Munich, Germany",
-    "venue": "Backstage"
+    "venue": "Backstage",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "Berlin, Germany",
-    "venue": "Metropol"
+    "venue": "Metropol",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-21",
     "city": "Copenhagen, Denmark",
-    "venue": "Amager Bio"
+    "venue": "Amager Bio",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Oslo, Norway",
-    "venue": "Rockefeller"
+    "venue": "Rockefeller",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Stockholm, Sweden",
-    "venue": "Fållan"
+    "venue": "Fållan",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-26",
     "city": "Tampere, Finland",
-    "venue": "Tavara-asema"
+    "venue": "Tavara-asema",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "Helsinki, Finland",
-    "venue": "Ääniwalli"
+    "venue": "Ääniwalli",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-02-28",
     "city": "Tallinn, Estonia",
-    "venue": "Helitehas"
+    "venue": "Helitehas",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-03-01",
     "city": "Riga, Latvia",
-    "venue": "Spelet"
+    "venue": "Spelet",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
    },
    {
     "d": "2027-03-02",
     "city": "Warsaw, Poland",
-    "venue": "Progresja"
+    "venue": "Progresja",
+    "src": [
+     "https://www.nuclearblast.com/blogs/news/sylosis-announce-co-headline-uk-ireland-tour-dates-with-whitechapel",
+     "https://www.metalblade.com/us/news/whitechapel-announces-european-headline-tour-for-early-2027/"
+    ]
+   },
+   {
+    "d": "2027-05-06",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome To Rockville, Daytona International Speedway (festival May 6-9, day not announced)",
+    "src": [
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1",
+     "https://www.clickorlando.com/news/local/2026/10/29/welcome-to-rockville-2027-announces-full-lineup-major-festival-upgrades/"
+    ]
+   },
+   {
+    "d": "2027-05-13",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple, Historic Crew Stadium (festival May 13-16, day not announced)",
+    "src": [
+     "https://www.ticketmaster.co.uk/sylosis-tickets/artist/1615503?page=1",
+     "https://loudwire.com/2027-sonic-temple-lineup/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-24",
   "official_tried": "2026-12-24"
  },
@@ -47575,7 +49481,12 @@
    {
     "d": "2027-08-05",
     "city": "Walton-on-Trent, UK",
-    "venue": "Catton Park (Bloodstock Open Air)"
+    "venue": "Catton Park (Bloodstock Open Air)",
+    "src": [
+     "https://blabbermouth.net/news/mercyful-fate-electric-callboy-and-motionless-in-white-to-headline-2027-edition-of-u-k-s-bloodstock",
+     "https://www.metaltalk.net/bloodstock-2027-headliners-mercyful-fate-electric-callboy-and-motionless-in-white-lead-27-band-reveal.php",
+     "https://distortedsoundmag.com/bloodstock-festival-announce-27-bands-for-2027/"
+    ]
    },
    {
     "d": "2027-08-12",
@@ -47588,7 +49499,7 @@
     "venue": "IJssportcentrum (Dynamo Metalfest)"
    }
   ],
-  "tour_checked": "2026-12-24",
+  "tour_checked": "2026-12-29",
   "country_checked": "2026-12-24",
   "official": "https://www.facebook.com/fulciband",
   "official_ok": true
@@ -50229,80 +52140,167 @@
    {
     "d": "2027-05-29",
     "city": "Leeds, UK",
-    "venue": "Slam Dunk Festival"
+    "venue": "Slam Dunk Festival",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-05-30",
     "city": "Hatfield, UK",
-    "venue": "Slam Dunk Festival"
+    "venue": "Slam Dunk Festival",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-01",
     "city": "Wiesbaden, Germany",
-    "venue": "Schlachthof"
+    "venue": "Schlachthof",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-02",
     "city": "Hradec Králové, Czech Republic",
-    "venue": "Rock for People"
+    "venue": "Rock for People",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-04",
     "city": "Nürburg, Germany",
-    "venue": "Rock am Ring"
+    "venue": "Rock am Ring",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-05",
     "city": "Maastricht, Netherlands",
-    "venue": "South of Heaven"
+    "venue": "South of Heaven",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-06",
     "city": "Nuremberg, Germany",
-    "venue": "Rock im Park"
+    "venue": "Rock im Park",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-08",
     "city": "Aarhus, Denmark",
-    "venue": "Train"
+    "venue": "Train",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-09",
     "city": "Sölvesborg, Sweden",
-    "venue": "Sweden Rock Festival"
+    "venue": "Sweden Rock Festival",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-11",
     "city": "Gdańsk, Poland",
-    "venue": "Mystic Festival"
+    "venue": "Mystic Festival",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-12",
     "city": "Nickelsdorf, Austria",
-    "venue": "Nova Rock"
+    "venue": "Nova Rock",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-13",
     "city": "Munich, Germany",
-    "venue": "Kesselhaus"
+    "venue": "Kesselhaus",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
+   },
+   {
+    "d": "2027-06-15",
+    "city": "Aarau, Switzerland",
+    "venue": "KIFF",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-17",
     "city": "Dessel, Belgium",
-    "venue": "Graspop Metal Meeting"
+    "venue": "Graspop Metal Meeting",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-06-18",
     "city": "Clisson, France",
-    "venue": "Hellfest"
+    "venue": "Hellfest",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
+   },
+   {
+    "d": "2027-07-24",
+    "city": "Athens, Greece",
+    "venue": "Release Athens",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
+   },
+   {
+    "d": "2027-07-25",
+    "city": "Plovdiv, Bulgaria",
+    "venue": "Hills of Rock",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    },
    {
     "d": "2027-07-31",
     "city": "Wacken, Germany",
-    "venue": "Wacken Open Air"
+    "venue": "Wacken Open Air",
+    "src": [
+     "https://www.themusicuniverse.com/killswitch-engage-announces-2027-european-tour-dates/",
+     "https://www.rttnews.com/3724769/killswitch-engage-announce-2027-european-tour-dates.aspx"
+    ]
    }
   ],
-  "tour_checked": "2026-12-25",
+  "tour_checked": "2026-12-29",
   "official": "https://www.killswitchengage.com",
   "official_ok": true
  },
@@ -53183,145 +55181,279 @@
    {
     "d": "2027-02-13",
     "city": "Wolverhampton, UK",
-    "venue": "Civic Hall"
+    "venue": "Civic Hall",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-14",
     "city": "Glasgow, UK",
-    "venue": "O2 Academy"
+    "venue": "O2 Academy",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-16",
     "city": "Belfast, UK",
-    "venue": "Telegraph Building"
+    "venue": "Telegraph Building",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-17",
     "city": "Dublin, Ireland",
-    "venue": "3Olympia Theatre"
+    "venue": "3Olympia Theatre",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-19",
     "city": "Manchester, UK",
-    "venue": "O2 Apollo"
+    "venue": "O2 Apollo",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-20",
     "city": "Newcastle, UK",
-    "venue": "O2 City Hall"
+    "venue": "O2 City Hall",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-21",
     "city": "Sheffield, UK",
-    "venue": "City Hall"
+    "venue": "City Hall",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-23",
     "city": "Cardiff, UK",
-    "venue": "The Great Hall"
+    "venue": "The Great Hall",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-24",
     "city": "Bristol, UK",
-    "venue": "Beacon"
+    "venue": "Beacon",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-25",
     "city": "Southampton, UK",
-    "venue": "O2 Guildhall"
+    "venue": "O2 Guildhall",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-02-27",
     "city": "London, UK",
-    "venue": "Eventim Apollo"
+    "venue": "Eventim Apollo",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-2027-gods-of-thunder-u-k-and-ireland-tour",
+     "https://www.kerrang.com/saxon-announce-gods-of-thunder-uk-and-ireland-dates-castles-and-eagles",
+     "https://www.stereoboard.com/content/view/251931/9",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-01",
     "city": "Brussels, Belgium",
-    "venue": "Ancienne Belgique"
+    "venue": "Ancienne Belgique",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-03",
     "city": "Hamburg, Germany",
-    "venue": "Grosse Freiheit 36"
+    "venue": "Grosse Freiheit 36",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-05",
     "city": "Copenhagen, Denmark",
-    "venue": "Amager Bio"
+    "venue": "Amager Bio",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-06",
     "city": "Helsinki, Finland",
-    "venue": "House of Culture"
+    "venue": "House of Culture",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-08",
     "city": "Oslo, Norway",
-    "venue": "Sentrum Scene"
+    "venue": "Sentrum Scene",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-10",
     "city": "Erfurt, Germany",
-    "venue": "Central Club"
+    "venue": "Central Club",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-11",
     "city": "Prague, Czech Republic",
-    "venue": "Archa+"
+    "venue": "Archa+",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-12",
     "city": "Budapest, Hungary",
-    "venue": "Barba Negra"
+    "venue": "Barba Negra",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-14",
     "city": "Nuremberg, Germany",
-    "venue": "Löwensaal"
+    "venue": "Löwensaal",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-16",
     "city": "Stuttgart, Germany",
-    "venue": "Im Wizemann"
+    "venue": "Im Wizemann",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-17",
     "city": "Zurich, Switzerland",
-    "venue": "Volkshaus"
+    "venue": "Volkshaus",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-18",
     "city": "Milan, Italy",
-    "venue": "Alcatraz"
+    "venue": "Alcatraz",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-19",
     "city": "Florence, Italy",
-    "venue": "Viper Theatre"
+    "venue": "Viper Theatre",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-20",
     "city": "Munich, Germany",
-    "venue": "Kesselhaus"
+    "venue": "Kesselhaus",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-22",
     "city": "Berlin, Germany",
-    "venue": "Huxleys Neue Welt"
+    "venue": "Huxleys Neue Welt",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Cologne, Germany",
-    "venue": "E-Werk"
+    "venue": "E-Werk",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    },
    {
     "d": "2027-03-24",
     "city": "Tilburg, Netherlands",
-    "venue": "013 Poppodium"
+    "venue": "013 Poppodium",
+    "src": [
+     "https://blabbermouth.net/news/saxon-announces-march-2027-european-leg-of-gods-of-thunder-tour",
+     "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026"
+    ]
    }
   ],
-  "tour_checked": "2026-12-26",
+  "tour_checked": "2026-12-29",
   "official": "https://www.saxon747.com",
   "official_ok": true
  },
@@ -53659,13 +55791,25 @@
  "piss-ant": {
   "name": "PISS ANT",
   "city": "",
-  "region": "",
-  "country": "",
+  "region": "Indiana",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "PISS ANT come straight out of Indiana, bringing small-town grit to beatdown hardcore. Frontman Julian Zapata leads the charge with a bark built for packed basements and swinging pits. The band signed with New York's Upstate Records in early 2023 and made its official debut that August with Summer Promo '23, a short, mean record loaded with guest spots from CELL, Shortest Life and Molech. Slow, crushing breakdowns, chunky riffs and zero polish: this is hardcore meant to be felt in the chest, not admired from the back of the room.",
+  "songs": 1,
+  "country_checked": "2026-12-29",
+  "albums": [
+   {
+    "t": "Summer Promo '23 (EP)",
+    "y": 2023,
+    "top": true,
+    "m_tried": "2026-12-29"
+   }
+  ],
+  "tour": [],
+  "tour_checked": "2026-12-29",
+  "official_tried": "2026-12-29"
  },
  "aisagasu-eye-shadow": {
   "name": "aisagasu eye shadow",
