@@ -2,6 +2,21 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "Threads topic feeds ('Heavy Metal' and 'Hard Rock' topics)",
+   "kind": "app",
+   "status": "done",
+   "date": "2026-12-30",
+   "check_on": "2027-01-13",
+   "note": "Free, no new account: our own Threads posts now carry a topic tag, so people who follow the topic can see them (scripts/autopost.py, growth_log Dec 30). Check Jan 13: views per Threads post vs about 10."
+  },
+  {
+   "place": "Mastodon and the fediverse through Bridgy Fed (from our Bluesky account)",
+   "kind": "app",
+   "status": "ready to test (Heavy)",
+   "date": "2026-12-30",
+   "note": "Free. Our Bluesky account could be followed from Mastodon, where metal servers exist, by opting in to the Bluesky-to-fediverse bridge. It makes a new presence on a new network, so it waits for Heavy's yes (no new accounts or projects until Jan 31). Only 1 of 3 places worked today: the Wednesday research cap (12 reads) went on TikTok's fault and fact checks; the metal link directories found (MusicMoz, metalreviews.com links, dodiy.org) are dead or don't list sites."
+  },
+  {
    "place": "Metal starter packs on Bluesky",
    "kind": "app",
    "status": "next",
@@ -11,9 +26,9 @@
   {
    "place": "Bluesky custom feeds for metal",
    "kind": "app",
-   "status": "next",
+   "status": "done",
    "date": "2026-12-28",
-   "note": "Free, no new account: we already post to Bluesky (7 followers, 46 posts; seen signed out Dec 28). Custom feeds pick posts by keywords or hashtags their makers choose (Bluesky blog 'Algorithmic Choice with Custom Feeds'; Southern Fried Science feed guide). Next run: find the most-used metal feeds in Bluesky's feed search and the words each one picks up, then make sure our Bluesky captions carry them. Never ask a feed owner to add us by DM."
+   "note": "Free, no new account: we already post to Bluesky (7 followers, 46 posts; seen signed out Dec 28). Custom feeds pick posts by keywords or hashtags their makers choose (Bluesky blog 'Algorithmic Choice with Custom Feeds'; Southern Fried Science feed guide). Next run: find the most-used metal feeds in Bluesky's feed search and the words each one picks up, then make sure our Bluesky captions carry them. Never ask a feed owner to add us by DM. Dec 30 (growth): already worked on Dec 26: every metal Bluesky post ends with #metalsky (Metalsky feed) and #HeavyMetal (Metal Community feed), as real tags (scripts/autopost.py)."
   },
   {
    "place": "Venues playing HeavyMusix Radio between bands",

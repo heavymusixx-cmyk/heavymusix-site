@@ -1,6 +1,25 @@
 [
  {
   "date": "2026-12-30",
+  "change": "Threads posts now carry a topic tag (Threads API 'topic_tag'): 'Heavy Metal' on metal posts, 'Hard Rock' on rock posts (scripts/autopost.py). If Threads refuses the tag, the post goes out without it and 'threads_topic_note' says why.",
+  "why": "Threads gets about 10 views a post and our posts there had no hashtag, so no topic feed could show them to people who follow metal. Costs nothing, same post. Touches only the Threads morning and evening posts. Turned down: hashtags in the Threads text (Threads uses one tag per post; the field is cleaner and keeps the text the same).",
+  "numbers": "Threads: 1 follower; Dec 30 Overkill video 6 views.",
+  "undo": "In scripts/autopost.py set TOPIC = {} in the Threads block.",
+  "check": "Threads views per post (social.json) for posts from Dec 31 vs about 10 before; and no threads_topic_note in the autopost log.",
+  "check_on": "2027-01-13",
+  "check_next": "2027-01-13"
+ },
+ {
+  "date": "2026-12-30",
+  "change": "Jan 9 matinee (third Short): planned 'Gojira: 14 songs. Free. Press play.' ad replaced by a checked Pantera story: Far Beyond Driven debuted at No. 1 on the Billboard 200 (social/queue.json).",
+  "why": "Dec 26-30 band-ad and 'New on HeavyMusix Radio' Shorts got 32-291 views; story Shorts 1,024-2,270. Gojira also leads Jan 3. About the band and album only (Pantera and Down rule). Facts: Wikipedia Far Beyond Driven, Loudwire, Rolling Stone.",
+  "undo": "Delete the 2027-01-09 matinee Pantera item from social/queue.json.",
+  "check": "YouTube views at 48 hours: 500+ = stories keep taking ad slots.",
+  "check_on": "2027-01-11",
+  "check_next": "2027-01-11"
+ },
+ {
+  "date": "2026-12-30",
   "change": "New outreach lane: metal newsletters, free recommendation swap (social/media_outreach.json target 'Metal newsletters: recommendation swap (lane)'), at most one note a week to start.",
   "why": "Heavy said yes ('Build this all in'). Peer recommendations are a top sign-up source for newsletters. Touches: media outreach task's daily 4. Turned down: paid newsletter ads (money is Heavy's).",
   "check": "swaps agreed and email fans gained after each mention",
@@ -167,7 +186,9 @@
   "numbers": "Instagram story Reels Dec 26-27: Entombed 704 views, Iron Maiden 128, Lars 54, Judas Priest 45; plain band ads on Facebook 0 views, Threads 3. TikTok through Buffer: Lars and Judas Priest show 0 views, but Buffer's numbers were last read before those posts went out (metrics 18:22 UTC); the Lars video is public on TikTok (signed-out screenshot).",
   "undo": "git revert the 'Posts auditor:' commits of Dec 27, 2026 (scripts/social_plan.py, scripts/health_check.py, social/queue.json)",
   "check_next": "2026-12-30",
-  "check_number": "TikTok video views on posts from Dec 26 on (Buffer metrics refreshed); no 'Spam guard' problem in the health check through Jan 3"
+  "check_number": "TikTok video views on posts from Dec 26 on (Buffer metrics refreshed); no 'Spam guard' problem in the health check through Jan 3",
+  "result": "Dec 30: TikTok posts from Dec 26 on: Lars 0, Judas Priest cutlery 1, Lemmy 1, Cozy Powell 1, Slayer 0 (Buffer metrics refreshed Dec 30 15:31 UTC). The health check shows no 'Spam guard' problem today.",
+  "verdict": "keep (the posting fixes work; the spam guard stays clean). TikTok's near-zero views come from the account, not these changes: logged as its own fault Dec 30."
  },
  {
   "date": "2026-12-27",

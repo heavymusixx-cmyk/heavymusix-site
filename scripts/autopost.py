@@ -266,11 +266,22 @@ if os.getenv("THREADS_TOKEN") and "threads" not in done and "threads" not in SKI
                     m = {}
                 raise RuntimeError(f"Threads refused the key (HTTP {e.code} {m.get('code', '')}: {m.get('message', '')})") from None
         base = f"https://graph.threads.net/v1.0/{uid}"
+        # Dec 30, 2026 (growth task): a topic tag puts the post in Threads' topic feed for people who follow that topic.
+        # Our Threads posts had none (no hashtags in the text) and get about 10 views. If Threads refuses the tag, post
+        # without it. Undo: set TOPIC = {}. Check Jan 13: Threads views per post vs about 10 before.
+        TOPIC = {"topic_tag": "Hard Rock" if ROCK else "Heavy Metal"}
+
+        def container(fields):
+            try:
+                return call(f"{base}/threads", {**fields, **TOPIC})
+            except Exception as te:
+                results["threads_topic_note"] = str(te)[:200]
+                return call(f"{base}/threads", fields)
         if vid:
-            c = call(f"{base}/threads", {"media_type": "VIDEO", "text": text, "video_url": vid, "access_token": tok})
+            c = container({"media_type": "VIDEO", "text": text, "video_url": vid, "access_token": tok})
             wait_ready(f"https://graph.threads.net/v1.0/{c['id']}?fields=status&access_token={urllib.parse.quote(tok)}", "status")
         else:
-            c = call(f"{base}/threads", {"media_type": "IMAGE" if img else "TEXT", "text": text, **({"image_url": img} if img else {}), "access_token": tok})
+            c = container({"media_type": "IMAGE" if img else "TEXT", "text": text, **({"image_url": img} if img else {}), "access_token": tok})
             time.sleep(30)
         p = call(f"{base}/threads_publish", {"creation_id": c["id"], "access_token": tok})
         results["threads"] = permalink(f"https://graph.threads.net/v1.0/{p['id']}?fields=permalink&access_token={tok}") or p.get("id", "ok")
