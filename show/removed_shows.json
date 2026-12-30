@@ -1,4 +1,45 @@
 {
  "_about": "Why a show date came off our lists (Heavy, Dec 29, 2026, for the quarterly trends report). Newest first: d, band, city, why (cancelled | moved to <date> | wrong | could not confirm | removed by us), src.",
- "removed": []
+ "removed": [
+  {
+   "d": "2027-11-03",
+   "band": "forbidden",
+   "city": "Lausanne, Switzerland",
+   "why": "moved to 2027-11-02",
+   "src": [
+    "https://www.lausanne-tourisme.ch/en/event/overkill-forbidden-kryn/",
+    "https://ms-aktuell.de/welt/overkill-tour-2027-16-12-2026/"
+   ]
+  },
+  {
+   "d": "2027-11-02",
+   "band": "forbidden",
+   "city": "Aarau, Switzerland",
+   "why": "could not confirm",
+   "src": [
+    "https://ms-aktuell.de/welt/overkill-tour-2027-16-12-2026/"
+   ]
+  },
+  {
+   "d": "2027-11-02",
+   "band": "overkill",
+   "city": "Aarau, Switzerland",
+   "why": "could not confirm",
+   "src": [
+    "https://blabbermouth.net/news/overkill-announces-october-november-2027-european-tour-with-forbidden-and-kryn",
+    "https://www.instagram.com/craig_locicero/",
+    "https://ms-aktuell.de/welt/overkill-tour-2027-16-12-2026/"
+   ]
+  },
+  {
+   "d": "2027-11-03",
+   "band": "overkill",
+   "city": "Lausanne, Switzerland",
+   "why": "moved to 2027-11-02",
+   "src": [
+    "https://www.lausanne-tourisme.ch/en/event/overkill-forbidden-kryn/",
+    "https://ms-aktuell.de/welt/overkill-tour-2027-16-12-2026/"
+   ]
+  }
+ ]
 }
