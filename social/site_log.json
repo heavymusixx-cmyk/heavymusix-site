@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-30",
+    "changed": [
+      "Second look: Jan 2 Venom post swapped for a Napalm Death one; Dublin (Jan 26) and Manchester (Jan 30) show one venue for Whitechapel, Sylosis and 200 Stab Wounds; places only written down no longer count as the day's new place; Diamond Head's two opposite orders settled; health check catches queued posts that name a song Heavy took off."
+    ],
+    "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: one queued post, two city pages, two band pages, health report (it now says no new place since Dec 26). Turned down: a second video ending for Threads, Bluesky and Discord. Not reviewed: the rock playlist spacing fix (1454ef48), whose robot has not run since. For the facts auditor: Lamb of God's Feb 7 (AFAS Arena) and Jan 26 (PSD Arena) venues differ from Five Finger Death Punch's for the same tour.",
+    "undo": "git revert this commit"
+  },
+  {
     "date": "2026-12-29",
     "changed": [
       "Auditor (11:26 PM): band-note bounces were never counted, so CLAUDE.md's 'more than 2 bounces in a week = back to 4 a day' could not trigger by itself. scripts/outreach_check.py now counts real bounces in 7 days (a PROBLEM at 3, shown in the health check); dead-inbox auto-replies are listed but not counted. Now: 2 real (Symphony X Dec 28, Nile Dec 29) plus Diamond Head's auto-reply, so the pace stays at 8. Tested against the real files and with a made-up third bounce.",

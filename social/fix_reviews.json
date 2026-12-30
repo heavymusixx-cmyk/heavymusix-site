@@ -2,6 +2,141 @@
  "_about": "Second look: one entry per reviewed fix, newest first. verdict = keep, redo or undo. Written by the daily second look task; the Sunday end-of-week report counts these.",
  "reviews": [
   {
+   "date": "2026-12-30",
+   "fix": "Growth, Dec 30: three plain ads swapped for stories (b9fa6cdd)",
+   "real": true,
+   "side_effect": "The Venom one was built on 'Welcome to Hell', the album named after the song Heavy took off the radio the day before; the Necrophagist one carried a genre hashtag",
+   "better": "Keep it, since it was only about the recording? It still sends people looking for a song he removed",
+   "verdict": "redo",
+   "done": "Meshuggah and Necrophagist kept (hashtag fixed). Jan 2 is now Napalm Death's 1.3-second song, two sources. Health check and CLAUDE.md now stop stories built on removed songs"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Band pages, Dec 29: Whitechapel and Sylosis moved to the Olympia in Dublin (03d7128c)",
+   "real": true,
+   "side_effect": "The support band, 200 Stab Wounds, still said The Academy; Manchester also showed two venues for the same tour",
+   "better": "Correct the whole bill at once",
+   "verdict": "redo",
+   "done": "Dublin (Olympia Theatre, a confirmed upgrade) and Manchester (O2 Ritz, Live Nation) now match on all three bands; rule added to CLAUDE.md"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Auditor, Dec 29: new place of the day logged and an owner named (08565aba)",
+   "real": false,
+   "side_effect": "The entry was only an idea to look at later ('next'), so it switched off the alarm with no place worked; Dec 28 was the same",
+   "better": "Let the alarm ring: the last place really worked was Dec 26",
+   "verdict": "redo",
+   "done": "'next' no longer counts, so the alarm is on until a place is worked. The owner line in CLAUDE.md is kept"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Outreach auditor, Dec 29: Diamond Head note to be sent again (b59ed1b9)",
+   "real": true,
+   "side_effect": "The same file also said 'Do not send the first note again', so the next run had two opposite orders",
+   "better": "Leave it? His own auto-reply asks for all mail at the new address, so one send there is fair",
+   "verdict": "redo",
+   "done": "The old order is gone: one note, new address only"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Auditor and Claude, Dec 29: lyrics alarm loosened, then tightened the same hour (87c7f1fd, bb49aa37)",
+   "real": true,
+   "side_effect": "CLAUDE.md still said 'over 2 days' in one place while the check now warns the next day",
+   "better": "The earlier warning costs nothing: two lyrics runs happen every day",
+   "verdict": "redo",
+   "done": "Next-day alarm kept; the old wording corrected"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Outreach auditor, Dec 29: 10 venues with no email out of the queue; rock lane and delivered-notes counts (b59ed1b9)",
+   "real": true,
+   "side_effect": "Clubs wait 30 days, among them two with 8 and 6 shows. The same rule still said 2 festivals a day",
+   "better": "Keep trying them? They had used up the tries, so only 1 or 2 of 3 notes went out",
+   "verdict": "keep",
+   "done": "Festival number corrected to 4"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Auditor, Dec 29: bounce count that drops notes to 4 a day at 3 real bounces (08565aba)",
+   "real": true,
+   "side_effect": "One more bounce this week halves the notes; that is the rule as written",
+   "better": "Count the auto-reply too? It was delivered, so no",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Claude, Dec 29: song removals get their own line (1fc3a5de)",
+   "real": true,
+   "side_effect": "It can overlap other page robots, but it saves only its own file and retries",
+   "better": "Move page rebuilds out instead? They write the same pages as others",
+   "verdict": "keep",
+   "done": "Both runs since then passed; the two songs are off"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Videos, Dec 29: smaller layout, check before posting, 'tap our name' ending (3a6bbc67, c651a1cb)",
+   "real": true,
+   "side_effect": "A clip that fails is dropped and the picture posts instead. On Threads, Bluesky and Discord our name is not at the bottom left; the web address is there too",
+   "better": "A second ending for those three? About 10 views a post, not worth it",
+   "verdict": "keep",
+   "done": "Looked at a posted and a new clip: clear, nothing covered. Jan 12 check stands"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Videos, Dec 29: song name on screen the whole time (5fa62f3e)",
+   "real": true,
+   "side_effect": "One more line of small text on every clip",
+   "better": "Caption only? Few people open it",
+   "verdict": "keep",
+   "done": "Looked at it: readable and out of the way"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Claude, Dec 29: five morning ads replaced with stories (6eee7761)",
+   "real": true,
+   "side_effect": "None found; no band repeats within 2 days",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Growth, Dec 29: hooks for Blue Medusa and Entheos; bios no longer cut at an initial (dd355a66)",
+   "real": true,
+   "side_effect": "'New on HeavyMusix Radio' is gone from the first frame; it is still in the text",
+   "better": "Keep the label? The bare name got 32 views",
+   "verdict": "keep",
+   "done": "Jan 3 check stands"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Posts auditor, Dec 29: gym posts name only bands on the gym list; Kreator story (b47f8603)",
+   "real": true,
+   "side_effect": "None found",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Facts auditor, Dec 29: Bleeding Through, aisagasu eye shadow, Carson off Jan 31 in Las Vegas (eee73388)",
+   "real": true,
+   "side_effect": "The bio lost some color",
+   "better": "Keep Carson? The official ticket page does not list the band on any night",
+   "verdict": "keep",
+   "done": "Ticket page read again: the removal is right"
+  },
+  {
+   "date": "2026-12-30",
+   "fix": "Claude and caretaker, Dec 29: 'Release' is now Inception (Brazil) (5d49b94a); event details for Google (8e09cde7)",
+   "real": true,
+   "side_effect": "The old 'Release' page address is gone; it was a wrong page",
+   "better": "Forward it? Nobody would look for it",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
    "date": "2026-12-29",
    "fix": "World shows task, Dec 28: Firewind and Powerglove at HQ, Denver (Mar 2, 2027) removed for 'no second source' (e8fbff76d)",
    "real": false,

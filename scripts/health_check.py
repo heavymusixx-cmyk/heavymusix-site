@@ -410,6 +410,8 @@ try:
                         "). Fix the rotation in scripts/social_plan.py or the entry in social/queue.json.")
     _cat = {str(x.get("n", "")).lower() for x in json.load(open("show/catalog.json", encoding="utf-8"))}
     _bad = []
+    _offs = [o for o in json.load(open("show/lyrics_checked.json", encoding="utf-8"))["songs"].values()
+             if o.get("verdict") == "off" and o.get("band") and o.get("song")]
     _end = (_d0 + datetime.timedelta(days=30)).isoformat()
     for _e in _q:
         if not (_d0.isoformat() <= str(_e.get("date", "")) <= _end):
@@ -419,10 +421,15 @@ try:
             _bad.append(f"{_e['date']} {_e.get('slot')}: page {_pg} doesn't exist")
         # Posts auditor, Dec 28, 2026: genre hashtags (#thrashmetal, #deathmetal, #groovemetal, #hardcore) sorted posts by
         # genre, against "No genre labels anywhere". Plain #metal, #metalhead and band names only.
-        _g = re.findall(r"#(thrashmetal|deathmetal|groovemetal|hardcore|blackmetal|doommetal|metalcore|deathcore|powermetal|numetal|sludgemetal|progmetal)\b",
+        _g = re.findall(r"#(thrashmetal|deathmetal|groovemetal|hardcore|blackmetal|doommetal|metalcore|deathcore|powermetal|numetal|sludgemetal|progmetal|techdeath|nwobhm|grindcore)\b",
                         str(_e.get("tags", "")), re.I)
         if _g:
             _bad.append(f"{_e['date']} {_e.get('slot')}: genre hashtag #{_g[0]}")
+        # Second look, Dec 30, 2026: a Venom story was built on "Welcome to Hell" the day after Heavy took that song off.
+        _all = " ".join(str(_e.get(k, "")) for k in ("kicker", "big", "body", "hook", "text", "yt_title")).lower()
+        for _o in _offs:
+            if _o["band"].lower() in _all and re.search(r"(?<!\w)" + re.escape(_o["song"].lower()) + r"(?!\w)", _all):
+                _bad.append(f"{_e['date']} {_e.get('slot')}: names {_o['band']} '{_o['song']}', which is off the radio for its lyrics")
         _m = re.search(r"Hear (.+?) free on HeavyMusix Radio", str(_e.get("more", "")) + " " + str(_e.get("text", "")))
         if _m and _m.group(1).lower() not in ("it all", "bands", "them") and _m.group(1).lower() not in _cat:
             _bad.append(f"{_e['date']} {_e.get('slot')}: says hear {_m.group(1)} on the radio, but it has no songs there")
@@ -473,10 +480,11 @@ except (FileNotFoundError, ValueError, KeyError):
 # 9d2. A new place every day (CLAUDE.md "A new place every day"). Auditor, Dec 27, 2026: social/places.json had no new
 # place for Dec 27 and nothing caught it. Every new place carries "date" (the day it was worked); a gap over 1 day is a fault.
 try:
-    _pl = [x.get("date") for x in json.load(open("social/places.json", encoding="utf-8"))["places"] if x.get("date")]
+    _pl = [x.get("date") for x in json.load(open("social/places.json", encoding="utf-8"))["places"]
+           if x.get("date") and x.get("status") != "next"]   # "next" = only written down, not worked (second look, Dec 30, 2026)
     _pd = max(_pl) if _pl else "none"
     if not _pl or (now.date() - datetime.date.fromisoformat(_pd)).days > 1:
-        problems.append(f"No new place in social/places.json since {_pd}: the daily growth task must work at least one new free place a day (three on Wed and Sat), each entry with \"date\".")
+        problems.append(f"No new place worked in social/places.json since {_pd} ('next' does not count): the daily growth task must work at least one new free place a day (three on Wed and Sat), each entry with \"date\".")
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/places.json is missing or broken: the new-place-a-day log can't be read.")
 
