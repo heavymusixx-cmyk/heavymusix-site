@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Social manager (evening): no new levers pulled; the next 7 days were already reworked today by the posts auditor and growth task (hooks on new-band mornings, stories in place of ads). Checked and left as is.",
+  "why": "Last 4 days of YouTube Shorts: story Shorts 1,002 to 1,582 views (Trivium, Lemmy, Judas Priest, Lars Ulrich); bare new-band Shorts 32 (Praetor, title 'New on HeavyMusix Radio: Praetor') and 291 (Bloodstain); plain ads 52 (Exodus) and 82 (Testament). On Instagram the new-band Collab post won (Bloodstain 844 views, 46 likes) but Praetor sits at 10 after 12 hours.",
+  "check": "Jan 3: Blue Medusa (Dec 31) and Entheos (Jan 2) morning Shorts, now titled with their hook, against Praetor's 32. If they pass 300, keep hooked titles for every new-band morning; if not, move new bands to the 1:41 slot and keep mornings for stories."
+ },
+ {
+  "date": "2026-12-29",
   "change": "Posts auditor: (1) The Dec 31 and Jan 4 'Metal workout' posts in social/queue.json named Rammstein (both) and Disturbed (Jan 4) as songs on the gym playlist; neither is on it (show/gym.json) and both are bands robots never add. Bodies now name only bands really on it (Slipknot, Metallica, Pantera, Megadeth, Slayer). (2) Dec 31 had three promos in a row on Bluesky/Discord (11:41 site promo, 1:41 gym playlist, 3:41 'Kreator: 5 songs' ad); the 3:41 slot is now a checked Kreator story (drummer Ventor sang lead on songs on their first two albums), with a Short. (3) New check in scripts/health_check.py 9b4: a queued post pointing at gym.html may name only bands on show/gym.json (would have caught both).",
   "why": "A false claim on screen and in captions (the body is printed on the video), plus the spam guard (no two promos back to back on one platform).",
   "touches": "Only those three queue entries and one health check; the Kreator ad comes back on its normal rotation. Turned down: deleting the gym posts (they're the January gym-traffic test).",
