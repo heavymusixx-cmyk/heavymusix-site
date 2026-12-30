@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "date": "2026-12-30",
+   "new_waiting": 2,
+   "cleared": 198,
+   "added": 13,
+   "moved": 20,
+   "removed": 2,
+   "no_video": [
+    "Evanescence - Tell Me When You've Had Enough",
+    "Bachman-Turner Overdrive - You Ain't Seen Nothin' Yet",
+    "Quiet Riot - Bang Your Head (Metal Health)"
+   ],
+   "songs_on_it": 198,
+   "by_heavy": 0,
+   "problems": []
+  },
+  {
    "date": "2026-12-29",
    "new_waiting": 9,
    "cleared": 187,
