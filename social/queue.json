@@ -290,13 +290,14 @@
   "big": "How long did their first album take?",
   "body": "Most of it: one 12-hour session. They played their live set and left. That record changed heavy music forever.",
   "hook": "⚡ BLACK SABBATH CUT MOST OF THEIR FIRST ALBUM IN 12 HOURS ⚡",
-  "text": "Black Sabbath recorded most of their first album in a single 12-hour session in 1969. They played their live set, almost no overdubs, and went back on the road.\n\nWhat are you starting in 2027?",
+  "text": "Black Sabbath recorded most of their first album in a single 12-hour session in 1969. They played their live set, almost no overdubs, and went back on the road.",
   "ask": "First Sabbath song you ever heard? 👇",
   "page": "bands/black-sabbath.html",
   "more": "Hear Black Sabbath free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#BlackSabbath #metal #HeavyMusix #metalhead #metalhistory",
   "note": "Dec 26 true metal story. Facts: Louder, Official Charts, Ultimate Classic Rock (exact day disputed, so left out). Moved from Jan 1 to Jan 2 (Dec 26 growth run): Cozy Powell's Dec 29 post also links Black Sabbath.",
-  "third_short": true
+  "third_short": true,
+  "fixed": "Posts auditor Dec 30: dropped a stray second question ('What are you starting in 2027?') above the ask"
  },
  {
   "date": "2027-01-06",
@@ -330,19 +331,16 @@
  {
   "date": "2026-12-31",
   "slot": "afternoon",
-  "kicker": "Metal workout",
-  "big": "40 heavy songs for the gym. Free.",
-  "body": "Slipknot, Metallica, Pantera, Megadeth, Slayer and more. No sign-up. Just press play.",
-  "hook": "🏋️ YOUR GYM'S MUSIC IS TOO SOFT 🤘",
-  "text": "Back in the gym this week? We built the playlist: 40 heavy songs, starting with Slipknot, Metallica, Pantera and Megadeth.\n\nFree. No sign-up. Just press play.",
-  "third_short": true,
-  "yt_title": "Metal workout: 40 heavy songs, free",
-  "page": "gym.html",
-  "tags": "#metalworkout #gymmetal #metal #HeavyMusix #metalhead",
-  "more": "Free metal gym playlist, no sign-up: heavymusix.com/gym",
-  "ask": "What song gets you through the last rep? 👇",
-  "note": "Dec 26: January gym traffic; page and playlist show/gym.json.",
-  "fixed": "Posts auditor Dec 29: body named Rammstein, which isn't on the gym playlist (show/gym.json)"
+  "kicker": "MetalHeads, tell us",
+  "big": "Best metal album of 2026? One pick.",
+  "body": "Last day of the year. One album, no ties. What was the record of 2026 for you?",
+  "hook": "🤘 YOUR METAL ALBUM OF 2026? ONE PICK 🤘",
+  "text": "Last day of 2026. One album, no ties: what was the metal record of the year for you?",
+  "ask": "Band and album below 👇",
+  "page": "metal-2026.html",
+  "more": "Hear 2026's new metal free on heavymusix.com",
+  "tags": "#metal2026 #metal #HeavyMusix #metalhead",
+  "note": "Posts auditor Dec 30, 2026: replaced the gym playlist post, a near-duplicate of the Jan 4 evening gym post 4 days later ('too soft' hook, same page, same ask). Jan 4 ('first Monday back') keeps the gym. Undo: restore the Dec 31 gym entry from git."
  },
  {
   "date": "2027-01-04",

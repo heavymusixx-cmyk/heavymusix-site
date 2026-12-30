@@ -405,6 +405,17 @@ try:
         for _b in range(_a + 1, len(_heads)):
             if _heads[_a][2] == _heads[_b][2] and not _heads[_a][2].endswith("songs. Free. Press play.") and _heads[_a][:2] != _heads[_b][:2] and 0 < abs((_heads[_b][0] - _heads[_a][0]).days) < 7:
                 _rep.add(f"'{_heads[_a][2]}': {_heads[_a][0]} {_heads[_a][1]} and {_heads[_b][0]} {_heads[_b][1]}")
+    # Posts auditor, Dec 30, 2026: two hand-written "Metal workout" posts (Dec 31 afternoon, Jan 4 evening) had different
+    # headlines but the same page, the same hook idea and the same ask, 4 days apart, so the headline check above missed
+    # them. Queued posts with the same page AND the same ask within 7 days are near-duplicates.
+    _qs = [e for e in _q if e.get("page") and e.get("ask") and re.match(r"\d{4}-\d\d-\d\d$", str(e.get("date", "")))
+           and 0 <= (datetime.date.fromisoformat(e["date"]) - _d0).days < 14]
+    for _a in range(len(_qs)):
+        for _b in range(_a + 1, len(_qs)):
+            _A, _B = _qs[_a], _qs[_b]
+            if (_A["page"].split("?")[0] == _B["page"].split("?")[0] and _A["ask"].strip() == _B["ask"].strip()
+                    and abs((datetime.date.fromisoformat(_A["date"]) - datetime.date.fromisoformat(_B["date"])).days) < 7):
+                _rep.add(f"near-duplicate (same page {_A['page']} and ask): {_A['date']} {_A.get('slot')} and {_B['date']} {_B.get('slot')}")
     if _rep:
         problems.append("Spam guard: the same post comes back too soon (" + "; ".join(sorted(_rep)) +
                         "). Fix the rotation in scripts/social_plan.py or the entry in social/queue.json.")

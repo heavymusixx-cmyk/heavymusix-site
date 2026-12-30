@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Posts auditor",
+  "what": "Dec 30 rock video reached YouTube only: the 5:37 PM timer started at 12:09 AM, rock_short.py posted to YouTube while autopost.py (waits for 8 AM) skipped Instagram, Facebook, Threads and Bluesky. Fixed: rock_short.py now also waits for 8 AM on a late timer, and remakes a day's clip (no second YouTube upload) when the shared accounts missed it; reran, the reel is up on all four. Queue: the Dec 31 afternoon gym post was a near-duplicate of Jan 4 evening (same page, hook idea and ask, 4 days apart), replaced by a year-end album question; Jan 2 Black Sabbath lost a stray second question. New check: health_check.py 9b4 flags queued posts with the same page and ask within 7 days (tested: catches the gym pair, no other hits).",
+  "touches": "rock-short.yml runs only; queue Dec 31 afternoon and Jan 2 afternoon",
+  "turned_down": "Moving the Metallica Silverdome history moment into Dec 31 (Metallica leads Jan 2 evening, under 3 days)",
+  "undo": "git revert this commit",
+  "note": "The Jan 4 Black Sabbath TikTok already in Buffer still carries the stray question; Buffer posts are only removed for rule breaks, so it stays."
+ },
+ {
+  "date": "2026-12-30",
   "change": "TikTok warm-up: Heavy spends 10 minutes a night in the TikTok app Dec 30 to Jan 6 (posts one story video himself, follows 5-10 metal bands we cover, likes and comments on 2-3 of their videos, answers ours). Put first on tonight's list in Road to Launch at Heavy's request ('Add tix tix tonight action and metal').",
   "why": "9 newest TikTok posts (all through Buffer) got 0-1 views each, 0 followers; the same stories get 1,000+ on Shorts. A new account that only ever posted through a scheduler gets held back (OneUp help center).",
   "undo": "Stop the nightly item in Road to Launch.",
