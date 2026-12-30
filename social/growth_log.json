@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-12-30",
+  "change": "New outreach lane: metal newsletters, free recommendation swap (social/media_outreach.json target 'Metal newsletters: recommendation swap (lane)'), at most one note a week to start.",
+  "why": "Heavy said yes ('Build this all in'). Peer recommendations are a top sign-up source for newsletters. Touches: media outreach task's daily 4. Turned down: paid newsletter ads (money is Heavy's).",
+  "check": "swaps agreed and email fans gained after each mention",
+  "check_on": "2027-01-31"
+ },
+ {
+  "date": "2026-12-30",
+  "change": "Email box wording now matches the page: band pages 'Into <Band>? Get the week's biggest metal stories and new tours, free every Tuesday.'; news stories 'Liked this story? ...'; shows and festival pages 'New metal shows and festival news ...'; other pages unchanged. Sign-up events now come in as join-start/band, /story, /shows (radio.js joinBoxes, v=122). Tested at 390 and 1280 px. Undo: delete the 'Ask in the words of the page' block in radio.js.",
+  "why": "Studied Dec 30: publishers' biggest sign-up gains come from asking in the words of what the reader is looking at (piano.io, one publisher +150% in 12 months). Our box said the same thing on 400+ pages and nobody started typing on them in 5 days. Every line is true to what the Tuesday email holds. Touches: the box on band, news and show pages; same look (growth exception). Turned down: a pop-up (changes the look, Heavy's call).",
+  "check": "join-start and join-sent by page type in visitors.json; any sign-up from band or story pages beats the 0 of Dec 25-29.",
+  "check_on": "2027-01-13"
+ },
+ {
+  "date": "2026-12-30",
   "change": "'Metal truth #N' label (small grey capitals under the logo) on every true-story video: news, history and hand-written band stories; ads, questions, tips and site promos get none. Numbered in order in social/metal_truth.json; a redone post keeps its number. Rendered and checked (first frame, middle, end card; video_check passed). Undo: make truth_label in scripts/autopost.py return \"\".",
   "why": "Heavy, Dec 30: 'It's your job to learn and adjust ... Do what you learned if it is worth doing.' Shorts guides agree a named, numbered series gives viewers a reason to come back and subscribe (one cites +67%, a loose number). Costs nothing. Touches: every story Short, Reel and video post. Turned down: the series name in YouTube titles (eats 18 of 60 title characters).",
   "check": "Jan 13: subscribers_gained per 1,000 views on Shorts after Dec 30 vs 0.8 before (together with the new end card); keep both if higher; if flat, try the series name in the title next.",

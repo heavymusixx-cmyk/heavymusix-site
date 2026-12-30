@@ -804,6 +804,22 @@
     "Log every note in 'sent' like other targets."
    ],
    "why": "Deep dive Dec 27, 2026: reaction creators are now where labels send new music (Nik Nocturnal, rocksins.com 2022); Twitch hosts like StayPuft became the go-to for new heavy music."
+  },
+  {
+   "name": "Metal newsletters: recommendation swap (lane)",
+   "type": "independent metal and heavy music email newsletters (Substack, beehiiv and the like), smaller and mid-size first",
+   "added": "2026-12-30",
+   "approved": "Heavy, Dec 30, 2026: 'Build this all in. Our goal is audience' (after Claude asked about swapping newsletter recommendations)",
+   "rules": [
+    "At most one of the 4 daily media notes may go here, and only once a week until the first swap answers come back.",
+    "Only newsletters about metal or heavy music that publish a contact address on their own page; never a newsletter tied to hate or on rotator/not_here.json.",
+    "The ask: a free, equal swap. We recommend their newsletter once in our Tuesday email and on our socials; they mention the free HeavyMusix Tuesday email (heavymusix.com/newsletter.html) once to their readers. Nothing paid, no contract, no exclusivity, no sharing of subscriber lists or addresses, ever.",
+    "Be honest about size: we are new and our list is small; offer what is true (our YouTube Shorts reach and our weekly email), never inflate numbers.",
+    "If they say yes: log it in 'sent' with status 'swap agreed', put their one-line recommendation in social/announcement or the next Tuesday email's notes for scripts/fan_email.py (one per email at most), and note the date their mention runs. Anything that asks for money or a signed agreement goes to Heavy.",
+    "Use the one email template, signed Heavy."
+   ],
+   "why": "Studied Dec 30, 2026: publishers and newsletter platforms name peer recommendations and swaps among the top ways to grow sign-ups (piano.io 2026 newsletter tactics; beehiiv '5 tactics for gaining more subscriber signups'). We have 1 email fan; borrowing other metal newsletters' readers is the cheapest way up.",
+   "check": "2027-01-31: swaps agreed and email fans gained the week after each mention."
   }
  ],
  "not_a_fit": [
