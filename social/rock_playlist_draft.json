@@ -1747,20 +1747,20 @@
    "spotify_streams": 719657479,
    "siriusxm_plays_week": 33,
    "score": 0.652,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "_zO6lWfvM0g"
+   "videoId": "_zO6lWfvM0g",
+   "fit": true
   },
   {
    "band": "Seether",
    "song": "Fake It",
    "spotify_streams": 648624355,
    "score": 0.651,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "akoYOyky_3c"
+   "videoId": "akoYOyky_3c",
+   "fit": true
   },
   {
    "band": "Black Sabbath",
@@ -1768,16 +1768,21 @@
    "radio_plays_2014": 38,
    "spotify_streams": 551309100,
    "score": 0.649,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "On HeavyMusix Radio (metal side); crossover bands stay off the rock playlist."
   },
   {
    "band": "Krokus",
    "song": "Screaming In The Night",
    "siriusxm_plays_week": 41,
    "score": 0.647,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Nazareth",
@@ -1785,10 +1790,10 @@
    "radio_plays_2014": 53,
    "siriusxm_plays_week": 33,
    "score": 0.636,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "j-pcvD03sBA"
+   "videoId": "j-pcvD03sBA",
+   "fit": true
   },
   {
    "band": "Aerosmith",
@@ -1797,54 +1802,61 @@
    "spotify_streams": 628434327,
    "siriusxm_plays_week": 29,
    "score": 0.634,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "15aa3WIHk5M"
+   "videoId": "15aa3WIHk5M",
+   "fit": true
   },
   {
    "band": "Ozzy Osbourne",
    "song": "Flying High Again",
    "radio_plays_2014": 44,
    "score": 0.63,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "On HeavyMusix Radio (metal side); crossover bands stay off the rock playlist."
   },
   {
    "band": "BulletBoys",
    "song": "Smooth Up In Ya",
    "siriusxm_plays_week": 39,
    "score": 0.629,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Slaughter",
    "song": "Up All Night",
    "siriusxm_plays_week": 39,
    "score": 0.629,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "H0r_tHgUUZ8"
+   "videoId": "H0r_tHgUUZ8",
+   "fit": true
   },
   {
    "band": "Alice in Chains",
    "song": "Would?",
    "spotify_streams": 610582072,
    "score": 0.626,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "4L56DPmFl8w"
+   "videoId": "4L56DPmFl8w",
+   "fit": true
   },
   {
    "band": "Creed",
    "song": "Higher",
    "spotify_streams": 601200822,
    "score": 0.624,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Foo Fighters",
@@ -1852,10 +1864,10 @@
    "spotify_streams": 1942227855,
    "siriusxm_plays_week": 30,
    "score": 0.619,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "AxuTd9rwEHQ"
+   "videoId": "AxuTd9rwEHQ",
+   "fit": true
   },
   {
    "band": "Quiet Riot",
@@ -1864,45 +1876,55 @@
    "spotify_streams": 495340343,
    "siriusxm_plays_week": 38,
    "score": 0.616,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
-   "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "cb7BO6jY9JM"
+   "videoId": "cb7BO6jY9JM",
+   "fit": true
   },
   {
    "band": "Aerosmith",
    "song": "Dude (Looks Like a Lady)",
    "radio_plays_2014": 42,
    "score": 0.611,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Deep Purple",
    "song": "Woman From Tokyo",
    "radio_plays_2014": 42,
    "score": 0.611,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Joe Walsh",
    "song": "All Night Long",
    "radio_plays_2014": 41,
    "score": 0.602,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "FireHouse",
    "song": "Don't Treat Me Bad",
    "siriusxm_plays_week": 37,
    "score": 0.602,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Bush",
    "song": "Everything Zen",
    "siriusxm_plays_week": 37,
    "score": 0.602,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Avenged Sevenfold",
@@ -4065,242 +4087,244 @@
    "song": "I Remember You",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "w0sV8GDpJr8"
+   "videoId": "w0sV8GDpJr8",
+   "fit": true
   },
   {
    "band": "Poison",
    "song": "Every Rose Has Its Thorn",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "cuOlZggAvKw"
+   "videoId": "cuOlZggAvKw",
+   "fit": true
   },
   {
    "band": "Mötley Crüe",
    "song": "Home Sweet Home",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "vSxkLHWPAjk"
+   "videoId": "vSxkLHWPAjk",
+   "fit": true
   },
   {
    "band": "Cinderella",
    "song": "Don't Know What You Got (Till It's Gone)",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "BgpqOd9fNes"
+   "videoId": "BgpqOd9fNes",
+   "fit": true
   },
   {
    "band": "Guns N' Roses",
    "song": "Patience",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "MkoeqtKUUe4"
+   "videoId": "MkoeqtKUUe4",
+   "fit": true
   },
   {
    "band": "Scorpions",
    "song": "Still Loving You",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "it9bXaOYqVE"
+   "videoId": "it9bXaOYqVE",
+   "fit": true
   },
   {
    "band": "Scorpions",
    "song": "Wind of Change",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "Ukh1zoiV304"
+   "videoId": "Ukh1zoiV304",
+   "fit": true
   },
   {
    "band": "Warrant",
    "song": "Heaven",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "EAvtkdQqusY"
+   "videoId": "EAvtkdQqusY",
+   "fit": true
   },
   {
    "band": "FireHouse",
    "song": "Love of a Lifetime",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "i_RLpEfMs1g"
+   "videoId": "i_RLpEfMs1g",
+   "fit": true
   },
   {
    "band": "Tesla",
    "song": "Love Song",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "mxXdatsBkd4"
+   "videoId": "mxXdatsBkd4",
+   "fit": true
   },
   {
    "band": "Extreme",
    "song": "More Than Words",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "82SJBqFcrag"
+   "videoId": "82SJBqFcrag",
+   "fit": true
   },
   {
    "band": "Foreigner",
    "song": "I Want to Know What Love Is",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "4jA-_g_iSY0"
+   "videoId": "4jA-_g_iSY0",
+   "fit": false,
+   "why_not": "Soft rock / gospel ballad, not a hard rock band."
   },
   {
    "band": "Journey",
    "song": "Faithfully",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "vCVUW10LmFs"
+   "videoId": "vCVUW10LmFs",
+   "fit": false,
+   "why_not": "Soft rock ballad, not a hard rock band."
   },
   {
    "band": "Great White",
    "song": "Save Your Love",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "L1NGEsZrEg4"
+   "videoId": "L1NGEsZrEg4",
+   "fit": true
   },
   {
    "band": "Winger",
    "song": "Miles Away",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "_o9e-660Np0"
+   "videoId": "_o9e-660Np0",
+   "fit": true
   },
   {
    "band": "White Lion",
    "song": "When the Children Cry",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "Z8Oy2SUZjKc"
+   "videoId": "Z8Oy2SUZjKc",
+   "fit": true
   },
   {
    "band": "Bon Jovi",
    "song": "I'll Be There For You",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "fhnfcHSPrfw"
+   "videoId": "fhnfcHSPrfw",
+   "fit": true
   },
   {
    "band": "Whitesnake",
    "song": "Is This Love",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "T4gplNA3ewQ"
+   "videoId": "T4gplNA3ewQ",
+   "fit": true
   },
   {
    "band": "Def Leppard",
    "song": "Love Bites",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "pxRHH5X0nIc"
+   "videoId": "pxRHH5X0nIc",
+   "fit": true
   },
   {
    "band": "Def Leppard",
    "song": "Bringin' On the Heartbreak",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "GMGvaMAnC3k"
+   "videoId": "GMGvaMAnC3k",
+   "fit": true
   },
   {
    "band": "Kiss",
    "song": "Forever",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "_p85otVLTXg"
+   "videoId": "_p85otVLTXg",
+   "fit": true
   },
   {
    "band": "Heart",
    "song": "Alone",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
-   "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "ArUxhUQZaQs"
+   "videoId": "ArUxhUQZaQs",
+   "fit": true
   },
   {
    "band": "Nazareth",
