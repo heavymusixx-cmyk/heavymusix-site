@@ -1836,12 +1836,12 @@
 "2026-12-28"
 ],
 "rock/bands/ac-dc.html": [
-"75f36cec9b43",
-"2026-12-29"
+"e0051f6c1eff",
+"2026-12-30"
 ],
 "rock/bands/aerosmith.html": [
-"f5788d852b64",
-"2026-12-29"
+"ddc1a8f47649",
+"2026-12-30"
 ],
 "rock/bands/alice-cooper.html": [
 "9408c395ea68",
@@ -1880,8 +1880,8 @@
 "2026-12-29"
 ],
 "rock/bands/bon-jovi.html": [
-"d45ef7e56727",
-"2026-12-29"
+"190705feb102",
+"2026-12-30"
 ],
 "rock/bands/boston.html": [
 "4b11db76f086",
@@ -1890,6 +1890,14 @@
 "rock/bands/breaking-benjamin.html": [
 "7cb085a40776",
 "2026-12-29"
+],
+"rock/bands/bulletboys.html": [
+"cbb3a1b7c27a",
+"2026-12-30"
+],
+"rock/bands/bush.html": [
+"cea9310b46cd",
+"2026-12-30"
 ],
 "rock/bands/cheap-trick.html": [
 "1e1d781ba8b7",
@@ -1907,12 +1915,16 @@
 "31060a622a96",
 "2026-12-28"
 ],
+"rock/bands/creed.html": [
+"7d12262fa4a6",
+"2026-12-30"
+],
 "rock/bands/damn-yankees.html": [
 "e32825c031b3",
 "2026-12-29"
 ],
 "rock/bands/deep-purple.html": [
-"56399f30fec7",
+"5e9e90d67bbe",
 "2026-12-30"
 ],
 "rock/bands/def-leppard.html": [
@@ -1932,7 +1944,7 @@
 "2026-12-28"
 ],
 "rock/bands/evanescence.html": [
-"d5ec6e06d8b2",
+"01d9feed105c",
 "2026-12-30"
 ],
 "rock/bands/extreme.html": [
@@ -1944,8 +1956,8 @@
 "2026-12-30"
 ],
 "rock/bands/firehouse.html": [
-"9a9f7f302503",
-"2026-12-29"
+"5fb3c36dc343",
+"2026-12-30"
 ],
 "rock/bands/foghat.html": [
 "80977060e624",
@@ -1956,8 +1968,8 @@
 "2026-12-29"
 ],
 "rock/bands/foreigner.html": [
-"4b7980946da3",
-"2026-12-29"
+"30120364649d",
+"2026-12-30"
 ],
 "rock/bands/free.html": [
 "265ca8452a65",
@@ -1988,8 +2000,8 @@
 "2026-12-29"
 ],
 "rock/bands/guns-n-roses.html": [
-"16ddf03fa22a",
-"2026-12-29"
+"f41b0904c279",
+"2026-12-30"
 ],
 "rock/bands/halestorm.html": [
 "6dd4f6011819",
@@ -2008,11 +2020,7 @@
 "2026-12-28"
 ],
 "rock/bands/joe-walsh.html": [
-"32e4fbbd247a",
-"2026-12-28"
-],
-"rock/bands/journey.html": [
-"9d4a6646acbd",
+"044cadc998bb",
 "2026-12-30"
 ],
 "rock/bands/kansas.html": [
@@ -2022,6 +2030,10 @@
 "rock/bands/kiss.html": [
 "cdb572a23aeb",
 "2026-12-29"
+],
+"rock/bands/krokus.html": [
+"3d54989e7968",
+"2026-12-30"
 ],
 "rock/bands/led-zeppelin.html": [
 "cf7f44c41113",
@@ -2060,8 +2072,8 @@
 "2026-12-29"
 ],
 "rock/bands/nickelback.html": [
-"75c10acb0b0c",
-"2026-12-29"
+"e05fc2dd78af",
+"2026-12-30"
 ],
 "rock/bands/night-ranger.html": [
 "82d8394758a4",
@@ -2080,12 +2092,12 @@
 "2026-12-28"
 ],
 "rock/bands/pearl-jam.html": [
-"bb7c246bc073",
-"2026-12-29"
+"14e978b61ca2",
+"2026-12-30"
 ],
 "rock/bands/poison.html": [
-"4127111536b0",
-"2026-12-29"
+"5f7900f0d69e",
+"2026-12-30"
 ],
 "rock/bands/queen.html": [
 "e34b24fcdb21",
@@ -2124,16 +2136,20 @@
 "2026-12-28"
 ],
 "rock/bands/rush.html": [
-"0e521cab5eb5",
-"2026-12-28"
+"ceda1a2b9687",
+"2026-12-30"
+],
+"rock/bands/saliva.html": [
+"cfad07bef4fa",
+"2026-12-30"
 ],
 "rock/bands/sammy-hagar.html": [
 "d01dc081569c",
 "2026-12-28"
 ],
 "rock/bands/scorpions.html": [
-"b75099a8256d",
-"2026-12-29"
+"49d188ea6c8d",
+"2026-12-30"
 ],
 "rock/bands/seether.html": [
 "953411a28a7b",
@@ -2151,6 +2167,10 @@
 "5d72b081d65b",
 "2026-12-28"
 ],
+"rock/bands/slash.html": [
+"be32a381d721",
+"2026-12-30"
+],
 "rock/bands/slaughter.html": [
 "8a27253c1d75",
 "2026-12-29"
@@ -2164,8 +2184,8 @@
 "2026-12-30"
 ],
 "rock/bands/soundgarden.html": [
-"9cb1c34309d7",
-"2026-12-28"
+"e1c6defb865e",
+"2026-12-30"
 ],
 "rock/bands/staind.html": [
 "b114d35ab5b3",
@@ -2210,6 +2230,10 @@
 "rock/bands/the-cult.html": [
 "b336eabe071c",
 "2026-12-28"
+],
+"rock/bands/the-warning.html": [
+"00e1968e2f80",
+"2026-12-30"
 ],
 "rock/bands/the-who.html": [
 "421cdc34f8d5",
@@ -2268,7 +2292,7 @@
 "2026-12-30"
 ],
 "rock/news/2026-12-30-heart-line-up-2027-shows-with-two-las-vegas-nights-alongside.html": [
-"53355c02e8f6",
+"6adad375be24",
 "2026-12-30"
 ],
 "rock/news/2026-12-30-zz-top-bring-the-hot-one-to-chandler-on-april-30-the-last-ni.html": [
@@ -2280,7 +2304,7 @@
 "2026-12-28"
 ],
 "rock/shows.html": [
-"f711739254a7",
+"0eec01f5db7e",
 "2026-12-30"
 ],
 "rock/shows/adelaide-australia.html": [
