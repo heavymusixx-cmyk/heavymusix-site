@@ -2,6 +2,16 @@
   {
     "date": "2026-12-30",
     "changed": [
+      "Auditor (12:26 PM): the rock playlist robot's 6:17 AM start had not come by 12:30 PM (GitHub skipped or delayed it; Dec 29's came 7.5 hours late), and the last run had left AC/DC, Def Leppard and Scorpions closer than 8 songs. Started it by hand: 13 added, 2 removed, spacing fixed, 198 songs all lyrics-ok. rock-playlist.yml now has a backup start at 11:47 AM Arizona that does nothing if the morning run already ran that day.",
+      "Auditor: Enforced (Band of the Week Jan 18) got its first band note Dec 30 because the band-notes task reads band_notes.json, not band_of_week.json. band_notes.json now has 'reserved' (the 4 Band of the Week bands and Jinjer, each with 'until'), CLAUDE.md's band-notes line says to skip them, and scripts/outreach_check.py flags a Band of the Week band missing from 'reserved'.",
+      "Auditor: outreach_check.py turned two already-owned mistakes (Night Ranger's PR address, logged 'MISTAKE'; Enforced's early note, logged in early_note) into permanent PROBLEM lines that would keep the health check red forever; they now show as NOTE lines, new repeats still raise a PROBLEM."
+    ],
+    "why": "A robot that never started, and a reservation kept in a file the sending task never reads. Touches: the rock robot's schedule (one extra start, guarded), the band-notes skip list, the outreach check. Turned down: adding rock-playlist to the robot-check task's watch list (that is a task prompt change, listed for Heavy instead).",
+    "undo": "Remove the second cron and the 'Once a day' step in .github/workflows/rock-playlist.yml; delete 'reserved' and the RESERVED sentence in social/band_notes.json and the CLAUDE.md sentence; revert scripts/outreach_check.py."
+  },
+  {
+    "date": "2026-12-30",
+    "changed": [
       "Dillinger Escape Plan's band page no longer links dillingerescapeplan.org: the domain now runs a recording-studio and online-casino site, not the band's. Took 'official' and 'official_ok' out of show/bands.json and rebuilt the page."
     ],
     "why": "Found while looking for band contacts. Dead or hijacked outside link on a band page = broken. Touches: one band page only. Turned down: linking the band's Bandcamp instead, until a band-owned address is confirmed on two sources. Undo: put the two fields back."

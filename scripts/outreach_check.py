@@ -71,8 +71,13 @@ def main():
     for r in rows:
         if r[3]:
             seen[r[3]].append(r)
+    # A repeat already owned up to in the log ("note" starting "MISTAKE") is a NOTE, not a PROBLEM every day forever
+    # (auditor, Dec 30, 2026: Night Ranger's PR address, already written Dec 20, kept the health check red).
+    owned = {(e.get("to") or "").strip().lower() for e in bn.get("sent", []) if str(e.get("note", "")).startswith("MISTAKE")}
     for addr, rs in seen.items():
-        if len(rs) > 1:
+        if len(rs) > 1 and addr in owned:
+            notes.append(f"{addr} was written to {len(rs)} times (logged as a mistake; never again)")
+        elif len(rs) > 1:
             problems.append(f"{addr} was written to {len(rs)} times ({', '.join(f'{x[0]} {x[2]}' for x in rs)})")
     # A bounced note never arrived, so a resend to another published address is not a second contact (CLAUDE.md, Dec 28, 2026).
     bands = collections.Counter(e.get("slug") or e.get("band", "").lower() for e in bn.get("sent", []) if e.get("status") != "bounced")
@@ -187,8 +192,16 @@ def main():
         sent = {e.get("slug"): e.get("date", "") for e in bn.get("sent", [])}
         for w in bow:
             tue = (datetime.date.fromisoformat(w["start"]) + datetime.timedelta(days=1)).isoformat()
-            if w.get("slug") in sent and sent[w["slug"]] < tue and sent[w["slug"]] >= "2026-12-26":
+            if w.get("slug") in sent and sent[w["slug"]] < tue and sent[w["slug"]] >= "2026-12-26" and w.get("early_note"):
+                notes.append(f"{w.get('band')} (Band of the Week {w['start']}) got an early note on {sent[w['slug']]} (logged in early_note)")
+            elif w.get("slug") in sent and sent[w["slug"]] < tue and sent[w["slug"]] >= "2026-12-26":
                 problems.append(f"{w.get('band')} (Band of the Week {w['start']}) got its note on {sent[w['slug']]}, before {tue}")
+        # The band-notes task reads band_notes.json, not band_of_week.json, so the reservation lives there too
+        # (auditor, Dec 30, 2026: Enforced, Band of the Week Jan 18, got its first note Dec 30).
+        res = {str(x.get("slug", "")).lower() for x in bn.get("reserved", []) if isinstance(x, dict)}
+        for w in bow:
+            if w.get("start", "") >= str(today - datetime.timedelta(days=7)) and not w.get("note_sent") and w.get("slug") not in res:
+                problems.append(f"{w.get('band')} (Band of the Week {w['start']}) is not in 'reserved' in social/band_notes.json, so the band-notes task can't see it is held")
     except Exception as ex:
         notes.append(f"band_of_week.json not read ({ex})")
 

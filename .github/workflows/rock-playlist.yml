@@ -7,6 +7,7 @@ name: HeavyMusix Rock playlist (daily)
 on:
   schedule:
     - cron: "17 13 * * *"   # 6:17 AM Arizona
+    - cron: "47 18 * * *"   # 11:47 AM Arizona, backup: on Dec 30, 2026 the 6:17 start had not come by 12:30 PM (auditor)
   workflow_dispatch:
     inputs:
       setup_only:
@@ -31,7 +32,13 @@ jobs:
           python-version: "3.12"
       - name: Tools
         run: pip install --quiet google-api-python-client google-auth-oauthlib ytmusicapi pillow
+      - name: Once a day on the schedule (the backup start does nothing if the first one already ran today)
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(python3 -c "import json;R=json.load(open('social/rock_playlist_log.json')).get('runs',[]);print(R[0].get('date','') if R else '')" 2>/dev/null || true)
+          if [ "$last" = "$(date -u +%F)" ]; then echo "Already ran today ($last)."; echo "SKIP=1" >> $GITHUB_ENV; fi
       - name: Rock sign-in (from the YT_ROCK_TOKEN secret)
+        if: env.SKIP != '1'
         env:
           YT_ROCK_TOKEN: ${{ secrets.YT_ROCK_TOKEN }}
         run: |
