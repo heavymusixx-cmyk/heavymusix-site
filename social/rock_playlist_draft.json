@@ -1286,122 +1286,141 @@
    "song": "Come Together",
    "radio_plays_2014": 65,
    "score": 0.742,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "N0F1aIcWudI"
+   "videoId": "N0F1aIcWudI",
+   "fit": true
   },
   {
    "band": "Def Leppard",
    "song": "Rock of Ages",
    "radio_plays_2014": 65,
    "score": 0.742,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "fTAOLmEba4I"
+   "videoId": "fTAOLmEba4I",
+   "fit": true
   },
   {
    "band": "Steppenwolf",
    "song": "Magic Carpet Ride",
    "radio_plays_2014": 65,
    "score": 0.742,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "eGkGNCUQtWY"
+   "videoId": "eGkGNCUQtWY",
+   "fit": true
   },
   {
    "band": "Metallica",
    "song": "One",
    "spotify_streams": 933807438,
    "score": 0.739,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Lynyrd Skynyrd",
    "song": "What's Your Name",
    "radio_plays_2014": 64,
    "score": 0.736,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "e2_sRgujym0"
+   "videoId": "e2_sRgujym0",
+   "fit": true
   },
   {
    "band": "Slash",
    "song": "Flying Blind",
    "siriusxm_plays_week": 67,
    "score": 0.735,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Nickelback",
    "song": "Lift Somebody Up",
    "siriusxm_plays_week": 67,
    "score": 0.735,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Black Label Society",
    "song": "Ozzy's Song",
    "siriusxm_plays_week": 67,
    "score": 0.735,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Metal band: belongs on the metal side, not the rock playlist"
   },
   {
    "band": "George Thorogood",
    "song": "Bad to the Bone",
    "radio_plays_2014": 63,
    "score": 0.734,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "8KciRaANKmo"
+   "videoId": "8KciRaANKmo",
+   "fit": true
   },
   {
    "band": "Jimi Hendrix",
    "song": "Fire",
    "radio_plays_2014": 63,
    "score": 0.734,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "hsjjSm15h2U"
+   "videoId": "hsjjSm15h2U",
+   "fit": true
   },
   {
    "band": "Pat Benatar",
    "song": "Hit Me With Your Best Shot",
    "radio_plays_2014": 62,
    "score": 0.731,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "aU5aDqLUvug"
+   "videoId": "aU5aDqLUvug",
+   "fit": true
   },
   {
    "band": "Breaking Benjamin",
    "song": "The Diary of Jane",
    "spotify_streams": 896078813,
    "score": 0.73,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "pcAKbKUBUOQ"
+   "videoId": "pcAKbKUBUOQ",
+   "fit": true
   },
   {
    "band": "Avenged Sevenfold",
    "song": "Hail to the King",
    "spotify_streams": 876480083,
    "score": 0.728,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "MjwttGizNEs"
+   "videoId": "MjwttGizNEs",
+   "fit": true
   },
   {
    "band": "Nirvana",
@@ -1409,27 +1428,31 @@
    "radio_plays_2014": 24,
    "spotify_streams": 3237705507,
    "score": 0.727,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "7TDeBi34OtE"
+   "videoId": "7TDeBi34OtE",
+   "fit": true
   },
   {
    "band": "Rush",
    "song": "Freewill",
    "radio_plays_2014": 60,
    "score": 0.722,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "V7bbdIU95zM"
+   "videoId": "V7bbdIU95zM",
+   "fit": true
   },
   {
    "band": "The Warning",
    "song": "Bite My Tongue",
    "siriusxm_plays_week": 66,
    "score": 0.721,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "ZZ Top",
@@ -1437,10 +1460,11 @@
    "radio_plays_2014": 86,
    "spotify_streams": 356902553,
    "score": 0.72,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "tMhZizgTnj0"
+   "videoId": "tMhZizgTnj0",
+   "fit": true
   },
   {
    "band": "Black Sabbath",
@@ -1448,9 +1472,12 @@
    "radio_plays_2014": 40,
    "spotify_streams": 791634152,
    "score": 0.719,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Whitesnake",
@@ -1458,21 +1485,23 @@
    "radio_plays_2014": 84,
    "spotify_streams": 362155761,
    "score": 0.718,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "V6UFjGv1cic"
+   "videoId": "V6UFjGv1cic",
+   "fit": true
   },
   {
    "band": "Boston",
    "song": "Rock & Roll Band",
    "radio_plays_2014": 59,
    "score": 0.716,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "n-pC3ncVjEw"
+   "videoId": "n-pC3ncVjEw",
+   "fit": true
   },
   {
    "band": "Alice Cooper",
@@ -1480,49 +1509,56 @@
    "spotify_streams": 588006967,
    "siriusxm_plays_week": 43,
    "score": 0.711,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "XUhjIoDC7Pg"
+   "videoId": "XUhjIoDC7Pg",
+   "fit": true
   },
   {
    "band": "Foo Fighters",
    "song": "Best of You",
    "spotify_streams": 846321912,
    "score": 0.711,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "L6SIgRlijmU"
+   "videoId": "L6SIgRlijmU",
+   "fit": true
   },
   {
    "band": "Edgar Winter Group",
    "song": "Frankenstein",
    "radio_plays_2014": 58,
    "score": 0.71,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "juVZ1dbn_t0"
+   "videoId": "juVZ1dbn_t0",
+   "fit": true
   },
   {
    "band": "Metallica",
    "song": "For Whom The Bell Tolls",
    "spotify_streams": 840245168,
    "score": 0.709,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Cheap Trick",
    "song": "Surrender",
    "radio_plays_2014": 57,
    "score": 0.705,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "4gH9-YxLvyk"
+   "videoId": "4gH9-YxLvyk",
+   "fit": true
   },
   {
    "band": "Ram Jam",
@@ -1540,10 +1576,11 @@
    "song": "Won't Get Fooled Again",
    "radio_plays_2014": 56,
    "score": 0.698,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "Jtb10ZwbReY"
+   "videoId": "Jtb10ZwbReY",
+   "fit": true
   },
   {
    "band": "Rush",
@@ -1551,30 +1588,33 @@
    "radio_plays_2014": 77,
    "siriusxm_plays_week": 33,
    "score": 0.695,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "wPBinohXHLc"
+   "videoId": "wPBinohXHLc",
+   "fit": true
   },
   {
    "band": "Rick Derringer",
    "song": "Rock And Roll, Hoochie Koo",
    "radio_plays_2014": 55,
    "score": 0.693,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "KdSQA3SgWqk"
+   "videoId": "KdSQA3SgWqk",
+   "fit": true
   },
   {
    "band": "Steppenwolf",
    "song": "Born to Be Wild",
    "radio_plays_2014": 53,
    "score": 0.685,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "igvP806798U"
+   "videoId": "igvP806798U",
+   "fit": true
   },
   {
    "band": "ZZ Top",
@@ -1582,10 +1622,11 @@
    "radio_plays_2014": 109,
    "spotify_streams": 268174882,
    "score": 0.685,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "WzU3iR3Wrog"
+   "videoId": "WzU3iR3Wrog",
+   "fit": true
   },
   {
    "band": "Smashing Pumpkins",
@@ -1603,28 +1644,32 @@
    "song": "Edge of a Knife",
    "siriusxm_plays_week": 61,
    "score": 0.68,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Triumph",
    "song": "Lay It On the Line",
    "radio_plays_2014": 52,
    "score": 0.676,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "uHDSk16jDSE"
+   "videoId": "uHDSk16jDSE",
+   "fit": true
   },
   {
    "band": "Nickelback",
    "song": "Burn It to the Ground",
    "spotify_streams": 702156662,
    "score": 0.676,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "YZRzi-xr_1M"
+   "videoId": "YZRzi-xr_1M",
+   "fit": true
   },
   {
    "band": "Scorpions",
@@ -1632,19 +1677,23 @@
    "radio_plays_2014": 76,
    "spotify_streams": 315834725,
    "score": 0.675,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "qKhorc1aYro"
+   "videoId": "qKhorc1aYro",
+   "fit": true
   },
   {
    "band": "Iron Maiden",
    "song": "The Trooper",
    "spotify_streams": 668317197,
    "score": 0.665,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Crossover band: plays on the metal radio only, never in the rock playlist"
   },
   {
    "band": "Mötley Crüe",
@@ -1652,27 +1701,31 @@
    "radio_plays_2014": 25,
    "spotify_streams": 1066240339,
    "score": 0.662,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "y5Qkk42iYQE"
+   "videoId": "y5Qkk42iYQE",
+   "fit": true
   },
   {
    "band": "Evanescence",
    "song": "Going Under",
    "spotify_streams": 664497101,
    "score": 0.662,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Queens of the Stone Age",
    "song": "No One Knows",
    "spotify_streams": 663185821,
    "score": 0.659,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "z_59a_hnYdU"
+   "videoId": "z_59a_hnYdU",
+   "fit": true
   },
   {
    "band": "Twisted Sister",
@@ -1681,10 +1734,11 @@
    "spotify_streams": 568437479,
    "siriusxm_plays_week": 36,
    "score": 0.655,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "orsonBB3Lf4"
+   "videoId": "orsonBB3Lf4",
+   "fit": true
   },
   {
    "band": "Deep Purple",
@@ -4391,12 +4445,13 @@
    "spotify_streams": 1759048540,
    "siriusxm_plays_week": 27,
    "score": 0.661,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "yZR4zH9Zy34"
+   "videoId": "yZR4zH9Zy34",
+   "fit": true
   },
   {
    "band": "Boston",

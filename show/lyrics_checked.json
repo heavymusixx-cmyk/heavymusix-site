@@ -8348,6 +8348,286 @@
    "date": "2026-12-29",
    "verdict": "heavy_keep",
    "why": "Heavy: keep (Dec 29). Could not find the lyrics or any write-up online; the title is about alchemy, nothing against the rule found."
+  },
+  "rock|Aerosmith|Come Together": {
+   "band": "Aerosmith",
+   "song": "Come Together",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "Beatles cover, playful character sketch"
+  },
+  "rock|Def Leppard|Rock of Ages": {
+   "band": "Def Leppard",
+   "song": "Rock of Ages",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "rock anthem, party"
+  },
+  "rock|Steppenwolf|Magic Carpet Ride": {
+   "band": "Steppenwolf",
+   "song": "Magic Carpet Ride",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "feel-good trip song"
+  },
+  "rock|Metallica|One": {
+   "band": "Metallica",
+   "song": "One",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "anti-war story of a wounded soldier"
+  },
+  "rock|Lynyrd Skynyrd|What's Your Name": {
+   "band": "Lynyrd Skynyrd",
+   "song": "What's Your Name",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "road and pickup story"
+  },
+  "rock|Slash|Flying Blind": {
+   "band": "Slash",
+   "song": "Flying Blind",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "personal struggle"
+  },
+  "rock|Nickelback|Lift Somebody Up": {
+   "band": "Nickelback",
+   "song": "Lift Somebody Up",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "uplifting, help others"
+  },
+  "rock|Black Label Society|Ozzy's Song": {
+   "band": "Black Label Society",
+   "song": "Ozzy's Song",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "tribute to Ozzy"
+  },
+  "rock|George Thorogood|Bad to the Bone": {
+   "band": "George Thorogood",
+   "song": "Bad to the Bone",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "boastful bad-boy character"
+  },
+  "rock|Jimi Hendrix|Fire": {
+   "band": "Jimi Hendrix",
+   "song": "Fire",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "love song"
+  },
+  "rock|Pat Benatar|Hit Me With Your Best Shot": {
+   "band": "Pat Benatar",
+   "song": "Hit Me With Your Best Shot",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "defiance anthem"
+  },
+  "rock|Breaking Benjamin|The Diary of Jane": {
+   "band": "Breaking Benjamin",
+   "song": "The Diary of Jane",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "relationship struggle"
+  },
+  "rock|Avenged Sevenfold|Hail to the King": {
+   "band": "Avenged Sevenfold",
+   "song": "Hail to the King",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "story of a tyrant king"
+  },
+  "rock|Nirvana|Smells Like Teen Spirit": {
+   "band": "Nirvana",
+   "song": "Smells Like Teen Spirit",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "youth apathy"
+  },
+  "rock|Rush|Freewill": {
+   "band": "Rush",
+   "song": "Freewill",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "about choosing your own path"
+  },
+  "rock|The Warning|Bite My Tongue": {
+   "band": "The Warning",
+   "song": "Bite My Tongue",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "frustration, speaking up"
+  },
+  "rock|ZZ Top|Gimme All Your Lovin'": {
+   "band": "ZZ Top",
+   "song": "Gimme All Your Lovin'",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "love song"
+  },
+  "rock|Black Sabbath|Iron Man": {
+   "band": "Black Sabbath",
+   "song": "Iron Man",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "sci-fi revenge story"
+  },
+  "rock|Whitesnake|Here I Go Again": {
+   "band": "Whitesnake",
+   "song": "Here I Go Again",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "going it alone"
+  },
+  "rock|Boston|Rock & Roll Band": {
+   "band": "Boston",
+   "song": "Rock & Roll Band",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "band origin story"
+  },
+  "rock|Alice Cooper|Poison": {
+   "band": "Alice Cooper",
+   "song": "Poison",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "toxic attraction"
+  },
+  "rock|Foo Fighters|Best of You": {
+   "band": "Foo Fighters",
+   "song": "Best of You",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "struggle, giving your all"
+  },
+  "rock|Edgar Winter Group|Frankenstein": {
+   "band": "Edgar Winter Group",
+   "song": "Frankenstein",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "instrumental"
+  },
+  "rock|Metallica|For Whom The Bell Tolls": {
+   "band": "Metallica",
+   "song": "For Whom The Bell Tolls",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "war story (Hemingway)"
+  },
+  "rock|Cheap Trick|Surrender": {
+   "band": "Cheap Trick",
+   "song": "Surrender",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "family and growing up story"
+  },
+  "rock|The Who|Won't Get Fooled Again": {
+   "band": "The Who",
+   "song": "Won't Get Fooled Again",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "political disillusion"
+  },
+  "rock|Rush|The Spirit of Radio": {
+   "band": "Rush",
+   "song": "The Spirit of Radio",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "about radio and music"
+  },
+  "rock|Rick Derringer|Rock And Roll, Hoochie Koo": {
+   "band": "Rick Derringer",
+   "song": "Rock And Roll, Hoochie Koo",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "party song"
+  },
+  "rock|Steppenwolf|Born to Be Wild": {
+   "band": "Steppenwolf",
+   "song": "Born to Be Wild",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "biker freedom"
+  },
+  "rock|ZZ Top|Tush": {
+   "band": "ZZ Top",
+   "song": "Tush",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "party, innuendo"
+  },
+  "rock|Saliva|Edge of a Knife": {
+   "band": "Saliva",
+   "song": "Edge of a Knife",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "life on the edge struggle"
+  },
+  "rock|Triumph|Lay It On the Line": {
+   "band": "Triumph",
+   "song": "Lay It On the Line",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "honesty in love"
+  },
+  "rock|Nickelback|Burn It to the Ground": {
+   "band": "Nickelback",
+   "song": "Burn It to the Ground",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "party song"
+  },
+  "rock|Scorpions|No One Like You": {
+   "band": "Scorpions",
+   "song": "No One Like You",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "love song"
+  },
+  "rock|Iron Maiden|The Trooper": {
+   "band": "Iron Maiden",
+   "song": "The Trooper",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "Charge of the Light Brigade war story"
+  },
+  "rock|Mötley Crüe|Kickstart My Heart": {
+   "band": "Mötley Crüe",
+   "song": "Kickstart My Heart",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "speed and adrenaline"
+  },
+  "rock|Evanescence|Going Under": {
+   "band": "Evanescence",
+   "song": "Going Under",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "escaping a bad relationship"
+  },
+  "rock|Aerosmith|Dream On": {
+   "band": "Aerosmith",
+   "song": "Dream On",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "ambition and aging"
+  },
+  "rock|Queens of the Stone Age|No One Knows": {
+   "band": "Queens of the Stone Age",
+   "song": "No One Knows",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "love and confusion"
+  },
+  "rock|Twisted Sister|We're Not Gonna Take It": {
+   "band": "Twisted Sister",
+   "song": "We're Not Gonna Take It",
+   "verdict": "ok",
+   "date": "2026-12-29",
+   "why": "youth rebellion anthem"
   }
  }
 }
