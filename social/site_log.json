@@ -2,6 +2,14 @@
   {
     "date": "2026-12-30",
     "changed": [
+      "Rule: phone notes about errors go to Heavy only when he has to act, or something is down and we could not fix it. Fixed errors are logged and go in Sunday's report. Covers every task."
+    ],
+    "why": "Heavy, Dec 30: error notes were confusing because most were already fixed. Touches: the last step of every task that reports fixes. Turned down: switching phone notes off, because he would miss the ones that need him.",
+    "undo": "Remove the 'Phone notes about errors' line in CLAUDE.md"
+  },
+  {
+    "date": "2026-12-30",
+    "changed": [
       "Auditor (12:26 PM): the rock playlist robot's 6:17 AM start had not come by 12:30 PM (GitHub skipped or delayed it; Dec 29's came 7.5 hours late), and the last run had left AC/DC, Def Leppard and Scorpions closer than 8 songs. Started it by hand: 13 added, 2 removed, spacing fixed, 198 songs all lyrics-ok. rock-playlist.yml now has a backup start at 11:47 AM Arizona that does nothing if the morning run already ran that day.",
       "Auditor: Enforced (Band of the Week Jan 18) got its first band note Dec 30 because the band-notes task reads band_notes.json, not band_of_week.json. band_notes.json now has 'reserved' (the 4 Band of the Week bands and Jinjer, each with 'until'), CLAUDE.md's band-notes line says to skip them, and scripts/outreach_check.py flags a Band of the Week band missing from 'reserved'.",
       "Auditor: outreach_check.py turned two already-owned mistakes (Night Ranger's PR address, logged 'MISTAKE'; Enforced's early note, logged in early_note) into permanent PROBLEM lines that would keep the health check red forever; they now show as NOTE lines, new repeats still raise a PROBLEM."
