@@ -58,6 +58,11 @@ if ROCK:
     _c = Image.new("RGBA", (logo.width, logo.height + 64), (0, 0, 0, 0)); _c.paste(logo, (0, 0), logo)
     ImageDraw.Draw(_c).text((logo.width // 2, logo.height + 26), "R O C K", font=fb(42), fill=HOT, anchor="mm"); logo = _c
 
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import song_line
+track = next(x for x in json.load(open(os.path.join(ROOT, "social", "free_music.json")))["tracks"]
+             if x.get("file") and x.get("status") == "approved" and x.get("video"))
+
 # Headline sized to fill the middle of the screen.
 probe = ImageDraw.Draw(bg)
 size = 84
@@ -98,7 +103,8 @@ for i in range(FPS * SECS):
                 ls = ls[:most]; ls[-1] = ls[-1].rsplit(" ", 1)[0].rstrip(",;:") + "..."
             for ln in ls:
                 d.text((x + 30, yy), ln, font=fb(fs), fill=BONE); yy += int(fs * 1.22)
-        d.text((CX, BOT - 14), link, font=fb(44), fill=BONE, anchor="mm")
+        d.text((CX, BOT - 32), link, font=fb(44), fill=BONE, anchor="mm")
+        song_line.draw(d, CX, BOT + 24, track["credit"], fb, BONE, 32)   # what is playing, the whole time
     else:  # end card
         a = ease((t - 10) / 0.6)
         im.paste(logo, (CX - logo.width // 2, 330), logo)
@@ -111,13 +117,12 @@ for i in range(FPS * SECS):
         d.text((CX + 60, 1060), "or go to " + link, font=fb(34), fill=BONE, anchor="mm")
         shadow_text(d, (CX + 60, 1210), "Where the" if ROCK else "Where every Band", fm(54), HOT, anchor="mm")
         shadow_text(d, (CX + 60, 1275), "Rockers live." if ROCK else "and MetalHead belongs.", fm(54), HOT, anchor="mm")
+        song_line.draw(d, CX + 60, 1355, track["credit"], fb, BONE, 32, 600)
     if t < 0.15:  # red flash on the first hit
         im = Image.blend(im, Image.new("RGB", (W, H), (200, 20, 30)), 0.45 * (1 - t / 0.15))
     ImageDraw.Draw(im).rectangle([0, H - 14, int(W * (t / SECS)), H], fill=HOT)
     im.save(f"{tmp}/f{i:04d}.jpg", quality=92)
 
-track = next(x for x in json.load(open(os.path.join(ROOT, "social", "free_music.json")))["tracks"]
-             if x.get("file") and x.get("status") == "approved" and x.get("video"))
 start = track.get("clip_starts", [0])[0]
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%04d.jpg",
                 "-ss", str(start), "-t", str(SECS), "-i", os.path.join(ROOT, track["file"]),

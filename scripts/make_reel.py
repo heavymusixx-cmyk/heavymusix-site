@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig_card as C
+import song_line
 
 W, H, FPS, SECS = 1080, 1920, 30, 12
 # Story beats (Dec 26, 2026; Heavy: "you are not learning adjusting"). Our Shorts were watched 10-11 of 12 seconds on average:
@@ -221,6 +222,7 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
         d = ImageDraw.Draw(im)
         im.alpha_composite(small, ((W - sw) // 2, 215))
         _spaced(d, (W / 2, SAFE_BOTTOM - 20), "HEAVYMUSIX.COM", C._font(C.BOLD, 30), GREY, 7)
+        song_line.draw(d, W / 2, SAFE_BOTTOM + 45, credit, lambda z: C._font(C.BOLD, z), INK)   # what is playing, the whole time
     frame_ly = _layer(frame_l)
 
     def endl(im):
@@ -237,7 +239,10 @@ def make(out, kicker, big, body, music=None, start=0.0, credit=""):
         corner_arrow(d, RED)
         d.text((W / 2 + 60, 1090), "or go to heavymusix.com", font=C._font(C.BOLD, 34), fill=GREY, anchor="mm")
         if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
-            d.text((W / 2 + 60, 1160), credit, font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
+            song_line.draw(d, W / 2 + 60, 1165, credit, lambda z: C._font(C.BOLD, z), INK, width=680)
+            lic = re.search(r"CC BY[\w .-]*$", credit)
+            if lic:
+                d.text((W / 2 + 60, 1210), "Music license: " + lic.group(0), font=C._font(C.BOLD, 24), fill=GREY, anchor="mm")
     end_l = _layer(endl)
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]

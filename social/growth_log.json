@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-29",
+  "change": "Every new daily video (scripts/make_reel.py, make_clip_hook.py, metal and rock) now shows the song name and artist on screen the whole time, with a small music note (scripts/song_line.py), and bigger on the end card. Heavy said yes. Undo: remove the song_line.draw lines.",
+  "why": "A fan asked 'Que tema es este' on the Cozy Powell Short (QOP-gQyXEEY): the credit was tiny, up under 2 seconds, and the screen named Black Sabbath and Rainbow. Touches: all new clips; already-made clips are unchanged. Turned down: music credit in the caption only (few people open it).",
+  "check": "Jan 12: 'what song is this' questions on videos made after Dec 29 should be 0, and average watch time no lower than before."
+ },
+ {
+  "date": "2026-12-29",
   "change": "Social manager (evening): no new levers pulled; the next 7 days were already reworked today by the posts auditor and growth task (hooks on new-band mornings, stories in place of ads). Checked and left as is.",
   "why": "Last 4 days of YouTube Shorts: story Shorts 1,002 to 1,582 views (Trivium, Lemmy, Judas Priest, Lars Ulrich); bare new-band Shorts 32 (Praetor, title 'New on HeavyMusix Radio: Praetor') and 291 (Bloodstain); plain ads 52 (Exodus) and 82 (Testament). On Instagram the new-band Collab post won (Bloodstain 844 views, 46 likes) but Praetor sits at 10 after 12 hours.",
   "check": "Jan 3: Blue Medusa (Dec 31) and Entheos (Jan 2) morning Shorts, now titled with their hook, against Praetor's 32. If they pass 300, keep hooked titles for every new-band morning; if not, move new bands to the 1:41 slot and keep mornings for stories."
