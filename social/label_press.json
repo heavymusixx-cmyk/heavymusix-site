@@ -72,7 +72,7 @@
    "side": "metal",
    "to": "freeman@freemanpromotions.com",
    "status": "sent",
-   "notes": ""
+   "notes": "auto-reply Dec 30: out of office, back Jan 4"
   },
   {
    "date": "2026-12-20",
@@ -132,6 +132,24 @@
    "source": "https://www.earmusic.com/contact/",
    "status": "sent",
    "notes": "listed as Press; named Alice Cooper and Deep Purple"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Sure Shot Worx (Europe press for 20 Buck Spin)",
+   "side": "metal",
+   "to": "jan@sureshotworx.de",
+   "source": "https://www.20buckspin.com/pages/contact",
+   "status": "sent",
+   "notes": "20 Buck Spin's own contact page names it as the Europe press contact (US press is Earsplit, asked Dec 20); named Fulci"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "CMM (Germany, PR)",
+   "side": "both",
+   "to": "sonja@cmm-marketing.com",
+   "source": "https://www.cmm-marketing.com/61/team",
+   "status": "sent",
+   "notes": "listed there as Head of Promotion, online promo; named Motörhead and Steelheart; counts as the second metal request"
   }
  ],
  "targets_metal": [
@@ -139,32 +157,24 @@
   "Roadrunner Records",
   "Spinefarm",
   "Prosthetic (via MNRK, already listed: skip)",
-  "Peaceville",
   "Candlelight",
-  "AFM Records",
   "Reigning Phoenix Music (addresses on reigningphoenixmusic.com/contact are hidden from page readers: open it in a real browser)",
-  "Frontiers (metal side)",
-  "Listenable",
-  "Agonia",
   "Willowtip",
-  "20 Buck Spin",
   "Profound Lore",
   "Southern Lord",
-  "Closed Casket Activities",
-  "Pure Noise",
+  "Pure Noise (US press is Big Picture Media, dayna@bigpicturemediaonline.com, on purenoise.net/contact: first find one of its bands that has a page with us)",
   "Nuclear Blast Germany (new address)",
+  "Wilful & Sullivan (UK PR, named on saxon747.com/contact: confirm the address on its own site)",
   "The PR firms named on our metal bands' own contact pages"
  ],
  "targets_rock": [
-  "Frontiers Music",
   "Better Noise Music (SRO PR handled its press as of Jan 2026, asked Dec 29: only write if it has its own press address)",
-  "Fearless Records",
   "Sumerian Records",
   "Rise Records",
   "Earache (rock roster)",
   "BMG (rock press)",
   "Big Machine Rock",
-  "Thirty Tigers",
+  "New Ocean Media (US PR, named on saxon747.com/contact; got a Saxon band note Dec 28: not before Jan 5)",
   "The PR firms named on our rock bands' own contact pages"
  ],
  "_targets_note": "Names to look up, not confirmed contacts. Check each still exists and publishes a press address before writing.",
@@ -186,6 +196,54 @@
    "who": "Hold Tight (PR)",
    "side": "metal",
    "notes": "about and press pages show no address, form only"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Peaceville",
+   "side": "metal",
+   "notes": "contact page has forms only"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Listenable",
+   "side": "metal",
+   "notes": "site shows only the general info@ address, no press one"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Agonia",
+   "side": "metal",
+   "notes": "contact page is closed to page readers: open it in a real browser"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "AFM Records",
+   "side": "metal",
+   "notes": "contact page moved to afm-records.com and could not be opened this run: try that page again"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Closed Casket Activities",
+   "side": "metal",
+   "notes": "search found no contact page or press address"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Frontiers Music (metal and rock)",
+   "side": "rock",
+   "notes": "about page shows no address, no contact page found"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Fearless Records",
+   "side": "rock",
+   "notes": "contact page shows no address"
+  },
+  {
+   "date": "2026-12-30",
+   "who": "Thirty Tigers",
+   "side": "rock",
+   "notes": "contact form page; could not be opened to check for a press address"
   }
  ]
 }
