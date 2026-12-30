@@ -138,13 +138,29 @@ def main():
             print(TODAY + dt.timedelta(days=i), "|", x["title"], "|", x["big"], "|", x["b1"], "|", x["b2"]) if x else print("nothing left")
             if x: done[str(TODAY + dt.timedelta(days=i))] = x
         return
+    # Posts auditor, Dec 30, 2026: the 5:37 PM timer started at 12:09 AM, put Dec 30's Short on YouTube, and autopost.py (which
+    # waits for 8 AM on a late timer) skipped the shared accounts, so Instagram, Facebook and Threads never got it. A late
+    # timer before 8 AM Arizona now does nothing here either, so YouTube and the shared accounts always go out in one run.
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=7)).hour < 8:
+        print("Late timer before 8 AM Arizona: the rock Short waits for the day's run."); return
+    if str(TODAY) in done and "--make" not in sys.argv:
+        # Today's Short is on YouTube but the shared accounts may have missed it: remake the same clip (no second YouTube
+        # upload) so autopost.py rock can post it. It skips by itself when rock_social.json already has today.
+        shared = json.load(open("social/rock_social.json", encoding="utf-8")) if os.path.exists("social/rock_social.json") else {}
+        if f"{TODAY}-rock" not in shared and not os.path.exists(f"social/cards/{TODAY}-rock.mp4"):
+            same = next((y for kind in ideas(TODAY).values() for y in kind if y["key"] == done[str(TODAY)].get("key")), None)
+            if same:
+                try:
+                    json.dump(social_item(same, make(same, "/tmp/rock-short.mp4")), open("social/rock_today.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+                    print("Remade today's rock Short for the shared accounts:", same["title"])
+                except subprocess.CalledProcessError:
+                    print("Remake failed its video check; the shared accounts skip it today.")
+        print("Today's rock Short already went out:", done[str(TODAY)].get("youtube")); return
     x = pick(TODAY, done)
     if not x:
         sys.exit("No rock Short left to make that has not been posted already.")
     if "--make" in sys.argv:
         print(x["title"]); print(json.dumps(social_item(x, make(x, sys.argv[sys.argv.index("--make") + 1])), ensure_ascii=False)); return
-    if str(TODAY) in done:
-        print("Today's rock Short already went out:", done[str(TODAY)].get("youtube")); return
     raw = os.environ.get("YT_ROCK_TOKEN", "").strip()
     if not raw:
         sys.exit("No YT_ROCK_TOKEN: the rock channel is not signed in.")
