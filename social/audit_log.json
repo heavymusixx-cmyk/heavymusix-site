@@ -2,6 +2,20 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2026-12-29",
+   "checked": 31,
+   "wrong": 3,
+   "fixed": 3,
+   "items": "5 news stories (Bleeding Through, Category 7 re-check, Dream Theater, Hellsinki/Milwaukee re-check, venues feature re-check), 12 shows (SOAD/FNM Rio, Obituary Saint Vitus x2, Wolves in the Throne Room Chicago/Brooklyn/Austin/Mesa, Planet Desert Rock Weekend x4, Iron Maidens Tucson), 3 band pages (aisagasu eye shadow, ALLEGAEON, Amon Amarth), 3 festivals (Mangualde HardMetalFest, 70000 Tons of Metal, ShipRocked), 2 merch venues (Irving Plaza, The Belasco), block list (no build warnings), 5 pages at 390/1280 (no overflow, broken images, dead links)",
+   "errors": [
+    "Bleeding Through story: 'Christmas Day post' and Doc Coyle still filling in",
+    "aisagasu eye shadow bio: Tokyo base, sold-out WWW X, million views unconfirmed",
+    "Planet Desert Rock Weekend VII Jan 31: Carson no longer on official ticket page"
+   ],
+   "notes": "System of a Down + Faith No More (Rio, Jan 15) and the Dec 11 Faith No More story show on the metal side although Faith No More is a rock-corner band (social/rock_bands.json); left for the side rules owner, not a fact error. PDRW Jan 31 official page now lists Faerie Ring (one source only, not added).",
+   "gap_closed": "CLAUDE.md 'Only what the source says': days, sold-out, home city and view counts need two sources in those words; world-shows task re-reads multi-night festival ticket pages within 30 days"
+  },
+  {
    "date": "2026-12-28",
    "checked": 32,
    "wrong": 6,

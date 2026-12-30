@@ -2,6 +2,14 @@
   {
     "date": "2026-12-29",
     "changed": [
+      "Facts auditor fixed 3 errors: Bleeding Through story said 'Christmas Day post' (sources say only a holiday post, Metal Injection Dec 28) and implied Doc Coyle still fills in (he played the Dec 3-5 shows); aisagasu eye shadow bio claimed a Tokyo base, a sold-out WWW X show and a million-view video, none confirmed on two sources (rewritten to confirmed facts); Planet Desert Rock Weekend VII night 4 (Jan 31, Las Vegas) listed Carson, no longer on the official ticket page."
+    ],
+    "why": "Daily facts audit, 31 items checked. Gap closed: CLAUDE.md 'Only what the source says'. Touches: story text, one bio, one festival-night bill; no dates or links removed. Turned down: adding Faerie Ring to Jan 31 (one source only).",
+    "undo": "git revert the 'Facts auditor' commit of Dec 29"
+  },
+  {
+    "date": "2026-12-29",
+    "changed": [
       "Nothing broken today (caretaker 3:37 PM run): build clean with no warnings; 9 pages checked at 390px and 1280px (home, shows, Phoenix, Testament, news, search, For bands, festivals, rock home) with no sideways scrolling, no broken images, no page errors; side test 2,096 pages all good; no past shows listed; no stale tour checks.",
       "Design idea saved: email box on newsletter.html is started (7 in 2 days) but never sent."
     ],

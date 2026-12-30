@@ -10,9 +10,9 @@ var NEWS = [
     tag: "News",
     title: "Bleeding Through will spend early 2027 writing and recording their 10th album, as guitarist John Arnold recovers",
     text: [
-      "Bleeding Through are heading back to work. In a Christmas Day post on Instagram, the band said they will spend the first few months of 2027 writing and recording their 10th full-length album, aiming to make another record their \"tribe can be proud of.\"",
+      "Bleeding Through are heading back to work. In a holiday post on Instagram, the band said they will spend the first few months of 2027 writing and recording their 10th full-length album, aiming to make another record their \"tribe can be proud of.\"",
       "The new album will follow \"Nine\", which came out on February 14, 2025 on SharpTone Records, with guest spots from Doc Coyle, Andrew Neufeld and Brian Fair. No title, label or release date has been shared for album number ten yet.",
-      "The news comes as guitarist John Arnold recovers from a heart attack he suffered this year. The band says he is on the mend, and Doc Coyle of God Forbid has been filling in for him on stage in the meantime.",
+      "The news comes as guitarist John Arnold recovers from a heart attack he suffered this year. The band says he is on the mend, and Doc Coyle of God Forbid filled in for him at the band's early December shows in Southern California.",
       "Source: Metal Injection, Theprp.com, Lambgoat"
     ]
   },
