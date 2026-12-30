@@ -6,6 +6,17 @@
 */
 var NEWS = [
   {
+    date: "2026-12-30",
+    tag: "News",
+    title: "Testament's Chuck Billy still warms up with the same vocal tape before every show, more than 40 years on",
+    text: [
+      "Testament's Chuck Billy has one ritual he never skips. In a new interview with Metal Nation, the Bay Area thrash frontman says he still warms up with a 40-minute vocal tape made by Berkeley singing teacher Judy Davis, a recording he has leaned on for more than four decades.",
+      "He runs it twice before every show. Years of sharing small backstage rooms taught him to do the exercises softly instead of at full voice, so the rest of the band can still hang out in the dressing room. As he put it in another interview earlier this month: \"I won't sing a show unless I use that tape to warm up.\"",
+      "Billy was talking about his memoir \"Holding My Breath: The Two Testaments Of Chuck Billy\", out since November with a foreword by Rob Halford. Testament head out again on February 12 as special guests on Meshuggah's 35-date \"Forty-Year Anomaly\" North American tour with Blood Incantation, which stops at Phoenix's Arizona Financial Theatre on April 27.",
+      "Source: Metal Nation, Blabbermouth"
+    ]
+  },
+  {
     date: "2026-12-29",
     tag: "News",
     title: "Bleeding Through will spend early 2027 writing and recording their 10th album, as guitarist John Arnold recovers",

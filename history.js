@@ -286,5 +286,11 @@ var HISTORY = {
     {year: 1978, type: "Event", text: "Iron Maiden start a two-day New Year's weekend session at Spaceward Studios in Cambridge, England, cutting the four-song demo that became \"The Soundhouse Tapes\": \"Prowler\", \"Invasion\", \"Iron Maiden\" and \"Strange World\".", band: "iron-maiden", source: "Wikipedia, Louder"},
     {year: 1979, type: "Born", text: "Tommy Clufetos is born in Detroit, Michigan. He drummed for Ted Nugent, Alice Cooper and Rob Zombie, joined Ozzy Osbourne's band in 2010 and toured with Black Sabbath on the \"13\" run and the farewell tour, \"The End\".", band: "black-sabbath", source: "Wikipedia, BraveWords"},
     {year: 2023, type: "Event", text: "Arch Enemy and guitarist Jeff Loomis part ways after about nine years, on friendly terms. Joey Concepcion, who had filled in for Loomis at European festivals in 2018, takes his place.", band: "arch-enemy", source: "Wikipedia, Antimusic"}
+  ],
+  "12-31": [
+    {year: 1963, type: "Born", text: "Scott Ian is born in Queens, New York. The rhythm guitar engine of Anthrax, he has driven the band's riffs from the early 1980s to today.", band: "anthrax", source: "Wikipedia, BraveWords"},
+    {year: 1973, type: "Event", text: "AC/DC play their first ever show, on New Year's Eve at Chequers nightclub in Sydney, Australia, with Dave Evans on vocals.", band: "", source: "Louder, BraveWords"},
+    {year: 1984, type: "Event", text: "Def Leppard drummer Rick Allen loses his left arm in a car crash near Sheffield, England. He was back on stage with the band in August 1986, including Monsters of Rock at Castle Donington.", band: "", source: "Wikipedia, Ultimate Classic Rock"},
+    {year: 1999, type: "Event", text: "Metallica see in the year 2000 with a New Year's Eve show at the Pontiac Silverdome in Michigan, with Kid Rock and Ted Nugent also on the bill.", band: "metallica", source: "Wikipedia, Metro Times"}
   ]
 };
