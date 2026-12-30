@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-29 13:47 Arizona",
+ "updated": "2026-12-30 00:52 Arizona",
  "summary": {
-  "visitors_last_7_days": 181,
+  "visitors_last_7_days": 196,
   "listening_hours_last_7_days": 1.0,
   "youtube_radio_plays_last_7_days": null,
   "money_milestones": {
    "youtube_entry_tier": {
-    "subscribers": 13,
+    "subscribers": 15,
     "subscribers_goal": 500,
-    "subscribers_pct": 2.6,
-    "shorts_views_90d": 17443,
+    "subscribers_pct": 3.0,
+    "shorts_views_90d": 18642,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.6,
-    "uploads_90d": 25,
+    "uploads_90d": 26,
     "uploads_goal": 3
    },
    "youtube_full_tier": {
     "subscribers_goal": 1000,
-    "subscribers_pct": 1.3,
+    "subscribers_pct": 1.5,
     "shorts_views_goal": 10000000,
     "shorts_views_pct": 0.2
    },
@@ -32,50 +32,50 @@
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 25,
-    "vs_7d": 12
+    "now": 31,
+    "vs_7d": 15
    },
    "azmusix_visitors_yesterday": {
     "now": 0,
     "vs_7d": 0
    },
    "listeners_yesterday": {
-    "now": 1,
-    "vs_7d": 1
+    "now": 0,
+    "vs_7d": -1
    },
    "listening_hours_yesterday": {
-    "now": 1.0,
-    "vs_7d": 1.0
+    "now": 0.0,
+    "vs_7d": 0.0
    },
    "avg_listeners_now": {
-    "now": 0.04,
-    "vs_7d": 0.04
+    "now": 0.0,
+    "vs_7d": 0.0
    },
    "instagram_followers": {
-    "now": 23,
-    "vs_7d": 6
+    "now": 24,
+    "vs_7d": 7
    },
    "facebook_followers": {
     "now": 2,
     "vs_7d": 2
    },
    "threads_followers": {
-    "now": 0,
-    "vs_7d": 0
+    "now": 1,
+    "vs_7d": 1
    },
    "youtube_subscribers": {
-    "now": 13,
-    "vs_7d": 8
+    "now": 15,
+    "vs_7d": 7
    },
    "youtube_views": {
-    "now": 17273,
-    "vs_7d": 15702
+    "now": 17552,
+    "vs_7d": 15308
    },
    "youtube_radio_views": {
-    "now": 4817
+    "now": 4878
    },
    "youtube_rock_views": {
-    "now": 0
+    "now": 1
    },
    "email_subscribers": {
     "now": 1,
@@ -91,43 +91,43 @@
    },
    "song_shares_yesterday": {
     "now": 0,
-    "vs_7d": 0
+    "vs_7d": -1
    }
   },
   "working_last_14_days": {
-   "type:history": {
-    "posts": 2,
-    "views": 1400,
-    "interactions": 18,
-    "views_per_post": 700.0,
-    "interactions_per_post": 9.0
-   },
    "platform:youtube": {
-    "posts": 25,
-    "views": 17443,
-    "interactions": 331,
-    "views_per_post": 697.7,
-    "interactions_per_post": 13.24
+    "posts": 26,
+    "views": 18642,
+    "interactions": 356,
+    "views_per_post": 717.0,
+    "interactions_per_post": 13.69
+   },
+   "type:history": {
+    "posts": 6,
+    "views": 2489,
+    "interactions": 46,
+    "views_per_post": 414.8,
+    "interactions_per_post": 7.67
    },
    "type:news": {
-    "posts": 89,
-    "views": 17967,
-    "interactions": 410,
-    "views_per_post": 201.9,
-    "interactions_per_post": 4.61
+    "posts": 88,
+    "views": 18240,
+    "interactions": 416,
+    "views_per_post": 207.3,
+    "interactions_per_post": 4.73
    },
    "platform:instagram": {
-    "posts": 24,
-    "views": 2096,
-    "interactions": 92,
-    "views_per_post": 87.3,
-    "interactions_per_post": 3.83
+    "posts": 26,
+    "views": 2184,
+    "interactions": 94,
+    "views_per_post": 84.0,
+    "interactions_per_post": 3.62
    },
    "type:shows": {
     "posts": 7,
-    "views": 526,
+    "views": 527,
     "interactions": 18,
-    "views_per_post": 75.1,
+    "views_per_post": 75.3,
     "interactions_per_post": 2.57
    },
    "type:promo": {
@@ -146,17 +146,17 @@
    },
    "platform:threads": {
     "posts": 30,
-    "views": 294,
-    "interactions": 0,
-    "views_per_post": 9.8,
-    "interactions_per_post": 0.0
+    "views": 333,
+    "interactions": 6,
+    "views_per_post": 11.1,
+    "interactions_per_post": 0.2
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 232,
-    "interactions": 27,
-    "views_per_post": 7.7,
-    "interactions_per_post": 0.9
+    "views": 269,
+    "interactions": 28,
+    "views_per_post": 9.0,
+    "interactions_per_post": 0.93
    },
    "type:tips": {
     "posts": 3,
@@ -169,33 +169,33 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2253,
+    "views": 2267,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1582,
+    "views": 1590,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
    {
     "platform": "youtube",
-    "views": 1467,
+    "views": 1468,
     "text": "Iron Maiden: Dave Murray turns 70",
     "link": "https://youtube.com/shorts/sfZyQb060Uw"
+   },
+   {
+    "platform": "youtube",
+    "views": 1386,
+    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
+    "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
    {
     "platform": "youtube",
     "views": 1385,
     "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
     "link": "https://youtube.com/shorts/Sl82yCqL97g"
-   },
-   {
-    "platform": "youtube",
-    "views": 1384,
-    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
-    "link": "https://youtube.com/shorts/23SH-_W7srE"
    }
   ]
  },
@@ -370,6 +370,25 @@
    "youtube_views": 17273,
    "youtube_radio_views": 4817,
    "youtube_rock_views": 0,
+   "email_subscribers": 1,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-30",
+   "visitors_yesterday": 31,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 0,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 24,
+   "facebook_followers": 2,
+   "threads_followers": 1,
+   "youtube_subscribers": 15,
+   "youtube_views": 17552,
+   "youtube_radio_views": 4878,
+   "youtube_rock_views": 1,
    "email_subscribers": 1,
    "signup_clicks_yesterday": 0,
    "follow_opens_yesterday": 0,

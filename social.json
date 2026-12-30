@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-29T20:46+00:00",
+ "updated": "2026-12-30T07:52+00:00",
  "accounts": {
   "instagram": {
-   "followers": 23,
-   "posts": 26
+   "followers": 24,
+   "posts": 28
   },
   "facebook": {
    "followers": 2,
    "likes": 2
   },
   "threads": {
-   "followers": 0
+   "followers": 1
   },
   "youtube": {
-   "subscribers": 13,
-   "views": 17273,
-   "videos": 25,
-   "radio_playlist_views": 4817,
-   "rock_playlist_views": 0,
+   "subscribers": 15,
+   "views": 17552,
+   "videos": 26,
+   "radio_playlist_views": 4878,
+   "rock_playlist_views": 1,
    "radio_on_home_page": true
   }
  },
@@ -29,13 +29,118 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "QOP-gQyXEEY",
+   "when": "2026-12-30T00:46:33Z",
+   "kind": "short",
+   "text": "Black Sabbath and Rainbow: Cozy Powell: born on this day,…",
+   "link": "https://youtube.com/shorts/QOP-gQyXEEY",
+   "privacy": "public",
+   "views": 1004,
+   "likes": 22,
+   "comments": 2
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122108745591589764",
+   "when": "2026-12-30T00:45:45+0000",
+   "kind": "post",
+   "text": "⚡ BLACK SABBATH AND RAINBOW DRUMMER COZY POWELL WAS BORN ON THIS DAY ⚡\n\nCozy Powell was born on December 29, 1947, in Cirencester, England. ",
+   "link": "https://www.facebook.com/reel/1601276496392197/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 69,
+   "post_clicks": 0,
+   "post_video_views": 18
+  },
+  {
+   "platform": "instagram",
+   "id": "17984567541160034",
+   "when": "2026-12-30T00:44:32+0000",
+   "kind": "reels",
+   "text": "⚡ BLACK SABBATH AND RAINBOW DRUMMER COZY POWELL WAS BORN ON THIS DAY ⚡\n\nCozy Powell was born on December 29, 1947, in Cirencester, England. ",
+   "link": "https://www.instagram.com/reel/DhjZLDLP3Ri/",
+   "likes": 0,
+   "comments": 0,
+   "views": 29,
+   "reach": 24,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5077,
+   "ig_reels_video_view_total_time": 126943,
+   "collabs": {
+    "blacksabbath": "Pending"
+   }
+  },
+  {
+   "platform": "threads",
+   "id": "17982132732149747",
+   "when": "2026-12-30T00:43:08+0000",
+   "kind": "video",
+   "text": "⚡ BLACK SABBATH AND RAINBOW DRUMMER COZY POWELL WAS BORN ON THIS DAY ⚡\n\nCozy Powell was born on December 29, 1947, in Cirencester, England. ",
+   "link": "https://www.threads.com/@heavymusix/post/DhjZAj3i04m",
+   "views": 38,
+   "likes": 3,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122108717499589764",
+   "when": "2026-12-29T22:06:50+0000",
+   "kind": "post",
+   "text": "🎸 ROCK: Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August\n\nPhoenix's own Alice Cooper has his firs",
+   "link": "https://www.facebook.com/reel/1906867100334965/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 12,
+   "post_clicks": 0,
+   "post_video_views": 3
+  },
+  {
+   "platform": "instagram",
+   "id": "18668293429060646",
+   "when": "2026-12-29T22:06:16+0000",
+   "kind": "reels",
+   "text": "🎸 ROCK: Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August\n\nPhoenix's own Alice Cooper has his firs",
+   "link": "https://www.instagram.com/reel/DhjHDLCBTj7/",
+   "likes": 0,
+   "comments": 0,
+   "views": 34,
+   "reach": 26,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5224,
+   "ig_reels_video_view_total_time": 156747
+  },
+  {
+   "platform": "threads",
+   "id": "18124915063779491",
+   "when": "2026-12-29T21:24:33+0000",
+   "kind": "video",
+   "text": "🎸 ROCK: Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August\n\nPhoenix's own Alice Cooper has his firs",
+   "link": "https://www.threads.com/@heavymusix/post/DhjCPiHByPx",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "CbjiNVEYJhk",
    "when": "2026-12-29T15:45:36Z",
    "kind": "short",
    "text": "New on HeavyMusix Radio: Praetor",
    "link": "https://youtube.com/shorts/CbjiNVEYJhk",
    "privacy": "public",
-   "views": 32,
+   "views": 70,
    "likes": 0,
    "comments": 0
   },
@@ -49,9 +154,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 31,
+   "post_media_view": 44,
    "post_clicks": 0,
-   "post_video_views": 0
+   "post_video_views": 3
   },
   {
    "platform": "instagram",
@@ -62,13 +167,13 @@
    "link": "https://www.instagram.com/reel/DhibRiTJR4Q/",
    "likes": 0,
    "comments": 0,
-   "views": 10,
-   "reach": 7,
+   "views": 15,
+   "reach": 10,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2358,
-   "ig_reels_video_view_total_time": 16509,
+   "ig_reels_avg_watch_time": 2312,
+   "ig_reels_video_view_total_time": 27748,
    "collabs": {
     "praetor_thrash": "Pending"
    }
@@ -95,7 +200,7 @@
    "text": "Lemmy: Before Motörhead, he hauled a legend's gear",
    "link": "https://youtube.com/shorts/ctAzYzs2gtw",
    "privacy": "public",
-   "views": 1054,
+   "views": 1092,
    "likes": 18,
    "comments": 0
   },
@@ -106,12 +211,12 @@
    "kind": "post",
    "text": "⚡ BEFORE MOTÖRHEAD, LEMMY HAULED GEAR FOR HENDRIX ⚡\n\nIn 1967, Lemmy worked as a roadie for Jimi Hendrix. Eight years later he started Motörh",
    "link": "https://www.facebook.com/reel/1211061778441571/",
-   "likes": 3,
+   "likes": 4,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 103,
+   "post_media_view": 269,
    "post_clicks": 0,
-   "post_video_views": 29
+   "post_video_views": 73
   },
   {
    "platform": "instagram",
@@ -122,13 +227,13 @@
    "link": "https://www.instagram.com/reel/DhgxiN5pODG/",
    "likes": 10,
    "comments": 3,
-   "views": 134,
-   "reach": 114,
+   "views": 136,
+   "reach": 115,
    "shares": 0,
    "saved": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 4646,
-   "ig_reels_video_view_total_time": 552904,
+   "ig_reels_avg_watch_time": 4589,
+   "ig_reels_video_view_total_time": 555278,
    "collabs": {
     "officialmotorhead": "Pending"
    }
@@ -155,8 +260,8 @@
    "text": "Exodus: 29 songs, free, press play",
    "link": "https://youtube.com/shorts/l4JU2ggusqE",
    "privacy": "public",
-   "views": 52,
-   "likes": 1,
+   "views": 83,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -223,7 +328,7 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 1002,
+   "views": 1019,
    "likes": 8,
    "comments": 0
   },
@@ -250,13 +355,13 @@
    "link": "https://www.instagram.com/reel/Dhf2dSxhItW/",
    "likes": 0,
    "comments": 0,
-   "views": 82,
+   "views": 83,
    "reach": 73,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4549,
-   "ig_reels_video_view_total_time": 354849,
+   "ig_reels_avg_watch_time": 4492,
+   "ig_reels_video_view_total_time": 354919,
    "collabs": {
     "triviumband": "Pending"
    }
@@ -371,7 +476,7 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 82,
+   "views": 93,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 11,
@@ -470,7 +575,7 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1234,
+   "views": 1255,
    "likes": 17,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -561,7 +666,7 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1582,
+   "views": 1590,
    "likes": 31,
    "comments": 10,
    "avg_view_seconds": 11,
@@ -610,7 +715,7 @@
    "text": "⚡ METALLICA'S LARS ULRICH TURNS 63 TODAY ⚡\n\nLars Ulrich was born on December 26, 1963, in Gentofte, Denmark, the son of tennis pro Torben Ul",
    "link": "https://www.threads.com/@heavymusix/post/Dhbl3M7hEkQ",
    "views": 60,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -667,7 +772,7 @@
    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
    "link": "https://youtube.com/shorts/yiGYUdKgNl4",
    "privacy": "public",
-   "views": 2253,
+   "views": 2267,
    "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
@@ -766,15 +871,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 46,
+   "likes": 48,
    "comments": 1,
-   "views": 844,
-   "reach": 692,
+   "views": 861,
+   "reach": 709,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 53,
-   "ig_reels_avg_watch_time": 5211,
-   "ig_reels_video_view_total_time": 3668577,
+   "total_interactions": 55,
+   "ig_reels_avg_watch_time": 5190,
+   "ig_reels_video_view_total_time": 3726825,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -801,11 +906,11 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1284,
+   "views": 1288,
    "likes": 17,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 95.91,
+   "avg_percent_watched": 95.98,
    "subscribers_gained": 0
   },
   {
@@ -896,7 +1001,7 @@
    "likes": 5,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 61.75999999999999,
+   "avg_percent_watched": 61.57,
    "subscribers_gained": 0
   },
   {
@@ -959,7 +1064,7 @@
    "likes": 10,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 62.67,
+   "avg_percent_watched": 62.529999999999994,
    "subscribers_gained": 0
   },
   {
@@ -1015,7 +1120,7 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1382,
+   "views": 1383,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
@@ -1134,7 +1239,7 @@
    "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
    "link": "https://youtube.com/shorts/23SH-_W7srE",
    "privacy": "public",
-   "views": 1384,
+   "views": 1386,
    "likes": 17,
    "comments": 2,
    "avg_view_seconds": 9,
@@ -1183,7 +1288,7 @@
    "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
    "link": "https://www.threads.com/@heavymusix/post/DhVjR8YM9RG",
    "views": 10,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -1197,7 +1302,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1467,
+   "views": 1468,
    "likes": 43,
    "comments": 4,
    "avg_view_seconds": 11,
@@ -1257,7 +1362,7 @@
    "text": "",
    "link": "https://www.threads.com/@heavymusix/post/DhT23t0ma78",
    "views": 0,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -1338,20 +1443,6 @@
    "ig_reels_video_view_total_time": 139532
   },
   {
-   "platform": "threads",
-   "id": "18350476702257729",
-   "when": "2026-12-23T15:43:07+0000",
-   "kind": "video",
-   "text": "🚨 METAL NEWS 🚨\n\nWacken Metal Battle USA sets its 2027 rounds: unsigned bands battle for a Wacken Open Air slot, with the final in Tampa on J",
-   "link": "https://www.threads.com/@heavymusix/post/DhS-b-2q3R2",
-   "views": 3,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "3VHKj-u2rgw",
    "when": "2026-12-23T00:45:46Z",
@@ -1398,34 +1489,6 @@
    "ig_reels_video_view_total_time": 69598
   },
   {
-   "platform": "threads",
-   "id": "18040810448912780",
-   "when": "2026-12-23T00:43:41+0000",
-   "kind": "video",
-   "text": "⚡ DESTRUCTION'S SCHMIER TURNS 60 TODAY ⚡\n\nMarcel \"Schmier\" Schirmer was born on December 22, 1966, in Freiburg im Breisgau, Germany. He is a",
-   "link": "https://www.threads.com/@heavymusix/post/DhRXgfHBCjL",
-   "views": 0,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122103415203589764",
-   "when": "2026-12-22T21:10:22+0000",
-   "kind": "post",
-   "text": "🤘 METALHEADS, TELL US 🤘\n\nWhat song got you into metal? Be honest, we won't judge... much.\n\nDrop your answer below 👇\n\nCrank HeavyMusix Radio ",
-   "link": "https://www.facebook.com/reel/1476026420804823/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
    "platform": "youtube",
    "id": "HPVI-yF7nuc",
    "when": "2026-12-22T15:45:31Z",
@@ -1433,26 +1496,12 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 723,
+   "views": 731,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
    "avg_percent_watched": 79.9,
    "subscribers_gained": 1
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122103177669589764",
-   "when": "2026-12-22T15:45:00+0000",
-   "kind": "post",
-   "text": "🚨 METAL NEWS 🚨\n\nLeaves' Eyes name former Cradle Of Filth singer Zoë Marie Federoff as their new voice, as Elina Siirala steps away\n\nLeaves' ",
-   "link": "https://www.facebook.com/reel/1180701341089467/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
   },
   {
    "platform": "instagram",
@@ -1543,7 +1592,7 @@
    "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
    "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
    "privacy": "public",
-   "views": 40,
+   "views": 41,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 17,

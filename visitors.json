@@ -1124,5 +1124,108 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "all_visitors": 31,
+  "heavymusix_visitors": 31,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 10
+   },
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 9
+   },
+   {
+    "path": "/rock/news/2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-.html",
+    "title": "Alice Cooper books his first US show of 2027: headlining the Sturgis Buffalo Chip in August | HeavyMusix Rock",
+    "visitors": 3
+   },
+   {
+    "path": "/rock/news/2026-12-29-blue-yster-cult-and-uriah-heep-share-eight-us-stages-in-earl.html",
+    "title": "Blue \u00d6yster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27 | HeavyMusix Rock",
+    "visitors": 2
+   },
+   {
+    "path": "/rock/newsletter.html",
+    "title": "Get the HeavyMusix Rock email (free)",
+    "visitors": 2
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "metal_listeners": 0,
+  "metal_listening_hours": 0.0,
+  "rock_listeners": 0,
+  "rock_listening_hours": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {},
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "shirt_want": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 10
+   },
+   {
+    "name": "email",
+    "visitors": 7
+   },
+   {
+    "name": "heavymusix.com",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/praetor.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/rock/news/2026-12-29-alice-cooper-books-his-first-us-show-of-2027-headlining-the-.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/rock/news/2026-12-29-blue-yster-cult-and-uriah-heep-share-eight-us-stages-in-earl.html",
+    "visitors": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 1
+   },
+   {
+    "name": "threads",
+    "visitors": 1
+   },
+   {
+    "name": "heavymusix.com/rock/newsletter.html",
+    "visitors": 1
+   },
+   {
+    "name": "srf",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 45
+   }
+  ]
  }
 ]
