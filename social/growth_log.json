@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-30",
+  "change": "TikTok warm-up: Heavy spends 10 minutes a night in the TikTok app Dec 30 to Jan 6 (posts one story video himself, follows 5-10 metal bands we cover, likes and comments on 2-3 of their videos, answers ours). Put first on tonight's list in Road to Launch at Heavy's request ('Add tix tix tonight action and metal').",
+  "why": "9 newest TikTok posts (all through Buffer) got 0-1 views each, 0 followers; the same stories get 1,000+ on Shorts. A new account that only ever posted through a scheduler gets held back (OneUp help center).",
+  "undo": "Stop the nightly item in Road to Launch.",
+  "check": "TikTok views per post (Buffer metrics) on posts from Dec 31 on: 100+ = keep TikTok; still near 0 = stop spending TikTok slots, effort to Shorts.",
+  "check_on": "2027-01-07",
+  "check_next": "2027-01-07"
+ },
+ {
+  "date": "2026-12-30",
   "change": "Threads posts now carry a topic tag (Threads API 'topic_tag'): 'Heavy Metal' on metal posts, 'Hard Rock' on rock posts (scripts/autopost.py). If Threads refuses the tag, the post goes out without it and 'threads_topic_note' says why.",
   "why": "Threads gets about 10 views a post and our posts there had no hashtag, so no topic feed could show them to people who follow metal. Costs nothing, same post. Touches only the Threads morning and evening posts. Turned down: hashtags in the Threads text (Threads uses one tag per post; the field is cleaner and keeps the text the same).",
   "numbers": "Threads: 1 follower; Dec 30 Overkill video 6 views.",
