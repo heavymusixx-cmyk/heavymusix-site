@@ -1942,7 +1942,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "Da3Ee-xyIQ4",
+   "sent_on": "2026-12-30"
   },
   {
    "band": "Impending Doom",
@@ -1950,7 +1952,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "D0frweIJC5s",
+   "sent_on": "2026-12-30"
   },
   {
    "band": "Believer",
@@ -1958,7 +1962,7 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "not_found"
   },
   {
    "band": "Theocracy",
@@ -1966,7 +1970,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "dsrfP9U6wyw",
+   "sent_on": "2026-12-30"
   },
   {
    "band": "Fit For A King",
@@ -2342,6 +2348,186 @@
    "why": "top songs",
    "videoId": "R5pr9lDaEyw",
    "date": "2026-12-29",
+   "status": "hit_added"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "Hit The Floor",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "3S3g_Lv01gY",
+   "date": "2026-12-30",
+   "status": "hit_review"
+  },
+  {
+   "band": "Deftones",
+   "song": "Risk",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "RyQh66_YMrQ",
+   "date": "2026-12-30",
+   "status": "hit_review"
+  },
+  {
+   "band": "In Flames",
+   "song": "Only for the Weak",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "q86owGQzaG0",
+   "date": "2026-12-30",
+   "status": "hit_review"
+  },
+  {
+   "band": "Slipknot",
+   "song": "Psychosocial",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "-XlW-cyAdiw",
+   "date": "2026-12-30",
+   "status": "hit_review"
+  },
+  {
+   "band": "Arch Enemy",
+   "song": "Nemesis",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "O4N-J2GngZo",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Opeth",
+   "song": "In My Time of Need",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "xVcMpaeMLk8",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Overkill",
+   "song": "Hello from the Gutter",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "O_G70-9lAhg",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Kreator",
+   "song": "Satan Is Real",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "e0CAgvDFj0A",
+   "date": "2026-12-30",
+   "status": "hit_review"
+  },
+  {
+   "band": "Amon Amarth",
+   "song": "Saxons and Vikings (feat. Saxon)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "B0hNhQ3ssnE",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Accept",
+   "song": "Teutonic Terror",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "ral4hAS5dVk",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Anthrax",
+   "song": "Madhouse",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "C9zZEqFCjk4",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Mastodon",
+   "song": "Oblivion",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "f71_jNN4tCo",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Sepultura",
+   "song": "Refuse / Resist",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "bXZ3gEcOnA0",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Crazy Train",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "hQ_Z-10dXSE",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "Iron Man",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Y68sopy2yBE",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Death",
+   "song": "Voice of the Soul",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "s2EJ1AqPIPg",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Pantera",
+   "song": "Cemetery Gates",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "cSZf8ZYHV7o",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Judas Priest",
+   "song": "Breaking the Law",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "BXtPycm5dGc",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Cannibal Corpse",
+   "song": "Hammer Smashed Face",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "r861P1CqZeY",
+   "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Dio",
+   "song": "Dream On",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "dReeLbDi_mo",
+   "date": "2026-12-30",
    "status": "hit_added"
   }
  ]
