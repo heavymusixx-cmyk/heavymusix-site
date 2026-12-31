@@ -1646,10 +1646,17 @@
     document.body.appendChild(el); return el;
   }
   function down(){ if (el) el.classList.remove('up'); clearTimeout(hideT); }
+  /* Never under the player (Heavy, Dec 30, 2026: "Check player and pop up pop up covers it"): on phones the
+     speech bubble reached under the open player. Stay down whenever the player overlaps any part of the
+     character or his bubble, wherever the player was dragged or sized. */
   function dockCovers(){
     var d = document.getElementById('hmx-dock'); if (!d) return false;
-    var r = d.getBoundingClientRect(); return r.left >= 0 && r.width > 0 && r.left < 160;   // only when the player sits over the corner (phones)
+    var r = d.getBoundingClientRect(); if (!r.width || !r.height) return false;
+    var e = make(), w = e.offsetWidth || Math.min(innerWidth - 20, 400), h = e.offsetHeight || 200;
+    var L = 0, R = 10 + w + 8, T = innerHeight - h - 8;
+    return r.left < R && r.right > L && r.bottom > T && r.top < innerHeight;
   }
+  setInterval(function(){ if (el && el.classList.contains('up') && dockCovers()) down(); }, 400);   // the player opened while he was up
   /* Never over a form (Dec 21, 2026: on phones the bubble covered the email sign-up's city box and Subscribe
      button). Stay down when any visible form field, button or embedded form (the sign-up box) sits in the
      corner he rises into, or while someone is typing in a form. */
@@ -1671,8 +1678,8 @@
   window.addEventListener('blur', function(){ if (document.activeElement && document.activeElement.tagName === 'IFRAME') down(); });   // tapping into the sign-up box
   window.hmPop = function(text, soon){
     setTimeout(function(){
-      if (dockCovers() || formCovers()) return;
       var e = make(); e.querySelector('p').textContent = text;
+      if (dockCovers() || formCovers()) return;
       var im = e.querySelector('img'), calm = false; try { calm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (x) {}
       var src = '/images/pop/' + who() + (calm ? '-still' : '') + '.webp';
       function up(){ im.onload = im.onerror = null; void e.offsetWidth; e.classList.add('up'); clearTimeout(hideT); hideT = setTimeout(down, 6500); }

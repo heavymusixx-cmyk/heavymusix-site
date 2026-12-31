@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-30",
+  "change": "Pop-up character no longer slides under the player (Heavy: 'Check player and pop up pop up covers it'). On phones the speech bubble reached under the open player; now he stays down whenever the player overlaps any part of him or his bubble, and ducks if the player opens while he is up. Tested at 360, 390, 768 and 1280 wide: phones keep him down while the player is open, tablets and computers show both side by side.",
+  "why": "Fix: something on screen was hidden behind the player",
+  "undo": "git revert this commit (dockCovers in radio.js)",
+  "touches": "radio.js (rock twin rebuilt), radio.js?v=124; turned down: shrinking the bubble on phones (still crowds the player)"
+ },
+ {
+  "date": "2026-12-30",
   "change": "Pop-up character lines rewritten in metal talk (Heavy: 'pull up a coffin ... it's silly. It's not metal. Say like get in the pit'): 'Get in the pit, MetalHead!', 'Too quiet in here. Crank it up!', 'Hit a local show this week. Buy the shirt. Support the scene!', page lines for news, Arizona, bands and history; dropped coffins, ghosts and 'bands eat'. Host style example in CLAUDE.md updated so talk breaks follow too.",
   "why": "Heavy's request; wording only, no design change",
   "undo": "git revert this commit (radio.js LINES and PAGE)",
