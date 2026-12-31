@@ -462,56 +462,64 @@
    "handle": "fleecebristol",
    "name": "The Fleece (Bristol)",
    "kind": "venue",
-   "why": "4 upcoming metal shows on our site"
+   "why": "4 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "abconcerts",
    "name": "Ancienne Belgique (Brussels)",
    "kind": "venue",
-   "why": "6 upcoming metal shows on our site"
+   "why": "6 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "thetivolibrisbane",
    "name": "The Tivoli (Brisbane)",
    "kind": "venue",
-   "why": "4 upcoming metal shows on our site"
+   "why": "4 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "theunderworldcamden",
    "name": "The Underworld (London)",
    "kind": "venue",
-   "why": "3 upcoming metal shows on our site"
+   "why": "3 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "grossefreiheit36",
    "name": "Grosse Freiheit 36 (Hamburg)",
    "kind": "venue",
-   "why": "6 upcoming metal shows on our site"
+   "why": "6 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "trix_online",
    "name": "Trix (Antwerp)",
    "kind": "venue",
-   "why": "4 upcoming metal shows on our site"
+   "why": "4 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "rescuerooms",
    "name": "Rescue Rooms (Nottingham)",
    "kind": "venue",
-   "why": "4 upcoming metal shows on our site"
+   "why": "4 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "hobchicago",
    "name": "House of Blues Chicago",
    "kind": "venue",
-   "why": "4 upcoming metal shows on our site"
+   "why": "4 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
@@ -550,14 +558,16 @@
    "handle": "exclaimdotca",
    "name": "Exclaim!",
    "kind": "page",
-   "why": "Canadian music magazine on our press list"
+   "why": "Canadian music magazine on our press list",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "rockhouse_salzburg",
    "name": "Rockhouse (Salzburg)",
    "kind": "venue",
-   "why": "3 upcoming metal shows on our site"
+   "why": "3 upcoming metal shows on our site",
+   "followed": "2026-12-30"
   }
  ],
  "shared_us": [],
