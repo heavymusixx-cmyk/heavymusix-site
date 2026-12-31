@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-31",
+  "change": "Story hunt: Jan 7 matinee (3:41 PM, third Short) plain ad 'Alkaloid: 5 songs. Free. Press play.' replaced by a checked Opeth story: in 1990 founder David Isberg brought in a 16-year-old Mikael Åkerfeldt on bass without telling the band, and the rest of them quit (social/queue.json). make_reel.fits() passes; no Opeth post in queue.json or posted.json; nearest same band none within 3 days.",
+  "reason": "Ad Shorts get 32-291 views, story Shorts 900-1,600 (Dec 27-31: Meshuggah 1,000, Slayer 910, Iron Maiden 903). Decision test: true (Louder '25 Years Of Opeth' and Wikipedia 'Opeth'), good for the band (links its page), free.",
+  "touches": "Only the Jan 7 matinee post; Alkaloid's ad simply doesn't run that day. Turned down: Jan 12 Anthrax ad (Anthrax already Jan 8 morning, so a story there breaks the 3-day rule).",
+  "undo": "Delete the 2027-01-07 matinee Opeth entry in social/queue.json.",
+  "number": "YouTube views on the Jan 7 matinee Short (target 700+, vs 32-291 for ad Shorts) and subscribers gained on it",
+  "check_next": "2027-01-09",
+  "check_on": "2027-01-09"
+ },
+ {
+  "date": "2026-12-31",
   "by": "Claude, with Heavy live",
   "what": "TikTok removed the Dec 30 Iron Maiden 747 video with no rule named (Community Guidelines, generic). Heavy was given an appeal text. Cause unknown; spam flag is a guess. ZZ Top (Dec 31, 1:41 PM) moved to a Buffer draft; Dio, Metallica and Judas Priest captions cut to one mention of the site. TikTok captions name the site once from now on. If another video is removed, pause all TikTok posts until the cause is known.",
   "number": "no further removals; appeal result",
@@ -411,7 +421,9 @@
   "change": "Dec 28 morning: Trivium drummer Alex Rüdinger story (turned down the band around 2015, joined in Oct 2025), our own words, two sources; Metal Rock News added to media outreach targets",
   "why": "Heavy sent the Metal Rock News post (92 likes on Threads): 'Post this story', 'Reach out to them'",
   "undo": "delete the 2026-12-28 morning queue entry; remove the Metal Rock News target",
-  "check_next": "2026-12-31: views on the Dec 28 morning post vs other news mornings (10-81 on Instagram)"
+  "check_next": "2026-12-31: views on the Dec 28 morning post vs other news mornings (10-81 on Instagram)",
+  "result": "Dec 28 morning Trivium story: Instagram 87, YouTube Short 1,031 views, vs news mornings (Dec 23 news: Instagram 83, YouTube 143).",
+  "verdict": "keep: a checked band story beats a plain news headline in the morning, by about 7x on YouTube (growth task, Dec 31)."
  },
  {
   "date": "2026-12-26",
@@ -466,7 +478,9 @@
   "change": "Dec 27 morning: Metallica Master of Puppets history gets a specific hook ('41 YEARS AGO TODAY, METALLICA FINISHED MASTER OF PUPPETS') and a pick-one ask instead of the generic 'TODAY IN METAL HISTORY' / 'Did you know this one?'",
   "why": "Generic history hooks averaged 6 views a post over 14 days (scorecard); band-first specific hooks got 123-128 on Instagram (Dave Murray, Iron Maiden BBC)",
   "undo": "delete the 2026-12-27 morning entry in social/queue.json",
-  "check_next": "2026-12-30: Instagram and YouTube views on Dec 27 morning vs the Dec 23 and Dec 26 mornings (81, 432 with a band share)"
+  "check_next": "2026-12-30: Instagram and YouTube views on Dec 27 morning vs the Dec 23 and Dec 26 mornings (81, 432 with a band share)",
+  "result": "Not run as planned: the Dec 27 morning went out as the Judas Priest 'forks and spoons' story (Instagram 59, YouTube 1,250), not the Master of Puppets hook. Vs Dec 23 morning (Instagram 83, YouTube 143).",
+  "verdict": "keep (specific story hooks), no clean A/B: the specific-hook style is already standard on every story post (growth task, Dec 31)."
  },
  {
   "date": "2026-12-26",
