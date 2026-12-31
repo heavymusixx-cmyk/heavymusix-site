@@ -115,8 +115,20 @@ def main():
                     for (const n of document.querySelectorAll('img, video')) { const r = n.getBoundingClientRect();
                       const a = Math.max(0, r.width) * Math.max(0, r.height); if (r.width > 150 && a > area) { area = a; best = n; } }
                     return best; }""")
-                if el and el.as_element():
-                    el.as_element().screenshot(path=shot)
+                # what a stranger SEES: the picture's box clipped by every parent that hides overflow and by the screen
+                # (Dec 30, 2026: the picture itself was whole; Instagram's frame around it is what cut our words)
+                box = pg.evaluate("""(n) => { if (!n) return null; let r = n.getBoundingClientRect();
+                    let x0 = r.left, y0 = r.top, x1 = r.right, y1 = r.bottom;
+                    for (let p = n.parentElement; p; p = p.parentElement) { const st = getComputedStyle(p);
+                      if (st.overflow !== 'visible' || st.overflowX !== 'visible' || st.overflowY !== 'visible') {
+                        const q = p.getBoundingClientRect(); x0 = Math.max(x0, q.left); y0 = Math.max(y0, q.top);
+                        x1 = Math.min(x1, q.right); y1 = Math.min(y1, q.bottom); } }
+                    x0 = Math.max(x0, 0); y0 = Math.max(y0, 0); x1 = Math.min(x1, innerWidth); y1 = Math.min(y1, innerHeight);
+                    return (x1 - x0 > 100 && y1 - y0 > 100) ? {x: x0, y: y0, width: x1 - x0, height: y1 - y0} : null; }""", el)
+                if box:
+                    # 2% in from each side, past the rounded corners and the frame's own border: cut words run inward from the edge
+                    ix, iy = box["width"] * .02, box["height"] * .02
+                    pg.screenshot(path=shot, clip={"x": box["x"] + ix, "y": box["y"] + iy, "width": box["width"] - 2 * ix, "height": box["height"] - 2 * iy})
                     pg.screenshot(path=shot.replace(".png", "-page.png"))
                     im = Image.open(shot)
                     e, lg = edges(im), logo_score(im)
