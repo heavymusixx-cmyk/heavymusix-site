@@ -196,14 +196,17 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
     # Second 0-1: the hook alone and BIG (what stops the scroll). Then it settles smaller at the top to make room for the facts.
     hky = 625   # the hook keeps the small middle box (see SAFE_TOP)
     hsize = 150
+    # Posts auditor, Dec 31, 2026: the Kreator Short was refused because "drummer" filled the whole 510 px box and the 5% punch
+    # zoom of the first 0.35 s (plus the 3 px shadow) pushed it 8 px past x 805. The hook now wraps inside 510 / 1.05 - 6 px.
+    hook_w = int((W - 2 * SIDE) / 1.05) - 6
     while hsize > 50:
         hf = C._font(ROCKER, hsize)
-        hlines = _wrap_keep(d0, big, hf, W - 2 * SIDE)
+        hlines = _wrap_keep(d0, big, hf, hook_w)
         if len(hlines) <= 4 and len(hlines) * hsize * 1.05 <= SAFE_BOTTOM - 120 - (hky + 90):
             break
         hsize -= 6
     hf = C._font(ROCKER, hsize)
-    hlines = _wrap_keep(d0, big, hf, W - 2 * SIDE)
+    hlines = _wrap_keep(d0, big, hf, hook_w)
     mid = (hky + 90 + SAFE_BOTTOM - 120) / 2
     hook_big = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     headl(hook_big, hf, hsize, hlines, mid - len(hlines) * hsize * 1.05 / 2 + hsize * 0.8, hky, SIDE, 46)

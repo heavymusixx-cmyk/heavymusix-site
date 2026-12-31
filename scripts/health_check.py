@@ -842,6 +842,31 @@ try:
 except Exception as e:
     problems.append(f"The video fit check could not run ({e}).")
 
+# 9g4. A video slot that went out with no YouTube Short (posts auditor, Dec 31, 2026): the Kreator story at 3:41 PM posted only to
+# Bluesky because its first second ran 8 px past the phone-preview box, and nothing told anyone. Shorts are the main growth work,
+# so a refused clip is a fault to fix the same day, not a quiet picture post. Sunday evening is the weekly long video.
+try:
+    _pd = json.load(open("social/posted.json", encoding="utf-8")) if os.path.exists("social/posted.json") else {}
+    _qd = json.load(open("social/queue.json", encoding="utf-8"))
+    _miss = []
+    for _k, _v in _pd.items():
+        _m = re.match(r"(\d{4}-\d{2}-\d{2})-(morning|matinee|afternoon|evening)$", _k)
+        if not _m or _m.group(1) < max("2026-12-31", (datetime.date.today() - datetime.timedelta(days=2)).isoformat()) or not isinstance(_v, dict):
+            continue
+        _d, _s = datetime.date.fromisoformat(_m.group(1)), _m.group(2)
+        if _s == "evening" and _d.weekday() == 6:
+            continue
+        _qe = next((e for e in _qd if e.get("date") == _m.group(1) and e.get("slot") == _s), {})
+        if _s in ("matinee", "afternoon") and not _qe.get("third_short"):
+            continue
+        if not _v.get("youtube") and not _v.get("youtube_error"):
+            _miss.append(f"{_k} ({_v.get('what', '')[:50]})")
+    if _miss:
+        problems.append("Video slots that went out with no YouTube Short (clip refused or never made; read that run's 'Video not made' line): " + "; ".join(_miss[:5]))
+    notes.append(f"Short check: {len(_miss)} recent video slots without a Short.")
+except Exception as e:
+    problems.append(f"The missing-Short check could not run ({e}).")
+
 # 9f. Dec 28, 2026 decisions (Heavy: "Make sure you have audits to check and fix like everything else").
 try:
     _rk = []
