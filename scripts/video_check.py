@@ -11,9 +11,9 @@ ZONES = {"the top, under the app's name": (0, 0, W, 195), "the bottom, under the
          "the left edge": (0, 0, 45, 1895), "the right edge": (W - 45, 0, W, 1895), "the lower right, under the buttons": (950, 1060, W, 1895),
          # Dec 30, 2026 (Heavy: "Our posts need to be flawless", "Make that a requirement before postings on any platform"): Instagram's
          # phone preview zooms into the middle of a Reel (about x 237-842, y 421-1494) and cut our logo and the sides of the headline off
-         # the Blue Oyster Cult reel. Words and logo stay inside x 250-830, y 430-1340.
-         "the top that phone previews cut off": (0, 195, W, 420), "the left side that phone previews cut off": (45, 195, 240, 1500),
-         "the right side that phone previews cut off": (840, 195, W - 45, 1500), "the low band under our safe area": (0, 1360, W, 1500)}
+         # the Blue Oyster Cult reel. Words and logo stay inside x 285-795, y 460-1365.
+         "the top that phone previews cut off": (0, 195, W, 445), "the left side that phone previews cut off": (45, 195, 275, 1500),
+         "the right side that phone previews cut off": (805, 195, W - 45, 1500), "the low band under our safe area": (0, 1375, W, 1500)}
 
 
 def _run(*a):

@@ -1,0 +1,50 @@
+name: Instagram preview check
+# Looks at every new Instagram Reel the way a stranger's phone shows it, signed out (Heavy, Dec 30, 2026: "Yes. Has to be flawless.
+# Be creative"). Checks for words cut at the edges and a missing logo; results in social/ig_preview.json, pictures in shots/ig/ on
+# the "reports" branch. Health check 9g2 raises any failure. Read only on Instagram: never signs in, posts or deletes anything.
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 9:30 AM Arizona, after the 8:41 AM post
+    - cron: "45 1 * * *"    # 6:45 PM Arizona, after the 5:41 PM post
+    - cron: "10 6 * * *"    # 11:10 PM Arizona, after the daily rock video (its timer can run late)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: ig-preview
+  cancel-in-progress: false
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: reports
+          path: rep
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install a browser and the picture tools
+        run: |
+          pip install --quiet playwright pillow numpy opencv-python-headless
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y -qq tesseract-ocr >/dev/null || true
+      - name: Look at the new Reels like a stranger
+        run: python scripts/ig_preview_check.py rep/shots/ig
+      - name: Save the results and pictures
+        if: always()
+        run: |
+          git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
+          git add social/ig_preview.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Instagram preview check $(date -u +%F)"
+            for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; git rebase --abort 2>/dev/null || true; sleep $((i * 4)); done
+          fi
+          cd rep
+          git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
+          git add shots/ig 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram preview pictures $(date -u +%F)"
+          for i in 1 2 3 4 5; do git push origin reports && exit 0; sleep $((i * 3)); git pull --rebase origin reports || git rebase --abort || true; done; exit 1

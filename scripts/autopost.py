@@ -170,7 +170,7 @@ try:
                 make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"], truth_label(key, item))
                 item["music_credit"] = t["credit"]
                 json.dump({"credit": t["credit"], "credit_on_screen": True}, open(reel_path + ".json", "w"))
-        except Exception as e:
+        except (Exception, SystemExit) as e:   # a refused clip (too long for the safe area) posts the picture card instead
             print("Video not made:", str(e)[:200])
         for old_card in os.listdir("social/cards"):   # keep two weeks of pictures, one week of videos
             days = 7 if old_card.endswith((".mp4", ".json")) else 14

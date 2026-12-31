@@ -51,8 +51,8 @@ logo = Image.open(os.path.join(ROOT, "images", "doors", "logo.webp")).convert("R
 # Dec 29, 2026 (Heavy, on the Alice Cooper Reel: "too big"): Instagram, TikTok and YouTube lay their own name, buttons and caption
 # over the top 14%, the right edge and the bottom quarter, and tall phones trim the sides. Everything now sits inside this box.
 # Dec 30, 2026 (Heavy: "Our posts need to be flawless"): Instagram's phone preview zooms into the middle of a Reel and cut the logo
-# and both sides of the headline off the Blue Oyster Cult reel. Everything now sits inside x 250-830, y 430-1340 (video_check.py enforces it).
-L, R, TOP, BOT = 250, 830, 430, 1290
+# and both sides of the headline off the Blue Oyster Cult reel. Everything now sits inside x 285-795, y 460-1365 (video_check.py enforces it).
+L, R, TOP, BOT = 285, 795, 460, 1300
 CX = (L + R) // 2
 LW = 360
 logo = logo.resize((LW, int(logo.height * LW / logo.width)), Image.LANCZOS)
@@ -83,6 +83,7 @@ while size > 40:
 if len(lines) * size * 1.12 > room:
     sys.exit(f"Not made: the headline and facts don't fit the safe area ({headline[:60]})")
 FS = next((z for z in (40, 36, 33, 30) if all(len(wrap(probe, x, fb(z), R - L - 60)) * z * 1.22 <= BH - 40 for x in (b1, b2) if x)), 30)
+KZ = next((z for z in range(56, 24, -2) if probe.textlength(kicker.upper(), font=fm(z)) <= R - L), 24)
 tmp = tempfile.mkdtemp()
 rng = random.Random(7)
 for i in range(FPS * SECS):
@@ -95,7 +96,7 @@ for i in range(FPS * SECS):
         lg = logo.resize((int(logo.width * sc), int(logo.height * sc)), Image.LANCZOS)
         sx = rng.randint(-10, 10) if 0.35 < t < 0.6 else 0
         im.paste(lg, (CX - lg.width // 2 + sx, TOP + (logo.height - lg.height) // 2), lg)
-        shadow_text(d, (CX, TOP + logo.height + 42), kicker.upper(), fm(56), HOT, anchor="mm")
+        shadow_text(d, (CX, TOP + logo.height + 42), kicker.upper(), fm(KZ), HOT, anchor="mm")
         y = TOP + logo.height + 95
         for ln in lines:
             shadow_text(d, (L, y), ln, fb(size), BONE); y += int(size * 1.12)
@@ -123,12 +124,13 @@ for i in range(FPS * SECS):
         # Nothing in a video can be a button, so point at our real name in the corner (Heavy, Dec 29, 2026; see make_reel.py endl)
         # Heavy, Dec 30, 2026: "On videos with arrows, no link or logo nothing": the arrow pointed at an empty corner on most
         # apps. No arrow, no "tap our name": follow plus our address, centered (see make_reel.py endl).
-        shadow_text(d, (CX, 790), "FOLLOW", fb(int(66 + 6 * a)), HOT, anchor="mm")
-        shadow_text(d, (CX, 870), "HEAVYMUSIX", fb(int(66 + 6 * a)), HOT, anchor="mm")
+        fz = next(z for z in range(66, 30, -2) if d.textlength("HEAVYMUSIX", font=fb(z + 6)) <= R - L - 10)
+        shadow_text(d, (CX, 790), "FOLLOW", fb(int(fz + 6 * a)), HOT, anchor="mm")
+        shadow_text(d, (CX, 870), "HEAVYMUSIX", fb(int(fz + 6 * a)), HOT, anchor="mm")
         lf = next(z for z in (52, 48, 44, 40, 36) if d.textlength(link, font=fb(z)) <= R - L)
         d.text((CX, 965), link, font=fb(lf), fill=BONE, anchor="mm")
-        shadow_text(d, (CX, 1070), "Where the" if ROCK else "Where every Band", fm(48), HOT, anchor="mm")
-        shadow_text(d, (CX, 1128), "Rockers live." if ROCK else "and MetalHead belongs.", fm(48), HOT, anchor="mm")
+        shadow_text(d, (CX, 1070), "Where the" if ROCK else "Where every Band", fm(44), HOT, anchor="mm")
+        shadow_text(d, (CX, 1124), "Rockers live." if ROCK else "and MetalHead belongs.", fm(44), HOT, anchor="mm")
         song_line.draw(d, CX, 1225, track["credit"], fb, BONE, 30, R - L)
     if t < 0.15:  # red flash on the first hit
         im = Image.blend(im, Image.new("RGB", (W, H), (200, 20, 30)), 0.45 * (1 - t / 0.15))

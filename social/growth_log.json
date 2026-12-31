@@ -2,6 +2,26 @@
  {
   "date": "2026-12-30",
   "by": "Posts auditor, with Heavy live",
+  "what": "24/7 playlist variety: the daily reshuffle now trades up to 30 pairs of songs a day so no more than 4 songs from 2010 on play in a row and a well-known band comes at least every 6 songs, keeping the 30-song band rule at both spots. Simulated on today's playlist: longest stretch of newer songs 17 -> 11 after one day, about 5 after a week; lesser-known stretch 20 -> 8. Rotator self-test passed.",
+  "number": "youtube_radio_plays_last_7_days and the longest runs printed in the rotator log",
+  "check_on": "2027-01-13",
+  "touches": "order of the YouTube 24/7 playlist only (no songs added or removed); uses up to 60 of about 180 daily YouTube moves",
+  "turned_down": "Sorting by sub-genre (the site never labels by genre, and the data isn't there); era and well-known band are what we have checked",
+  "undo": "set VARIETY_MOVES = 0 in rotator/playlist_rotator.py"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Posts auditor, with Heavy live",
+  "what": "Instagram preview check: every new Reel is opened signed out on a phone-sized browser and photographed the way Instagram shows it; fails for words cut at the edges or a missing logo (shape matching). Tested on the Blue Oyster Cult preview (fails: words cut both sides, logo 0.48) and on the new layout and the cover card (pass, logo 0.93-0.96). Video safe area tightened after the checker caught the new rock layout touching the sides: words and logo now inside x 285-795, y 460-1365. Health check 9g3 flags posts that won't fit 7 days ahead; six queued bodies shortened (same facts, whole sentences). daily_clips.py no longer cuts sentences with '...'. autopost.py posts the picture card if a clip is refused instead of stopping.",
+  "number": "Instagram preview fails (aim 0)",
+  "check_on": "2027-01-06",
+  "touches": "every new video and Reel; the TikTok clips in Buffer were remade again",
+  "turned_down": "OCR as the main test (our lettering is too stylized to read reliably; it is kept as a second sign)",
+  "undo": "git revert; disable .github/workflows/ig-preview.yml"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Posts auditor, with Heavy live",
   "what": "Instagram Reels now carry a cover picture: the day's 4:5 story card (logo, band, headline, fact, heavymusix.com), so the grid and the phone preview show a clean card instead of a cropped first frame. Heavy saw other accounts' Reels look right; they set covers. If Instagram refuses the cover, the Reel posts without one.",
   "number": "Instagram reach per Reel (and profile visits) on Reels with a cover vs before",
   "check_on": "2027-01-13",

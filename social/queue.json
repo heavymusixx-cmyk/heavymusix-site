@@ -576,7 +576,7 @@
   "slot": "evening",
   "kicker": "Bands, save this",
   "big": "Your band could look very different a year from now",
-  "body": "Five moves that cost little or nothing: a split sheet, a fan email list, a fair merch deal, your own bookings, your royalties. All in our free kit.",
+  "body": "Five cheap moves: a split sheet, a fan email list, a fair merch deal, your own bookings, your royalties. All in our free kit.",
   "hook": "⚡ BANDS: SAVE THIS FOR 2027 ⚡",
   "text": "Five moves that cost little or nothing:\n1. Fill out a split sheet the day you write a song\n2. Collect fan emails at every show\n3. Ask about the merch cut before you say yes\n4. Book your own shows until agents call you\n5. Sign up for the royalties you're already owed\n\nThe how-to for each one is in our free Band Survival Kit.",
   "ask": "Which one hasn't your band done yet? 👇",
@@ -613,7 +613,8 @@
     "Which one hasn't your band done yet?",
     "Tell us below. The how-to for all five is in our free Band Survival Kit: heavymusix.com/join"
    ]
-  ]
+  ],
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2027-01-09",
@@ -849,14 +850,15 @@
   "slot": "evening",
   "kicker": "Judas Priest",
   "big": "Their name came from a Bob Dylan song",
-  "body": "Bob Dylan's 1968 album John Wesley Harding has a song called The Ballad of Frankie Lee and Judas Priest. A Birmingham band took the name, and metal got its Metal Gods.",
+  "body": "Bob Dylan's 1968 song The Ballad of Frankie Lee and Judas Priest gave a young Birmingham band its name.",
   "hook": "⚡ JUDAS PRIEST TOOK THEIR NAME FROM A BOB DYLAN SONG ⚡",
   "text": "The name Judas Priest comes from Bob Dylan: \"The Ballad of Frankie Lee and Judas Priest\" is a song on his 1968 album John Wesley Harding. A young Birmingham band took it as their name, and the rest is heavy metal history.",
   "ask": "Best band name in metal? 👇",
   "page": "bands/judas-priest.html",
   "more": "Hear Judas Priest free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#JudasPriest #metal #HeavyMusix #metalhead #metalhistory",
-  "note": "Dec 27 growth run: Jan 1 evening fell back to a promo. Facts: American Songwriter (Behind the Band Name), Wikipedia (The Ballad of Frankie Lee and Judas Priest; Judas Priest). Who suggested the name left out (accounts differ)."
+  "note": "Dec 27 growth run: Jan 1 evening fell back to a promo. Facts: American Songwriter (Behind the Band Name), Wikipedia (The Ballad of Frankie Lee and Judas Priest; Judas Priest). Who suggested the name left out (accounts differ).",
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2026-12-27",
@@ -905,14 +907,15 @@
   "slot": "morning",
   "kicker": "Megadeth",
   "big": "Fired in 1983. A Grammy 34 years later.",
-  "body": "Metallica fired Dave Mustaine in 1983, and he started Megadeth that same year. Rust in Peace and Countdown to Extinction followed, and in 2017 the song Dystopia finally won them a Grammy.",
+  "body": "Fired by Metallica in 1983, Dave Mustaine started Megadeth. Dystopia won them a Grammy in 2017.",
   "hook": "⚡ FIRED BY METALLICA IN 1983. A GRAMMY 34 YEARS LATER ⚡",
   "text": "Metallica fired Dave Mustaine in 1983, and that same year he started Megadeth in Los Angeles. Rust in Peace (1990) became a blueprint for guitar players, Countdown to Extinction (1992) went platinum, and in 2017 the song Dystopia finally won them a Grammy.",
   "ask": "Best Megadeth song? 👇",
   "page": "bands/megadeth.html",
   "more": "Hear Megadeth free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#Megadeth #metal #HeavyMusix #metalhead",
-  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule)."
+  "note": "Dec 28 growth run: the 7-day check found this slot falling back to a plain '<band>: N songs. Free. Press play.' ad (ad Shorts 7-60 views vs 959-2,234 for band stories, Dec 26-28). Facts from the band's checked bio in show/bands.json (two sources by rule).",
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2027-01-03",
@@ -1006,7 +1009,7 @@
   "slot": "morning",
   "kicker": "Slayer",
   "big": "This album was so short it fit on the tape twice",
-  "body": "Reign in Blood runs just under 29 minutes. The whole album fit on one side of a cassette. Flip it over and it plays again.",
+  "body": "Reign in Blood runs just under 29 minutes. It fit on one side of a cassette, so flip it and it plays again.",
   "hook": "⚡ SO SHORT IT FIT ON THE TAPE TWICE ⚡",
   "text": "Slayer finished Reign in Blood in 1986 and found out it was only about 29 minutes long. Ten songs.\n\nThe whole album fit on one side of the cassette. Kerry King liked it: play it, flip it, play it again.",
   "ask": "Best 29 minutes in metal? Make your case 👇",
@@ -1014,7 +1017,8 @@
   "more": "Hear Slayer free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#Slayer #ReignInBlood #metal #HeavyMusix #metalhead #metalhistory",
   "yt_title": "Slayer: This album was so short it fit on the tape twice",
-  "note": "Replaces a plain ad. Facts: Wikipedia (Reign in Blood, 28:55, one side of a cassette), WGRD quoting Decibel, Louder."
+  "note": "Replaces a plain ad. Facts: Wikipedia (Reign in Blood, 28:55, one side of a cassette), WGRD quoting Decibel, Louder.",
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2027-01-08",
@@ -1036,7 +1040,7 @@
   "slot": "morning",
   "kicker": "Iron Maiden",
   "big": "The BBC said fake it. They said no.",
-  "body": "Top of the Pops wanted bands to mime. In February 1980, a brand-new Iron Maiden refused. No live, no Maiden. They played live.",
+  "body": "Top of the Pops wanted bands to mime. In February 1980, a brand-new Iron Maiden refused and played live.",
   "hook": "⚡ THE TV SHOW SAID FAKE IT. MAIDEN SAID NO. ⚡",
   "text": "In February 1980 Iron Maiden had one single out, Running Free. The BBC's biggest music show, Top of the Pops, wanted them to mime it.\n\nThey refused: live or not at all. The BBC gave in, and Maiden played it live.",
   "ask": "Ever caught a band faking it live? 👇",
@@ -1044,7 +1048,8 @@
   "more": "Hear Iron Maiden free on HeavyMusix Radio. Press play on heavymusix.com",
   "tags": "#IronMaiden #RunningFree #metal #HeavyMusix #metalhead #metalhistory",
   "yt_title": "Iron Maiden: The BBC said fake it. They said no.",
-  "note": "Replaces a plain ad. Facts: ironmaiden.com (Maiden vinyl facts), Louder, Wikipedia. Left out how long since the last live band: sources say 1972 and 1974."
+  "note": "Replaces a plain ad. Facts: ironmaiden.com (Maiden vinyl facts), Louder, Wikipedia. Left out how long since the last live band: sources say 1972 and 1974.",
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2027-01-10",
@@ -1114,7 +1119,7 @@
   "slot": "matinee",
   "kicker": "Napalm Death",
   "big": "This song is over in 1.3 seconds.",
-  "body": "\"You Suffer\" is on Napalm Death's first album, Scum (1987). It lasts 1.316 seconds. Guinness World Records calls it the shortest recorded song.",
+  "body": "\"You Suffer\", on Napalm Death's Scum (1987), lasts 1.316 seconds. Guinness calls it the shortest recorded song.",
   "hook": "⚡ NAPALM DEATH'S SHORTEST SONG LASTS 1.3 SECONDS ⚡",
   "text": "Blink and you miss it. \"You Suffer\", from Napalm Death's first album, Scum (1987), lasts 1.316 seconds.\n\nGuinness World Records recognizes it as the shortest recorded song.",
   "ask": "What's the best metal song under two minutes? 👇",
@@ -1123,7 +1128,8 @@
   "tags": "#NapalmDeath #metal #HeavyMusix #metalhead #metalhistory",
   "third_short": true,
   "yt_title": "Napalm Death: this song is over in 1.3 seconds",
-  "note": "Second look, Dec 30: replaces a Venom post built on the album Welcome to Hell; Heavy took that song off the radio on Dec 29. Facts: Louder, 'the story behind You Suffer' (1.316 seconds, Guinness, Scum 1987, Birmingham); Far Out (same length, Guinness, Scum 1987)."
+  "note": "Second look, Dec 30: replaces a Venom post built on the album Welcome to Hell; Heavy took that song off the radio on Dec 29. Facts: Louder, 'the story behind You Suffer' (1.316 seconds, Guinness, Scum 1987, Birmingham); Far Out (same length, Guinness, Scum 1987).",
+  "fixed_video": "Posts auditor Dec 30: video text shortened to fit the new safe area (Instagram's phone preview); same facts, whole sentences"
  },
  {
   "date": "2027-01-09",

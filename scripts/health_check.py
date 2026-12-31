@@ -779,6 +779,45 @@ try:
 except Exception as e:
     problems.append(f"The video look check could not run ({e}).")
 
+# 9g2. Instagram as a stranger sees it (Heavy, Dec 30, 2026: "Has to be flawless. Be creative"): scripts/ig_preview_check.py photographs
+# every new Reel on a signed-out phone browser and checks for cut words and a missing logo. Any "fail" in the last 3 days is a problem.
+try:
+    _ig = json.load(open("social/ig_preview.json", encoding="utf-8")) if os.path.exists("social/ig_preview.json") else {}
+    _cut = (datetime.date.today() - datetime.timedelta(days=3)).isoformat()
+    _igbad = [f"{k} ({v.get('why')}) {v.get('url')}" for k, v in _ig.items() if k[:10] >= _cut and v.get("verdict") == "fail"]
+    if _igbad:
+        problems.append("Instagram preview check: Reels that look wrong to a stranger: " + "; ".join(_igbad[:4]) +
+                        ". Fix the video maker, then Heavy deletes or re-covers the Reel by hand (robots can't).")
+    notes.append(f"Instagram preview check: {sum(1 for k in _ig if k[:10] >= _cut)} recent Reels looked at, {len(_igbad)} bad.")
+except Exception as e:
+    problems.append(f"The Instagram preview check could not be read ({e}).")
+
+# 9g3. Every video post of the next 7 days fits the video's safe area (Dec 30, 2026): a story too long for it posts as a picture
+# instead of a video, so the queue gets shortened days ahead, not on the morning.
+try:
+    sys.path.insert(0, "scripts")
+    import make_reel as _mr
+    _long, _qq = [], json.load(open("social/queue.json", encoding="utf-8"))
+    _done = json.load(open("social/posted.json", encoding="utf-8")) if os.path.exists("social/posted.json") else {}
+    for _i in range(7):
+        _d = datetime.date.today() + datetime.timedelta(days=_i)
+        for _s in ("morning", "afternoon", "matinee", "evening"):
+            _it = dict(_sp.plan(_d, _s) or {})
+            for _e in _qq:
+                if _e.get("date") == _d.isoformat() and _e.get("slot") == _s:
+                    _it.update({k: v for k, v in _e.items() if v})
+                    break
+            if f"{_d}-{_s}" in _done or _it.get("video") or not (_s in ("morning", "evening") or _it.get("third_short")) or not _it.get("big"):
+                continue
+            _why = _mr.fits(_it.get("kicker", ""), _it.get("big", ""), _it.get("body", ""))
+            if _why:
+                _long.append(f"{_d} {_s} '{_it.get('big')}'")
+    if _long:
+        problems.append("Video text too long for the safe area (it would post as a picture): " + "; ".join(_long[:6]) +
+                        ". Shorten 'body' (whole sentences) in social/queue.json; check with make_reel.fits().")
+except Exception as e:
+    problems.append(f"The video fit check could not run ({e}).")
+
 # 9f. Dec 28, 2026 decisions (Heavy: "Make sure you have audits to check and fix like everything else").
 try:
     _rk = []

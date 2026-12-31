@@ -686,6 +686,112 @@ def swap_repair(order, gaps, budget, seconds=None, keep=()):
             tried.add(order[i].id)
     return trades, order
 
+# ------------------------------------------------------------ variety (Heavy, Dec 30, 2026)
+# "the playlist on yt plays like music together. A little variety would be nice to add so it's easier for the palate."
+# Six in ten songs are from 2010 on, so the radio could play 10-17 newer songs in a row with no classic, and long stretches of
+# lesser-known bands with no name a listener knows. Like a radio programmer's clock: no more than VARIETY_RUN newer songs in a
+# row, and a well-known band at least every FAMOUS_RUN songs. Two songs trade places (nothing else moves) only when the band
+# rule still holds at both spots. Internal only: the site never labels or sorts bands by genre or era.
+VARIETY_RUN = 4         # at most this many songs from 2010 on in a row
+FAMOUS_RUN = 6          # a well-known band at least every this many songs
+VARIETY_MOVES = 60      # YouTube moves a day for variety (2 per trade)
+SONGINFO = os.path.join(HERE, "..", "show", "songinfo.json")
+
+
+def _famous():
+    try:
+        src = open(os.path.join(HERE, "auto_hits.py"), encoding="utf-8").read()
+        block = src[src.index("BIG_BANDS = ["):]
+        block = block[:block.index("]")]
+        return {band_key(n) or plain(n) for n in re.findall(r'"([^"]+)"', block)}
+    except Exception:
+        return set()
+
+
+def flavors(order):
+    """(era, famous) for each song: era 'new' (2010 on), 'mid' (1992-2009), 'old' (before 1992) or None when unknown."""
+    info, big = load_json(SONGINFO, {}), _famous()
+    out = []
+    for s in order:
+        y = (info.get(s.video_id) or {}).get("y")
+        era = None if not isinstance(y, int) else ("old" if y < 1992 else "mid" if y < 2010 else "new")
+        out.append((era, s.key in big))
+    return out
+
+
+def sameness(fl):
+    """How samey the order sounds: squared overshoot of every run of newer songs past VARIETY_RUN, and of every run of
+    lesser-known bands past FAMOUS_RUN (counted around the loop's seam too)."""
+    n, score = len(fl), 0
+    for test, lim in ((lambda f: f[0] == "new", VARIETY_RUN), (lambda f: not f[1], FAMOUS_RUN)):
+        if n == 0 or all(test(f) for f in fl):
+            continue
+        start = next(i for i in range(n) if not test(fl[i]))
+        run = 0
+        for d in range(1, n + 1):
+            if test(fl[(start + d) % n]):
+                run += 1
+            else:
+                score += max(0, run - lim) ** 2
+                run = 0
+    return score
+
+
+def longest_runs(order):
+    fl, best = flavors(order), [0, 0]
+    for k, test in enumerate((lambda f: f[0] == "new", lambda f: not f[1])):
+        run = 0
+        for f in fl + fl:
+            run = run + 1 if test(f) else 0
+            best[k] = max(best[k], min(run, len(fl)))
+    return best
+
+
+def variety_trades(order, gaps, budget, keep=(), seconds=90):
+    """Trades that break up long same-sounding stretches. Returns ([(item going away, item coming in)], new order)."""
+    order, n, trades = list(order), len(order), []
+    if n < 20:
+        return trades, order
+    fl = flavors(order)
+    score, t0, tried = sameness(fl), time.time(), set()
+    while len(trades) * 2 + 2 <= budget and score > 0 and time.time() - t0 < seconds:
+        # the middle of the worst run is the song to swap out
+        worst, wi = 0, None
+        for test, lim in ((lambda f: f[0] == "new", VARIETY_RUN), (lambda f: not f[1], FAMOUS_RUN)):
+            run = 0
+            for i in range(n):
+                run = run + 1 if test(fl[i]) else 0
+                if run > lim and run > worst:
+                    mid = i - run // 2
+                    if order[mid].id not in tried and order[mid].id not in keep:
+                        worst, wi = run, mid
+        if wi is None:
+            break
+        i, best = wi, None
+        for j in sorted(range(n), key=lambda x: -abs(x - wi)):   # far-away songs first, so the stretch they leave stays mixed
+            if j == i or order[j].id in keep or order[j].key == order[i].key or fl[j] == fl[i]:
+                continue
+            order[i], order[j] = order[j], order[i]
+            fl[i], fl[j] = fl[j], fl[i]
+            ok = _ok_at(order, i, gaps) and _ok_at(order, j, gaps)
+            new = sameness(fl) if ok else score
+            order[i], order[j] = order[j], order[i]
+            fl[i], fl[j] = fl[j], fl[i]
+            if ok and new < score:
+                best = (j, new)
+                break
+            if time.time() - t0 > seconds:
+                break
+        if best is None:
+            tried.add(order[i].id)
+            continue
+        j, score = best
+        trades.append((order[i].id, order[j].id))   # order[i] goes to j, order[j] comes to i
+        order[i], order[j] = order[j], order[i]
+        fl[i], fl[j] = fl[j], fl[i]
+    return trades, order
+
+
 def fresh_moves(order, fresh, gaps, top=FRESH_TOP):
     """Dec 12, 2026: brings fresh songs that are still deep in the list up into the top `top`
     with ONE move each (used on days the full plan can't finish), each to the spot nearest its
@@ -1186,6 +1292,23 @@ def main():
             playable = [s for s in current if s.playable]
             print(f"Swap repair: {td} pair(s) of songs traded places ({tm} moves; no other song moves).")
             print_report("AFTER the swap repair", rule_report(playable))
+    # 3c. variety (Heavy, Dec 30, 2026): break up long runs of newer songs and of lesser-known bands, a few trades a day
+    if budget >= 4:   # runs even while the spacing repairs catch up: those go first and keep most of the day
+        before = longest_runs(playable)
+        vt, vorder = variety_trades(playable, rgaps, min(VARIETY_MOVES, budget // 3), keep={x.id for x in fresh})
+        if vt:
+            ids = [s.id for s in current]
+            # make_trades takes (a, b) and puts b where a was, then a where b was
+            vm, vd, vstop = make_trades(yt, playlist_id, ids, raw_by_id, vt, min(VARIETY_MOVES, budget // 3), a.apply)
+            budget -= vm
+            by_id0 = {s.id: s for s in current}
+            current = [by_id0[i] for i in ids]
+            playable = [s for s in current if s.playable]
+            after = longest_runs(playable)
+            print(f"Variety: {vd} pair(s) traded places ({vm} moves). Longest run of newer songs {before[0]} -> {after[0]}, "
+                  f"of lesser-known bands {before[1]} -> {after[1]} (aim: {VARIETY_RUN} and {FAMOUS_RUN}).")
+        else:
+            print(f"Variety: nothing to trade today (longest runs: newer songs {before[0]}, lesser-known bands {before[1]}).")
     topped = {i: d for i, d in (mem.get("topped", {}) if mem else {}).items() if i in now_ids}
     top = []
     # the top refresh waits only while today's repairs still found work to do (Dec 12, 2026)

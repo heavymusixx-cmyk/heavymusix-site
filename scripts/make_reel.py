@@ -24,11 +24,11 @@ W, H, FPS, SECS = 1080, 1920, 30, 12
 END = 10.3
 # Dec 30, 2026 (Heavy, on the Blue Oyster Cult reel: "Our posts need to be flawless"): Instagram's phone preview zooms into the
 # middle of a Reel (about x 237-842, y 421-1494), which cut our logo off the top and letters off both sides. Every word and the logo
-# now sit inside x 250-830, y 430-1340, which also keeps clear of the apps' own name, buttons and caption. scripts/video_check.py
+# now sit inside x 285-795, y 460-1365, which also keeps clear of the apps' own name, buttons and caption. scripts/video_check.py
 # refuses any clip with words outside it.
-SAFE_TOP = 430
-SAFE_BOTTOM = 1280   # words stay above this line (platform buttons and captions cover the rest)
-SIDE = 250           # and this far from each edge
+SAFE_TOP = 460
+SAFE_BOTTOM = 1305   # words stay above this line (platform buttons and captions cover the rest)
+SIDE = 285           # and this far from each edge
 
 
 def beats(body):
@@ -128,7 +128,7 @@ def _bg_black():
     return bg
 
 
-def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
+def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", check_only=False):
     """The look since Dec 27, 2026 (Heavy: "none look good", then "Just do what is best"): quiet and black like the site,
     one big headline in the site's title font with its last sentence in red, the band in spaced red capitals, small facts
     that arrive one at a time, every word inside the safe zone, and a short end card. Replaces the red stage-light look."""
@@ -144,7 +144,7 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
     parts = [x for x in re.split(r"(?<=[.!?])(?<!\bNo\.)\s+", big.strip()) if x]
     red_from = len(" ".join(parts[:-1])) if len(parts) > 1 else len(big) + 1
     big = re.sub(r"\b(No\.|St\.|Vol\.) ", lambda m: m.group(1) + "\u00a0", big)   # never "No." alone at a line end
-    ky = 600
+    ky = 625
     room = SAFE_BOTTOM - 80 - (ky + 90)   # headline + rule + facts must all fit above the footer
 
     def body_fit(top, fs):
@@ -164,7 +164,8 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
 
     def headl(im, font, fsize, lines, y):
         d = ImageDraw.Draw(im)
-        _spaced(d, (W / 2, ky), kicker.upper(), C._font(C.BOLD, 46 if len(kicker) < 22 else 36), RED, 6)
+        kz = next((z for z in range(46, 20, -2) if sum(d.textlength(ch, font=C._font(C.BOLD, z)) for ch in kicker.upper()) + 6 * len(kicker) <= W - 2 * SIDE), 20)
+        _spaced(d, (W / 2, ky), kicker.upper(), C._font(C.BOLD, kz), RED, 6)   # always inside the safe area (Dec 30, 2026)
         d.rectangle([W / 2 - 50, ky + 40, W / 2 + 50, ky + 44], fill=RED)
         pos = 0
         for ln in lines:
@@ -217,6 +218,8 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
         y0 += len(b) * fs * 1.32 + fs * .6
     if int(y0) > SAFE_BOTTOM - 70:   # Dec 30, 2026: words over the site name are a flaw; the clip is refused, never posted
         raise SystemExit(f"Not made: the words run {int(y0 - SAFE_BOTTOM + 70)} px too low: shorten the text ({kicker}: {big})")
+    if check_only:   # layout only, nothing drawn (social_plan.py and the health check use it to catch a too-long post days ahead)
+        return True
 
     def frame_l(im):
         d = ImageDraw.Draw(im)
@@ -232,20 +235,21 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
         el = endlogo
         im.alpha_composite(el, ((W - lw) // 2, SAFE_TOP + 20))
         d = ImageDraw.Draw(im)
-        _spaced(d, (W / 2, 620), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 28), INK, 3)
+        _spaced(d, (W / 2, 620), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 24), INK, 2)
         # Nothing in a video can be a button. Heavy tapped the name in the picture twice and it only paused (Dec 23 and 29, 2026), so the
         # card points at the real one: YouTube Shorts, Instagram and Facebook Reels and TikTok all show our name at the bottom left.
         # A specific reason beats "want more?" (Dec 30, 2026, Heavy: "turn views to audience subscribers"): Shorts were watched
         # 75-96% but brought about 0.8 subscribers per 1,000 views; guides on Shorts conversion say a CTA naming what comes
         # next converts better than a generic one. Check Jan 13 in social/growth_log.json. Undo: put back "WANT MORE?" at 740.
-        d.text((W / 2, 730), "A TRUE METAL STORY", font=C._font(C.BOLD, 44), fill=INK, anchor="mm")
-        d.text((W / 2, 785), "EVERY DAY", font=C._font(C.BOLD, 44), fill=INK, anchor="mm")
+        fit = lambda t, z: next(C._font(C.BOLD, q) for q in range(z, 18, -2) if d.textlength(t, font=C._font(C.BOLD, q)) <= W - 2 * SIDE - 10)
+        d.text((W / 2, 730), "A TRUE METAL STORY", font=fit("A TRUE METAL STORY", 44), fill=INK, anchor="mm")
+        d.text((W / 2, 785), "EVERY DAY", font=fit("A TRUE METAL STORY", 44), fill=INK, anchor="mm")
         # Heavy, Dec 30, 2026: "On videos with arrows, no link or logo nothing". The same file goes to Threads, Bluesky, Discord,
         # Instagram Stories and the feed, where nothing of ours sits in the bottom left, so the arrow pointed at an empty corner.
         # No arrow and no "tap our name" any more: an ending that reads the same on every app. Undo: git revert.
-        d.text((W / 2, 890), "FOLLOW", font=C._font(C.BOLD, 80), fill=RED, anchor="mm")
-        d.text((W / 2, 975), "HEAVYMUSIX", font=C._font(C.BOLD, 80), fill=RED, anchor="mm")
-        d.text((W / 2, 1080), "heavymusix.com", font=C._font(C.BOLD, 52), fill=INK, anchor="mm")
+        d.text((W / 2, 890), "FOLLOW", font=fit("HEAVYMUSIX", 80), fill=RED, anchor="mm")
+        d.text((W / 2, 975), "HEAVYMUSIX", font=fit("HEAVYMUSIX", 80), fill=RED, anchor="mm")
+        d.text((W / 2, 1080), "heavymusix.com", font=fit("heavymusix.com", 52), fill=INK, anchor="mm")
         if credit:   # Instagram Stories have no caption, and the music license needs the credit shown (Dec 26, 2026)
             song_line.draw(d, W / 2, 1190, credit, lambda z: C._font(C.BOLD, z), INK, width=W - 2 * SIDE)
             lic = re.search(r"CC BY[\w .-]*$", credit)
@@ -311,3 +315,12 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series=""):
 if __name__ == "__main__":
     a = sys.argv[1:]
     make(a[0], a[1], a[2], a[3], a[4] if len(a) > 4 else None, float(a[5]) if len(a) > 5 else 0.0, "", os.environ.get("HMX_SERIES", ""))
+
+
+def fits(kicker, big, body):
+    """'' when the post fits the video's safe area, else the reason. Fast: no picture is drawn."""
+    try:
+        make(None, kicker, big, body, check_only=True)
+        return ""
+    except SystemExit as e:
+        return str(e)
