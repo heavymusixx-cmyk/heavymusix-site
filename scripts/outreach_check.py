@@ -211,6 +211,22 @@ def main():
     except Exception as ex:
         notes.append(f"band_of_week.json not read ({ex})")
 
+    # Guest pitches on hold (Heavy, Dec 22, 2026). Outreach auditor, Dec 31, 2026: two Dec 31 follow-ups
+    # (KAMP, Blaze Radio) repeated the "Heavy as a guest" line of their Dec 21 first notes, because the
+    # logged angle still said "Heavy as guest". An angle the robots will act on may never offer him.
+    import re as _re
+    guest = _re.compile(r"heavy as (a )?guest|guest to talk|i'?d (love|be glad) to come on", _re.I)
+    neg = _re.compile(r"(never|no|not|hold)[^.]{0,40}(heavy as (a )?guest)", _re.I)
+    for t in mo.get("targets", []):
+        a = str(t.get("angle", ""))
+        if guest.search(a) and not neg.search(a):
+            problems.append(f"target {t.get('outlet')}: angle offers Heavy as a guest while guest pitches are on hold")
+    for e in mo.get("sent", []):
+        a = str(e.get("angle", ""))
+        open_fu = e.get("status", "sent") in ("sent", "") and e.get("follow_up_after")
+        if open_fu and guest.search(a) and not neg.search(a):
+            problems.append(f"{e.get('outlet')}: follow-up due {e.get('follow_up_after')} but the logged angle still offers Heavy as a guest")
+
     for p in problems:
         print("PROBLEM: " + p)
     for n in notes:

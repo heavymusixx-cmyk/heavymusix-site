@@ -1,34 +1,35 @@
 {
  "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "by_type": {
   "band": {
-   "sent": 38,
+   "sent": 39,
    "replied": 3,
    "shared_or_tagged": 2,
    "bounced": 3,
-   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address). Dec 30: 8 more (6 metal, 2 rock); Diamond Head's resend to Adam Parsons' new address got 'We do not represent Diamond Head' (wrong_contact; back in retry, needs an address the band publishes itself).",
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address). Dec 30: 8 more (6 metal, 2 rock); Diamond Head's resend to Adam Parsons' new address got 'We do not represent Diamond Head' (wrong_contact; back in retry, needs an address the band publishes itself). Dec 31: 1 (Darkest Hour via MNRK press, a repeat address, logged as a mistake); about 25 bands tried with no published address.",
    "wrong_contact": 1
   },
   "media": {
-   "sent": 31,
+   "sent": 34,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
-   "bounced": 2,
+   "bounced": 4,
    "auto_reply": 2,
-   "creators_lane": "1 sent (Metal Guy Reacts, Dec 29), 0 replies"
+   "creators_lane": "1 sent (Metal Guy Reacts, Dec 29), 0 replies",
+   "note_2026-12-31": "Metal Nation press@ and contact@ both blocked (554), never again; Heavy Music HQ and Metal Devastation Radio delivered. 6 follow-ups sent (Heavy Blog, No Clean Singing, New Times, Metalverse, Blaze Radio, KAMP): 0 replies yet. KAMP and Blaze follow-ups repeated a Dec 21 guest offer (fixed in the log and rules)."
   },
   "festival": {
-   "sent": 9,
+   "sent": 11,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
    "bounced": 0,
-   "auto_reply": 1
+   "auto_reply": 2
   },
   "venue": {
-   "sent": 10,
+   "sent": 13,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -44,8 +45,8 @@
    "auto_reply": 0
   },
   "label_press_lists": {
-   "asked": "3 more Dec 29 (Adrenaline PR, SRO PR, earMUSIC rock); total listed us 3; 2 more Dec 30 (Sure Shot Worx, CMM: CMM out until Jan 4)",
-   "listed_us": 3,
+   "asked": "3 more Dec 29 (Adrenaline PR, SRO PR, earMUSIC rock); total listed us 3; 2 more Dec 30 (Sure Shot Worx, CMM: CMM out until Jan 4); 3 more Dec 31 (Rarely Unable/Southern Lord, Chipster PR, The Publicity Connection rock). SRO PR confirmed Dec 31: 'adding your outlet to our press release list'",
+   "listed_us": 4,
    "note": "MNRK Heavy, eOne and Atom Splitter PR added us to their press lists (Dec 20-23); Atom Splitter releases became 2 stories."
   },
   "industry_day": {
@@ -90,11 +91,19 @@
   }
  },
  "first_signals": [
+  "2026-12-31: press-list requests to labels and PR firms are our best outreach so far: 4 of about 13 asked put us on their lists (MNRK Heavy, eOne, Atom Splitter, SRO PR), and Atom Splitter's releases became 2 stories. Media notes: 34 sent, 0 real replies (holiday week; subject test runs to Jan 18). Venues 13 and festivals 11 sent, 0 replies. No new change today: the media subject test is still running, one change at a time.",
   "2026-12-29: band notes passed 20 sends (30). Own address: 15 sent, 2 shares. Label/management/booking: 15 sent, 0 shares, 1 polite reply, 2 dead addresses. Change: when a band publishes both, write to its own address first (band_notes.json note). Number: shares per 10 band notes, check Jan 12, 2027.",
   "2026-12-27: both band shares so far came from bands reached at their OWN address (2 of 13); label and management addresses: 0 of 6, all sent Dec 25-27, too early to judge. Compare at 20+ sends each; if it holds, put own addresses first.",
   "2026-12-27: media 0 real replies from 25 notes in the Christmas week; 2 bounced (Ghost Cult, Lambgoat). Judge after Jan 11 when editors are back, not before."
  ],
  "log": [
+  {
+   "date": "2026-12-31",
+   "checked": "21 outreach emails in 24h: 1 band note (Darkest Hour), 3 media notes (Metal Nation bounced twice), 3 venues, 2 festivals, 6 media follow-ups, 3 label press-list requests, 1 thank-you to SRO PR, 1 Pain of Truth note (Dec 30 evening); plus the Dec 30 auditor replies (Symphony X, Diamond Head) and reports to Heavy",
+   "found": "(1) KAMP and Blaze Radio follow-ups (Dec 31) repeated the Dec 21 first notes' line offering Heavy as an on-air guest, breaking the guest hold; cause: the logged angle still said 'Heavy as guest' and three pending targets (Native Dave Talks, The Desert Vibe Podcast, ATX Metal Podcast) still had 'Heavy as a guest' angles. (2) Metal Nation: press@ and contact@ blocked (already marked bounced by the media robot). (3) Darkest Hour note went to an MNRK address that got a press-list request Dec 20 (already logged as a mistake). (4) Band notes 1 of 8, media 3 of 4, festivals 2 of 4: logs show ~25 bands and 11 festivals tried with no published address (holiday week). (5) The Dec 30 auditor replies to Symphony X and Diamond Head used the template's text-logo fallback (pictures attached, not shown inline). Facts, sources, signature and asks right on the rest; no false facts found; no complaints, stops or new replies waiting; no press releases in 2 days; no insurance replies since Dec 29.",
+   "fixed": "Guest angles rewritten 'site only' on the 3 targets; KAMP and Blaze entries noted (no retraction, it would be a third email; if they ask for Heavy, he isn't doing appearances yet). media_outreach.json 'hold' now says every follow-up is written fresh and drops any guest, interview, quote or call line from the first note. scripts/outreach_check.py now flags any target or open follow-up whose angle offers Heavy as a guest (it caught the 3 real ones, then passed).",
+   "changed": "none (media subject test runs to Jan 18)"
+  },
   {
    "date": "2026-12-30",
    "checked": "21 outreach emails in 24h: 8 band notes (6 metal, 2 rock), 1 media (MetalBite), 2 venues, 3 festivals, 2 label press-list requests, 1 request to The MLC for public API credentials; plus reports to Heavy",
