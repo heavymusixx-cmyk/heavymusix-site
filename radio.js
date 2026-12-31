@@ -102,6 +102,22 @@
   /* The player never sits over a join box (Dec 30, 2026; Heavy: "keep pushing it making it easier"). On phones the open player
      covered the Send button while a fan typed (metal-shows.html, "Send me shows"). While someone is in a join box on a small
      screen, the player slides down out of the way (still playing) and comes back once they are done. */
+  /* Room under the page for the player (Dec 30, 2026; Heavy: "check every place to follow sign subscribe isn't having a issue like
+     the player"). With the player open, the end of every page (footer "Follow us", the last email box) could not scroll out from
+     under it. A spacer as tall as the player sits at the end of the page whenever the player is docked at the bottom. */
+  setInterval(function(){
+    var d = document.getElementById('hmx-dock'), s = document.getElementById('hmx-dockspace'), h = 0;
+    if (d && !document.body.classList.contains('popout') && !d.classList.contains('big')){
+      var r = d.getBoundingClientRect();
+      if (r.width && r.left >= 0 && r.bottom >= innerHeight - 40 && r.top < innerHeight) h = Math.round(innerHeight - r.top + 16);
+    }
+    if (!h){ if (s) s.style.height = '0px'; return; }
+    if (!s){ s = document.createElement('div'); s.id = 'hmx-dockspace'; s.setAttribute('aria-hidden', 'true'); }
+    var ft = document.querySelector('footer.site');
+    if (s.parentNode !== document.body || (ft && (ft.compareDocumentPosition(s) & 2))) document.body.appendChild(s);   // always below the footer
+    if (dockAway && d.style.transform) return;   // player slid away while typing: keep the room as it was
+    s.style.height = h + 'px';
+  }, 700);
   var dockAway = 0;
   function dockSlide(away){
     var d = document.getElementById('hmx-dock'); if (!d) return;
