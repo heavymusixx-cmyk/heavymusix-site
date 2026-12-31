@@ -5,9 +5,11 @@
   "One request per company, ever, plus one follow-up after 10 days, never before Jan 4, 2027 (offices closed for the holidays).",
   "Only a press, promo or media address the company publishes itself. No published address = 'no_address' with the date, try again after 60 days.",
   "Same company (domain) at most once in 7 days across this file, band_notes.json and media_outreach.json.",
-  "One ask: add info@heavymusix.com to the press list. Never ask for a follow, money, a deal, music for the radio or an interview.",
+  "One ask: add info@heavymusix.com to the press list, with press photos and assets (Heavy, Dec 31, 2026: \"keep reaching to labels so we can use photos\"). Wording: 'Please add info@heavymusix.com to your press list for news, tour announcements and press photos.' That is still one ask. Never ask for a follow, money, a deal, music for the radio or an interview.",
   "Never a label tied to hate, never one whose roster is mostly on rotator/not_here.json.",
-  "Follow-ups: at most 4 a day."
+  "Follow-ups: at most 4 a day.",
+  "Press photos (Heavy, Dec 31, 2026): a photo a label or PR firm sends with its news is used only in our coverage of THAT band (news story, story post or video about them), credited exactly as they ask ('Photo: <name>'), never on merch, ads, the shop or anything sold, never edited beyond cropping and darkening behind our words. Each one is logged in social/press_photos.json {date, band, file or link, credit, source email, terms} the day it arrives; a photo whose terms say 'not for social' stays off social. Once press photos arrive, the stories task and the social manager use them for that band.",
+  "Follow-up: a label that put us on its list but sends no photos with its news gets one polite note after its next announcement: 'Thanks for the news. If you have press photos for it, we'd love to use them, credited.'"
  ],
  "sent": [
   {

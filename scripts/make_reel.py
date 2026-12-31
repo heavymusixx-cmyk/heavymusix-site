@@ -10,7 +10,7 @@ Content ID; see social/free_music.json) or silent when none is on hand. Credit g
     python3 scripts/make_reel.py OUT.mp4 KICKER BIG "BODY" [MUSIC.mp3 [START_SECONDS]]
 """
 import math, os, re, subprocess, sys
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import ImageEnhance, Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig_card as C
@@ -133,6 +133,17 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
     one big headline in the site's title font with its last sentence in red, the band in spaced red capitals, small facts
     that arrive one at a time, every word inside the safe zone, and a short end card. Replaces the red stage-light look."""
     bg = _bg_black()
+    # Photo behind the words (Heavy, Dec 31, 2026: "Yes", to a sample with a crowd photo). OFF unless HMX_BG_PHOTO points at a
+    # picture we have the right to use: free stock of crowds, stages and gear (no band in it), or a label's press photo used
+    # in coverage of that band, credited. Darkened hard so every word stays readable; the end card stays plain black.
+    photo = os.environ.get("HMX_BG_PHOTO", "")
+    if photo and os.path.exists(photo):
+        ph = Image.open(photo).convert("RGB")
+        k = max(W / ph.width, H / ph.height)
+        ph = ph.resize((int(ph.width * k) + 1, int(ph.height * k) + 1), Image.LANCZOS)
+        ph = ph.crop(((ph.width - W) // 2, (ph.height - H) // 2, (ph.width - W) // 2 + W, (ph.height - H) // 2 + H))
+        ph = ImageEnhance.Brightness(ph).enhance(0.32).convert("RGBA")
+        bg = Image.blend(ph, bg, 0.35)
     d0 = ImageDraw.Draw(Image.new("RGB", (W, H)))
     logo = Image.open(C.LOGO).convert("RGBA")
     sw = 300
