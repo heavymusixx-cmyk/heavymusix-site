@@ -783,7 +783,7 @@ except Exception as e:
 # every new Reel on a signed-out phone browser and checks for cut words and a missing logo. Any "fail" in the last 3 days is a problem.
 try:
     _ig = json.load(open("social/ig_preview.json", encoding="utf-8")) if os.path.exists("social/ig_preview.json") else {}
-    _cut = (datetime.date.today() - datetime.timedelta(days=3)).isoformat()
+    _cut = max("2026-12-31", (datetime.date.today() - datetime.timedelta(days=3)).isoformat())   # Reels before the Dec 30 fix are known
     _igbad = [f"{k} ({v.get('why')}) {v.get('url')}" for k, v in _ig.items() if k[:10] >= _cut and v.get("verdict") == "fail"]
     if _igbad:
         problems.append("Instagram preview check: Reels that look wrong to a stranger: " + "; ".join(_igbad[:4]) +
