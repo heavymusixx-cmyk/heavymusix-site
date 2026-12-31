@@ -1989,7 +1989,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "RfEN-dHYNco",
+   "sent_on": "2026-12-31"
   },
   {
    "band": "Silent Planet",
@@ -1997,7 +1999,9 @@
    "src": "Christian metal (Heavy asked, Dec 27, 2026)",
    "why": "metal made by believers, for his review",
    "date": "2026-12-27",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "JlrcqzfQA-Y",
+   "sent_on": "2026-12-31"
   },
   {
    "band": "Trivium",
@@ -2537,6 +2541,219 @@
    "why": "top songs",
    "videoId": "dReeLbDi_mo",
    "date": "2026-12-30",
+   "status": "hit_added"
+  },
+  {
+   "band": "Mastodon",
+   "song": "Supernaut",
+   "src": "SiriusXM Liquid Metal",
+   "why": "top-up: the list was running low",
+   "status": "sent",
+   "videoId": "ZVrJNrFSzf8",
+   "sent_on": "2026-12-31"
+  },
+  {
+   "band": "Upon A Burning Body",
+   "song": "Extermination",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Carnifex",
+   "song": "...and I Held Hands With Death",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Gorod",
+   "song": "An Order to Reclaim",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "New World Man",
+   "song": "Hot Down In Pig Town/Cybeercrime",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Pestilence",
+   "song": "Out of the Body",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Falling In Reverse",
+   "song": "Popular Monster",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "All These Things I Hate (Revolve Around Me)",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "_pffVcGlA2A",
+   "date": "2026-12-31",
+   "status": "hit_review"
+  },
+  {
+   "band": "In Flames",
+   "song": "I Am Above",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "olHoW0Oma5o",
+   "date": "2026-12-31",
+   "status": "hit_review"
+  },
+  {
+   "band": "Slipknot",
+   "song": "The Devil in I",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Ub_NI1lCrdA",
+   "date": "2026-12-31",
+   "status": "hit_review"
+  },
+  {
+   "band": "Kreator",
+   "song": "People of the Lie",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "4xARfc8XZ0w",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Opeth",
+   "song": "Ending Credits",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "0GKqRI9RxE0",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Down",
+   "song": "Lifer",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "N8q4cg7M8Os",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Anthrax",
+   "song": "Indians",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "O1hiX-t242Q",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Sepultura",
+   "song": "Slave New World",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "pLuaU1T0GJA",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Mama, I'm Coming Home",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "GL_SEtGA1ag",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "War Pigs",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "bc5Nk1DXyEY",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Judas Priest",
+   "song": "You've Got Another Thing Comin'",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "LNyIhirtXUI",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Gojira",
+   "song": "Flying Whales",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "eg_OyqkITSE",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Cannibal Corpse",
+   "song": "Stripped, Raped, and Strangled",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "WwaqQa19PyY",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Dio",
+   "song": "God Rest Ye Merry Gentlemen",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "8mAafpp6RTI",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Mastodon",
+   "song": "Steambreather",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "RlBVgsZ6Y-w",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Iron Maiden",
+   "song": "The Trooper",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "WeVLw9GJbWM",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Testament",
+   "song": "Electric Crown",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "7AvCwfuPoMQ",
+   "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "Lamb of God",
+   "song": "Memento Mori",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "FpzQwTGvIiE",
+   "date": "2026-12-31",
    "status": "hit_added"
   }
  ]
