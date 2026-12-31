@@ -1146,5 +1146,51 @@
   "third_short": true,
   "yt_title": "Pantera: Far Beyond Driven debuted at No. 1",
   "note": "Dec 30 (growth task): replaces the planned 'Gojira: 14 songs. Free. Press play.' ad (Gojira also leads Jan 3; band ads get about 100 Shorts views vs about 1,000 for stories). About the band and album only (Pantera and Down rule). Facts: Wikipedia Far Beyond Driven (released March 22, 1994; 'straight to the number one spot ... in its first week', citing AllMusic; 29 weeks on the Billboard 200), Loudwire 'The Heaviest Album to Ever Hit No. 1' (debuted at No. 1), Rolling Stone flashback (No. 1 on the Billboard albums chart). Pantera songs from the album on the radio, lyrics 'ok'."
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "matinee",
+  "kicker": "Mastodon",
+  "big": "This whole album is about a whale.",
+  "body": "Leviathan (2004) is loosely based on Moby-Dick. Blood and Thunder is on it.",
+  "hook": "⚡ MASTODON MADE AN ALBUM ABOUT MOBY-DICK ⚡",
+  "text": "Mastodon's Leviathan came out in August 2004. Drummer Brann Dailor called it \"a concept album loosely based on Moby-Dick\", Herman Melville's 1851 novel about a captain chasing a white whale.\n\nBlood and Thunder is on that album, and it's on HeavyMusix Radio.",
+  "ask": "Best metal song based on a book? 👇",
+  "page": "bands/mastodon.html",
+  "more": "Hear Mastodon free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Mastodon #Leviathan #metal #HeavyMusix #metalhistory",
+  "third_short": true,
+  "yt_title": "Mastodon: a whole album about Moby-Dick",
+  "note": "Social manager, Dec 30: replaces the planned 'Venom: 2 songs. Free. Press play.' ad (ad Shorts 97-102 views, story Shorts 1,024-2,270, Dec 26-30). Facts: Louder 'The story behind Blood and Thunder' (Dailor quote, August 2004, single from the album), Wikipedia Leviathan (Moby-Dick, 1851, Aug 31 2004, Blood and Thunder track 1). Blood and Thunder is in show/catalog.json."
+ },
+ {
+  "date": "2027-01-05",
+  "slot": "matinee",
+  "kicker": "Cannibal Corpse, by the numbers",
+  "big": "24 shows in 33 days",
+  "body": "Brussels on September 21. Wiesbaden on October 23. 15 countries in between.",
+  "hook": "⚡ CANNIBAL CORPSE: 24 SHOWS IN 33 DAYS ⚡",
+  "text": "Cannibal Corpse open their fall 2027 run at the Ancienne Belgique in Brussels on September 21 and close it at the Schlachthof in Wiesbaden, Germany, on October 23, with Kataklysm on every show.\n\n24 shows. 33 days. 15 countries. Seven of the nights are in Germany, four in the UK.",
+  "ask": "Which night are you going to? 👇",
+  "page": "bands/cannibal-corpse.html",
+  "more": "See every date on Cannibal Corpse's page on heavymusix.com",
+  "tags": "#CannibalCorpse #Kataklysm #metal #HeavyMusix #metalhead",
+  "third_short": true,
+  "yt_title": "Cannibal Corpse: 24 shows in 33 days",
+  "note": "Social manager, Dec 30: the week's 'By the numbers' post (Jan 4-10), replacing the planned 'Cannibal Corpse: 14 songs. Free. Press play.' ad. Counted from show/bands.json (24 dates, each with 2 src); blabbermouth.net (Dec 2026 announcement) re-read Dec 30: same 24 dates, Sep 21 Brussels to Oct 23 Wiesbaden. Kataklysm on all 24: Metal Blade via news.js Dec 12. The other act on the bill is not named (block list). Re-check the dates before it posts."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "night",
+  "kicker": "MetalHeads, tell us",
+  "big": "First metal show of 2027?",
+  "body": "Tomorrow it's 2027. Which metal show is first on your calendar?",
+  "hook": "🤘 YOUR FIRST METAL SHOW OF 2027? 🤘",
+  "text": "Tomorrow it's 2027. What's the first metal show on your calendar? Band and city, drop it below. Nothing booked yet? Your city's shows are on heavymusix.com.",
+  "ask": "Band and city 👇",
+  "page": "metal-shows.html",
+  "more": "Metal shows in your city, free, on heavymusix.com",
+  "tags": "#metal2027 #metalshows #metal #HeavyMusix #metalhead",
+  "note": "Social manager, Dec 30: the planned night question ('the show you missed') repeated the midday post's question the same day. New Year's Eve angle instead; Bluesky and Discord only."
  }
 ]

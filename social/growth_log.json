@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Social manager",
+  "change": "Jan 3 and Jan 5 third Shorts (matinee): the two planned band ads ('Venom: 2 songs', 'Cannibal Corpse: 14 songs. Free. Press play.') replaced by checked stories: Mastodon's Leviathan and Moby-Dick (Jan 3), and the week's 'By the numbers' post, Cannibal Corpse 24 shows in 33 days (Jan 5). social/queue.json.",
+  "why": "YouTube Shorts Dec 26-30: band ads and 'New on HeavyMusix Radio' 32-291 views; story Shorts 1,024-2,270 (social.json). The Jan 4-10 week had no 'By the numbers' post yet. Touches: only those two slots; turned down: keeping the ads for 'press play' variety (they don't get seen).",
+  "check_on": "2027-01-08",
+  "check": "Views of both Shorts after 3 days vs the 1,000-view story bar and the ~100-view ad bar; the By the numbers one also vs Testament's on Jan 11."
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Social manager",
+  "change": "Dec 31 night post (Bluesky, Discord): 'The show you missed' question replaced by 'First metal show of 2027?' (social/queue.json).",
+  "why": "The midday post the same day already asks 'What show did you miss that still hurts?': same question twice in one day. Touches: night slot only.",
+  "check_on": "2027-01-02",
+  "check": "Replies on Bluesky/Discord vs earlier night questions (usually 0)."
+ },
+ {
+  "date": "2026-12-30",
   "by": "Posts auditor, with Heavy live",
   "what": "24/7 playlist variety: the daily reshuffle now trades up to 30 pairs of songs a day so no more than 4 songs from 2010 on play in a row and a well-known band comes at least every 6 songs, keeping the 30-song band rule at both spots. Simulated on today's playlist: longest stretch of newer songs 17 -> 11 after one day, about 5 after a week; lesser-known stretch 20 -> 8. Rotator self-test passed.",
   "number": "youtube_radio_plays_last_7_days and the longest runs printed in the rotator log",
