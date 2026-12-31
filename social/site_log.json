@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-30",
+  "change": "Fix: on phones the open player covered the join button ('Send me shows' on metal-shows.html). While someone types in any email box on a phone, the player now slides out of the way (music keeps playing) and comes back 1.2 s after they leave the box.",
+  "why": "Fix: people could type their email but not tap Send; 7 join-starts on Dec 27-28 and 0 sent",
+  "undo": "radio.js: remove dockSlide block",
+  "touches": "every join box on every page, both sides; radio.js?v=126; turned down: shrinking the player on phones for good (it is also how people pause)"
+ },
+ {
+  "date": "2026-12-30",
   "change": "Pop-up character no longer slides under the player (Heavy: 'Check player and pop up pop up covers it'). On phones the speech bubble reached under the open player; now he stays down whenever the player overlaps any part of him or his bubble, and ducks if the player opens while he is up. Tested at 360, 390, 768 and 1280 wide: phones keep him down while the player is open, tablets and computers show both side by side.",
   "why": "Fix: something on screen was hidden behind the player",
   "undo": "git revert this commit (dockCovers in radio.js)",

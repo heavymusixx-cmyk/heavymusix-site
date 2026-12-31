@@ -2,6 +2,14 @@
  {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
+  "what": "Email box on the news page (news.html had none, and it is one of the most opened pages): 'Don't miss a story: the week's biggest metal news and new tours, in one free email every Tuesday.' Under the story list.",
+  "number": "join-sent/news",
+  "check_on": "2027-01-13",
+  "undo": "news.html: remove the data-joinbox=\"news\" div; radio.js: drop the k === 'news' label"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
   "what": "Email box right after the daily band tip (Heavy: 'Why not a join now for Tips before providing'). Home: after the first tip; series.html: after all three. Wording: 'Want more like this? Get 3 tips for bands plus the week's metal news and shows, free every Tuesday.' (true: the Tuesday email carries 3 band tips). Tips stay readable; locking them behind the sign-up was turned down for now (it would make '3 free business tips every day' untrue and hide them from search), Heavy can still choose it.",
   "number": "join-sent/tips (0 today; 1 email fan in total)",
   "check_on": "2027-01-13",

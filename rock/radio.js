@@ -52,6 +52,8 @@
           lb.textContent = 'Into ' + nm + '? Get the week\u2019s biggest ' + gen + ' stories and new tours, free every Tuesday.'; f.dataset.from = 'band';
         } else if (/\/news\//.test(path)){
           lb.textContent = 'Liked this story? Get the week\u2019s best ones in one free email, every Tuesday.'; f.dataset.from = 'story';
+        } else if (k === 'news'){
+          lb.textContent = 'Don\u2019t miss a story: the week\u2019s biggest ' + gen + ' news and new tours, in one free email every Tuesday.'; f.dataset.from = 'news';
         } else if (k === 'tips'){
           lb.textContent = 'Want more like this? Get 3 tips for bands plus the week\u2019s ' + gen + ' news and shows, free every Tuesday.'; f.dataset.from = 'tips';
         } else if (/(rock|rock)-(shows|festivals)/.test(path)){
@@ -97,6 +99,26 @@
   document.addEventListener('focusin', function(e){
     var f = e.target.closest && e.target.closest('input.joinin') && e.target.closest('.panjoin');
     if (f && f.dataset.s === '1'){ f.dataset.s = '2'; gcEvent('join-start/' + (f.dataset.from || 'panel')); }
+  });
+  /* The player never sits over a join box (Dec 30, 2026; Heavy: "keep pushing it making it easier"). On phones the open player
+     covered the Send button while a fan typed (metal-shows.html, "Send me shows"). While someone is in a join box on a small
+     screen, the player slides down out of the way (still playing) and comes back once they are done. */
+  var dockAway = 0;
+  function dockSlide(away){
+    var d = document.getElementById('hmx-dock'); if (!d) return;
+    d.style.transition = 'transform .25s ease';
+    d.style.transform = away ? 'translateY(calc(100% + 24px))' : '';
+  }
+  document.addEventListener('focusin', function(e){
+    if (innerWidth > 700 || !(e.target.closest && e.target.closest('.panjoin, #joinform'))) return;
+    clearTimeout(dockAway); dockSlide(true);
+  });
+  document.addEventListener('focusout', function(){
+    clearTimeout(dockAway);
+    dockAway = setTimeout(function(){
+      var a = document.activeElement;
+      if (!(a && a.closest && a.closest('.panjoin, #joinform'))) dockSlide(false);
+    }, 1200);   // long enough for the tap on Join to land before the player comes back
   });
   document.addEventListener('submit', function(e){
     var f = e.target.closest && e.target.closest('.panjoin'); if (!f) return;
