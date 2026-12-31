@@ -2,6 +2,15 @@
   {
     "date": "2026-12-30",
     "changed": [
+      "Morning check: the health check's spam guard (9b3) flagged Necrot's planned Band of the Week posts (Jan 4 and Jan 6 matinee) as the same band twice within 2 days. Those five posts are the Band of the Week Heavy approved, so two Band of the Week posts no longer clash with each other; a Band of the Week post next to any other post on the same band is still flagged."
+    ],
+    "why": "False alarm kept the health issue open; the queue itself was right.",
+    "touches": "Only scripts/health_check.py 9b3; no posts moved. Turned down: moving a Necrot post, which would break the approved Mon/Wed/Thu/Fri/Sun week.",
+    "undo": "Remove the two '(botw)' lines in scripts/health_check.py 9b3."
+  },
+  {
+    "date": "2026-12-30",
+    "changed": [
       "Facts auditor: In Flames' and Trivium's band pages showed 24 of the 26 dates of their spring 2027 European arena tour; added Riga (Xiaomi Arena, May 5) and Katowice (Spodek, May 7), confirmed on Blabbermouth, Metal Injection and The Metallist (Paleface Swiss's page already had them).",
       "Facts auditor: In Flames' page lacked its Göteborg Brinner headline night (July 1, 2027, Frihamnen) that our Dec 26 story names; added, confirmed on goteborg.com and Metal Injection.",
       "Gap closed: scripts/tour_check.py now compares bands that share 8+ dates of one run and prints a CHECK line for any date one has and the other lacks (from the same announcement); health check notes the count (93 tonight, many support acts on part of a run, for the band-bios task to clear). CLAUDE.md 'Support acts get their dates too': take the fullest list two sources confirm."

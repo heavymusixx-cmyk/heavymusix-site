@@ -339,7 +339,10 @@ try:
                     break
             _head = f"{_it.get('kicker', '')} {_it.get('big', '')}"
             _names = {n for n, r in _pat if r.search(_head)}
-            _posts.append((_d, _s, _names))
+            # Band of the Week posts are five planned posts for one band in one week (Heavy, Dec 26, 2026: "Do it
+            # partner"), so two of them never clash with each other; a BOTW post next to any OTHER post on the same
+            # band still does (morning check, Dec 30, 2026: Necrot's Jan 4 and Jan 6 BOTW posts were flagged).
+            _posts.append((_d, _s + (" (botw)" if _head.strip().lower().startswith("band of the week") else ""), _names))
     _clash = set()
     for _a in range(len(_posts)):
         for _b in range(_a + 1, len(_posts)):
@@ -347,6 +350,8 @@ try:
                 break
             if "(posted)" in _posts[_a][1] and "(posted)" in _posts[_b][1]:
                 continue   # both already out: nothing left to move
+            if "(botw)" in _posts[_a][1] and "(botw)" in _posts[_b][1]:
+                continue   # the Band of the Week run itself
             for _n in _posts[_a][2] & _posts[_b][2]:
                 _clash.add(f"{_n}: {_posts[_a][0]} {_posts[_a][1]} and {_posts[_b][0]} {_posts[_b][1]}")
     if _clash:
