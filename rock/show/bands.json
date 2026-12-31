@@ -262,9 +262,9 @@
 },
 "saliva": {
 "name": "Saliva",
-"city": "",
-"region": "",
-"country": "",
+"city": "Memphis",
+"region": "Tennessee",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -640,9 +640,9 @@
 },
 "krokus": {
 "name": "Krokus",
-"city": "",
+"city": "Solothurn",
 "region": "",
-"country": "",
+"country": "Switzerland",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -703,10 +703,10 @@
 },
 "bush": {
 "name": "Bush",
-"city": "",
+"city": "London",
 "region": "",
-"country": "",
-"genre": "Hard rock",
+"country": "United Kingdom",
+"genre": "Grunge",
 "songs": 1,
 "unsigned": false
 },
@@ -784,18 +784,18 @@
 },
 "creed": {
 "name": "Creed",
-"city": "",
-"region": "",
-"country": "",
+"city": "Tallahassee",
+"region": "Florida",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
 "slash": {
 "name": "Slash",
-"city": "",
-"region": "",
-"country": "",
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -820,9 +820,9 @@
 },
 "the-warning": {
 "name": "The Warning",
-"city": "",
-"region": "",
-"country": "",
+"city": "Monterrey",
+"region": "Nuevo León",
+"country": "Mexico",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -856,10 +856,10 @@
 },
 "bulletboys": {
 "name": "BulletBoys",
-"city": "",
-"region": "",
-"country": "",
-"genre": "Hard rock",
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Glam metal",
 "songs": 1,
 "unsigned": false
 },

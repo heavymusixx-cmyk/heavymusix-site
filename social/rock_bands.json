@@ -626,7 +626,12 @@
 "city": "Springfield",
 "region": "Massachusetts",
 "country": "United States",
-"genre": "Hard rock"
+"genre": "Hard rock",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/Staind",
+"https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/staind"
+]
 },
 "Starset": {
 "city": "Columbus",
@@ -638,6 +643,48 @@
 "city": "Detroit",
 "region": "Michigan",
 "country": "United States",
+"genre": "Hard rock"
+},
+"Saliva": {
+"city": "Memphis",
+"region": "Tennessee",
+"country": "United States",
+"genre": "Hard rock"
+},
+"The Warning": {
+"city": "Monterrey",
+"region": "Nuevo León",
+"country": "Mexico",
+"genre": "Hard rock"
+},
+"Bush": {
+"city": "London",
+"region": "",
+"country": "United Kingdom",
+"genre": "Grunge"
+},
+"Creed": {
+"city": "Tallahassee",
+"region": "Florida",
+"country": "United States",
+"genre": "Hard rock"
+},
+"BulletBoys": {
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Glam metal"
+},
+"Slash": {
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Krokus": {
+"city": "Solothurn",
+"region": "",
+"country": "Switzerland",
 "genre": "Hard rock"
 }
 }
