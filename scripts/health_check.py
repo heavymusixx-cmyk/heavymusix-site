@@ -766,7 +766,7 @@ try:
     sys.path.insert(0, "scripts")
     import video_check
     if shutil.which("ffmpeg") and shutil.which("ffprobe"):
-        _since = max("2026-12-30", (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"))
+        _since = max("2026-12-31", (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"))
         _q = [x["video"] for x in json.load(open("social/queue.json", encoding="utf-8")) if x.get("video") and x.get("date", "") >= _since]
         _vids = [f for f in sorted(glob.glob("social/cards/*.mp4")) if os.path.basename(f)[:10] >= _since] + [f for f in _q if os.path.exists(f)]
         _badv = [(f, video_check.problems(f)) for f in _vids]

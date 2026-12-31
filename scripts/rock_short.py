@@ -9,6 +9,7 @@ Usage: python3 scripts/rock_short.py            makes today's clip and posts it
        python3 scripts/rock_short.py --make x.mp4   makes the clip only"""
 import datetime as dt, json, os, re, subprocess, sys, unicodedata
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, "scripts")
 TODAY = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=7)).date()
 LOG = "social/rock_posted.json"
 PLAY = "https://www.youtube.com/playlist?list="
@@ -50,7 +51,11 @@ def ideas(today):
         page = f"rock/news/{slug_of(n)}.html"
         if 0 <= age <= 4 and n.get("tag") != "Throwback" and os.path.exists(page):
             first = re.split(r"(?<=[.!?])\s", n["text"][0])
-            out["news"].append({"key": "news|" + slug_of(n), "kicker": "Rock news", "big": n["title"], "b1": first[0] if len(first[0]) < 150 else "", "b2": "", "cta": "Full story",
+            # Dec 30, 2026 (Heavy: "flawless"): the second fact box was always empty, so news Shorts sat half empty for 8 seconds.
+            # The next whole sentences of the story (never cut) fill it.
+            more = [x for p in n["text"] for x in re.split(r"(?<=[.!?])\s", p)][1:]
+            b2 = next((x for x in more if len(x) < 150 and not x.startswith("Source")), "")
+            out["news"].append({"key": "news|" + slug_of(n), "kicker": "Rock news", "big": (n["title"].split(", with ")[0] if len(n["title"]) > 70 else n["title"]), "b1": first[0] if len(first[0]) < 150 else "", "b2": b2, "cta": "Full story",
                                 "title": n["title"], "page": page, "text": " ".join(first[:2]), "tags": ["#rocknews"]})
     cities = js("rock/world-shows.js", "WORLD")["cities"]
     lo = (today + dt.timedelta(days=5)).isoformat()
@@ -184,6 +189,10 @@ def main():
     desc = (f"▶️ Press play: free 24/7 rock playlist: {PLAY}{pid}\n👉 New here? Tap our name in the bottom left corner: hard rock every day\n🎟️ {x['cta']}: https://heavymusix.com/{x['page']}{utm}\n#Shorts #rock\n\n{x['text']}\n\n"
             f"Free: 24/7 rock, rock news and rock shows near you with club info and directions. Want it heavier? Metal: https://heavymusix.com/{utm}\n"
             f"📬 Rock shows near you, every Tuesday, free: https://heavymusix.com/rock/newsletter.html{utm}\n\nAlways check with the venue before you go.\n\n{credit}\n\n" + " ".join(dict.fromkeys(["#rock", "#hardrock"] + [t for t in x["tags"] if len(t) > 2])))
+    import video_check   # Dec 30, 2026: checked again right before upload, on every platform (Heavy: "a requirement before postings")
+    _vbad = video_check.problems("/tmp/rock-short.mp4")
+    if _vbad:
+        sys.exit("Rock Short NOT uploaded, the video failed its check: " + "; ".join(_vbad))
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build

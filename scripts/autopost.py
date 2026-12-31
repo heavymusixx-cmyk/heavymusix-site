@@ -194,6 +194,14 @@ try:
             img = url
             break
         time.sleep(5)
+    # Dec 30, 2026 (Heavy: "Make that a requirement before postings on any platform"): every video is checked again right before
+    # it goes anywhere, queued promo videos included. A clip that fails is not posted; the slot falls back to the picture card.
+    if os.path.exists(reel_path):
+        import video_check
+        _vbad = video_check.problems(reel_path)
+        if _vbad:
+            print("Video NOT posted, it failed the check:", "; ".join(_vbad))
+            os.rename(reel_path, reel_path + ".failed")
     if os.path.exists(reel_path):
         vurl = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/{reel_path}"
         for _ in range(12):

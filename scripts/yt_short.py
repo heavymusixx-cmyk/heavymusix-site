@@ -32,6 +32,11 @@ if "youtube" in entry or "youtube_error" in entry:
     print("Short already handled for", key); sys.exit(0)
 if not os.path.exists(video) or not entry:
     print("No video or no post for", key, "yet; skipping."); sys.exit(0)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import video_check   # Dec 30, 2026 (Heavy: a requirement before posting on any platform): checked again right before upload
+_vbad = video_check.problems(video)
+if _vbad:
+    print("Short NOT uploaded, the video failed its check:", "; ".join(_vbad)); sys.exit(0)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import social_plan

@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Posts auditor, with Heavy live",
+  "what": "Heavy saw the Blue Oyster Cult reel on Instagram: the phone preview zoomed in and cut off our logo and both sides of the headline, the bottom third was empty, and the arrow pointed at an empty corner. Fixed in make_reel.py (metal) and make_clip_hook.py (rock and news): everything inside x 250-830, y 430-1340; no arrows; ending FOLLOW HEAVYMUSIX + address; rock news Shorts now fill the second fact box with the story's next sentence (e.g. the Phoenix show). A clip whose words or facts don't fit whole is refused. video_check.py got the new zones and autopost.py, yt_short.py, rock_short.py and tiktok.py check every video again right before upload (Heavy: a requirement before posting on any platform). Rendered every queued story Dec 31-Jan 14 with the new layout: all pass.",
+  "number": "none: a quality rule, not a test",
+  "touches": "every new video on YouTube, Instagram, Facebook, Threads, Bluesky, Discord and TikTok; videos already posted stay as they are",
+  "turned_down": "Keeping the wider layout for YouTube only (one file goes everywhere, so one layout must work everywhere)",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-30",
   "by": "Posts auditor",
   "what": "Dec 30 rock video reached YouTube only: the 5:37 PM timer started at 12:09 AM, rock_short.py posted to YouTube while autopost.py (waits for 8 AM) skipped Instagram, Facebook, Threads and Bluesky. Fixed: rock_short.py now also waits for 8 AM on a late timer, and remakes a day's clip (no second YouTube upload) when the shared accounts missed it; reran, the reel is up on all four. Queue: the Dec 31 afternoon gym post was a near-duplicate of Jan 4 evening (same page, hook idea and ask, 4 days apart), replaced by a year-end album question; Jan 2 Black Sabbath lost a stray second question. New check: health_check.py 9b4 flags queued posts with the same page and ask within 7 days (tested: catches the gym pair, no other hits).",
   "touches": "rock-short.yml runs only; queue Dec 31 afternoon and Jan 2 afternoon",

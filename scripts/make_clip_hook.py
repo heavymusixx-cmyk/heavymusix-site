@@ -50,9 +50,11 @@ for y in range(H):
 logo = Image.open(os.path.join(ROOT, "images", "doors", "logo.webp")).convert("RGBA")
 # Dec 29, 2026 (Heavy, on the Alice Cooper Reel: "too big"): Instagram, TikTok and YouTube lay their own name, buttons and caption
 # over the top 14%, the right edge and the bottom quarter, and tall phones trim the sides. Everything now sits inside this box.
-L, R, TOP, BOT = 120, W - 170, 280, 1440
+# Dec 30, 2026 (Heavy: "Our posts need to be flawless"): Instagram's phone preview zooms into the middle of a Reel and cut the logo
+# and both sides of the headline off the Blue Oyster Cult reel. Everything now sits inside x 250-830, y 430-1340 (video_check.py enforces it).
+L, R, TOP, BOT = 250, 830, 430, 1290
 CX = (L + R) // 2
-LW = 560
+LW = 360
 logo = logo.resize((LW, int(logo.height * LW / logo.width)), Image.LANCZOS)
 if ROCK:
     _c = Image.new("RGBA", (logo.width, logo.height + 64), (0, 0, 0, 0)); _c.paste(logo, (0, 0), logo)
@@ -65,13 +67,21 @@ track = next(x for x in json.load(open(os.path.join(ROOT, "social", "free_music.
 
 # Headline sized to fill the middle of the screen.
 probe = ImageDraw.Draw(bg)
+BH = 160 if b2 else 250   # one fact alone gets a taller box, so its words can be bigger
+# Every fact box must fit above the link (Dec 30, 2026: a box that didn't fit used to be dropped without a word): the headline
+# shrinks first, and if it still can't fit the clip is refused, never posted with a fact missing.
+room = BOT - 60 - (TOP + logo.height + 95) - sum(24 + BH for x in (b1, b2) if x)
+# a fact that can't fit its box whole is refused too: never a sentence cut in half
+for _b in (b1, b2):
+    if _b and len(wrap(probe, _b, fb(30), R - L - 60)) * 30 * 1.22 > BH - 40:
+        sys.exit(f"Not made: this fact is too long for its box: {_b[:60]}")
 size = 84
-while size > 48:
+while size > 40:
     lines = wrap(probe, headline, fb(size), R - L)
-    if len(lines) * size * 1.12 < 400: break
-    size -= 6
-
-BH = 196 if b2 else 300   # one fact alone gets a taller box, so its words can be bigger
+    if len(lines) * size * 1.12 <= min(330, room): break
+    size -= 4
+if len(lines) * size * 1.12 > room:
+    sys.exit(f"Not made: the headline and facts don't fit the safe area ({headline[:60]})")
 tmp = tempfile.mkdtemp()
 rng = random.Random(7)
 for i in range(FPS * SECS):
@@ -84,14 +94,14 @@ for i in range(FPS * SECS):
         lg = logo.resize((int(logo.width * sc), int(logo.height * sc)), Image.LANCZOS)
         sx = rng.randint(-10, 10) if 0.35 < t < 0.6 else 0
         im.paste(lg, (CX - lg.width // 2 + sx, TOP + (logo.height - lg.height) // 2), lg)
-        shadow_text(d, (CX, TOP + logo.height + 50), kicker.upper(), fm(64), HOT, anchor="mm")
-        y = TOP + logo.height + 110
+        shadow_text(d, (CX, TOP + logo.height + 42), kicker.upper(), fm(56), HOT, anchor="mm")
+        y = TOP + logo.height + 95
         for ln in lines:
             shadow_text(d, (L, y), ln, fb(size), BONE); y += int(size * 1.12)
         for k, (beat, start) in enumerate(((b1, 2.5), (b2, 5.0))):  # fact cards slide in
             a2 = ease((t - start) / 0.5)
             if a2 <= 0 or not beat: continue
-            top = y + 30 + k * 214; x = int(L - (1 - a2) * 1000)
+            top = y + 24 + k * (BH + 16); x = int(L - (1 - a2) * 1000)
             if top + BH > BOT - 60: continue   # never cover the link at the bottom
             d.rectangle([x, top, x + R - L, top + BH], fill=(22, 16, 16), outline=HOT, width=5)
             yy = top + 22
@@ -104,20 +114,21 @@ for i in range(FPS * SECS):
             for ln in ls:
                 d.text((x + 30, yy), ln, font=fb(fs), fill=BONE); yy += int(fs * 1.22)
         d.text((CX, BOT - 32), link, font=fb(44), fill=BONE, anchor="mm")
-        song_line.draw(d, CX, BOT + 24, track["credit"], fb, BONE, 32)   # what is playing, the whole time
+        song_line.draw(d, CX, BOT + 24, track["credit"], fb, BONE, 32, R - L)   # what is playing, the whole time
     else:  # end card
         a = ease((t - 10) / 0.6)
-        im.paste(logo, (CX - logo.width // 2, 330), logo)
-        shadow_text(d, (CX, 620), CTA, fm(72 if len(CTA) < 14 else 60), BONE, anchor="mm")
+        im.paste(logo, (CX - logo.width // 2, TOP), logo)
+        shadow_text(d, (CX, TOP + logo.height + 70), CTA, fm(64 if len(CTA) < 14 else 52), BONE, anchor="mm")
         # Nothing in a video can be a button, so point at our real name in the corner (Heavy, Dec 29, 2026; see make_reel.py endl)
-        shadow_text(d, (CX, 800), "TAP OUR NAME", fb(int(76 + 6 * a)), HOT, anchor="mm")
-        d.text((CX, 890), "in the bottom left corner", font=fb(48), fill=BONE, anchor="mm")
-        d.line([(330, 980), (190, 980), (190, 1350)], fill=HOT, width=18, joint="curve")
-        d.polygon([(130, 1330), (250, 1330), (190, 1430)], fill=HOT)
-        d.text((CX + 60, 1060), "or go to " + link, font=fb(34), fill=BONE, anchor="mm")
-        shadow_text(d, (CX + 60, 1210), "Where the" if ROCK else "Where every Band", fm(54), HOT, anchor="mm")
-        shadow_text(d, (CX + 60, 1275), "Rockers live." if ROCK else "and MetalHead belongs.", fm(54), HOT, anchor="mm")
-        song_line.draw(d, CX + 60, 1355, track["credit"], fb, BONE, 32, 600)
+        # Heavy, Dec 30, 2026: "On videos with arrows, no link or logo nothing": the arrow pointed at an empty corner on most
+        # apps. No arrow, no "tap our name": follow plus our address, centered (see make_reel.py endl).
+        shadow_text(d, (CX, 790), "FOLLOW", fb(int(66 + 6 * a)), HOT, anchor="mm")
+        shadow_text(d, (CX, 870), "HEAVYMUSIX", fb(int(66 + 6 * a)), HOT, anchor="mm")
+        lf = next(z for z in (52, 48, 44, 40, 36) if d.textlength(link, font=fb(z)) <= R - L)
+        d.text((CX, 965), link, font=fb(lf), fill=BONE, anchor="mm")
+        shadow_text(d, (CX, 1070), "Where the" if ROCK else "Where every Band", fm(48), HOT, anchor="mm")
+        shadow_text(d, (CX, 1128), "Rockers live." if ROCK else "and MetalHead belongs.", fm(48), HOT, anchor="mm")
+        song_line.draw(d, CX, 1225, track["credit"], fb, BONE, 30, R - L)
     if t < 0.15:  # red flash on the first hit
         im = Image.blend(im, Image.new("RGB", (W, H), (200, 20, 30)), 0.45 * (1 - t / 0.15))
     ImageDraw.Draw(im).rectangle([0, H - 14, int(W * (t / SECS)), H], fill=HOT)

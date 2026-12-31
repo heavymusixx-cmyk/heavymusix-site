@@ -90,6 +90,10 @@ class WaitingForApproval(Exception):
 
 def post_video(path, caption, privacy="PUBLIC_TO_EVERYONE"):
     """Direct-post one video file. Returns TikTok's publish id. (Test mode: privacy="SELF_ONLY".)"""
+    import video_check   # Dec 30, 2026 (Heavy): no video posts anywhere without passing the check
+    _vbad = video_check.problems(path)
+    if _vbad:
+        raise RuntimeError("Video NOT posted, it failed its check: " + "; ".join(_vbad))
     tok = access_token()
     info = _api("post/publish/creator_info/query/", tok, {})
     levels = info.get("privacy_level_options", [])
