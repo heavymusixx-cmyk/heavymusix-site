@@ -18,7 +18,7 @@
    "side": "metal",
    "to": "gmelchiorre@mnrk.com",
    "status": "listed us",
-   "notes": ""
+   "notes": "auto-reply Dec 31: office back Jan 4"
   },
   {
    "date": "2026-12-20",
@@ -123,8 +123,8 @@
    "side": "both",
    "to": "mschneider@sropr.com",
    "source": "https://sropr.com/category/better-noise-music/",
-   "status": "sent",
-   "notes": "listed there under press inquiries; named Megadeth and Anthrax (on its client roster); counts as the second metal request"
+   "status": "listed us",
+   "notes": "listed there under press inquiries; named Megadeth and Anthrax (on its client roster); counts as the second metal request; Dec 31: Mitch Schneider wrote \"we're adding your outlet to our press release list\"; thank-you sent the same day"
   },
   {
    "date": "2026-12-29",
@@ -161,26 +161,52 @@
    "source": "https://dazestyle.bandcamp.com/music (label's own Bandcamp bio: 'DISTROS/STORES HIT ME UP'; source added by auditor Dec 30)",
    "status": "sent",
    "notes": "Heavy picked this address and said send. Published on the label's Bandcamp for distros and stores. One follow-up from Jan 9, 2027 if no answer; Heavy was told it can go to King Nine's published address, kingninenyhc@yahoo.com. Never both at once."
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Rarely Unable (Europe press for Southern Lord)",
+   "side": "metal",
+   "to": "lauren@rarelyunable.com",
+   "source": "https://southernlord.com/category/news/page/9",
+   "status": "sent",
+   "notes": "Southern Lord's own site names it as the press contact for Europe (US press is Earsplit, asked Dec 20); named Power Trip"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Chipster PR",
+   "side": "both",
+   "to": "info@chipsterpr.com",
+   "source": "https://chipsterpr.com/",
+   "status": "sent",
+   "notes": "its only published address; named Judas Priest and Triumph (on its client list); counts as the second metal request"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "The Publicity Connection (UK)",
+   "side": "rock",
+   "to": "sharon@thepublicityconnection.com",
+   "source": "https://www.thepublicityconnection.com/contact",
+   "status": "sent",
+   "notes": "named Billy Idol and Kansas (on its current and recent clients page)"
   }
  ],
  "targets_metal": [
   "Napalm Records (one of its addresses bounced for a Nile band note Dec 29: not before Jan 6, find the current press address)",
   "Roadrunner Records",
-  "Spinefarm",
   "Prosthetic (via MNRK, already listed: skip)",
-  "Candlelight",
   "Reigning Phoenix Music (addresses on reigningphoenixmusic.com/contact are hidden from page readers: open it in a real browser)",
-  "Willowtip",
-  "Profound Lore",
-  "Southern Lord",
   "Pure Noise (US press is Big Picture Media, dayna@bigpicturemediaonline.com, on purenoise.net/contact: first find one of its bands that has a page with us)",
   "Nuclear Blast Germany (new address)",
   "Wilful & Sullivan (UK PR, named on saxon747.com/contact: confirm the address on its own site)",
+  "Asher Media Relations (got a Narcotic Wasteland band note Dec 27: not before Jan 3)",
+  "Against PR (againstpr.com: look for its address and a client with a page with us)",
+  "Cosa Nostra PR (cosanostrapr.com: same)",
+  "Purple Sage PR (purplesagepr.com: same)",
+  "Imperative PR (contact@imperativepr.co.uk on its site: only once one of its bands has a page with us)",
   "The PR firms named on our metal bands' own contact pages"
  ],
  "targets_rock": [
   "Better Noise Music (SRO PR handled its press as of Jan 2026, asked Dec 29: only write if it has its own press address)",
-  "Sumerian Records",
   "Rise Records",
   "Earache (rock roster)",
   "BMG (rock press)",
@@ -255,6 +281,48 @@
    "who": "Thirty Tigers",
    "side": "rock",
    "notes": "contact form page; could not be opened to check for a press address"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Willowtip",
+   "side": "metal",
+   "notes": "news page shows no address or contact link"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Profound Lore",
+   "side": "metal",
+   "notes": "Bandcamp page has a contact form only; own site not checked"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Candlelight / Spinefarm",
+   "side": "metal",
+   "notes": "about page shows only the general info@ address, no press one; its contact page could not be opened"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Heavy Metal Records (Imperium)",
+   "side": "metal",
+   "notes": "contact page lists general and demo addresses only, no press one"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Metal Message (Germany, PR)",
+   "side": "metal",
+   "notes": "contact is a form only"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Speakeasy PR",
+   "side": "metal",
+   "notes": "about page came back empty to page readers: open it in a real browser"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Sumerian Records",
+   "side": "rock",
+   "notes": "search found no contact page or press address"
   }
  ]
 }
