@@ -187,6 +187,11 @@
 "ok": true,
 "y": 2007
 },
+"1Y6MNSVNxf8": {
+"al": "Sempiternal",
+"ok": true,
+"y": 2013
+},
 "1fhynBZ96zo": {
 "al": "Ruination",
 "chk": "2026-12-30",
@@ -310,6 +315,11 @@
 "al": "Crown in the Grave",
 "ok": true,
 "y": 2026
+},
+"3DMUOvgga80": {
+"al": "Dig Deep",
+"ok": true,
+"y": 2016
 },
 "3G6iGE_cLw0": {
 "al": "Exsequiis",
@@ -925,6 +935,9 @@
 "ok": true,
 "y": 2025
 },
+"ABtiXqozAN0": {
+"miss": "2026-12-31"
+},
 "ADu6Va8y3QU": {
 "al": "Holy Diver",
 "ok": true,
@@ -1045,6 +1058,9 @@
 "ok": true,
 "y": 1980
 },
+"BWrnaI7nBUw": {
+"miss": "2026-12-31"
+},
 "BXtPycm5dGc": {
 "al": "Angel of Retribution",
 "chk": "2026-12-31",
@@ -1069,6 +1085,11 @@
 "al": "The Way of All Flesh",
 "ok": true,
 "y": 2008
+},
+"BfSQz-LAicg": {
+"al": "Not Through Blood",
+"chk": "2026-12-31",
+"y": 2023
 },
 "BpDqnQ7fx0o": {
 "al": "Souls Devoured (single)",
@@ -1125,6 +1146,11 @@
 "ok": true,
 "y": 2016
 },
+"CEo5DtM7Ip8": {
+"al": "Planetary Duality",
+"ok": true,
+"y": 2008
+},
 "CHIWNDAwTqQ": {
 "al": "Load",
 "chk": "2026-12-30",
@@ -1144,6 +1170,11 @@
 "al": "New Junk Aesthetic",
 "ok": true,
 "y": 2009
+},
+"CPufxljtQng": {
+"al": "Forbidden Evil",
+"ok": true,
+"y": 1988
 },
 "CUjBC7MLw7U": {
 "al": "Autotheism",
@@ -1480,6 +1511,11 @@
 "ok": true,
 "y": 2019
 },
+"FpzQwTGvIiE": {
+"al": "Lamb of God",
+"ok": true,
+"y": 2020
+},
 "FsD8K7WOtv0": {
 "al": "Shades of Sorrow",
 "ok": true,
@@ -1510,15 +1546,28 @@
 "ok": true,
 "y": 2023
 },
+"GBdRmJ6fW0w": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
+},
 "GCageMb_ZcU": {
 "al": "Planetary Duality",
 "ok": true,
 "y": 2008
 },
+"GFVcfRKvvO0": {
+"al": "Chosen Hell",
+"chk": "2026-12-31",
+"y": 2026
+},
 "GGfxGXoM8Ys": {
 "al": "Dissonance Theory",
 "ok": true,
 "y": 2025
+},
+"GH6790tufGI": {
+"miss": "2026-12-31"
 },
 "GI4MKy4w5lY": {
 "al": "Reinventing the Steel",
@@ -1632,6 +1681,11 @@
 "al": "Wallflowers",
 "ok": true,
 "y": 2021
+},
+"I03SJtYFg24": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
 },
 "I7V1iMlROlk": {
 "al": "Embracing Oblivion",
@@ -1817,6 +1871,11 @@
 "ok": true,
 "y": 1988
 },
+"JdbO7-Nwi6k": {
+"al": "Machine",
+"chk": "2026-12-31",
+"y": 2017
+},
 "JpUbqXXwpyc": {
 "al": "The Spiral of Addiction",
 "ok": true,
@@ -1995,6 +2054,11 @@
 "al": "Bonded by Blood",
 "ok": true,
 "y": 1985
+},
+"Ls8ADlkEXP8": {
+"al": "Embracing Oblivion",
+"chk": "2026-12-31",
+"y": 2014
 },
 "Lvejx4FND7A": {
 "al": "Slave Machine",
@@ -2210,6 +2274,11 @@
 "ok": true,
 "y": 2000
 },
+"O1hiX-t242Q": {
+"al": "The Greater of Two Evils",
+"chk": "2026-12-31",
+"y": 2004
+},
 "O4N-J2GngZo": {
 "al": "Doomsday Machine",
 "ok": true,
@@ -2392,6 +2461,11 @@
 "ok": true,
 "y": 2016
 },
+"PhZQvtXHpig": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
+},
 "PisYLIqTT4Y": {
 "al": "Onset of Putrefaction",
 "ok": true,
@@ -2427,6 +2501,11 @@
 "ok": true,
 "y": 2012
 },
+"QFBIcLZaS1c": {
+"al": "Dawn of Eternal Suffering",
+"ok": true,
+"y": 2023
+},
 "QQ8qNqMGZFA": {
 "al": "Deflorate",
 "ok": true,
@@ -2457,6 +2536,11 @@
 "al": "Wallflowers",
 "ok": true,
 "y": 2021
+},
+"QvUeAWN1hRo": {
+"al": "Solipsist",
+"ok": true,
+"y": 2016
 },
 "QyeXaM5dhkc": {
 "al": "Aftermath",
@@ -2507,6 +2591,11 @@
 "al": "The Atrocity Exhibition: Exhibit A",
 "ok": true,
 "y": 2007
+},
+"RQjgV8-nofw": {
+"al": "Lugal Ki En",
+"ok": true,
+"y": 2014
 },
 "RRLE-cq_coA": {
 "al": "Hidden Evolution",
@@ -2755,6 +2844,11 @@
 "ok": true,
 "y": 2015
 },
+"TlhwhCp8dx4": {
+"al": "You Will Never Be One of Us",
+"chk": "2026-12-31",
+"y": 2016
+},
 "TnRZhLRv6eM": {
 "al": "Reign in Blood",
 "ok": true,
@@ -2823,6 +2917,11 @@
 "al": "The Onslaught",
 "ok": true,
 "y": 2007
+},
+"Up2PDQAyiQU": {
+"al": "Ruination",
+"chk": "2026-12-31",
+"y": 2009
 },
 "Utkm8gmprjE": {
 "al": "Solitude in Madness",
@@ -2947,6 +3046,11 @@
 },
 "WFdgrp-6xOE": {
 "al": "The System Has Failed",
+"ok": true,
+"y": 2004
+},
+"WGE7GAjlV3k": {
+"al": "Blast Tyrant",
 "ok": true,
 "y": 2004
 },
@@ -3111,6 +3215,11 @@
 "ok": true,
 "y": 2009
 },
+"XkYPPUK5jos": {
+"al": "For Those That Wish to Exist",
+"chk": "2026-12-31",
+"y": 2021
+},
 "XoApotV0ZOM": {
 "al": "Persona Non Grata",
 "ok": true,
@@ -3190,6 +3299,11 @@
 "al": "The Empire",
 "ok": true,
 "y": 2016
+},
+"YglNRdUB26w": {
+"al": "Pain of Truth",
+"chk": "2026-12-31",
+"y": 2026
 },
 "YkJ2fttcA54": {
 "al": "Countdown to Extinction",
@@ -3460,6 +3574,11 @@
 "ok": true,
 "y": 2025
 },
+"aJk-Dze35WI": {
+"al": "Blood Offerings",
+"ok": true,
+"y": 2017
+},
 "aJvR8jZ3htA": {
 "al": "All Hope Is Gone",
 "ok": true,
@@ -3531,6 +3650,11 @@
 "bR3oN_UQu6U": {
 "miss": "2026-12-31"
 },
+"bXZ3gEcOnA0": {
+"al": "destruição (live)",
+"chk": "2026-12-31",
+"y": 2025
+},
 "ba7Hcl_X5i8": {
 "al": "Genesis",
 "ok": true,
@@ -3601,6 +3725,11 @@
 "al": "Immutable",
 "ok": true,
 "y": 2022
+},
+"cSZf8ZYHV7o": {
+"al": "Cowboys From Hell",
+"ok": true,
+"y": 1990
 },
 "cXGt_Dtil2c": {
 "al": "Evisceration Plague",
@@ -3693,10 +3822,20 @@
 "ok": true,
 "y": 1989
 },
+"dQm99W1il9A": {
+"al": "Consequence of Personality",
+"ok": true,
+"y": 2026
+},
 "dR7Qv-S_Okk": {
 "al": "King of Everything",
 "ok": true,
 "y": 2016
+},
+"dReeLbDi_mo": {
+"al": "This Is ’80s Hair Metal",
+"ok": true,
+"y": 1999
 },
 "dRx2qP8yXuY": {
 "al": "Symbolic",
@@ -3858,6 +3997,11 @@
 "ok": true,
 "y": 1983
 },
+"eg_OyqkITSE": {
+"al": "From Mars to Sirius",
+"ok": true,
+"y": 2005
+},
 "epsCcHYWjgY": {
 "al": "Volume V",
 "ok": true,
@@ -3972,6 +4116,11 @@
 "ok": true,
 "y": 2022
 },
+"g-lGEUs_Xos": {
+"al": "1000 Tons",
+"ok": true,
+"y": 2025
+},
 "g0d0f9LN9Vg": {
 "al": "Tibi Et Igni",
 "ok": true,
@@ -4043,6 +4192,11 @@
 "al": "The Book of Suffering: Tome I",
 "ok": true,
 "y": 2015
+},
+"gUPDXBZGnzU": {
+"al": "Ydos",
+"ok": true,
+"y": 2026
 },
 "gWBbtwdvw4A": {
 "al": "Reign Supreme",
@@ -4366,6 +4520,11 @@
 "ok": true,
 "y": 2026
 },
+"jhzi0msSc5s": {
+"al": "Ekbom",
+"ok": true,
+"y": 2024
+},
 "jiKjcrniJKY": {
 "al": "Calculating Infinity",
 "ok": true,
@@ -4451,6 +4610,11 @@
 "al": "Echoes of Eternity",
 "ok": true,
 "y": 2024
+},
+"kRduBzH2RmU": {
+"al": "Deliverance",
+"ok": true,
+"y": 1994
 },
 "kSzJjlq_LT0": {
 "al": "Violence Unimagined",
@@ -4683,6 +4847,11 @@
 "ok": true,
 "y": 2017
 },
+"mks-rmfpEUg": {
+"al": "Deceivers",
+"ok": true,
+"y": 2022
+},
 "ml0Wiyk2tZk": {
 "al": "Persona Non Grata",
 "ok": true,
@@ -4773,6 +4942,11 @@
 "chk": "2026-12-09",
 "y": 2024
 },
+"oEBHK5-AN-g": {
+"al": "Over the Threshold",
+"ok": true,
+"y": 2023
+},
 "oFryS0Z6HBk": {
 "al": "Damnation and a Day",
 "ok": true,
@@ -4842,6 +5016,11 @@
 "al": "Koloss",
 "ok": true,
 "y": 2012
+},
+"ozV23LHyTB0": {
+"al": "Unsilent Death",
+"chk": "2026-12-31",
+"y": 2010
 },
 "p1-tYaTboig": {
 "al": "Innocence Is No Excuse",
@@ -5418,6 +5597,11 @@
 "ok": true,
 "y": 2011
 },
+"uWzkf4mqXZI": {
+"al": "Slaughter of the Soul",
+"ok": true,
+"y": 1995
+},
 "uXeIrEIn2XU": {
 "al": "NOLA",
 "ok": true,
@@ -5649,6 +5833,11 @@
 "ok": true,
 "y": 2025
 },
+"wixfPy5mEQo": {
+"al": "Coast to Coast",
+"chk": "2026-12-31",
+"y": 2025
+},
 "wlH4mW0L8AY": {
 "al": "Without Remorse",
 "ok": true,
@@ -5694,6 +5883,11 @@
 "ok": true,
 "y": 1981
 },
+"wxyD8HT6srY": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
+},
 "x1PjSgrxS9o": {
 "al": "The Infinite Nothing",
 "ok": true,
@@ -5738,6 +5932,11 @@
 "al": "Empty on the Inside",
 "ok": true,
 "y": 2026
+},
+"xGq7iSQdWV4": {
+"al": "POST HUMAN: NeX GEn",
+"chk": "2026-12-31",
+"y": 2024
 },
 "xNGtIOGNWNE": {
 "al": "Crown in the Grave",
@@ -5823,6 +6022,11 @@
 "ok": true,
 "y": 2026
 },
+"yH_0Po6ihlA": {
+"al": "Not Through Blood",
+"ok": true,
+"y": 2023
+},
 "yKzciw5S2Dk": {
 "al": "Consequence of Personality",
 "ok": true,
@@ -5899,6 +6103,11 @@
 "ok": true,
 "y": 1996
 },
+"zJ28gROJlZg": {
+"al": "More Than Misery",
+"ok": true,
+"y": 2026
+},
 "zMAYyimekGk": {
 "al": "The Last in Line",
 "ok": true,
@@ -5944,5 +6153,10 @@
 "al": "Cloud Factory",
 "ok": true,
 "y": 2014
+},
+"zrCuLyhO1cs": {
+"al": "Envirusment",
+"ok": true,
+"y": 2012
 }
 }
