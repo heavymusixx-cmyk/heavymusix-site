@@ -263,6 +263,16 @@ yt2.limit = 25
 run(yt2, 2)
 expect(len(yt2.items) == 700 - DUPS_EXPECT, "quota stop during moves loses nothing")
 
+# ---------------------------------------------------------------- harsh songs: never more than 2 in a row (Heavy, Dec 30, 2026)
+random.seed(7)
+class _S:
+    def __init__(self, i, band): self.id, self.video_id, self.key = f"h{i}", f"h{i}", R.band_key(band)
+hb = [_S(i, R.HARSH_BANDS[i % len(R.HARSH_BANDS)]) for i in range(120)] + [_S(200 + i, f"Calm{i % 40}") for i in range(200)]
+random.shuffle(hb)
+hr0, (htr, hb2) = R.longest_runs(hb)[0], R.variety_trades(hb, {}, 400)
+expect(hr0 > R.HARSH_RUN and R.longest_runs(hb2)[0] <= R.HARSH_RUN, f"harsh songs still {R.longest_runs(hb2)[0]} in a row (was {hr0})")
+expect(sorted(x.id for x in hb) == sorted(x.id for x in hb2), "variety trades lost or repeated a song")
+
 # ---------------------------------------------------------------- tiny playlists
 for items in ([], [mk(1, "A - x")], [mk(1, "A - x"), mk(2, "A - y")], [mk(i, f"A - s{i}") for i in range(4)],
               [mk(i, f"B{i % 2} - s{i}") for i in range(5)]):

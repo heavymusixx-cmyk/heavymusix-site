@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
+  "what": "24/7 playlist: never more than 2 of the harshest songs (death metal, grind, deathcore) in a row, fixed from the top down; the earlier variety change tonight only looked at era and well-known bands. Half of each day's moves are set aside for it. Trial on a copy of the 1,265-song list: about the first 60 to 180 songs clear on day 1, the whole list in about 7 to 10 days, 30-song band rule keeps improving. Self-test added and passed.",
+  "number": "longest run of harsh songs in the reshuffle log (aim 2)",
+  "check_on": "2027-01-10",
+  "touches": "order of the YouTube 24/7 playlist only; no songs added or removed; spacing repairs get fewer moves a day",
+  "turned_down": "Taking harsh songs off (Heavy likes them, he wants a break between them)",
+  "undo": "set HARSH_RUN = 99 in rotator/playlist_rotator.py"
+ },
+ {
+  "date": "2026-12-30",
   "by": "Chat with Heavy",
   "change": "Seven ad slots on YouTube turned into checked famous-band stories: Megadeth (Jan 6 evening), Sepultura (12), Slayer (13), Metallica (14 matinee, third Short), Iron Maiden (15), Black Sabbath (16), Exodus (17). social/queue.json. New daily rule 'Story hunt, every day' in CLAUDE.md, with interviews as the first place to look.",
   "why": "Heavy: 'Get me audience then'. Last 7 days: about 16,466 YouTube views, 196 site visitors, 0 sign-up taps. Stories 1,000-2,270 views a Short, ads 32-291. No site change: the page-matched email box test runs to Jan 13.",
