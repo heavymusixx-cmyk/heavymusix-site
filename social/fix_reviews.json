@@ -2,6 +2,141 @@
  "_about": "Second look: one entry per reviewed fix, newest first. verdict = keep, redo or undo. Written by the daily second look task; the Sunday end-of-week report counts these.",
  "reviews": [
   {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 30: email box on Have your say, 'after answering' (c2fa495c)",
+   "real": true,
+   "side_effect": "It showed from the start, thanking people for answers they had not given, under a form that promises no names",
+   "better": "Reword it? Showing it only after they send is both true and what the log said",
+   "verdict": "redo",
+   "done": "The box now appears only once the answers are sent; tested on a phone size"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Auditor, Dec 30: alarm when yesterday missed its new places (1baef3f4)",
+   "real": true,
+   "side_effect": "Nobody can work a place yesterday, so it stays red all day whatever is done, today included",
+   "better": "Drop it? No: the gap was real (Dec 29 had none). Let extra places today make it up",
+   "verdict": "redo",
+   "done": "Extra places today now switch it off; CLAUDE.md says so. Still on now: Dec 30 had 1 of 3"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 31: crowd photos behind story Shorts (82147e42, b1e73646)",
+   "real": true,
+   "side_effect": "CLAUDE.md still said OFF until Heavy approves, after he had; a robot reading it could switch the test off",
+   "better": "Photos can crowd the words, but they are darkened hard and Heavy picked this one",
+   "verdict": "redo",
+   "done": "CLAUDE.md corrected. All 11 photos looked at: no band, no recognizable face. Clips pass the check"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 30 and 31: end card, Metal truth label, slogan slide, bigger words, photos, each with its own test (8945b667, 3008b3ae, ba63faae, ca6a690e)",
+   "real": true,
+   "side_effect": "Five changes to the same Shorts in two days: 'before vs after' on Jan 13 and 14 can't say which one worked",
+   "better": "Space them out? Heavy asked for several of them himself, so read them together instead",
+   "verdict": "redo",
+   "done": "All changes kept. The three checks in growth_log.json now say to judge them as one bundle; photo vs plain is the only clean comparison"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 30: follow links in every email signature, forward line in the Tuesday email (275c46f5)",
+   "real": true,
+   "side_effect": "Read next to 'first notes ask for one thing' and 'labels are never asked to follow', the two rules pulled apart",
+   "better": "Take them out of first notes? Heavy asked for them everywhere, and a small signature link is normal",
+   "verdict": "redo",
+   "done": "Links kept; CLAUDE.md now says they are signature links only and the note still asks one thing. The forward link works"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Second look, Dec 30, and band notes: Diamond Head sent again to the new address (1683a314, 03b29963)",
+   "real": true,
+   "side_effect": "My call was wrong: that office answered 'We do not represent Diamond Head'",
+   "better": "Confirm the address on the band's own page first, not on an auto-reply",
+   "verdict": "keep",
+   "done": "The outreach auditor's repair is right: both addresses barred, auto-reply addresses flagged"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "World shows, Dec 30: SOiL (Mesa, Mar 15) and Jeffrey Nothing (Glendale, Feb 21) taken off (8bc02ec5)",
+   "real": true,
+   "side_effect": "SOiL may be a true show: JamBase lists it, on a free day between two Sevendust dates they support",
+   "better": "Put it back? JamBase alone never counts and the Sevendust announcement has no Mesa date",
+   "verdict": "keep",
+   "done": "Searched again, no main source for either. If SOiL or the Rosetta Room posts it, it goes back"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Band pages, Dec 30: Overkill and Forbidden, Lausanne moved to Nov 2, Aarau off (c1ef394f)",
+   "real": true,
+   "side_effect": "Aarau is probably still on, a day earlier: one German news site says Nov 1",
+   "better": "List Nov 1? One source is not enough; the first announcement's Nov 2 now clashes with Lausanne",
+   "verdict": "keep",
+   "done": "Lausanne's own tourism page confirms Nov 2 at Les Docks. Lead for the band pages task: KIFF's own page for Aarau, Nov 1"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Facts auditor, Dec 30: Riga and Katowice added; check that bands on one tour show the same dates (3bc2f671, 99eaf4d8)",
+   "real": true,
+   "side_effect": "93 lines on the first night; 2 left today",
+   "better": "Make it an alarm? A note was right while many were support acts on part of a run",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 30: player slides away while typing, room under the page, pop-up stays down (80dedd1c, c2fa495c, 641a1876)",
+   "real": true,
+   "side_effect": "On phones the pop-up no longer shows while the player is open; the player is out of sight while someone types",
+   "better": "A smaller player breaks YouTube's size rule",
+   "verdict": "keep",
+   "done": "Ran the test: every Follow us and Join button can be tapped on 15 pages, two phones and a computer"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Auditor, Dec 30: rock playlist backup start, Band of the Week bands reserved, owned mistakes no longer alarms (d65ba308)",
+   "real": true,
+   "side_effect": "None found: the backup skipped itself on Dec 30 as planned",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Posts auditor, Dec 30: rock video waits for 8 AM on a late timer (682234de)",
+   "real": true,
+   "side_effect": "If both daily starts slip past midnight, that day has no rock video",
+   "better": "Post at midnight? Few people would see it; the first start came at 7:24 PM that day",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Morning check, Dec 30: Band of the Week posts no longer clash with each other (06b4f239)",
+   "real": true,
+   "side_effect": "None: another post about the same band is still caught",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Claude, Dec 30: seven ads replaced by band stories (eecd5fef)",
+   "real": true,
+   "side_effect": "None found; no story repeats and none is about a song taken off",
+   "better": "Keep a few ads? They get 32-291 views, stories 1,000 and up",
+   "verdict": "keep",
+   "done": "None needed; check Jan 19 stands"
+  },
+  {
+   "date": "2026-12-31",
+   "fix": "Band notes, Dec 30: Dillinger Escape Plan's site link taken off (1683a314)",
+   "real": true,
+   "side_effect": "The page has no official link for now",
+   "better": "Link Bandcamp? The rule asks for the band's own address on two sources",
+   "verdict": "keep",
+   "done": "Could not open the old address from here; one missing link costs little, a casino link costs trust"
+  },
+  {
    "date": "2026-12-30",
    "fix": "Growth, Dec 30: three plain ads swapped for stories (b9fa6cdd)",
    "real": true,

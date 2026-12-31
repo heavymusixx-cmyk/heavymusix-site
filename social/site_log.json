@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-31",
+  "changed": [
+   "Second look: the email box on Have your say shows only after someone sends their answers; the 'yesterday missed its new places' alarm can be made up today; CLAUDE.md: crowd photos are on (test to Jan 14), signature follow links are not the note's ask, missed places are made up the next day; three growth tests on the same Shorts are read as one bundle."
+  ],
+  "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: one page, the health report, wording of rules and test notes. Turned down: taking follow links out of first notes (Heavy asked for them everywhere); putting SOiL in Mesa back (only an aggregator lists it). Not reviewed: harsh-song spacing (404a4771, checked Jan 10), Instagram covers, the Threads topic tag.",
+  "undo": "git revert this commit"
+ },
+ {
   "date": "2026-12-30",
   "change": "Fix: with the player open, the end of every page (footer 'Follow us', the last email box) could not scroll out from under it. The page now gets room at the bottom as tall as the player. Tested on iPhone SE, Pixel 7 and a computer: every footer Follow us and every email box can be tapped with the player open. Also email boxes on Have your say, Find a band and Arizona.",
   "why": "Heavy: 'check every place to follow sign subscribe isn't having a issue like the player'",

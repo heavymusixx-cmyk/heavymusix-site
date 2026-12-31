@@ -539,14 +539,17 @@ try:
     # Yesterday's quota (auditor, Dec 30, 2026: Dec 29 had only a 'next' place and Wednesday Dec 30 one worked place
     # plus one waiting for Heavy, while the gap check above stayed quiet). Waiting on Heavy ("(Heavy)", "needs ...")
     # or only written down ("next") is not a worked place.
+    # Second look, Dec 31, 2026: nobody can work a place yesterday, so the alarm stayed red all day whatever was done. Extra places
+    # today (above today's own number) make up what yesterday missed and switch it off.
     _yd = now.date() - datetime.timedelta(days=1)
-    _worked = [x for x in json.load(open("social/places.json", encoding="utf-8"))["places"]
-               if x.get("date") == _yd.isoformat() and x.get("status") != "next"
-               and "(Heavy)" not in str(x.get("status")) and not str(x.get("status", "")).startswith("needs")]
-    _need = 3 if _yd.weekday() in (2, 5) else 1
-    if len(_worked) < _need:
-        problems.append(f"Places: {_yd} had {len(_worked)} worked new place(s) in social/places.json, the rule is {_need} "
-                        "('next' and ones waiting on Heavy don't count): the daily growth task owns this.")
+    _pl = json.load(open("social/places.json", encoding="utf-8"))["places"]
+    _quota = lambda d: 3 if d.weekday() in (2, 5) else 1
+    _done = lambda d: sum(1 for x in _pl if x.get("date") == d.isoformat() and x.get("status") != "next"
+                          and "(Heavy)" not in str(x.get("status")) and not str(x.get("status", "")).startswith("needs"))
+    _short = _quota(_yd) - _done(_yd) - max(0, _done(now.date()) - _quota(now.date()))
+    if _short > 0:
+        problems.append(f"Places: {_yd} had {_done(_yd)} worked new place(s) in social/places.json, the rule is {_quota(_yd)} "
+                        f"('next' and ones waiting on Heavy don't count): the daily growth task adds {_short} extra today to make it up.")
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/places.json is missing or broken: the new-place-a-day log can't be read.")
 

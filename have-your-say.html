@@ -100,7 +100,7 @@
   </form>
   <p class="sy-fine">Your answers are counted as totals. We don't ask who you are, and we don't keep anything that says. We use the totals to decide what to build for bands, fans and the people who work with them, and may share them, never anything about one person. <a href="privacy.html">Privacy</a></p>
 </div></div></section>
-<section><div class="wrap"><div data-joinbox="say"></div></div></section>
+<section id="sy-join" hidden><div class="wrap"><div data-joinbox="say"></div></div></section>
 <section class="gotband" aria-label="For bands"><div class="wrap"><a class="hm-tile hm-go" href="submit.html"><span class="tile-ico" aria-hidden="true">&#129304;&#xFE0E;</span><span class="tile-txt"><span class="tile-name">Got a band?</span><span class="tile-live">Free airplay, your own band page and real help with the business. Never exclusive.</span></span><span class="tile-arrow" aria-hidden="true"></span></a></div></section>
 </main>
 <footer class="site"><div class="wrap">
@@ -122,6 +122,7 @@
     box.innerHTML = '<h2 id="sy-ty" tabindex="-1">Thank you. That helps every band.</h2><p class="lead">We read the totals and use them to decide what to build next. Know a band or a fan who should answer too?</p>' +
       '<p class="btns"><button type="button" class="btn" data-sayshare>Send it to a friend</button> <button type="button" class="btn ghost" data-playradio>Listen free</button></p>' +
       '<p class="sy-msg" id="sy-msg2" role="status" aria-live="polite"></p><p class="sy-fine">Something we didn\u2019t ask? <a href="ideas.html">Share an idea</a>. That one comes to us by email, so it isn\u2019t anonymous.</p>';
+    $("sy-join").hidden = false;   // "Thanks for having your say" is only true after they answered (second look, Dec 31, 2026)
     var h = $("sy-ty"); if (h) h.focus();
   }
   var done = false; try { done = localStorage.getItem(KEY) === "1"; } catch (x) {}
