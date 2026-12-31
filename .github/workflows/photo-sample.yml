@@ -11,6 +11,10 @@ on:
         description: "Image URL of a free stock photo (crowd, stage or gear; no band)"
         required: true
         default: "https://images.pexels.com/photos/1047442/pexels-photo-1047442.jpeg?auto=compress&cs=tinysrgb&w=1600"
+      candidates:
+        description: "Pexels photo ids to fetch for review (space separated); empty = none"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -27,6 +31,7 @@ jobs:
       - name: Build the sample
         env:
           PHOTO: ${{ inputs.photo }}
+          CANDS: ${{ inputs.candidates }}
         run: |
           mkdir -p out
           curl -sSfL "$PHOTO" -o out/photo.jpg
@@ -35,13 +40,19 @@ jobs:
           python scripts/video_check.py out/sample-photo.mp4
           for t in 0.5 4 8; do ffmpeg -loglevel error -y -ss $t -i out/sample-photo.mp4 -frames:v 1 out/photo-$t.png; ffmpeg -loglevel error -y -ss $t -i out/sample-plain.mp4 -frames:v 1 out/plain-$t.png; done
           echo "$PHOTO" > out/photo-source.txt
+          mkdir -p out/cands
+          for id in $CANDS; do
+            u="https://images.pexels.com/photos/$id/pexels-photo-$id.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            curl -sSfL "$u" -o out/cands/$id.jpg || { p=$(curl -sSfL -A "Mozilla/5.0" "https://www.pexels.com/photo/$id/" | grep -o 'https://images.pexels.com/photos/'$id'/[^"?]*' | head -1); [ -n "$p" ] && curl -sSfL "$p?auto=compress&cs=tinysrgb&w=1600" -o out/cands/$id.jpg || echo "could not fetch $id"; }
+          done
+          ls -la out/cands
       - name: Save to the samples branch (never deploys)
         run: |
           git config user.name "HeavyMusix"; git config user.email "heavymusixx@gmail.com"
           git fetch origin samples || true
           git checkout -B samples
           git rm -rq --cached . > /dev/null
-          mkdir -p photo-sample && cp out/* photo-sample/
+          mkdir -p photo-sample && cp -r out/* photo-sample/
           git add -f photo-sample
           git commit -qm "Photo sample for Heavy's look (not posted)"
           git push -f origin samples
