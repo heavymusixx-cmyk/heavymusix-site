@@ -140,12 +140,13 @@ def image_ok(u):
 
 # ---------- the picture: a tall HeavyMusix card with the horns-hand logo, pushed to the repo so Instagram and
 # Threads can fetch it from a public address (owner, Dec 19, 2026: "add the logo with the hand").
-img = vid = None
+img = vid = cover_url = None
 try:
     import ig_card
     # CARD_SUFFIX: a redone post gets a new file name, because the old video's address stays cached for minutes (Dec 29, 2026)
     card_path = f"social/cards/{key}{os.getenv('CARD_SUFFIX', '')}.jpg"
     reel_path = f"social/cards/{key}{os.getenv('CARD_SUFFIX', '')}.mp4"
+    cover_path = f"social/cards/{key}{os.getenv('CARD_SUFFIX', '')}-cover.jpg"
     # A finished promo video named in the queue (owner, Dec 19, 2026: "I am ok with you creating videos like V9 and
     # posting") is posted instead of the daily reel; its music credit comes from the queue entry.
     if item.get("video") and os.path.exists(item["video"]) and not os.path.exists(reel_path):
@@ -187,6 +188,12 @@ try:
             days = 7 if old_card.endswith((".mp4", ".json")) else 14
             if old_card[:10] < (now.date() - datetime.timedelta(days=days)).isoformat():
                 os.remove(os.path.join("social/cards", old_card))
+        # Reel cover (posts auditor, Dec 31, 2026): the 4:5 story card used as cover failed the signed-out phone check on the
+        # Blue Medusa Reel (words cut left, right and top, logo gone): Instagram zooms a cover into the middle of a 9:16 frame.
+        # The cover is now the Reel's own hook frame at 0.6 s, which keeps every word and the logo inside x 285-795, y 460-1365
+        # (video_check.py HOOK_ZONES). Undo: delete this block and the cover_path lines below.
+        if os.path.exists(reel_path) and not os.path.exists(cover_path):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.6", "-i", reel_path, "-frames:v", "1", "-q:v", "2", cover_path], check=False)
         subprocess.run(["git", "config", "user.name", "HeavyMusix Social Bot"], check=False)
         subprocess.run(["git", "config", "user.email", "social-bot@users.noreply.github.com"], check=False)
         subprocess.run(["git", "add", "-A", "social/cards"], check=True)
@@ -205,6 +212,14 @@ try:
             img = url
             break
         time.sleep(5)
+    cover_url = None
+    if os.path.exists(cover_path):
+        _cu = f"https://raw.githubusercontent.com/heavymusixx-cmyk/heavymusix-site/main/{cover_path}"
+        for _ in range(6):
+            if image_ok(_cu):
+                cover_url = _cu
+                break
+            time.sleep(5)
     # Dec 30, 2026 (Heavy: "Make that a requirement before postings on any platform"): every video is checked again right before
     # it goes anywhere, queued promo videos included. A clip that fails is not posted; the slot falls back to the picture card.
     if os.path.exists(reel_path):
@@ -349,7 +364,7 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
             # Cover picture (Heavy, Dec 30, 2026: "Other posts I see it work fine"): accounts whose Reels look right in the grid and
             # the phone preview pick a cover; ours used the first frame, which Instagram crops. The 4:5 story card is our cover.
             # If Instagram refuses it, the Reel goes out without one rather than not at all.
-            cover = {"cover_url": img} if img else {}
+            cover = {"cover_url": cover_url} if cover_url else {}   # never the 4:5 card: Instagram crops it (Dec 31, 2026)
             tries = [({"location_id": loc, **cover} if loc else dict(cover), collab)] + [(dict(cover), [h]) for h in collab[:5] if len(collab) > 1] + [(dict(cover), [])] + ([({}, [])] if cover else [])
             for place, who in tries:   # a location, cover or account Instagram won't take never stops the post
                 try:

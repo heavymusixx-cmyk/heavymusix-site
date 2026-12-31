@@ -926,6 +926,13 @@ def _ask_for(item):
     if k not in ASKS:
         k = "email" if str(item.get("page", "")).startswith("newsletter") else \
             ("listen", "share", "listen", "follow", "share")[sum(map(ord, item.get("big", "") + item.get("hook", ""))) % 5]   # listening counts double
+    # Posts auditor, Dec 31, 2026: "Bands, save this" (Jan 5) gave the email address twice ("Free weekly email" in its own
+    # line, then the email ask) and the gym post asked to press play twice. One clear ask per post: when the post's own
+    # site line already asks the same thing, the closing ask becomes a share. Undo: delete these four lines.
+    more = str(item.get("more", "")) + " " + str(item.get("page", ""))
+    if (k == "email" and re.search(r"heavymusix\.com/join|free weekly email|newsletter", more, re.I)) or \
+            (k == "listen" and re.search(r"press play|free metal radio|playlist", more, re.I)):
+        k = "share"
     return ASKS[k]
 
 
