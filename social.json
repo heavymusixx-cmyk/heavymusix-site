@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T07:55+00:00",
+ "updated": "2026-12-31T20:32+00:00",
  "accounts": {
   "instagram": {
    "followers": 24,
-   "posts": 31
+   "posts": 32
   },
   "facebook": {
    "followers": 2,
@@ -13,9 +13,9 @@
    "followers": 1
   },
   "youtube": {
-   "subscribers": 18,
-   "views": 18860,
-   "videos": 30,
+   "subscribers": 19,
+   "views": 21720,
+   "videos": 31,
    "radio_playlist_views": 4897,
    "rock_playlist_views": 1,
    "radio_on_home_page": true
@@ -29,14 +29,74 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "VG0hNqE4Gwo",
+   "when": "2026-12-31T15:46:00Z",
+   "kind": "short",
+   "text": "Blue Medusa: She left Arch Enemy. This is her new band.",
+   "link": "https://youtube.com/shorts/VG0hNqE4Gwo",
+   "privacy": "public",
+   "views": 247,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122109367059589764",
+   "when": "2026-12-31T15:45:08+0000",
+   "kind": "post",
+   "text": "⚡ SHE LEFT ARCH ENEMY. THIS IS HER NEW BAND ⚡\n\nWhen Alissa White-Gluz walked away from Arch Enemy, Blue Medusa surfaced in 2026. 'Checkmate'",
+   "link": "https://www.facebook.com/reel/1482670550189706/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 55,
+   "post_clicks": 0,
+   "post_video_views": 10
+  },
+  {
+   "platform": "instagram",
+   "id": "18141124267657801",
+   "when": "2026-12-31T15:43:58+0000",
+   "kind": "reels",
+   "text": "⚡ SHE LEFT ARCH ENEMY. THIS IS HER NEW BAND ⚡\n\nWhen Alissa White-Gluz walked away from Arch Enemy, Blue Medusa surfaced in 2026. 'Checkmate'",
+   "link": "https://www.instagram.com/reel/Dhnk5ONNO1N/",
+   "likes": 0,
+   "comments": 0,
+   "views": 8,
+   "reach": 6,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8779,
+   "ig_reels_video_view_total_time": 61459,
+   "collabs": {
+    "bluemedusamusic": "Pending"
+   }
+  },
+  {
+   "platform": "threads",
+   "id": "18666890932010946",
+   "when": "2026-12-31T15:43:18+0000",
+   "kind": "video",
+   "text": "⚡ SHE LEFT ARCH ENEMY. THIS IS HER NEW BAND ⚡\n\nWhen Alissa White-Gluz walked away from Arch Enemy, Blue Medusa surfaced in 2026. 'Checkmate'",
+   "link": "https://www.threads.com/@heavymusix/post/Dhnk0hgBlXU",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "efc78TgZOqo",
    "when": "2026-12-31T00:45:38Z",
    "kind": "short",
    "text": "Iron Maiden: Their singer had a second job in the sky",
    "link": "https://youtube.com/shorts/efc78TgZOqo",
    "privacy": "public",
-   "views": 714,
-   "likes": 6,
+   "views": 903,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -49,9 +109,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 84,
+   "post_media_view": 132,
    "post_clicks": 0,
-   "post_video_views": 20
+   "post_video_views": 26
   },
   {
    "platform": "instagram",
@@ -62,13 +122,13 @@
    "link": "https://www.instagram.com/reel/Dhl951XJlk4/",
    "likes": 1,
    "comments": 0,
-   "views": 54,
-   "reach": 46,
+   "views": 86,
+   "reach": 77,
    "shares": 0,
    "saved": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 4268,
-   "ig_reels_video_view_total_time": 221955,
+   "ig_reels_avg_watch_time": 3612,
+   "ig_reels_video_view_total_time": 303490,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -80,7 +140,7 @@
    "kind": "video",
    "text": "⚡ IRON MAIDEN'S SINGER FLEW THE BAND'S 747 ⚡\n\nBruce Dickinson trained to captain a Boeing 747, then flew Ed Force One on Iron Maiden's 2016 ",
    "link": "https://www.threads.com/@heavymusix/post/Dhl91mjiA6t",
-   "views": 11,
+   "views": 14,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -97,9 +157,9 @@
    "likes": 1,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 35,
+   "post_media_view": 39,
    "post_clicks": 0,
-   "post_video_views": 8
+   "post_video_views": 9
   },
   {
    "platform": "instagram",
@@ -110,13 +170,13 @@
    "link": "https://www.instagram.com/reel/Dhl4jgIB2gV/",
    "likes": 0,
    "comments": 0,
-   "views": 10,
-   "reach": 5,
+   "views": 17,
+   "reach": 10,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2915,
-   "ig_reels_video_view_total_time": 32065
+   "ig_reels_avg_watch_time": 3434,
+   "ig_reels_video_view_total_time": 58386
   },
   {
    "platform": "threads",
@@ -125,7 +185,7 @@
    "kind": "video",
    "text": "🎸 ROCK: Blue Öyster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27\n\nTwo bands with more than 50 years ",
    "link": "https://www.threads.com/@heavymusix/post/Dhl4e1BT6Wz",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -140,7 +200,7 @@
    "text": "Meshuggah: the drummer didn't play the drums",
    "link": "https://youtube.com/shorts/4NgnZ7KHI6I",
    "privacy": "public",
-   "views": 844,
+   "views": 1000,
    "likes": 5,
    "comments": 0
   },
@@ -152,7 +212,7 @@
    "text": "Slayer: The day job that paid for album one",
    "link": "https://youtube.com/shorts/O7FvpZDCb_I",
    "privacy": "public",
-   "views": 899,
+   "views": 910,
    "likes": 5,
    "comments": 0
   },
@@ -164,7 +224,7 @@
    "text": "Tour news: Overkill + Forbidden: 26 nights across Europe",
    "link": "https://youtube.com/shorts/z5IddvM-0Xs",
    "privacy": "public",
-   "views": 51,
+   "views": 53,
    "likes": 0,
    "comments": 0
   },
@@ -191,13 +251,13 @@
    "link": "https://www.instagram.com/reel/DhlAG74h0Lg/",
    "likes": 1,
    "comments": 0,
-   "views": 26,
-   "reach": 11,
+   "views": 30,
+   "reach": 14,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4540,
-   "ig_reels_video_view_total_time": 95348,
+   "ig_reels_avg_watch_time": 4044,
+   "ig_reels_video_view_total_time": 101102,
    "collabs": {
     "overkillofficial": "Pending"
    }
@@ -224,9 +284,12 @@
    "text": "Black Sabbath and Rainbow: Cozy Powell: born on this day,…",
    "link": "https://youtube.com/shorts/QOP-gQyXEEY",
    "privacy": "public",
-   "views": 1095,
+   "views": 1099,
    "likes": 23,
-   "comments": 3
+   "comments": 3,
+   "avg_view_seconds": 10,
+   "avg_percent_watched": 80.14,
+   "subscribers_gained": 2
   },
   {
    "platform": "facebook",
@@ -238,7 +301,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 83,
+   "post_media_view": 84,
    "post_clicks": 0,
    "post_video_views": 21
   },
@@ -251,13 +314,13 @@
    "link": "https://www.instagram.com/reel/DhjZLDLP3Ri/",
    "likes": 1,
    "comments": 0,
-   "views": 48,
+   "views": 49,
    "reach": 39,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4285,
-   "ig_reels_video_view_total_time": 197149,
+   "ig_reels_avg_watch_time": 4213,
+   "ig_reels_video_view_total_time": 198051,
    "collabs": {
     "blacksabbath": "Pending"
    }
@@ -286,7 +349,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 24,
+   "post_media_view": 26,
    "post_clicks": 0,
    "post_video_views": 6
   },
@@ -299,13 +362,13 @@
    "link": "https://www.instagram.com/reel/DhjHDLCBTj7/",
    "likes": 0,
    "comments": 0,
-   "views": 43,
+   "views": 44,
    "reach": 31,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4311,
-   "ig_reels_video_view_total_time": 172468
+   "ig_reels_avg_watch_time": 4227,
+   "ig_reels_video_view_total_time": 173320
   },
   {
    "platform": "threads",
@@ -329,9 +392,12 @@
    "text": "New on HeavyMusix Radio: Praetor",
    "link": "https://youtube.com/shorts/CbjiNVEYJhk",
    "privacy": "public",
-   "views": 102,
+   "views": 112,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 76.59,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -343,7 +409,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 45,
+   "post_media_view": 46,
    "post_clicks": 0,
    "post_video_views": 4
   },
@@ -356,13 +422,13 @@
    "link": "https://www.instagram.com/reel/DhibRiTJR4Q/",
    "likes": 0,
    "comments": 0,
-   "views": 19,
+   "views": 20,
    "reach": 10,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2864,
-   "ig_reels_video_view_total_time": 48703,
+   "ig_reels_avg_watch_time": 2736,
+   "ig_reels_video_view_total_time": 49262,
    "collabs": {
     "praetor_thrash": "Pending"
    }
@@ -389,11 +455,11 @@
    "text": "Lemmy: Before Motörhead, he hauled a legend's gear",
    "link": "https://youtube.com/shorts/ctAzYzs2gtw",
    "privacy": "public",
-   "views": 1138,
-   "likes": 18,
+   "views": 1155,
+   "likes": 19,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 98.51,
+   "avg_percent_watched": 95.57,
    "subscribers_gained": 0
   },
   {
@@ -406,7 +472,7 @@
    "likes": 4,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 269,
+   "post_media_view": 270,
    "post_clicks": 0,
    "post_video_views": 73
   },
@@ -419,13 +485,13 @@
    "link": "https://www.instagram.com/reel/DhgxiN5pODG/",
    "likes": 10,
    "comments": 3,
-   "views": 139,
+   "views": 141,
    "reach": 115,
    "shares": 0,
    "saved": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 4503,
-   "ig_reels_video_view_total_time": 562890,
+   "ig_reels_avg_watch_time": 4480,
+   "ig_reels_video_view_total_time": 564556,
    "collabs": {
     "officialmotorhead": "Pending"
    }
@@ -452,11 +518,11 @@
    "text": "Exodus: 29 songs, free, press play",
    "link": "https://youtube.com/shorts/l4JU2ggusqE",
    "privacy": "public",
-   "views": 105,
+   "views": 107,
    "likes": 3,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 67.56,
+   "avg_percent_watched": 65.05,
    "subscribers_gained": 0
   },
   {
@@ -523,11 +589,11 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 1030,
+   "views": 1031,
    "likes": 8,
    "comments": 0,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 80.53,
+   "avg_percent_watched": 80.69,
    "subscribers_gained": 0
   },
   {
@@ -553,13 +619,13 @@
    "link": "https://www.instagram.com/reel/Dhf2dSxhItW/",
    "likes": 0,
    "comments": 0,
-   "views": 86,
+   "views": 87,
    "reach": 73,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4373,
-   "ig_reels_video_view_total_time": 362969,
+   "ig_reels_avg_watch_time": 4404,
+   "ig_reels_video_view_total_time": 370002,
    "collabs": {
     "triviumband": "Pending"
    }
@@ -631,7 +697,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 92,
+   "post_media_view": 94,
    "post_clicks": 0,
    "post_video_views": 17
   },
@@ -644,13 +710,13 @@
    "link": "https://www.instagram.com/reel/DheMgXBTxwg/",
    "likes": 0,
    "comments": 0,
-   "views": 103,
+   "views": 104,
    "reach": 91,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2261,
-   "ig_reels_video_view_total_time": 221651
+   "ig_reels_avg_watch_time": 2274,
+   "ig_reels_video_view_total_time": 225208
   },
   {
    "platform": "threads",
@@ -674,11 +740,11 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 108,
+   "views": 116,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 73.87,
+   "avg_percent_watched": 72.62,
    "subscribers_gained": 0
   },
   {
@@ -773,11 +839,11 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1254,
+   "views": 1250,
    "likes": 17,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 74.29,
+   "avg_percent_watched": 74.19,
    "subscribers_gained": 0
   },
   {
@@ -804,7 +870,7 @@
    "likes": 0,
    "comments": 0,
    "views": 59,
-   "reach": 56,
+   "reach": 57,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
@@ -868,7 +934,7 @@
    "likes": 31,
    "comments": 10,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 87.73,
+   "avg_percent_watched": 87.24,
    "subscribers_gained": 1
   },
   {
@@ -970,11 +1036,11 @@
    "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
    "link": "https://youtube.com/shorts/yiGYUdKgNl4",
    "privacy": "public",
-   "views": 2272,
+   "views": 2271,
    "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 86.7,
+   "avg_percent_watched": 86.83,
    "subscribers_gained": 2
   },
   {
@@ -1071,13 +1137,13 @@
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
    "likes": 51,
    "comments": 1,
-   "views": 887,
-   "reach": 727,
+   "views": 894,
+   "reach": 730,
    "shares": 2,
    "saved": 0,
    "total_interactions": 58,
-   "ig_reels_avg_watch_time": 5096,
-   "ig_reels_video_view_total_time": 3781374,
+   "ig_reels_avg_watch_time": 5101,
+   "ig_reels_video_view_total_time": 3810556,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -1104,11 +1170,11 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1289,
+   "views": 1291,
    "likes": 18,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 94.98,
+   "avg_percent_watched": 94.66,
    "subscribers_gained": 0
   },
   {
@@ -1318,11 +1384,11 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1387,
+   "views": 1388,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 84.86,
+   "avg_percent_watched": 84.85,
    "subscribers_gained": 0
   },
   {
@@ -1479,20 +1545,6 @@
    }
   },
   {
-   "platform": "threads",
-   "id": "18151605838585507",
-   "when": "2026-12-24T15:43:31+0000",
-   "kind": "video",
-   "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
-   "link": "https://www.threads.com/@heavymusix/post/DhVjR8YM9RG",
-   "views": 10,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "sfZyQb060Uw",
    "when": "2026-12-24T00:45:15Z",
@@ -1500,26 +1552,12 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1468,
+   "views": 1469,
    "likes": 43,
    "comments": 4,
    "avg_view_seconds": 11,
    "avg_percent_watched": 88.9,
    "subscribers_gained": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122104614909589764",
-   "when": "2026-12-24T00:44:35+0000",
-   "kind": "post",
-   "text": "⚡ IRON MAIDEN'S DAVE MURRAY TURNS 70 TODAY ⚡\n\nDave Murray was born on December 23, 1956, in Edmonton, London. He and Steve Harris are the on",
-   "link": "https://www.facebook.com/reel/1171649485774526/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
   },
   {
    "platform": "instagram",
@@ -1546,7 +1584,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 141,
+   "views": 143,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -1610,7 +1648,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 739,
+   "views": 742,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -1678,7 +1716,7 @@
    "likes": 10,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 90.69,
+   "avg_percent_watched": 90.77,
    "subscribers_gained": 0
   },
   {
@@ -1763,21 +1801,6 @@
    "ig_reels_video_view_total_time": 165947
   },
   {
-   "platform": "youtube",
-   "id": "Sl82yCqL97g",
-   "when": "2026-12-20T05:39:13Z",
-   "kind": "short",
-   "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
-   "link": "https://youtube.com/shorts/Sl82yCqL97g",
-   "privacy": "public",
-   "views": 1385,
-   "likes": 16,
-   "comments": 2,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.31,
-   "subscribers_gained": 4
-  },
-  {
    "platform": "instagram",
    "id": "18388121605233339",
    "when": "2026-12-20T02:38:27+0000",
@@ -1825,22 +1848,6 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "follows": 0
-  },
-  {
-   "platform": "instagram",
-   "id": "18127132021907492",
-   "when": "2026-10-26T05:14:58+0000",
-   "kind": "feed",
-   "text": "Meet & Greet Las Vegas July 2026.  Thanks for playing “As I boil ice” for soundcheck.  Definitely will always remember this experience and h",
-   "link": "https://www.instagram.com/p/De8e6IhTcUn/",
-   "likes": 4,
-   "comments": 0,
-   "views": 49,
-   "reach": 26,
-   "shares": 0,
-   "saved": 1,
-   "total_interactions": 5,
    "follows": 0
   }
  ]
