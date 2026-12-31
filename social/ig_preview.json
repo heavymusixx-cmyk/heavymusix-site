@@ -1,4 +1,22 @@
 {
+ "2026-12-31-morning": {
+  "url": "https://www.instagram.com/reel/Dhnk5ONNO1N/",
+  "checked": "2026-12-31 22:05 UTC",
+  "tries": 1,
+  "edges": {
+   "left": 0.158,
+   "right": 0.0613,
+   "top": 0.2763
+  },
+  "logo": 0.525,
+  "verdict": "fail",
+  "why": "words cut at the left; words cut at the right; words cut at the top; our logo is not on it",
+  "shot": "rep/shots/ig/2026-12-31-morning.png",
+  "seen": [
+   "Blue",
+   "Medusa"
+  ]
+ },
  "2026-12-30-rock": {
   "url": "https://www.instagram.com/reel/Dhl4jgIB2gV/",
   "checked": "2026-12-31 01:14 UTC",
