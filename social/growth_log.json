@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Chat with Heavy",
+  "change": "Seven ad slots on YouTube turned into checked famous-band stories: Megadeth (Jan 6 evening), Sepultura (12), Slayer (13), Metallica (14 matinee, third Short), Iron Maiden (15), Black Sabbath (16), Exodus (17). social/queue.json. New daily rule 'Story hunt, every day' in CLAUDE.md, with interviews as the first place to look.",
+  "why": "Heavy: 'Get me audience then'. Last 7 days: about 16,466 YouTube views, 196 site visitors, 0 sign-up taps. Stories 1,000-2,270 views a Short, ads 32-291. No site change: the page-matched email box test runs to Jan 13.",
+  "undo": "Delete the queue items whose note says 'Get me audience'. The replaced Jan 6 evening item was the 'Old school to extreme. All metal.' radio promo (in git history).",
+  "check": "Views at 48 hours per story (500+ = keep) and YouTube subscribers gained that week vs 7 in Dec 23-30.",
+  "check_on": "2027-01-19"
+ },
+ {
+  "date": "2026-12-30",
   "by": "Social manager",
   "change": "Jan 3 and Jan 5 third Shorts (matinee): the two planned band ads ('Venom: 2 songs', 'Cannibal Corpse: 14 songs. Free. Press play.') replaced by checked stories: Mastodon's Leviathan and Moby-Dick (Jan 3), and the week's 'By the numbers' post, Cannibal Corpse 24 shows in 33 days (Jan 5). social/queue.json.",
   "why": "YouTube Shorts Dec 26-30: band ads and 'New on HeavyMusix Radio' 32-291 views; story Shorts 1,024-2,270 (social.json). The Jan 4-10 week had no 'By the numbers' post yet. Touches: only those two slots; turned down: keeping the ads for 'press play' variety (they don't get seen).",
