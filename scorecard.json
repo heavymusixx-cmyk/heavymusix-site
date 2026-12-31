@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-30 13:15 Arizona",
+ "updated": "2026-12-31 00:55 Arizona",
  "summary": {
-  "visitors_last_7_days": 196,
+  "visitors_last_7_days": 199,
   "listening_hours_last_7_days": 1.0,
   "youtube_radio_plays_last_7_days": null,
   "money_milestones": {
    "youtube_entry_tier": {
-    "subscribers": 15,
+    "subscribers": 18,
     "subscribers_goal": 500,
-    "subscribers_pct": 3.0,
-    "shorts_views_90d": 18826,
+    "subscribers_pct": 3.6,
+    "shorts_views_90d": 21399,
     "shorts_views_goal": 3000000,
-    "shorts_views_pct": 0.6,
-    "uploads_90d": 27,
+    "shorts_views_pct": 0.7,
+    "uploads_90d": 30,
     "uploads_goal": 3
    },
    "youtube_full_tier": {
     "subscribers_goal": 1000,
-    "subscribers_pct": 1.5,
+    "subscribers_pct": 1.8,
     "shorts_views_goal": 10000000,
     "shorts_views_pct": 0.2
    },
@@ -32,15 +32,15 @@
   "visitor_to_signup_click_rate_7d": 0.0,
   "change": {
    "visitors_yesterday": {
-    "now": 31,
-    "vs_7d": 15
+    "now": 32,
+    "vs_7d": 3
    },
    "azmusix_visitors_yesterday": {
     "now": 0,
     "vs_7d": 0
    },
    "listeners_yesterday": {
-    "now": 0,
+    "now": 1,
     "vs_7d": -1
    },
    "listening_hours_yesterday": {
@@ -64,15 +64,15 @@
     "vs_7d": 1
    },
    "youtube_subscribers": {
-    "now": 15,
-    "vs_7d": 7
+    "now": 18,
+    "vs_7d": 9
    },
    "youtube_views": {
-    "now": 18710,
-    "vs_7d": 16466
+    "now": 18860,
+    "vs_7d": 14766
    },
    "youtube_radio_views": {
-    "now": 4878
+    "now": 4897
    },
    "youtube_rock_views": {
     "now": 1
@@ -91,43 +91,43 @@
    },
    "song_shares_yesterday": {
     "now": 0,
-    "vs_7d": -1
+    "vs_7d": 0
    }
   },
   "working_last_14_days": {
    "platform:youtube": {
-    "posts": 27,
-    "views": 18826,
-    "interactions": 359,
-    "views_per_post": 697.3,
-    "interactions_per_post": 13.3
+    "posts": 30,
+    "views": 21399,
+    "interactions": 376,
+    "views_per_post": 713.3,
+    "interactions_per_post": 12.53
    },
    "type:history": {
     "posts": 6,
-    "views": 2579,
-    "interactions": 48,
-    "views_per_post": 429.8,
-    "interactions_per_post": 8.0
+    "views": 2605,
+    "interactions": 49,
+    "views_per_post": 434.2,
+    "interactions_per_post": 8.17
    },
    "type:news": {
-    "posts": 87,
-    "views": 18342,
-    "interactions": 421,
-    "views_per_post": 210.8,
-    "interactions_per_post": 4.84
+    "posts": 92,
+    "views": 21023,
+    "interactions": 440,
+    "views_per_post": 228.5,
+    "interactions_per_post": 4.78
    },
    "platform:instagram": {
-    "posts": 27,
-    "views": 2232,
-    "interactions": 99,
-    "views_per_post": 82.7,
-    "interactions_per_post": 3.67
+    "posts": 29,
+    "views": 2363,
+    "interactions": 101,
+    "views_per_post": 81.5,
+    "interactions_per_post": 3.48
    },
    "type:shows": {
     "posts": 11,
-    "views": 582,
+    "views": 620,
     "interactions": 20,
-    "views_per_post": 52.9,
+    "views_per_post": 56.4,
     "interactions_per_post": 1.82
    },
    "type:promo": {
@@ -139,24 +139,24 @@
    },
    "type:email": {
     "posts": 2,
-    "views": 40,
+    "views": 41,
     "interactions": 3,
-    "views_per_post": 20.0,
+    "views_per_post": 20.5,
     "interactions_per_post": 1.5
    },
    "platform:threads": {
     "posts": 30,
-    "views": 323,
+    "views": 334,
     "interactions": 7,
-    "views_per_post": 10.8,
+    "views_per_post": 11.1,
     "interactions_per_post": 0.23
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 275,
-    "interactions": 28,
-    "views_per_post": 9.2,
-    "interactions_per_post": 0.93
+    "views": 306,
+    "interactions": 29,
+    "views_per_post": 10.2,
+    "interactions_per_post": 0.97
    },
    "type:tips": {
     "posts": 3,
@@ -169,13 +169,13 @@
   "top_posts_last_14_days": [
    {
     "platform": "youtube",
-    "views": 2270,
+    "views": 2272,
     "text": "AC/DC: Back in Black never hit No. 1 in the US. This did.",
     "link": "https://youtube.com/shorts/yiGYUdKgNl4"
    },
    {
     "platform": "youtube",
-    "views": 1594,
+    "views": 1602,
     "text": "Metallica: Lars Ulrich turns 63",
     "link": "https://youtube.com/shorts/eF-v_-TTQBU"
    },
@@ -187,15 +187,15 @@
    },
    {
     "platform": "youtube",
-    "views": 1387,
+    "views": 1388,
     "text": "Iron Maiden, 1990: Banned by the BBC. Hit No. 1.",
     "link": "https://youtube.com/shorts/23SH-_W7srE"
    },
    {
     "platform": "youtube",
-    "views": 1385,
-    "text": "Judas Priest: Live in London, recorded on this day in 2001 #Shorts",
-    "link": "https://youtube.com/shorts/Sl82yCqL97g"
+    "views": 1387,
+    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
+    "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    }
   ]
  },
@@ -388,6 +388,25 @@
    "youtube_subscribers": 15,
    "youtube_views": 18710,
    "youtube_radio_views": 4878,
+   "youtube_rock_views": 1,
+   "email_subscribers": 1,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0
+  },
+  {
+   "date": "2026-12-31",
+   "visitors_yesterday": 32,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 1,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 24,
+   "facebook_followers": 2,
+   "threads_followers": 1,
+   "youtube_subscribers": 18,
+   "youtube_views": 18860,
+   "youtube_radio_views": 4897,
    "youtube_rock_views": 1,
    "email_subscribers": 1,
    "signup_clicks_yesterday": 0,

@@ -1235,5 +1235,122 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "all_visitors": 35,
+  "heavymusix_visitors": 32,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 11
+   },
+   {
+    "path": "/bands/overkill.html",
+    "title": "Overkill: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 6
+   },
+   {
+    "path": "/bands/meshuggah.html",
+    "title": "Meshuggah: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 4
+   },
+   {
+    "path": "/rock/news/2026-12-29-blue-yster-cult-and-uriah-heep-share-eight-us-stages-in-earl.html",
+    "title": "Blue \u00d6yster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27 | HeavyMusix Rock",
+    "visitors": 3
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 1,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "metal_listeners": 1,
+  "metal_listening_hours": 0.0,
+  "rock_listeners": 0,
+  "rock_listening_hours": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "home-hero": 1
+  },
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "shirt_want": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 14
+   },
+   {
+    "name": "www.bing.com",
+    "visitors": 4
+   },
+   {
+    "name": "heavymusix.com/bands/overkill.html",
+    "visitors": 3
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 2
+   },
+   {
+    "name": "threads",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/iron-maiden.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/rock/news/2026-12-29-blue-yster-cult-and-uriah-heep-share-eight-us-stages-in-earl.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/slayer.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/meshuggah.html",
+    "visitors": 2
+   },
+   {
+    "name": "email",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 34
+   },
+   {
+    "name": "Germany",
+    "visitors": 1
+   },
+   {
+    "name": "Kazakhstan",
+    "visitors": 1
+   },
+   {
+    "name": "Turkey",
+    "visitors": 1
+   }
+  ]
  }
 ]
