@@ -402,6 +402,8 @@ SOURCE_SITES = {
     "Metal-Roos": "https://metal-roos.com.au/", "Metal Roos": "https://metal-roos.com.au/",
     "Bark at the News": "https://barkatthenews.com/", "HM Magazine": "https://hmmagazine.com/",
     "MetalBite": "https://www.metalbite.com/",
+    "Metal Nation": "https://metalnation.com/", "Heavy Music HQ": "https://heavymusichq.com/",
+    "Metal Devastation Radio": "https://metaldevastationradio.com/",
 }
 
 

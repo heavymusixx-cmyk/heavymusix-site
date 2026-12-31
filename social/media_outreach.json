@@ -3,6 +3,106 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself. USE THE 4 (outreach auditor, Dec 28, 2026): Dec 28 sent 3 media notes with 20+ untouched targets and the Metal creators lane never used. Each run: keep going down 'targets' until 4 media notes are sent or 10 outlets are tried; when no creator note has gone out in the last 3 days, make the creators lane one of the 4 (a smaller metal reaction YouTuber or Twitch streamer with a published business email). scripts/outreach_check.py notes short media and festival days.",
  "sent": [
   {
+   "date": "2026-12-31",
+   "outlet": "Metal Nation",
+   "type": "metal site (interviews, reviews, Metal Nation Radio; location not stated)",
+   "to": "contact@metalnation.com",
+   "source": "metalnation.com/contact-us (press@ listed for news but bounced 554 access denied; contact@ is the published general address)",
+   "angle": "Entheos (they reviewed Empty On The Inside): 16 January dates on our finder + band page with 14 songs; worldwide finder 1,433 shows/400 cities/43 countries; mention/link; credit-and-link offer",
+   "subject": "Entheos: 16 January dates on a free metal show finder",
+   "subject_style": "show",
+   "thread": "1a2cddd19ff71ce0",
+   "status": "sent",
+   "follow_up_after": "2027-01-10",
+   "notes": "press@metalnation.com bounced Dec 31 (thread 1a2cddcad56d3ad9); resent to contact@ the same run."
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Heavy Music HQ",
+   "type": "metal and hard rock site (reviews, interviews, release calendar)",
+   "to": "info@heavymusichq.com",
+   "source": "heavymusichq.com/about-heavy-music-headquarters (only published address; for press releases and submissions)",
+   "angle": "Show finder as the other half of their release calendar; Meshuggah/Testament/Blood Incantation dates (Pittsburgh Feb 28, Philadelphia Mar 2, Phoenix Apr 27); link/mention; credit-and-link offer",
+   "subject": "A free metal show finder to go with your release calendar",
+   "subject_style": "offer",
+   "thread": "1a2cddcb1c459f68",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Metal Devastation Radio",
+   "type": "internet metal radio and blog (Zach Moonshine Show), also a PR service",
+   "to": "zach@metaldevastationradio.com",
+   "source": "metaldevastationradio.blogspot.com (station contact in its own posts: media inquiries, press requests); active through 2026",
+   "angle": "Worldwide show finder for listeners (Megadeth Copenhagen Mar 27, Cannibal Corpse Berlin Oct 17); mention on air/blog; credit-and-link offer. Nothing paid asked or offered.",
+   "subject": "Megadeth, Cannibal Corpse and 1,431 more metal shows, free list",
+   "subject_style": "show",
+   "thread": "1a2cddcb3f4b69f6",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "K.B. Hallen (Copenhagen)",
+   "type": "venue",
+   "to": "info@kbhallen.dk",
+   "source": "kbhallen.dk/en/about (general contact of the operator)",
+   "angle": "Copenhagen page: BFMV Jan 30, Megadeth/BLS/Testament Mar 27, Trivium/In Flames/Paleface Swiss Apr 27; share or tag",
+   "subject": "Your metal shows on a free Copenhagen page",
+   "thread": "1a2cddcb4af9aea6",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Huxleys Neue Welt (Berlin)",
+   "type": "venue",
+   "to": "info@huxleysneuewelt.de",
+   "source": "huxleysneuewelt.de/en/about (Contact)",
+   "angle": "Berlin page: 5 nights incl. Saxon Mar 22, Anthrax/Kerry King/Sacred Reich Apr 1, Mastodon Apr 13, Cannibal Corpse Oct 17; share or tag",
+   "subject": "Your metal shows on a free Berlin page",
+   "thread": "1a2cddcb93ebe69b",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Arizona Financial Theatre (Phoenix)",
+   "type": "venue",
+   "to": "arizonafinancialtheatre@livenation.com",
+   "source": "arizonafinancialtheatre.com/visit (\"Get in touch\")",
+   "angle": "Phoenix page: 5 nights incl. Polyphia Feb 5, Meshuggah/Testament/Blood Incantation Apr 27; share or tag",
+   "subject": "Your metal shows on a free Phoenix page",
+   "thread": "1a2cddcba0687894",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Hills of Rock",
+   "type": "festival (Plovdiv, July 22-25, 2027)",
+   "to": "info@festteam.bg",
+   "source": "hillsofrock.com/en/faqs (general questions address)",
+   "angle": "festival card on metal-festivals.html with 14 announced bands (2 playable); search, save, Remind me; share/link with tag",
+   "subject": "A free page for Hills of Rock 2027 fans",
+   "thread": "1a2cddcbcf6e0a2c",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
+   "date": "2026-12-31",
+   "outlet": "Nova Rock",
+   "type": "festival (Nickelsdorf, June 9-12, 2027)",
+   "to": "office@barracudamusic.at",
+   "source": "novarock.at/en/228 (imprint: operator general contact; no press email published)",
+   "angle": "hear-the-bands page: 8 bands on radio (Jinjer, Amon Amarth, Arch Enemy, Accept), 18 songs; save, Remind me; share/link with tag",
+   "subject": "A free \"hear the bands\" page for Nova Rock 2027",
+   "thread": "1a2cddcc0e25d3fe",
+   "status": "sent",
+   "follow_up_after": "2027-01-10"
+  },
+  {
    "date": "2026-12-30",
    "outlet": "MetalBite",
    "type": "metal website and magazine (Florida, since 2001)",
@@ -626,9 +726,10 @@
    "source": "studentmedia.arizona.edu/kamp-radio (Email KAMP Radio)",
    "angle": "Tucson city page (Iron Maidens 191 Toole Jan 31; Caskets/Nerv/Point North The Rock Mar 6) + Heavy as guest",
    "subject": "Free Tucson metal shows list for KAMP listeners",
-   "status": "sent",
+   "status": "followed up",
    "follow_up_after": "2026-12-31",
-   "thread": "1a29a52afbc17d3b"
+   "thread": "1a29a52afbc17d3b",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   },
   {
    "date": "2026-12-21",
@@ -638,9 +739,10 @@
    "source": "blazeradioonline.com/page/contact-us (all media requests)",
    "angle": "Arizona list + Tempe/Phoenix pages (Avatar Marquee May 15; Meshuggah Arizona Financial Theatre Apr 27), story idea, Heavy as guest",
    "subject": "Free Arizona metal shows list (and a Valley story idea)",
-   "status": "sent",
+   "status": "followed up",
    "follow_up_after": "2026-12-31",
-   "thread": "1a29a52ae136cbac"
+   "thread": "1a29a52ae136cbac",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   },
   {
    "date": "2026-12-21",
@@ -650,9 +752,10 @@
    "source": "themetalverse.net/contact-us (news tips and story ideas)",
    "angle": "worldwide finder + Philadelphia/Pittsburgh pages; added to SOURCE_SITES",
    "subject": "Free worldwide metal show finder, with Philadelphia and Pittsburgh pages",
-   "status": "sent",
+   "status": "followed up",
    "follow_up_after": "2026-12-31",
-   "thread": "1a29a52b1fa0e40d"
+   "thread": "1a29a52b1fa0e40d",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   },
   {
    "date": "2026-12-20",
@@ -662,8 +765,10 @@
    "source": "phoenixnewtimes.com Contact Us page (editorial tips and story ideas)",
    "angle": "free guide to every Arizona metal show + worldwide finder",
    "subject": "Free guide to every metal show in Arizona (Phoenix-made)",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
+   "status": "followed up",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a2971b1a32a9d05",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   },
   {
    "date": "2026-12-20",
@@ -673,8 +778,10 @@
    "source": "nocleansinging.com About page",
    "angle": "Seattle city page (15 shows) + we credit and link them",
    "subject": "Seattle metal shows, free list for your readers",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
+   "status": "followed up",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a2971cd52d5850c",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   },
   {
    "date": "2026-12-20",
@@ -684,8 +791,10 @@
    "source": "heavyblogisheavy.com/about (press releases and submissions)",
    "angle": "worldwide show finder + we credit and link them",
    "subject": "Free worldwide metal show finder (and a hat tip)",
-   "status": "sent",
-   "follow_up_after": "2026-12-31"
+   "status": "followed up",
+   "follow_up_after": "2026-12-31",
+   "thread": "1a2971cd79d3b9b1",
+   "notes": "Dec 31: one follow-up sent in the same thread with fresh numbers from that day's build; no reply before it. Never write again unless they reply."
   }
  ],
  "targets": [
@@ -827,13 +936,6 @@
    "type": "Phoenix live-music blog (rock, some metal; active Dec 2026)",
    "contact": "none found (Dec 26: about and news pages list no email)",
    "angle": "Arizona metal shows list"
-  },
-  {
-   "outlet": "Metal Nation",
-   "type": "metal site (interviews, reviews; location not stated)",
-   "contact": "press@metalnation.com (metalnation.com/contact-us, for news)",
-   "angle": "worldwide show finder",
-   "notes": "Dec 26: recent posts are almost all interviews, which we can't offer while guest pitches are on hold; pitch the site later if they post news again"
   },
   {
    "outlet": "ThePRP",
@@ -985,18 +1087,10 @@
   }
  ],
  "venue_queue": [
-  "Arizona Financial Theatre | Phoenix, AZ | 5 shows",
-  "K.B. Hallen | Copenhagen, Denmark | 3 shows",
   "Hollywood Palladium | Los Angeles, CA | 4 shows",
-  "TivoliVredenburg | Utrecht, Netherlands | 3 shows",
-  "Fållan | Stockholm, Sweden | 3 shows",
   "Truliant Amphitheater | Charlotte, NC | 4 shows",
   "The Underground | Charlotte, NC | 4 shows",
-  "Gasometer | Vienna, Austria | 3 shows",
-  "Garage | Saarbrücken, Germany | 5 shows",
   "The Van Buren | Phoenix, AZ | 4 shows",
-  "Rescue Rooms | Nottingham, UK | 4 shows",
-  "Huxleys Neue Welt | Berlin, Germany | 4 shows",
   "Rose Bowl | Pasadena, CA | 4 shows",
   "OVO Hydro | Glasgow, UK | 4 shows",
   "Backstage Werk | Munich, Germany | 3 shows",
@@ -1050,9 +1144,7 @@
   "Rock am Ring | metal-festivals/rock-am-ring.html | 2027-06-04 | festival | 75 announced bands searchable, 12 playable",
   "Rock im Park | metal-festivals/rock-im-park.html | 2027-06-04 | festival | 75 announced bands searchable, 12 playable",
   "Download Festival | metal-festivals/download-festival.html | 2027-06-09 | festival | 100 announced bands searchable, 13 playable",
-  "Nova Rock | metal-festivals/nova-rock.html | 2027-06-09 | festival | 86 announced bands searchable, 9 playable",
-  "Greenfield Festival | metal-festivals.html#f-greenfield-festival | 2027-06-10 | festival | 34 announced bands searchable, 3 playable",
-  "Hills of Rock | metal-festivals/hills-of-rock.html | 2027-07-22 | festival | 14 announced bands searchable, 5 playable"
+  "Greenfield Festival | metal-festivals.html#f-greenfield-festival | 2027-06-10 | festival | 34 announced bands searchable, 3 playable"
  ],
  "queue_notes": {
   "Barba Negra | Budapest": "Dec 27 and Dec 28: no published email found (only ticket and directory sites); skip until one turns up",
@@ -1075,7 +1167,19 @@
   "Saint Vitus | Brooklyn": "Dec 29: no published email found",
   "Baltimore Soundstage | Baltimore": "Dec 29: no published email found (ticket and directory sites only)",
   "Sphere | Las Vegas (rock)": "Dec 29: no published press address found; corporate press only",
-  "Media tries 2026-12-30": "Tried, no usable published address: The Twisted Metalhead (no email), Live Music Phoenix Beat Map (AI-made podcast, skip), To The Teeth and Apotheosis newsletters (no email; Substack only), Heaven's Metal (only radio-submission and interview-series addresses), Rock On Purpose and XS Rock (pages could not be opened from here; retry), Indie Vision Music (no address found), Horror Metal Sounds (no email), Dead Rhetoric and V13 (addresses hidden), Metal Reviews (last news Feb 2026), Archaic Metallurgy (news@archaicmetallurgy.com published, activity not confirmed; retry), Metal Odyssey (no email), Metal Obsession (activity still not confirmed). Only MetalBite went out."
+  "Media tries 2026-12-30": "Tried, no usable published address: The Twisted Metalhead (no email), Live Music Phoenix Beat Map (AI-made podcast, skip), To The Teeth and Apotheosis newsletters (no email; Substack only), Heaven's Metal (only radio-submission and interview-series addresses), Rock On Purpose and XS Rock (pages could not be opened from here; retry), Indie Vision Music (no address found), Horror Metal Sounds (no email), Dead Rhetoric and V13 (addresses hidden), Metal Reviews (last news Feb 2026), Archaic Metallurgy (news@archaicmetallurgy.com published, activity not confirmed; retry), Metal Odyssey (no email), Metal Obsession (activity still not confirmed). Only MetalBite went out.",
+  "Rockstadt Extreme Fest (Dec 31)": "site redirects to rockstadtfest.ro, which could not be opened from here; no address found",
+  "Wacken Open Air (Dec 31)": "help.wacken.com lists only a phone and postal address for the Info Office; no email",
+  "Leyendas del Rock (Dec 31)": "no official contact address found",
+  "Reload Festival (Dec 31)": "info@reload-festival.de appears only on a third-party directory (miz.org), not confirmed on the festival's own site; skip until confirmed",
+  "Headbangers Boat (Dec 31)": "only Sixthman addresses for discount proof and cruise-line desks; no press or general email",
+  "Boardwalk Rock (Dec 31)": "no press address found",
+  "Greenfield Festival (Dec 31)": "only a tourism-board page lists an organizer email; not on the festival's own site",
+  "Rock am Ring (Dec 31)": "own info page lists only a lost-and-found address",
+  "Rock im Park (Dec 31)": "same promoter as Rock am Ring; no address",
+  "Download Festival (Dec 31)": "contact page addresses not shown in the text",
+  "Slam Dunk Festival (Dec 31)": "no published email found",
+  "Media tries 2026-12-31": "Tried, no usable published address: Rock On Purpose (contact page redirects to a wordpress page that could not be opened), Jesus Freak Hideout (web forms only), Screamer Magazine (address not shown), Hellbound.ca (no contact found), HEAVY Magazine AU (takes submissions through a paid platform; skip), Zero Tolerance (no address found), This Day in Metal (no email, socials only), NextMosh, Metal Addicts, Metal-Rules (no address found), Archaic Metallurgy (news@ published, activity still not confirmed), Ever-Metal (no news postings: not a fit). Sent: Metal Nation (press@ bounced, resent to contact@), Heavy Music HQ, Metal Devastation Radio. Creators lane: last note Dec 29, not due. Christian lane: no address found today."
  },
  "subject_test": "Outreach auditor, Dec 27, 2026 (24 media notes, 0 replies): from Dec 28 alternate media subject lines. Odd notes of the day: 'show' style, the outlet's city and its biggest checked show first (e.g. 'Meshuggah, Nile and 8 more Baltimore metal shows, free list'). Even notes: 'offer' style as before. Log \"subject_style\": \"show\" or \"offer\" on each sent row. The outreach auditor compares replies and links per 10 notes on Jan 18 and keeps the winner. Venues and festivals are not part of this test.",
  "rock_venue_queue": [
@@ -1285,6 +1389,36 @@
    "why": "Dec 30: press page has no email, form only",
    "moved": "2026-12-30",
    "retry_after": "2027-01-29"
+  },
+  {
+   "venue": "TivoliVredenburg | Utrecht, Netherlands | 3 shows",
+   "why": "Dec 31: contact page addresses hidden by email protection",
+   "moved": "2026-12-31",
+   "retry_after": "2027-01-30"
+  },
+  {
+   "venue": "Fållan | Stockholm, Sweden | 3 shows",
+   "why": "Dec 31: no published email found (only tourism listing)",
+   "moved": "2026-12-31",
+   "retry_after": "2027-01-30"
+  },
+  {
+   "venue": "Gasometer | Vienna, Austria | 3 shows",
+   "why": "Dec 31: no published email found",
+   "moved": "2026-12-31",
+   "retry_after": "2027-01-30"
+  },
+  {
+   "venue": "Garage | Saarbrücken, Germany | 5 shows",
+   "why": "Dec 31: no published email found (search only returns car garages)",
+   "moved": "2026-12-31",
+   "retry_after": "2027-01-30"
+  },
+  {
+   "venue": "Rescue Rooms | Nottingham, UK | 4 shows",
+   "why": "Dec 31: all addresses hidden by email protection",
+   "moved": "2026-12-31",
+   "retry_after": "2027-01-30"
   }
  ],
  "venue_skipped": [
