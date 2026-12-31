@@ -235,7 +235,9 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
         el = endlogo
         im.alpha_composite(el, ((W - lw) // 2, SAFE_TOP + 20))
         d = ImageDraw.Draw(im)
-        _spaced(d, (W / 2, 620), "ALL YOUR METAL. ONE PLACE.", C._font(C.BOLD, 24), INK, 2)
+        # The slogan on the last slide (Heavy, Dec 30, 2026: "last slide shows logo .com slogan"): the one brand line, under the logo.
+        _spaced(d, (W / 2, 608), "WHERE EVERY BAND AND", C._font(C.BOLD, 24), INK, 2)
+        _spaced(d, (W / 2, 642), "METALHEAD BELONGS.\u2122", C._font(C.BOLD, 24), INK, 2)
         # Nothing in a video can be a button. Heavy tapped the name in the picture twice and it only paused (Dec 23 and 29, 2026), so the
         # card points at the real one: YouTube Shorts, Instagram and Facebook Reels and TikTok all show our name at the bottom left.
         # A specific reason beats "want more?" (Dec 30, 2026, Heavy: "turn views to audience subscribers"): Shorts were watched

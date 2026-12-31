@@ -2,6 +2,15 @@
  {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
+  "what": "Story Shorts' last slide now shows the slogan 'Where every Band and MetalHead belongs.' under the logo (replaces 'All your metal. One place.'), above 'A true metal story every day', FOLLOW HEAVYMUSIX and heavymusix.com (Heavy: 'last slide shows logo .com slogan'). Rock and the news/history clips already had their slogans. Checked inside the safe area (video_check OK).",
+  "number": "subscribers per 1,000 Shorts views (read with the end-card test)",
+  "check_on": "2027-01-13",
+  "undo": "scripts/make_reel.py endl: put back the ALL YOUR METAL line",
+  "next": "Mystery hook ('Which band did this? Answer at the end'), Heavy's 'click, a mystery' idea pointed at watch-through and subscribes instead of link clicks. Starts after the Jan 13 verdicts on the end card and Metal truth label, so each result can be read on its own; measure average view duration and subscribers per 1,000 views."
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
   "what": "Email boxes on Have your say (after answering), Find a band and Arizona, the busy pages that had none. Wording matched to each page.",
   "number": "join-sent/say, join-sent/findband, join-sent/arizona",
   "check_on": "2027-01-13",
