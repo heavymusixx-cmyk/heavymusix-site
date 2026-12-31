@@ -52,6 +52,8 @@
           lb.textContent = 'Into ' + nm + '? Get the week\u2019s biggest ' + gen + ' stories and new tours, free every Tuesday.'; f.dataset.from = 'band';
         } else if (/\/news\//.test(path)){
           lb.textContent = 'Liked this story? Get the week\u2019s best ones in one free email, every Tuesday.'; f.dataset.from = 'story';
+        } else if (k === 'tips'){
+          lb.textContent = 'Want more like this? Get 3 tips for bands plus the week\u2019s ' + gen + ' news and shows, free every Tuesday.'; f.dataset.from = 'tips';
         } else if (/(rock|rock)-(shows|festivals)/.test(path)){
           lb.textContent = 'New ' + gen + ' shows and festival news, in one free email every Tuesday.'; f.dataset.from = 'shows';
         }

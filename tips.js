@@ -270,11 +270,16 @@ function hmxEsc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&"
 /* Today's 3 tips. compact = home page version (its card carries the link to the full kit). */
 function renderTipOfDay(el, compact){
   if (!el) return;
-  el.innerHTML = '<div class="grid tipgrid tipday3">' + hmxTipsToday(3).map(function(t){
+  /* Join right after the tip (Heavy, Dec 30, 2026: "Why not a join now for Tips before providing"). The tip stays free and
+     readable (it is what earns the join, and search engines read it); the email box comes the moment it has proved useful.
+     radio.js fills <div data-joinbox="tips"> with the one-box form. Home: after the first tip; series.html: after all three.
+     Number: join-sent/tips, check Jan 13, 2027 (social/growth_log.json). Undo: drop the two JOIN lines below. */
+  var JOIN = '<div class="tipjoin" data-joinbox="tips"></div>';
+  el.innerHTML = '<div class="grid tipgrid tipday3">' + hmxTipsToday(3).map(function(t, i){
     return '<div class="card tipday"><p class="tipcat">' + hmxEsc(TIP_CATS[t.cat]) + '</p>' +
       '<h3>' + hmxEsc(t.title) + '</h3><p>' + hmxEsc(t.text) + '</p>' +
-      (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>';
-  }).join('') + '</div>' +
+      (t.src ? '<p class="muted tipsrc">Source: ' + hmxEsc(t.src) + '</p>' : '') + '</div>' + (compact && i === 0 ? JOIN : '');
+  }).join('') + '</div>' + (compact ? '' : JOIN) +
     // Why HeavyMusix (Heavy, Dec 24, 2026: "When we do the ed shows and tips we also use this as why heavy m is your place")
     '<p class="muted tipsrc">Free from HeavyMusix: bands never pay to be heard here, and we\'ll always show you the fair way.</p>';
 }

@@ -2,6 +2,14 @@
  {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
+  "what": "Email box right after the daily band tip (Heavy: 'Why not a join now for Tips before providing'). Home: after the first tip; series.html: after all three. Wording: 'Want more like this? Get 3 tips for bands plus the week's metal news and shows, free every Tuesday.' (true: the Tuesday email carries 3 band tips). Tips stay readable; locking them behind the sign-up was turned down for now (it would make '3 free business tips every day' untrue and hide them from search), Heavy can still choose it.",
+  "number": "join-sent/tips (0 today; 1 email fan in total)",
+  "check_on": "2027-01-13",
+  "undo": "tips.js: drop the JOIN lines in renderTipOfDay; radio.js: drop the k === 'tips' label"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
   "what": "24/7 playlist: never more than 2 of the harshest songs (death metal, grind, deathcore) in a row, fixed from the top down; the earlier variety change tonight only looked at era and well-known bands. Half of each day's moves are set aside for it. Trial on a copy of the 1,265-song list: about the first 60 to 180 songs clear on day 1, the whole list in about 7 to 10 days, 30-song band rule keeps improving. Self-test added and passed.",
   "number": "longest run of harsh songs in the reshuffle log (aim 2)",
   "check_on": "2027-01-10",
