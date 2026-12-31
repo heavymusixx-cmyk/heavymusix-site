@@ -536,6 +536,17 @@ try:
     _pd = max(_pl) if _pl else "none"
     if not _pl or (now.date() - datetime.date.fromisoformat(_pd)).days > 1:
         problems.append(f"No new place worked in social/places.json since {_pd} ('next' does not count): the daily growth task must work at least one new free place a day (three on Wed and Sat), each entry with \"date\".")
+    # Yesterday's quota (auditor, Dec 30, 2026: Dec 29 had only a 'next' place and Wednesday Dec 30 one worked place
+    # plus one waiting for Heavy, while the gap check above stayed quiet). Waiting on Heavy ("(Heavy)", "needs ...")
+    # or only written down ("next") is not a worked place.
+    _yd = now.date() - datetime.timedelta(days=1)
+    _worked = [x for x in json.load(open("social/places.json", encoding="utf-8"))["places"]
+               if x.get("date") == _yd.isoformat() and x.get("status") != "next"
+               and "(Heavy)" not in str(x.get("status")) and not str(x.get("status", "")).startswith("needs")]
+    _need = 3 if _yd.weekday() in (2, 5) else 1
+    if len(_worked) < _need:
+        problems.append(f"Places: {_yd} had {len(_worked)} worked new place(s) in social/places.json, the rule is {_need} "
+                        "('next' and ones waiting on Heavy don't count): the daily growth task owns this.")
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/places.json is missing or broken: the new-place-a-day log can't be read.")
 

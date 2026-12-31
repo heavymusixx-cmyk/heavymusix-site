@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-12-30",
+  "by": "Auditor (every robot, night)",
+  "changed": [
+   "social/label_press.json: added the missing source for the Dec 30 DAZE Records press-list request (dazestyle.bandcamp.com/music, the label's own Bandcamp bio lists the address for distros and stores); clears the outreach_check PROBLEM",
+   "scripts/health_check.py 9d2: also flags yesterday under its new-place quota (1 a day, 3 on Wed and Sat), not counting 'next' or places waiting on Heavy; tested on Dec 26-30 (flags Dec 27, Dec 29, Dec 30 only)",
+   "CLAUDE.md: two lines (outreach log needs a source even when sent from a chat; places waiting on Heavy don't count)",
+   "social/growth_playbook.md: one 'This week' line (Metricool YouTube 2026 data)"
+  ],
+  "why": "Health check Problems line on the DAZE entry; Dec 29 had no worked place and Wednesday Dec 30 one of three, which the gap-only check missed",
+  "touches": "health report only; no pages, posts or emails",
+  "turned_down": "adding places myself (listing requests are emails, which the auditor never sends; the growth task owns it)",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-30",
   "change": "Fix: on phones the open player covered the join button ('Send me shows' on metal-shows.html). While someone types in any email box on a phone, the player now slides out of the way (music keeps playing) and comes back 1.2 s after they leave the box.",
   "why": "Fix: people could type their email but not tap Send; 7 join-starts on Dec 27-28 and 0 sent",
   "undo": "radio.js: remove dockSlide block",
