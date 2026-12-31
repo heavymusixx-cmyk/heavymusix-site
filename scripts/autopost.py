@@ -335,12 +335,18 @@ if os.getenv("META_PAGE_TOKEN") and os.getenv("IG_USER_ID") and (img or vid) and
             # it's about, so it can show on their profile too. One band per post; only checked handles.
             # Dec 26, 2026: several bands can be invited on one Reel ("collabs" in social/queue.json).
             collab = social_plan.collab_handles(item)
-            tries = [({"location_id": loc} if loc else {}, collab)] + [({}, [h]) for h in collab[:5] if len(collab) > 1] + [({}, [])]
-            for place, who in tries:   # a location or an account Instagram won't take never stops the post
+            # Cover picture (Heavy, Dec 30, 2026: "Other posts I see it work fine"): accounts whose Reels look right in the grid and
+            # the phone preview pick a cover; ours used the first frame, which Instagram crops. The 4:5 story card is our cover.
+            # If Instagram refuses it, the Reel goes out without one rather than not at all.
+            cover = {"cover_url": img} if img else {}
+            tries = [({"location_id": loc, **cover} if loc else dict(cover), collab)] + [(dict(cover), [h]) for h in collab[:5] if len(collab) > 1] + [(dict(cover), [])] + ([({}, [])] if cover else [])
+            for place, who in tries:   # a location, cover or account Instagram won't take never stops the post
                 try:
                     c = call(f"{base}/media", {**reel, **place, **({"collaborators": json.dumps(who)} if who else {})})
                     if who:
                         results["instagram_collab"] = ", ".join(who)
+                    if place.get("cover_url"):
+                        results["instagram_cover"] = True
                     break
                 except Exception:
                     if not who and not place:

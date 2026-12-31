@@ -2,6 +2,16 @@
  {
   "date": "2026-12-30",
   "by": "Posts auditor, with Heavy live",
+  "what": "Instagram Reels now carry a cover picture: the day's 4:5 story card (logo, band, headline, fact, heavymusix.com), so the grid and the phone preview show a clean card instead of a cropped first frame. Heavy saw other accounts' Reels look right; they set covers. If Instagram refuses the cover, the Reel posts without one.",
+  "number": "Instagram reach per Reel (and profile visits) on Reels with a cover vs before",
+  "check_on": "2027-01-13",
+  "touches": "Instagram Reels only (metal and the daily rock video)",
+  "turned_down": "A separate app: not needed, Instagram's own posting interface takes a cover picture",
+  "undo": "set cover = {} in scripts/autopost.py"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Posts auditor, with Heavy live",
   "what": "Heavy saw the Blue Oyster Cult reel on Instagram: the phone preview zoomed in and cut off our logo and both sides of the headline, the bottom third was empty, and the arrow pointed at an empty corner. Fixed in make_reel.py (metal) and make_clip_hook.py (rock and news): everything inside x 250-830, y 430-1340; no arrows; ending FOLLOW HEAVYMUSIX + address; rock news Shorts now fill the second fact box with the story's next sentence (e.g. the Phoenix show). A clip whose words or facts don't fit whole is refused. video_check.py got the new zones and autopost.py, yt_short.py, rock_short.py and tiktok.py check every video again right before upload (Heavy: a requirement before posting on any platform). Rendered every queued story Dec 31-Jan 14 with the new layout: all pass.",
   "number": "none: a quality rule, not a test",
   "touches": "every new video on YouTube, Instagram, Facebook, Threads, Bluesky, Discord and TikTok; videos already posted stay as they are",
