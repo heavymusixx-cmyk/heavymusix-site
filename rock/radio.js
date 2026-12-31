@@ -567,7 +567,7 @@
     if (bp) bp.style.display = on ? '' : 'none';
     b.querySelector('b').textContent = on ? 'Playing now' : idle1;
     b.querySelector('small').textContent = on ? 'Tap to stop' : idle2;
-    b.setAttribute('aria-label', on ? 'Stop HeavyMusix Rock' : bp ? 'Play ' + bn + ': ' + idle2 : 'Play HeavyMusix Rock, free');
+    b.setAttribute('aria-label', on ? 'Playing now. Tap to stop' : idle1 + '. ' + idle2);   // same words as on screen, so voice control finds it (WCAG 2.5.3, Dec 31, 2026)
   }
   function syncControls(){
     syncActs();
@@ -718,7 +718,7 @@
     if (key === lastTick) return;
     lastTick = key;
     var parts = tk.querySelectorAll('.tick-text');
-    var hint = live ? 'Live now on HeavyMusix Rock: ' + text + '. Show the player.' : 'Live now on HeavyMusix Rock: ' + text + '. Play it.';
+    var hint = 'Now playing: ' + text + (live ? '. Show the player.' : '. Play it.');   // label starts with the words on screen (WCAG 2.5.3, Dec 31, 2026)
     var line = function(copy){
       return '<button type="button" class="tick-live"' + (copy ? ' tabindex="-1"' : '') + ' aria-label="' + esc(hint) + '">' +
         '<span class="tick-label">Now playing</span> ' + esc(text) + '</button>' +
@@ -754,7 +754,7 @@
     if (!POPOUT && !document.getElementById('hmx-acts')){
       var a = document.createElement('div'); a.id = 'hmx-acts'; a.setAttribute('role', 'group'); a.setAttribute('aria-label', 'Listen or join');
       a.innerHTML = '<button type="button" class="acts-play" id="hmx-actplay"><span class="acts-ico" aria-hidden="true"></span>' +
-        '<span class="acts-txt"><b>Listen free</b><small>24/7 hard rock playlist. No sign-up.</small></span></button>';
+        '<span class="acts-txt"><b>Listen free</b> <small>24/7 hard rock playlist. No sign-up.</small></span></button>';
       b.insertAdjacentElement('afterend', a);
     }
     window.addEventListener('storage', function(e){ if (e.key === NOWKEY || e.key === ALIVE) refreshNow(); });
