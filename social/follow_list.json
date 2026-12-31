@@ -414,42 +414,48 @@
    "handle": "hatebreedofficial",
    "name": "Hatebreed",
    "kind": "band",
-   "why": "on our radio, on posts this week"
+   "why": "on our radio, on posts this week",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "jinjer_official",
    "name": "Jinjer",
    "kind": "band",
-   "why": "on our radio, on posts this week"
+   "why": "on our radio, on posts this week",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "theofficialnapalmdeath",
    "name": "Napalm Death",
    "kind": "band",
-   "why": "on our radio, on posts this week"
+   "why": "on our radio, on posts this week",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "machine_head",
    "name": "Machine Head",
    "kind": "band",
-   "why": "on our radio, Bay Area"
+   "why": "on our radio, Bay Area",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "dyingfetusofficial",
    "name": "Dying Fetus",
    "kind": "band",
-   "why": "on our radio"
+   "why": "on our radio",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "theblackdahliamurder_official",
    "name": "The Black Dahlia Murder",
    "kind": "band",
-   "why": "on our radio"
+   "why": "on our radio",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
@@ -512,28 +518,32 @@
    "handle": "metalinjection",
    "name": "Metal Injection",
    "kind": "page",
-   "why": "metal news site on our press list"
+   "why": "metal news site on our press list",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "metalsucks",
    "name": "MetalSucks",
    "kind": "page",
-   "why": "metal news site on our press list"
+   "why": "metal news site on our press list",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "lambgoat",
    "name": "Lambgoat",
    "kind": "page",
-   "why": "metal news site on our press list"
+   "why": "metal news site on our press list",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
    "handle": "the_metalverse",
    "name": "The Metalverse",
    "kind": "page",
-   "why": "metal blog on our press list"
+   "why": "metal blog on our press list",
+   "followed": "2026-12-30"
   },
   {
    "date": "2026-12-30",
@@ -606,6 +616,18 @@
    "havok",
    "revocation",
    "anthrax"
+  ]
+ },
+ "tiktok_followed": {
+  "2026-12-30": [
+   "jinjer_official",
+   "gojiraband",
+   "ironmaiden",
+   "lambofgod",
+   "megadeth",
+   "pantera",
+   "triviumband",
+   "machineheadofficial"
   ]
  }
 }
