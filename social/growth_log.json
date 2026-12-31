@@ -2,6 +2,14 @@
  {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
+  "what": "Every touch asks: the Tuesday email (metal and rock) now asks fans to forward it to a friend (join link with ?ref=forward) and to follow on Instagram/YouTube; the email template signature (band, press, venue notes and replies) carries Follow us: YouTube and Instagram. One ask per touch, never a pile. Nightly check scripts/join_reach_test.py added to the health check.",
+  "number": "visits with ref=forward; YouTube subscribers",
+  "check_on": "2027-01-13",
+  "undo": "scripts/fan_email.py: remove the 'Know a MetalHead' line; social/email_template.html: remove the Follow us line"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
   "what": "Story Shorts' last slide now shows the slogan 'Where every Band and MetalHead belongs.' under the logo (replaces 'All your metal. One place.'), above 'A true metal story every day', FOLLOW HEAVYMUSIX and heavymusix.com (Heavy: 'last slide shows logo .com slogan'). Rock and the news/history clips already had their slogans. Checked inside the safe area (video_check OK).",
   "number": "subscribers per 1,000 Shorts views (read with the end-card test)",
   "check_on": "2027-01-13",
