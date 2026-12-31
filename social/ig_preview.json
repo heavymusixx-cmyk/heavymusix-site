@@ -1,31 +1,34 @@
 {
  "2026-12-30-rock": {
   "url": "https://www.instagram.com/reel/Dhl4jgIB2gV/",
-  "checked": "2026-12-31 01:12 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:14 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.936,
-  "verdict": "fail",
-  "why": "words cut at the top",
+  "logo": 0.935,
+  "verdict": "ok",
+  "why": "",
   "shot": "rep/shots/ig/2026-12-30-rock.png",
-  "seen": []
+  "seen": [
+   "Rock",
+   "news"
+  ]
  },
  "2026-12-30-morning": {
   "url": "https://www.instagram.com/reel/DhlAG74h0Lg/",
-  "checked": "2026-12-31 01:11 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:14 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.895,
-  "verdict": "fail",
-  "why": "words cut at the top",
+  "logo": 0.821,
+  "verdict": "ok",
+  "why": "",
   "shot": "rep/shots/ig/2026-12-30-morning.png",
   "seen": [
    "Tour",
@@ -34,66 +37,69 @@
  },
  "2026-12-30-evening": {
   "url": "https://www.instagram.com/reel/Dhl951XJlk4/",
-  "checked": "2026-12-31 01:11 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:14 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.902,
-  "verdict": "fail",
-  "why": "words cut at the top",
+  "logo": 0.826,
+  "verdict": "ok",
+  "why": "",
   "shot": "rep/shots/ig/2026-12-30-evening.png",
   "seen": [
-   "Iron",
    "Maiden"
   ]
  },
  "2026-12-29-rock": {
   "url": "https://www.instagram.com/reel/DhjHDLCBTj7/",
-  "checked": "2026-12-31 01:11 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:14 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.936,
-  "verdict": "fail",
-  "why": "words cut at the top",
+  "logo": 0.935,
+  "verdict": "ok",
+  "why": "",
   "shot": "rep/shots/ig/2026-12-29-rock.png",
-  "seen": []
+  "seen": [
+   "Rock",
+   "news"
+  ]
  },
  "2026-12-29-morning": {
   "url": "https://www.instagram.com/reel/DhibRiTJR4Q/",
-  "checked": "2026-12-31 01:11 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:13 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.438,
+  "logo": 0.437,
   "verdict": "fail",
-  "why": "words cut at the top; our logo is not on it",
+  "why": "our logo is not on it",
   "shot": "rep/shots/ig/2026-12-29-morning.png",
   "seen": []
  },
  "2026-12-29-evening": {
   "url": "https://www.instagram.com/reel/DhjZLDLP3Ri/",
-  "checked": "2026-12-31 01:11 UTC",
-  "tries": 1,
+  "checked": "2026-12-31 01:14 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.0,
    "right": 0.0,
-   "top": 0.1579
+   "top": 0.0
   },
-  "logo": 0.895,
-  "verdict": "fail",
-  "why": "words cut at the top",
+  "logo": 0.821,
+  "verdict": "ok",
+  "why": "",
   "shot": "rep/shots/ig/2026-12-29-evening.png",
   "seen": [
+   "Black",
    "Sabbath",
    "Rainbow"
   ]
