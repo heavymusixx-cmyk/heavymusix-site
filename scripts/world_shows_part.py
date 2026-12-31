@@ -199,6 +199,17 @@ def _w_li(r):
             f'{(" &middot; " + esc(r["venue"])) if r["venue"] else ""}, {esc(r["show"])}</span>{age_html(r, short=True)}{world_venue_html(r["venue"], r["show"] if r["region"] else r["show"] + ", " + r["country"], {"date": r["d"], "bands": r["bands"]})}</li>')
 
 
+def _w_nights():
+    """Every show of the next 8 days, one row per night, plus the next few after that, for the Tonight and This weekend
+    buttons (Heavy, Dec 31, 2026: "For shows can we add a tonight search?"). It sits in a <template>, so it costs nothing until
+    tapped, and the fan's own device decides what "tonight" is. The build-time badge comes off: it could be a day old."""
+    end = (TODAY + datetime.timedelta(days=8)).isoformat()
+    rows = [r for r in W_ROWS if r["d"] <= end] or []
+    rows += [r for r in W_ROWS if r["d"] > end][:max(0, 6 - len(rows))]
+    return "".join(_w_li(r).replace(show_badge(r["d"]), "", 1).replace('<li class="srow"', f'<li class="srow" data-key="{esc(r["key"])}" data-country="{esc(r["country"])}"', 1)
+                   for r in rows)
+
+
 def _w_run_li(rs):
     """A band playing the same venue 3+ nights (a residency) is one row, with every date folded underneath,
     so one big run doesn't bury every other show in the city (owner, Dec 20, 2026, Las Vegas)."""
@@ -274,6 +285,60 @@ W_JS = """<script>(function(){
   if (sel){
     var v = get(); if (v && document.getElementById("city-" + v)) { sel.value = v; show(v); }
     sel.addEventListener("change", function(){ put(sel.value); show(sel.value); if (sel.value) gc("my-city/" + sel.value); });
+  }
+  var nbar = document.getElementById("wnight"), nout = document.getElementById("wnight-out"), ntpl = document.getElementById("wnight-rows");
+  function iso(x){ return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); }
+  function night(f){
+    nbar.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-n") === f ? "true" : "false"); });
+    nout.innerHTML = ""; nout.hidden = !f; if (!f) return;
+    var n = new Date(), a = iso(n), z = a, w = n.getDay(), when = f === "tonight" ? "tonight" : "this weekend";
+    if (f === "weekend"){   // Friday to Sunday; once it has started, what is left of it
+      var s = new Date(n), e = new Date(n); e.setDate(e.getDate() + (7 - w) % 7);
+      if (w > 0 && w < 5) s.setDate(s.getDate() + 5 - w);
+      a = iso(s); z = iso(e);
+    }
+    var rows = [].slice.call(ntpl.content.querySelectorAll("li[data-key]")), key = sel ? sel.value : "";
+    var hit = rows.filter(function(li){ var d = li.getAttribute("data-date"); return d >= a && d <= z; });
+    var sec = key && document.getElementById("city-" + key), name = sec ? sec.getAttribute("data-name") : "";
+    var first = rows.concat(sec ? [].slice.call(sec.querySelectorAll("li[data-date]")) : []).filter(function(li){ return li.getAttribute("data-key") === key; })[0];
+    var land = first ? first.getAttribute("data-country") : (sec && sec.closest(".wcountry") ? sec.closest(".wcountry").querySelector(".tile-name").textContent : "");
+    function put2(tag, txt, cls){ var x = document.createElement(tag); x.textContent = txt; if (cls) x.className = cls; nout.appendChild(x); return x; }
+    function list(lis, max){
+      var ul = document.createElement("ul"); ul.className = "morenews";
+      lis.slice(0, max).forEach(function(li){ ul.appendChild(li.cloneNode(true)); }); nout.appendChild(ul);
+      if (lis.length > max){
+        var d = document.createElement("details"), sm = document.createElement("summary"), u2 = document.createElement("ul");
+        d.className = "wmore"; sm.textContent = "Show " + (lis.length - max) + " more"; u2.className = "morenews";
+        lis.slice(max).forEach(function(li){ u2.appendChild(li.cloneNode(true)); }); d.appendChild(sm); d.appendChild(u2); nout.appendChild(d);
+      }
+    }
+    put2("h2", "Metal shows " + when, "mycity-h");
+    var here = hit.filter(function(li){ return li.getAttribute("data-key") === key; }), rest = hit.filter(function(li){ return here.indexOf(li) < 0; });
+    if (name){
+      if (here.length){ put2("h3", "In " + name); list(here, 10); }
+      else {
+        put2("p", "Nothing on our list in " + name + " " + when + ".");
+        var nx = [].slice.call(sec.querySelectorAll("li[data-date]")).filter(function(li){ return li.getAttribute("data-date") > z; }).slice(0, 1);
+        if (nx.length){ put2("h3", "Next in " + name); list(nx, 1); }
+      }
+    }
+    if (rest.length){
+      rest.sort(function(x, y){ return (y.getAttribute("data-country") === land) - (x.getAttribute("data-country") === land); });
+      if (name) put2("h3", "Everywhere else"); list(rest, 8);
+    } else if (!hit.length){
+      if (!name) put2("p", "Nothing on our list " + when + ".");
+      var soon = rows.filter(function(li){ return li.getAttribute("data-date") > z; }).slice(0, 5);
+      if (soon.length){ put2("h3", name ? "Next up everywhere" : "Next up"); list(soon, 5); }
+    }
+    if (!name && hit.length) put2("p", "Pick your city above to see it first.", "muted small");
+  }
+  if (nbar && nout && ntpl){
+    nbar.addEventListener("click", function(e){
+      var b = e.target.closest("button"); if (!b) return;
+      var f = b.getAttribute("aria-pressed") === "true" ? "" : b.getAttribute("data-n"); night(f); if (f) gc("shows-" + f);
+    });
+    if (sel) sel.addEventListener("change", function(){ var on = nbar.querySelector('[aria-pressed="true"]'); if (on) night(on.getAttribute("data-n")); });
+    if (location.hash === "#tonight" || location.hash === "#weekend") night(location.hash.slice(1));
   }
   var f = document.getElementById("cityreq");
   if (f) f.addEventListener("submit", function(e){
@@ -360,6 +425,9 @@ W_BODY = f"""<section class="hero"><div class="wrap">
   <h1>Your metal shows, anywhere in the world</h1>
   <p class="lead wstats">{len(W_ROWS)} upcoming metal shows in {_n_cities} cities and {_n_countries} countries, from bands on HeavyMusix Radio, every Arizona show and checked listings in the big metal cities. New shows every day.</p>
   <div class="wpick"><label for="mycity">Your city</label><select id="mycity" data-citysearch><option value="">Pick your city</option>{"".join(_opts)}</select></div>
+  <div class="showfilt" id="wnight" role="group" aria-label="Shows by night"><button type="button" aria-pressed="false" data-n="tonight">Tonight</button><button type="button" aria-pressed="false" data-n="weekend">This weekend</button></div>
+  <div class="mycity" id="wnight-out" role="region" aria-label="Shows by night" hidden></div>
+  <template id="wnight-rows">{_w_nights()}</template>
   <p class="muted small">We remember your city on this device only. No account needed. Going to a show? Tap the &#9734;&#xFE0E; beside it and it lands in <a href="#my-shows">My shows</a> with a countdown.</p>
   <div class="mycity" id="mycity-out" hidden></div>
   <p>Going to a festival or a cruise? <a href="metal-festivals.html">Metal festivals and cruises</a>, with the bands to hear first.</p>

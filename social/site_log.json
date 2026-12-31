@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-31",
+  "by": "chat with Heavy",
+  "changed": [
+   "Metal shows (worldwide) and rock shows pages: Tonight and This weekend buttons under the city picker. The fan's city comes first, then the rest; with nothing on, it says so and shows what's next. Direct links: metal-shows.html#tonight and #weekend. Also touches: every city page (shared script); pages that link here are unchanged. Turned down: a separate search page (one more place to go) and putting it on the home page (home layout stays as is)."
+  ],
+  "why": "Heavy asked, Dec 31: 'For shows can we add a tonight search?' Arizona's page had it, the worldwide page didn't. Number to move: taps counted as shows-tonight and shows-weekend.",
+  "check_on": "2027-01-14",
+  "undo": "In scripts/world_shows_part.py remove the wnight lines (buttons, template, script) and _w_nights(), then rebuild."
+ },
+ {
+  "date": "2026-12-31",
   "by": "Risk watch (weekly)",
   "changed": [
    "Email template (social/email_template.html): every email now ends with our mailing address (the same PMB address already on terms.html) and 'Not for you? Reply \"no thanks\" and we won't write again.', in the HTML and the plain signature. Outreach notes to bands, venues, festivals, press and labels had neither. The FTC's CAN-SPAM guide says business email that promotes a commercial website needs a postal address and an opt-out honored within 10 business days, with no business-to-business exception (up to $53,088 per email). Touches every robot that sends from the HeavyMusix Gmail; nothing on the site changes. Turned down: a separate unsubscribe link (needs a new tool or account) and leaving it for the attorney (the fix is free and the risk is daily)."

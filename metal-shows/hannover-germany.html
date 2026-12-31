@@ -104,6 +104,60 @@
     var v = get(); if (v && document.getElementById("city-" + v)) { sel.value = v; show(v); }
     sel.addEventListener("change", function(){ put(sel.value); show(sel.value); if (sel.value) gc("my-city/" + sel.value); });
   }
+  var nbar = document.getElementById("wnight"), nout = document.getElementById("wnight-out"), ntpl = document.getElementById("wnight-rows");
+  function iso(x){ return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); }
+  function night(f){
+    nbar.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-n") === f ? "true" : "false"); });
+    nout.innerHTML = ""; nout.hidden = !f; if (!f) return;
+    var n = new Date(), a = iso(n), z = a, w = n.getDay(), when = f === "tonight" ? "tonight" : "this weekend";
+    if (f === "weekend"){   // Friday to Sunday; once it has started, what is left of it
+      var s = new Date(n), e = new Date(n); e.setDate(e.getDate() + (7 - w) % 7);
+      if (w > 0 && w < 5) s.setDate(s.getDate() + 5 - w);
+      a = iso(s); z = iso(e);
+    }
+    var rows = [].slice.call(ntpl.content.querySelectorAll("li[data-key]")), key = sel ? sel.value : "";
+    var hit = rows.filter(function(li){ var d = li.getAttribute("data-date"); return d >= a && d <= z; });
+    var sec = key && document.getElementById("city-" + key), name = sec ? sec.getAttribute("data-name") : "";
+    var first = rows.concat(sec ? [].slice.call(sec.querySelectorAll("li[data-date]")) : []).filter(function(li){ return li.getAttribute("data-key") === key; })[0];
+    var land = first ? first.getAttribute("data-country") : (sec && sec.closest(".wcountry") ? sec.closest(".wcountry").querySelector(".tile-name").textContent : "");
+    function put2(tag, txt, cls){ var x = document.createElement(tag); x.textContent = txt; if (cls) x.className = cls; nout.appendChild(x); return x; }
+    function list(lis, max){
+      var ul = document.createElement("ul"); ul.className = "morenews";
+      lis.slice(0, max).forEach(function(li){ ul.appendChild(li.cloneNode(true)); }); nout.appendChild(ul);
+      if (lis.length > max){
+        var d = document.createElement("details"), sm = document.createElement("summary"), u2 = document.createElement("ul");
+        d.className = "wmore"; sm.textContent = "Show " + (lis.length - max) + " more"; u2.className = "morenews";
+        lis.slice(max).forEach(function(li){ u2.appendChild(li.cloneNode(true)); }); d.appendChild(sm); d.appendChild(u2); nout.appendChild(d);
+      }
+    }
+    put2("h2", "Metal shows " + when, "mycity-h");
+    var here = hit.filter(function(li){ return li.getAttribute("data-key") === key; }), rest = hit.filter(function(li){ return here.indexOf(li) < 0; });
+    if (name){
+      if (here.length){ put2("h3", "In " + name); list(here, 10); }
+      else {
+        put2("p", "Nothing on our list in " + name + " " + when + ".");
+        var nx = [].slice.call(sec.querySelectorAll("li[data-date]")).filter(function(li){ return li.getAttribute("data-date") > z; }).slice(0, 1);
+        if (nx.length){ put2("h3", "Next in " + name); list(nx, 1); }
+      }
+    }
+    if (rest.length){
+      rest.sort(function(x, y){ return (y.getAttribute("data-country") === land) - (x.getAttribute("data-country") === land); });
+      if (name) put2("h3", "Everywhere else"); list(rest, 8);
+    } else if (!hit.length){
+      if (!name) put2("p", "Nothing on our list " + when + ".");
+      var soon = rows.filter(function(li){ return li.getAttribute("data-date") > z; }).slice(0, 5);
+      if (soon.length){ put2("h3", name ? "Next up everywhere" : "Next up"); list(soon, 5); }
+    }
+    if (!name && hit.length) put2("p", "Pick your city above to see it first.", "muted small");
+  }
+  if (nbar && nout && ntpl){
+    nbar.addEventListener("click", function(e){
+      var b = e.target.closest("button"); if (!b) return;
+      var f = b.getAttribute("aria-pressed") === "true" ? "" : b.getAttribute("data-n"); night(f); if (f) gc("shows-" + f);
+    });
+    if (sel) sel.addEventListener("change", function(){ var on = nbar.querySelector('[aria-pressed="true"]'); if (on) night(on.getAttribute("data-n")); });
+    if (location.hash === "#tonight" || location.hash === "#weekend") night(location.hash.slice(1));
+  }
   var f = document.getElementById("cityreq");
   if (f) f.addEventListener("submit", function(e){
     e.preventDefault();
