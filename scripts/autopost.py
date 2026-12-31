@@ -167,9 +167,20 @@ try:
             parts = [(t, st) for t in tracks for st in t.get("clip_starts", [0])]
             if parts and not item.get("video") and not NO_VIDEO:   # a queued promo video already sits at reel_path
                 t, st = parts[(now.toordinal() * 2 + (slot == "evening")) % len(parts)]
-                make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"], truth_label(key, item))
+                label = truth_label(key, item)
+                # Crowd photo behind the words (Heavy, Dec 31, 2026: "I like 3. Real simple"): free stock crowds, stages and
+                # gear with no band in them, images/bg/ (licenses in images/bg/LICENSES.json). A test: odd-numbered story
+                # Shorts get a photo, even ones stay plain; compare views and subscribers on Jan 14 (social/growth_log.json).
+                bgs = sorted(f for f in os.listdir("images/bg") if f.endswith(".jpg")) if os.path.isdir("images/bg") else []
+                num = int(re.search(r"#(\d+)", label).group(1)) if re.search(r"#(\d+)", label or "") else 0
+                bg = os.path.join("images/bg", bgs[(num // 2) % len(bgs)]) if bgs and num % 2 == 1 else ""
+                os.environ["HMX_BG_PHOTO"] = bg
+                try:
+                    make_reel.make(reel_path, item["kicker"], item["big"], item["body"], t["file"], st, t["credit"], label)
+                finally:
+                    os.environ.pop("HMX_BG_PHOTO", None)
                 item["music_credit"] = t["credit"]
-                json.dump({"credit": t["credit"], "credit_on_screen": True}, open(reel_path + ".json", "w"))
+                json.dump({"credit": t["credit"], "credit_on_screen": True, "bg_photo": os.path.basename(bg)}, open(reel_path + ".json", "w"))
         except (Exception, SystemExit) as e:   # a refused clip (too long for the safe area) posts the picture card instead
             print("Video not made:", str(e)[:200])
         for old_card in os.listdir("social/cards"):   # keep two weeks of pictures, one week of videos

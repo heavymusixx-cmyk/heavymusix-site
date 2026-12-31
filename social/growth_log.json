@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-31",
+  "by": "Claude, with Heavy live",
+  "what": "Crowd photos behind story Shorts (Heavy liked the sample: 'I like 3. Real simple', 'to the point, logo is there'). 11 free Pexels photos of crowds, stages and gear, no band or recognizable face (images/bg, licenses in images/bg/LICENSES.json). Test: odd-numbered Metal truth Shorts get a photo (rotating), even ones stay plain; reel .json records bg_photo.",
+  "number": "views and subscribers per Short, photo vs plain",
+  "check_on": "2027-01-14",
+  "undo": "scripts/autopost.py: set bg to '' (or delete images/bg)"
+ },
+ {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
   "what": "Every touch asks: the Tuesday email (metal and rock) now asks fans to forward it to a friend (join link with ?ref=forward) and to follow on Instagram/YouTube; the email template signature (band, press, venue notes and replies) carries Follow us: YouTube and Instagram. One ask per touch, never a pile. Nightly check scripts/join_reach_test.py added to the health check.",
