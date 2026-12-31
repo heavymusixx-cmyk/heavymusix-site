@@ -362,6 +362,11 @@
 "ok": true,
 "y": 2008
 },
+"3kaBMpLMN5g": {
+"al": "Not Through Blood",
+"chk": "2026-12-31",
+"y": 2023
+},
 "3qmefkPpwD0": {
 "al": "Onset of Putrefaction",
 "chk": "2026-12-10",
@@ -809,6 +814,11 @@
 "ok": true,
 "y": 2026
 },
+"90UNv5eC5K8": {
+"al": "Wolves Within",
+"ok": true,
+"y": 2013
+},
 "950wnDB4eWw": {
 "al": "Immutable",
 "ok": true,
@@ -995,6 +1005,11 @@
 "ok": true,
 "y": 2026
 },
+"B0hNhQ3ssnE": {
+"al": "The Great Heathen Army",
+"ok": true,
+"y": 2022
+},
 "B1czQ56luiU": {
 "al": "Far Beyond Driven",
 "ok": true,
@@ -1029,6 +1044,11 @@
 "al": "Heaven and Hell",
 "ok": true,
 "y": 1980
+},
+"BXtPycm5dGc": {
+"al": "Angel of Retribution",
+"chk": "2026-12-31",
+"y": 2005
 },
 "BYOLgULQfNM": {
 "al": "Count Your Blessings | Repented",
@@ -1235,6 +1255,11 @@
 "ok": true,
 "y": 2023
 },
+"DXWsg59_7WQ": {
+"al": "Liquid Anatomy",
+"ok": true,
+"y": 2018
+},
 "Damvq3tgqhI": {
 "al": "Bloodstain",
 "ok": true,
@@ -1299,6 +1324,11 @@
 "al": "The Violent Sleep of Reason",
 "ok": true,
 "y": 2016
+},
+"Ecge2SS6LsM": {
+"al": "Ekbom",
+"chk": "2026-12-31",
+"y": 2024
 },
 "EdRCmC1pxew": {
 "al": "Wrath",
@@ -1550,6 +1580,11 @@
 "ok": true,
 "y": 2016
 },
+"H40u9y0ZFK8": {
+"al": "Pain of Truth",
+"ok": true,
+"y": 2026
+},
 "HCGPxEO5Q4c": {
 "al": "Macro",
 "ok": true,
@@ -1680,6 +1715,11 @@
 "al": "House of Secrets",
 "ok": true,
 "y": 2004
+},
+"IlGNszwqz8w": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
 },
 "IpGRvioGUMQ": {
 "al": "Onset of Putrefaction",
@@ -2545,6 +2585,11 @@
 "ok": true,
 "y": 2012
 },
+"SK2_1UAH-00": {
+"al": "The Malkuth Grimoire",
+"ok": true,
+"y": 2015
+},
 "SM-0zcua4ec": {
 "al": "Shades of Sorrow",
 "ok": true,
@@ -2685,10 +2730,20 @@
 "ok": true,
 "y": 2021
 },
+"TXT6qgf317g": {
+"al": "Not Through Blood",
+"chk": "2026-12-31",
+"y": 2023
+},
 "TXhLqG8hHHs": {
 "al": "Nemesis",
 "ok": true,
 "y": 1997
+},
+"Te5tIDyB0xI": {
+"al": "Asylum Cave",
+"ok": true,
+"y": 2011
 },
 "Te_T9FEFqnI": {
 "al": "Puritan Masochism",
@@ -3025,6 +3080,11 @@
 "al": "Verminous",
 "ok": true,
 "y": 2020
+},
+"XV8yGrRTvOs": {
+"al": "Act III",
+"ok": true,
+"y": 1990
 },
 "XYYtheKX6Qo": {
 "al": "History Repeats…",
@@ -3468,6 +3528,9 @@
 "ok": true,
 "y": 1992
 },
+"bR3oN_UQu6U": {
+"miss": "2026-12-31"
+},
 "ba7Hcl_X5i8": {
 "al": "Genesis",
 "ok": true,
@@ -3795,6 +3858,11 @@
 "ok": true,
 "y": 1983
 },
+"epsCcHYWjgY": {
+"al": "Volume V",
+"ok": true,
+"y": 2026
+},
 "eqDwH0xNCuI": {
 "al": "2025 Promo",
 "chk": "2026-12-20",
@@ -3866,6 +3934,9 @@
 "ok": true,
 "y": 2016
 },
+"fczoSBwMjqA": {
+"miss": "2026-12-31"
+},
 "fjOiAzR0cuY": {
 "al": "Aura of Decay",
 "ok": true,
@@ -3880,6 +3951,11 @@
 "al": "Force of Habit",
 "ok": true,
 "y": 1992
+},
+"fnwZca8z9II": {
+"al": "Leviathan",
+"ok": true,
+"y": 2004
 },
 "fo8UR-04WnA": {
 "al": "From Hell I Rise",
@@ -4122,10 +4198,18 @@
 "ok": true,
 "y": 1981
 },
+"hwxTEcHnC1o": {
+"al": "The Cleansing",
+"chk": "2026-12-31",
+"y": 2007
+},
 "i-DXmEiRkKk": {
 "al": "Holy Diver",
 "ok": true,
 "y": 1983
+},
+"i-LVJ1HOAtg": {
+"miss": "2026-12-31"
 },
 "i-wcXjuI_98": {
 "al": "Jailbreak",
@@ -4954,6 +5038,11 @@
 "ok": true,
 "y": 2008
 },
+"r861P1CqZeY": {
+"al": "Tomb of the Mutilated",
+"chk": "2026-12-31",
+"y": 1992
+},
 "r9uq7ZuQlAc": {
 "al": "Bloodstain",
 "ok": true,
@@ -5067,6 +5156,11 @@
 "al": "Nothing",
 "ok": true,
 "y": 2002
+},
+"sGHoL9M4dSk": {
+"al": "From Hell I Rise",
+"ok": true,
+"y": 2024
 },
 "sI_PQZvz5js": {
 "al": "Fabulous Disaster",
@@ -5218,6 +5312,11 @@
 "ok": true,
 "y": 2026
 },
+"tX1MHYIZ0As": {
+"al": "In Waves",
+"ok": true,
+"y": 2011
+},
 "tXmE5O2GMSM": {
 "al": "The Outer Ones",
 "ok": true,
@@ -5247,11 +5346,6 @@
 "al": "Aftermath",
 "ok": true,
 "y": 2023
-},
-"tjbMJUEPUUs": {
-"al": "Black Metal",
-"ok": true,
-"y": 1982
 },
 "tl_kMbxWNjw": {
 "al": "Epitaph",
@@ -5456,6 +5550,11 @@
 "al": "As the Palaces Burn",
 "ok": true,
 "y": 2003
+},
+"vvbIg6zHt-Y": {
+"al": "Pain of Truth",
+"ok": true,
+"y": 2026
 },
 "vw1_ap71c9A": {
 "al": "Automata II",
@@ -5773,6 +5872,11 @@
 "al": "The Ossuary Lens",
 "ok": true,
 "y": 2025
+},
+"ythX4gcjyZ4": {
+"al": "Earthborn Evolution",
+"ok": true,
+"y": 2014
 },
 "zD1jK3n7XI4": {
 "al": "The Book of Suffering: Tome II",
