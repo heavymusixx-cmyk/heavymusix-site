@@ -53,13 +53,13 @@
 "songs": 4,
 "unsigned": false
 },
-"smashing-pumpkins": {
-"name": "Smashing Pumpkins",
-"city": "Chicago",
-"region": "Illinois",
+"quiet-riot": {
+"name": "Quiet Riot",
+"city": "Los Angeles",
+"region": "California",
 "country": "United States",
-"genre": "Alternative rock",
-"songs": 1,
+"genre": "Glam metal",
+"songs": 2,
 "unsigned": false
 },
 "bon-jovi": {
@@ -71,20 +71,29 @@
 "songs": 4,
 "unsigned": false
 },
-"alice-cooper": {
-"name": "Alice Cooper",
-"city": "Phoenix",
-"region": "Arizona",
-"country": "United States",
-"genre": "Shock rock",
+"thin-lizzy": {
+"name": "Thin Lizzy",
+"city": "Dublin",
+"region": "",
+"country": "Ireland",
+"genre": "Hard rock",
 "songs": 2,
 "unsigned": false
 },
-"godsmack": {
-"name": "Godsmack",
-"city": "Lawrence",
-"region": "Massachusetts",
-"country": "United States",
+"free": {
+"name": "Free",
+"city": "London",
+"region": "",
+"country": "United Kingdom",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
+"krokus": {
+"name": "Krokus",
+"city": "Solothurn",
+"region": "",
+"country": "Switzerland",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -125,13 +134,13 @@
 "songs": 3,
 "unsigned": false
 },
-"the-black-crowes": {
-"name": "The Black Crowes",
-"city": "Marietta",
-"region": "Georgia",
+"twisted-sister": {
+"name": "Twisted Sister",
+"city": "Ho-Ho-Kus",
+"region": "New Jersey",
 "country": "United States",
-"genre": "Hard rock",
-"songs": 1,
+"genre": "Glam metal",
+"songs": 2,
 "unsigned": false
 },
 "kiss": {
@@ -143,22 +152,22 @@
 "songs": 3,
 "unsigned": false
 },
-"dokken": {
-"name": "Dokken",
-"city": "Los Angeles",
-"region": "California",
+"firehouse": {
+"name": "FireHouse",
+"city": "Charlotte",
+"region": "North Carolina",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 1,
+"songs": 2,
 "unsigned": false
 },
-"montrose": {
-"name": "Montrose",
-"city": "",
+"sweet": {
+"name": "Sweet",
+"city": "London",
 "region": "",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 2,
+"country": "United Kingdom",
+"genre": "Glam rock",
+"songs": 1,
 "unsigned": false
 },
 "three-days-grace": {
@@ -170,13 +179,13 @@
 "songs": 3,
 "unsigned": false
 },
-"poison": {
-"name": "Poison",
-"city": "Mechanicsburg",
-"region": "Pennsylvania",
+"saliva": {
+"name": "Saliva",
+"city": "Memphis",
+"region": "Tennessee",
 "country": "United States",
-"genre": "Glam metal",
-"songs": 2,
+"genre": "Hard rock",
+"songs": 1,
 "unsigned": false
 },
 "queen": {
@@ -186,6 +195,15 @@
 "country": "United Kingdom",
 "genre": "Hard rock",
 "songs": 2,
+"unsigned": false
+},
+"great-white": {
+"name": "Great White",
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 1,
 "unsigned": false
 },
 "rolling-stones": {
@@ -206,28 +224,28 @@
 "songs": 1,
 "unsigned": false
 },
-"def-leppard": {
-"name": "Def Leppard",
-"city": "Sheffield",
+"montrose": {
+"name": "Montrose",
+"city": "",
 "region": "",
-"country": "United Kingdom",
+"country": "United States",
 "genre": "Hard rock",
-"songs": 5,
+"songs": 2,
 "unsigned": false
 },
-"sweet": {
-"name": "Sweet",
+"whitesnake": {
+"name": "Whitesnake",
 "city": "London",
 "region": "",
 "country": "United Kingdom",
-"genre": "Glam rock",
-"songs": 1,
+"genre": "Hard rock",
+"songs": 3,
 "unsigned": false
 },
-"shinedown": {
-"name": "Shinedown",
-"city": "Jacksonville",
-"region": "Florida",
+"heart": {
+"name": "Heart",
+"city": "Seattle",
+"region": "Washington",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 2,
@@ -242,55 +260,46 @@
 "songs": 2,
 "unsigned": false
 },
-"edgar-winter-group": {
-"name": "Edgar Winter Group",
-"city": "",
-"region": "",
+"ted-nugent": {
+"name": "Ted Nugent",
+"city": "Detroit",
+"region": "Michigan",
 "country": "United States",
-"genre": "Classic rock",
+"genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
-"quiet-riot": {
-"name": "Quiet Riot",
-"city": "Los Angeles",
-"region": "California",
+"smashing-pumpkins": {
+"name": "Smashing Pumpkins",
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
+"genre": "Alternative rock",
+"songs": 1,
+"unsigned": false
+},
+"poison": {
+"name": "Poison",
+"city": "Mechanicsburg",
+"region": "Pennsylvania",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 1,
+"songs": 2,
 "unsigned": false
 },
-"saliva": {
-"name": "Saliva",
-"city": "Memphis",
-"region": "Tennessee",
+"aerosmith": {
+"name": "Aerosmith",
+"city": "Boston",
+"region": "Massachusetts",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"papa-roach": {
-"name": "Papa Roach",
-"city": "Vacaville",
-"region": "California",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
+"songs": 5,
 "unsigned": false
 },
 "mr-big": {
 "name": "Mr. Big",
 "city": "Los Angeles",
 "region": "California",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"lita-ford": {
-"name": "Lita Ford",
-"city": "",
-"region": "",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,
@@ -305,6 +314,15 @@
 "songs": 3,
 "unsigned": false
 },
+"greta-van-fleet": {
+"name": "Greta Van Fleet",
+"city": "Frankenmuth",
+"region": "Michigan",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
 "mountain": {
 "name": "Mountain",
 "city": "Long Island",
@@ -314,12 +332,12 @@
 "songs": 1,
 "unsigned": false
 },
-"the-cult": {
-"name": "The Cult",
-"city": "Bradford",
-"region": "",
-"country": "United Kingdom",
-"genre": "Hard rock",
+"alice-cooper": {
+"name": "Alice Cooper",
+"city": "Phoenix",
+"region": "Arizona",
+"country": "United States",
+"genre": "Shock rock",
 "songs": 2,
 "unsigned": false
 },
@@ -336,15 +354,6 @@
 "name": "Disturbed",
 "city": "Chicago",
 "region": "Illinois",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"grand-funk-railroad": {
-"name": "Grand Funk Railroad",
-"city": "Flint",
-"region": "Michigan",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,
@@ -404,24 +413,6 @@
 "songs": 1,
 "unsigned": false
 },
-"twisted-sister": {
-"name": "Twisted Sister",
-"city": "Ho-Ho-Kus",
-"region": "New Jersey",
-"country": "United States",
-"genre": "Glam metal",
-"songs": 2,
-"unsigned": false
-},
-"thin-lizzy": {
-"name": "Thin Lizzy",
-"city": "Dublin",
-"region": "",
-"country": "Ireland",
-"genre": "Hard rock",
-"songs": 2,
-"unsigned": false
-},
 "ratt": {
 "name": "Ratt",
 "city": "Los Angeles",
@@ -429,15 +420,6 @@
 "country": "United States",
 "genre": "Glam metal",
 "songs": 1,
-"unsigned": false
-},
-"heart": {
-"name": "Heart",
-"city": "Seattle",
-"region": "Washington",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 2,
 "unsigned": false
 },
 "soundgarden": {
@@ -483,15 +465,6 @@
 "country": "Netherlands",
 "genre": "Hard rock",
 "songs": 2,
-"unsigned": false
-},
-"aerosmith": {
-"name": "Aerosmith",
-"city": "Boston",
-"region": "Massachusetts",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 5,
 "unsigned": false
 },
 "kansas": {
@@ -548,22 +521,22 @@
 "songs": 2,
 "unsigned": false
 },
-"firehouse": {
-"name": "FireHouse",
-"city": "Charlotte",
-"region": "North Carolina",
+"dokken": {
+"name": "Dokken",
+"city": "Los Angeles",
+"region": "California",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 2,
+"songs": 1,
 "unsigned": false
 },
-"whitesnake": {
-"name": "Whitesnake",
-"city": "London",
+"def-leppard": {
+"name": "Def Leppard",
+"city": "Sheffield",
 "region": "",
 "country": "United Kingdom",
 "genre": "Hard rock",
-"songs": 3,
+"songs": 5,
 "unsigned": false
 },
 "cheap-trick": {
@@ -593,6 +566,15 @@
 "songs": 3,
 "unsigned": false
 },
+"shinedown": {
+"name": "Shinedown",
+"city": "Jacksonville",
+"region": "Florida",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
 "rush": {
 "name": "Rush",
 "city": "Toronto",
@@ -620,29 +602,29 @@
 "songs": 1,
 "unsigned": false
 },
-"greta-van-fleet": {
-"name": "Greta Van Fleet",
-"city": "Frankenmuth",
+"grand-funk-railroad": {
+"name": "Grand Funk Railroad",
+"city": "Flint",
 "region": "Michigan",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
-"ted-nugent": {
-"name": "Ted Nugent",
-"city": "Detroit",
-"region": "Michigan",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"krokus": {
-"name": "Krokus",
-"city": "Solothurn",
+"edgar-winter-group": {
+"name": "Edgar Winter Group",
+"city": "",
 "region": "",
-"country": "Switzerland",
+"country": "United States",
+"genre": "Classic rock",
+"songs": 1,
+"unsigned": false
+},
+"godsmack": {
+"name": "Godsmack",
+"city": "Lawrence",
+"region": "Massachusetts",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -671,6 +653,15 @@
 "region": "",
 "country": "United States",
 "genre": "Rock",
+"songs": 1,
+"unsigned": false
+},
+"papa-roach": {
+"name": "Papa Roach",
+"city": "Vacaville",
+"region": "California",
+"country": "United States",
+"genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
@@ -827,6 +818,15 @@
 "songs": 1,
 "unsigned": false
 },
+"the-cult": {
+"name": "The Cult",
+"city": "Bradford",
+"region": "",
+"country": "United Kingdom",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
 "nickelback": {
 "name": "Nickelback",
 "city": "Hanna",
@@ -881,20 +881,11 @@
 "songs": 1,
 "unsigned": false
 },
-"great-white": {
-"name": "Great White",
-"city": "Los Angeles",
-"region": "California",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"free": {
-"name": "Free",
-"city": "London",
+"lita-ford": {
+"name": "Lita Ford",
+"city": "",
 "region": "",
-"country": "United Kingdom",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -903,6 +894,15 @@
 "name": "Damn Yankees",
 "city": "",
 "region": "",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
+"the-black-crowes": {
+"name": "The Black Crowes",
+"city": "Marietta",
+"region": "Georgia",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,

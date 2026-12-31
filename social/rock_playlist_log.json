@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "date": "2026-12-31",
+   "new_waiting": 3,
+   "cleared": 199,
+   "added": 1,
+   "moved": 20,
+   "removed": 0,
+   "no_video": [
+    "Evanescence - Tell Me When You've Had Enough",
+    "Bachman-Turner Overdrive - You Ain't Seen Nothin' Yet"
+   ],
+   "songs_on_it": 199,
+   "by_heavy": 0,
+   "problems": []
+  },
+  {
    "date": "2026-12-30",
    "new_waiting": 2,
    "cleared": 198,
