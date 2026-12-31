@@ -75,7 +75,8 @@
   {
    "venue": "Sphere | Las Vegas, NV",
    "shows": 12,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-30"
   },
   {
    "venue": "Barba Negra | Budapest, Hungary",
@@ -90,12 +91,16 @@
   {
    "venue": "Progresja | Warsaw, Poland",
    "shows": 6,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-30"
   },
   {
    "venue": "AFAS Live | Amsterdam, Netherlands",
    "shows": 5,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-30",
+   "cap": 6000,
+   "src": "https://www.afaslive.nl/files/Rider-AFAS-Live-versie-september-2025.pdf"
   },
   {
    "venue": "Ancienne Belgique | Brussels, Belgium",
