@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-31",
  "internal_broken_fixed": [],
  "dead_removed": [],
  "checked_ok": 46,
@@ -88,6 +88,6 @@
   "https://www.trivium.org",
   "https://www.vader.pl/"
  ],
- "internal_note": "1628 pages: every internal link, picture and #anchor in .html and links built in .js resolve (2 false alarms: a code comment and a link built from tip topics).",
- "external_note": "Band official sites couldn't be reached from this run's network; none removed. Re-check next week."
+ "internal_note": "2,287 .html pages (both sides, base href respected) and the page links built in radio.js, hmx.js, tips.js, venues.js, news.js, shows.js and world-shows.js: every internal link, file and #anchor exists. Only cid: picture links in the email template, which are meant to be.",
+ "external_note": "Band official sites not re-checked this run: this run's network can't reach outside sites, so nothing was removed (a site we can't reach is never treated as dead)."
 }

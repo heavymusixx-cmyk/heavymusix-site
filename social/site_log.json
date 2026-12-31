@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-31",
+  "by": "design researcher (Thursday)",
+  "changed": [
+   "Fix: three Play buttons said one thing on screen and another to screen readers and voice control (WCAG 2.5.3 Label in Name, found by an axe WCAG 2.2 AA scan of home, For bands, Overkill, Meshuggah, a news story and metal-shows at 390px and 1280px). The now-playing strip's button now reads 'Now playing: <song>. Play it.' (was 'Live now on HeavyMusix Radio: ...'), and the Listen free / Play <band> button under the strip is named with its own on-screen words ('Listen free. 24/7 metal radio. No sign-up.', 'Play Overkill. 5 songs, free. No sign-up.', 'Playing now. Tap to stop'), with a space between its two lines so the words don't run together. Nothing on screen changed. radio.js v129 (rock/radio.js picks it up on the next rock build)."
+  ],
+  "touches": "Only the spoken names of these buttons; click counts (play-tap/*) unchanged; radio_test.py passes.",
+  "turned_down": "Removing the labels entirely (the two lines would be read as one run-on word).",
+  "undo": "git revert this commit",
+  "number": "none (accessibility fix)",
+  "note": "Left as is: axe's experimental check also flags the footer logo ('HeavyMusix home' vs visible 'HeavyMusix™'); the label already starts with the visible name, so it meets 2.5.3."
+ },
+ {
+  "date": "2026-12-31",
   "changed": [
    "Auditor (12:26 PM): found the lyrics check stalled. Its Dec 30 8:37 PM and Dec 31 11:37 AM runs both reported success but saved nothing (last save Dec 30 11:39 AM), while 86 radio songs in show/catalog.json (29 Pain of Truth, 9 Mastodon, 5 Bring Me The Horizon, 5 Chained Saint and others), 2 in rotator/playlist_items.json and 268 rock-draft songs wait unchecked. Starting a make-up run was blocked from here, so the next scheduled run (8:37 PM) has to clear them; the 11:26 PM auditor checks the count. Everything else checked out: all tasks ran, no workflow failed in 24 hours, all six post slots went out Dec 30, no bounces or complaints in 2 days, tour_check has no MISSING lines and 0 stale pages, the build, radio test and side test pass, no past, duplicate or aggregator-only world shows, held pages are off main, and every song the rock robot added has lyrics verdict ok."
   ],
@@ -20,7 +32,7 @@
   "change": "Fix: with the player open, the end of every page (footer 'Follow us', the last email box) could not scroll out from under it. The page now gets room at the bottom as tall as the player. Tested on iPhone SE, Pixel 7 and a computer: every footer Follow us and every email box can be tapped with the player open. Also email boxes on Have your say, Find a band and Arizona.",
   "why": "Heavy: 'check every place to follow sign subscribe isn't having a issue like the player'",
   "undo": "radio.js: remove the hmx-dockspace interval",
-  "touches": "every page, both sides; radio.js?v=128. Turned down: a smaller player (YouTube requires its player to be at least 200x200) and moving it to the top on phones (a look change, Heavy's call)"
+  "touches": "every page, both sides; radio.js?v=129. Turned down: a smaller player (YouTube requires its player to be at least 200x200) and moving it to the top on phones (a look change, Heavy's call)"
  },
  {
   "date": "2026-12-30",
