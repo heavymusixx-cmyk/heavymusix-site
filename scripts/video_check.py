@@ -8,12 +8,15 @@ from PIL import Image
 
 W, H = 1080, 1920
 ZONES = {"the top, under the app's name": (0, 0, W, 195), "the bottom, under the caption": (0, 1500, W, 1895),
-         "the left edge": (0, 0, 45, 1895), "the right edge": (W - 45, 0, W, 1895), "the lower right, under the buttons": (950, 1060, W, 1895),
-         # Dec 30, 2026 (Heavy: "Our posts need to be flawless", "Make that a requirement before postings on any platform"): Instagram's
-         # phone preview zooms into the middle of a Reel (about x 237-842, y 421-1494) and cut our logo and the sides of the headline off
-         # the Blue Oyster Cult reel. Words and logo stay inside x 285-795, y 460-1365.
-         "the top that phone previews cut off": (0, 195, W, 445), "the left side that phone previews cut off": (45, 195, 275, 1500),
-         "the right side that phone previews cut off": (805, 195, W - 45, 1500), "the low band under our safe area": (0, 1375, W, 1500)}
+         "the left edge": (0, 0, 45, 1895), "the right edge": (W - 45, 0, W, 1895), "the lower right, under the buttons": (950, 1060, W, 1895)}
+# Dec 30, 2026 (Heavy: "Our posts need to be flawless", "Make that a requirement before postings on any platform"): Instagram's
+# phone preview zooms into the middle of a Reel (about x 237-842, y 421-1494) and cut our logo and the sides of the headline off
+# the Blue Oyster Cult reel. That preview is made from the opening, so in the FIRST SECOND words and logo stay inside x 285-795, y 460-1365.
+HOOK_ZONES = {"the top that phone previews cut off": (0, 195, W, 445), "the left side that phone previews cut off": (45, 195, 275, 1500),
+              "the right side that phone previews cut off": (805, 195, W - 45, 1500), "the low band under our safe area": (0, 1375, W, 1500)}
+# Dec 31, 2026 (Heavy: "Seems small"): after the first second the words fill the screen people watch, x 160-920, y 300-1495.
+LATER_ZONES = {"the top, too close to the app's name": (0, 195, W, 285), "the left side, too close to the edge": (45, 195, 145, 1500),
+               "the right side, under the app's buttons": (935, 195, W - 45, 1500)}
 
 
 def _run(*a):
@@ -28,14 +31,14 @@ def problems(path):
     if "codec_type=audio" not in info:
         out.append("the clip has no sound track")
     secs = float(next((l.split("=")[1] for l in info.splitlines() if l.startswith("duration=")), "0"))
-    for t in (0.7, secs * .3, secs * .6, secs - .4):
+    for t in (0.1, 0.7, secs * .3, secs * .6, secs - .4):
         raw = _run("ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "gray", "-").stdout
         if len(raw) != W * H:
             out.append(f"no picture at {t:.1f} seconds"); continue
         g = Image.frombytes("L", (W, H), raw).point(lambda v: 255 if v > 125 else 0)
         if g.histogram()[255] < 3000:
             out.append(f"nothing to read at {t:.1f} seconds")
-        for name, (x0, y0, x1, y1) in ZONES.items():
+        for name, (x0, y0, x1, y1) in {**ZONES, **(HOOK_ZONES if t < 1 else LATER_ZONES)}.items():
             if g.crop((x0, y0, x1, y1)).histogram()[255] > 60:
                 out.append(f"at {t:.1f} seconds something sits in {name}")
     return out

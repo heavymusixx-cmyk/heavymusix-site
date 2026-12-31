@@ -2,6 +2,23 @@
  {
   "date": "2026-12-31",
   "by": "Claude, with Heavy live",
+  "what": "TikTok removed the Dec 30 Iron Maiden 747 video with no rule named (Community Guidelines, generic). Heavy was given an appeal text. Cause unknown; spam flag is a guess. ZZ Top (Dec 31, 1:41 PM) moved to a Buffer draft; Dio, Metallica and Judas Priest captions cut to one mention of the site. TikTok captions name the site once from now on. If another video is removed, pause all TikTok posts until the cause is known.",
+  "number": "no further removals; appeal result",
+  "check_on": "2027-01-07",
+  "undo": "put ZZ Top back on the schedule in Buffer"
+ },
+ {
+  "date": "2026-12-31",
+  "by": "Claude, with Heavy live",
+  "what": "Bigger words in every video (Heavy, on the Blue Medusa reel: 'Seems small'). Only the first second stays in the small middle box Instagram's zoomed preview uses; after that logo, headline, facts and the last slide are about 50% wider, x 160-920, y 300-1495. Metal (make_reel.py), rock and news (make_clip_hook.py); video_check.py checks both boxes. All 62 queued posts still fit. The 8 TikTok clips waiting in Buffer remade (metal ones with a different crowd photo each).",
+  "why": "About half the screen was empty and the words were hard to read on a phone. Turned down: going edge to edge (Dec 29: 'too big', and app buttons covered it).",
+  "number": "average watch time and views per Reel and Short vs the week before",
+  "check_on": "2027-01-14",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-31",
+  "by": "Claude, with Heavy live",
   "what": "Crowd photos behind story Shorts (Heavy liked the sample: 'I like 3. Real simple', 'to the point, logo is there'). 11 free Pexels photos of crowds, stages and gear, no band or recognizable face (images/bg, licenses in images/bg/LICENSES.json). Test: odd-numbered Metal truth Shorts get a photo (rotating), even ones stay plain; reel .json records bg_photo.",
   "number": "views and subscribers per Short, photo vs plain",
   "check_on": "2027-01-14",
