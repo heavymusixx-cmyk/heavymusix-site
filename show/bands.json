@@ -581,7 +581,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.spiritbox.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: spiritboxmusic on spiritbox.com only"
  },
  "revocation": {
   "name": "Revocation",
@@ -1063,7 +1064,8 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.revocationband.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: no handle on Bandcamp"
  },
  "the-red-chord": {
   "name": "The Red Chord",
@@ -1876,7 +1878,13 @@
   "country_checked": "2026-12-02",
   "official": "https://jinjer-metal.com",
   "official_ok": true,
-  "lineups_checked": "2026-12-04"
+  "lineups_checked": "2026-12-04",
+  "ig": "jinjer_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://jinjer-metal.com/news",
+   "https://jinjer-jinjer.bandcamp.com/community"
+  ]
  },
  "the-zenith-passage": {
   "name": "The Zenith Passage",
@@ -2981,7 +2989,7 @@
   "country_checked": "2026-12-30",
   "official": "https://www.anthrax.com",
   "official_ok": true,
-  "ig_tried": "2026-12-28"
+  "ig_tried": "2026-12-30: no band handle found"
  },
  "carnifex": {
   "name": "Carnifex",
@@ -10320,7 +10328,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.cannibalcorpse.net/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: cannibalcorpseofficial on Metal Blade only"
  },
  "black-sabbath": {
   "name": "Black Sabbath",
@@ -14085,7 +14094,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.machinehead1.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "machine_head",
+  "ig_ok": true,
+  "ig_src": [
+   "https://machinehead1.com/blogs/news",
+   "https://shop.nuclearblast.com/collections/machine-head"
+  ]
  },
  "lazarus-a-d": {
   "name": "Lazarus A.D.",
@@ -17412,7 +17427,8 @@
   "tour_checked": "2026-12-23",
   "country_checked": "2026-12-01",
   "official": "https://havokband.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: havokband on band linktree only"
  },
  "walls-of-blood": {
   "name": "Walls Of Blood",
@@ -18676,7 +18692,13 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://dyingfetusband.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "dyingfetusofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://dyingfetusband.com/pages/about-us",
+   "https://dyingfetus.bandcamp.com/"
+  ]
  },
  "grip-inc": {
   "name": "Grip Inc.",
@@ -20436,7 +20458,13 @@
   "country_checked": "2026-12-02",
   "official": "https://www.tbdmofficial.com",
   "official_ok": true,
-  "lineups_checked": "2026-12-05"
+  "lineups_checked": "2026-12-05",
+  "ig": "theblackdahliamurder_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.metalblade.com/us/news/the-black-dahlia-murder-releases-new-album-nightbringers-today/",
+   "https://www.dirtyskunks.org/bandinfo/theblackdahliamurder.html"
+  ]
  },
  "dillinger-escape-plan": {
   "name": "Dillinger Escape Plan",
@@ -20810,7 +20838,8 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.cattledecapitation.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: cattledecapitation on Metal Blade only"
  },
  "ophidian-i": {
   "name": "Ophidian I",
@@ -25151,7 +25180,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.deathangel.us",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: deathangelofficial on Nuclear Blast shop only"
  },
  "beyond-creation": {
   "name": "Beyond Creation",
@@ -26040,7 +26070,8 @@
   "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://whitechapelband.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-30: whitechapelband on Metal Blade only"
  },
  "overkill": {
   "name": "Overkill",
@@ -34293,7 +34324,8 @@
   "country_checked": "2026-12-03",
   "official": "https://www.amonamarth.com",
   "official_ok": true,
-  "audited": "2026-12-29"
+  "audited": "2026-12-29",
+  "ig_tried": "2026-12-30: amonamarth on Metal Blade only"
  },
  "blue-medusa": {
   "name": "Blue Medusa",
@@ -35198,7 +35230,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.hatebreed.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "hatebreedofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.hatebreed.com",
+   "https://hatebreed.bandcamp.com/music"
+  ]
  },
  "filth": {
   "name": "Filth",
@@ -48815,7 +48853,13 @@
   ],
   "tour_checked": "2026-12-22",
   "official": "https://napalmdeath.org/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "theofficialnapalmdeath",
+  "ig_ok": true,
+  "ig_src": [
+   "https://napalmdeath.org/",
+   "https://first-avenue.com/performer/napalm-death/"
+  ]
  },
  "memoriam": {
   "name": "Memoriam",

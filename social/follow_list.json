@@ -408,6 +408,146 @@
    "name": "The Cosmic Clash",
    "kind": "page",
    "why": "Austin metal and hardcore live coverage"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "hatebreedofficial",
+   "name": "Hatebreed",
+   "kind": "band",
+   "why": "on our radio, on posts this week"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "jinjer_official",
+   "name": "Jinjer",
+   "kind": "band",
+   "why": "on our radio, on posts this week"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "theofficialnapalmdeath",
+   "name": "Napalm Death",
+   "kind": "band",
+   "why": "on our radio, on posts this week"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "machine_head",
+   "name": "Machine Head",
+   "kind": "band",
+   "why": "on our radio, Bay Area"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "dyingfetusofficial",
+   "name": "Dying Fetus",
+   "kind": "band",
+   "why": "on our radio"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "theblackdahliamurder_official",
+   "name": "The Black Dahlia Murder",
+   "kind": "band",
+   "why": "on our radio"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "fleecebristol",
+   "name": "The Fleece (Bristol)",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "abconcerts",
+   "name": "Ancienne Belgique (Brussels)",
+   "kind": "venue",
+   "why": "6 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "thetivolibrisbane",
+   "name": "The Tivoli (Brisbane)",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "theunderworldcamden",
+   "name": "The Underworld (London)",
+   "kind": "venue",
+   "why": "3 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "grossefreiheit36",
+   "name": "Grosse Freiheit 36 (Hamburg)",
+   "kind": "venue",
+   "why": "6 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "trix_online",
+   "name": "Trix (Antwerp)",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "rescuerooms",
+   "name": "Rescue Rooms (Nottingham)",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "hobchicago",
+   "name": "House of Blues Chicago",
+   "kind": "venue",
+   "why": "4 upcoming metal shows on our site"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "metalinjection",
+   "name": "Metal Injection",
+   "kind": "page",
+   "why": "metal news site on our press list"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "metalsucks",
+   "name": "MetalSucks",
+   "kind": "page",
+   "why": "metal news site on our press list"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "lambgoat",
+   "name": "Lambgoat",
+   "kind": "page",
+   "why": "metal news site on our press list"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "the_metalverse",
+   "name": "The Metalverse",
+   "kind": "page",
+   "why": "metal blog on our press list"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "exclaimdotca",
+   "name": "Exclaim!",
+   "kind": "page",
+   "why": "Canadian music magazine on our press list"
+  },
+  {
+   "date": "2026-12-30",
+   "handle": "rockhouse_salzburg",
+   "name": "Rockhouse (Salzburg)",
+   "kind": "venue",
+   "why": "3 upcoming metal shows on our site"
   }
  ],
  "shared_us": [],
@@ -423,6 +563,14 @@
    "decessus",
    "nile",
    "carnifex"
+  ],
+  "2026-12-30": [
+   "hatebreed",
+   "jinjer",
+   "napalm-death",
+   "machine-head",
+   "dying-fetus",
+   "the-black-dahlia-murder"
   ]
  },
  "tried": {
@@ -447,6 +595,17 @@
    "beyond-creation",
    "crowquill",
    "down"
+  ],
+  "2026-12-30": [
+   "spiritbox",
+   "cannibal-corpse",
+   "whitechapel",
+   "amon-amarth",
+   "cattle-decapitation",
+   "death-angel",
+   "havok",
+   "revocation",
+   "anthrax"
   ]
  }
 }
