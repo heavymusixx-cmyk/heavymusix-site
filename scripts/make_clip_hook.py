@@ -82,6 +82,7 @@ while size > 40:
     size -= 4
 if len(lines) * size * 1.12 > room:
     sys.exit(f"Not made: the headline and facts don't fit the safe area ({headline[:60]})")
+FS = next((z for z in (40, 36, 33, 30) if all(len(wrap(probe, x, fb(z), R - L - 60)) * z * 1.22 <= BH - 40 for x in (b1, b2) if x)), 30)
 tmp = tempfile.mkdtemp()
 rng = random.Random(7)
 for i in range(FPS * SECS):
@@ -107,7 +108,7 @@ for i in range(FPS * SECS):
             yy = top + 22
             # Dec 29, 2026: the box showed 3 lines and dropped the rest, so a sentence stopped halfway. Smaller type first; if it
             # still doesn't fit, end on a whole word with an ellipsis.
-            fs = next((z for z in (44, 40, 36, 33, 30) if len(wrap(d, beat, fb(z), R - L - 60)) * z * 1.22 <= BH - 40), 30)
+            fs = FS   # one size for both boxes (Dec 30, 2026: the second box came out smaller than the first)
             ls = wrap(d, beat, fb(fs), R - L - 60); most = int((BH - 40) // (fs * 1.22))
             if len(ls) > most:
                 ls = ls[:most]; ls[-1] = ls[-1].rsplit(" ", 1)[0].rstrip(",;:") + "..."
