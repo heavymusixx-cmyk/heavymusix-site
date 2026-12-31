@@ -1,5 +1,5 @@
 {
-  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days. | ROCK LANE IS PART OF THE 8 (outreach auditor, Dec 29, 2026): Dec 28 and 29 sent 0 rock notes and stopped at 5 metal while 105 rock band pages waited. Once 3 metal notes are out, send the 2 rock notes ('rock_lane'), then keep going on metal until 8 are sent or 20 bands are tried. scripts/outreach_check.py flags 2 days with no rock note. | OWN ADDRESS FIRST (outreach auditor, Dec 29, 2026, at 30 band sends): both shares came from bands written at their OWN address (2 of 15) and none from label, management or booking addresses (0 of 15, 1 polite reply). When a band publishes both, write to the band's own; use label or management only when it's the only published one. Number: shares per 10 band notes, check Jan 12, 2027. | RESERVED (auditor, Dec 30, 2026, after Enforced, Band of the Week Jan 18, got its first note Dec 30): never write to a band in 'reserved' before its 'until' date. Whoever adds a Band of the Week adds it here too; scripts/outreach_check.py flags a missing one. | AUTO-REPLIES (outreach auditor, Dec 30, 2026): an address read off an auto-reply or out-of-office is only a lead, never a source. Use it only when the band's own published page names that person or company for the band today (Diamond Head: the manager's auto-reply gave a new address, and that office answered it does not represent the band). A reply saying 'we do not represent' = status 'wrong_contact', never used again.",
+  "note": "Every band HeavyMusix has told about its band page (owner, Dec 20, 2026: band page notes go out without asking him first). Never contact a band twice, on any channel. | PACE (Dec 26, 2026): up to 8 notes a day, was 4. Work 'retry' first (2 a day), then bands with a real following who are likely to share. | JINJER: never from this task; their note goes out Jan 11, 2027 (social/industry_days.json). | USE THE 8 (outreach auditor, Dec 27, 2026): Dec 24-27 sent 2-3 a day while 5 'retry' bands sat untouched since Dec 25. Every run: 'retry' first (2), then keep going down the list until 8 are sent or 20 bands are tried. When a contact page won't open in the cloud browser, run WebSearch for '<band> contact email' (or management, press) and WebFetch the result link (WebFetch refuses an address that no search returned); log what failed in blocked_retry and move on to the next band. scripts/outreach_check.py (in the health check) flags 3 or more short days. | ROCK LANE IS PART OF THE 8 (outreach auditor, Dec 29, 2026): Dec 28 and 29 sent 0 rock notes and stopped at 5 metal while 105 rock band pages waited. Once 3 metal notes are out, send the 2 rock notes ('rock_lane'), then keep going on metal until 8 are sent or 20 bands are tried. scripts/outreach_check.py flags 2 days with no rock note. | OWN ADDRESS FIRST (outreach auditor, Dec 29, 2026, at 30 band sends): both shares came from bands written at their OWN address (2 of 15) and none from label, management or booking addresses (0 of 15, 1 polite reply). When a band publishes both, write to the band's own; use label or management only when it's the only published one. Number: shares per 10 band notes, check Jan 12, 2027. | RESERVED (auditor, Dec 30, 2026, after Enforced, Band of the Week Jan 18, got its first note Dec 30): never write to a band in 'reserved' before its 'until' date. Whoever adds a Band of the Week adds it here too; scripts/outreach_check.py flags a missing one. | AUTO-REPLIES (outreach auditor, Dec 30, 2026): an address read off an auto-reply or out-of-office is only a lead, never a source. Use it only when the band's own published page names that person or company for the band today (Diamond Head: the manager's auto-reply gave a new address, and that office answered it does not represent the band). A reply saying 'we do not represent' = status 'wrong_contact', never used again. | ONE ADDRESS, ONE NOTE, EVER (Dec 31, 2026, after Darkest Hour went to MNRK's press address that already got a press-list request Dec 20): the task prompt's 'same label or management address at most once a week' covers a shared company domain only; an exact address already in 'sent' here or in social/label_press.json or social/media_outreach.json is never written again (outreach_check.py flags it). Grep all three before sending.",
   "reserved": [
     {
       "band": "Necrot",
@@ -33,6 +33,17 @@
     }
   ],
   "sent": [
+    {
+      "band": "Darkest Hour",
+      "slug": "darkest-hour",
+      "side": "metal",
+      "channel": "email",
+      "to": "gmelchiorre@mnrk.com",
+      "to_type": "label",
+      "date": "2026-12-31",
+      "source": "https://www.mnrk.com/?p=18127 (MNRK's own Suffer Divine press release names her as press contact; band's Bandcamp has only a form)",
+      "note": "MISTAKE: same address got MNRK's press-list request on Dec 20 (label_press.json). The task's 'once a week' rule allowed it, but outreach_check.py counts any second note to one address as a fault. Never write gmelchiorre@mnrk.com again from band notes; for other MNRK/Prosthetic bands use a different published contact or skip."
+    },
     {
       "band": "Diamond Head",
       "slug": "diamond-head",
@@ -711,17 +722,16 @@
       "slug": "overkill",
       "checked": "2026-12-30",
       "why": "overkillmetal.bandcamp.com: contact form only"
-    }
-  ],
-  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
-  "retry": [
+    },
     {
       "band": "Diamond Head",
       "slug": "diamond-head",
-      "added": "2026-12-30",
-      "why": "Both Adam Parsons addresses failed (old inbox dead Dec 29; his office says Dec 30 it does not represent Diamond Head). The band has never received a note. Find a DIFFERENT address the band itself publishes now (diamondheadofficial.com contact page, its official Facebook 'Contact' or a current label page); if diamondheadofficial.com still lists Adam Parsons, put the band in no_email instead. Never either Parsons address."
+      "checked": "2026-12-31",
+      "why": "diamondheadofficial.com/contact still lists Adam Parsons (adam@sirenmanagement.com) as management, so per the retry rule it goes here. Same page also lists label info@sl-music.net (Silver Lining, 2019 deal, likely stale) and booking agents; news says the band signed with Thrashville Management. Retry when the site or a current label page names a new contact."
     }
   ],
+  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
+  "retry": [],
   "blocked_retry": {
     "date": "2026-12-27",
     "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
@@ -737,7 +747,8 @@
     },
     "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use.",
     "note_2026-12-29": "Tried, no address found: Riffobia, Vader, Revocation, DevilDriver (Bandcamp forms only); Walls Of Blood, Cryptosis, Carnifex, The Halo Effect, Municipal Waste, Testament, Death Angel, Kreator, Fear Factory, Exodus, Sylosis, Ingested (no published address found by search). Pages the cloud fetcher refused (retry from a browser): whitechapelband.com, devildriver.com, www.benighted.fr, vader.pl, carnifexmetal.com, municipalwaste.net, thehaloeffect.band, teslatheband.com. Gorod: only its booking agent's own page lists dan@continentaltouring.us; confirm on the band's own pages before use. Iced Earth skipped (doubtful under No hate / guitarist's 2021 conviction; Heavy's call). Rock lane: Tesla, Autograph, Slaughter, Lita Ford, Halestorm tried, no published address (Lita Ford lists only agency websites).",
-    "note_2026-12-30": "Tried, not used: Allegaeon (only its booking agency's own page lists steph@continentaltouring.us; confirm on the band's pages first), Kittie (management j.mageau/r.hacken@culturewave.la only on the management company's page, and culturewave.la got Ladrones on Dec 28), Channel ZERO (hello@channel-zero.be is only the privacy contact; channel-zero.be/contact needs a browser), At the Gates and Between the Buried and Me (atthegates.se, betweentheburiedandme.com refused by the fetcher), Arch Enemy (archenemy.net contact pages error), Kerry King, Machine Head, TBDM (no address on site), Opeth (management Northern Music by website only), Sepultura (contact page error), Clutch (pro-rock.com unreachable). Skipped: Cradle of Filth (doubtful under Heavy's belief line; his call). Rock: Sleep Theory, Firehouse, Great White (greatwhiteband.com is for sale), Winger: no published address."
+    "note_2026-12-30": "Tried, not used: Allegaeon (only its booking agency's own page lists steph@continentaltouring.us; confirm on the band's pages first), Kittie (management j.mageau/r.hacken@culturewave.la only on the management company's page, and culturewave.la got Ladrones on Dec 28), Channel ZERO (hello@channel-zero.be is only the privacy contact; channel-zero.be/contact needs a browser), At the Gates and Between the Buried and Me (atthegates.se, betweentheburiedandme.com refused by the fetcher), Arch Enemy (archenemy.net contact pages error), Kerry King, Machine Head, TBDM (no address on site), Opeth (management Northern Music by website only), Sepultura (contact page error), Clutch (pro-rock.com unreachable). Skipped: Cradle of Filth (doubtful under Heavy's belief line; his call). Rock: Sleep Theory, Firehouse, Great White (greatwhiteband.com is for sale), Winger: no published address.",
+    "note_2026-12-31": "Tried, no address: Burn Eternal, Empty Shell Casing, Guilt Trip (Bandcamp form only), 200 Stab Wounds, Overgrown, New World Man, Vio-Lence, Melvins, Cannibal Corpse, Watchtower, Memoriam (site has no contact), Pestilence, Coroner (Bandcamp form; site lists only a merch wholesale address), Prong, Riot V, Walls of Jericho, Paleface Swiss, thrown, Sanctuary, Aborted (Nuclear Blast page has none), SikTh, Cro-Mags, Crypta, Destrage. Obscura: realmofobscura.com/contact/ still refused by the fetcher. Rock: BulletBoys, Molly Hatchet, Saliva no published address. ROCK LEAD READY: Krokus, krokusonline.com/contact lists management jan.bayati@bottomrow.com (Bottom Row; kriss.jakob@bottomrow.com got Mental Cruelty Dec 27, so send from Jan 3). Not sent Dec 31 because only 1 metal note went out (rock waits until 3 metal are out)."
   },
   "rock_lane": {
     "since": "2026-12-28",
