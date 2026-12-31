@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-31",
+  "scores": {
+   "us": {
+    "first_impression": 7,
+    "phone_readability": 8,
+    "artwork_personality": 7,
+    "spacing_polish": 8,
+    "speed_to_music_or_shows": 8,
+    "note": "Home, For bands, Overkill, Meshuggah, the Dec 30 Testament story and metal-shows at 390px and 1280px: no sideways scroll, no broken images or local 404s, no script errors (outside fonts and YouTube are blocked in this sandbox, so the title font fell back). axe WCAG 2.2 AA: only Label in Name (2.5.3) on the now-playing and Listen free / Play <band> buttons, fixed (radio.js v129); the footer logo flag is axe's experimental rule being strict and was left."
+   },
+   "competitors": "Looks not scored: no competitor page could be opened in a browser from this run. Metal Injection's page structure and Bandsintown's tracker help page were read as text only, for the idea, not for a score."
+  },
+  "gap": "Still not the look: 0 sign-up clicks in 7 days and 0 play taps from band pages, while band pages bring visitors.",
+  "changed": [
+   "Fix: Play buttons' spoken names match their on-screen words (WCAG 2.5.3), radio.js v129",
+   "Weekly link check: 2,287 pages and the JS-built links, nothing broken"
+  ],
+  "next": "Heavy's answer on the band-page alert idea; score competitors when a browser can reach them."
+ },
+ {
   "date": "2026-12-28",
   "scores": {
    "us": {
