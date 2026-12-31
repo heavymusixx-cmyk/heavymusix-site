@@ -57835,13 +57835,69 @@
  },
  "pain-of-truth": {
   "name": "Pain of Truth",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Long Island",
+  "region": "New York",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 29
+  "bio": "Pain of Truth came out of Long Island, New York in 2020, carrying the New York hardcore torch with a heavy, metal-sized punch. Michael Brian Smith barks the words while guitarists Nik Hansen and Ridge Rhine and bassist Zach Stachura lock into the grooves. Their 2023 debut album Not Through Blood earned Stereogum's Album of the Week and was stacked with guest spots from scene heroes, Terror's Scott Vogel among them. The self-titled follow-up hit in September 2026 on DAZE, produced by Will Putney, and 2027 takes them to Sonic Temple, Milwaukee Metal Fest, Download and Resurrection Fest. Two-step ready, start to finish: get in the pit.",
+  "songs": 29,
+  "country_checked": "2026-12-31",
+  "albums": [
+   {
+    "t": "Not Through Blood",
+    "y": 2023,
+    "rd": "2023-09-08",
+    "top": true,
+    "m_tried": "2026-12-31"
+   },
+   {
+    "t": "Pain of Truth",
+    "y": 2026,
+    "rd": "2026-09-25",
+    "m_tried": "2026-12-31"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-05-13",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple, Historic Crew Stadium (festival May 13-16, day not announced)",
+    "src": [
+     "https://blabbermouth.net/news/iron-maiden-blink-182-falling-in-reverse-and-korn-among-nearly-150-artists-confirmed-for-2027-sonic-temple-art-music-festival",
+     "https://loudwire.com/2027-sonic-temple-lineup/"
+    ]
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Milwaukee, WI",
+    "venue": "Milwaukee Metal Fest (The Rave/Eagles Club)",
+    "src": [
+     "https://therave.com/MetalFest",
+     "https://www.themetalverse.net/milwaukee-metal-fest-2027-lineup/"
+    ]
+   },
+   {
+    "d": "2027-06-09",
+    "city": "Donington Park, UK",
+    "venue": "Download Festival (festival Jun 9-13, day not announced)",
+    "src": [
+     "https://readdork.com/festivals/download/2027",
+     "https://www.timeout.com/uk/news/download-festival-2027-headliners-lineup-tickets-111326"
+    ]
+   },
+   {
+    "d": "2027-06-30",
+    "city": "Viveiro, Spain",
+    "venue": "Resurrection Fest (festival Jun 30-Jul 3, day not announced)",
+    "src": [
+     "https://www.lahiguera.net/musicalia/noticias/31743.html",
+     "https://www.dodmagazine.es/festivales/resurrection-fest/"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-31",
+  "official_tried": "2026-12-31"
  }
 }
