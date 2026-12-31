@@ -1,6 +1,33 @@
 [
  {
   "date": "2026-12-31",
+  "who": "posts auditor",
+  "change": "Kreator story (3:41 PM, Metal truth #5) went out to Bluesky only: its video was refused because the hook 'drummer' filled the whole 510 px first-second box and the 5% punch zoom pushed it 8 px past x 805. scripts/make_reel.py now wraps the hook inside 510/1.05 - 6 px; the Short was reposted by hand-started run (https://youtube.com/shorts/ydt02TL3yKg). New health check 9g4 flags any video slot posted with no YouTube Short.",
+  "reason": "Shorts are the main growth work; a silently refused clip lost a story Short (stories 900-2,270 views).",
+  "touches": "Only the first-second hook size (a little smaller on long words). Turned down: switching off the punch zoom (it is the scroll-stopper).",
+  "undo": "git revert the 'Posts auditor: Kreator Short refused' commit",
+  "check_on": "2027-01-07"
+ },
+ {
+  "date": "2026-12-31",
+  "who": "posts auditor",
+  "change": "Instagram Reel cover: the 4:5 story card used as cover failed the signed-out phone check on the Blue Medusa Reel (words cut left, right, top; logo missing, social/ig_preview.json). scripts/autopost.py now uses the Reel's own hook frame at 0.6 s (inside the phone-preview box) as the cover, saved as social/cards/<key>-cover.jpg.",
+  "reason": "Flawless on every platform before posting (Heavy, Dec 30). Heavy re-covers or deletes the Blue Medusa Reel by hand if he wants; robots can't edit Instagram.",
+  "touches": "Instagram Reels only. Turned down: no cover at all (the grid then picks its own frame).",
+  "undo": "git revert the 'Reel cover is the Reel's own hook frame' commit",
+  "check_on": "2027-01-02"
+ },
+ {
+  "date": "2026-12-31",
+  "who": "posts auditor",
+  "change": "One ask per post: scripts/social_plan.py no longer adds the email ask when the post's own site line already gives heavymusix.com/join, or the press-play ask when it already says press play / playlist; it asks for a share instead. Caught on Jan 5 'Bands, save this' (email address twice) and Jan 4 gym post (two play asks).",
+  "reason": "'One clear ask per touch, never a pile' (CLAUDE.md).",
+  "touches": "Closing line of about 6 posts a week; listen asks still in each post's own site line. Turned down: rewriting the queue posts one by one.",
+  "undo": "delete the four lines marked 'Posts auditor, Dec 31' in _ask_for",
+  "check_on": "2027-01-14"
+ },
+ {
+  "date": "2026-12-31",
   "change": "Story hunt: Jan 7 matinee (3:41 PM, third Short) plain ad 'Alkaloid: 5 songs. Free. Press play.' replaced by a checked Opeth story: in 1990 founder David Isberg brought in a 16-year-old Mikael Åkerfeldt on bass without telling the band, and the rest of them quit (social/queue.json). make_reel.fits() passes; no Opeth post in queue.json or posted.json; nearest same band none within 3 days.",
   "reason": "Ad Shorts get 32-291 views, story Shorts 900-1,600 (Dec 27-31: Meshuggah 1,000, Slayer 910, Iron Maiden 903). Decision test: true (Louder '25 Years Of Opeth' and Wikipedia 'Opeth'), good for the band (links its page), free.",
   "touches": "Only the Jan 7 matinee post; Alkaloid's ad simply doesn't run that day. Turned down: Jan 12 Anthrax ad (Anthrax already Jan 8 morning, so a story there breaks the 3-day rule).",
