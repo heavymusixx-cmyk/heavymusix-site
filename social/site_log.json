@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-30",
+  "change": "Fix: with the player open, the end of every page (footer 'Follow us', the last email box) could not scroll out from under it. The page now gets room at the bottom as tall as the player. Tested on iPhone SE, Pixel 7 and a computer: every footer Follow us and every email box can be tapped with the player open. Also email boxes on Have your say, Find a band and Arizona.",
+  "why": "Heavy: 'check every place to follow sign subscribe isn't having a issue like the player'",
+  "undo": "radio.js: remove the hmx-dockspace interval",
+  "touches": "every page, both sides; radio.js?v=128. Turned down: a smaller player (YouTube requires its player to be at least 200x200) and moving it to the top on phones (a look change, Heavy's call)"
+ },
+ {
+  "date": "2026-12-30",
   "by": "Auditor (every robot, night)",
   "changed": [
    "social/label_press.json: added the missing source for the Dec 30 DAZE Records press-list request (dazestyle.bandcamp.com/music, the label's own Bandcamp bio lists the address for distros and stores); clears the outreach_check PROBLEM",

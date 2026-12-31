@@ -2,6 +2,14 @@
  {
   "date": "2026-12-30",
   "by": "Claude, with Heavy live",
+  "what": "Email boxes on Have your say (after answering), Find a band and Arizona, the busy pages that had none. Wording matched to each page.",
+  "number": "join-sent/say, join-sent/findband, join-sent/arizona",
+  "check_on": "2027-01-13",
+  "undo": "remove the data-joinbox sections in have-your-say.html, bands.html, arizona.html"
+ },
+ {
+  "date": "2026-12-30",
+  "by": "Claude, with Heavy live",
   "what": "Email box on the news page (news.html had none, and it is one of the most opened pages): 'Don't miss a story: the week's biggest metal news and new tours, in one free email every Tuesday.' Under the story list.",
   "number": "join-sent/news",
   "check_on": "2027-01-13",
