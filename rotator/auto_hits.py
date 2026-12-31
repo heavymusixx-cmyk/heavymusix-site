@@ -55,7 +55,8 @@ REVIEW_MAX = 5
 HOLD = __import__("re").compile(r"satan|lucifer|anti-?christ|\b666\b|baphomet|blasphem|\bchrist\b|\bjesus\b|crucif|\bunholy\b|black mass|blasphem|godless|anti-?god|xenochrist|crosswhore|\bbaphomet\b", __import__("re").I)
 # Bands Heavy said yes to by name: their N most-played songs go straight onto the radio, first, all at once
 # (Heavy, Dec 26, 2026, on Trivium: "Add their best").
-HEAVY_OK = {"Trivium": 10}
+# Pain of Truth: Heavy, Dec 30, 2026, "No review for playlist just the normal rules checks" (he added "Stranded" himself).
+HEAVY_OK = {"Trivium": 10, "Pain of Truth": 5}
 with open(os.path.join(HERE, "not_here.json"), encoding="utf-8") as _fh:   # one block list for the radio and the site (Heavy, Dec 26, 2026)
     SKIP |= {norm(b) for b in json.load(_fh)["bands"]}
 

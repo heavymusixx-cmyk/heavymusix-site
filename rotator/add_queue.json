@@ -1978,18 +1978,10 @@
    "band": "Pain of Truth",
    "song": "Stranded",
    "src": "Heavy",
-   "why": "Heavy listened Dec 30, 2026 and likes the band",
+   "why": "Heavy listened Dec 30, 2026 and likes the band. Dec 30: no review needed, goes straight to the 24/7 playlist with the normal rules checks (auto_hits HEAVY_OK)",
    "videoId": "5TwhLKFGRfY",
    "date": "2026-12-30",
-   "status": "queued"
-  },
-  {
-   "band": "Pain of Truth",
-   "song": "Unforgiven",
-   "src": "Heavy",
-   "why": "Heavy likes the band (Dec 30, 2026); first single of the 2026 album",
-   "date": "2026-12-30",
-   "status": "queued"
+   "status": "already_there"
   },
   {
    "band": "Fit For A King",
