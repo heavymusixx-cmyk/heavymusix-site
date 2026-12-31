@@ -543,6 +543,11 @@ try:
     if _miss:
         problems.append(f"{len(_miss)} band page(s) miss tour dates our own news announced (run the HeavyMusix band bios task; "
                         "it fixes these first): " + " | ".join(m.split(" from the story")[0] for m in _miss[:8]))
+    # Shared-tour gaps (facts auditor, Dec 30, 2026: In Flames' and Trivium's pages lacked 2 of the 26 dates their
+    # support act's page had). Reported as a note with the count so it can be seen falling; the band bios task clears them.
+    _sg = next((l for l in _tc if l.startswith("SHARED-TOUR GAPS: ")), "")
+    if _sg:
+        notes.append(_sg.split(" (")[0] + " band-page dates another band on the same tour shows (tour_check.py CHECK lines)")
     _st = next((l for l in _tc if l.startswith("STALE: ")), "")
     _n = int(re.search(r"STALE: (\d+)", _st).group(1)) if _st else 0
     if _n > 30:

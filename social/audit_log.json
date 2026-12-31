@@ -2,6 +2,19 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2026-12-30",
+   "checked": 29,
+   "wrong": 2,
+   "fixed": 2,
+   "items": "5 news stories (Testament/Chuck Billy warm-up tape, In Flames spring 2027 tease, Bleeding Through re-check, Category 7 re-check, Hellsinki/Milwaukee re-check), 9 shows (High On Fire Showbox, Neurosis Wiltern, Rosetta Room Jan 2 and Jan 23, Tesseract Nile, Brutal Bash 3 Nile, Iron Maidens The 44, Polyphia Phoenix, Wolves in the Throne Room Nile), 5 band pages (Analepsy, Angel Witch, Angelus Apatrida, plus In Flames and Trivium tours), 3 festivals (Hellfest, Wacken Open Air, Full Metal Cruise), 2 merch venues (The Wiltern, Summit Music Hall), block list (no build warnings), 5 pages at 390/1280 (no overflow, broken images or dead links)",
+   "errors": [
+    "In Flames and Trivium pages: 24 of 26 spring 2027 tour dates (Riga May 5, Katowice May 7 missing)",
+    "In Flames page: Göteborg Brinner July 1, 2027 headline night missing though our Dec 26 story names it"
+   ],
+   "notes": "Brutal Bash 3 (Nile Theater, Jan 29) is on the venue's own calendar only; no second source found yet, kept as the venue's own listing of a local show; re-check next run. Rosetta Room Jan 2 confirmed by the venue plus Songkick; Songkick lists no Face The Martyr, the venue does.",
+   "gap_closed": "tour_check.py shared-tour CHECK lines + health check note with the count; CLAUDE.md: take the fullest tour list two sources confirm."
+  },
+  {
    "date": "2026-12-29",
    "checked": 31,
    "wrong": 3,

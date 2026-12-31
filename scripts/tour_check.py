@@ -132,10 +132,46 @@ def main():
                 missing.append(f"MISSING: {names[k]} (bands/{k}.html) shows no date on {d} ({venue}, {city}), a show we list with "
                                f"them on the bill; tour last checked {bands[k].get('tour_checked', 'never')}. Add the date (and check the "
                                f"rest of that tour), or if the band truly isn't on it, add it to show/tour_check_ok.json")
+    # Bands on one shared tour must show the same dates (facts auditor, Dec 30, 2026: Paleface Swiss's page had all 26
+    # dates of the In Flames and Trivium spring 2027 run, but both headliners' pages stopped at 24, copied from a
+    # label page that left off Riga and Katowice). Two pages sharing 8+ dates (same day, same city) are one tour: a date
+    # one of them has inside that run (up to a week after its last shared date), from a source that also backs its shared
+    # dates, that the other lacks is printed as a CHECK line.
+    # A band truly not on that date goes in show/tour_check_ok.json as {"story": "cotour <date> <city>", "band": key}.
+    def city0(c):
+        return (c or "").split(",")[0].strip().lower()
+    tours = {k: {(t.get("d", ""), city0(t.get("city"))) for t in (bands[k].get("tour") or []) if t.get("d", "") >= today.isoformat()}
+             for k in pages}
+    srcs = {k: {(t.get("d", ""), city0(t.get("city"))): set(t.get("src") or []) for t in (bands[k].get("tour") or [])} for k in pages}
+    keys = [k for k in pages if len(tours[k]) >= 8]
+    cotour = []   # printed as CHECK lines (not a failure yet): many are support acts on only part of a run
+    for i, a in enumerate(keys):
+        for b in keys[i + 1:]:
+            shared = tours[a] & tours[b]
+            if len(shared) < 8:
+                continue
+            lo = min(d for d, _ in shared)
+            hi = (datetime.date.fromisoformat(max(d for d, _ in shared)) + datetime.timedelta(days=7)).isoformat()
+            for x, y in ((a, b), (b, a)):
+                ydays = {d for d, _ in tours[y]}
+                # Only a date from the same announcement as the shared run on x's own page (a source in common), so a
+                # support act's separate headline shows don't count as the other band's.
+                run_src = set().union(*(srcs[x].get(sd, set()) for sd in shared))
+                for d, c in sorted(tours[x] - tours[y]):
+                    if not (srcs[x].get((d, c), set()) & run_src):
+                        continue
+                    if lo <= d <= hi and d not in ydays and (f"cotour {d} {c}"[:60], y) not in ok:
+                        cotour.append(f"CHECK: {names[y]} (bands/{y}.html) shows no date on {d} ({c}) although "
+                                       f"{names[x]}'s page has it inside the {len(shared)} dates the two bands share; "
+                                       f"check the full tour announcement and add it, or if {names[y]} truly isn't on it, add "
+                                       f"it to show/tour_check_ok.json")
     stale = sorted(k for k in pages if bands[k].get("bio") and
                    (today - datetime.date.fromisoformat(bands[k].get("tour_checked") or "2000-01-01")).days > 14)
     for m in sorted(set(missing)):
         print(m)
+    for m in sorted(set(cotour)):
+        print(m)
+    print(f"SHARED-TOUR GAPS: {len(set(cotour))} (CHECK lines; the band-pages task clears them, newest tour news first)")
     print(f"STALE: {len(stale)} of {len(pages)} band pages have tour dates last checked more than 14 days ago"
           + (": " + ", ".join(stale[:25]) + (" ..." if len(stale) > 25 else "") if stale else ""))
     return 1 if missing else 0
