@@ -1,1331 +1,1338 @@
 [
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Morning check: the health check's spam guard (9b3) flagged Necrot's planned Band of the Week posts (Jan 4 and Jan 6 matinee) as the same band twice within 2 days. Those five posts are the Band of the Week Heavy approved, so two Band of the Week posts no longer clash with each other; a Band of the Week post next to any other post on the same band is still flagged."
-    ],
-    "why": "False alarm kept the health issue open; the queue itself was right.",
-    "touches": "Only scripts/health_check.py 9b3; no posts moved. Turned down: moving a Necrot post, which would break the approved Mon/Wed/Thu/Fri/Sun week.",
-    "undo": "Remove the two '(botw)' lines in scripts/health_check.py 9b3."
-  },
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Facts auditor: In Flames' and Trivium's band pages showed 24 of the 26 dates of their spring 2027 European arena tour; added Riga (Xiaomi Arena, May 5) and Katowice (Spodek, May 7), confirmed on Blabbermouth, Metal Injection and The Metallist (Paleface Swiss's page already had them).",
-      "Facts auditor: In Flames' page lacked its Göteborg Brinner headline night (July 1, 2027, Frihamnen) that our Dec 26 story names; added, confirmed on goteborg.com and Metal Injection.",
-      "Gap closed: scripts/tour_check.py now compares bands that share 8+ dates of one run and prints a CHECK line for any date one has and the other lacks (from the same announcement); health check notes the count (93 tonight, many support acts on part of a run, for the band-bios task to clear). CLAUDE.md 'Support acts get their dates too': take the fullest list two sources confirm."
-    ],
-    "why": "Our own Dec 26 In Flames story says 26 dates; the pages had been filled from a label page that lists 24. Touches: bands/in-flames.html, bands/trivium.html, Riga, Katowice and Gothenburg city pages, rock side (Trivium is a crossover band). Turned down: making the new shared-tour check a failure right away, because 93 lines at once would turn the health check red for gaps that are partly support acts not on every date.",
-    "undo": "git revert this commit (the dates come off; the CHECK lines and the CLAUDE.md sentence go)"
-  },
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Rule: phone notes about errors go to Heavy only when he has to act, or something is down and we could not fix it. Fixed errors are logged and go in Sunday's report. Covers every task."
-    ],
-    "why": "Heavy, Dec 30: error notes were confusing because most were already fixed. Touches: the last step of every task that reports fixes. Turned down: switching phone notes off, because he would miss the ones that need him.",
-    "undo": "Remove the 'Phone notes about errors' line in CLAUDE.md"
-  },
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Auditor (12:26 PM): the rock playlist robot's 6:17 AM start had not come by 12:30 PM (GitHub skipped or delayed it; Dec 29's came 7.5 hours late), and the last run had left AC/DC, Def Leppard and Scorpions closer than 8 songs. Started it by hand: 13 added, 2 removed, spacing fixed, 198 songs all lyrics-ok. rock-playlist.yml now has a backup start at 11:47 AM Arizona that does nothing if the morning run already ran that day.",
-      "Auditor: Enforced (Band of the Week Jan 18) got its first band note Dec 30 because the band-notes task reads band_notes.json, not band_of_week.json. band_notes.json now has 'reserved' (the 4 Band of the Week bands and Jinjer, each with 'until'), CLAUDE.md's band-notes line says to skip them, and scripts/outreach_check.py flags a Band of the Week band missing from 'reserved'.",
-      "Auditor: outreach_check.py turned two already-owned mistakes (Night Ranger's PR address, logged 'MISTAKE'; Enforced's early note, logged in early_note) into permanent PROBLEM lines that would keep the health check red forever; they now show as NOTE lines, new repeats still raise a PROBLEM."
-    ],
-    "why": "A robot that never started, and a reservation kept in a file the sending task never reads. Touches: the rock robot's schedule (one extra start, guarded), the band-notes skip list, the outreach check. Turned down: adding rock-playlist to the robot-check task's watch list (that is a task prompt change, listed for Heavy instead).",
-    "undo": "Remove the second cron and the 'Once a day' step in .github/workflows/rock-playlist.yml; delete 'reserved' and the RESERVED sentence in social/band_notes.json and the CLAUDE.md sentence; revert scripts/outreach_check.py."
-  },
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Dillinger Escape Plan's band page no longer links dillingerescapeplan.org: the domain now runs a recording-studio and online-casino site, not the band's. Took 'official' and 'official_ok' out of show/bands.json and rebuilt the page."
-    ],
-    "why": "Found while looking for band contacts. Dead or hijacked outside link on a band page = broken. Touches: one band page only. Turned down: linking the band's Bandcamp instead, until a band-owned address is confirmed on two sources. Undo: put the two fields back."
-  },
-  {
-    "date": "2026-12-30",
-    "changed": [
-      "Second look: Jan 2 Venom post swapped for a Napalm Death one; Dublin (Jan 26) and Manchester (Jan 30) show one venue for Whitechapel, Sylosis and 200 Stab Wounds; places only written down no longer count as the day's new place; Diamond Head's two opposite orders settled; health check catches queued posts that name a song Heavy took off."
-    ],
-    "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: one queued post, two city pages, two band pages, health report (it now says no new place since Dec 26). Turned down: a second video ending for Threads, Bluesky and Discord. Not reviewed: the rock playlist spacing fix (1454ef48), whose robot has not run since. For the facts auditor: Lamb of God's Feb 7 (AFAS Arena) and Jan 26 (PSD Arena) venues differ from Five Finger Death Punch's for the same tour.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Auditor (11:26 PM): band-note bounces were never counted, so CLAUDE.md's 'more than 2 bounces in a week = back to 4 a day' could not trigger by itself. scripts/outreach_check.py now counts real bounces in 7 days (a PROBLEM at 3, shown in the health check); dead-inbox auto-replies are listed but not counted. Now: 2 real (Symphony X Dec 28, Nile Dec 29) plus Diamond Head's auto-reply, so the pace stays at 8. Tested against the real files and with a made-up third bounce.",
-      "Auditor: Dec 29 had no new place in social/places.json (the growth task's own prompt never names the file). Added one checked free place (metal starter packs on Bluesky, status next) and a CLAUDE.md line naming the growth task as owner of the place-a-day log.",
-      "Auditor: checked, nothing to fix: all 40 enabled scheduled tasks last ran SUCCEEDED; no GitHub workflow failed in 26 hours; all 6 slots posted Dec 29 on the right platforms; rock video out Dec 29; 0 radio songs without a lyrics check; tour_check 0 MISSING, 0 stale; build clean; radio test passes; home and band page fine at 390 and 1280; no past, duplicate or aggregator-only world shows; launch-gate pages off main; 6 new Instagram handles confirmed Dec 29; next 7 days of posts pass the spam guard. The rock playlist's 'same band closer than 8 songs' was already fixed in code at 3:52 PM (repair swaps); tested offline (11 clashes to 0 in 6 swaps, 12 s); the 6:17 AM run is its first live test.",
-      "Growth playbook: one line on Shorts length (under 15 s often skipped, 30-45 s best) as a test for the growth task."
-    ],
-    "why": "Auditor run, Dec 29 night. Decision test: checks and logs only, no cost, no design change.",
-    "undo": "Revert the auditor commit; the bounce check is the block marked 'Band-note bounce rate' in scripts/outreach_check.py."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Facts auditor fixed 3 errors: Bleeding Through story said 'Christmas Day post' (sources say only a holiday post, Metal Injection Dec 28) and implied Doc Coyle still fills in (he played the Dec 3-5 shows); aisagasu eye shadow bio claimed a Tokyo base, a sold-out WWW X show and a million-view video, none confirmed on two sources (rewritten to confirmed facts); Planet Desert Rock Weekend VII night 4 (Jan 31, Las Vegas) listed Carson, no longer on the official ticket page."
-    ],
-    "why": "Daily facts audit, 31 items checked. Gap closed: CLAUDE.md 'Only what the source says'. Touches: story text, one bio, one festival-night bill; no dates or links removed. Turned down: adding Faerie Ring to Jan 31 (one source only).",
-    "undo": "git revert the 'Facts auditor' commit of Dec 29"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Nothing broken today (caretaker 3:37 PM run): build clean with no warnings; 9 pages checked at 390px and 1280px (home, shows, Phoenix, Testament, news, search, For bands, festivals, rock home) with no sideways scrolling, no broken images, no page errors; side test 2,096 pages all good; no past shows listed; no stale tour checks.",
-      "Design idea saved: email box on newsletter.html is started (7 in 2 days) but never sent."
-    ],
-    "why": "Daily caretaker. Dec 28: 25 visitors, 1 listener, 1 play tap, 0 sign-up clicks. Weakest step: joining the email (people start typing, nobody presses Join). Touches: nothing on the site. Turned down: changing the sign-up box (design freeze; saved for Heavy).",
-    "undo": "Nothing to undo (log and idea only)"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "Rule: no new projects until Jan 31, 2027 (fans, first unsigned bands, legal basics only); show data collection keeps running.",
-    "why": "Heavy said yes on Dec 29. Views doubled since Dec 26 but YouTube subscribers stayed at 13 and there are 0 real email fans. Touches: every task that adds features. Turned down: pausing the data work (Heavy wants it kept).",
-    "undo": "Remove the NO NEW PROJECTS line in CLAUDE.md"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "\"Remove songs now\" has its own waiting line and waits for a running reshuffle.",
-    "why": "Heavy took Venom 'Welcome to Hell' and Kerry King 'Where I Reign' off at 1:22 PM, but both removal runs were cancelled by page rebuilds waiting in the same line. Touches: only that workflow. Turned down: moving page rebuilds out of the shared line (they write the same pages as other robots). Same weak spot remains for other site-robots jobs: a waiting one can be bumped by a newer one, and their next scheduled run makes it good.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Every show and festival's Google event data now carries a short description and a picture (2,692 events on band pages, city pages, Arizona tours and festival pages)."
-    ],
-    "why": "Google Search Console emailed Dec 29: Events missing \"description\" and \"image\" (non-critical, but they help shows appear in Search). Caretaker. Touches: hidden search data only, nothing visitors see. Turned down: a band photo per event (no licensed photos), so the site's default share picture is used.",
-    "undo": "Remove the \"image\" and \"description\" lines from tour_event() in scripts/build_pages.py and from the festival event in scripts/festivals_part.py, then rebuild."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "The band called \"Release\" is now Inception (Brazil), album Corpus Hermeticum, 2024. Kept apart from the Norwegian INCEPTION.",
-      "Five INCEPTION (Norway) songs now show Plead for Mercy, 2025 (one said 2015).",
-      "Its lyrics check was cleared, because it was passed without knowing the band; the lyrics check task does it again."
-    ],
-    "why": "Heavy, Dec 29: did not know the band, so Claude traced it. Sources: YouTube Music, Deezer, Apple Music, Underground Extremo review; Bandcamp and Metal Archives for Norway. Touches: band page address, A-Z list. Turned down: putting it on the Norwegian band page.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Health check flags a radio song with no lyrics check the day after it was added (was after 2 days).",
-      "CLAUDE.md: a lyrics check run must count what is left before it says all fine.",
-      "Diamond Head's manager's new address saved for follow-ups.",
-      "YouTube agent skill reviewed, not installed (growth_playbook.md)."
-    ],
-    "why": "Heavy, Dec 29: \"Fix what needs to be fixed\". The 11:37 AM lyrics run saved nothing while 59 songs waited. Touches: health report, lyrics check task, band notes. Turned down: starting the lyrics check task by hand (needs Heavy to ask for it).",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Auditor: the health check called 59 songs that joined the radio this morning (Pantera, Black Sabbath, Ozzy hits) 'on the radio for over 2 days with no lyrics check'. Songs newer than the playlist snapshot now count as new (a note, due within 2 days) instead of a false alarm.",
-      "Auditor: the 4 'retry' bands (Nuclear Remains, Konvent, Chained Saint, Justifications), each searched again since Dec 25 with no band, label, management or booking address, moved to 'no_email' (retried after 60 days). The band-notes shortfall alarm now measures against the 150 bands still unwritten, not only 'retry', so a short day is caught even when 'retry' is empty.",
-      "Auditor: one line in growth_playbook.md 'This week' from YouTube's Shorts guide for artists (skip #shorts, 2-3 relevant hashtags)."
-    ],
-    "why": "Every-robot audit, Dec 29 midday. Touches: health report wording, outreach_check notes, band-notes task's list. Turned down: guessing the band of 'Transmuted into Gold' (the scout feed's own key says 'Inception', but several bands share that name and none was confirmed: still Heavy's call per fix_reviews.json); rerunning the lyrics check now (auto mode refused firing the task; its 8:37 PM run covers the 59 songs).",
-    "undo": "git revert this commit (no_email entries can be moved back to 'retry' by hand)"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Second look: Firewind in Denver (Mar 2) is back on the shows list; fan questions no longer repeat within a week; the Testament numbers post counts the whole tour (56 shows in 89 days); the Jan 6 radio post no longer knocks classic rock; named club rooms stay separate shows; two health check lines corrected."
-    ],
-    "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: Denver page, post plan from Jan 5, health report. Turned down: guessing the band behind 'Transmuted into Gold'.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "City calendar shows metal and rock together: 173 rock shows added from the rock side's checked list (1,555 in all), each marked Rock, with a Metal only choice. It is the only page that mixes the two; metal and rock pages, counts and the metal shows report are unchanged.",
-    "why": "Heavy, Dec 29, 2026: \"it works better to see all shows to plan better\". A club plans around both crowds. Turned down: every kind of music, because we don't collect it.",
-    "undo": "Revert this commit (scripts/calendar_part.py, scripts/build_pages.py)."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "City calendar: every month now lists who is playing, the night, the club and the city right under it. Tapping a night narrows the list to that night; a month with more than 10 shows starts with 8 and a 'Show all' button.",
-    "why": "Heavy, Dec 29, 2026: \"It just says how many shows?\" The bands were hidden behind a tap.",
-    "undo": "Revert this commit (scripts/calendar_part.py)."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "City calendar: the city box is now the site's type-to-search box with the drop-down (same one as Your city on the shows page), plus a 'Request it' link for a city that isn't there.",
-    "why": "Heavy, Dec 29, 2026: \"typing and dropdown is better like we do on site\". Still a sample: noindex and unlinked.",
-    "undo": "Revert this commit (scripts/calendar_part.py)."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": "Four more double listings folded into one show (accents: Zenith/Zénith, Düsseldorf/Dusseldorf; and half-listings linked only by the full bill): 1,386 to 1,382 shows, no band lost. The health check now flags any band listed twice in a city on one night. The band pages task re-checks 25 bands every run instead of stopping when nothing is overdue.",
-    "why": "The show count has to be true before anyone can rely on it.",
-    "undo": "Revert this commit (scripts/world_shows_part.py, CLAUDE.md)."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "City shows no longer count one show twice: scripts/world_shows_part.py joins rows for the same city and night when the club is the same under two spellings or a band is on both. 1,408 shows became 1,386; no band lost a date."
-    ],
-    "why": "Found while checking our numbers before publishing any. Side effect: the shows total drops a little on the shows report and city pages.",
-    "number": "double-counted shows: 22 to 0 found",
-    "check_on": "2027-01-05",
-    "undo": "Revert this commit's change to scripts/world_shows_part.py."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Data gaps: show/capacity_queue.json (110 venues, Arizona first) and a CLAUDE.md rule giving the nightly world-shows task a nightly share of club sizes, age limits and source links. No page changed."
-    ],
-    "why": "Heavy: 'We should compete. I'm not afraid'. Turned down: chasing more bands and shows, since the big databases can't be beaten on size.",
-    "number": "club sizes tried (0 today, goal 100) and source links on upcoming tour dates (65% today, goal 90%)",
-    "check_on": "2027-01-12",
-    "undo": "Remove the CLAUDE.md bullet and show/capacity_queue.json."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Quarterly touring trends report: show/trend_panel.json (239 bands, frozen), scripts/quarter_stats.py, show/removed_shows.json (why a date came off). Rules in CLAUDE.md. No page changed."
-    ],
-    "why": "Heavy: 'let's build data for real good trends quarterly report'. Turned down: counting every band, because adding bands would look like growth.",
-    "number": "share of dates with a source link (63% of Jan-June 2027 dates today); first report April 4, 2027",
-    "check_on": "2027-04-04",
-    "undo": "revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "metal-calendar.html (sample, unlinked, noindex): pick any city, see which nights already have a metal show on our list. scripts/calendar_part.py, scripts/city_geo.py (weekly).",
-      "have-your-say.html: people who work in metal now also get 'What eats most of your time?', before the Jan 5 invitations."
-    ],
-    "why": "Heavy: 'Best idea go', 'Why just local?'. Top need in our business research (clubs compete with whatever went on sale last week). Privacy page read again: its Have your say line already covers the new question.",
-    "number": "answers to say/<role>/time by Jan 31; calendar opens once it is linked",
-    "check_on": "2027-01-31",
-    "undo": "revert this commit"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "scripts/data_archive.py: rebuilds the history of every show, festival and venue we ever listed (from Nov 15, 2026) out of git. Writes nothing in the repo."
-    ],
-    "why": "Heavy: 'Yes' to a weekly saved copy of our own tour, festival and venue data. The site only keeps what is ahead; trends need the past.",
-    "undo": "delete the script"
-  },
-  {
-    "date": "2026-12-29",
-    "why": "Heavy asked which playlist gets the most listening time; both sides were counted in one pile. Touches: visitor stats and scorecard only, no look change. Turned down: guessing from page visits.",
-    "undo": "revert this commit",
-    "what": "Listening is now counted for metal and rock separately (radio.js v121: side-start, side-5min), and the rock playlist's YouTube views are read beside the metal one. New weekly robot 'Band numbers' saves public Spotify numbers for our bands (social/band_numbers.json).",
-    "number": "metal_listening_hours vs rock_listening_hours in visitors.json; first full comparison Jan 5, 2027",
-    "check_on": "2027-01-05"
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Email reports to Heavy are back on, all of them (CLAUDE.md, email template note, three task instructions)."
-    ],
-    "why": "Heavy: 'Keep email', 'All email it stays'.",
-    "undo": "git revert this commit and take the email step out of the tasks."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Email reports to Heavy are off except the Sunday end-of-week report (CLAUDE.md, email template note, task instructions). Urgent items come as a short phone alert."
-    ],
-    "why": "Heavy: 'Remove all other email reports'.",
-    "undo": "git revert this commit and put the email step back in the tasks."
-  },
-  {
-    "date": "2026-12-29",
-    "changed": [
-      "Three news stories whose headlines changed on Dec 28 had dead old links; the old addresses now forward to the stories.",
-      "scripts/build_pages.py forwards any story whose headline changes, by itself (news/moved.json); scripts/side_test.py skips forwarding pages.",
-      "New second look on every fix (social/fix_reviews.json), one end-of-week report instead of daily auditor notes, cancelled runs count as failures (CLAUDE.md)."
-    ],
-    "why": "Heavy: 'Is anyone auditing the error decisions Bot fixes?', then 'Yes. No need to see every report just a final review report and stats'.",
-    "undo": "git revert this commit; turn off the second look and end-of-week report tasks."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Auditor: health check 9 no longer reports a failed robot whose workflow file was since removed (the one-off 'Rock confirmation email' test, deleted in 40ac96f after Brevo refused the key, kept the site's Problems list red)",
-      "Auditor: Instagram handle confirmations are now logged per run in social/follow_list.json 'confirmed'/'tried' (Dec 28 backfilled: Kreator, DIO confirmed; Vader, Mastodon, Job For A Cowboy, Forbidden tried) and health check 9e1d flags a run under the 5-a-run rule; CLAUDE.md line added"
-    ],
-    "why": "The Dec 28 follow-list run confirmed 2 new handles (rule: 5) and sent 16 of 20 follows, and no check caught it; a removed test workflow kept crying wolf. Decision test: no cost, keeps Collab invites growing (the growth plan's bottleneck).",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Outreach covers rock too, metal always first: band emails up to 8 a day (6+ metal, 2 rock), festivals up to 4 a day with follow-ups, labels and press lists up to 3 a weekday (own task), rock venues cleared"
-    ],
-    "why": "Heavy: 'Make sure we are for both rock and especially metal', 'Metal is always first it's my love', 'So up the festival and stay with them', 'Yes on your answers'",
-    "undo": "Turn off the labels task; put the old limits back in CLAUDE.md, social/media_outreach.json and scripts/outreach_check.py"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "New nightly check (scripts/legal_check.py): anything the site newly collects or any new outside service must be matched against the privacy page and terms.",
-      "Privacy page now says forms on the site are delivered by an outside form service (it was missing)."
-    ],
-    "why": "Heavy: 'Good catch something to audit and review as we build'.",
-    "undo": "Remove the legal_check block in scripts/health_check.py."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "The daily rock video also goes to Instagram, Facebook, Threads, Bluesky and Discord on the one HeavyMusix account, marked ROCK.",
-      "Privacy page and terms: now cover both email lists (metal and rock), say city and country are optional, and describe the sign-up boxes as they work today."
-    ],
-    "why": "Heavy: 'One so everyone knows'. The privacy page still described one metal list and an older sign-up form.",
-    "undo": "rock-short.yml: remove the autopost.py rock step; git revert for the pages."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Rock YouTube channel: one new Short every day, never repeated (scripts/rock_short.py, rock-short.yml, 3:07 PM Arizona): rock news, tours, shows by city, mixes. First one Dec 29. The health check watches it.",
-      "Moved the Dio post to Dec 30 so Black Sabbath doesn't lead two posts on Dec 29."
-    ],
-    "why": "Heavy: 'What about postings for Rock?', 'make new videos not repeating'.",
-    "undo": "Disable rock-short.yml."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Rock side now has its own email: own Brevo list (HeavyMusix Rock Fans) and form, email box on home, stories, bands, shows and the header panel, own /rock/newsletter.html, and its own Tuesday email (scripts/fan_email.py --rock).",
-      "After a fan taps confirm in the email, both sides now say 'You're in. Welcome to the family.' (it used to show the plain home page).",
-      "Rock news and rock band pages now carry the search labels Google and Bing read (NewsArticle, MusicGroup, breadcrumbs), like metal.",
-      "Robots: daily check that both email forms take sign-ups and are not the same list; nightly test fills every email box on both sides, checks the welcome message and the search labels."
-    ],
-    "why": "Heavy: 'Check both rock and metal and fix if not working right', 'you have bots and auditors on it'.",
-    "undo": "git revert this commit; the rock list stays in Brevo."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "The one-field email box now sits right on the metal home page and on every built page (stories, bands, history) instead of a button to another page.",
-      "Black Betty kept on the rock playlist (Heavy)."
-    ],
-    "why": "Almost nobody tried to sign up because the box was one page away. The Dec 27 '3 started, 0 finished' most likely came from our own counter counting arrivals.",
-    "undo": "index.html: put back the Sign up free button; build_pages.py: put back the FANMAIL button; radio.js: remove joinBoxes()."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "/rock/ is now the full twin of the metal side: home, shows by city (club info, ages, directions, My shows), festivals, news, bands A-Z with band pages, search, menu, About, Get heard, player and pop-out. Built by scripts/rock_site.py from the metal files with rock data.",
-      "173 rock arena, stadium and Sphere dates added (Def Leppard, Foo Fighters, Bon Jovi, Rush, Creed and Shinedown, Lynyrd Skynyrd and Foreigner), two sources each.",
-      "Band form asks Metal, Rock or Both.",
-      "scripts/side_test.py: total link and file review of both sides, daily. Found and fixed a dead link on the metal About page."
-    ],
-    "why": "Heavy: \"exactly the same, same process. Its just different music\", \"big arenas\", \"forms may need to be updated for Metal or Rock\", \"flawless for Rock and Metal\".",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "rock.html: mood mixes (Road trip, Workout, Party, 80s glam, Grunge and 90s, 2000s to now; Power ballads shows once 8 are on the playlist). Lists in social/rock_moods.json.",
-      "Now-playing scroll on computers rotates news, upcoming shows and our own promos for Metal and Rock."
-    ],
-    "why": "Heavy: \"add more playlist for Metal or Rock like you did work out, or driving ... More choices\", \"Add more to computer scroll ... like a rotation\".",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "rock.html (new, built by scripts/rock_part.py every rebuild): HeavyMusix Rock page with the 24/7 hard rock playlist, its own player and song scroll, rock and crossover shows and news.",
-      "Metal | Rock switch on the first line of every page (the design Heavy approved Dec 28).",
-      "Now-playing scroll on computers also shows the top metal story and today's metal shows (show/scroll.json).",
-      "All of it follows the 11 skins."
-    ],
-    "why": "Heavy: \"Like to see if we can add Metal and Rock so people know we offer both\", \"even cross over\", \"should we add anything more\", \"Should work for all the skins\". The rock playlist and YouTube channel are live, which the switch waited for.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "show/bands.json: After The Burial's six 2027 festival dates named days no festival has announced; now each festival's first day with 'festival <dates>, day not announced' and two sources (band calendar listing + festival lineup).",
-      "show/bands.json: Alkaloid bio no longer says 'from Bavaria' (only 'Germany', founded 2013, is confirmed by label and band); Aggression bio no longer presents the Viocracy-era lineup as the current one.",
-      "news.js: three headlines (Cannibal Corpse fall tour, Hellsinki first wave, Metal & Beer Fest Philly) no longer name blocked bands; old story pages removed (their URLs change with the title).",
-      "scripts/health_check.py 9e1c (festival days) and 9e1 (blocked names in news headlines); build_pages.py warns on a blocked name anywhere in a headline; CLAUDE.md line."
-    ],
-    "why": "Facts auditor: CLAUDE.md 'We say only what's true' and the block list.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "radio.js, style.css: the now-playing song bar always moves now; it sat still on wide computer screens because short song names fit without moving.",
-      "doors.js: the opening is shorter: logo hold 0.7 s (was 1.5), push at 1.5x speed (about 2 s, was 2.6)."
-    ],
-    "why": "Heavy: \"Scroll ... its just a stagnet\" and \"opening page too is too long for the dude opening through the wall or door\".",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "history.js: today's 'This day in metal' moments for Jimmy \"The Rev\" Sullivan (Avenged Sevenfold) and Alexi Laiho (Children of Bodom) linked 'Listen on HeavyMusix Radio' to band pages that don't exist (neither band is on the radio). The moments stay; the dead link is gone (band: \"\").",
-      "scripts/health_check.py 4b: flags any history.js band link whose bands/<slug>.html doesn't exist, so it can't happen silently again.",
-      "scripts/world_shows_part.py: one show listed twice when a tour date wrote the club as 'Arizona Financial Theatre (with Polyphia)' (Phoenix, Feb 5: Ladrones alone and Polyphia, Ladrones, RJ Pasin). A '(with ...)' note no longer splits a show, and when two rows of the same show merge, a band missing from the bill is added instead of dropped (Lima: Slipknot, Hatebreed). Count is now 1,407 real shows (was 1,449 with doubles); 9 city pages fell under the 3-show minimum and go away (old links fall to metal-shows.html through 404.html)."
-    ],
-    "why": "Broken link and double-counted shows on the home page and city pages; 'We say only what's true'. No look change.",
-    "undo": "git revert this commit (history.js, scripts/health_check.py, scripts/world_shows_part.py) and rebuild"
-  },
-  {
-    "date": "2026-12-28",
-    "change": "New: metal-shows-report.html (busiest cities, countries, venues, touring bands, shows by month, all-ages share), built daily from the shows we already list, linked from metal-shows.html; a monthly snapshot in show/shows_report.json gives 'up N since last month'. Shop page: an anonymous 'I want a HeavyMusix shirt' tap (counted as shirt_want in visitors.json, once per device) and the email box for the shop opening. Scorecard: money_milestones (YouTube entry and full tier progress, email fans toward 1,000).",
-    "why": "Heavy, Dec 28, 2026: 'Yes' to the milestone tracker, monthly shows report and shirt demand count. Uses existing data, no new personal data, current look.",
-    "number": "shirt_want before the February shirt launch; links and quotes to the report; email joins from shop",
-    "check": "2027-01-28",
-    "undo": "remove the shows_report_part.py exec line in build_pages.py and the line in world_shows_part.py; git revert the shop.html change"
-  },
-  {
-    "date": "2026-12-28",
-    "change": "Get heard page: the 'Tell me when it opens' button sent bands to the fan email page (16 visits Dec 27, 0 sign-ups, 3 started and quit). Now the email box sits right in the 'Submissions open soon' box (same one-box form and look), and the 'Tell us what your band needs' survey link moved up under it. Also removed the live-region role from that box, since it now holds a form.",
-    "why": "Heavy: 'Change update what needs to be done.' Passes the Decision test: no new data beyond the existing email list and privacy page, same Style C look (growth exception), helps bands and us.",
-    "number": "join-sent/submit and say/sent/band per week (were 0)",
-    "check": "2027-01-11",
-    "undo": "git revert this commit (submit.html)"
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Band pages: 'Next show: <date>, <city> · N dates' under the band's city, jumping to the tour dates (were about 2 phone screens down). Counted as next-show taps.",
-      "For bands: 'Tell me when it opens' now goes to newsletter.html#join (the sign-up page) instead of the general Join panel. Counted as submit-tellme.",
-      "newsletter.html: 'A taste of what you get' under the form: the 3 newest stories and today's band tip, live from news-latest.js and tips.js.",
-      "Fix: newsletter.html counted a 'join-start' whenever a /join link focused the email box for the visitor, so Dec 27's 3 'starts' were just arrivals, not abandoned sign-ups. It now counts only when someone types."
-    ],
-    "why": "Heavy, Dec 28, 2026: \"Fix and I like the ideas\" (the two design ideas saved that day). Numbers: next-show taps; join-sent/newsletter and submit-tellme; check Jan 11, 2027.",
-    "undo": "build_pages.py: remove next_html and id=\"tour\" and rebuild; style.css: remove the .nextshow lines (style.css?v=178); submit.html: put back the data-follow button; newsletter.html: remove the #taste section and its script, and change the join-start listener back to focusin."
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Design check: the radio player warmed up off screen (so the first tap plays at once) was hidden from screen readers but its buttons could still take keyboard focus (WCAG 2.2 AA failure on 5 of 6 pages checked). It is now 'inert' until the radio starts; no change to the look. radio.js v113; radio test passes."
-    ],
-    "why": "Accessibility fix (WCAG 2.4.7/4.1.2), design researcher 12:41 PM",
-    "undo": "In radio.js remove 'd.inert = true;' in buildDock and 'w.inert = false;' in withPlayer, bump radio.js?v="
-  },
-  {
-    "date": "2026-12-28",
-    "changed": [
-      "Auditor: 'No Hoard of Value' showed under a fake band 'Release' (YouTube placeholder channel); it is Jinjer's (Cloud Factory, 2014). Motorhead's 'The Game' showed as a band called 'WWE' with its own band page. scripts/show.py VIDEO_BAND now names the right band for both; bands/wwe.html is gone (Motorhead's page plays it).",
-      "Auditor: the word 'Release' in a Judas Priest story linked to the fake 'Release' band page; build_pages.py NOT_A_BAND keeps placeholder channel names out of story links.",
-      "Auditor: Symphony X band note bounced (mail@symphonyx.com dead); marked bounced and put in 'retry'; CLAUDE.md now tells the band-notes task to check for bounces before its run ends.",
-      "Auditor: Music News headlines robot skipped by GitHub since 08:52 UTC; started by hand."
-    ],
-    "why": "Every robot's work, 12:26 PM check",
-    "undo": "Remove VIDEO_BAND in scripts/show.py and NOT_A_BAND in scripts/build_pages.py, then rebuild; revert the band_notes.json bounce lines."
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Auditor (every robot's work, 11:26 PM)",
-    "changed": [
-      "Band pages: tour_check.py showed 6 MISSING dates. Testament +15 Meshuggah 'Forty-Year Anomaly' support dates (incl. Red Rocks, Oakland, Inglewood; Blabbermouth + Loudwire, support named for the whole trek; festivals left out). Synestia +26 August Burns Red spring 2027 dates (Blabbermouth + Metal Injection). Left to Suffer + May 9 The Van Buren, Phoenix (Metal Injection: on the whole Carnifex tour; Ticketmaster lists the show). Now 0 MISSING. Undo: revert this commit's show/bands.json.",
-      "shows.js: removed Nervosa, Rosetta Room, Mesa, Feb 2, 2027 (no src; only resale sites list it, not Live Nation's Rosetta Room page, and Nervosa's 2027 tour starts Feb 21 in the east). Added src to the May 9 Carnifex Van Buren show. Undo: restore the line.",
-      "Gaps closed: health check 9e1b now counts Arizona shows with no src and makes one within 30 days a problem (31 upcoming have none, soonest Feb 5: a note today); new 9d2 makes a day with no new place in social/places.json a problem (Dec 27 had none). CLAUDE.md: the band-bios '40 dates' cap never drops a date of a bill we list; the follow-list task confirms at least 5 NEW Instagram handles a run (Dec 27 run sent 20 already-confirmed ones, count stayed 19)."
-    ],
-    "why": "Auditor: our own pages must show every date of a bill we list, and every listed show must be confirmed.",
-    "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (11:xx PM)"
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Site manager (Heavy: \"Do now what you recommend\")",
-    "changed": [
-      "Email offer now leads with shows near you: the Join free box says 'Metal shows and big stories, every Tuesday. Free.', the email tile on built pages says 'Metal shows near you, every Tuesday', and newsletter.html's title, heading, lead and share text lead with adding your city. Words only, same look (growth exception). Number: sign-ups (0 in Dec 17-26). Check Jan 17, 2027. Undo: revert this commit's wording in radio.js, build_pages.py FANMAIL and newsletter.html.",
-      "City show pages: the Google description lists each band once (Phoenix showed Ladrones twice) and names up to 6 bands. scripts/world_shows_part.py.",
-      "YouTube Shorts about one band with upcoming checked dates now carry line two: 'Is <band> coming to your city? Next: <date>, <city>. All dates: <band page>' (scripts/yt_short.py next_show_line). Number: visitors from YouTube (30 in Dec 17-26). Check Jan 17, 2027. Undo: make next_show_line return ''.",
-      "Google check: our Phoenix shows page does not appear for 'heavymusix.com metal shows phoenix', so the gap is indexing, not titles (titles, sitemap, site verification, IndexNow and event data are all in place). Heavy's 5-minute Search Console check added to the Metal list."
-    ],
-    "why": "Decision test: true, free, words only; good for fans (their shows) and bands (their dates seen); aims at the weakest steps (site visits from Shorts, email sign-ups)."
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Facts auditor",
-    "changed": [
-      "200 Stab Wounds' band page showed 4 of 55 tour dates: added the whole Whitechapel European run (30 dates, Jan 22-Mar 2) and the Power Trip North American run (25 dates, incl. Apr 13 Mesa, Nile Theater), sources Blabbermouth, Metal Blade, Live Nation",
-      "18 more tour dates added to band pages from shows we already list with the band on the bill: Testament Apr 27 Phoenix, Coroner Mar 10 Mesa, Archspire May 4 Mesa, thrown and Guilt Trip Mar 28 Mesa plus their tour, Nuclear Remains Jan 29 Mesa, Synestia Apr 21 Winnipeg",
-      "Block list: King Diamond and Mercyful Fate added to rotator/not_here.json (Heavy blocked both on Dec 27); their Bloodstock and Leyendas del Rock rows left the shows pages; history moments about Dissection, Deicide and King Diamond removed (5 lines); Immolation taken out of the Doomstar Bookings roster line on band-kit.html",
-      "Show sources: TesseracT's Jan 22 Mesa date leaned on a resale site; now Live Nation plus the Nile's own calendar. Sources added to 6 Arizona shows that had none (Rosetta Room Jan 2, Brutal Bash 3, Nile/Coroner, Shadow of Intent, The Iron Maidens x2, from the band or venue)",
-      "Hellsinki story: 'Ensiferum' corrected to 'Ensiferum's Early Years with Jari Mäenpää' (what the festival booked)",
-      "New checks: scripts/tour_check.py now flags any band on the bill of a show we list whose page lacks that date (found 40); scripts/health_check.py 9e1 flags block-list names in history.js, agencies and queued posts, and 9e1b flags shows resting only on aggregator sites"
-    ],
-    "why": "Daily facts audit (Heavy, Dec 27, 2026: 'auditors on everything', 'Just fix it'). We say only what's true; the block list covers history and every list. Number: MISSING lines from tour_check.py, goal 0 every day",
-    "undo": "git revert this commit (each data change is in show/bands.json, shows.js, history.js, rotator/not_here.json, show/agencies.json, news.js)"
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Site manager",
-    "changed": [
-      "Have your say: six new choices under 'First, who are you?' (label, manager, booker or promoter, venue, DJ/radio/podcast, metal writer) open a section 'For people who work in metal' with five tick questions: what hurts, what's working, the one thing to change, what would help (up to three), where the business is going. Counted by role as say/<role>/... in visitors.json 'survey'",
-      "Yearly invitations set up: social/industry_survey.json (rules and log), CLAUDE.md line; the media outreach task sends up to 5 a weekday from Jan 5 to Jan 31, 2027"
-    ],
-    "why": "Heavy, Dec 27, 2026: 'Separately and yearly send the same to labels management bookers dj. Etc to learn and understand pain change works improvement to what works', then 'Go'. Number: answers per role, goal 25 each by Jan 31, 2027. Same look, ticks only, no names, no price or deal questions",
-    "undo": "delete the six role choices and the sy-ind section in have-your-say.html, and the CLAUDE.md line and social/industry_survey.json"
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Site manager",
-    "changed": [
-      "Have your say: new band question \"What's working for your band right now?\" (tick boxes: fans who come back, merch at shows, selling music straight to fans, a venue or promoter that treats us right, social media, other bands, radio/playlists/press, not much yet), right after the money question. Totals arrive as say/band/works/* in visitors.json \"survey\""
-    ],
-    "why": "Heavy, Dec 27, 2026: \"Yes what works. That's important\". The questionnaire only asked what's wrong; what already works tells us what to copy and build on. Same look, ticks only, no names",
-    "undo": "delete the \"What's working for your band\" fieldset in have-your-say.html"
-  },
-  {
-    "date": "2026-12-27",
-    "changed": [
-      "have-your-say.html: 3 new band questions (ticks only): what eats your band's time, what you'd pay someone fair to take off your plate (up to 3, with 'we'd rather learn it ourselves'), and a fair price range"
-    ],
-    "why": "Heavy asked (Dec 27, 2026) to add 'what costs you the most money or time, and what would you pay someone to fix' to the survey, so paid band offers are built on what bands say, not guesses (his value test: no rip-offs). Totals land in visitors.json survey as say/band/time|pay|price/*.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Site manager",
-    "changed": [
-      "Brought back band-kit.html (the Band Survival Kit page the weekly email and the email page link to) and have-your-say.html (the /say questionnaire). A site-wide player update on Dec 26 at 5:58 PM left both holding only the character \"2\", so for a day they showed a blank page. Restored from the version before, with today's header (Festivals link) and player version",
-      "New health check 2b: any page that is empty or wiped is flagged, so a bulk edit can't blank a page unnoticed again (scripts/health_check.py)"
-    ],
-    "why": "Found while checking the email page's promises: it sends fans to the Band Survival Kit, which was blank. Number: wiped pages, should be 0. Decision test: fixes broken pages, no design change",
-    "undo": "git revert this commit (not advised: it brings the blank pages back)"
-  },
-  {
-    "date": "2026-12-27",
-    "changed": [
-      "Playlist reshuffle: at most 100 YouTube changes a day (was 130), adds and removals included. Frees 1,500 of the 10,000 daily points (.github/workflows/playlist-rotator.yml)"
-    ],
-    "why": "The daily YouTube limit ran out on Dec 27: 25 song removals and the comment check were blocked. Number: days the limit runs out, should be 0. Check Jan 10, 2027; if it still runs out, prepare Google's quota extension form for Heavy. Cost: band spacing catches up more slowly",
-    "undo": "put 130 back in place of 100 in playlist-rotator.yml"
-  },
-  {
-    "date": "2026-12-27",
-    "by": "Auditor",
-    "changed": [
-      "Fan questions: the 1:41 PM and 8:41 PM questions no longer start from the same place (plan had 'Local legends' 3 days running, 'Opening track' 2 nights running); night promo offset 3 -> 6 so it never repeats the 11:41 AM promo 3 days later (scripts/social_plan.py)",
-      "Removed the Jan 3 Disturbed queue post: Disturbed is off the radio and has no page, so its 'Hear Disturbed free on HeavyMusix Radio' line and link were false (social/queue.json)",
-      "Radio Show and headlines robots now commit every page the build writes (bands-a-z, metal-shows, metal-festivals, world-shows.js, song share pages s/); the Radio Show took the King Diamond and Mercyful Fate pages down at 10 AM but left 6 links to them on bands-a-z and festival pages. Build pages also reruns when rotator/not_here.json changes",
-      "New health check 9b4: same post within 3 days, queued posts whose page is missing or whose band has no radio songs"
-    ],
-    "why": "Auditor run: half the day's posts (midday, matinee, night) were never in the preview robots use, so repeats went unseen; robots built pages they didn't commit",
-    "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (the Disturbed post is in git history if wanted back)"
-  },
-  {
-    "date": "2026-12-27",
-    "changed": [
-      "For bands and About: \"offensive, all welcome\" was no longer true under Heavy's music rule. Both pages now say what we welcome and what we don't play, in plain words"
-    ],
-    "why": "Heavy asked how we tell bands what we don't accept; bands should know before they send music",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-27",
-    "changed": [
-      "Mercyful Fate's song and band page are back on the site (Heavy: keep both). The site hid any song ever put on the removal list, even a cancelled removal; fixed in scripts/show.py",
-      "Gym playlist: 10 songs that left the radio swapped for 10 metal songs that are on it; the Dec 31 post no longer names Rammstein"
-    ],
-    "why": "Morning check",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "by": "Auditor (11:26 PM run)",
-    "changed": [
-      "Spam guard: Metallica was set to lead posts 12 hours apart (Lars Ulrich Dec 26 evening, Master of Puppets Dec 27 morning): Judas Priest's kitchen story moved up to Dec 27 morning, the Metallica post dropped",
-      "Anthrax led two posts a day apart (Metal Hammer song of 2026 on Dec 30 night, Scott Ian Dec 31): the Metal Hammer post moved to Jan 4 night",
-      "Dio's horns story (names Black Sabbath) sat a day before the Jan 2 Black Sabbath post: moved to Jan 6 afternoon",
-      "scripts/social_plan.py: the famous-band afternoon post now skips bands that led a post in the last 2 days (it had picked Metallica again for Dec 27)",
-      "scripts/health_check.py: new spam guard raises a problem when one famous band leads two posts within 2 days in the next week (tested against the real queue: caught the Metallica clash, clean after the fix)",
-      "Meshuggah's three Nordic Aug 2027 dates (our Dec 8 story) are not on the band page: only one proper source found (Lambgoat); held in show/tour_check_ok.json until Jan 3, 2027, then tour_check asks again. tour_check.py now supports such dated holds (\"until\") so no tour can be parked forever",
-      "social/media_outreach.json festival rule matched to CLAUDE.md: up to 2 festivals a day on top of the 3 venue notes (it said 1 a day inside the 3; Dec 26 sent 0 festival notes)"
-    ],
-    "why": "Auditor: Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam' and 'Just fix it don't ask do it'",
-    "undo": "git revert the 'Auditor:' commit of Dec 26 (queue moves are marked \"moved\" in social/queue.json)"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Two more bands off the radio, the site, the waiting list and the festival bills"
-    ],
-    "why": "Heavy: 'Both remove'",
-    "undo": "only on Heavy's word"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Behemoth is off the radio, the site and the waiting list (1 song playing, 4 waiting)"
-    ],
-    "why": "Heavy: yes, take the band off",
-    "undo": "only on Heavy's word"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "'Get shows near you by email' box on the shows hub, every city page and the Arizona shows page",
-      "The Tuesday email opens with the shows near each fan's city, if they gave one"
-    ],
-    "why": "Heavy asked for show reminders and said 'Do what's best'. Our sign-up already promised local shows; now the email really does it",
-    "number": "join-start/shows, join-sent/shows, email subscribers (0 real fans now)",
-    "check": "2027-01-26",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "One block list for radio, shows, festivals and news (rotator/not_here.json)"
-    ],
-    "why": "Heavy, Dec 26: one list of names we don't play, list or cover, used everywhere",
-    "undo": "only on Heavy's word"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "'Remind me' on every festival and cruise: adds it to the fan's own calendar with reminders 30 days, 7 days and 1 day before"
-    ],
-    "why": "Heavy: 'could we offer show reminders'. Works today, free, collects nothing",
-    "number": "festival-remind taps",
-    "check": "2027-01-26",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Festival search now covers every announced band: 1,505 bands on 48 festivals and 4 cruises (was 83 of ours)",
-      "Jinjer: 13 festivals (was 1)",
-      "Search matches the start of words, so 'ji' no longer finds Gojira",
-      "Added Jera On Air, Rockharz, Rockstadt Extreme Fest; 30 festival pages (was 12)"
-    ],
-    "why": "Heavy tested it: Jinjer had one festival and Gojira showed up for 'ji'. Lineups were empty for most festivals",
-    "number": "festband-search and myfest-save events",
-    "check": "2027-01-26",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Header: Festivals is its own link after Shows (Shows, Festivals, News, Bands, Get heard) on every page",
-      "metal-festivals.html: 'Where is my band playing?' search shows every festival a band is on, with dates, Play and a star",
-      "Star any festival or cruise: it lands in My festivals and My shows with a countdown, on the fan's device only",
-      "Same-page navigation no longer stacks two save-list listeners"
-    ],
-    "why": "Heavy, Dec 26: band search with the festivals, 'a save like shows', festivals separate after shows in the header links",
-    "number": "festival page visitors, myfest-save and festband-search events, plays from those pages",
-    "check": "2027-01-26",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "404.html: a festival or city page that came off after its last date now sends people to the full list instead of a dead end"
-    ],
-    "why": "Festivals and clubs share these links; they must not break after the event. Checked with a test build dated Jan 20, 2027: no past show left on any page.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "metal-festivals.html: 45 festivals and 4 cruises, 2027 and forward, with a city, country, festival and band search",
-      "12 festival pages with a Play button for that festival's bands (metal-festivals/)",
-      "83 band pages now list the band's festivals and cruises",
-      "'Festivals and cruises' in the menu and on the shows page"
-    ],
-    "why": "Heavy asked for it. Good for fans (find it, hear it), bands (heard before the show), us (something every festival can share; a page people search for by name). Number: visits and plays on festival pages from 0; check Jan 26, 2027.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "submit.html: 35-second video 'What a band gets', above the written list",
-      "about.html and the home page's 'Why MetalHeads love it here' card: 33-second video for fans",
-      "radio.js: a page video stops the radio and the radio stops a page video"
-    ],
-    "why": "Heavy asked: 'when bands are on site they can read or watch what we offer', 'Same for fans'. Number: promo_plays in visitors.json from 0, and email sign-ups; check Jan 26, 2027. When submissions open, change the last band scene in scripts/stories/site-promo.html and run scripts/site_promo.py bands.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "have-your-say.html (short link heavymusix.com/say): anonymous questionnaire for bands and fans, 5 questions each, ticks only",
-      "submit.html: one line links to it",
-      "privacy.html: says how the answers are counted",
-      "visitor_stats.py: 'survey' totals each day"
-    ],
-    "why": "Heavy asked for it: 'to serve bands better and fans and change the music world'. Good for bands (we build what they need), fans (heard), us (facts for band services). Number: people who answer (say/sent), from 0; check Jan 26, 2027.",
-    "undo": "Delete have-your-say.html and say/, the submit.html line, the two queue posts and the updates.json line"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "submit.html: the 'Submissions open soon' box now has a 'Tell me when it opens' button that opens our own email box; the Instagram link that sent bands away is out"
-    ],
-    "why": "Growth exception. Get heard was one of our most-opened pages (at least 12 visits Dec 22-25) and a dead end: bands read 'not yet' and left. Number: email sign-ups from 0, check Jan 9, 2027. Page not rearranged, same button style.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "about.html: the old page text is back, under the new headline 'I got tired of searching for metal. So I built this.'"
-    ],
-    "why": "Heavy: 'Keep the headline and put back the old one'",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "about.html: band names out of the story, Heavy's reason for building it in"
-    ],
-    "why": "Heavy: 'I like the headline but not the bands. Let's just say why'",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "about.html: new short story in Heavy's words on top (his pick, version A), Listen free and Join free buttons; the two bullet-list boxes and the extra email button came off; fine print stays folded below"
-    ],
-    "why": "Heavy asked for it and approved the exact words: 'A update site'. Number: play and join taps on the About page, check Jan 9, 2027.",
-    "undo": "git revert this commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "metal-2026.html: new page, every radio song with a checked 2026 year, one Play for all (built by _year_page in scripts/build_pages.py, gym.html's design, not in the menu)"
-    ],
-    "why": "Growth exception: gets visitors to press Play while year-end lists are everywhere. Good for fans (hear the year in one press), bands (their new songs heard), us (plays). Number: visits and play taps on the page, from 0, check Jan 9, 2027.",
-    "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "band-kit.html: new part 'Agencies that book metal', our own list of 8, each checked on its own site (show/agencies.json)",
-      "newsletter.html: the band bullet now mentions the list",
-      "2 new band tips: when you are ready for an agent (b17), never pay one up front (b18)"
-    ],
-    "why": "Heavy: 'Yes our own list'. Good for bands (saves writing to the wrong agencies), fans (more tours) and us (a reason to join the email). Existing design only. Number: email sign-ups, from 0, check Jan 9, 2027.",
-    "undo": "Remove the agencies section from band-kit.html, the end of the newsletter bullet, and tips b17 and b18"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "13 robots now try their save up to 5 times when another robot saves at the same second",
-      "The on-time helper starts all six daily posts, not just two",
-      "CLAUDE.md: one list of today's settings that wins over older wording in the scheduled tasks"
-    ],
-    "why": "The headlines robot failed at 2:07 PM because it tried once; the 1:41 PM post started late. Heavy: make sure the bots are updated and working.",
-    "undo": "Revert this commit; set the 'daily posts on time' task back to 8:41 and 17:41"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "FIX: Google showed about 11 of our 620 pages (no band page, no city show page). The page list now carries true change dates (show/lastmod.json) instead of 'today' for 436 pages every day.",
-      "New full lists with plain links: bands-a-z.html (every band) and news-archive.html (every story by month), linked from the Bands and News pages.",
-      "City show pages: title now 'Metal Concerts in <City> <year>: <N> Metal Shows', the words people search; every site above us had the year.",
-      "City show pages are now sent to Bing's instant list too (they never were); every page goes once.",
-      "At the Gates and Children of Bodom were listed under their YouTube usernames; names and pages fixed."
-    ],
-    "why": "Heavy, Dec 26: 'do everything it takes to grow listeners email views bands'. Search brings people who are already looking. Number to move: pages Google shows (site:heavymusix.com, about 11 on Dec 26) and visitors from Google/Bing (4 of about 100 a week). Check Jan 9 and Jan 23, 2027.",
-    "undo": "git revert the 'Search: true dates' commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Join free now opens with the email box itself (one field, one button) above the social links, on every page; it used to list links off our site with the form a page away. Steps counted as join-start/panel, signup-click/panel, join-sent/panel.",
-      "FIX: the weekly fan email can't go out twice in a week (Dec 15 did) and has several Tuesday-morning starts (Dec 22 went out at 1:50 PM). Its subject leads with the best-known band."
-    ],
-    "why": "Heavy, Dec 26: 'Always a yes to get growth and listeners' and 'do what has to be done to get ... email list'. Number to move: join-sent and email subscribers (0 real fans on Dec 26). Check Jan 9, 2027.",
-    "undo": "git revert the 'Join free: email box in the panel' commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "Band pages (225): the top red button now plays that band ('Play Iron Maiden: 16 songs, free. No sign-up.') instead of the general radio; the page's own Play button shows while something is playing. Counted as play-tap/band-top.",
-      "FIX: the Listen button vanished on every page after the first once the radio had been started. It now stays. radio_test.py checks both."
-    ],
-    "why": "Heavy OK'd the picture, Dec 26: 'Do it', 'Make this work'. Posts send fans to band pages for one band; about 1 in 25 visitors presses Play. Number to move: play_taps per visitor (4% Dec 20-25). Check Jan 9, 2027.",
-    "undo": "git revert the 'Band pages: top button plays the band' commit"
-  },
-  {
-    "date": "2026-12-26",
-    "changed": [
-      "FIX: taps on a band page's Play button are now counted (play-tap/band-page, radio.js v103). Posts send fans to band pages, so the busiest path was missing from play_taps.",
-      "FIX: visitors.json now carries play_blocked (someone pressed Play and the phone wanted a second tap); radio.js sent it since Dec 23 but the report dropped it."
-    ],
-    "why": "Heavy, Dec 26: 'Do what has to be done to get views listeners and email list.' We can't fix visitor -> listener while blind to its main step. No change to the look.",
-    "undo": "git revert the 'Fix: count band page plays' commit"
-  },
-  {
-    "date": "2026-12-25",
-    "changed": [
-      "radio.js v102: on phones, Heavy's Radio Show talk breaks now pause when the screen locks or the fan switches apps (YouTube already pauses there) and pick up together with the songs when the fan comes back; a song left waiting after a talk break starts on return."
-    ],
-    "why": "Heavy asked (Dec 25, 2026): 'if someone scrolled away music stops. Does show end too? Can we sync the two?' Fix, not design. Ready for when the first episode goes live (all 5 still need voice).",
-    "undo": "Remove the 'if (!POPOUT)' visibilitychange block after the pop-out one in radio.js and bump ?v=."
-  },
-  {
-    "date": "2026-12-24",
-    "changed": [
-      "Daily tips (home and series pages) end with: 'Free from HeavyMusix: bands never pay to be heard here, and we'll always show you the fair way.'",
-      "Band Survival Kit end card adds: 'Bands never pay to be heard on HeavyMusix.' (new episodes; Heavy approves each before release)",
-      "Club info panels show 'Merch: Bands keep 100% of their merch' for fair venues once confirmed"
-    ],
-    "why": "Heavy asked (Dec 24, 2026): use the fair-to-bands message in the education videos and tips as why HeavyMusix is the band's place; fair venues help bands get paid.",
-    "undo": "Remove the tipsrc line in tips.js renderTipOfDay (bump tips.js ?v=), the GOLD line in scripts/series_episode.py end card, and the merch lines in venues.js/build_pages.py/world_shows_part.py"
-  },
-  {
-    "date": "2026-12-24",
-    "changed": [
-      "rotator/auto_hits.py: up to 8 songs a day added straight to HeavyMusix Radio from SiriusXM Liquid Metal's most-heard list and big bands' most-played songs (Motorhead, Metallica, System Of A Down, Slipknot, Tool, Korn, Rammstein, Ghost and more); reshuffle budget lowered by the same count"
-    ],
-    "why": "Heavy, Dec 24, 2026: 'Can you start automatically adding the ones people are streaming most'. The radio had 4 Metallica songs and no Motorhead, SOAD, Tool, Korn, Rammstein or Ghost, while new visitors come from posts about famous bands. Number to move: listening hours (goal 100 a week).",
-    "undo": "Delete the 'Add the songs people stream most' step in .github/workflows/playlist-rotator.yml; songs already added come off through remove_queue.json or Heavy's song check"
-  },
-  {
-    "date": "2026-12-24",
-    "changed": [
-      "News stories: the 'Listen to <band>' button now sits right under the headline, above the story picture, so on phones it shows in the first screen (was about 160px further down, below the fold)."
-    ],
-    "why": "Heavy asked to fix visit-to-Play and said 'You decide' (Dec 24, 2026). Only the order changed; same button, same look.",
-    "undo": "In scripts/build_pages.py story template, move the playband <div class=\"btns\"> line back below the <img class=\"storyart\"> line and rebuild"
-  },
-  {
-    "date": "2026-12-24",
-    "changed": [
-      "radio.js (v101): the radio now also counts every 5 minutes of listening (anonymous event listen-5min/<n>), not just every full half hour",
-      "scripts/visitor_stats.py: listening hours use the 5-minute count when it's larger"
-    ],
-    "why": "Heavy's first goal (Dec 24, 2026): 100 radio listening hours a week. The old count only saw listens of 30+ minutes, so people who pressed Play (2 on Dec 23) showed as 0 hours. No change to how the site looks or works.",
-    "undo": "Delete the listen-5min line in radio.js trackListening() and the h5 lines in visitor_stats.py; bump radio.js ?v="
-  },
-  {
-    "date": "2026-12-23",
-    "changed": [
-      "FIX (health check, issue #18): the afternoon post skips Instagram on purpose (owner, Dec 20, 2026), but the health check called it 'Instagram missed the latest post'. It now ignores Instagram for afternoon posts; every other platform is still checked."
-    ],
-    "why": "A false alarm trains everyone to ignore real ones. Checked the Auto-post logs: the morning Reel reached Instagram, the 2026-12-23-afternoon post went to Threads, Facebook and Bluesky as planned.",
-    "undo": "git revert the Dec 23 evening 'Growth:' commit (scripts/health_check.py, 3 lines)",
-    "check_next": "Next health check issue has no afternoon Instagram alarm."
-  },
-  {
-    "date": "2026-12-23",
-    "changed": [
-      "FIX: the home page's red Listen free bar turned into an empty red circle once the player opened. It now keeps its shape and words: 'Listen free', or 'Playing. Tap to stop' while music plays."
-    ],
-    "why": "A broken-looking button is the last thing a new listener should see. Tested with stand-in players, one that blocks sound and one that doesn't.",
-    "undo": "git revert the 'Fix: Listen free bar' commit",
-    "check_next": "play_taps and listeners"
-  },
-  {
-    "date": "2026-12-23",
-    "changed": [
-      "FIX: Listen free was silent on phones that block sound (iPhones above all). The player muted itself and removed its own 'tap' message. It never mutes now: if the phone blocks the start, a line under the video says 'Tap play on the video to start the music', with a YouTube Music link as backup, and the video can be tapped directly.",
-      "Counts 'play-blocked' so we can see how often phones block the start."
-    ],
-    "why": "Heavy, Dec 23, 2026: 'No music played'. Reproduced with a stand-in player that blocks sound the way iPhones do, before and after. Number to move: radio listeners (0).",
-    "undo": "git revert the 'Fix: radio silent on phones' commit",
-    "check_next": "listeners, play_taps and play-blocked every day this week"
-  },
-  {
-    "date": "2026-12-23",
-    "changed": [
-      "Home page headline now 'All your metal in one place. Radio, news and shows, free.' and the matching search/share description. Words only, no design change."
-    ],
-    "why": "Heavy, Dec 23, 2026, asked for the new pitch on the site and videos, then 'Fix update what needs to be done'. Number to move: radio play taps (0).",
-    "undo": "put back 'Metal radio, news and shows near you. Free, 24/7.' in index.html",
-    "check_next": "play_taps on Jan 6, 2027"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Titles, headings and section names now use New Rocker (owner picked sample 3); logo and body text unchanged; sizes stay one step larger"
-    ],
-    "why": "Owner, Dec 22, 2026: '3'",
-    "undo": "delete the 'Title lettering' block at the end of style.css",
-    "check_next": ""
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Lettering put back to the original fonts and colors (the white/bold and clean-title change is undone)",
-      "Everything one size larger: body text, small capital labels, menu, page links and titles; slogan stays on one line on phones"
-    ],
-    "why": "Owner, Dec 22, 2026: 'Never mind put it back and larger words', 'Lettering I mean'",
-    "undo": "delete the 'Larger lettering' block at the end of style.css",
-    "check_next": "Owner feedback"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Readability: all text white and bolder; small capital labels bigger with less letter-spacing; titles, headings and tile names in a clean bold face (the metal lettering stays only in the logo)"
-    ],
-    "why": "Owner, Dec 22, 2026: 'Lettering just a little clearer ... Hurts to read', 'white bold', 'the wording is rough', 'Both'",
-    "undo": "delete the two 'Readability' and 'Titles in a clean bold face' blocks at the end of style.css",
-    "check_next": "Owner feedback"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "'Your city' on the shows page and the home 'Your metal shows' card is now a type-to-search box with a drop-down (same look as the site search): type a city, state or country, tap the city"
-    ],
-    "why": "Owner asked, Dec 22, 2026: 'Instead of pick your city, search like the others searches as drop down and type in'; 336 cities is too long to scroll",
-    "undo": "remove data-citysearch from the two selects (index.html, scripts/world_shows_part.py)",
-    "check_next": "my-city/* events vs last week"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Radio on heavymusix.com now plays each song itself (the same as the YouTube Music playlist). The official music video is only a backup, used when the song won't play on the site; if both fail, the song is skipped. Before, 465 of 981 songs played their music video."
-    ],
-    "why": "Owner: 'Yes' to songs only with the video as backup. Radio sound: no video intros, skits or different edits; less phone data; the scroll always matches the song. Nothing looks different.",
-    "undo": "git revert 'Fix: radio plays songs first, music video only as backup'"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Shows page: 5 city links (Dresden, Grand Rapids, Joliet, Reading, Saarbrucken) led to missing pages; the city pages and the matching world-shows.js are now published",
-      "Page rebuild robot now also publishes metal-shows/, metal-shows.html and world-shows.js so new city pages can't go missing again"
-    ],
-    "why": "Broken links (404s) on metal-shows.html, found in the daily check. Fix only, no design change (design freeze). Decision test: true, useful, no cost.",
-    "undo": "git revert 'Fix: missing city pages on the shows page'"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Terms page: new YouTube section (we use YouTube API Services; link to YouTube's Terms of Service, which visitors agree to; Google Privacy Policy link; not endorsed by YouTube)",
-      "Privacy page: fuller 'The music player' section with the same two links",
-      "Pop-out player: pauses when its window is minimized or hidden and resumes when it's back; wording no longer promises it plays after you leave"
-    ],
-    "why": "YouTube Developer Policies III.A.1, III.A.2 and III.I.9. Owner OK'd both fixes: 'Make it professional yes'.",
-    "undo": "git revert 'YouTube rules: terms and privacy links, pop-out pauses when minimized'",
-    "open": "For the music lawyer: is the main player in a background browser tab OK, the DJ show format, the 24/7 radio, licenses, sponsors."
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Radio: a first-time visitor's first song is now a famous one (Metallica, Iron Maiden, Slayer, Judas Priest, Dio, Megadeth, Lamb of God, Slipknot, Gojira or Exodus), then their normal mix. Before, it was any song at random. Nothing looks different; returning listeners carry on where they left off.",
-      "YouTube playlist: a famous song is moved to spot 1 after each daily reshuffle (rotator/top_song.py)"
-    ],
-    "why": "Owner: 'Yeah' to a heavy hitter on top of the playlist, and 'Do what is best' to famous first songs on the site.",
-    "undo": "git revert the 'First-time listeners start on a famous song' and 'Playlist: a famous song always opens' commits",
-    "check_next": "Jan 6 review: listen-start and listening hours"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Band pages and every show list in Style C: thin lines, plain band names, small spaced-out labels for age and Club info, quieter star button",
-      "Listen free taps now counted by where they happen (home hero, under the scroll per page, the scroll, the menu) in the daily stats"
-    ],
-    "why": "Owner: 'Yep' to finishing band pages, show lists and tap counting.",
-    "undo": "git revert the 'Band pages and shows in Style C' commit",
-    "check_next": "Dec 29: play_taps by page"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Get heard page: the Band Survival Kit section now shows the drummer video card first (videos coming soon, what they teach), then the daily tips; its button says 'See the Band Survival Kit'",
-      "Band Survival Kit page: the drummer character beside the intro; 'Tell me when it starts' goes straight to the sign-up form"
-    ],
-    "why": "Owner: 'I went to get heard and click survival kit and video show not there'.",
-    "undo": "git revert the 'Survival Kit videos on Get heard' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Home: the Band Survival Kit card with the drummer character now sits inside For bands, reworded to say how it helps: 'Short, fun 3-minute videos that teach your band the business: booking shows, getting paid, selling merch, reading a contract and not getting ripped off.' The tips card is 'Daily band tips'."
-    ],
-    "why": "Owner: 'I like that character promoting videos just carry over and elaborate what it's for to help the band'.",
-    "undo": "git revert the 'Survival Kit card in For bands' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Home: 'Tips for bands' is now 'Band Survival Kit' inside For bands (videos coming soon + today's 3 tips); the separate video card under both groups is gone",
-      "For bands page: the Survival Kit line said 'free checklists'; now says short videos (coming soon) and 3 free tips a day, which is what exists",
-      "Join free panel heading says 'Join HeavyMusix, free' (was 'Follow HeavyMusix'), email row goes straight to the form",
-      "404 page no longer says the site is 'a work in progress'"
-    ],
-    "why": "Owner: 'The band survival kit videos should be part of for bands and not just tips ... check analyze fix repeat so it all makes sense'.",
-    "undo": "git revert the 'Survival Kit under For bands' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "News page in Style C: filters are spaced capitals with an underline on the chosen one, 'Site' and 'Coming soon' filters removed, stories are calm rows with bone titles and small red labels; every label (Tours, News...) on the site lost its box",
-      "Search icon beside Menu on every page: opens the menu with the cursor in the search box",
-      "Two unused fonts no longer load on any page (faster)"
-    ],
-    "why": "Owner OK'd suggestions 1-3.",
-    "undo": "git revert the 'News Style C, search icon, fonts' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Stage lights and crowd back behind the top section (full on home, softer on other pages)",
-      "Sweep fixes: newsletter.html#join anchor now exists (531 links pointed to it), pop-out player page has a heading for screen readers, sign-up spam trap labeled"
-    ],
-    "why": "Owner: 'I like the crowd the lights background', 'Sweep site review fix test links'. Sweep: 1,531 pages link-checked twice, 33 pages opened at phone and computer size: no broken links, images, script errors or sideways scrolling left.",
-    "undo": "git revert the 'Stage lights back; sweep fixes' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Top link 'For bands' renamed 'Get heard' on every page (still goes to the For bands page)"
-    ],
-    "why": "Owner chose 'Get heard': 'Bands' next to 'For bands' was confusing.",
-    "undo": "git revert the 'Top link: Get heard' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Menu trimmed from 16 to 12 links: 'Metal shows worldwide' and 'Find a band' removed (same as Shows and Bands at the top); the three Arizona links became one 'Arizona home scene'; My shows first"
-    ],
-    "why": "Owner OK'd: menu should fit one phone screen.",
-    "undo": "git revert the 'Menu: 12 links' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Email sign-up: bigger email box, the optional 'City and country' box is back (saved to the list's CITY field), full-width Join free button",
-      "Scroll shows the song's year again when it's been checked: 'Jinjer · Pisces (2016)'"
-    ],
-    "why": "Owner: 'the box for email was small', 'I thought we had a form for city state country?', 'no year of song on scroll?'",
-    "undo": "git revert the 'Sign-up v2 and song year' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Menu in Style C: plain dark panel, thin lines, small spaced-out section names, plain links; the boxed quick buttons with icons are gone (they repeated the top links and the Listen button)"
-    ],
-    "why": "Owner: 'Can we do something with menu so it matches styles'.",
-    "undo": "git revert the 'Menu: Style C' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Under the scroll: Join free removed; Listen free is now one bigger button with a white play circle and '24/7 metal radio. No sign-up.', and it switches to 'Playing now / Tap to stop' while music plays",
-      "Header Join free is now a solid red button"
-    ],
-    "why": "Owner: 'The play for free on each page needs to be better and remove the sign up ... make it a button that says join free'.",
-    "undo": "git revert the 'Listen free v2' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Every page except home: a red Listen free button and an outlined Join free button, centered right under the now-playing scroll (home already has its big Listen free)"
-    ],
-    "why": "Owner: 'Add a play button on each page and a sign up ... below the scroll ... in a nice professional placement'.",
-    "undo": "git revert the 'Listen + Join under the scroll' commit",
-    "check_next": "Jan 5: play_taps and join-sent vs the week before"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Email sign-up page: our own Style C form (one email box and a red Join free) replaces the email service's white form; 'Almost in! Check your email' shows in our style; the service's form opens below only if ours fails"
-    ],
-    "why": "Owner: 'I thought the sign up page was in our color and style not a white page', 'Can we not have our own template?' 'Yes'.",
-    "undo": "git revert the 'Sign-up: our own form' commit",
-    "check_next": "Heavy tries one real sign-up; then join-sent/newsletter vs join-fallback/newsletter in stats"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Whole site in Style C (Quiet and black), the look Heavy picked: centered logo with slogan, Menu left, Join free right, Shows/News/Bands/For bands under the logo on every screen, strip shows only Now playing and Up next, home has one red Listen free bar, boxes replaced by hairlines; skins keep their colors and holiday art"
-    ],
-    "why": "Owner: 'Do style c', 'go with it now and incorporate it into the site with skins'.",
-    "undo": "git revert the 'Design: Style C' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Header button now says Join free, in red, instead of + Follow (same panel opens)"
-    ],
-    "why": "Owner: 'I like the join free and not follow.'",
-    "undo": "git revert the 'Header: Join free' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Site look rolled back to how it was right after the quiz came off (Dec 21, 11:22 PM): no top links bar, no Play button on the scroll strip, Follow and the menu button as before, old type, old story art, old home page",
-      "One change kept on top: the real horns-hand logo in the header and footer"
-    ],
-    "why": "Owner: 'Put it back as it was after the metal person question was removed. One xtra change after, replace logo.' News, shows and band data added since stay.",
-    "undo": "git revert the 'Rollback' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Header, same on every page: the logo and slogan alone and centered on plain black, then one bar with Menu, Shows / News / Bands / For bands and Join free",
-      "Home page: new 'Latest metal news' section with pictures (1 big story, 4 smaller) near the top; the Metal news tile it replaced is gone; more space between sections; calmer tiles",
-      "Calmer pages: softer stage beams and crowd on inner pages, slimmer holiday garland, no ornament row above the footer"
-    ],
-    "why": "Owner: 'too much on eyes and logo should be by itself', 'Hamburger on one page then links on top on another. Not consistent at all', 'The home page ... no spacing ... no thought in design organization presentation', 'I trust you will make it nicer'.",
-    "undo": "git revert the 'Design: calm header v3 and home page v2' commit",
-    "check_next": "Jan 5: news story opens from home, play_taps, join-tap"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Footer: the logo showed twice (the old text logo printed on top of the new logo picture); now only the logo picture shows"
-    ],
-    "why": "Owner: 'The bottom with logo is off like duplicate'",
-    "undo": "git revert the 'Footer: one logo' commit"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "After joining, the message now names the email to look for and says to check Spam"
-    ],
-    "why": "Live test (Dec 22, 12:17 AM, our own address): the one-box form worked, but Gmail put the confirmation email in Spam. Two earlier test confirmations (Nov 25, Dec 15) reached the inbox.",
-    "undo": "git revert this commit",
-    "check_next": "Dec 22: compare join-sent with new confirmed fans; if people don't confirm, fix the confirmation email (wording, sender setup) first: nothing else matters more for the list",
-    "result": "Weekly review Dec 27: 0 sign-up taps and no join steps in visitors.json Dec 20-26, so nobody has reached the confirmation email yet. Too little data.",
-    "verdict": "wait (re-check Jan 9 with the email-ask test)"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Header is one clean row on computers: Menu, logo with slogan, Shows / News / Bands / For bands, Join free. Phones: Menu, logo and Join free on one line, slogan under them, the four links in a thin row; music scroll with Play stays under it",
-      "Whole site: buttons, menu, labels, tags, show names and story/card headlines in clean bold type; metal lettering kept for the logo, titles and tile names",
-      "News page: every story card leads with a full-width picture",
-      "Band pages: our own stage art behind the band name; city and worldwide shows pages: our own metal-city-at-night art"
-    ],
-    "why": "Owner: 'Logo slogan top links follow hamburger is too much', 'Too scrunched', 'Redesign ... the entire site with the research', 'look great easy to use quick and not cluttered'. Research: decorative faces only for big short titles (Google Fonts readability guide); 16px+ plain text (ODPHP); bigger pictures on news cards raised page views and recall (Nieman Lab 2015). Re-applied on top of the 'Join and listen' commit, which had dropped the header and art styles; its real logo and Join free button are kept.",
-    "undo": "git revert the 'Design: one-row header, site-wide type, picture cards' commit",
-    "check_next": "Jan 5: pages per visitor, join-tap, play_taps, news story opens"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Real horns-hand logo in the header and footer",
-      "Header button is now Join free: one email box, one tap, in our style, with the socials under it",
-      "Same one-box form on the home page and the email page (replaces the plain white form with two boxes)",
-      "Pop-up character now carries a hook with one button: play the radio, play this band, or join if music is already on",
-      "Privacy page: says the city box is optional"
-    ],
-    "why": "Owner: 'I want what gets people to join and easy... use the real logo too... And listen. Just like the promo hooks.' 6 people opened the email page on Dec 20 and none tapped sign-up; 28 visitors, 0 listeners.",
-    "undo": "git revert the 'Join and listen' commit",
-    "check_next": "Dec 29: join_steps, signup_clicks, listeners, play_taps"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "News stories: new original poster art across the top of every story, the news list and home news (6 pictures: news, tours, releases, Arizona, throwback, stage)",
-      "Story headlines in bold condensed type so long titles read in about 4 lines on a phone",
-      "Every show list: ticket-stub date block (month, day, weekday) on each show; band tour dates lead with the city"
-    ],
-    "why": "Design review: our biggest gap against the big metal sites is pictures (Dec 15 watch log). News stories, band pages and city pages are our most-opened page types after home. Is it worth it: good for fans (faster to scan), bands (their shows stand out) and us (looks like a real metal outlet); fits the dream; moves pages per visitor and time on news; all art is our own SVG, a few KB each, no speed cost.",
-    "undo": "git revert the 'Design: poster art for stories, ticket-stub show dates' commit (old art is in git; scripts/story_art.py redraws the new one)",
-    "check_next": "Jan 5: pages per visitor and news-story visits vs the week before"
-  },
-  {
-    "date": "2026-12-22",
-    "changed": [
-      "Menu button moved to the top left, Follow to the right, on every page",
-      "Header and menu buttons organized: red = do it now, black with a light edge = go or open; same shape and height"
-    ],
-    "why": "Owner: 'Hamburger left do it if research proves, organize design buttons. Do it.' Usability guidance: people look for hidden menus top left. Red Follow was competing with the red Play button.",
-    "undo": "git revert the 'Menu left' commit",
-    "check_next": "Jan 4: menu_opens, play_taps/strip, follow_opens"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Every page: Shows, News, Bands and For bands are now visible links at the top (they replace the 'Free 24/7 metal radio' bar, which repeated the red Play button)",
-      "Menu: button says Menu, big Play radio button inside, duplicates out, fits one phone screen",
-      "News: newest story leads with a big picture, stories start higher, near-empty filters gone",
-      "Computers: holiday skulls no longer cover words"
-    ],
-    "why": "Owner: 'Fix the site and hamburger you believe based on research works... includes presentation... all music sites'. Usability studies: hidden menus get used less, visible links plus a labeled menu do better. Music sites use short one-word links and keep play in view.",
-    "undo": "git revert the 'Menu and look' commit",
-    "check_next": "Jan 4: pages per visitor, play_taps/menu, play_taps/strip"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Every page: red Play / Stop button at the left end of the now-playing strip, always in view while scrolling",
-      "Play taps now counted by button (strip, top bar, scrolling text) in the daily stats"
-    ],
-    "why": "Owner loved it. 28 visitors and 0 listeners on Dec 20; the top bar scrolls away. Chosen over a pop-up because it interrupts nobody.",
-    "undo": "git revert the 'Radio: Play button on the strip' commit",
-    "check_next": "Dec 28: play_taps and listeners after a week. Still near zero: try the small slide-up play bar in place of the skull pop-up."
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Which metal band are you? quiz taken off the site: page, every menu, sitemap and the update list for the fan email; old links go to the home page"
-    ],
-    "why": "Owner said go: results missed twice, and it did not send people to the radio, shows or email.",
-    "undo": "git revert the 'Site: quiz removed' commit (last full version at 7d4ceade)"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Quiz: Deftones removed as a result"
-    ],
-    "why": "Owner: 'Remove it. I'm not a Deftones fan'",
-    "undo": "git revert the 'Quiz: Deftones out' commit"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Quiz: old and new generation answers mixed (records and cassettes to phone clips); new first question 'How did metal first get you?'; ticket question is now half classic bands, half newer ones; 10 questions"
-    ],
-    "why": "Owner: 'It has to be a mix of old and new generation questions. It's metal.'",
-    "undo": "git revert the 'Quiz: old school and new school' commit"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Quiz: Saturday question now has bed with headphones and video games (out: somewhere quiet, learning something specific); show question adds headbanging away from the pit"
-    ],
-    "why": "Owner asked for these answers.",
-    "undo": "git revert the 'Quiz: new Saturday and show answers' commit"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Which metal band are you? rebuilt: 9 new questions (color, food, behavior, a metal band, other music and more); answers now really pick the band; result says why and names two more bands; Back button"
-    ],
-    "why": "Owner: 'The questions should be better. Like music color behavior food metal band other music.'",
-    "undo": "git revert the 'Quiz: better questions' commit",
-    "check_next": "quiz-start vs quiz-done, quiz-share and quiz-play counts"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Radio Show page: no longer says Show #1 is being recorded now",
-      "Email page: removed old 'sign-ups open very soon' and 'the very first one' wording (the email is already going out)",
-      "Checklist page: no longer credits an Episode 1 that isn't out",
-      "AZMusix page: removed the spring 2027 date and 'opens very soon'"
-    ],
-    "why": "Owner asked for a second check for promises we can't keep yet.",
-    "undo": "git revert the 'Site: second sweep' commit"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Every page: the 'Work in progress' bar is now 'Free 24/7 metal radio. Press play.' and a tap starts the radio",
-      "Menu: Shop (coming soon) taken out until there is something to buy",
-      "For bands: Radio Show spot now says 'Once the show starts'; Handbook line removed",
-      "About: 'One day: shows and a label' line removed"
-    ],
-    "why": "Owner: 'Yes make the changes. Nice job'. Only promise what people can use now, and point every page at the radio.",
-    "undo": "git revert the 'Site: only promise what works now' commit",
-    "check_next": "Radio listeners from pages other than home"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "For bands: removed the Bloodline merch button and fold-out",
-      "About: removed the Bloodline section and mentions",
-      "Bloodline parked in CLAUDE.md so no robot puts it back"
-    ],
-    "why": "Owner: 'Remove and put aside'. No store, signed agreement or open submissions yet.",
-    "undo": "Restore the Bloodline blocks in submit.html and about.html from commit 9c23473"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Home, Got a band? card: opens with 'You make the music.' and says plainly we pick songs by the music alone, never for money (free, never exclusive stays)"
-    ],
-    "why": "Owner OK'd ('Yeah') after a promo-ad review: bands see Instagram ads that charge for growth or playlist spots; our honest edge is that we never charge to be heard. Worded so it promises no airplay (Heavy reviews every band first). Decision test: true, professional, good for bands, costs nothing, no money angle.",
-    "undo": "Put back 'Get heard on HeavyMusix Radio. Free, always, never exclusive.' in index.html #t-band",
-    "check_next": "submit.html visits from the home page"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Home: the Play button now carries one plain promise under it ('Free. No sign-up. Just press play.'), and the words 'Play HeavyMusix Radio' start the radio too (before, only the round button did)",
-      "Home: the car tip is shorter (one line on computers, two on phones), so the Play button stands out more (style.css v137)"
-    ],
-    "why": "Owner shared a competitor's page on Dec 21 and liked the idea of one clear promise and one clear action up top ('Go do it', 'It passes our decision process'). Radio listeners were 0 on Dec 20 while the home page was our top page. Decision test: true (radio is free, no sign-up), professional, good for fans and bands, costs nothing, no money angle.",
-    "undo": "git revert the 'Site: one promise on the Play button' commit",
-    "check_next": "radio listeners and home page plays over the next 3 days"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Home page downloads the 700 KB band list and the song list once instead of three times (Band of the day, Unsigned picks and the radio now share one copy; radio.js v80). Home page weight in testing: 3.3 MB down to 1.7 MB"
-    ],
-    "why": "Render check: index.html fetched show/bands.json and show/catalog.json 3 times each. The home page is our #1 page (8 of 28 visitors on Dec 20, most from Facebook on phones), so a lighter, faster first screen keeps more of them. Decision test: legal, professional, good for fans on slow phones and data plans, adds speed, no cost, no money angle.",
-    "undo": "git revert the 'Site: home page loads the band list once' commit",
-    "check_next": "home page visitors and radio listeners (0 on Dec 20); band-list search still finds new bands after 5 minutes (freshLists untouched)",
-    "result": "Weekly review Dec 27: home page still the most-visited page (5-10 a day); listeners 0-2 a day, too few to credit or blame this. It is a speed fix with no downside and search still works.",
-    "verdict": "keep"
-  },
-  {
-    "date": "2026-12-21",
-    "change": "Pop-up character no longer rises over the email sign-up box or any form field, and ducks away when someone taps into a form or opens the sign-up box (radio.js v79).",
-    "why": "On phones its speech bubble covered the city box and Subscribe button on newsletter.html#join, costing sign-ups. Decision test: legal, professional, helps fans sign up, no cost.",
-    "undo": "Remove formCovers() and its three listeners in radio.js."
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Email tiles on story, band and history pages now open the sign-up form straight away (newsletter.html#join), one tap fewer"
-    ],
-    "why": "Every extra step loses people; the tile already says what the email is. Counted separately as signup-click/tile",
-    "undo": "git revert the 'Sign-up: tiles open the form directly' commit",
-    "check_next": "signup-click/tile vs subscribers"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
-      "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
-      "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
-      "Daily stats now record where visitors come from (top referrers) and their countries, so we can see which promotion brings people"
-    ],
-    "why": "Dec 20: 6 people opened the email page, none joined (list stayed at 2). The form sent them off-site to a strange address, stopped the radio on phones, and the pages people actually land on never asked for the email. Decision test: same data already disclosed, honest, professional, costs nothing, aims at the #2 growth goal (email sign-ups)",
-    "undo": "git revert the 'Sign-up: box on our page' commit",
-    "check_next": "signup-click/newsletter vs email_subscribers daily; top_referrers after 3 days; if the box shows blank for anyone, fall back to the link"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Email sign-up page: a short 'Takes about 30 seconds' line under the button explaining the 3 steps (sign-up page opens on its own page, then confirm in the email, check spam or Promotions)"
-    ],
-    "why": "6 visitors opened the sign-up page on Dec 20 and none joined (list stayed at 2). Nothing on our page warned that the form opens on another page or that a confirmation email must be clicked. Decision test: honest, professional, helps email growth, costs nothing",
-    "undo": "git revert the 'Sign-up page: explain the 3 steps' commit",
-    "check_next": "signup-click/newsletter vs email_subscribers in the scorecard over the next week"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Menu: removed the small 'for fans' tag from 'Why HeavyMusix?'"
-    ],
-    "why": "Owner asked; the pitch speaks to fans and bands, and 'For MetalHeads' sits right below it",
-    "undo": "git revert the 'Why HeavyMusix tag' commit",
-    "check_next": ""
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Menu regrouped to match the home page: For MetalHeads (shows, My shows, news, history, quiz, birthday), For bands, HeavyMusix, HeavyMusix home scene",
-      "'Why HeavyMusix?' moved to the top of the menu, under the quick buttons"
-    ],
-    "why": "Fun for fans had only 2 links; the menu now uses the same two audiences as the home page; our best pitch to first-timers was buried. Decision test: clearer, professional, helps growth",
-    "undo": "git revert the 'Menu: For MetalHeads' commit",
-    "check_next": "GoatCounter clicks on index.html#why after a week"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "My shows works worldwide: stars on metal-shows.html, every city page and the Your city box; one shared list on every shows page",
-      "Menu: My shows back under News and shows (metal-shows.html#my-shows); Local scenes says Arizona metal shows"
-    ],
-    "why": "Owner, Dec 21, 2026: free to adjust the site; existing My shows made to fit the worldwide hub",
-    "undo": "git revert the 'My shows worldwide' commit",
-    "check_next": "GoatCounter myshows-save events after a week"
-  },
-  {
-    "date": "2026-12-21",
-    "changed": [
-      "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
-      "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
-      "News filters: Arizona last",
-      "Home, About, Newsletter, Band Survival Kit, This week in metal: worldwide wording, Arizona as our home scene",
-      "Weekly fan email: 'Find your metal shows' first, stories, then 'Arizona, our home scene'; subject leads with the top story"
-    ],
-    "why": "Owner, Dec 21, 2026: 'no more az connection as we are world wide' and 'The hamburger needs updating too'; Decision test: helps grow worldwide, true, professional",
-    "undo": "git revert the 'Worldwide sweep' commit",
-    "check_next": "Starring shows only works on the Arizona list: worldwide My shows is on the After launch list"
-  }
+ {
+  "date": "2026-12-30",
+  "change": "Pop-up character lines rewritten in metal talk (Heavy: 'pull up a coffin ... it's silly. It's not metal. Say like get in the pit'): 'Get in the pit, MetalHead!', 'Too quiet in here. Crank it up!', 'Hit a local show this week. Buy the shirt. Support the scene!', page lines for news, Arizona, bands and history; dropped coffins, ghosts and 'bands eat'. Host style example in CLAUDE.md updated so talk breaks follow too.",
+  "why": "Heavy's request; wording only, no design change",
+  "undo": "git revert this commit (radio.js LINES and PAGE)",
+  "touches": "radio.js (rock twin rebuilt: 'Get in the pit, Rocker!'), radio.js?v=123"
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Morning check: the health check's spam guard (9b3) flagged Necrot's planned Band of the Week posts (Jan 4 and Jan 6 matinee) as the same band twice within 2 days. Those five posts are the Band of the Week Heavy approved, so two Band of the Week posts no longer clash with each other; a Band of the Week post next to any other post on the same band is still flagged."
+  ],
+  "why": "False alarm kept the health issue open; the queue itself was right.",
+  "touches": "Only scripts/health_check.py 9b3; no posts moved. Turned down: moving a Necrot post, which would break the approved Mon/Wed/Thu/Fri/Sun week.",
+  "undo": "Remove the two '(botw)' lines in scripts/health_check.py 9b3."
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Facts auditor: In Flames' and Trivium's band pages showed 24 of the 26 dates of their spring 2027 European arena tour; added Riga (Xiaomi Arena, May 5) and Katowice (Spodek, May 7), confirmed on Blabbermouth, Metal Injection and The Metallist (Paleface Swiss's page already had them).",
+   "Facts auditor: In Flames' page lacked its Göteborg Brinner headline night (July 1, 2027, Frihamnen) that our Dec 26 story names; added, confirmed on goteborg.com and Metal Injection.",
+   "Gap closed: scripts/tour_check.py now compares bands that share 8+ dates of one run and prints a CHECK line for any date one has and the other lacks (from the same announcement); health check notes the count (93 tonight, many support acts on part of a run, for the band-bios task to clear). CLAUDE.md 'Support acts get their dates too': take the fullest list two sources confirm."
+  ],
+  "why": "Our own Dec 26 In Flames story says 26 dates; the pages had been filled from a label page that lists 24. Touches: bands/in-flames.html, bands/trivium.html, Riga, Katowice and Gothenburg city pages, rock side (Trivium is a crossover band). Turned down: making the new shared-tour check a failure right away, because 93 lines at once would turn the health check red for gaps that are partly support acts not on every date.",
+  "undo": "git revert this commit (the dates come off; the CHECK lines and the CLAUDE.md sentence go)"
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Rule: phone notes about errors go to Heavy only when he has to act, or something is down and we could not fix it. Fixed errors are logged and go in Sunday's report. Covers every task."
+  ],
+  "why": "Heavy, Dec 30: error notes were confusing because most were already fixed. Touches: the last step of every task that reports fixes. Turned down: switching phone notes off, because he would miss the ones that need him.",
+  "undo": "Remove the 'Phone notes about errors' line in CLAUDE.md"
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Auditor (12:26 PM): the rock playlist robot's 6:17 AM start had not come by 12:30 PM (GitHub skipped or delayed it; Dec 29's came 7.5 hours late), and the last run had left AC/DC, Def Leppard and Scorpions closer than 8 songs. Started it by hand: 13 added, 2 removed, spacing fixed, 198 songs all lyrics-ok. rock-playlist.yml now has a backup start at 11:47 AM Arizona that does nothing if the morning run already ran that day.",
+   "Auditor: Enforced (Band of the Week Jan 18) got its first band note Dec 30 because the band-notes task reads band_notes.json, not band_of_week.json. band_notes.json now has 'reserved' (the 4 Band of the Week bands and Jinjer, each with 'until'), CLAUDE.md's band-notes line says to skip them, and scripts/outreach_check.py flags a Band of the Week band missing from 'reserved'.",
+   "Auditor: outreach_check.py turned two already-owned mistakes (Night Ranger's PR address, logged 'MISTAKE'; Enforced's early note, logged in early_note) into permanent PROBLEM lines that would keep the health check red forever; they now show as NOTE lines, new repeats still raise a PROBLEM."
+  ],
+  "why": "A robot that never started, and a reservation kept in a file the sending task never reads. Touches: the rock robot's schedule (one extra start, guarded), the band-notes skip list, the outreach check. Turned down: adding rock-playlist to the robot-check task's watch list (that is a task prompt change, listed for Heavy instead).",
+  "undo": "Remove the second cron and the 'Once a day' step in .github/workflows/rock-playlist.yml; delete 'reserved' and the RESERVED sentence in social/band_notes.json and the CLAUDE.md sentence; revert scripts/outreach_check.py."
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Dillinger Escape Plan's band page no longer links dillingerescapeplan.org: the domain now runs a recording-studio and online-casino site, not the band's. Took 'official' and 'official_ok' out of show/bands.json and rebuilt the page."
+  ],
+  "why": "Found while looking for band contacts. Dead or hijacked outside link on a band page = broken. Touches: one band page only. Turned down: linking the band's Bandcamp instead, until a band-owned address is confirmed on two sources. Undo: put the two fields back."
+ },
+ {
+  "date": "2026-12-30",
+  "changed": [
+   "Second look: Jan 2 Venom post swapped for a Napalm Death one; Dublin (Jan 26) and Manchester (Jan 30) show one venue for Whitechapel, Sylosis and 200 Stab Wounds; places only written down no longer count as the day's new place; Diamond Head's two opposite orders settled; health check catches queued posts that name a song Heavy took off."
+  ],
+  "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: one queued post, two city pages, two band pages, health report (it now says no new place since Dec 26). Turned down: a second video ending for Threads, Bluesky and Discord. Not reviewed: the rock playlist spacing fix (1454ef48), whose robot has not run since. For the facts auditor: Lamb of God's Feb 7 (AFAS Arena) and Jan 26 (PSD Arena) venues differ from Five Finger Death Punch's for the same tour.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Auditor (11:26 PM): band-note bounces were never counted, so CLAUDE.md's 'more than 2 bounces in a week = back to 4 a day' could not trigger by itself. scripts/outreach_check.py now counts real bounces in 7 days (a PROBLEM at 3, shown in the health check); dead-inbox auto-replies are listed but not counted. Now: 2 real (Symphony X Dec 28, Nile Dec 29) plus Diamond Head's auto-reply, so the pace stays at 8. Tested against the real files and with a made-up third bounce.",
+   "Auditor: Dec 29 had no new place in social/places.json (the growth task's own prompt never names the file). Added one checked free place (metal starter packs on Bluesky, status next) and a CLAUDE.md line naming the growth task as owner of the place-a-day log.",
+   "Auditor: checked, nothing to fix: all 40 enabled scheduled tasks last ran SUCCEEDED; no GitHub workflow failed in 26 hours; all 6 slots posted Dec 29 on the right platforms; rock video out Dec 29; 0 radio songs without a lyrics check; tour_check 0 MISSING, 0 stale; build clean; radio test passes; home and band page fine at 390 and 1280; no past, duplicate or aggregator-only world shows; launch-gate pages off main; 6 new Instagram handles confirmed Dec 29; next 7 days of posts pass the spam guard. The rock playlist's 'same band closer than 8 songs' was already fixed in code at 3:52 PM (repair swaps); tested offline (11 clashes to 0 in 6 swaps, 12 s); the 6:17 AM run is its first live test.",
+   "Growth playbook: one line on Shorts length (under 15 s often skipped, 30-45 s best) as a test for the growth task."
+  ],
+  "why": "Auditor run, Dec 29 night. Decision test: checks and logs only, no cost, no design change.",
+  "undo": "Revert the auditor commit; the bounce check is the block marked 'Band-note bounce rate' in scripts/outreach_check.py."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Facts auditor fixed 3 errors: Bleeding Through story said 'Christmas Day post' (sources say only a holiday post, Metal Injection Dec 28) and implied Doc Coyle still fills in (he played the Dec 3-5 shows); aisagasu eye shadow bio claimed a Tokyo base, a sold-out WWW X show and a million-view video, none confirmed on two sources (rewritten to confirmed facts); Planet Desert Rock Weekend VII night 4 (Jan 31, Las Vegas) listed Carson, no longer on the official ticket page."
+  ],
+  "why": "Daily facts audit, 31 items checked. Gap closed: CLAUDE.md 'Only what the source says'. Touches: story text, one bio, one festival-night bill; no dates or links removed. Turned down: adding Faerie Ring to Jan 31 (one source only).",
+  "undo": "git revert the 'Facts auditor' commit of Dec 29"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Nothing broken today (caretaker 3:37 PM run): build clean with no warnings; 9 pages checked at 390px and 1280px (home, shows, Phoenix, Testament, news, search, For bands, festivals, rock home) with no sideways scrolling, no broken images, no page errors; side test 2,096 pages all good; no past shows listed; no stale tour checks.",
+   "Design idea saved: email box on newsletter.html is started (7 in 2 days) but never sent."
+  ],
+  "why": "Daily caretaker. Dec 28: 25 visitors, 1 listener, 1 play tap, 0 sign-up clicks. Weakest step: joining the email (people start typing, nobody presses Join). Touches: nothing on the site. Turned down: changing the sign-up box (design freeze; saved for Heavy).",
+  "undo": "Nothing to undo (log and idea only)"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "Rule: no new projects until Jan 31, 2027 (fans, first unsigned bands, legal basics only); show data collection keeps running.",
+  "why": "Heavy said yes on Dec 29. Views doubled since Dec 26 but YouTube subscribers stayed at 13 and there are 0 real email fans. Touches: every task that adds features. Turned down: pausing the data work (Heavy wants it kept).",
+  "undo": "Remove the NO NEW PROJECTS line in CLAUDE.md"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "\"Remove songs now\" has its own waiting line and waits for a running reshuffle.",
+  "why": "Heavy took Venom 'Welcome to Hell' and Kerry King 'Where I Reign' off at 1:22 PM, but both removal runs were cancelled by page rebuilds waiting in the same line. Touches: only that workflow. Turned down: moving page rebuilds out of the shared line (they write the same pages as other robots). Same weak spot remains for other site-robots jobs: a waiting one can be bumped by a newer one, and their next scheduled run makes it good.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Every show and festival's Google event data now carries a short description and a picture (2,692 events on band pages, city pages, Arizona tours and festival pages)."
+  ],
+  "why": "Google Search Console emailed Dec 29: Events missing \"description\" and \"image\" (non-critical, but they help shows appear in Search). Caretaker. Touches: hidden search data only, nothing visitors see. Turned down: a band photo per event (no licensed photos), so the site's default share picture is used.",
+  "undo": "Remove the \"image\" and \"description\" lines from tour_event() in scripts/build_pages.py and from the festival event in scripts/festivals_part.py, then rebuild."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "The band called \"Release\" is now Inception (Brazil), album Corpus Hermeticum, 2024. Kept apart from the Norwegian INCEPTION.",
+   "Five INCEPTION (Norway) songs now show Plead for Mercy, 2025 (one said 2015).",
+   "Its lyrics check was cleared, because it was passed without knowing the band; the lyrics check task does it again."
+  ],
+  "why": "Heavy, Dec 29: did not know the band, so Claude traced it. Sources: YouTube Music, Deezer, Apple Music, Underground Extremo review; Bandcamp and Metal Archives for Norway. Touches: band page address, A-Z list. Turned down: putting it on the Norwegian band page.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Health check flags a radio song with no lyrics check the day after it was added (was after 2 days).",
+   "CLAUDE.md: a lyrics check run must count what is left before it says all fine.",
+   "Diamond Head's manager's new address saved for follow-ups.",
+   "YouTube agent skill reviewed, not installed (growth_playbook.md)."
+  ],
+  "why": "Heavy, Dec 29: \"Fix what needs to be fixed\". The 11:37 AM lyrics run saved nothing while 59 songs waited. Touches: health report, lyrics check task, band notes. Turned down: starting the lyrics check task by hand (needs Heavy to ask for it).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Auditor: the health check called 59 songs that joined the radio this morning (Pantera, Black Sabbath, Ozzy hits) 'on the radio for over 2 days with no lyrics check'. Songs newer than the playlist snapshot now count as new (a note, due within 2 days) instead of a false alarm.",
+   "Auditor: the 4 'retry' bands (Nuclear Remains, Konvent, Chained Saint, Justifications), each searched again since Dec 25 with no band, label, management or booking address, moved to 'no_email' (retried after 60 days). The band-notes shortfall alarm now measures against the 150 bands still unwritten, not only 'retry', so a short day is caught even when 'retry' is empty.",
+   "Auditor: one line in growth_playbook.md 'This week' from YouTube's Shorts guide for artists (skip #shorts, 2-3 relevant hashtags)."
+  ],
+  "why": "Every-robot audit, Dec 29 midday. Touches: health report wording, outreach_check notes, band-notes task's list. Turned down: guessing the band of 'Transmuted into Gold' (the scout feed's own key says 'Inception', but several bands share that name and none was confirmed: still Heavy's call per fix_reviews.json); rerunning the lyrics check now (auto mode refused firing the task; its 8:37 PM run covers the 59 songs).",
+  "undo": "git revert this commit (no_email entries can be moved back to 'retry' by hand)"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Second look: Firewind in Denver (Mar 2) is back on the shows list; fan questions no longer repeat within a week; the Testament numbers post counts the whole tour (56 shows in 89 days); the Jan 6 radio post no longer knocks classic rock; named club rooms stay separate shows; two health check lines corrected."
+  ],
+  "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: Denver page, post plan from Jan 5, health report. Turned down: guessing the band behind 'Transmuted into Gold'.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "City calendar shows metal and rock together: 173 rock shows added from the rock side's checked list (1,555 in all), each marked Rock, with a Metal only choice. It is the only page that mixes the two; metal and rock pages, counts and the metal shows report are unchanged.",
+  "why": "Heavy, Dec 29, 2026: \"it works better to see all shows to plan better\". A club plans around both crowds. Turned down: every kind of music, because we don't collect it.",
+  "undo": "Revert this commit (scripts/calendar_part.py, scripts/build_pages.py)."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "City calendar: every month now lists who is playing, the night, the club and the city right under it. Tapping a night narrows the list to that night; a month with more than 10 shows starts with 8 and a 'Show all' button.",
+  "why": "Heavy, Dec 29, 2026: \"It just says how many shows?\" The bands were hidden behind a tap.",
+  "undo": "Revert this commit (scripts/calendar_part.py)."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "City calendar: the city box is now the site's type-to-search box with the drop-down (same one as Your city on the shows page), plus a 'Request it' link for a city that isn't there.",
+  "why": "Heavy, Dec 29, 2026: \"typing and dropdown is better like we do on site\". Still a sample: noindex and unlinked.",
+  "undo": "Revert this commit (scripts/calendar_part.py)."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": "Four more double listings folded into one show (accents: Zenith/Zénith, Düsseldorf/Dusseldorf; and half-listings linked only by the full bill): 1,386 to 1,382 shows, no band lost. The health check now flags any band listed twice in a city on one night. The band pages task re-checks 25 bands every run instead of stopping when nothing is overdue.",
+  "why": "The show count has to be true before anyone can rely on it.",
+  "undo": "Revert this commit (scripts/world_shows_part.py, CLAUDE.md)."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "City shows no longer count one show twice: scripts/world_shows_part.py joins rows for the same city and night when the club is the same under two spellings or a band is on both. 1,408 shows became 1,386; no band lost a date."
+  ],
+  "why": "Found while checking our numbers before publishing any. Side effect: the shows total drops a little on the shows report and city pages.",
+  "number": "double-counted shows: 22 to 0 found",
+  "check_on": "2027-01-05",
+  "undo": "Revert this commit's change to scripts/world_shows_part.py."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Data gaps: show/capacity_queue.json (110 venues, Arizona first) and a CLAUDE.md rule giving the nightly world-shows task a nightly share of club sizes, age limits and source links. No page changed."
+  ],
+  "why": "Heavy: 'We should compete. I'm not afraid'. Turned down: chasing more bands and shows, since the big databases can't be beaten on size.",
+  "number": "club sizes tried (0 today, goal 100) and source links on upcoming tour dates (65% today, goal 90%)",
+  "check_on": "2027-01-12",
+  "undo": "Remove the CLAUDE.md bullet and show/capacity_queue.json."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Quarterly touring trends report: show/trend_panel.json (239 bands, frozen), scripts/quarter_stats.py, show/removed_shows.json (why a date came off). Rules in CLAUDE.md. No page changed."
+  ],
+  "why": "Heavy: 'let's build data for real good trends quarterly report'. Turned down: counting every band, because adding bands would look like growth.",
+  "number": "share of dates with a source link (63% of Jan-June 2027 dates today); first report April 4, 2027",
+  "check_on": "2027-04-04",
+  "undo": "revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "metal-calendar.html (sample, unlinked, noindex): pick any city, see which nights already have a metal show on our list. scripts/calendar_part.py, scripts/city_geo.py (weekly).",
+   "have-your-say.html: people who work in metal now also get 'What eats most of your time?', before the Jan 5 invitations."
+  ],
+  "why": "Heavy: 'Best idea go', 'Why just local?'. Top need in our business research (clubs compete with whatever went on sale last week). Privacy page read again: its Have your say line already covers the new question.",
+  "number": "answers to say/<role>/time by Jan 31; calendar opens once it is linked",
+  "check_on": "2027-01-31",
+  "undo": "revert this commit"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "scripts/data_archive.py: rebuilds the history of every show, festival and venue we ever listed (from Nov 15, 2026) out of git. Writes nothing in the repo."
+  ],
+  "why": "Heavy: 'Yes' to a weekly saved copy of our own tour, festival and venue data. The site only keeps what is ahead; trends need the past.",
+  "undo": "delete the script"
+ },
+ {
+  "date": "2026-12-29",
+  "why": "Heavy asked which playlist gets the most listening time; both sides were counted in one pile. Touches: visitor stats and scorecard only, no look change. Turned down: guessing from page visits.",
+  "undo": "revert this commit",
+  "what": "Listening is now counted for metal and rock separately (radio.js v121: side-start, side-5min), and the rock playlist's YouTube views are read beside the metal one. New weekly robot 'Band numbers' saves public Spotify numbers for our bands (social/band_numbers.json).",
+  "number": "metal_listening_hours vs rock_listening_hours in visitors.json; first full comparison Jan 5, 2027",
+  "check_on": "2027-01-05"
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Email reports to Heavy are back on, all of them (CLAUDE.md, email template note, three task instructions)."
+  ],
+  "why": "Heavy: 'Keep email', 'All email it stays'.",
+  "undo": "git revert this commit and take the email step out of the tasks."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Email reports to Heavy are off except the Sunday end-of-week report (CLAUDE.md, email template note, task instructions). Urgent items come as a short phone alert."
+  ],
+  "why": "Heavy: 'Remove all other email reports'.",
+  "undo": "git revert this commit and put the email step back in the tasks."
+ },
+ {
+  "date": "2026-12-29",
+  "changed": [
+   "Three news stories whose headlines changed on Dec 28 had dead old links; the old addresses now forward to the stories.",
+   "scripts/build_pages.py forwards any story whose headline changes, by itself (news/moved.json); scripts/side_test.py skips forwarding pages.",
+   "New second look on every fix (social/fix_reviews.json), one end-of-week report instead of daily auditor notes, cancelled runs count as failures (CLAUDE.md)."
+  ],
+  "why": "Heavy: 'Is anyone auditing the error decisions Bot fixes?', then 'Yes. No need to see every report just a final review report and stats'.",
+  "undo": "git revert this commit; turn off the second look and end-of-week report tasks."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Auditor: health check 9 no longer reports a failed robot whose workflow file was since removed (the one-off 'Rock confirmation email' test, deleted in 40ac96f after Brevo refused the key, kept the site's Problems list red)",
+   "Auditor: Instagram handle confirmations are now logged per run in social/follow_list.json 'confirmed'/'tried' (Dec 28 backfilled: Kreator, DIO confirmed; Vader, Mastodon, Job For A Cowboy, Forbidden tried) and health check 9e1d flags a run under the 5-a-run rule; CLAUDE.md line added"
+  ],
+  "why": "The Dec 28 follow-list run confirmed 2 new handles (rule: 5) and sent 16 of 20 follows, and no check caught it; a removed test workflow kept crying wolf. Decision test: no cost, keeps Collab invites growing (the growth plan's bottleneck).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Outreach covers rock too, metal always first: band emails up to 8 a day (6+ metal, 2 rock), festivals up to 4 a day with follow-ups, labels and press lists up to 3 a weekday (own task), rock venues cleared"
+  ],
+  "why": "Heavy: 'Make sure we are for both rock and especially metal', 'Metal is always first it's my love', 'So up the festival and stay with them', 'Yes on your answers'",
+  "undo": "Turn off the labels task; put the old limits back in CLAUDE.md, social/media_outreach.json and scripts/outreach_check.py"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "New nightly check (scripts/legal_check.py): anything the site newly collects or any new outside service must be matched against the privacy page and terms.",
+   "Privacy page now says forms on the site are delivered by an outside form service (it was missing)."
+  ],
+  "why": "Heavy: 'Good catch something to audit and review as we build'.",
+  "undo": "Remove the legal_check block in scripts/health_check.py."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "The daily rock video also goes to Instagram, Facebook, Threads, Bluesky and Discord on the one HeavyMusix account, marked ROCK.",
+   "Privacy page and terms: now cover both email lists (metal and rock), say city and country are optional, and describe the sign-up boxes as they work today."
+  ],
+  "why": "Heavy: 'One so everyone knows'. The privacy page still described one metal list and an older sign-up form.",
+  "undo": "rock-short.yml: remove the autopost.py rock step; git revert for the pages."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Rock YouTube channel: one new Short every day, never repeated (scripts/rock_short.py, rock-short.yml, 3:07 PM Arizona): rock news, tours, shows by city, mixes. First one Dec 29. The health check watches it.",
+   "Moved the Dio post to Dec 30 so Black Sabbath doesn't lead two posts on Dec 29."
+  ],
+  "why": "Heavy: 'What about postings for Rock?', 'make new videos not repeating'.",
+  "undo": "Disable rock-short.yml."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Rock side now has its own email: own Brevo list (HeavyMusix Rock Fans) and form, email box on home, stories, bands, shows and the header panel, own /rock/newsletter.html, and its own Tuesday email (scripts/fan_email.py --rock).",
+   "After a fan taps confirm in the email, both sides now say 'You're in. Welcome to the family.' (it used to show the plain home page).",
+   "Rock news and rock band pages now carry the search labels Google and Bing read (NewsArticle, MusicGroup, breadcrumbs), like metal.",
+   "Robots: daily check that both email forms take sign-ups and are not the same list; nightly test fills every email box on both sides, checks the welcome message and the search labels."
+  ],
+  "why": "Heavy: 'Check both rock and metal and fix if not working right', 'you have bots and auditors on it'.",
+  "undo": "git revert this commit; the rock list stays in Brevo."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "The one-field email box now sits right on the metal home page and on every built page (stories, bands, history) instead of a button to another page.",
+   "Black Betty kept on the rock playlist (Heavy)."
+  ],
+  "why": "Almost nobody tried to sign up because the box was one page away. The Dec 27 '3 started, 0 finished' most likely came from our own counter counting arrivals.",
+  "undo": "index.html: put back the Sign up free button; build_pages.py: put back the FANMAIL button; radio.js: remove joinBoxes()."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "/rock/ is now the full twin of the metal side: home, shows by city (club info, ages, directions, My shows), festivals, news, bands A-Z with band pages, search, menu, About, Get heard, player and pop-out. Built by scripts/rock_site.py from the metal files with rock data.",
+   "173 rock arena, stadium and Sphere dates added (Def Leppard, Foo Fighters, Bon Jovi, Rush, Creed and Shinedown, Lynyrd Skynyrd and Foreigner), two sources each.",
+   "Band form asks Metal, Rock or Both.",
+   "scripts/side_test.py: total link and file review of both sides, daily. Found and fixed a dead link on the metal About page."
+  ],
+  "why": "Heavy: \"exactly the same, same process. Its just different music\", \"big arenas\", \"forms may need to be updated for Metal or Rock\", \"flawless for Rock and Metal\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "rock.html: mood mixes (Road trip, Workout, Party, 80s glam, Grunge and 90s, 2000s to now; Power ballads shows once 8 are on the playlist). Lists in social/rock_moods.json.",
+   "Now-playing scroll on computers rotates news, upcoming shows and our own promos for Metal and Rock."
+  ],
+  "why": "Heavy: \"add more playlist for Metal or Rock like you did work out, or driving ... More choices\", \"Add more to computer scroll ... like a rotation\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "rock.html (new, built by scripts/rock_part.py every rebuild): HeavyMusix Rock page with the 24/7 hard rock playlist, its own player and song scroll, rock and crossover shows and news.",
+   "Metal | Rock switch on the first line of every page (the design Heavy approved Dec 28).",
+   "Now-playing scroll on computers also shows the top metal story and today's metal shows (show/scroll.json).",
+   "All of it follows the 11 skins."
+  ],
+  "why": "Heavy: \"Like to see if we can add Metal and Rock so people know we offer both\", \"even cross over\", \"should we add anything more\", \"Should work for all the skins\". The rock playlist and YouTube channel are live, which the switch waited for.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "show/bands.json: After The Burial's six 2027 festival dates named days no festival has announced; now each festival's first day with 'festival <dates>, day not announced' and two sources (band calendar listing + festival lineup).",
+   "show/bands.json: Alkaloid bio no longer says 'from Bavaria' (only 'Germany', founded 2013, is confirmed by label and band); Aggression bio no longer presents the Viocracy-era lineup as the current one.",
+   "news.js: three headlines (Cannibal Corpse fall tour, Hellsinki first wave, Metal & Beer Fest Philly) no longer name blocked bands; old story pages removed (their URLs change with the title).",
+   "scripts/health_check.py 9e1c (festival days) and 9e1 (blocked names in news headlines); build_pages.py warns on a blocked name anywhere in a headline; CLAUDE.md line."
+  ],
+  "why": "Facts auditor: CLAUDE.md 'We say only what's true' and the block list.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "radio.js, style.css: the now-playing song bar always moves now; it sat still on wide computer screens because short song names fit without moving.",
+   "doors.js: the opening is shorter: logo hold 0.7 s (was 1.5), push at 1.5x speed (about 2 s, was 2.6)."
+  ],
+  "why": "Heavy: \"Scroll ... its just a stagnet\" and \"opening page too is too long for the dude opening through the wall or door\".",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "history.js: today's 'This day in metal' moments for Jimmy \"The Rev\" Sullivan (Avenged Sevenfold) and Alexi Laiho (Children of Bodom) linked 'Listen on HeavyMusix Radio' to band pages that don't exist (neither band is on the radio). The moments stay; the dead link is gone (band: \"\").",
+   "scripts/health_check.py 4b: flags any history.js band link whose bands/<slug>.html doesn't exist, so it can't happen silently again.",
+   "scripts/world_shows_part.py: one show listed twice when a tour date wrote the club as 'Arizona Financial Theatre (with Polyphia)' (Phoenix, Feb 5: Ladrones alone and Polyphia, Ladrones, RJ Pasin). A '(with ...)' note no longer splits a show, and when two rows of the same show merge, a band missing from the bill is added instead of dropped (Lima: Slipknot, Hatebreed). Count is now 1,407 real shows (was 1,449 with doubles); 9 city pages fell under the 3-show minimum and go away (old links fall to metal-shows.html through 404.html)."
+  ],
+  "why": "Broken link and double-counted shows on the home page and city pages; 'We say only what's true'. No look change.",
+  "undo": "git revert this commit (history.js, scripts/health_check.py, scripts/world_shows_part.py) and rebuild"
+ },
+ {
+  "date": "2026-12-28",
+  "change": "New: metal-shows-report.html (busiest cities, countries, venues, touring bands, shows by month, all-ages share), built daily from the shows we already list, linked from metal-shows.html; a monthly snapshot in show/shows_report.json gives 'up N since last month'. Shop page: an anonymous 'I want a HeavyMusix shirt' tap (counted as shirt_want in visitors.json, once per device) and the email box for the shop opening. Scorecard: money_milestones (YouTube entry and full tier progress, email fans toward 1,000).",
+  "why": "Heavy, Dec 28, 2026: 'Yes' to the milestone tracker, monthly shows report and shirt demand count. Uses existing data, no new personal data, current look.",
+  "number": "shirt_want before the February shirt launch; links and quotes to the report; email joins from shop",
+  "check": "2027-01-28",
+  "undo": "remove the shows_report_part.py exec line in build_pages.py and the line in world_shows_part.py; git revert the shop.html change"
+ },
+ {
+  "date": "2026-12-28",
+  "change": "Get heard page: the 'Tell me when it opens' button sent bands to the fan email page (16 visits Dec 27, 0 sign-ups, 3 started and quit). Now the email box sits right in the 'Submissions open soon' box (same one-box form and look), and the 'Tell us what your band needs' survey link moved up under it. Also removed the live-region role from that box, since it now holds a form.",
+  "why": "Heavy: 'Change update what needs to be done.' Passes the Decision test: no new data beyond the existing email list and privacy page, same Style C look (growth exception), helps bands and us.",
+  "number": "join-sent/submit and say/sent/band per week (were 0)",
+  "check": "2027-01-11",
+  "undo": "git revert this commit (submit.html)"
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Band pages: 'Next show: <date>, <city> · N dates' under the band's city, jumping to the tour dates (were about 2 phone screens down). Counted as next-show taps.",
+   "For bands: 'Tell me when it opens' now goes to newsletter.html#join (the sign-up page) instead of the general Join panel. Counted as submit-tellme.",
+   "newsletter.html: 'A taste of what you get' under the form: the 3 newest stories and today's band tip, live from news-latest.js and tips.js.",
+   "Fix: newsletter.html counted a 'join-start' whenever a /join link focused the email box for the visitor, so Dec 27's 3 'starts' were just arrivals, not abandoned sign-ups. It now counts only when someone types."
+  ],
+  "why": "Heavy, Dec 28, 2026: \"Fix and I like the ideas\" (the two design ideas saved that day). Numbers: next-show taps; join-sent/newsletter and submit-tellme; check Jan 11, 2027.",
+  "undo": "build_pages.py: remove next_html and id=\"tour\" and rebuild; style.css: remove the .nextshow lines (style.css?v=178); submit.html: put back the data-follow button; newsletter.html: remove the #taste section and its script, and change the join-start listener back to focusin."
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Design check: the radio player warmed up off screen (so the first tap plays at once) was hidden from screen readers but its buttons could still take keyboard focus (WCAG 2.2 AA failure on 5 of 6 pages checked). It is now 'inert' until the radio starts; no change to the look. radio.js v113; radio test passes."
+  ],
+  "why": "Accessibility fix (WCAG 2.4.7/4.1.2), design researcher 12:41 PM",
+  "undo": "In radio.js remove 'd.inert = true;' in buildDock and 'w.inert = false;' in withPlayer, bump radio.js?v="
+ },
+ {
+  "date": "2026-12-28",
+  "changed": [
+   "Auditor: 'No Hoard of Value' showed under a fake band 'Release' (YouTube placeholder channel); it is Jinjer's (Cloud Factory, 2014). Motorhead's 'The Game' showed as a band called 'WWE' with its own band page. scripts/show.py VIDEO_BAND now names the right band for both; bands/wwe.html is gone (Motorhead's page plays it).",
+   "Auditor: the word 'Release' in a Judas Priest story linked to the fake 'Release' band page; build_pages.py NOT_A_BAND keeps placeholder channel names out of story links.",
+   "Auditor: Symphony X band note bounced (mail@symphonyx.com dead); marked bounced and put in 'retry'; CLAUDE.md now tells the band-notes task to check for bounces before its run ends.",
+   "Auditor: Music News headlines robot skipped by GitHub since 08:52 UTC; started by hand."
+  ],
+  "why": "Every robot's work, 12:26 PM check",
+  "undo": "Remove VIDEO_BAND in scripts/show.py and NOT_A_BAND in scripts/build_pages.py, then rebuild; revert the band_notes.json bounce lines."
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Auditor (every robot's work, 11:26 PM)",
+  "changed": [
+   "Band pages: tour_check.py showed 6 MISSING dates. Testament +15 Meshuggah 'Forty-Year Anomaly' support dates (incl. Red Rocks, Oakland, Inglewood; Blabbermouth + Loudwire, support named for the whole trek; festivals left out). Synestia +26 August Burns Red spring 2027 dates (Blabbermouth + Metal Injection). Left to Suffer + May 9 The Van Buren, Phoenix (Metal Injection: on the whole Carnifex tour; Ticketmaster lists the show). Now 0 MISSING. Undo: revert this commit's show/bands.json.",
+   "shows.js: removed Nervosa, Rosetta Room, Mesa, Feb 2, 2027 (no src; only resale sites list it, not Live Nation's Rosetta Room page, and Nervosa's 2027 tour starts Feb 21 in the east). Added src to the May 9 Carnifex Van Buren show. Undo: restore the line.",
+   "Gaps closed: health check 9e1b now counts Arizona shows with no src and makes one within 30 days a problem (31 upcoming have none, soonest Feb 5: a note today); new 9d2 makes a day with no new place in social/places.json a problem (Dec 27 had none). CLAUDE.md: the band-bios '40 dates' cap never drops a date of a bill we list; the follow-list task confirms at least 5 NEW Instagram handles a run (Dec 27 run sent 20 already-confirmed ones, count stayed 19)."
+  ],
+  "why": "Auditor: our own pages must show every date of a bill we list, and every listed show must be confirmed.",
+  "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (11:xx PM)"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Site manager (Heavy: \"Do now what you recommend\")",
+  "changed": [
+   "Email offer now leads with shows near you: the Join free box says 'Metal shows and big stories, every Tuesday. Free.', the email tile on built pages says 'Metal shows near you, every Tuesday', and newsletter.html's title, heading, lead and share text lead with adding your city. Words only, same look (growth exception). Number: sign-ups (0 in Dec 17-26). Check Jan 17, 2027. Undo: revert this commit's wording in radio.js, build_pages.py FANMAIL and newsletter.html.",
+   "City show pages: the Google description lists each band once (Phoenix showed Ladrones twice) and names up to 6 bands. scripts/world_shows_part.py.",
+   "YouTube Shorts about one band with upcoming checked dates now carry line two: 'Is <band> coming to your city? Next: <date>, <city>. All dates: <band page>' (scripts/yt_short.py next_show_line). Number: visitors from YouTube (30 in Dec 17-26). Check Jan 17, 2027. Undo: make next_show_line return ''.",
+   "Google check: our Phoenix shows page does not appear for 'heavymusix.com metal shows phoenix', so the gap is indexing, not titles (titles, sitemap, site verification, IndexNow and event data are all in place). Heavy's 5-minute Search Console check added to the Metal list."
+  ],
+  "why": "Decision test: true, free, words only; good for fans (their shows) and bands (their dates seen); aims at the weakest steps (site visits from Shorts, email sign-ups)."
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Facts auditor",
+  "changed": [
+   "200 Stab Wounds' band page showed 4 of 55 tour dates: added the whole Whitechapel European run (30 dates, Jan 22-Mar 2) and the Power Trip North American run (25 dates, incl. Apr 13 Mesa, Nile Theater), sources Blabbermouth, Metal Blade, Live Nation",
+   "18 more tour dates added to band pages from shows we already list with the band on the bill: Testament Apr 27 Phoenix, Coroner Mar 10 Mesa, Archspire May 4 Mesa, thrown and Guilt Trip Mar 28 Mesa plus their tour, Nuclear Remains Jan 29 Mesa, Synestia Apr 21 Winnipeg",
+   "Block list: King Diamond and Mercyful Fate added to rotator/not_here.json (Heavy blocked both on Dec 27); their Bloodstock and Leyendas del Rock rows left the shows pages; history moments about Dissection, Deicide and King Diamond removed (5 lines); Immolation taken out of the Doomstar Bookings roster line on band-kit.html",
+   "Show sources: TesseracT's Jan 22 Mesa date leaned on a resale site; now Live Nation plus the Nile's own calendar. Sources added to 6 Arizona shows that had none (Rosetta Room Jan 2, Brutal Bash 3, Nile/Coroner, Shadow of Intent, The Iron Maidens x2, from the band or venue)",
+   "Hellsinki story: 'Ensiferum' corrected to 'Ensiferum's Early Years with Jari Mäenpää' (what the festival booked)",
+   "New checks: scripts/tour_check.py now flags any band on the bill of a show we list whose page lacks that date (found 40); scripts/health_check.py 9e1 flags block-list names in history.js, agencies and queued posts, and 9e1b flags shows resting only on aggregator sites"
+  ],
+  "why": "Daily facts audit (Heavy, Dec 27, 2026: 'auditors on everything', 'Just fix it'). We say only what's true; the block list covers history and every list. Number: MISSING lines from tour_check.py, goal 0 every day",
+  "undo": "git revert this commit (each data change is in show/bands.json, shows.js, history.js, rotator/not_here.json, show/agencies.json, news.js)"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Site manager",
+  "changed": [
+   "Have your say: six new choices under 'First, who are you?' (label, manager, booker or promoter, venue, DJ/radio/podcast, metal writer) open a section 'For people who work in metal' with five tick questions: what hurts, what's working, the one thing to change, what would help (up to three), where the business is going. Counted by role as say/<role>/... in visitors.json 'survey'",
+   "Yearly invitations set up: social/industry_survey.json (rules and log), CLAUDE.md line; the media outreach task sends up to 5 a weekday from Jan 5 to Jan 31, 2027"
+  ],
+  "why": "Heavy, Dec 27, 2026: 'Separately and yearly send the same to labels management bookers dj. Etc to learn and understand pain change works improvement to what works', then 'Go'. Number: answers per role, goal 25 each by Jan 31, 2027. Same look, ticks only, no names, no price or deal questions",
+  "undo": "delete the six role choices and the sy-ind section in have-your-say.html, and the CLAUDE.md line and social/industry_survey.json"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Site manager",
+  "changed": [
+   "Have your say: new band question \"What's working for your band right now?\" (tick boxes: fans who come back, merch at shows, selling music straight to fans, a venue or promoter that treats us right, social media, other bands, radio/playlists/press, not much yet), right after the money question. Totals arrive as say/band/works/* in visitors.json \"survey\""
+  ],
+  "why": "Heavy, Dec 27, 2026: \"Yes what works. That's important\". The questionnaire only asked what's wrong; what already works tells us what to copy and build on. Same look, ticks only, no names",
+  "undo": "delete the \"What's working for your band\" fieldset in have-your-say.html"
+ },
+ {
+  "date": "2026-12-27",
+  "changed": [
+   "have-your-say.html: 3 new band questions (ticks only): what eats your band's time, what you'd pay someone fair to take off your plate (up to 3, with 'we'd rather learn it ourselves'), and a fair price range"
+  ],
+  "why": "Heavy asked (Dec 27, 2026) to add 'what costs you the most money or time, and what would you pay someone to fix' to the survey, so paid band offers are built on what bands say, not guesses (his value test: no rip-offs). Totals land in visitors.json survey as say/band/time|pay|price/*.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Site manager",
+  "changed": [
+   "Brought back band-kit.html (the Band Survival Kit page the weekly email and the email page link to) and have-your-say.html (the /say questionnaire). A site-wide player update on Dec 26 at 5:58 PM left both holding only the character \"2\", so for a day they showed a blank page. Restored from the version before, with today's header (Festivals link) and player version",
+   "New health check 2b: any page that is empty or wiped is flagged, so a bulk edit can't blank a page unnoticed again (scripts/health_check.py)"
+  ],
+  "why": "Found while checking the email page's promises: it sends fans to the Band Survival Kit, which was blank. Number: wiped pages, should be 0. Decision test: fixes broken pages, no design change",
+  "undo": "git revert this commit (not advised: it brings the blank pages back)"
+ },
+ {
+  "date": "2026-12-27",
+  "changed": [
+   "Playlist reshuffle: at most 100 YouTube changes a day (was 130), adds and removals included. Frees 1,500 of the 10,000 daily points (.github/workflows/playlist-rotator.yml)"
+  ],
+  "why": "The daily YouTube limit ran out on Dec 27: 25 song removals and the comment check were blocked. Number: days the limit runs out, should be 0. Check Jan 10, 2027; if it still runs out, prepare Google's quota extension form for Heavy. Cost: band spacing catches up more slowly",
+  "undo": "put 130 back in place of 100 in playlist-rotator.yml"
+ },
+ {
+  "date": "2026-12-27",
+  "by": "Auditor",
+  "changed": [
+   "Fan questions: the 1:41 PM and 8:41 PM questions no longer start from the same place (plan had 'Local legends' 3 days running, 'Opening track' 2 nights running); night promo offset 3 -> 6 so it never repeats the 11:41 AM promo 3 days later (scripts/social_plan.py)",
+   "Removed the Jan 3 Disturbed queue post: Disturbed is off the radio and has no page, so its 'Hear Disturbed free on HeavyMusix Radio' line and link were false (social/queue.json)",
+   "Radio Show and headlines robots now commit every page the build writes (bands-a-z, metal-shows, metal-festivals, world-shows.js, song share pages s/); the Radio Show took the King Diamond and Mercyful Fate pages down at 10 AM but left 6 links to them on bands-a-z and festival pages. Build pages also reruns when rotator/not_here.json changes",
+   "New health check 9b4: same post within 3 days, queued posts whose page is missing or whose band has no radio songs"
+  ],
+  "why": "Auditor run: half the day's posts (midday, matinee, night) were never in the preview robots use, so repeats went unseen; robots built pages they didn't commit",
+  "undo": "git revert the 'Auditor:' commit of Dec 27, 2026 (the Disturbed post is in git history if wanted back)"
+ },
+ {
+  "date": "2026-12-27",
+  "changed": [
+   "For bands and About: \"offensive, all welcome\" was no longer true under Heavy's music rule. Both pages now say what we welcome and what we don't play, in plain words"
+  ],
+  "why": "Heavy asked how we tell bands what we don't accept; bands should know before they send music",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-27",
+  "changed": [
+   "Mercyful Fate's song and band page are back on the site (Heavy: keep both). The site hid any song ever put on the removal list, even a cancelled removal; fixed in scripts/show.py",
+   "Gym playlist: 10 songs that left the radio swapped for 10 metal songs that are on it; the Dec 31 post no longer names Rammstein"
+  ],
+  "why": "Morning check",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "by": "Auditor (11:26 PM run)",
+  "changed": [
+   "Spam guard: Metallica was set to lead posts 12 hours apart (Lars Ulrich Dec 26 evening, Master of Puppets Dec 27 morning): Judas Priest's kitchen story moved up to Dec 27 morning, the Metallica post dropped",
+   "Anthrax led two posts a day apart (Metal Hammer song of 2026 on Dec 30 night, Scott Ian Dec 31): the Metal Hammer post moved to Jan 4 night",
+   "Dio's horns story (names Black Sabbath) sat a day before the Jan 2 Black Sabbath post: moved to Jan 6 afternoon",
+   "scripts/social_plan.py: the famous-band afternoon post now skips bands that led a post in the last 2 days (it had picked Metallica again for Dec 27)",
+   "scripts/health_check.py: new spam guard raises a problem when one famous band leads two posts within 2 days in the next week (tested against the real queue: caught the Metallica clash, clean after the fix)",
+   "Meshuggah's three Nordic Aug 2027 dates (our Dec 8 story) are not on the band page: only one proper source found (Lambgoat); held in show/tour_check_ok.json until Jan 3, 2027, then tour_check asks again. tour_check.py now supports such dated holds (\"until\") so no tour can be parked forever",
+   "social/media_outreach.json festival rule matched to CLAUDE.md: up to 2 festivals a day on top of the 3 venue notes (it said 1 a day inside the 3; Dec 26 sent 0 festival notes)"
+  ],
+  "why": "Auditor: Heavy, Dec 27, 2026: 'Max out posts. But again concerned on issues and spam' and 'Just fix it don't ask do it'",
+  "undo": "git revert the 'Auditor:' commit of Dec 26 (queue moves are marked \"moved\" in social/queue.json)"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Two more bands off the radio, the site, the waiting list and the festival bills"
+  ],
+  "why": "Heavy: 'Both remove'",
+  "undo": "only on Heavy's word"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Behemoth is off the radio, the site and the waiting list (1 song playing, 4 waiting)"
+  ],
+  "why": "Heavy: yes, take the band off",
+  "undo": "only on Heavy's word"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "'Get shows near you by email' box on the shows hub, every city page and the Arizona shows page",
+   "The Tuesday email opens with the shows near each fan's city, if they gave one"
+  ],
+  "why": "Heavy asked for show reminders and said 'Do what's best'. Our sign-up already promised local shows; now the email really does it",
+  "number": "join-start/shows, join-sent/shows, email subscribers (0 real fans now)",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "One block list for radio, shows, festivals and news (rotator/not_here.json)"
+  ],
+  "why": "Heavy, Dec 26: one list of names we don't play, list or cover, used everywhere",
+  "undo": "only on Heavy's word"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "'Remind me' on every festival and cruise: adds it to the fan's own calendar with reminders 30 days, 7 days and 1 day before"
+  ],
+  "why": "Heavy: 'could we offer show reminders'. Works today, free, collects nothing",
+  "number": "festival-remind taps",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Festival search now covers every announced band: 1,505 bands on 48 festivals and 4 cruises (was 83 of ours)",
+   "Jinjer: 13 festivals (was 1)",
+   "Search matches the start of words, so 'ji' no longer finds Gojira",
+   "Added Jera On Air, Rockharz, Rockstadt Extreme Fest; 30 festival pages (was 12)"
+  ],
+  "why": "Heavy tested it: Jinjer had one festival and Gojira showed up for 'ji'. Lineups were empty for most festivals",
+  "number": "festband-search and myfest-save events",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Header: Festivals is its own link after Shows (Shows, Festivals, News, Bands, Get heard) on every page",
+   "metal-festivals.html: 'Where is my band playing?' search shows every festival a band is on, with dates, Play and a star",
+   "Star any festival or cruise: it lands in My festivals and My shows with a countdown, on the fan's device only",
+   "Same-page navigation no longer stacks two save-list listeners"
+  ],
+  "why": "Heavy, Dec 26: band search with the festivals, 'a save like shows', festivals separate after shows in the header links",
+  "number": "festival page visitors, myfest-save and festband-search events, plays from those pages",
+  "check": "2027-01-26",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "404.html: a festival or city page that came off after its last date now sends people to the full list instead of a dead end"
+  ],
+  "why": "Festivals and clubs share these links; they must not break after the event. Checked with a test build dated Jan 20, 2027: no past show left on any page.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "metal-festivals.html: 45 festivals and 4 cruises, 2027 and forward, with a city, country, festival and band search",
+   "12 festival pages with a Play button for that festival's bands (metal-festivals/)",
+   "83 band pages now list the band's festivals and cruises",
+   "'Festivals and cruises' in the menu and on the shows page"
+  ],
+  "why": "Heavy asked for it. Good for fans (find it, hear it), bands (heard before the show), us (something every festival can share; a page people search for by name). Number: visits and plays on festival pages from 0; check Jan 26, 2027.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "submit.html: 35-second video 'What a band gets', above the written list",
+   "about.html and the home page's 'Why MetalHeads love it here' card: 33-second video for fans",
+   "radio.js: a page video stops the radio and the radio stops a page video"
+  ],
+  "why": "Heavy asked: 'when bands are on site they can read or watch what we offer', 'Same for fans'. Number: promo_plays in visitors.json from 0, and email sign-ups; check Jan 26, 2027. When submissions open, change the last band scene in scripts/stories/site-promo.html and run scripts/site_promo.py bands.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "have-your-say.html (short link heavymusix.com/say): anonymous questionnaire for bands and fans, 5 questions each, ticks only",
+   "submit.html: one line links to it",
+   "privacy.html: says how the answers are counted",
+   "visitor_stats.py: 'survey' totals each day"
+  ],
+  "why": "Heavy asked for it: 'to serve bands better and fans and change the music world'. Good for bands (we build what they need), fans (heard), us (facts for band services). Number: people who answer (say/sent), from 0; check Jan 26, 2027.",
+  "undo": "Delete have-your-say.html and say/, the submit.html line, the two queue posts and the updates.json line"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "submit.html: the 'Submissions open soon' box now has a 'Tell me when it opens' button that opens our own email box; the Instagram link that sent bands away is out"
+  ],
+  "why": "Growth exception. Get heard was one of our most-opened pages (at least 12 visits Dec 22-25) and a dead end: bands read 'not yet' and left. Number: email sign-ups from 0, check Jan 9, 2027. Page not rearranged, same button style.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "about.html: the old page text is back, under the new headline 'I got tired of searching for metal. So I built this.'"
+  ],
+  "why": "Heavy: 'Keep the headline and put back the old one'",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "about.html: band names out of the story, Heavy's reason for building it in"
+  ],
+  "why": "Heavy: 'I like the headline but not the bands. Let's just say why'",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "about.html: new short story in Heavy's words on top (his pick, version A), Listen free and Join free buttons; the two bullet-list boxes and the extra email button came off; fine print stays folded below"
+  ],
+  "why": "Heavy asked for it and approved the exact words: 'A update site'. Number: play and join taps on the About page, check Jan 9, 2027.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "metal-2026.html: new page, every radio song with a checked 2026 year, one Play for all (built by _year_page in scripts/build_pages.py, gym.html's design, not in the menu)"
+  ],
+  "why": "Growth exception: gets visitors to press Play while year-end lists are everywhere. Good for fans (hear the year in one press), bands (their new songs heard), us (plays). Number: visits and play taps on the page, from 0, check Jan 9, 2027.",
+  "undo": "Delete _year_page in scripts/build_pages.py and metal-2026.html"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "band-kit.html: new part 'Agencies that book metal', our own list of 8, each checked on its own site (show/agencies.json)",
+   "newsletter.html: the band bullet now mentions the list",
+   "2 new band tips: when you are ready for an agent (b17), never pay one up front (b18)"
+  ],
+  "why": "Heavy: 'Yes our own list'. Good for bands (saves writing to the wrong agencies), fans (more tours) and us (a reason to join the email). Existing design only. Number: email sign-ups, from 0, check Jan 9, 2027.",
+  "undo": "Remove the agencies section from band-kit.html, the end of the newsletter bullet, and tips b17 and b18"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "13 robots now try their save up to 5 times when another robot saves at the same second",
+   "The on-time helper starts all six daily posts, not just two",
+   "CLAUDE.md: one list of today's settings that wins over older wording in the scheduled tasks"
+  ],
+  "why": "The headlines robot failed at 2:07 PM because it tried once; the 1:41 PM post started late. Heavy: make sure the bots are updated and working.",
+  "undo": "Revert this commit; set the 'daily posts on time' task back to 8:41 and 17:41"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "FIX: Google showed about 11 of our 620 pages (no band page, no city show page). The page list now carries true change dates (show/lastmod.json) instead of 'today' for 436 pages every day.",
+   "New full lists with plain links: bands-a-z.html (every band) and news-archive.html (every story by month), linked from the Bands and News pages.",
+   "City show pages: title now 'Metal Concerts in <City> <year>: <N> Metal Shows', the words people search; every site above us had the year.",
+   "City show pages are now sent to Bing's instant list too (they never were); every page goes once.",
+   "At the Gates and Children of Bodom were listed under their YouTube usernames; names and pages fixed."
+  ],
+  "why": "Heavy, Dec 26: 'do everything it takes to grow listeners email views bands'. Search brings people who are already looking. Number to move: pages Google shows (site:heavymusix.com, about 11 on Dec 26) and visitors from Google/Bing (4 of about 100 a week). Check Jan 9 and Jan 23, 2027.",
+  "undo": "git revert the 'Search: true dates' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Join free now opens with the email box itself (one field, one button) above the social links, on every page; it used to list links off our site with the form a page away. Steps counted as join-start/panel, signup-click/panel, join-sent/panel.",
+   "FIX: the weekly fan email can't go out twice in a week (Dec 15 did) and has several Tuesday-morning starts (Dec 22 went out at 1:50 PM). Its subject leads with the best-known band."
+  ],
+  "why": "Heavy, Dec 26: 'Always a yes to get growth and listeners' and 'do what has to be done to get ... email list'. Number to move: join-sent and email subscribers (0 real fans on Dec 26). Check Jan 9, 2027.",
+  "undo": "git revert the 'Join free: email box in the panel' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "Band pages (225): the top red button now plays that band ('Play Iron Maiden: 16 songs, free. No sign-up.') instead of the general radio; the page's own Play button shows while something is playing. Counted as play-tap/band-top.",
+   "FIX: the Listen button vanished on every page after the first once the radio had been started. It now stays. radio_test.py checks both."
+  ],
+  "why": "Heavy OK'd the picture, Dec 26: 'Do it', 'Make this work'. Posts send fans to band pages for one band; about 1 in 25 visitors presses Play. Number to move: play_taps per visitor (4% Dec 20-25). Check Jan 9, 2027.",
+  "undo": "git revert the 'Band pages: top button plays the band' commit"
+ },
+ {
+  "date": "2026-12-26",
+  "changed": [
+   "FIX: taps on a band page's Play button are now counted (play-tap/band-page, radio.js v103). Posts send fans to band pages, so the busiest path was missing from play_taps.",
+   "FIX: visitors.json now carries play_blocked (someone pressed Play and the phone wanted a second tap); radio.js sent it since Dec 23 but the report dropped it."
+  ],
+  "why": "Heavy, Dec 26: 'Do what has to be done to get views listeners and email list.' We can't fix visitor -> listener while blind to its main step. No change to the look.",
+  "undo": "git revert the 'Fix: count band page plays' commit"
+ },
+ {
+  "date": "2026-12-25",
+  "changed": [
+   "radio.js v102: on phones, Heavy's Radio Show talk breaks now pause when the screen locks or the fan switches apps (YouTube already pauses there) and pick up together with the songs when the fan comes back; a song left waiting after a talk break starts on return."
+  ],
+  "why": "Heavy asked (Dec 25, 2026): 'if someone scrolled away music stops. Does show end too? Can we sync the two?' Fix, not design. Ready for when the first episode goes live (all 5 still need voice).",
+  "undo": "Remove the 'if (!POPOUT)' visibilitychange block after the pop-out one in radio.js and bump ?v=."
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
+   "Daily tips (home and series pages) end with: 'Free from HeavyMusix: bands never pay to be heard here, and we'll always show you the fair way.'",
+   "Band Survival Kit end card adds: 'Bands never pay to be heard on HeavyMusix.' (new episodes; Heavy approves each before release)",
+   "Club info panels show 'Merch: Bands keep 100% of their merch' for fair venues once confirmed"
+  ],
+  "why": "Heavy asked (Dec 24, 2026): use the fair-to-bands message in the education videos and tips as why HeavyMusix is the band's place; fair venues help bands get paid.",
+  "undo": "Remove the tipsrc line in tips.js renderTipOfDay (bump tips.js ?v=), the GOLD line in scripts/series_episode.py end card, and the merch lines in venues.js/build_pages.py/world_shows_part.py"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
+   "rotator/auto_hits.py: up to 8 songs a day added straight to HeavyMusix Radio from SiriusXM Liquid Metal's most-heard list and big bands' most-played songs (Motorhead, Metallica, System Of A Down, Slipknot, Tool, Korn, Rammstein, Ghost and more); reshuffle budget lowered by the same count"
+  ],
+  "why": "Heavy, Dec 24, 2026: 'Can you start automatically adding the ones people are streaming most'. The radio had 4 Metallica songs and no Motorhead, SOAD, Tool, Korn, Rammstein or Ghost, while new visitors come from posts about famous bands. Number to move: listening hours (goal 100 a week).",
+  "undo": "Delete the 'Add the songs people stream most' step in .github/workflows/playlist-rotator.yml; songs already added come off through remove_queue.json or Heavy's song check"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
+   "News stories: the 'Listen to <band>' button now sits right under the headline, above the story picture, so on phones it shows in the first screen (was about 160px further down, below the fold)."
+  ],
+  "why": "Heavy asked to fix visit-to-Play and said 'You decide' (Dec 24, 2026). Only the order changed; same button, same look.",
+  "undo": "In scripts/build_pages.py story template, move the playband <div class=\"btns\"> line back below the <img class=\"storyart\"> line and rebuild"
+ },
+ {
+  "date": "2026-12-24",
+  "changed": [
+   "radio.js (v101): the radio now also counts every 5 minutes of listening (anonymous event listen-5min/<n>), not just every full half hour",
+   "scripts/visitor_stats.py: listening hours use the 5-minute count when it's larger"
+  ],
+  "why": "Heavy's first goal (Dec 24, 2026): 100 radio listening hours a week. The old count only saw listens of 30+ minutes, so people who pressed Play (2 on Dec 23) showed as 0 hours. No change to how the site looks or works.",
+  "undo": "Delete the listen-5min line in radio.js trackListening() and the h5 lines in visitor_stats.py; bump radio.js ?v="
+ },
+ {
+  "date": "2026-12-23",
+  "changed": [
+   "FIX (health check, issue #18): the afternoon post skips Instagram on purpose (owner, Dec 20, 2026), but the health check called it 'Instagram missed the latest post'. It now ignores Instagram for afternoon posts; every other platform is still checked."
+  ],
+  "why": "A false alarm trains everyone to ignore real ones. Checked the Auto-post logs: the morning Reel reached Instagram, the 2026-12-23-afternoon post went to Threads, Facebook and Bluesky as planned.",
+  "undo": "git revert the Dec 23 evening 'Growth:' commit (scripts/health_check.py, 3 lines)",
+  "check_next": "Next health check issue has no afternoon Instagram alarm."
+ },
+ {
+  "date": "2026-12-23",
+  "changed": [
+   "FIX: the home page's red Listen free bar turned into an empty red circle once the player opened. It now keeps its shape and words: 'Listen free', or 'Playing. Tap to stop' while music plays."
+  ],
+  "why": "A broken-looking button is the last thing a new listener should see. Tested with stand-in players, one that blocks sound and one that doesn't.",
+  "undo": "git revert the 'Fix: Listen free bar' commit",
+  "check_next": "play_taps and listeners"
+ },
+ {
+  "date": "2026-12-23",
+  "changed": [
+   "FIX: Listen free was silent on phones that block sound (iPhones above all). The player muted itself and removed its own 'tap' message. It never mutes now: if the phone blocks the start, a line under the video says 'Tap play on the video to start the music', with a YouTube Music link as backup, and the video can be tapped directly.",
+   "Counts 'play-blocked' so we can see how often phones block the start."
+  ],
+  "why": "Heavy, Dec 23, 2026: 'No music played'. Reproduced with a stand-in player that blocks sound the way iPhones do, before and after. Number to move: radio listeners (0).",
+  "undo": "git revert the 'Fix: radio silent on phones' commit",
+  "check_next": "listeners, play_taps and play-blocked every day this week"
+ },
+ {
+  "date": "2026-12-23",
+  "changed": [
+   "Home page headline now 'All your metal in one place. Radio, news and shows, free.' and the matching search/share description. Words only, no design change."
+  ],
+  "why": "Heavy, Dec 23, 2026, asked for the new pitch on the site and videos, then 'Fix update what needs to be done'. Number to move: radio play taps (0).",
+  "undo": "put back 'Metal radio, news and shows near you. Free, 24/7.' in index.html",
+  "check_next": "play_taps on Jan 6, 2027"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Titles, headings and section names now use New Rocker (owner picked sample 3); logo and body text unchanged; sizes stay one step larger"
+  ],
+  "why": "Owner, Dec 22, 2026: '3'",
+  "undo": "delete the 'Title lettering' block at the end of style.css",
+  "check_next": ""
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Lettering put back to the original fonts and colors (the white/bold and clean-title change is undone)",
+   "Everything one size larger: body text, small capital labels, menu, page links and titles; slogan stays on one line on phones"
+  ],
+  "why": "Owner, Dec 22, 2026: 'Never mind put it back and larger words', 'Lettering I mean'",
+  "undo": "delete the 'Larger lettering' block at the end of style.css",
+  "check_next": "Owner feedback"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Readability: all text white and bolder; small capital labels bigger with less letter-spacing; titles, headings and tile names in a clean bold face (the metal lettering stays only in the logo)"
+  ],
+  "why": "Owner, Dec 22, 2026: 'Lettering just a little clearer ... Hurts to read', 'white bold', 'the wording is rough', 'Both'",
+  "undo": "delete the two 'Readability' and 'Titles in a clean bold face' blocks at the end of style.css",
+  "check_next": "Owner feedback"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "'Your city' on the shows page and the home 'Your metal shows' card is now a type-to-search box with a drop-down (same look as the site search): type a city, state or country, tap the city"
+  ],
+  "why": "Owner asked, Dec 22, 2026: 'Instead of pick your city, search like the others searches as drop down and type in'; 336 cities is too long to scroll",
+  "undo": "remove data-citysearch from the two selects (index.html, scripts/world_shows_part.py)",
+  "check_next": "my-city/* events vs last week"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Radio on heavymusix.com now plays each song itself (the same as the YouTube Music playlist). The official music video is only a backup, used when the song won't play on the site; if both fail, the song is skipped. Before, 465 of 981 songs played their music video."
+  ],
+  "why": "Owner: 'Yes' to songs only with the video as backup. Radio sound: no video intros, skits or different edits; less phone data; the scroll always matches the song. Nothing looks different.",
+  "undo": "git revert 'Fix: radio plays songs first, music video only as backup'"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Shows page: 5 city links (Dresden, Grand Rapids, Joliet, Reading, Saarbrucken) led to missing pages; the city pages and the matching world-shows.js are now published",
+   "Page rebuild robot now also publishes metal-shows/, metal-shows.html and world-shows.js so new city pages can't go missing again"
+  ],
+  "why": "Broken links (404s) on metal-shows.html, found in the daily check. Fix only, no design change (design freeze). Decision test: true, useful, no cost.",
+  "undo": "git revert 'Fix: missing city pages on the shows page'"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Terms page: new YouTube section (we use YouTube API Services; link to YouTube's Terms of Service, which visitors agree to; Google Privacy Policy link; not endorsed by YouTube)",
+   "Privacy page: fuller 'The music player' section with the same two links",
+   "Pop-out player: pauses when its window is minimized or hidden and resumes when it's back; wording no longer promises it plays after you leave"
+  ],
+  "why": "YouTube Developer Policies III.A.1, III.A.2 and III.I.9. Owner OK'd both fixes: 'Make it professional yes'.",
+  "undo": "git revert 'YouTube rules: terms and privacy links, pop-out pauses when minimized'",
+  "open": "For the music lawyer: is the main player in a background browser tab OK, the DJ show format, the 24/7 radio, licenses, sponsors."
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Radio: a first-time visitor's first song is now a famous one (Metallica, Iron Maiden, Slayer, Judas Priest, Dio, Megadeth, Lamb of God, Slipknot, Gojira or Exodus), then their normal mix. Before, it was any song at random. Nothing looks different; returning listeners carry on where they left off.",
+   "YouTube playlist: a famous song is moved to spot 1 after each daily reshuffle (rotator/top_song.py)"
+  ],
+  "why": "Owner: 'Yeah' to a heavy hitter on top of the playlist, and 'Do what is best' to famous first songs on the site.",
+  "undo": "git revert the 'First-time listeners start on a famous song' and 'Playlist: a famous song always opens' commits",
+  "check_next": "Jan 6 review: listen-start and listening hours"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Band pages and every show list in Style C: thin lines, plain band names, small spaced-out labels for age and Club info, quieter star button",
+   "Listen free taps now counted by where they happen (home hero, under the scroll per page, the scroll, the menu) in the daily stats"
+  ],
+  "why": "Owner: 'Yep' to finishing band pages, show lists and tap counting.",
+  "undo": "git revert the 'Band pages and shows in Style C' commit",
+  "check_next": "Dec 29: play_taps by page"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Get heard page: the Band Survival Kit section now shows the drummer video card first (videos coming soon, what they teach), then the daily tips; its button says 'See the Band Survival Kit'",
+   "Band Survival Kit page: the drummer character beside the intro; 'Tell me when it starts' goes straight to the sign-up form"
+  ],
+  "why": "Owner: 'I went to get heard and click survival kit and video show not there'.",
+  "undo": "git revert the 'Survival Kit videos on Get heard' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Home: the Band Survival Kit card with the drummer character now sits inside For bands, reworded to say how it helps: 'Short, fun 3-minute videos that teach your band the business: booking shows, getting paid, selling merch, reading a contract and not getting ripped off.' The tips card is 'Daily band tips'."
+  ],
+  "why": "Owner: 'I like that character promoting videos just carry over and elaborate what it's for to help the band'.",
+  "undo": "git revert the 'Survival Kit card in For bands' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Home: 'Tips for bands' is now 'Band Survival Kit' inside For bands (videos coming soon + today's 3 tips); the separate video card under both groups is gone",
+   "For bands page: the Survival Kit line said 'free checklists'; now says short videos (coming soon) and 3 free tips a day, which is what exists",
+   "Join free panel heading says 'Join HeavyMusix, free' (was 'Follow HeavyMusix'), email row goes straight to the form",
+   "404 page no longer says the site is 'a work in progress'"
+  ],
+  "why": "Owner: 'The band survival kit videos should be part of for bands and not just tips ... check analyze fix repeat so it all makes sense'.",
+  "undo": "git revert the 'Survival Kit under For bands' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "News page in Style C: filters are spaced capitals with an underline on the chosen one, 'Site' and 'Coming soon' filters removed, stories are calm rows with bone titles and small red labels; every label (Tours, News...) on the site lost its box",
+   "Search icon beside Menu on every page: opens the menu with the cursor in the search box",
+   "Two unused fonts no longer load on any page (faster)"
+  ],
+  "why": "Owner OK'd suggestions 1-3.",
+  "undo": "git revert the 'News Style C, search icon, fonts' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Stage lights and crowd back behind the top section (full on home, softer on other pages)",
+   "Sweep fixes: newsletter.html#join anchor now exists (531 links pointed to it), pop-out player page has a heading for screen readers, sign-up spam trap labeled"
+  ],
+  "why": "Owner: 'I like the crowd the lights background', 'Sweep site review fix test links'. Sweep: 1,531 pages link-checked twice, 33 pages opened at phone and computer size: no broken links, images, script errors or sideways scrolling left.",
+  "undo": "git revert the 'Stage lights back; sweep fixes' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Top link 'For bands' renamed 'Get heard' on every page (still goes to the For bands page)"
+  ],
+  "why": "Owner chose 'Get heard': 'Bands' next to 'For bands' was confusing.",
+  "undo": "git revert the 'Top link: Get heard' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Menu trimmed from 16 to 12 links: 'Metal shows worldwide' and 'Find a band' removed (same as Shows and Bands at the top); the three Arizona links became one 'Arizona home scene'; My shows first"
+  ],
+  "why": "Owner OK'd: menu should fit one phone screen.",
+  "undo": "git revert the 'Menu: 12 links' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Email sign-up: bigger email box, the optional 'City and country' box is back (saved to the list's CITY field), full-width Join free button",
+   "Scroll shows the song's year again when it's been checked: 'Jinjer · Pisces (2016)'"
+  ],
+  "why": "Owner: 'the box for email was small', 'I thought we had a form for city state country?', 'no year of song on scroll?'",
+  "undo": "git revert the 'Sign-up v2 and song year' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Menu in Style C: plain dark panel, thin lines, small spaced-out section names, plain links; the boxed quick buttons with icons are gone (they repeated the top links and the Listen button)"
+  ],
+  "why": "Owner: 'Can we do something with menu so it matches styles'.",
+  "undo": "git revert the 'Menu: Style C' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Under the scroll: Join free removed; Listen free is now one bigger button with a white play circle and '24/7 metal radio. No sign-up.', and it switches to 'Playing now / Tap to stop' while music plays",
+   "Header Join free is now a solid red button"
+  ],
+  "why": "Owner: 'The play for free on each page needs to be better and remove the sign up ... make it a button that says join free'.",
+  "undo": "git revert the 'Listen free v2' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Every page except home: a red Listen free button and an outlined Join free button, centered right under the now-playing scroll (home already has its big Listen free)"
+  ],
+  "why": "Owner: 'Add a play button on each page and a sign up ... below the scroll ... in a nice professional placement'.",
+  "undo": "git revert the 'Listen + Join under the scroll' commit",
+  "check_next": "Jan 5: play_taps and join-sent vs the week before"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Email sign-up page: our own Style C form (one email box and a red Join free) replaces the email service's white form; 'Almost in! Check your email' shows in our style; the service's form opens below only if ours fails"
+  ],
+  "why": "Owner: 'I thought the sign up page was in our color and style not a white page', 'Can we not have our own template?' 'Yes'.",
+  "undo": "git revert the 'Sign-up: our own form' commit",
+  "check_next": "Heavy tries one real sign-up; then join-sent/newsletter vs join-fallback/newsletter in stats"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Whole site in Style C (Quiet and black), the look Heavy picked: centered logo with slogan, Menu left, Join free right, Shows/News/Bands/For bands under the logo on every screen, strip shows only Now playing and Up next, home has one red Listen free bar, boxes replaced by hairlines; skins keep their colors and holiday art"
+  ],
+  "why": "Owner: 'Do style c', 'go with it now and incorporate it into the site with skins'.",
+  "undo": "git revert the 'Design: Style C' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Header button now says Join free, in red, instead of + Follow (same panel opens)"
+  ],
+  "why": "Owner: 'I like the join free and not follow.'",
+  "undo": "git revert the 'Header: Join free' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Site look rolled back to how it was right after the quiz came off (Dec 21, 11:22 PM): no top links bar, no Play button on the scroll strip, Follow and the menu button as before, old type, old story art, old home page",
+   "One change kept on top: the real horns-hand logo in the header and footer"
+  ],
+  "why": "Owner: 'Put it back as it was after the metal person question was removed. One xtra change after, replace logo.' News, shows and band data added since stay.",
+  "undo": "git revert the 'Rollback' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Header, same on every page: the logo and slogan alone and centered on plain black, then one bar with Menu, Shows / News / Bands / For bands and Join free",
+   "Home page: new 'Latest metal news' section with pictures (1 big story, 4 smaller) near the top; the Metal news tile it replaced is gone; more space between sections; calmer tiles",
+   "Calmer pages: softer stage beams and crowd on inner pages, slimmer holiday garland, no ornament row above the footer"
+  ],
+  "why": "Owner: 'too much on eyes and logo should be by itself', 'Hamburger on one page then links on top on another. Not consistent at all', 'The home page ... no spacing ... no thought in design organization presentation', 'I trust you will make it nicer'.",
+  "undo": "git revert the 'Design: calm header v3 and home page v2' commit",
+  "check_next": "Jan 5: news story opens from home, play_taps, join-tap"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Footer: the logo showed twice (the old text logo printed on top of the new logo picture); now only the logo picture shows"
+  ],
+  "why": "Owner: 'The bottom with logo is off like duplicate'",
+  "undo": "git revert the 'Footer: one logo' commit"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "After joining, the message now names the email to look for and says to check Spam"
+  ],
+  "why": "Live test (Dec 22, 12:17 AM, our own address): the one-box form worked, but Gmail put the confirmation email in Spam. Two earlier test confirmations (Nov 25, Dec 15) reached the inbox.",
+  "undo": "git revert this commit",
+  "check_next": "Dec 22: compare join-sent with new confirmed fans; if people don't confirm, fix the confirmation email (wording, sender setup) first: nothing else matters more for the list",
+  "result": "Weekly review Dec 27: 0 sign-up taps and no join steps in visitors.json Dec 20-26, so nobody has reached the confirmation email yet. Too little data.",
+  "verdict": "wait (re-check Jan 9 with the email-ask test)"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Header is one clean row on computers: Menu, logo with slogan, Shows / News / Bands / For bands, Join free. Phones: Menu, logo and Join free on one line, slogan under them, the four links in a thin row; music scroll with Play stays under it",
+   "Whole site: buttons, menu, labels, tags, show names and story/card headlines in clean bold type; metal lettering kept for the logo, titles and tile names",
+   "News page: every story card leads with a full-width picture",
+   "Band pages: our own stage art behind the band name; city and worldwide shows pages: our own metal-city-at-night art"
+  ],
+  "why": "Owner: 'Logo slogan top links follow hamburger is too much', 'Too scrunched', 'Redesign ... the entire site with the research', 'look great easy to use quick and not cluttered'. Research: decorative faces only for big short titles (Google Fonts readability guide); 16px+ plain text (ODPHP); bigger pictures on news cards raised page views and recall (Nieman Lab 2015). Re-applied on top of the 'Join and listen' commit, which had dropped the header and art styles; its real logo and Join free button are kept.",
+  "undo": "git revert the 'Design: one-row header, site-wide type, picture cards' commit",
+  "check_next": "Jan 5: pages per visitor, join-tap, play_taps, news story opens"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Real horns-hand logo in the header and footer",
+   "Header button is now Join free: one email box, one tap, in our style, with the socials under it",
+   "Same one-box form on the home page and the email page (replaces the plain white form with two boxes)",
+   "Pop-up character now carries a hook with one button: play the radio, play this band, or join if music is already on",
+   "Privacy page: says the city box is optional"
+  ],
+  "why": "Owner: 'I want what gets people to join and easy... use the real logo too... And listen. Just like the promo hooks.' 6 people opened the email page on Dec 20 and none tapped sign-up; 28 visitors, 0 listeners.",
+  "undo": "git revert the 'Join and listen' commit",
+  "check_next": "Dec 29: join_steps, signup_clicks, listeners, play_taps"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "News stories: new original poster art across the top of every story, the news list and home news (6 pictures: news, tours, releases, Arizona, throwback, stage)",
+   "Story headlines in bold condensed type so long titles read in about 4 lines on a phone",
+   "Every show list: ticket-stub date block (month, day, weekday) on each show; band tour dates lead with the city"
+  ],
+  "why": "Design review: our biggest gap against the big metal sites is pictures (Dec 15 watch log). News stories, band pages and city pages are our most-opened page types after home. Is it worth it: good for fans (faster to scan), bands (their shows stand out) and us (looks like a real metal outlet); fits the dream; moves pages per visitor and time on news; all art is our own SVG, a few KB each, no speed cost.",
+  "undo": "git revert the 'Design: poster art for stories, ticket-stub show dates' commit (old art is in git; scripts/story_art.py redraws the new one)",
+  "check_next": "Jan 5: pages per visitor and news-story visits vs the week before"
+ },
+ {
+  "date": "2026-12-22",
+  "changed": [
+   "Menu button moved to the top left, Follow to the right, on every page",
+   "Header and menu buttons organized: red = do it now, black with a light edge = go or open; same shape and height"
+  ],
+  "why": "Owner: 'Hamburger left do it if research proves, organize design buttons. Do it.' Usability guidance: people look for hidden menus top left. Red Follow was competing with the red Play button.",
+  "undo": "git revert the 'Menu left' commit",
+  "check_next": "Jan 4: menu_opens, play_taps/strip, follow_opens"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Every page: Shows, News, Bands and For bands are now visible links at the top (they replace the 'Free 24/7 metal radio' bar, which repeated the red Play button)",
+   "Menu: button says Menu, big Play radio button inside, duplicates out, fits one phone screen",
+   "News: newest story leads with a big picture, stories start higher, near-empty filters gone",
+   "Computers: holiday skulls no longer cover words"
+  ],
+  "why": "Owner: 'Fix the site and hamburger you believe based on research works... includes presentation... all music sites'. Usability studies: hidden menus get used less, visible links plus a labeled menu do better. Music sites use short one-word links and keep play in view.",
+  "undo": "git revert the 'Menu and look' commit",
+  "check_next": "Jan 4: pages per visitor, play_taps/menu, play_taps/strip"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Every page: red Play / Stop button at the left end of the now-playing strip, always in view while scrolling",
+   "Play taps now counted by button (strip, top bar, scrolling text) in the daily stats"
+  ],
+  "why": "Owner loved it. 28 visitors and 0 listeners on Dec 20; the top bar scrolls away. Chosen over a pop-up because it interrupts nobody.",
+  "undo": "git revert the 'Radio: Play button on the strip' commit",
+  "check_next": "Dec 28: play_taps and listeners after a week. Still near zero: try the small slide-up play bar in place of the skull pop-up."
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Which metal band are you? quiz taken off the site: page, every menu, sitemap and the update list for the fan email; old links go to the home page"
+  ],
+  "why": "Owner said go: results missed twice, and it did not send people to the radio, shows or email.",
+  "undo": "git revert the 'Site: quiz removed' commit (last full version at 7d4ceade)"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Quiz: Deftones removed as a result"
+  ],
+  "why": "Owner: 'Remove it. I'm not a Deftones fan'",
+  "undo": "git revert the 'Quiz: Deftones out' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Quiz: old and new generation answers mixed (records and cassettes to phone clips); new first question 'How did metal first get you?'; ticket question is now half classic bands, half newer ones; 10 questions"
+  ],
+  "why": "Owner: 'It has to be a mix of old and new generation questions. It's metal.'",
+  "undo": "git revert the 'Quiz: old school and new school' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Quiz: Saturday question now has bed with headphones and video games (out: somewhere quiet, learning something specific); show question adds headbanging away from the pit"
+  ],
+  "why": "Owner asked for these answers.",
+  "undo": "git revert the 'Quiz: new Saturday and show answers' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Which metal band are you? rebuilt: 9 new questions (color, food, behavior, a metal band, other music and more); answers now really pick the band; result says why and names two more bands; Back button"
+  ],
+  "why": "Owner: 'The questions should be better. Like music color behavior food metal band other music.'",
+  "undo": "git revert the 'Quiz: better questions' commit",
+  "check_next": "quiz-start vs quiz-done, quiz-share and quiz-play counts"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Radio Show page: no longer says Show #1 is being recorded now",
+   "Email page: removed old 'sign-ups open very soon' and 'the very first one' wording (the email is already going out)",
+   "Checklist page: no longer credits an Episode 1 that isn't out",
+   "AZMusix page: removed the spring 2027 date and 'opens very soon'"
+  ],
+  "why": "Owner asked for a second check for promises we can't keep yet.",
+  "undo": "git revert the 'Site: second sweep' commit"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Every page: the 'Work in progress' bar is now 'Free 24/7 metal radio. Press play.' and a tap starts the radio",
+   "Menu: Shop (coming soon) taken out until there is something to buy",
+   "For bands: Radio Show spot now says 'Once the show starts'; Handbook line removed",
+   "About: 'One day: shows and a label' line removed"
+  ],
+  "why": "Owner: 'Yes make the changes. Nice job'. Only promise what people can use now, and point every page at the radio.",
+  "undo": "git revert the 'Site: only promise what works now' commit",
+  "check_next": "Radio listeners from pages other than home"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "For bands: removed the Bloodline merch button and fold-out",
+   "About: removed the Bloodline section and mentions",
+   "Bloodline parked in CLAUDE.md so no robot puts it back"
+  ],
+  "why": "Owner: 'Remove and put aside'. No store, signed agreement or open submissions yet.",
+  "undo": "Restore the Bloodline blocks in submit.html and about.html from commit 9c23473"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Home, Got a band? card: opens with 'You make the music.' and says plainly we pick songs by the music alone, never for money (free, never exclusive stays)"
+  ],
+  "why": "Owner OK'd ('Yeah') after a promo-ad review: bands see Instagram ads that charge for growth or playlist spots; our honest edge is that we never charge to be heard. Worded so it promises no airplay (Heavy reviews every band first). Decision test: true, professional, good for bands, costs nothing, no money angle.",
+  "undo": "Put back 'Get heard on HeavyMusix Radio. Free, always, never exclusive.' in index.html #t-band",
+  "check_next": "submit.html visits from the home page"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Home: the Play button now carries one plain promise under it ('Free. No sign-up. Just press play.'), and the words 'Play HeavyMusix Radio' start the radio too (before, only the round button did)",
+   "Home: the car tip is shorter (one line on computers, two on phones), so the Play button stands out more (style.css v137)"
+  ],
+  "why": "Owner shared a competitor's page on Dec 21 and liked the idea of one clear promise and one clear action up top ('Go do it', 'It passes our decision process'). Radio listeners were 0 on Dec 20 while the home page was our top page. Decision test: true (radio is free, no sign-up), professional, good for fans and bands, costs nothing, no money angle.",
+  "undo": "git revert the 'Site: one promise on the Play button' commit",
+  "check_next": "radio listeners and home page plays over the next 3 days"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Home page downloads the 700 KB band list and the song list once instead of three times (Band of the day, Unsigned picks and the radio now share one copy; radio.js v80). Home page weight in testing: 3.3 MB down to 1.7 MB"
+  ],
+  "why": "Render check: index.html fetched show/bands.json and show/catalog.json 3 times each. The home page is our #1 page (8 of 28 visitors on Dec 20, most from Facebook on phones), so a lighter, faster first screen keeps more of them. Decision test: legal, professional, good for fans on slow phones and data plans, adds speed, no cost, no money angle.",
+  "undo": "git revert the 'Site: home page loads the band list once' commit",
+  "check_next": "home page visitors and radio listeners (0 on Dec 20); band-list search still finds new bands after 5 minutes (freshLists untouched)",
+  "result": "Weekly review Dec 27: home page still the most-visited page (5-10 a day); listeners 0-2 a day, too few to credit or blame this. It is a speed fix with no downside and search still works.",
+  "verdict": "keep"
+ },
+ {
+  "date": "2026-12-21",
+  "change": "Pop-up character no longer rises over the email sign-up box or any form field, and ducks away when someone taps into a form or opens the sign-up box (radio.js v79).",
+  "why": "On phones its speech bubble covered the city box and Subscribe button on newsletter.html#join, costing sign-ups. Decision test: legal, professional, helps fans sign up, no cost.",
+  "undo": "Remove formCovers() and its three listeners in radio.js."
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Email tiles on story, band and history pages now open the sign-up form straight away (newsletter.html#join), one tap fewer"
+  ],
+  "why": "Every extra step loses people; the tile already says what the email is. Counted separately as signup-click/tile",
+  "undo": "git revert the 'Sign-up: tiles open the form directly' commit",
+  "check_next": "signup-click/tile vs subscribers"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Email page: the sign-up form now opens in a box right on our page when you tap Sign me up (loaded only on tap), with a 'Form not showing?' link as backup. Fans no longer leave the site and the radio keeps playing",
+   "Privacy page: one line saying the sign-up box is our email service's form and loads only on tap",
+   "Every story, band, history and episode page (541 pages) now ends with a 'Get the HeavyMusix email' tile; before, the sign-up was only in the menu and Follow panel",
+   "Daily stats now record where visitors come from (top referrers) and their countries, so we can see which promotion brings people"
+  ],
+  "why": "Dec 20: 6 people opened the email page, none joined (list stayed at 2). The form sent them off-site to a strange address, stopped the radio on phones, and the pages people actually land on never asked for the email. Decision test: same data already disclosed, honest, professional, costs nothing, aims at the #2 growth goal (email sign-ups)",
+  "undo": "git revert the 'Sign-up: box on our page' commit",
+  "check_next": "signup-click/newsletter vs email_subscribers daily; top_referrers after 3 days; if the box shows blank for anyone, fall back to the link"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Email sign-up page: a short 'Takes about 30 seconds' line under the button explaining the 3 steps (sign-up page opens on its own page, then confirm in the email, check spam or Promotions)"
+  ],
+  "why": "6 visitors opened the sign-up page on Dec 20 and none joined (list stayed at 2). Nothing on our page warned that the form opens on another page or that a confirmation email must be clicked. Decision test: honest, professional, helps email growth, costs nothing",
+  "undo": "git revert the 'Sign-up page: explain the 3 steps' commit",
+  "check_next": "signup-click/newsletter vs email_subscribers in the scorecard over the next week"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Menu: removed the small 'for fans' tag from 'Why HeavyMusix?'"
+  ],
+  "why": "Owner asked; the pitch speaks to fans and bands, and 'For MetalHeads' sits right below it",
+  "undo": "git revert the 'Why HeavyMusix tag' commit",
+  "check_next": ""
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Menu regrouped to match the home page: For MetalHeads (shows, My shows, news, history, quiz, birthday), For bands, HeavyMusix, HeavyMusix home scene",
+   "'Why HeavyMusix?' moved to the top of the menu, under the quick buttons"
+  ],
+  "why": "Fun for fans had only 2 links; the menu now uses the same two audiences as the home page; our best pitch to first-timers was buried. Decision test: clearer, professional, helps growth",
+  "undo": "git revert the 'Menu: For MetalHeads' commit",
+  "check_next": "GoatCounter clicks on index.html#why after a week"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "My shows works worldwide: stars on metal-shows.html, every city page and the Your city box; one shared list on every shows page",
+   "Menu: My shows back under News and shows (metal-shows.html#my-shows); Local scenes says Arizona metal shows"
+  ],
+  "why": "Owner, Dec 21, 2026: free to adjust the site; existing My shows made to fit the worldwide hub",
+  "undo": "git revert the 'My shows worldwide' commit",
+  "check_next": "GoatCounter myshows-save events after a week"
+ },
+ {
+  "date": "2026-12-21",
+  "changed": [
+   "Menu: Local scenes (Arizona) moved to the bottom; 'My shows' now 'Arizona shows and My shows' there (starring only works for Arizona)",
+   "This day in metal: no 'Arizona connection' badge or Arizona-first order; radio bands lead",
+   "News filters: Arizona last",
+   "Home, About, Newsletter, Band Survival Kit, This week in metal: worldwide wording, Arizona as our home scene",
+   "Weekly fan email: 'Find your metal shows' first, stories, then 'Arizona, our home scene'; subject leads with the top story"
+  ],
+  "why": "Owner, Dec 21, 2026: 'no more az connection as we are world wide' and 'The hamburger needs updating too'; Decision test: helps grow worldwide, true, professional",
+  "undo": "git revert the 'Worldwide sweep' commit",
+  "check_next": "Starring shows only works on the Arizona list: worldwide My shows is on the After launch list"
+ }
 ]

@@ -1120,7 +1120,7 @@
   }
 
   window.startRadio = function(){
-    if (window.hmPop) window.hmPop('CRANK IT! The neighbors can take it.', true);
+    if (window.hmPop) window.hmPop('CRANK IT! 🤘', true);
     if (window.hmHorns) window.hmHorns();
     if (tellPopout({cmd: 'show'}, window.startRadio)) return;
     if (liveDock() && mode){ dock().classList.remove('min'); return; }
@@ -1621,12 +1621,12 @@
 (function(){
   if (window.hmPop || /[?&]popout=/.test(location.search)) return;
   var LINES = [
-    'Welcome to the pit, Rocker! Pull up a coffin.',
-    'New here? Hit play. We saved you a spot up front.',
-    'Got a band? We want to hear it. Tap "For bands".',
-    'Go to a local show this week. Buy a shirt. Bands eat!',
-    'Volume check: if the ghosts aren’t moshing, turn it up.',
-    'Stay heavy, family! 🤘'
+    'Get in the pit, Rocker! 🤘',
+    'New here? Hit play and get up front.',
+    'Got a band? We want to hear it. Tap "Get heard".',
+    'Hit a local show this week. Buy the shirt. Support the scene!',
+    'Too quiet in here. Crank it up!',
+    'Stay heavy! 🤘'
   ];
   /* Who pops up (owner, Dec 16, 2026: "I want the new characters"): the drummer on band pages, the bassist on
      tips and deal pages, the horned doorman in today's skin everywhere else. Files: images/pop/<who>.webp
@@ -1681,12 +1681,12 @@
     }, soon ? 900 : 0);
   };
   var PAGE = [
-    [/news|this-week-in-metal/, 'Fresh rock news, still smoking from the pyro!'],
-    [/arizona-metal-shows|arizona-metal-tours/, 'Grab a friend and hit a show this week. Bands eat!'],
-    [/arizona/, 'Arizona rock: hotter than the desert, heavier than a coffin lid.'],
+    [/news|this-week-in-metal/, 'Fresh rock news. Read it loud.'],
+    [/arizona-metal-shows|arizona-metal-tours/, 'Grab your crew and hit a show this week. Support the scene!'],
+    [/arizona/, 'Arizona rock: desert heat, heavy riffs.'],
     [/submit|fair-deal|series|band-kit/, 'Got a band? We want to hear it. And we\u2019ve got your back.'],
-    [/bands\//, 'Like what you hear? Star this band so you never lose \u2019em.'],
-    [/history/, 'On this day the rock gods were busy. Take a look!']
+    [/bands\//, 'Riff approved? Star this band so you never lose \u2019em.'],
+    [/history/, 'Rock history went down on this day. Bang your head to it.']
   ];
   function pick(){
     var path = location.pathname;
