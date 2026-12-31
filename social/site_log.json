@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-31",
+  "by": "Risk watch (weekly)",
+  "changed": [
+   "Email template (social/email_template.html): every email now ends with our mailing address (the same PMB address already on terms.html) and 'Not for you? Reply \"no thanks\" and we won't write again.', in the HTML and the plain signature. Outreach notes to bands, venues, festivals, press and labels had neither. The FTC's CAN-SPAM guide says business email that promotes a commercial website needs a postal address and an opt-out honored within 10 business days, with no business-to-business exception (up to $53,088 per email). Touches every robot that sends from the HeavyMusix Gmail; nothing on the site changes. Turned down: a separate unsubscribe link (needs a new tool or account) and leaving it for the attorney (the fix is free and the risk is daily)."
+  ],
+  "why": "Legal: email law compliance; Decision test 1 (legal), 6 (free, removes a daily risk).",
+  "undo": "Remove the last <div> in the signature and the two lines after 'Follow us' in the plain signature of social/email_template.html."
+ },
+ {
+  "date": "2026-12-31",
   "by": "design researcher (Thursday)",
   "changed": [
    "Fix: three Play buttons said one thing on screen and another to screen readers and voice control (WCAG 2.5.3 Label in Name, found by an axe WCAG 2.2 AA scan of home, For bands, Overkill, Meshuggah, a news story and metal-shows at 390px and 1280px). The now-playing strip's button now reads 'Now playing: <song>. Play it.' (was 'Live now on HeavyMusix Radio: ...'), and the Listen free / Play <band> button under the strip is named with its own on-screen words ('Listen free. 24/7 metal radio. No sign-up.', 'Play Overkill. 5 songs, free. No sign-up.', 'Playing now. Tap to stop'), with a space between its two lines so the words don't run together. Nothing on screen changed. radio.js v129 (rock/radio.js picks it up on the next rock build)."
