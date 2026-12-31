@@ -292,5 +292,10 @@ var HISTORY = {
     {year: 1973, type: "Event", text: "AC/DC play their first ever show, on New Year's Eve at Chequers nightclub in Sydney, Australia, with Dave Evans on vocals.", band: "", source: "Louder, BraveWords"},
     {year: 1984, type: "Event", text: "Def Leppard drummer Rick Allen loses his left arm in a car crash near Sheffield, England. He was back on stage with the band in August 1986, including Monsters of Rock at Castle Donington.", band: "", source: "Wikipedia, Ultimate Classic Rock"},
     {year: 1999, type: "Event", text: "Metallica see in the year 2000 with a New Year's Eve show at the Pontiac Silverdome in Michigan, with Kid Rock and Ted Nugent also on the bill.", band: "metallica", source: "Wikipedia, Metro Times"}
+  ],
+  "01-01": [
+    {year: 1980, type: "Born", text: "Richie Faulkner is born in London, England. He joined Judas Priest in April 2011, taking over from founding guitarist K. K. Downing.", band: "judas-priest", source: "Wikipedia, American Songwriter"},
+    {year: 2019, type: "Remembering", text: "Shane Bisnett, bassist of Ice Nine Kills from 2009 to 2011, who played on \"Safe Is Just a Shadow\", dies at 31.", band: "", source: "Wikipedia, Loudwire"},
+    {year: 2023, type: "Remembering", text: "Sebastian Marino dies at 57. The guitarist played on Overkill's \"The Killing Kind\", \"From The Underground And Below\" and \"Necroshine\", and on Anvil's \"Worth The Weight\".", band: "overkill", source: "Wikipedia, Blabbermouth"}
   ]
 };

@@ -6,6 +6,28 @@
 */
 var NEWS = [
   {
+    date: "2026-12-31",
+    tag: "News",
+    title: "Lorna Shore's Will Ramos raises $25,000 for breast cancer research by auctioning off his pink hair",
+    text: [
+      "Lorna Shore frontman Will Ramos turned a haircut into $25,000 for the Breast Cancer Research Foundation. He sold 15 pieces of his pink-dyed hair, each one numbered, signed and framed in a shadowbox, in a live sale on the shopping app Whatnot on December 30, and posted the total the same day.",
+      "Ramos had grown his hair long and dyed it pink in October for breast cancer awareness, then shaved it all off in November, saying goodbye to years of growth on video. Instead of sweeping it up, he put it to work for a good cause.",
+      "It caps a big stretch for the band, whose fifth album, \"I Feel the Everblack Festering Within Me\", came out in 2025. Ramos had pointed fans to the auction with a short video before the sale went live.",
+      "Source: Loudwire, ThePRP, See Rock Live"
+    ]
+  },
+  {
+    date: "2026-12-31",
+    tag: "Arizona",
+    title: "Metal in Arizona this weekend: Jan 1 to Jan 3",
+    text: [
+      "New Year's weekend in Arizona comes down to one loud room: Mesa's Rosetta Room carries the load on Saturday with a seven-band local bill led by Dreadweight and Face The Martyr.",
+      "Saturday, January 2: Dreadweight, Face The Martyr, Gnumb, Loomer, Punctured, Lense and Goodnight Danish at the Rosetta Room, Mesa.",
+      "Friday and Sunday: no metal shows on our Arizona calendar yet. Every listed show, with the club's address and directions, is at heavymusix.com/az.",
+      "Source: HeavyMusix Arizona show calendar"
+    ]
+  },
+  {
     date: "2026-12-30",
     tag: "News",
     title: "Testament's Chuck Billy still warms up with the same vocal tape before every show, more than 40 years on",
