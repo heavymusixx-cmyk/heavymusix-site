@@ -48,6 +48,55 @@
      19
     ]
    ]
+  },
+  "2027-01": {
+   "date": "2027-01-01",
+   "shows": 1530,
+   "cities": 406,
+   "countries": 43,
+   "next_90_days": 840,
+   "top_cities": [
+    [
+     "Las Vegas, NV",
+     28
+    ],
+    [
+     "Munich",
+     27
+    ],
+    [
+     "London",
+     25
+    ],
+    [
+     "Berlin",
+     25
+    ],
+    [
+     "Mesa, AZ",
+     23
+    ],
+    [
+     "Hamburg",
+     23
+    ],
+    [
+     "Paris",
+     22
+    ],
+    [
+     "Chicago, IL",
+     21
+    ],
+    [
+     "Vienna",
+     20
+    ],
+    [
+     "Dallas, TX",
+     19
+    ]
+   ]
   }
  }
 }
