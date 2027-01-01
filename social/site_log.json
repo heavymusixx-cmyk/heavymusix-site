@@ -1,5 +1,18 @@
 [
  {
+  "date": "2027-01-01",
+  "by": "auditor (every robot)",
+  "changed": [
+   "social/band_notes.json: 35 bands the band-notes task tried Dec 29-31 with no published address (Testament, Kreator, Exodus, Cannibal Corpse, Melvins, Opeth, Machine Head and others) moved from free-text blocked_retry notes into no_email with their checked date, so later runs stop re-trying them for 60 days and reach bands that have an address. Fetcher-refused pages (Vader, DevilDriver, Carnifex, Municipal Waste, The Halo Effect, Arch Enemy, At the Gates, BTBAM, Sepultura, Clutch, Channel Zero, Obscura, Crypta, Destrage) left in blocked_retry for a browser retry; Allegaeon and Kittie left out (addresses only on agency pages).",
+   "CLAUDE.md today's settings (band notes): a band tried with no address goes in no_email the same run.",
+   "social/queue.json 2027-01-16 evening (Pain of Truth, written from a chat): genre hashtag #hardcore swapped for #drummer (health check flagged it).",
+   "scripts/social_plan.py caption(): genre hashtags (same list as health_check.py) are stripped from every metal caption at post time, whoever wrote the queue entry; rock side untouched."
+  ],
+  "why": "Band notes ran 4, 4 and 2 of 8 on Dec 28-31 while outreach_check.py counted 142 'unwritten' bands, most already tried. A chat-written post reached the queue with a genre tag. Also checked, fine: all enabled scheduled tasks succeeded; no GitHub robot failed in 24 h; all six slots posted Dec 31 on their platforms; next 8 days no band within 3 days; Request Friday queued; build, radio test, tour check (0 MISSING, 0 STALE), world shows (no past, duplicate or aggregator-only); launch-gate pages off main. Noted, not fixable here: Dec 30 places under quota and Dec 31 did not make it up (growth task); Dec 31 morning Blue Medusa and rock Billy Idol Reels fail the signed-out Instagram preview (cover cut; the cover fix landed 2 min after the rock card was made), Heavy re-covers or deletes them by hand.",
+  "also_touches": "band-notes candidate pool (outreach_check 'unwritten' count now 107); every metal caption's hashtag line. Turned down: a parser for blocked_retry free text (formats vary; would cry wolf).",
+  "undo": "git revert this commit; the caption filter is the marked block at the top of caption() in social_plan.py."
+ },
+ {
   "date": "2026-12-31",
   "by": "chat with Heavy",
   "changed": [

@@ -23,6 +23,8 @@ SITE = "https://heavymusix.com/"
 # Pitch (Heavy's own reason for building it, Dec 22, 2026; used everywhere from Dec 23, 2026): one place, no more searching.
 PITCH = "🤘 Tired of searching for metal? We put it all in one place: 24/7 radio, metal news and metal shows in cities worldwide. Free: heavymusix.com"
 TAGS = "#metal #heavymetal #metalhead #metalnews #HeavyMusix"
+# Genre hashtags stripped from metal captions (same list as health_check.py's queue check).
+GENRE_TAGS = "thrashmetal|deathmetal|groovemetal|hardcore|blackmetal|doommetal|metalcore|deathcore|powermetal|numetal|sludgemetal|progmetal|techdeath|nwobhm|grindcore"
 
 
 def _not_here():
@@ -938,6 +940,10 @@ def _ask_for(item):
 
 def caption(item, source):
     """Hook, the checked facts, a question, then the site pitch. Instagram can't link in captions: 'link in bio'."""
+    # Auditor, Jan 1, 2027: a chat-written queue post carried #hardcore (health check flagged it two weeks out). Genre
+    # hashtags never go out on the metal side, whoever wrote the post ("No genre labels anywhere"). Undo: delete these lines.
+    if item.get("side") != "rock" and item.get("tags"):
+        item = dict(item, tags=re.sub(r"\s*#(?:" + GENRE_TAGS + r")\b", "", item["tags"], flags=re.I).strip())
     if source == "facebook_reel":
         # Dec 26, 2026: no links in a Facebook Reel's words (it can't be tapped there and Facebook shows link posts to
         # fewer people). autopost.py puts the tappable link in the first comment.
