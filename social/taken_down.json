@@ -17,7 +17,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 5641,
    "ig_reels_video_view_total_time": 174900,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -35,7 +36,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 4211,
    "ig_reels_video_view_total_time": 155809,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -53,7 +55,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 6931,
    "ig_reels_video_view_total_time": 110911,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -71,7 +74,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 5435,
    "ig_reels_video_view_total_time": 76099,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -89,7 +93,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3363,
    "ig_reels_video_view_total_time": 87453,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -110,7 +115,8 @@
    "collabs": {
     "overkillofficial": "Pending"
    },
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -128,7 +134,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3539,
    "ig_reels_video_view_total_time": 70788,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -149,7 +156,8 @@
    "collabs": {
     "bluemedusamusic": "Pending"
    },
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "instagram",
@@ -167,7 +175,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 4596,
    "ig_reels_video_view_total_time": 105721,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 400 (#10) Insufficient permissions to access this data"
   },
   {
    "platform": "facebook",
@@ -182,7 +191,7 @@
    "post_media_view": 93,
    "post_clicks": 1,
    "post_video_views": 13,
-   "status": "to delete"
+   "status": "deleted 2027-01-01"
   },
   {
    "platform": "facebook",
@@ -197,7 +206,7 @@
    "post_media_view": 2,
    "post_clicks": 0,
    "post_video_views": 0,
-   "status": "to delete"
+   "status": "deleted 2027-01-01"
   },
   {
    "platform": "facebook",
@@ -212,7 +221,7 @@
    "post_media_view": 0,
    "post_clicks": 0,
    "post_video_views": 0,
-   "status": "to delete"
+   "status": "deleted 2027-01-01"
   },
   {
    "platform": "facebook",
@@ -227,7 +236,7 @@
    "post_media_view": 21,
    "post_clicks": 0,
    "post_video_views": 2,
-   "status": "to delete"
+   "status": "deleted 2027-01-01"
   },
   {
    "platform": "facebook",
@@ -242,7 +251,7 @@
    "post_media_view": 39,
    "post_clicks": 0,
    "post_video_views": 9,
-   "status": "to delete"
+   "status": "deleted 2027-01-01"
   },
   {
    "platform": "threads",
@@ -257,7 +266,8 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 403 Application does not have permission for this action"
   },
   {
    "platform": "threads",
@@ -272,7 +282,8 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 403 Application does not have permission for this action"
   },
   {
    "platform": "threads",
@@ -287,7 +298,8 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 403 Application does not have permission for this action"
   },
   {
    "platform": "threads",
@@ -302,7 +314,8 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 403 Application does not have permission for this action"
   },
   {
    "platform": "threads",
@@ -317,7 +330,8 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "status": "to delete"
+   "status": "to delete",
+   "last_error": "HTTP 403 Application does not have permission for this action"
   }
  ]
 }
