@@ -6,6 +6,18 @@
 */
 var NEWS = [
   {
+    date: "2027-01-01",
+    tag: "News",
+    title: "Burning Witches name British singer Kim Jennett as their new voice, with more news promised for January",
+    text: [
+      "Burning Witches start 2027 with a new singer. The band have named Kim Jennett as their permanent lead vocalist, revealing her on social media on December 29 with clips from her audition. Jennett says she can't wait to raise some hell with the band this year.",
+      "Jennett is known for fronting the British band Voodoo Blood, and released a solo EP, \"Queen Of Hell\", earlier in 2026.",
+      "She takes over from Laura Guldemond, who left in October after seven years and four studio albums with the band, saying there were no hard feelings. Jennifer Gruber of Fireborn sang on the band's last live dates of 2026. Their latest album, \"Inquisition\", came out on Napalm Records in 2025.",
+      "No new music or tour dates with Jennett are out yet. The band say more news is coming in January.",
+      "Source: Blabbermouth, Metal Insider"
+    ]
+  },
+  {
     date: "2026-12-31",
     tag: "News",
     title: "Lorna Shore's Will Ramos raises $25,000 for breast cancer research by auctioning off his pink hair",

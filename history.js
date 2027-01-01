@@ -294,8 +294,15 @@ var HISTORY = {
     {year: 1999, type: "Event", text: "Metallica see in the year 2000 with a New Year's Eve show at the Pontiac Silverdome in Michigan, with Kid Rock and Ted Nugent also on the bill.", band: "metallica", source: "Wikipedia, Metro Times"}
   ],
   "01-01": [
+    {year: 1958, type: "Born", text: "David Wayne is born in Renton, Washington. He sang on Metal Church's first two albums, \"Metal Church\" and \"The Dark\", came back for 1999's \"Masterpeace\", and also fronted Reverend.", band: "metal-church", source: "Wikipedia, I Love Heavy Metal Radio"},
     {year: 1980, type: "Born", text: "Richie Faulkner is born in London, England. He joined Judas Priest in April 2011, taking over from founding guitarist K. K. Downing.", band: "judas-priest", source: "Wikipedia, American Songwriter"},
     {year: 2019, type: "Remembering", text: "Shane Bisnett, bassist of Ice Nine Kills from 2009 to 2011, who played on \"Safe Is Just a Shadow\", dies at 31.", band: "", source: "Wikipedia, Loudwire"},
     {year: 2023, type: "Remembering", text: "Sebastian Marino dies at 57. The guitarist played on Overkill's \"The Killing Kind\", \"From The Underground And Below\" and \"Necroshine\", and on Anvil's \"Worth The Weight\".", band: "overkill", source: "Wikipedia, Blabbermouth"}
+  ],
+  "01-02": [
+    {year: 1962, type: "Born", text: "Chris Boltendahl is born. He is the founding singer of German heavy metal band Grave Digger, and later formed Hellryder with past members of Grave Digger and other bands.", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"},
+    {year: 1983, type: "Album", text: "Belgian band Acid release their self-titled debut album, one of the first bands on mainland Europe to pick up the New Wave of British Heavy Metal sound.", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"},
+    {year: 1985, type: "Album", text: "New York's Thrasher release their first album, \"Burning At The Speed Of Light\".", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"},
+    {year: 1992, type: "Album", text: "Therion release their second album, \"Beyond Sanctorum\", recorded as a trio after their bassist left before the sessions.", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"}
   ]
 };
