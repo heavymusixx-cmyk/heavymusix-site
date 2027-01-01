@@ -27,11 +27,11 @@
     "https://70000tons.com/home/",
     "https://www.themetalverse.net/70000-tons-of-metal-2027-lineup/",
     "https://loudersound.com/news/70000-tons-of-metal-tickets-go-on-sale-2026",
-    "https://festt.io/en/festivals/70000-tons-of-metal-2027"
+    "https://festt.io/en/festivals/70000-tons-of-metal-2027",
+    "https://lambgoat.com/news/56486/yoth-iria-the-absence-exit-eden-and-nightrage-added-to-70000tons-of-metal-cruise-2027-line-up/"
    ],
    "bill": [
     "Abigail Williams",
-    "Æther Realm",
     "Angelus Apatrida",
     "Arch Enemy",
     "Atheist",
@@ -59,6 +59,7 @@
     "Moonspell",
     "Mors Principium Est",
     "Naglfar",
+    "Nightrage",
     "Obscura",
     "Origin",
     "Orphaned Land",
@@ -69,6 +70,7 @@
     "Sirenia",
     "Starkill",
     "Talia Hoit",
+    "The Absence",
     "Thulcandra",
     "Uli Jon Roth",
     "Vintersorg",
@@ -76,9 +78,11 @@
     "Visions of Atlantis",
     "Warbringer",
     "Wolfheart",
-    "Ye Banished Privateers"
+    "Ye Banished Privateers",
+    "Yoth Iria",
+    "Æther Realm"
    ],
-   "bill_checked": "2026-12-26"
+   "bill_checked": "2026-12-31"
   },
   {
    "name": "Full Metal Cruise",
@@ -147,6 +151,7 @@
     "uabb-tv"
    ],
    "src": [
+    "https://shiprocked.com/pages/lineup",
     "https://shiprocked.com/",
     "https://www.knac.com/news/news/shiprocked-reveals-2027-band-lineup/",
     "https://chaoszine.net/shiprocked-reveals-the-lineup-for-the-2027-edition/",
@@ -164,7 +169,6 @@
     "Magnolia Park",
     "Andy Darling",
     "Aurorawave",
-    "The Barbarians of California",
     "buffalo_farm",
     "Caskets",
     "The Dark.FM",
@@ -186,10 +190,9 @@
     "Wargasm",
     "Waxed",
     "The Stowaways",
-    "I See Stars",
-    "If Not For Me"
+    "Goodbye June"
    ],
-   "bill_checked": "2026-12-26"
+   "bill_checked": "2026-12-31"
   },
   {
    "name": "Hellfest",

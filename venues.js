@@ -26,6 +26,7 @@ var VENUES = {
   "Last Exit Live": {address: "717 S Central Ave", city: "Phoenix", zip: "85004", phone: "602-271-7000"},
   "Marquee Theatre": {address: "730 N Mill Ave", city: "Tempe", zip: "85281", phone: "480-829-0607", kids: "Most shows are all ages; check the show's age limit. Kids under 5 aren't allowed."},
   "Nile Theater": {address: "105 W Main St", city: "Mesa", zip: "85201", phone: "480-494-7580", kids: "All shows are all ages. ID needed to buy alcohol."},
+  "Nile Underground": {address: "105 W Main St", city: "Mesa", zip: "85201", phone: "480-494-7580", kids: "The Nile Theater's basement room. All shows are all ages. ID needed to buy alcohol."},
   "Queen B Vinyl": {address: "102 E Pima St", city: "Cottonwood", zip: "86326", phone: ""},
   "Rebel Lounge": {address: "2303 E Indian School Rd", city: "Phoenix", zip: "85016", phone: ""},
   "Rialto Theatre": {address: "318 E Congress St", city: "Tucson", zip: "85701", phone: "520-740-1000"},

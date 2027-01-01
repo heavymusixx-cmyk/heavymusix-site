@@ -105,10 +105,10 @@
  "Roseland Theater | Portland, OR": {
   "address": "8 NW 6th Ave, Portland, OR 97209",
   "phone": "503-230-0033",
-  "kids": "Age limits are set show by show; 16+, 18+ and 21+ shows need photo ID.",
+  "kids": "Age limits are set show by show (16+, 18+ and 21+ shows); check each show's listing.",
   "src": [
    "https://roselandpdx.com/faq",
-   "https://www.ticketfairy.com/events-in-portland/roseland-theater"
+   "https://www.travelportland.com/event/42739392646633"
   ]
  },
  "House of Blues Chicago | Chicago, IL": {
@@ -499,6 +499,130 @@
   "cap": 6000,
   "src": [
    "https://www.afaslive.nl/files/Rider-AFAS-Live-versie-september-2025.pdf"
+  ]
+ },
+ "The Fillmore Minneapolis | Minneapolis, MN": {
+  "address": "525 5th Street North, Minneapolis, MN 55401",
+  "phone": "(612) 524-1901",
+  "src": [
+   "https://www.fillmoreminneapolis.com/visit",
+   "https://www.minneapolis.org/directory/the-fillmore-minneapolis/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://liveforlivemusic.com/news/live-nation-announces-end-of-merch-fees/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Brooklyn Bowl Philadelphia | Philadelphia, PA": {
+  "address": "1009 Canal Street, Philadelphia, PA 19123",
+  "phone": "(215) 606-4950",
+  "src": [
+   "https://philadelphia.brooklynbowl.com/visit",
+   "https://www.aaa.com/tripcanvas/restaurant/brooklyn-bowl-philadelphia-AA31884"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://liveforlivemusic.com/news/live-nation-announces-end-of-merch-fees/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Warsaw | Brooklyn, NY": {
+  "address": "261 Driggs Ave, Brooklyn, NY 11222",
+  "phone": "(929) 441-3114",
+  "src": [
+   "https://www.warsawconcerts.com/visit",
+   "https://www.nyctourism.com/places/warsaw-brooklyn"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://liveforlivemusic.com/news/live-nation-announces-end-of-merch-fees/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "Bogart's | Cincinnati, OH": {
+  "address": "2621 Short Vine Street, Cincinnati, OH 45219",
+  "phone": "(513) 872-8801",
+  "src": [
+   "https://www.bogarts.com/plan-your-visit",
+   "https://blog.ticketmaster.com/venue-faq-bogarts-cincinnati-oh/"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://liveforlivemusic.com/news/live-nation-announces-end-of-merch-fees/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024"
+  ]
+ },
+ "History | Toronto, ON": {
+  "address": "1663 Queen St. East, Toronto, ON M4L 1G5",
+  "phone": "(416) 260-5566",
+  "src": [
+   "https://www.historytoronto.com/about/contact-us",
+   "https://www.destinationtoronto.com/things-to-do/live-music/history-23645"
+  ],
+  "merch": "Bands keep 100% of their merch",
+  "merch_src": [
+   "https://www.hypebot.com/list-of-live-nation-venues-with-no-merch-fees-1500-artist-stipends/",
+   "https://liveforlivemusic.com/news/live-nation-announces-end-of-merch-fees/",
+   "https://news.livenationentertainment.com/news/live-nations-on-the-road-again-has-supported-4000-developing-artists-will-continue-rolling-through-2024",
+   "https://news.livenationentertainment.com/news/on-the-road-again-initiative-increases-minimum-wage-at-live-nation-club-venues-to-20-for-over-5000-employees"
+  ]
+ },
+ "Revolution Hall | Portland, OR": {
+  "address": "1300 SE Stark St, Portland, OR 97214",
+  "src": [
+   "https://www.revolutionhall.com/rev-hall-tech-pack",
+   "https://www.travelportland.com/meetings/hotel-venue-finder/revolution-hall/"
+  ]
+ },
+ "Wonder Ballroom | Portland, OR": {
+  "kids": "21+ shows: no minors in the building. All-ages shows: age asked at ticket purchase so the room can be divided.",
+  "src": [
+   "https://wonderballroom.com/?p=70"
+  ]
+ },
+ "Underground Arts | Philadelphia, PA": {
+  "address": "1200 Callowhill Street, Philadelphia, PA",
+  "phone": "(267) 606-6215",
+  "src": [
+   "https://undergroundarts.org/faq",
+   "https://www.visitphilly.com/things-to-do/attractions/underground-arts/"
+  ]
+ },
+ "Johnny Brenda's | Philadelphia, PA": {
+  "address": "1201 Frankford Ave, Philadelphia, PA 19125",
+  "phone": "(215) 739-9684",
+  "src": [
+   "https://johnnybrendas.com/?p=33421",
+   "https://www.visitphilly.com/things-to-do/food-drink/johnny-brendas"
+  ]
+ },
+ "Barba Negra | Budapest, Hungary": {
+  "cap": 3200,
+  "src": [
+   "https://www.barbanegra.hu/en/venue"
+  ]
+ },
+ "Slay | Glasgow, UK": {
+  "cap": 550,
+  "src": [
+   "https://slayglasgow.com/venue-hire/"
+  ]
+ },
+ "Zenith | Munich, Germany": {
+  "cap": 5880,
+  "src": [
+   "https://motorworld.de/muenchen/eventlocations/zenith/"
+  ]
+ },
+ "3Arena | Dublin, Ireland": {
+  "cap": 13000,
+  "src": [
+   "https://3arena.ie/about"
   ]
  }
 }

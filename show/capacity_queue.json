@@ -81,12 +81,17 @@
   {
    "venue": "Barba Negra | Budapest, Hungary",
    "shows": 7,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-31",
+   "cap": 3200,
+   "src": "https://www.barbanegra.hu/en/venue",
+   "note": "Red Stage winter (indoor) figure; summer 6,000, Blue Stage 850"
   },
   {
    "venue": "Garage | Saarbrücken, Germany",
    "shows": 6,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-31"
   },
   {
    "venue": "Progresja | Warsaw, Poland",
@@ -111,27 +116,40 @@
   {
    "venue": "Backstage | Munich, Germany",
    "shows": 5,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-31"
   },
   {
    "venue": "Große Freiheit 36 | Hamburg, Germany",
    "shows": 5,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2026-12-31"
   },
   {
    "venue": "Slay | Glasgow, UK",
    "shows": 5,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-31",
+   "cap": 550,
+   "src": "https://slayglasgow.com/venue-hire/"
   },
   {
    "venue": "Zenith | Munich, Germany",
    "shows": 5,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-31",
+   "cap": 5880,
+   "src": "https://motorworld.de/muenchen/eventlocations/zenith/",
+   "note": "operator's 'Pers. max.'"
   },
   {
    "venue": "3Arena | Dublin, Ireland",
    "shows": 4,
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-31",
+   "cap": 13000,
+   "src": "https://3arena.ie/about",
+   "note": "venue says 'over 13,000'"
   },
   {
    "venue": "Essigfabrik | Cologne, Germany",
