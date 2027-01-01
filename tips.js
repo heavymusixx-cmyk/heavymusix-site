@@ -249,7 +249,20 @@ var TIPS = [
    src:"iMusician (Booking agents for bands), Ditto Music (How to find a booking agent)"},
   {id:"b18", cat:"shows", added:"2026-12-26", title:"Don't pay a booking agent up front",
    text:"A real agent gets paid when you do: usually 10% to 15% of the show money. A sign-up fee, a monthly fee or a promise of guaranteed shows is a warning sign. Get it in writing: the percentage, whether it comes off the top or after costs, and that merch isn't included.",
-   src:"iMusician, Booking-Agent.io, Ditto Music"}
+   src:"iMusician, Booking-Agent.io, Ditto Music"},
+  {id:"p15", cat:"protect", added:"2027-01-01", title:"Hired a player or producer? Get it in writing",
+   text:"A session drummer, guest vocalist or producer who helps on a song can later say they co-wrote it or own part of the recording. Before the session, agree in writing what they're paid, what credit they get, and whether they own any share of the song or the master. Everyone signs. Have a music lawyer draft or check the wording."},
+  {id:"r15", cat:"run", added:"2027-01-01", title:"Link your artist profile on every release",
+   text:"When you upload a release, your distributor asks if the band already has music out. Say yes and paste your Spotify and Apple Music profile links, and spell the band name exactly the same every time. Skip that and the release can land on another band's page or split your catalog across profiles. If it happens, report it in Spotify for Artists and tell your distributor.",
+   src:"Spotify for Artists help, LANDR help center"},
+  {id:"s16", cat:"save", added:"2027-01-01", title:"Mail CDs and records by Media Mail",
+   text:"In the US, USPS Media Mail is a cheaper rate for sound recordings like CDs and records. Ship them on their own: a shirt or sticker in the box doesn't qualify and can raise the postage, and the box can't carry ads. Packages can be opened to check what's inside, so pack only what qualifies and pocket the savings.",
+   src:"USPS FAQ (Media Mail), USPS Domestic Mail Manual 173/273"},
+  {id:"s17", cat:"save", added:"2027-01-01", title:"Playing the UK? Ask for a smaller tax holdback",
+   text:"When a UK promoter pays a band from abroad more than the personal allowance in a tax year (\u00a312,570 now), it usually holds back 20% for HMRC. You can ask HMRC to hold back less, based on your real costs, with form FEU8 at least 30 days before the payment is due, one form per tour. Plan it with a tax pro who knows touring.",
+   src:"GOV.UK (Pay tax in the UK as a foreign performer; FEU8), Saffery (chartered accountants)"},
+  {id:"b19", cat:"shows", added:"2027-01-01", title:"Find who books the room before you pitch",
+   text:"A note to a club's general inbox or social page often goes nowhere. Look for the talent buyer or booking contact on the venue's website, ask a local band that just played there, or check who promotes the shows you'd fit on. Write to that one person by name, and follow up once a week later if you hear nothing."}
 ];
 
 /* Day number in Arizona time (UTC-7, no daylight saving). */
