@@ -1,6 +1,15 @@
 [
  {
   "date": "2027-01-01",
+  "by": "Claude, decided for Heavy (2:45 PM)",
+  "changed": [
+   "14 of 19 stale or faulty posts deleted for good: 9 Instagram, 5 Facebook (words kept in social/taken_down.json). 5 on Threads stay for now."
+  ],
+  "why": "Heavy saw the list: 'I want you to do what is best for our business. You analyze and decide'.",
+  "undo": "none: deleted posts can't come back; corrected Blue Medusa is in social/fixed/"
+ },
+ {
+  "date": "2027-01-01",
   "by": "Claude with Heavy (2:30 PM)",
   "changed": [
    "12 good stories remade with readable timing and no cut edges, kept in social/fixed/ (index.json has the words).",
