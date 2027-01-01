@@ -2557,21 +2557,27 @@
    "song": "Extermination",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "QbMwucTbSpI",
+   "sent_on": "2027-01-01"
   },
   {
    "band": "Carnifex",
    "song": "...and I Held Hands With Death",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "IoNr8SN-a1U",
+   "sent_on": "2027-01-01"
   },
   {
    "band": "Gorod",
    "song": "An Order to Reclaim",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "ZA0x4mpsSgU",
+   "sent_on": "2027-01-01"
   },
   {
    "band": "New World Man",
@@ -2754,6 +2760,87 @@
    "why": "top songs",
    "videoId": "FpzQwTGvIiE",
    "date": "2026-12-31",
+   "status": "hit_added"
+  },
+  {
+   "band": "In Flames",
+   "song": "Meet Your Maker",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "6VnsHVftu9o",
+   "date": "2027-01-01",
+   "status": "hit_review"
+  },
+  {
+   "band": "Slipknot",
+   "song": "Snuff",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "Yi0YbsT0TJ0",
+   "date": "2027-01-01",
+   "status": "hit_review"
+  },
+  {
+   "band": "Kreator",
+   "song": "Enemy of God",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "r2LFIk0vbaU",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Anthrax",
+   "song": "Caught In A Mosh",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "XphUURIAx5g",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Ozzy Osbourne",
+   "song": "Dreamer",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "p1g0qoJWUgU",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Black Sabbath",
+   "song": "Wasp / Behind the Wall of Sleep / Bassically / N.I.B.",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "LO-VoFJw6Y0",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Judas Priest",
+   "song": "Turbo Lover",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "dp-KXWfisHA",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Gojira",
+   "song": "The Art of Dying",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "iJqVjglvnoc",
+   "date": "2027-01-01",
+   "status": "hit_added"
+  },
+  {
+   "band": "Iron Maiden",
+   "song": "Fear of the Dark",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "NmQN635Rheo",
+   "date": "2027-01-01",
    "status": "hit_added"
   }
  ]
