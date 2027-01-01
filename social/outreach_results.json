@@ -1,24 +1,25 @@
 {
  "_about": "Outreach what-works table, kept by the outreach auditor (daily 3:19 PM Arizona) from the Gmail and the logs (band_notes.json, media_outreach.json, press_desk.json, industry_days.json). Counts are totals since Dec 13, 2026. Once a type passes 20 sends, compare its angles: keep the winner, rewrite the loser, one change at a time, written in growth_playbook.md 'This week' and the template the robots read.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "by_type": {
   "band": {
-   "sent": 39,
+   "sent": 41,
    "replied": 3,
    "shared_or_tagged": 2,
-   "bounced": 3,
-   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address). Dec 30: 8 more (6 metal, 2 rock); Diamond Head's resend to Adam Parsons' new address got 'We do not represent Diamond Head' (wrong_contact; back in retry, needs an address the band publishes itself). Dec 31: 1 (Darkest Hour via MNRK press, a repeat address, logged as a mistake); about 25 bands tried with no published address.",
+   "bounced": 4,
+   "note": "Savage Lands (email) replied and shared Dec 23; Bloodstain reposted our Reel Dec 26; Symphony X management (Gunter Ford) replied 'thanks for the support' Dec 29. Bounces: Symphony X mail@ (Dec 28), Nile's Napalm Records press address (Dec 29, resent to booking same run), Diamond Head's old management inbox (dead-address auto-reply Dec 29, in retry with the new address). Dec 30: 8 more (6 metal, 2 rock); Diamond Head's resend to Adam Parsons' new address got 'We do not represent Diamond Head' (wrong_contact; back in retry, needs an address the band publishes itself). Dec 31: 1 (Darkest Hour via MNRK press, a repeat address, logged as a mistake); about 25 bands tried with no published address. Jan 1: 2 (Comeback Kid at the band's own Gmail; Suicide Silence via Anger Music Group bounced, in retry); 22 giants tried with no published address.",
    "wrong_contact": 1
   },
   "media": {
-   "sent": 34,
+   "sent": 37,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
    "bounced": 4,
    "auto_reply": 2,
    "creators_lane": "1 sent (Metal Guy Reacts, Dec 29), 0 replies",
-   "note_2026-12-31": "Metal Nation press@ and contact@ both blocked (554), never again; Heavy Music HQ and Metal Devastation Radio delivered. 6 follow-ups sent (Heavy Blog, No Clean Singing, New Times, Metalverse, Blaze Radio, KAMP): 0 replies yet. KAMP and Blaze follow-ups repeated a Dec 21 guest offer (fixed in the log and rules)."
+   "note_2026-12-31": "Metal Nation press@ and contact@ both blocked (554), never again; Heavy Music HQ and Metal Devastation Radio delivered. 6 follow-ups sent (Heavy Blog, No Clean Singing, New Times, Metalverse, Blaze Radio, KAMP): 0 replies yet. KAMP and Blaze follow-ups repeated a Dec 21 guest offer (fixed in the log and rules).",
+   "note_2027-01-01": "3 new (Metal Addicts, Rock Sins, Everything Is Noise) + 4 follow-ups (Metal Insider, Exclaim!, Westword, State Press; html-only with the old footer, rule fixed). 0 real replies in 2 days; holiday week."
   },
   "festival": {
    "sent": 11,
@@ -29,7 +30,7 @@
    "auto_reply": 2
   },
   "venue": {
-   "sent": 13,
+   "sent": 16,
    "replied": 0,
    "shared_or_tagged": 0,
    "listed_us": 0,
@@ -56,27 +57,27 @@
  },
  "by_angle": {
   "band: band's own address": {
-   "sent": 17,
+   "sent": 18,
    "replied": 1,
    "shared_or_tagged": 2,
    "bounced": 1
   },
   "band: label or management address": {
-   "sent": 21,
+   "sent": 22,
    "replied": 1,
    "shared_or_tagged": 0,
-   "bounced": 2,
+   "bounced": 3,
    "wrong_contact": 1
   },
   "media: city show page for their readers + credit-and-link offer": {
-   "sent": 31,
+   "sent": 34,
    "replied": 0,
    "listed_us": 0,
    "bounced": 2,
    "note": "no real replies yet; holiday week, student papers and many editors away to Jan 11"
   },
   "venue: their shows on our free city page, share or tag": {
-   "sent": 10,
+   "sent": 13,
    "replied": 0,
    "shared_or_tagged": 0
   },
@@ -91,12 +92,19 @@
   }
  },
  "first_signals": [
+  "2027-01-01: still 0 real replies from media (37), venues (16) and festivals (11) over the holiday week; judge after Jan 11. Band notes: own address 18 sent, 2 shares; label/management 22 sent, 0 shares, 3 bounces: own-address-first holds. Change today: band-note pick order (bands with a confirmed official site first, giants last), because Jan 1 spent its tries on giants with no address. Number: notes delivered per run, check Jan 8.",
   "2026-12-31: press-list requests to labels and PR firms are our best outreach so far: 4 of about 13 asked put us on their lists (MNRK Heavy, eOne, Atom Splitter, SRO PR), and Atom Splitter's releases became 2 stories. Media notes: 34 sent, 0 real replies (holiday week; subject test runs to Jan 18). Venues 13 and festivals 11 sent, 0 replies. No new change today: the media subject test is still running, one change at a time.",
   "2026-12-29: band notes passed 20 sends (30). Own address: 15 sent, 2 shares. Label/management/booking: 15 sent, 0 shares, 1 polite reply, 2 dead addresses. Change: when a band publishes both, write to its own address first (band_notes.json note). Number: shares per 10 band notes, check Jan 12, 2027.",
   "2026-12-27: both band shares so far came from bands reached at their OWN address (2 of 13); label and management addresses: 0 of 6, all sent Dec 25-27, too early to judge. Compare at 20+ sends each; if it holds, put own addresses first.",
   "2026-12-27: media 0 real replies from 25 notes in the Christmas week; 2 bounced (Ghost Cult, Lambgoat). Judge after Jan 11 when editors are back, not before."
  ],
  "log": [
+  {
+   "date": "2027-01-01",
+   "checked": "13 outreach emails in 24h: 2 band notes (Comeback Kid; Suicide Silence bounced), Pain of Truth note (Dec 31 evening, chat), 3 media notes, 3 venues, 4 media follow-ups; 0 festival notes; plus reports to Heavy",
+   "found": "(1) The 4 follow-ups went html-only (no plain-text body) with the old Dec 22 footer instead of today's template. (2) Band notes 1 of 4 delivered: 22 of 24 tried were giants with no published address; the bounce got no same-run replacement (the band's press addresses are behind email protection, in retry for a browser). (3) 0 festival notes: festival_queue down to 2 already-tried entries and 20 tried festivals wait until about Jan 29; the short-day check stayed quiet because it needs 6+ queued. Facts checked against the city and band pages (dates, venues, 1,530 shows/406 cities/43 countries, 24 Cannibal Corpse dates, 52 Arizona shows, Graceless Nov 20): all true. Sources logged; asks right; no guest offers; no follow ask to labels; logs match the sends; no double contact. No complaints or stops, no replies waiting, no press releases in 2 days (holiday), no insurance replies.",
+   "fixed": "Follow-up format rule in media_outreach.json 'hold'; pick-order rule in band_notes.json 'note'; outreach_check.py now flags a festival_queue under 5 and counts tried festivals past retry_after; table updated."
+  },
   {
    "date": "2026-12-31",
    "checked": "21 outreach emails in 24h: 1 band note (Darkest Hour), 3 media notes (Metal Nation bounced twice), 3 venues, 2 festivals, 6 media follow-ups, 3 label press-list requests, 1 thank-you to SRO PR, 1 Pain of Truth note (Dec 30 evening); plus the Dec 30 auditor replies (Symphony X, Diamond Head) and reports to Heavy",

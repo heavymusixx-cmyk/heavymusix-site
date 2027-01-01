@@ -167,6 +167,16 @@ def main():
         if len(ran) == 2 and not rock and rock_pages > 10:
             notes.append(f"rock lane unused on {', '.join(sorted(ran))} with {rock_pages} rock band pages (up to 2 rock notes a day)")
 
+    # Festival queue run dry (outreach auditor, Jan 1, 2027): 0 festival notes went out Jan 1 and the short-day check
+    # above stayed quiet because festival_queue held only 2 entries, both already tried with no address. Say so, so the
+    # nightly world-shows task adds festivals with pages and the media task re-tries festivals whose retry_after has come.
+    fq = mo.get("festival_queue", [])
+    due = [v for v in mo.get("venue_skipped", []) + mo.get("venue_no_email", [])
+           if isinstance(v, dict) and "festival" in str(v.get("venue", "")).lower() and (v.get("retry_after") or "9999") <= str(today)]
+    if len(fq) < 5:
+        notes.append(f"festival_queue nearly empty ({len(fq)} left): add festivals that have a page (metal-festivals/*.html) and "
+                     f"no note yet; {len(due)} tried festivals have reached retry_after")
+
     # Venues already found to have no published email must leave venue_queue (outreach auditor, Dec 29, 2026: 12 such
     # venues sat at the top of the queue and each run spent its 10 tries on them again, so only 1-2 of 3 went out).
     qn = mo.get("queue_notes", {})
