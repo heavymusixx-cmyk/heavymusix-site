@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-31",
+  "by": "chat with Heavy",
+  "changed": [
+   "Happy New Year post sent by hand (slot 'special') to Instagram, its Story, Facebook, Threads, Bluesky and YouTube Shorts, plus TikTok through Buffer. Heavy: 'We forgot happy new year postings from us'. Undo: YouTube, Facebook and Bluesky by robot; Instagram, Threads and TikTok by hand.",
+   "make_reel.py: the headline now shrinks when one long word is wider than the box ('MetalHeads.' was refused by the video check). Touches every video headline, only ones that would have been refused. Turned down: shortening the greeting, which would leave the same gap for the next long word. Undo: remove _widest() and its two uses.",
+   "autopost.py: a post whose kicker starts 'From HeavyMusix' gets no 'Metal truth' number, because a greeting is not a story.",
+   "Lesson: holiday greetings (New Year's, Thanksgiving, July 4) need to be in social/queue.json a week ahead; this one went out at about 11 PM Arizona because nobody had queued it.",
+   "Found: Discord gets no posts from autopost.py because DISCORD_WEBHOOK_URL is empty, although older notes say Discord keeps every slot."
+  ]
+ },
+ {
+  "date": "2026-12-31",
   "by": "facts auditor",
   "changed": [
    "Fit For A King band page: added all 22 dates of Dayseeker's 'Creature in the Black Night' tour (Mar 4 Austin to Apr 3 Los Angeles, Phoenix Apr 2), src Blabbermouth + Melodic Magazine, tour_checked today. The page was created an hour earlier by the Radio Show update with no dates. Undo: remove 'tour' from fit-for-a-king in show/bands.json.",
