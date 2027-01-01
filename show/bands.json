@@ -59736,13 +59736,38 @@
  },
  "sable-hills": {
   "name": "Sable Hills",
-  "city": "",
+  "city": "Tokyo",
   "region": "",
-  "country": "",
+  "country": "Japan",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 1
+  "bio": "Sable Hills came roaring out of Tokyo in 2015, started by brothers Takuya and Rict straight out of high school. Takuya handles vocals, Rict and Wataru trade guitars (Wataru sings too), and Ueda on bass and Keita on drums drive the engine room. The debut album Embers landed in 2019 and Duality followed in 2022. In 2022 they won the Wacken Open Air Metal Battle, the first Japanese band ever to take it, then signed to Arising Empire for Odyssey in 2024 and Homura in 2026. Think melodic metalcore with hardcore bite: big hooks, nasty breakdowns and a pit that never sits still.",
+  "songs": 1,
+  "country_checked": "2027-01-01",
+  "albums": [
+   {
+    "t": "Embers",
+    "y": 2019,
+    "m_tried": "2027-01-01"
+   },
+   {
+    "t": "Duality",
+    "y": 2022,
+    "m_tried": "2027-01-01"
+   },
+   {
+    "t": "Odyssey",
+    "y": 2024,
+    "top": true,
+    "m_tried": "2027-01-01"
+   },
+   {
+    "t": "Homura",
+    "y": 2026,
+    "m_tried": "2027-01-01"
+   }
+  ],
+  "official_tried": "2027-01-01"
  }
 }
