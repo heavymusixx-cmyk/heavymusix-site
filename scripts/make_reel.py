@@ -119,6 +119,11 @@ def _wrap_keep(d, text, font, width):
     return lines + ([cur] if cur else [])
 
 
+def _widest(d, lines, font):
+    """Width of the longest line. One long word ("MetalHeads.") cannot wrap, so the headline has to shrink until it fits
+    (Dec 31, 2026: the New Year video was refused for this)."""
+    return max((d.textlength(ln, font=font) for ln in lines), default=0)
+
 
 def _bg_black():
     """Quiet and black, like the site: near-black with one soft red glow behind the headline and a dark edge."""
@@ -171,7 +176,7 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
         bf = C._font(ROCKER, size)
         blines = _wrap_keep(d0, big, bf, W - 2 * WIDE_SIDE)
         head_h = len(blines) * size * 1.05 + 90
-        if len(blines) <= 4 and head_h + body_fit(0, 50)[2] <= room:
+        if len(blines) <= 4 and _widest(d0, blines, bf) <= W - 2 * WIDE_SIDE and head_h + body_fit(0, 50)[2] <= room:
             break
         size -= 6
     by0 = ky + 105 + size * 0.55
@@ -202,7 +207,7 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
     while hsize > 50:
         hf = C._font(ROCKER, hsize)
         hlines = _wrap_keep(d0, big, hf, hook_w)
-        if len(hlines) <= 4 and len(hlines) * hsize * 1.05 <= SAFE_BOTTOM - 120 - (hky + 90):
+        if len(hlines) <= 4 and _widest(d0, hlines, hf) <= hook_w and len(hlines) * hsize * 1.05 <= SAFE_BOTTOM - 120 - (hky + 90):
             break
         hsize -= 6
     hf = C._font(ROCKER, hsize)

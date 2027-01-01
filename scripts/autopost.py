@@ -82,7 +82,7 @@ def truth_label(key, item):
     try:
         k = str(item.get("kicker", ""))
         if ("press play" in str(item.get("big", "")).lower() or k in NOT_STORY or social_plan._is_promo(item)
-                or k.startswith(("From the HeavyMusix family", "You said it", "You asked"))):
+                or k.startswith(("From the HeavyMusix family", "From HeavyMusix", "You said it", "You asked"))):
             return ""
         t = load(TRUTH, {"next": 1, "posts": {}})
         if key not in t["posts"]:
