@@ -1,0 +1,149 @@
+{
+ "_about": "What Instagram, TikTok and YouTube offer, what we can use now, what unlocks later, and who does it. Heavy, Jan 1, 2027: 'learn instagram, tix toc, YT services, available things for us to be able to maximize and use', 'This all needs to be added to the bots/auditors'. Every growth, posting, outreach and follow task reads this first. The daily growth task owns it: on Fridays it re-opens the help pages, looks for new features, fixes the bars and updates 'checked'. Use only what the platform allows; robots never follow, like, comment or message for us.",
+ "checked": "2027-01-01",
+ "features": [
+  {
+   "platform": "youtube",
+   "feature": "Collaborations (invite another channel onto a Short or long video; both audiences see it, with a subscribe button for each)",
+   "status": "now",
+   "who": "daily growth task + band-notes task",
+   "do": "Once a band, creator or podcaster engages with us, offer one collaboration on a Short about them. Heavy or Claude in a live session sends the invite in Studio (Details, Show more, Collaboration); unused links expire after 14 days. Never a cold mass ask.",
+   "number": "subscribers gained on that Short vs our 0.8 per 1,000 views",
+   "source": "support.google.com/youtube/answer/16554898"
+  },
+  {
+   "platform": "youtube",
+   "feature": "Posts tab (polls, quizzes, pictures)",
+   "status": "try",
+   "who": "Heavy or a live session with Claude",
+   "do": "One metal poll a week from Request Friday or a story question. Needs 'advanced features' on the channel: check in Studio settings first.",
+   "number": "votes, and subscribers that day",
+   "source": "YouTube help"
+  },
+  {
+   "platform": "youtube",
+   "feature": "Series playlist for the Metal truth Shorts",
+   "status": "now",
+   "who": "daily growth task",
+   "do": "Keep story Shorts together so one leads to the next.",
+   "number": "views per viewer",
+   "source": "YouTube help"
+  },
+  {
+   "platform": "youtube",
+   "feature": "Partner Program, first level",
+   "status": "later",
+   "unlocks_at_followers": 500,
+   "who": "weekly scorecard",
+   "do": "Counts only PUBLIC videos: private, unlisted and deleted Shorts stop counting, so never hide a winner. Needs 500 subscribers, 3 uploads in 90 days, and 3 million Shorts views in 90 days or 3,000 watch hours in a year. Repetitive template videos can be refused: Heavy's own voice and face videos matter for this. Money and terms: Heavy's yes.",
+   "number": "500 subscribers",
+   "source": "support.google.com/youtube/answer/13429240 and /1311392"
+  },
+  {
+   "platform": "youtube",
+   "feature": "Hype",
+   "status": "later",
+   "unlocks_at_followers": 500,
+   "who": "daily growth task",
+   "do": "Fans push a new long video in its first 7 days. Needs the Partner Program and 500 subscribers.",
+   "number": "500 subscribers",
+   "source": "YouTube help"
+  },
+  {
+   "platform": "instagram",
+   "feature": "Collab posts",
+   "status": "now",
+   "who": "autopost.py + follow-list task",
+   "do": "Already on. The limit is confirmed band handles: 5 new a day.",
+   "number": "Collab Reel views vs others",
+   "source": "Instagram help"
+  },
+  {
+   "platform": "instagram",
+   "feature": "Story share, question and poll stickers, Highlights",
+   "status": "now",
+   "who": "Heavy (1 minute a day)",
+   "do": "Share the newest Reel to the Story with a question sticker.",
+   "number": "replies and profile visits",
+   "source": "Instagram help"
+  },
+  {
+   "platform": "instagram",
+   "feature": "Trial Reels (shown to strangers first)",
+   "status": "later",
+   "unlocks_at_followers": 200,
+   "who": "daily growth task",
+   "do": "The day we pass 200 followers: one re-edited winner a day with a new opening.",
+   "number": "200 followers",
+   "source": "see 'Trial Reels' in growth_playbook.md"
+  },
+  {
+   "platform": "instagram",
+   "feature": "Broadcast channel (one-way group message to fans)",
+   "status": "later",
+   "unlocks_at_followers": 1000,
+   "who": "Heavy",
+   "do": "Needs about 1,000 followers. Confirm the bar before planning.",
+   "number": "1,000 followers",
+   "source": "Instagram help"
+  },
+  {
+   "platform": "tiktok",
+   "feature": "Creator Search Insights (what people search for, with a 'content gap' filter)",
+   "status": "now",
+   "who": "Heavy, 2 minutes on Saturdays, in the app; Claude turns it into stories",
+   "do": "In the TikTok app search 'Creator Search Insights', tap Content gap, type 'metal', send Claude a screenshot.",
+   "number": "views on a story built from it",
+   "source": "support.tiktok.com"
+  },
+  {
+   "platform": "tiktok",
+   "feature": "Reply to a comment with a video, comment polls, photo carousels, playlists, Stitch and Duet",
+   "status": "after TikTok is fixed",
+   "who": "Heavy in the app, ideas from Claude",
+   "do": "Use one a week once views are above 0.",
+   "number": "views per post",
+   "source": "support.tiktok.com"
+  },
+  {
+   "platform": "tiktok",
+   "feature": "LIVE",
+   "status": "later",
+   "unlocks_at_followers": 1000,
+   "who": "Heavy",
+   "do": "TikTok sets a follower bar; confirm in the app.",
+   "number": "1,000 followers",
+   "source": "confirm in the app"
+  },
+  {
+   "platform": "tiktok",
+   "feature": "Creator Rewards (pay per view)",
+   "status": "later",
+   "unlocks_at_followers": 10000,
+   "who": "weekly scorecard",
+   "do": "Needs 10,000 followers, 100,000 views in 30 days, videos of a minute or more, a personal account. Money and terms: Heavy's yes.",
+   "number": "10,000 followers",
+   "source": "newsroom.tiktok.com, Creator Rewards Program"
+  },
+  {
+   "platform": "tiktok",
+   "feature": "Bulletin board and Collab posts",
+   "status": "later",
+   "unlocks_at_followers": 50000,
+   "who": "Heavy",
+   "do": "Both need 50,000 followers.",
+   "number": "50,000 followers",
+   "source": "support.tiktok.com"
+  },
+  {
+   "platform": "facebook",
+   "feature": "Breakthrough bonus and Content Monetization",
+   "status": "later",
+   "unlocks_at_followers": 1000,
+   "who": "weekly back-office task",
+   "do": "US and 18+ can apply, accounts with 20,000 followers elsewhere go first. Not worth applying at 3 followers; look again at 1,000. Money and terms: Heavy's yes.",
+   "number": "1,000 followers",
+   "source": "creators.facebook.com/breakthrough-bonus"
+  }
+ ]
+}

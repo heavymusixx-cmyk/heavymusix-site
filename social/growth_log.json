@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-01",
+  "who": "Claude with Heavy",
+  "change": "TikTok paused and tested by hand: one corrected clip with the other track ('Insatiable Human', social/fixed/megadeth.mp4) posted by Heavy inside the TikTok app, not through Buffer. All six waiting posts are drafts.",
+  "reason": "2 videos removed in 2 days, both with 'Dark Wrath'; every TikTok has 0-1 views.",
+  "number": "views on the hand-posted clip after 3 days (Buffer posts: 0-1)",
+  "check_on": "2027-01-04",
+  "undo": "reschedule the drafts in Buffer"
+ },
+ {
   "date": "2026-12-31",
   "who": "social manager",
   "change": "Instagram Collab/@mention handles confirmed on two sources for two bands with story posts in the next 7 days: Mastodon @mastodonrocks (Jan 3 matinee; shotgun.live artist page + Louder's embedded band post) and Opeth @officialopeth (Jan 7 matinee; Peaceville label page + verified listing). show/bands.json ig/ig_ok/ig_src; social/follow_list.json confirmed.",

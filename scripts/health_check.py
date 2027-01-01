@@ -520,6 +520,21 @@ try:
 except (FileNotFoundError, ValueError) as e:
     notes.append(f"Growth test check skipped ({e}).")
 
+# 9d5. Platform features (Heavy, Jan 1, 2027: "learn instagram, tix toc, YT services", "added to the bots/audtiors"): the
+# feature list is re-checked weekly, and a feature whose follower bar we passed is used.
+try:
+    _pf = json.load(open("social/platforms.json", encoding="utf-8"))
+    if (now.date() - datetime.date.fromisoformat(_pf["checked"])).days > 8:
+        problems.append(f"social/platforms.json was last checked {_pf['checked']}: the daily growth task re-opens the platforms' help pages every Friday (CLAUDE.md 'Master every platform').")
+    _sj = subprocess.run(["git", "show", "origin/reports:social.json"], capture_output=True, text=True)
+    _ac = json.loads(_sj.stdout).get("accounts", {}) if _sj.returncode == 0 else {}
+    for _f in _pf["features"]:
+        _n = _ac.get(_f["platform"], {}); _n = _n.get("followers", _n.get("subscribers", 0)) or 0
+        if _f["status"] == "later" and _f.get("unlocks_at_followers") and _n >= _f["unlocks_at_followers"]:
+            problems.append(f"We passed {_f['unlocks_at_followers']} on {_f['platform']}: start '{_f['feature'][:60]}' this week and change its status in social/platforms.json (money ones go to Heavy first).")
+except (FileNotFoundError, ValueError, KeyError) as e:
+    problems.append(f"social/platforms.json is missing or broken ({e}).")
+
 # 9d4. Studying the rest of the music industry (Heavy, Dec 30, 2026: "examine what other sites do ... Everyone on the music industry").
 try:
     _st = re.findall(r"Studied \((\d{4}-\d{2}-\d{2})\)", open("social/growth_playbook.md", encoding="utf-8").read())
