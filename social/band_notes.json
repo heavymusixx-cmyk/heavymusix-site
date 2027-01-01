@@ -51,7 +51,9 @@
    "to": "info@angermusicgroup.com",
    "to_type": "management",
    "date": "2027-01-01",
-   "source": "suicidesilence.net (band's own site, 'Management': Anger Music Group; no band address published)"
+   "source": "suicidesilence.net (band's own site, 'Management': Anger Music Group; no band address published)",
+   "status": "bounced",
+   "bounce": "2027-01-01: address not found (mailer-daemon, within seconds)"
   },
   {
    "band": "Pain of Truth",
@@ -1146,7 +1148,14 @@
   }
  ],
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
- "retry": [],
+ "retry": [
+  {
+   "band": "Suicide Silence",
+   "slug": "suicide-silence",
+   "date": "2027-01-01",
+   "why": "info@angermusicgroup.com (management, on suicidesilence.net) bounced. The site's USA/UK/EU press addresses are hidden behind email protection: read them in a browser and use one."
+  }
+ ],
  "blocked_retry": {
   "date": "2026-12-27",
   "what": "Contact pages the cloud browser could not open on Dec 27 (not a real 'no email'): retry from a browser before giving up.",
