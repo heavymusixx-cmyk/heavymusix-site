@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-31",
+  "who": "social manager",
+  "change": "Instagram Collab/@mention handles confirmed on two sources for two bands with story posts in the next 7 days: Mastodon @mastodonrocks (Jan 3 matinee; shotgun.live artist page + Louder's embedded band post) and Opeth @officialopeth (Jan 7 matinee; Peaceville label page + verified listing). show/bands.json ig/ig_ok/ig_src; social/follow_list.json confirmed.",
+  "reason": "Band story Reels with an @mention/Collab invite can reach the band's own audience; Instagram is our weakest video platform (80.9 views a post vs 688.8 on YouTube Shorts, last 14 days, scorecard.json). Turned down: a new hook or hashtag test today, because the queue through Jan 3 is already all checked stories and the Dec 31 auditor changes (cover frame, bigger words) need clean days to read.",
+  "check_on": "2027-01-10",
+  "next": "Jan 10 (posts auditor Collab reach check): Mastodon and Opeth Reel views vs the Instagram average of about 81."
+ },
+ {
+  "date": "2026-12-31",
   "who": "posts auditor",
   "change": "Kreator story (3:41 PM, Metal truth #5) went out to Bluesky only: its video was refused because the hook 'drummer' filled the whole 510 px first-second box and the 5% punch zoom pushed it 8 px past x 805. scripts/make_reel.py now wraps the hook inside 510/1.05 - 6 px; the Short was reposted by hand-started run (https://youtube.com/shorts/ydt02TL3yKg). New health check 9g4 flags any video slot posted with no YouTube Short.",
   "reason": "Shorts are the main growth work; a silently refused clip lost a story Short (stories 900-2,270 views).",

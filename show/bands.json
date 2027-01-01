@@ -22889,7 +22889,12 @@
   "country_checked": "2026-12-03",
   "official": "https://www.opeth.com",
   "official_ok": true,
-  "ig_tried": "2026-12-31"
+  "ig": "officialopeth",
+  "ig_ok": true,
+  "ig_src": [
+   "https://peaceville.com/bands/opeth/",
+   "https://socialveins.com/influencer/instagram/officialopeth"
+  ]
  },
  "obscura": {
   "name": "Obscura",
@@ -38521,7 +38526,12 @@
   "country_checked": "2026-12-02",
   "official": "https://www.mastodonrocks.com",
   "official_ok": true,
-  "ig_tried": "2026-12-28"
+  "ig": "mastodonrocks",
+  "ig_ok": true,
+  "ig_src": [
+   "https://shotgun.live/en/artists/mastodonrocks",
+   "https://www.loudersound.com/bands-artists/brent-hinds-hits-out-at-his-former-mastodon-bandmates"
+  ]
  },
  "no-cure": {
   "name": "NO CURE",
