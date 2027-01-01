@@ -1954,31 +1954,38 @@
    "song": "Stricken",
    "spotify_streams": 542320907,
    "score": 0.591,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Skillet",
    "song": "Feel Invincible",
    "spotify_streams": 539022071,
    "score": 0.588,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Creed",
    "song": "My Sacrifice",
    "spotify_streams": 524766821,
    "score": 0.585,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Bachman-Turner Overdrive",
    "song": "Takin' Care Of Business",
    "radio_plays_2014": 39,
    "score": 0.584,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "L6tpA9ltfqQ"
+   "videoId": "L6tpA9ltfqQ",
+   "fit": true
   },
   {
    "band": "Foghat",
@@ -1986,24 +1993,30 @@
    "radio_plays_2014": 77,
    "siriusxm_plays_week": 30,
    "score": 0.583,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "T4287tw_dwk"
+   "videoId": "T4287tw_dwk",
+   "fit": true
   },
   {
    "band": "Faster Pussycat",
    "song": "House Of Pain",
    "siriusxm_plays_week": 36,
    "score": 0.579,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true,
+   "tempo": "ballad"
   },
   {
    "band": "Smashing Pumpkins",
    "song": "Zero",
    "siriusxm_plays_week": 36,
    "score": 0.579,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Iron Maiden",
@@ -2011,9 +2024,12 @@
    "radio_plays_2014": 27,
    "spotify_streams": 505175945,
    "score": 0.576,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Iron Maiden plays on HeavyMusix Radio (crossover bands stay off the rock playlist)"
   },
   {
    "band": "Autograph",
@@ -2021,17 +2037,20 @@
    "radio_plays_2014": 21,
    "siriusxm_plays_week": 43,
    "score": 0.568,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "bfscz2pwTHo"
+   "videoId": "bfscz2pwTHo",
+   "fit": true
   },
   {
    "band": "George Thorogood",
    "song": "Who Do You Love",
    "radio_plays_2014": 37,
    "score": 0.566,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Audioslave",
@@ -2048,11 +2067,12 @@
    "song": "The Red",
    "spotify_streams": 481297868,
    "score": 0.561,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "z1ndFL1v34E"
+   "videoId": "z1ndFL1v34E",
+   "fit": true
   },
   {
    "band": "Lynyrd Skynyrd",
@@ -2060,7 +2080,9 @@
    "radio_plays_2014": 47,
    "spotify_streams": 270994205,
    "score": 0.56,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Pearl Jam",
@@ -2068,10 +2090,11 @@
    "radio_plays_2014": 16,
    "spotify_streams": 972755853,
    "score": 0.559,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "u7T2OR-O2Vk"
+   "videoId": "u7T2OR-O2Vk",
+   "fit": true
   },
   {
    "band": "Twisted Sister",
@@ -2079,105 +2102,130 @@
    "spotify_streams": 355819249,
    "siriusxm_plays_week": 35,
    "score": 0.557,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "1NRHinw68nc"
+   "videoId": "1NRHinw68nc",
+   "fit": true
   },
   {
    "band": "Starset",
    "song": "My Demons",
    "spotify_streams": 477189906,
    "score": 0.555,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Iron Maiden",
    "song": "Fear of the Dark",
    "spotify_streams": 475407048,
    "score": 0.553,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Iron Maiden plays on HeavyMusix Radio (crossover bands stay off the rock playlist)"
   },
   {
    "band": "Molly Hatchet",
    "song": "Flirtin' With Disaster",
    "radio_plays_2014": 35,
    "score": 0.551,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "dN1NnCp0TVE"
+   "videoId": "dN1NnCp0TVE",
+   "fit": true
   },
   {
    "band": "The Who",
    "song": "Bargain",
    "radio_plays_2014": 35,
    "score": 0.551,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Five Finger Death Punch",
    "song": "Bad Company",
    "spotify_streams": 474857252,
    "score": 0.547,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Volbeat",
    "song": "Still Counting",
    "spotify_streams": 448773045,
    "score": 0.539,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Black Sabbath",
    "song": "Sweet Leaf",
    "radio_plays_2014": 34,
    "score": 0.537,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "Black Sabbath plays on HeavyMusix Radio (crossover bands stay off the rock playlist)"
   },
   {
    "band": "Queensrÿche",
    "song": "Jet City Woman",
    "siriusxm_plays_week": 35,
    "score": 0.537,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "rmiy9aMcbB4"
+   "videoId": "rmiy9aMcbB4",
+   "fit": true
   },
   {
    "band": "Quiet Riot",
    "song": "Mama Weer All Crazee Now",
    "siriusxm_plays_week": 35,
    "score": 0.537,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "David Lee Roth",
    "song": "A Lil' Ain't Enough",
    "siriusxm_plays_week": 35,
    "score": 0.537,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Soundgarden",
    "song": "The Day I Tried To Live",
    "siriusxm_plays_week": 35,
    "score": 0.537,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Skillet",
    "song": "Awake and Alive",
    "spotify_streams": 445381794,
    "score": 0.536,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Alice Cooper",
@@ -2185,24 +2233,29 @@
    "radio_plays_2014": 44,
    "spotify_streams": 245837313,
    "score": 0.531,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "RWgTD_0jxeE"
+   "videoId": "RWgTD_0jxeE",
+   "fit": true
   },
   {
    "band": "Papa Roach",
    "song": "Scars",
    "spotify_streams": 436128476,
    "score": 0.528,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "George Thorogood",
    "song": "I Drink Alone",
    "radio_plays_2014": 33,
    "score": 0.526,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Ted Nugent",
@@ -2221,27 +2274,31 @@
    "radio_plays_2014": 25,
    "spotify_streams": 417218233,
    "score": 0.525,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "XZU5XyqnuyM"
+   "videoId": "XZU5XyqnuyM",
+   "fit": true
   },
   {
    "band": "Avenged Sevenfold",
    "song": "Afterlife",
    "spotify_streams": 435149727,
    "score": 0.525,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Godsmack",
    "song": "I Stand Alone",
    "spotify_streams": 430004602,
    "score": 0.522,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "OqEZPdmevhc"
+   "videoId": "OqEZPdmevhc",
+   "fit": true
   },
   {
    "band": "Stone Temple Pilots",
@@ -2250,11 +2307,12 @@
    "spotify_streams": 488136476,
    "siriusxm_plays_week": 31,
    "score": 0.521,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "eb3kAUQxinQ"
+   "videoId": "eb3kAUQxinQ",
+   "fit": true
   },
   {
    "band": "Def Leppard",
@@ -2263,10 +2321,11 @@
    "spotify_streams": 236673504,
    "siriusxm_plays_week": 30,
    "score": 0.519,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "hkG0P6OuTVM"
+   "videoId": "hkG0P6OuTVM",
+   "fit": true
   },
   {
    "band": "Kiss",
@@ -4345,44 +4404,48 @@
    "song": "Love Hurts",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "DJsSCIewEio"
+   "videoId": "DJsSCIewEio",
+   "fit": true
   },
   {
    "band": "Mr. Big",
    "song": "To Be With You",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "nW8O5CtnRvk"
+   "videoId": "nW8O5CtnRvk",
+   "fit": true
   },
   {
    "band": "Slaughter",
    "song": "Fly to the Angels",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "fdPtxQ9hHSs"
+   "videoId": "fdPtxQ9hHSs",
+   "fit": true
   },
   {
    "band": "Night Ranger",
    "song": "Sister Christian",
    "score": 0.6,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "D7S2qCKb6XE"
+   "videoId": "D7S2qCKb6XE",
+   "fit": true
   },
   {
    "band": "Def Leppard",
@@ -4560,12 +4623,13 @@
    "radio_plays_2014": 13,
    "spotify_streams": 1501457629,
    "score": 0.56,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "y6lfK3bH4z8"
+   "videoId": "y6lfK3bH4z8",
+   "fit": true
   },
   {
    "band": "Led Zeppelin",
@@ -4649,12 +4713,13 @@
    "radio_plays_2014": 23,
    "spotify_streams": 636053272,
    "score": 0.578,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "in": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
    "tempo": "slow",
-   "videoId": "BsdXUx61un8"
+   "videoId": "BsdXUx61un8",
+   "fit": true
   },
   {
    "band": "Van Halen",
