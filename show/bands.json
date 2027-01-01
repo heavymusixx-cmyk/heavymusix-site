@@ -6315,7 +6315,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://icedearth.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "funeral-dancer": {
   "name": "Funeral Dancer",
@@ -7133,7 +7134,13 @@
   "tour_checked": "2026-12-21",
   "country_checked": "2026-12-01",
   "official": "https://www.annihilatormetal.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "annihilatormetal",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.annihilatormetal.com/epk",
+   "https://annihilatormetal.com/about"
+  ]
  },
  "deftones": {
   "name": "Deftones",
@@ -7618,7 +7625,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.deftones.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "otep": {
   "name": "Otep",
@@ -8812,7 +8820,12 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.ozzy.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "ozzyosbourne",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.ozzy.com/awards"
+  ]
  },
  "vio-lence": {
   "name": "Vio-Lence",
@@ -10930,7 +10943,8 @@
   "country_checked": "2026-12-01",
   "official": "https://www.angelusapatrida.com/",
   "official_ok": true,
-  "audited": "2026-12-30"
+  "audited": "2026-12-30",
+  "ig_tried": "2026-12-31"
  },
  "fayence-dream": {
   "name": "Fayence Dream",
@@ -17712,7 +17726,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.emptywords.org/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "f-k-ü": {
   "name": "F.K.Ü.",
@@ -19168,7 +19183,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.fearfactory.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "fearfactory",
+  "ig_ok": true,
+  "ig_src": [
+   "https://fearfactory.com/category/uncategorized/page/3",
+   "https://linktr.ee/fearfactory"
+  ]
  },
  "meshuggah": {
   "name": "Meshuggah",
@@ -22864,7 +22885,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.opeth.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "obscura": {
   "name": "Obscura",
@@ -23392,7 +23414,12 @@
   "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://www.realmofobscura.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "realmofobscura",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.realmofobscura.com/"
+  ]
  },
  "every-time-i-die": {
   "name": "Every Time I Die",
@@ -24926,7 +24953,12 @@
   "country_checked": "2026-12-02",
   "official": "https://www.acceptworldwide.com/",
   "official_ok": true,
-  "audited": "2026-12-27"
+  "audited": "2026-12-27",
+  "ig": "acceptworldwide",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.acceptworldwide.com/?p=109"
+  ]
  },
  "death-angel": {
   "name": "Death Angel",
@@ -27405,7 +27437,8 @@
   "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.municipalwaste.net",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "metal-church": {
   "name": "Metal Church",
@@ -27891,7 +27924,8 @@
   "tour_checked": "2026-12-30",
   "country_checked": "2026-12-01",
   "official": "https://www.metalchurchofficial.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "iron-maiden": {
   "name": "Iron Maiden",
@@ -29889,7 +29923,8 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://www.decapitatedband.net",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "up-front": {
   "name": "Up Front",
@@ -30464,7 +30499,8 @@
   ],
   "tour_checked": "2026-12-29",
   "official": "https://periphery.net/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "exhorder": {
   "name": "Exhorder",
@@ -32942,7 +32978,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.devildriver.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2026-12-31"
  },
  "heathen": {
   "name": "Heathen",
