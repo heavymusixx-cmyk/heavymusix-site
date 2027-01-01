@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01 01:04 Arizona",
+ "updated": "2027-01-01 13:52 Arizona",
  "summary": {
   "visitors_last_7_days": 212,
   "listening_hours_last_7_days": 1.0,
   "youtube_radio_plays_last_7_days": null,
   "money_milestones": {
    "youtube_entry_tier": {
-    "subscribers": 20,
+    "subscribers": 21,
     "subscribers_goal": 500,
-    "subscribers_pct": 4.0,
-    "shorts_views_90d": 22515,
+    "subscribers_pct": 4.2,
+    "shorts_views_90d": 24012,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.8,
     "uploads_90d": 30,
@@ -17,7 +17,7 @@
    },
    "youtube_full_tier": {
     "subscribers_goal": 1000,
-    "subscribers_pct": 2.0,
+    "subscribers_pct": 2.1,
     "shorts_views_goal": 10000000,
     "shorts_views_pct": 0.2
    },
@@ -52,24 +52,24 @@
     "vs_7d": 0.0
    },
    "instagram_followers": {
-    "now": 24,
-    "vs_7d": 7
+    "now": 25,
+    "vs_7d": 8
    },
    "facebook_followers": {
-    "now": 2,
-    "vs_7d": 2
+    "now": 3,
+    "vs_7d": 3
    },
    "threads_followers": {
     "now": 1,
     "vs_7d": 1
    },
    "youtube_subscribers": {
-    "now": 20,
-    "vs_7d": 10
+    "now": 21,
+    "vs_7d": 11
    },
    "youtube_views": {
-    "now": 22395,
-    "vs_7d": 15679
+    "now": 24557,
+    "vs_7d": 17841
    },
    "youtube_radio_views": {
     "now": 4929
@@ -97,31 +97,31 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 30,
-    "views": 22515,
-    "interactions": 379,
-    "views_per_post": 750.5,
-    "interactions_per_post": 12.63
+    "views": 24012,
+    "interactions": 390,
+    "views_per_post": 800.4,
+    "interactions_per_post": 13.0
    },
    "type:history": {
     "posts": 4,
-    "views": 1213,
+    "views": 1216,
     "interactions": 31,
-    "views_per_post": 303.2,
+    "views_per_post": 304.0,
     "interactions_per_post": 7.75
    },
    "type:news": {
-    "posts": 100,
-    "views": 24128,
-    "interactions": 481,
-    "views_per_post": 241.3,
-    "interactions_per_post": 4.81
+    "posts": 101,
+    "views": 25892,
+    "interactions": 510,
+    "views_per_post": 256.4,
+    "interactions_per_post": 5.05
    },
    "platform:instagram": {
     "posts": 30,
-    "views": 2409,
-    "interactions": 101,
-    "views_per_post": 80.3,
-    "interactions_per_post": 3.37
+    "views": 2548,
+    "interactions": 114,
+    "views_per_post": 84.9,
+    "interactions_per_post": 3.8
    },
    "type:email": {
     "posts": 1,
@@ -131,11 +131,11 @@
     "interactions_per_post": 2.0
    },
    "type:shows": {
-    "posts": 7,
-    "views": 171,
+    "posts": 6,
+    "views": 143,
     "interactions": 3,
-    "views_per_post": 24.4,
-    "interactions_per_post": 0.43
+    "views_per_post": 23.8,
+    "interactions_per_post": 0.5
    },
    "type:promo": {
     "posts": 5,
@@ -144,19 +144,19 @@
     "views_per_post": 21.0,
     "interactions_per_post": 0.2
    },
-   "platform:facebook": {
-    "posts": 30,
-    "views": 393,
-    "interactions": 31,
-    "views_per_post": 13.1,
-    "interactions_per_post": 1.03
-   },
    "platform:threads": {
     "posts": 30,
-    "views": 341,
-    "interactions": 7,
-    "views_per_post": 11.4,
-    "interactions_per_post": 0.23
+    "views": 419,
+    "interactions": 12,
+    "views_per_post": 14.0,
+    "interactions_per_post": 0.4
+   },
+   "platform:facebook": {
+    "posts": 30,
+    "views": 418,
+    "interactions": 31,
+    "views_per_post": 13.9,
+    "interactions_per_post": 1.03
    },
    "type:tips": {
     "posts": 3,
@@ -420,11 +420,11 @@
    "listeners_yesterday": 0,
    "listening_hours_yesterday": 0.0,
    "avg_listeners_now": 0.0,
-   "instagram_followers": 24,
-   "facebook_followers": 2,
+   "instagram_followers": 25,
+   "facebook_followers": 3,
    "threads_followers": 1,
-   "youtube_subscribers": 20,
-   "youtube_views": 22395,
+   "youtube_subscribers": 21,
+   "youtube_views": 24557,
    "youtube_radio_views": 4929,
    "youtube_rock_views": 1,
    "email_subscribers": 1,

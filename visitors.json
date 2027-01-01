@@ -1448,11 +1448,19 @@
   "top_countries": [
    {
     "name": "United States",
-    "visitors": 34
+    "visitors": 41
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "visitors": 4
    },
    {
     "name": "Sweden",
     "visitors": 4
+   },
+   {
+    "name": "Ireland",
+    "visitors": 1
    }
   ]
  }

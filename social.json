@@ -1,21 +1,21 @@
 {
- "updated": "2027-01-01T08:04+00:00",
+ "updated": "2027-01-01T20:52+00:00",
  "accounts": {
   "instagram": {
-   "followers": 24,
-   "posts": 35
+   "followers": 25,
+   "posts": 36
   },
   "facebook": {
-   "followers": 2,
-   "likes": 2
+   "followers": 3,
+   "likes": 3
   },
   "threads": {
    "followers": 1
   },
   "youtube": {
-   "subscribers": 20,
-   "views": 22395,
-   "videos": 34,
+   "subscribers": 21,
+   "views": 24557,
+   "videos": 35,
    "radio_playlist_views": 4929,
    "rock_playlist_views": 1,
    "radio_on_home_page": true
@@ -27,13 +27,73 @@
  "posts": [
   {
    "platform": "youtube",
+   "id": "5hO5SPJOFsw",
+   "when": "2027-01-01T15:45:40Z",
+   "kind": "short",
+   "text": "Megadeth: Fired in 1983. A Grammy 34 years later.",
+   "link": "https://youtube.com/shorts/5hO5SPJOFsw",
+   "privacy": "public",
+   "views": 1080,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122109793539589764",
+   "when": "2027-01-01T15:44:50+0000",
+   "kind": "post",
+   "text": "⚡ FIRED BY METALLICA IN 1983. A GRAMMY 34 YEARS LATER ⚡\n\nMetallica fired Dave Mustaine in 1983, and that same year he started Megadeth in Lo",
+   "link": "https://www.facebook.com/reel/1145998425128226/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 70,
+   "post_clicks": 0,
+   "post_video_views": 17
+  },
+  {
+   "platform": "instagram",
+   "id": "18058744181811239",
+   "when": "2027-01-01T15:43:42+0000",
+   "kind": "reels",
+   "text": "⚡ FIRED BY METALLICA IN 1983. A GRAMMY 34 YEARS LATER ⚡\n\nMetallica fired Dave Mustaine in 1983, and that same year he started Megadeth in Lo",
+   "link": "https://www.instagram.com/reel/DhqJp4GBPyO/",
+   "likes": 2,
+   "comments": 1,
+   "views": 118,
+   "reach": 102,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 3696,
+   "ig_reels_video_view_total_time": 384415,
+   "collabs": {
+    "megadeth": "Pending"
+   }
+  },
+  {
+   "platform": "threads",
+   "id": "18106964567070697",
+   "when": "2027-01-01T15:43:00+0000",
+   "kind": "video",
+   "text": "⚡ FIRED BY METALLICA IN 1983. A GRAMMY 34 YEARS LATER ⚡\n\nMetallica fired Dave Mustaine in 1983, and that same year he started Megadeth in Lo",
+   "link": "https://www.threads.com/@heavymusix/post/DhqJk_1utU3",
+   "views": 72,
+   "likes": 3,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
    "id": "pfAPQwifsZ8",
    "when": "2027-01-01T06:01:21Z",
    "kind": "short",
    "text": "Happy New Year, MetalHeads! 2027 starts loud",
    "link": "https://youtube.com/shorts/pfAPQwifsZ8",
    "privacy": "public",
-   "views": 12,
+   "views": 55,
    "likes": 0,
    "comments": 0
   },
@@ -47,9 +107,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 8,
+   "post_media_view": 28,
    "post_clicks": 0,
-   "post_video_views": 1
+   "post_video_views": 6
   },
   {
    "platform": "instagram",
@@ -60,13 +120,13 @@
    "link": "https://www.instagram.com/reel/DhpG0MBNhcg/",
    "likes": 2,
    "comments": 0,
-   "views": 25,
-   "reach": 13,
+   "views": 38,
+   "reach": 21,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 3128,
-   "ig_reels_video_view_total_time": 53192
+   "ig_reels_avg_watch_time": 2850,
+   "ig_reels_video_view_total_time": 79805
   },
   {
    "platform": "threads",
@@ -75,8 +135,8 @@
    "kind": "video",
    "text": "🤘 HAPPY NEW YEAR, METALHEADS 🤘\n\nFrom all of us at HeavyMusix: thank you to every band and every MetalHead who found us in 2026. New year, sa",
    "link": "https://www.threads.com/@heavymusix/post/DhpGulEB_7b",
-   "views": 1,
-   "likes": 0,
+   "views": 2,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -98,8 +158,8 @@
    "text": "Anthrax: Scott Ian: born on New Year's Eve",
    "link": "https://youtube.com/shorts/KAuFQ-R-JzE",
    "privacy": "public",
-   "views": 918,
-   "likes": 14,
+   "views": 927,
+   "likes": 15,
    "comments": 1
   },
   {
@@ -112,7 +172,7 @@
    "likes": 1,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 54,
+   "post_media_view": 55,
    "post_clicks": 0,
    "post_video_views": 13
   },
@@ -125,13 +185,13 @@
    "link": "https://www.instagram.com/reel/DhoiqXMNZ81/",
    "likes": 0,
    "comments": 0,
-   "views": 26,
-   "reach": 18,
+   "views": 29,
+   "reach": 20,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2442,
-   "ig_reels_video_view_total_time": 56187
+   "ig_reels_avg_watch_time": 2523,
+   "ig_reels_video_view_total_time": 63095
   },
   {
    "platform": "threads",
@@ -140,8 +200,8 @@
    "kind": "video",
    "text": "⚡ ANTHRAX'S SCOTT IAN WAS BORN ON NEW YEAR'S EVE ⚡\n\nScott Ian was born on December 31, 1963, in Queens, New York. He co-founded Anthrax and ",
    "link": "https://www.threads.com/@heavymusix/post/DhoillehEXI",
-   "views": 16,
-   "likes": 1,
+   "views": 17,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -157,9 +217,9 @@
    "likes": 1,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 206,
+   "post_media_view": 211,
    "post_clicks": 1,
-   "post_video_views": 52
+   "post_video_views": 54
   },
   {
    "platform": "instagram",
@@ -170,13 +230,13 @@
    "link": "https://www.instagram.com/reel/DhodnJZhZaV/",
    "likes": 2,
    "comments": 0,
-   "views": 11,
-   "reach": 8,
+   "views": 23,
+   "reach": 19,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7374,
-   "ig_reels_video_view_total_time": 88489
+   "ig_reels_avg_watch_time": 4596,
+   "ig_reels_video_view_total_time": 105721
   },
   {
    "platform": "threads",
@@ -185,7 +245,7 @@
    "kind": "video",
    "text": "🎸 ROCK: Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer\n\nBilly Idol has a passport to fill in 20",
    "link": "https://www.threads.com/@heavymusix/post/DhodhsEhMwb",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -200,8 +260,8 @@
    "text": "Kreator: their drummer sang too",
    "link": "https://youtube.com/shorts/ydt02TL3yKg",
    "privacy": "public",
-   "views": 324,
-   "likes": 0,
+   "views": 598,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -212,7 +272,7 @@
    "text": "Blue Medusa: She left Arch Enemy. This is her new band.",
    "link": "https://youtube.com/shorts/VG0hNqE4Gwo",
    "privacy": "public",
-   "views": 972,
+   "views": 1001,
    "likes": 12,
    "comments": 0
   },
@@ -240,7 +300,7 @@
    "likes": 0,
    "comments": 0,
    "views": 10,
-   "reach": 8,
+   "reach": 9,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
@@ -257,7 +317,7 @@
    "kind": "video",
    "text": "⚡ SHE LEFT ARCH ENEMY. THIS IS HER NEW BAND ⚡\n\nWhen Alissa White-Gluz walked away from Arch Enemy, Blue Medusa surfaced in 2026. 'Checkmate'",
    "link": "https://www.threads.com/@heavymusix/post/Dhnk0hgBlXU",
-   "views": 5,
+   "views": 9,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -272,9 +332,12 @@
    "text": "Iron Maiden: Their singer had a second job in the sky",
    "link": "https://youtube.com/shorts/efc78TgZOqo",
    "privacy": "public",
-   "views": 958,
+   "views": 1024,
    "likes": 8,
-   "comments": 1
+   "comments": 1,
+   "avg_view_seconds": 9,
+   "avg_percent_watched": 72.15,
+   "subscribers_gained": 1
   },
   {
    "platform": "facebook",
@@ -317,7 +380,7 @@
    "kind": "video",
    "text": "⚡ IRON MAIDEN'S SINGER FLEW THE BAND'S 747 ⚡\n\nBruce Dickinson trained to captain a Boeing 747, then flew Ed Force One on Iron Maiden's 2016 ",
    "link": "https://www.threads.com/@heavymusix/post/Dhl91mjiA6t",
-   "views": 14,
+   "views": 15,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -362,7 +425,7 @@
    "kind": "video",
    "text": "🎸 ROCK: Blue Öyster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27\n\nTwo bands with more than 50 years ",
    "link": "https://www.threads.com/@heavymusix/post/Dhl4e1BT6Wz",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -377,9 +440,12 @@
    "text": "Meshuggah: the drummer didn't play the drums",
    "link": "https://youtube.com/shorts/4NgnZ7KHI6I",
    "privacy": "public",
-   "views": 1041,
+   "views": 1068,
    "likes": 5,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 11,
+   "avg_percent_watched": 87.74,
+   "subscribers_gained": 1
   },
   {
    "platform": "youtube",
@@ -389,9 +455,12 @@
    "text": "Slayer: The day job that paid for album one",
    "link": "https://youtube.com/shorts/O7FvpZDCb_I",
    "privacy": "public",
-   "views": 1005,
+   "views": 1006,
    "likes": 5,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 12,
+   "avg_percent_watched": 92.83,
+   "subscribers_gained": 0
   },
   {
    "platform": "youtube",
@@ -403,7 +472,10 @@
    "privacy": "public",
    "views": 54,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "avg_view_seconds": 7,
+   "avg_percent_watched": 54.02,
+   "subscribers_gained": 0
   },
   {
    "platform": "facebook",
@@ -428,13 +500,13 @@
    "link": "https://www.instagram.com/reel/DhlAG74h0Lg/",
    "likes": 1,
    "comments": 0,
-   "views": 30,
-   "reach": 14,
+   "views": 32,
+   "reach": 15,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4044,
-   "ig_reels_video_view_total_time": 101102,
+   "ig_reels_avg_watch_time": 3983,
+   "ig_reels_video_view_total_time": 103580,
    "collabs": {
     "overkillofficial": "Pending"
    }
@@ -446,7 +518,7 @@
    "kind": "video",
    "text": "🤘 TWO THRASH LEGENDS. ONE BUS. 26 NIGHTS. 🤘\n\nOverkill are taking Forbidden and Kryn across Europe in fall 2027: 26 shows from La Riviera in ",
    "link": "https://www.threads.com/@heavymusix/post/DhlACHhhTHT",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -461,11 +533,11 @@
    "text": "Black Sabbath and Rainbow: Cozy Powell: born on this day,…",
    "link": "https://youtube.com/shorts/QOP-gQyXEEY",
    "privacy": "public",
-   "views": 1103,
+   "views": 1106,
    "likes": 23,
    "comments": 3,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 80.14,
+   "avg_percent_watched": 80.29,
    "subscribers_gained": 2
   },
   {
@@ -569,11 +641,11 @@
    "text": "New on HeavyMusix Radio: Praetor",
    "link": "https://youtube.com/shorts/CbjiNVEYJhk",
    "privacy": "public",
-   "views": 113,
+   "views": 114,
    "likes": 0,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 76.59,
+   "avg_percent_watched": 72.63,
    "subscribers_gained": 0
   },
   {
@@ -597,15 +669,15 @@
    "kind": "reels",
    "text": "⚡ A COUNTRY SMALLER THAN RHODE ISLAND GAVE US THIS THRASH BAND ⚡\n\nPraetor started in Luxembourg in 2019: four friends from both sides of the",
    "link": "https://www.instagram.com/reel/DhibRiTJR4Q/",
-   "likes": 0,
-   "comments": 0,
-   "views": 20,
-   "reach": 10,
-   "shares": 0,
+   "likes": 3,
+   "comments": 2,
+   "views": 33,
+   "reach": 14,
+   "shares": 4,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2736,
-   "ig_reels_video_view_total_time": 49262,
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 7820,
+   "ig_reels_video_view_total_time": 179863,
    "collabs": {
     "praetor_thrash": "Pending"
    }
@@ -632,11 +704,11 @@
    "text": "Lemmy: Before Motörhead, he hauled a legend's gear",
    "link": "https://youtube.com/shorts/ctAzYzs2gtw",
    "privacy": "public",
-   "views": 1199,
+   "views": 1216,
    "likes": 21,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 95.57,
+   "avg_percent_watched": 94.99,
    "subscribers_gained": 0
   },
   {
@@ -695,11 +767,11 @@
    "text": "Exodus: 29 songs, free, press play",
    "link": "https://youtube.com/shorts/l4JU2ggusqE",
    "privacy": "public",
-   "views": 107,
+   "views": 109,
    "likes": 3,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 65.05,
+   "avg_percent_watched": 65.01,
    "subscribers_gained": 0
   },
   {
@@ -766,11 +838,11 @@
    "text": "Trivium: He said no to Trivium. 10 years later, a second…",
    "link": "https://youtube.com/shorts/ha9Cd3G8m8U",
    "privacy": "public",
-   "views": 1031,
+   "views": 1023,
    "likes": 8,
    "comments": 0,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 80.69,
+   "avg_percent_watched": 80.59,
    "subscribers_gained": 0
   },
   {
@@ -921,7 +993,7 @@
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 72.62,
+   "avg_percent_watched": 75.04,
    "subscribers_gained": 0
   },
   {
@@ -1016,11 +1088,11 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1255,
+   "views": 1259,
    "likes": 17,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 75.12,
+   "avg_percent_watched": 75.08,
    "subscribers_gained": 0
   },
   {
@@ -1111,7 +1183,7 @@
    "likes": 31,
    "comments": 10,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 87.31,
+   "avg_percent_watched": 87.3,
    "subscribers_gained": 1
   },
   {
@@ -1217,7 +1289,7 @@
    "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 86.86,
+   "avg_percent_watched": 86.81,
    "subscribers_gained": 2
   },
   {
@@ -1312,15 +1384,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 52,
+   "likes": 53,
    "comments": 1,
-   "views": 895,
-   "reach": 731,
+   "views": 904,
+   "reach": 738,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 59,
-   "ig_reels_avg_watch_time": 5102,
-   "ig_reels_video_view_total_time": 3821900,
+   "total_interactions": 60,
+   "ig_reels_avg_watch_time": 5118,
+   "ig_reels_video_view_total_time": 3874790,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -1351,7 +1423,7 @@
    "likes": 18,
    "comments": 0,
    "avg_view_seconds": 12,
-   "avg_percent_watched": 94.66,
+   "avg_percent_watched": 94.54,
    "subscribers_gained": 0
   },
   {
@@ -1455,7 +1527,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 2,
+   "post_media_view": 3,
    "post_clicks": 0,
    "post_video_views": 0
   },
@@ -1480,20 +1552,6 @@
    }
   },
   {
-   "platform": "threads",
-   "id": "18424152358081429",
-   "when": "2026-12-25T15:43:13+0000",
-   "kind": "video",
-   "text": "⚡ MEGADETH'S DRUMMER'S BAND SAVAGE LANDS IS SAVING THE RAINFOREST ⚡\n\nSavage Lands is the project of Megadeth drummer Dirk Verbeuren and guit",
-   "link": "https://www.threads.com/@heavymusix/post/DhYICa7O_fH",
-   "views": 5,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "L88liKKt7j4",
    "when": "2026-12-24T20:45:36Z",
@@ -1507,20 +1565,6 @@
    "avg_view_seconds": 8,
    "avg_percent_watched": 62.529999999999994,
    "subscribers_gained": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122105442435589764",
-   "when": "2026-12-24T20:45:03+0000",
-   "kind": "post",
-   "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
-   "link": "https://www.facebook.com/reel/1789359195471769/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
   },
   {
    "platform": "instagram",
@@ -1600,7 +1644,7 @@
    "likes": 17,
    "comments": 2,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 75.86,
+   "avg_percent_watched": 75.83,
    "subscribers_gained": 2
   },
   {
@@ -1663,7 +1707,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 145,
+   "views": 146,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -1695,7 +1739,7 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 487,
+   "views": 489,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 10,
@@ -1727,11 +1771,11 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 743,
+   "views": 744,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 80.07,
+   "avg_percent_watched": 79.95,
    "subscribers_gained": 1
   },
   {
@@ -1750,21 +1794,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2220,
    "ig_reels_video_view_total_time": 86608
-  },
-  {
-   "platform": "youtube",
-   "id": "AxVFMUsXvbo",
-   "when": "2026-12-22T02:28:46Z",
-   "kind": "short",
-   "text": "Is your city on it?: 315 cities",
-   "link": "https://youtube.com/shorts/AxVFMUsXvbo",
-   "privacy": "public",
-   "views": 55,
-   "likes": 2,
-   "comments": 0,
-   "avg_view_seconds": 10,
-   "avg_percent_watched": 79.49,
-   "subscribers_gained": 0
   },
   {
    "platform": "instagram",
@@ -1816,23 +1845,6 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 5641,
    "ig_reels_video_view_total_time": 174900
-  },
-  {
-   "platform": "instagram",
-   "id": "18113410607343762",
-   "when": "2026-12-20T15:44:18+0000",
-   "kind": "reels",
-   "text": "🚨 METAL NEWS 🚨\n\nPrimus book a 14-date spring 2027 US tour with Amigo The Devil, including Red Rocks, then head to Download, Hellfest and Cop",
-   "link": "https://www.instagram.com/reel/DhLQMhICVfX/",
-   "likes": 0,
-   "comments": 0,
-   "views": 31,
-   "reach": 21,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5722,
-   "ig_reels_video_view_total_time": 165947
   }
  ]
 }
