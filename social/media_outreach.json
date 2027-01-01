@@ -3,6 +3,20 @@
  "_about": "HeavyMusix media outreach log (zines, blogs, podcasts, local press, radio). Owner Heavy, Dec 20, 2026: Claude is the marketing and promotion lead and second in command; decides everything except money, contracts and offers. Labels/PR press-list requests live in the social manager's HMX/Press lists flow; this file is for media. Never contact the same outlet twice except one follow-up after 10+ days with no reply. Only addresses the outlet publishes itself. USE THE 4 (outreach auditor, Dec 28, 2026): Dec 28 sent 3 media notes with 20+ untouched targets and the Metal creators lane never used. Each run: keep going down 'targets' until 4 media notes are sent or 10 outlets are tried; when no creator note has gone out in the last 3 days, make the creators lane one of the 4 (a smaller metal reaction YouTuber or Twitch streamer with a published business email). scripts/outreach_check.py notes short media and festival days.",
  "sent": [
   {
+   "date": "2027-01-01",
+   "outlet": "Metal Addicts",
+   "type": "metal and hard rock news site (Bosnia and Herzegovina; 56.5K Instagram followers)",
+   "to": "reeder@reeder.us",
+   "source": "metaladdicts.com/contact (published for general inquiries and press releases; Heavy sent a screenshot of the page Jan 1)",
+   "angle": "Their popular Cannibal Corpse Europe 2027 story: our 24 dates; worldwide finder 1,530 shows/406 cities/43 countries; link ask; credit-and-link offer",
+   "subject": "All 24 Cannibal Corpse Europe 2027 dates, plus a free metal show finder",
+   "subject_style": "show",
+   "thread": "1a2d2f401d51e6be",
+   "status": "sent",
+   "follow_up_after": "2027-01-11",
+   "notes": "Sent from a chat with Heavy; counts as 1 of the 4 media notes for Jan 1. Replaces the Dec 31 'no usable address' note."
+  },
+  {
    "date": "2026-12-31",
    "outlet": "Metal Nation",
    "type": "metal site (interviews, reviews, Metal Nation Radio; location not stated)",
