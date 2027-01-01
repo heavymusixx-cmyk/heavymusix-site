@@ -34,6 +34,26 @@
  ],
  "sent": [
   {
+   "band": "Comeback Kid",
+   "slug": "comeback-kid",
+   "side": "metal",
+   "channel": "email",
+   "to": "comebackkidworldwide@gmail.com",
+   "to_type": "band",
+   "date": "2027-01-01",
+   "source": "comeback-kid.com/contact-8 (band's own site lists this address)"
+  },
+  {
+   "band": "Suicide Silence",
+   "slug": "suicide-silence",
+   "side": "metal",
+   "channel": "email",
+   "to": "info@angermusicgroup.com",
+   "to_type": "management",
+   "date": "2027-01-01",
+   "source": "suicidesilence.net (band's own site, 'Management': Anger Music Group; no band address published)"
+  },
+  {
    "band": "Pain of Truth",
    "slug": "pain-of-truth",
    "side": "metal",
@@ -991,6 +1011,138 @@
    "slug": "converge",
    "checked": "2026-12-28",
    "why": "band-notes run 2026-12-28: no published address found (see blocked_retry note_2026-12-28); moved here by the second look Jan 1, 2027"
+  },
+  {
+   "band": "Corrosion of Conformity",
+   "slug": "corrosion-of-conformity",
+   "checked": "2027-01-01",
+   "why": "coc.com/pages/contacts names Jeff Keller Management with no address (and jeff@jeffkellermanagement.com already got Exhorder)"
+  },
+  {
+   "band": "Fit For a King",
+   "slug": "fit-for-a-king",
+   "checked": "2027-01-01",
+   "why": "band site is a store, About and One Sheet have no email; Solid State lists only radio/demo addresses"
+  },
+  {
+   "band": "Veil of Maya",
+   "slug": "veil-of-maya",
+   "checked": "2027-01-01",
+   "why": "linktr.ee/VeilOfMaya has no email; no band site found"
+  },
+  {
+   "band": "Rings of Saturn",
+   "slug": "rings-of-saturn",
+   "checked": "2027-01-01",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Upon A Burning Body",
+   "slug": "uabb-tv",
+   "checked": "2027-01-01",
+   "why": "Bandcamp contact form only"
+  },
+  {
+   "band": "Job For A Cowboy",
+   "slug": "job-for-a-cowboy",
+   "checked": "2027-01-01",
+   "why": "Bandcamp contact form only; Metal Blade pages list none"
+  },
+  {
+   "band": "NAILS",
+   "slug": "nails",
+   "checked": "2027-01-01",
+   "why": "Nuclear Blast band page lists none; no band site found"
+  },
+  {
+   "band": "Vision Of Disorder",
+   "slug": "vision-of-disorder",
+   "checked": "2027-01-01",
+   "why": "only an agency page and aggregators list contacts"
+  },
+  {
+   "band": "Æther Realm",
+   "slug": "æther-realm",
+   "checked": "2027-01-01",
+   "why": "Bandcamp form only; Napalm band page lists none"
+  },
+  {
+   "band": "Up Front",
+   "slug": "up-front",
+   "checked": "2027-01-01",
+   "why": "Bandcamp form only"
+  },
+  {
+   "band": "PISS ANT",
+   "slug": "piss-ant",
+   "checked": "2027-01-01",
+   "why": "Bandcamp form only (pissanthxc.bandcamp.com)"
+  },
+  {
+   "band": "As Blood Runs Black",
+   "slug": "as-blood-runs-black",
+   "checked": "2027-01-01",
+   "why": "no official site; only agency and PR-firm pages"
+  },
+  {
+   "band": "Gojira",
+   "slug": "gojira",
+   "checked": "2027-01-01",
+   "why": "official site has only socials, store and a mailing-list form"
+  },
+  {
+   "band": "August Burns Red",
+   "slug": "augustburnsred",
+   "checked": "2027-01-01",
+   "why": "band site none; SharpTone says contact the artist's PR agency"
+  },
+  {
+   "band": "We Came As Romans",
+   "slug": "we-came-as-romans",
+   "checked": "2027-01-01",
+   "why": "no official contact found; only agency and aggregator pages"
+  },
+  {
+   "band": "In Flames",
+   "slug": "in-flames",
+   "checked": "2027-01-01",
+   "why": "site and store pages list only store support"
+  },
+  {
+   "band": "Lamb of God",
+   "slug": "lamb-of-god",
+   "checked": "2027-01-01",
+   "why": "no contact page; Sony feedback form only"
+  },
+  {
+   "band": "The Red Chord",
+   "slug": "the-red-chord",
+   "checked": "2027-01-01",
+   "why": "no site; Metal Blade artist page lists none (general label inbox only)"
+  },
+  {
+   "band": "Killswitch Engage",
+   "slug": "killswitch-engage",
+   "checked": "2027-01-01",
+   "why": "no address of its own; only Metal Blade's general inbox, and Metal Blade was written Dec 27"
+  },
+  {
+   "band": "Power Trip",
+   "slug": "power-trip",
+   "checked": "2027-01-01",
+   "why": "only a 2017 Southern Lord press listing (outdated); band on hiatus"
+  },
+  {
+   "band": "After The Burial",
+   "slug": "after-the-burial",
+   "checked": "2027-01-01",
+   "why": "only manager a.jarrin@culturewave.la on the management company's page, already written Dec 28 (Ladrones); aftertheburial.co/pages/contact would not load"
+  },
+  {
+   "band": "Amon Amarth",
+   "slug": "amon-amarth",
+   "checked": "2027-01-01",
+   "why": "management 5B (5bam.com got Slaughter To Prevail Dec 30); address hidden behind email protection"
   }
  ],
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
@@ -1011,7 +1163,8 @@
   "notes": "Battlecross: on hiatus since Dec 2022 per Wikipedia; low priority. Revocation: only 2011 Tumblr contacts, too old to use.",
   "note_2026-12-29": "Tried, no address found: Riffobia, Vader, Revocation, DevilDriver (Bandcamp forms only); Walls Of Blood, Cryptosis, Carnifex, The Halo Effect, Municipal Waste, Testament, Death Angel, Kreator, Fear Factory, Exodus, Sylosis, Ingested (no published address found by search). Pages the cloud fetcher refused (retry from a browser): whitechapelband.com, devildriver.com, www.benighted.fr, vader.pl, carnifexmetal.com, municipalwaste.net, thehaloeffect.band, teslatheband.com. Gorod: only its booking agent's own page lists dan@continentaltouring.us; confirm on the band's own pages before use. Iced Earth skipped (doubtful under No hate / guitarist's 2021 conviction; Heavy's call). Rock lane: Tesla, Autograph, Slaughter, Lita Ford, Halestorm tried, no published address (Lita Ford lists only agency websites).",
   "note_2026-12-30": "Tried, not used: Allegaeon (only its booking agency's own page lists steph@continentaltouring.us; confirm on the band's pages first), Kittie (management j.mageau/r.hacken@culturewave.la only on the management company's page, and culturewave.la got Ladrones on Dec 28), Channel ZERO (hello@channel-zero.be is only the privacy contact; channel-zero.be/contact needs a browser), At the Gates and Between the Buried and Me (atthegates.se, betweentheburiedandme.com refused by the fetcher), Arch Enemy (archenemy.net contact pages error), Kerry King, Machine Head, TBDM (no address on site), Opeth (management Northern Music by website only), Sepultura (contact page error), Clutch (pro-rock.com unreachable). Skipped: Cradle of Filth (doubtful under Heavy's belief line; his call). Rock: Sleep Theory, Firehouse, Great White (greatwhiteband.com is for sale), Winger: no published address.",
-  "note_2026-12-31": "Tried, no address: Burn Eternal, Empty Shell Casing, Guilt Trip (Bandcamp form only), 200 Stab Wounds, Overgrown, New World Man, Vio-Lence, Melvins, Cannibal Corpse, Watchtower, Memoriam (site has no contact), Pestilence, Coroner (Bandcamp form; site lists only a merch wholesale address), Prong, Riot V, Walls of Jericho, Paleface Swiss, thrown, Sanctuary, Aborted (Nuclear Blast page has none), SikTh, Cro-Mags, Crypta, Destrage. Obscura: realmofobscura.com/contact/ still refused by the fetcher. Rock: BulletBoys, Molly Hatchet, Saliva no published address. ROCK LEAD READY: Krokus, krokusonline.com/contact lists management jan.bayati@bottomrow.com (Bottom Row; kriss.jakob@bottomrow.com got Mental Cruelty Dec 27, so send from Jan 3). Not sent Dec 31 because only 1 metal note went out (rock waits until 3 metal are out)."
+  "note_2026-12-31": "Tried, no address: Burn Eternal, Empty Shell Casing, Guilt Trip (Bandcamp form only), 200 Stab Wounds, Overgrown, New World Man, Vio-Lence, Melvins, Cannibal Corpse, Watchtower, Memoriam (site has no contact), Pestilence, Coroner (Bandcamp form; site lists only a merch wholesale address), Prong, Riot V, Walls of Jericho, Paleface Swiss, thrown, Sanctuary, Aborted (Nuclear Blast page has none), SikTh, Cro-Mags, Crypta, Destrage. Obscura: realmofobscura.com/contact/ still refused by the fetcher. Rock: BulletBoys, Molly Hatchet, Saliva no published address. ROCK LEAD READY: Krokus, krokusonline.com/contact lists management jan.bayati@bottomrow.com (Bottom Row; kriss.jakob@bottomrow.com got Mental Cruelty Dec 27, so send from Jan 3). Not sent Dec 31 because only 1 metal note went out (rock waits until 3 metal are out).",
+  "note_2027-01-01": "Fetcher refused, retry from a browser: lexlegionofficial.com, bodycountband.com/contact-us/, realmofobscura.com/contact/ (Obscura, again), mastodonrocks.com, spiritbox.com contact, forbiddenband.com, poisonthewell.com, aftertheburial.co/pages/contact, the Napalm info PDF for Æther Realm, suicidesilence.net press addresses (hidden). ROCK LEADS READY (not sent: only 2 metal notes went out, rock waits until 3 are out): Warrant, team@warrantrocks.com (management Jerik Goldberg & Co, on warrantrocks.com/contact); Triumph, biz@triumphmusic.com (band's general address, triumphmusic.com/contact); Foghat, foghatbiz@foghat.com (management Noisy S.O.D., foghat.com/contact; the mailto behind it says foghat.net, send to the shown .com). Rock tried, no address: The Warning (site is a store), Starset (form only; Fearless untried), Greta Van Fleet, Seether, Extreme (form only), Mr. Big, Ratt (aggregators only); Dokken lists only booking agent jd@armentertainment.com on dokken.net. Chevelle: chevelleinc.com looks hijacked (casino spam), never take an address from it."
  },
  "rock_lane": {
   "since": "2026-12-28",
