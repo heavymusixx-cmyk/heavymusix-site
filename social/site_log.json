@@ -3,6 +3,15 @@
   "date": "2026-12-31",
   "by": "chat with Heavy",
   "changed": [
+   "Pain of Truth page: Heavy saw the drummer was missing. Added Nick Barker to the bio and the 2026 album lineup, his part in writing 'Stranded' and 'Beyond The Damage', all 17 February 2027 Europe and UK dates (page had none; src ThePRP and The Mosh) and the band's confirmed Instagram. Two early reports listed Berlin, Prague and Zurich differently; ticket pages agree with the dates used. Undo: git revert this commit.",
+   "Queue: Jan 16 evening site promo swapped for the Pain of Truth drummer story."
+  ],
+  "why": "A bio that names every member but one is a mistake the band notices first. Whoever writes a bio that lists members checks the count against the lineup."
+ },
+ {
+  "date": "2026-12-31",
+  "by": "chat with Heavy",
+  "changed": [
    "Happy New Year post sent by hand (slot 'special') to Instagram, its Story, Facebook, Threads, Bluesky and YouTube Shorts, plus TikTok through Buffer. Heavy: 'We forgot happy new year postings from us'. Undo: YouTube, Facebook and Bluesky by robot; Instagram, Threads and TikTok by hand.",
    "make_reel.py: the headline now shrinks when one long word is wider than the box ('MetalHeads.' was refused by the video check). Touches every video headline, only ones that would have been refused. Turned down: shortening the greeting, which would leave the same gap for the next long word. Undo: remove _widest() and its two uses.",
    "autopost.py: a post whose kicker starts 'From HeavyMusix' gets no 'Metal truth' number, because a greeting is not a story.",

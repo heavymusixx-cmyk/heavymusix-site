@@ -58288,7 +58288,7 @@
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "Pain of Truth came out of Long Island, New York in 2020, carrying the New York hardcore torch with a heavy, metal-sized punch. Michael Brian Smith barks the words while guitarists Nik Hansen and Ridge Rhine and bassist Zach Stachura lock into the grooves. Their 2023 debut album Not Through Blood earned Stereogum's Album of the Week and was stacked with guest spots from scene heroes, Terror's Scott Vogel among them. The self-titled follow-up hit in September 2026 on DAZE, produced by Will Putney, and 2027 takes them to Sonic Temple, Milwaukee Metal Fest, Download and Resurrection Fest. Two-step ready, start to finish: get in the pit.",
+  "bio": "Pain of Truth came out of Long Island, New York in 2020, carrying the New York hardcore torch with a heavy, metal-sized punch. Michael Brian Smith barks the words while guitarists Nik Hansen and Ridge Rhine, bassist Zach Stachura and drummer Nick Barker lock into the grooves. Their 2023 debut album Not Through Blood earned Stereogum's Album of the Week and was stacked with guest spots from scene heroes, Terror's Scott Vogel among them. The self-titled follow-up hit in September 2026 on DAZE, produced by Will Putney. Smith told New Noise that Barker brought in \"Stranded\" and \"Beyond The Damage\" himself, starting from the drums and then adding the guitar. 2027 takes them across Europe and the UK in February, then to Sonic Temple, Milwaukee Metal Fest, Download and Resurrection Fest. Two-step ready, start to finish: get in the pit.",
   "songs": 29,
   "country_checked": "2026-12-31",
   "albums": [
@@ -58303,10 +58303,184 @@
     "t": "Pain of Truth",
     "y": 2026,
     "rd": "2026-09-25",
-    "m_tried": "2026-12-31"
+    "m": [
+     {
+      "n": "Michael Brian Smith",
+      "r": "vocals"
+     },
+     {
+      "n": "Nik Hansen",
+      "r": "guitar"
+     },
+     {
+      "n": "Ridge Rhine",
+      "r": "guitar"
+     },
+     {
+      "n": "Zach Stachura",
+      "r": "bass"
+     },
+     {
+      "n": "Nick Barker",
+      "r": "drums"
+     }
+    ]
    }
   ],
   "tour": [
+   {
+    "d": "2027-02-02",
+    "city": "Antwerp, Belgium",
+    "venue": "Kavka Zappa",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Nijmegen, Netherlands",
+    "venue": "Doornroosje",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Hamburg, Germany",
+    "venue": "Logo",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Berlin, Germany",
+    "venue": "SO36",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Leipzig, Germany",
+    "venue": "Felsenkeller",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-09",
+    "city": "Munich, Germany",
+    "venue": "Hansa 39",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Vienna, Austria",
+    "venue": "Arena",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Bologna, Italy",
+    "venue": "Locomotiv Club",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Zurich, Switzerland",
+    "venue": "Dynamo Werk 21",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Bochum, Germany",
+    "venue": "Gleis 9",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-14",
+    "city": "Paris, France",
+    "venue": "Glazart",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-16",
+    "city": "Leeds, UK",
+    "venue": "Project House",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Glasgow, UK",
+    "venue": "Slay",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-18",
+    "city": "Newcastle, UK",
+    "venue": "Anarchy Brewing Co.",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-19",
+    "city": "Birmingham, UK",
+    "venue": "XOYO",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
+   {
+    "d": "2027-02-20",
+    "city": "London, UK",
+    "venue": "EartH",
+    "src": [
+     "https://www.theprp.com/2026/09/16/news/pain-of-truth-big-boy-headbussa-impunity-european-uk-tour-booked-for-february-2027/",
+     "https://themosh.net/pain-of-truth-2027-european-uk-tour/"
+    ]
+   },
    {
     "d": "2027-05-13",
     "city": "Columbus, OH",
@@ -58345,7 +58519,13 @@
    }
   ],
   "tour_checked": "2026-12-31",
-  "official_tried": "2026-12-31"
+  "official_tried": "2026-12-31",
+  "ig": "painoftruthnortheasthardcore",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.instagram.com/painoftruthnortheasthardcore/",
+   "https://newnoisemagazine.com/news-pain-of-truth-release-new-single-stranded/"
+  ]
  },
  "æther-realm": {
   "name": "Æther Realm",
