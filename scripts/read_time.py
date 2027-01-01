@@ -42,6 +42,11 @@ def tag(head, facts):
     return "HMXTIME:" + json.dumps([["headline", head, 0, end]] + [["fact", f, a, b] for f, a, b in zip(facts, at, at[1:] + [end])] + [["last slide", END_WORDS, end, total]])
 
 
+def starts(comment):
+    """Second each part comes up, from the timing inside the clip."""
+    return [r[2] for r in json.loads(comment[8:])] if comment.startswith("HMXTIME:") else []
+
+
 def too_fast(comment, secs):
     """Checked on the finished file, with its own numbers so a changed pace above can't quietly pass: list of plain sentences."""
     if not comment.startswith("HMXTIME:"):

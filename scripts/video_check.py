@@ -27,13 +27,16 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import read_time
 
 
+def _comment(path):
+    return _run("ffprobe", "-v", "error", "-show_entries", "format_tags=comment", "-of", "default=nw=1:nk=1", path).stdout.decode("utf-8", "replace").strip()
+
+
 def timing(path, secs):
     """Time to read everything (Heavy, Jan 1, 2027: "make sure this is in the robots and auditor check before posting"). Promo films
     Heavy approved by eye (social/promo, like V9) carry no timing and pass."""
     if any(filecmp.cmp(path, f, shallow=False) for f in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "social", "promo", "*.mp4"))):
         return []
-    c = _run("ffprobe", "-v", "error", "-show_entries", "format_tags=comment", "-of", "default=nw=1:nk=1", path).stdout.decode("utf-8", "replace").strip()
-    return read_time.too_fast(c, secs)
+    return read_time.too_fast(_comment(path), secs)
 
 
 def problems(path, timed=True):
@@ -46,7 +49,11 @@ def problems(path, timed=True):
     secs = float(next((l.split("=")[1] for l in info.splitlines() if l.startswith("duration=")), "0"))
     if timed:
         out += timing(path, secs)
-    for t in (0.1, 0.7, secs * .3, secs * .6, secs - .4):
+    # Look after each line has landed, never while it slides in (Jan 1, 2027: a good Def Leppard clip was refused mid-slide), and look
+    # at every part: each fact and the last slide.
+    starts = read_time.starts(_comment(path))
+    looks = [0.1, 0.7, secs * .3, secs * .6, secs - .4] + [a + 1.0 for a in starts if a]
+    for t in sorted({round(next((a + 0.8 for a in starts if a and a - 0.35 <= t < a + 0.8), t), 2) for t in looks}):
         raw = _run("ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "gray", "-").stdout
         if len(raw) != W * H:
             out.append(f"no picture at {t:.1f} seconds"); continue
