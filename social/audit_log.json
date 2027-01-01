@@ -2,6 +2,20 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2026-12-31",
+   "checked": 29,
+   "wrong": 3,
+   "fixed": 3,
+   "items": "5 news stories (Lorna Shore/Will Ramos auction, Arizona weekend Jan 1-3, Testament/Chuck Billy re-check incl. Meshuggah tour vs Megadeth Europe gap, Bleeding Through, Category 7), 10 shows (Dopethrone Uniworse tour: San Jose, Las Vegas, Los Angeles, San Diego, Bisbee, Cottonwood, Mesa; Rosetta Room Jan 2; Conjurer Seattle Jan 2 (kept on its two sources, no new page found); Brutal Bash 3 Nile Jan 29 (still venue only)), 3 band pages (Annihilator, Anthrax incl. 19 Europe + 41 Megadeth dates, Arch Enemy), 3 festivals (Froth & Fury, Drachten Deathfest, Inferno), 2 merch venues (House of Blues Chicago, Saint Andrew's Hall: Live Nation no-fee policy, no reversal found), block list (no build warnings; Mgla and Archgoat correctly kept off the Inferno bill), 6 pages at 390/1280 (no overflow, broken images, dead local links, one h1 each)",
+   "errors": [
+    "Fit For A King page: 0 of 22 Dayseeker tour dates (new page, tour_check MISSING x3)",
+    "Lorna Shore story: unconfirmed months, on-video and promo-video details, a source not found",
+    "Inferno bill listed Blasphemy (held for Heavy)"
+   ],
+   "notes": "Drachten Deathfest: festivalinfo.nl lists 6 confirmed acts incl. Burial, which our bill lacks, while our bill has Fuming Mouth, Murder Squad, Celestial Sanctuary, Inhume from the Iduna page; nightly world-shows task to re-read the Iduna page. Guilt Trip / thrown 2 CHECK lines left for the band-pages task.",
+   "gap_closed": "CLAUDE.md 'New band pages start with their dates': any robot that adds a band runs tour_check.py the same run and adds its MISSING dates."
+  },
+  {
    "date": "2026-12-30",
    "checked": 29,
    "wrong": 2,

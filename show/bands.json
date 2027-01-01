@@ -2989,7 +2989,8 @@
   "country_checked": "2026-12-30",
   "official": "https://www.anthrax.com",
   "official_ok": true,
-  "ig_tried": "2026-12-30: no band handle found"
+  "ig_tried": "2026-12-30: no band handle found",
+  "audited": "2026-12-31"
  },
  "carnifex": {
   "name": "Carnifex",
@@ -7140,7 +7141,8 @@
   "ig_src": [
    "https://www.annihilatormetal.com/epk",
    "https://annihilatormetal.com/about"
-  ]
+  ],
+  "audited": "2026-12-31"
  },
  "deftones": {
   "name": "Deftones",
@@ -21658,7 +21660,8 @@
   "country_checked": "2026-12-03",
   "official": "https://www.archenemy.net",
   "official_ok": true,
-  "ig_tried": "2026-12-29"
+  "ig_tried": "2026-12-29",
+  "audited": "2026-12-31"
  },
  "overt-enemy": {
   "name": "Overt Enemy",
@@ -57990,6 +57993,207 @@
   "unsigned": false,
   "links": {},
   "bio": "",
-  "songs": 1
+  "songs": 1,
+  "tour": [
+   {
+    "d": "2027-03-04",
+    "city": "Austin, TX",
+    "venue": "River Park",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-05",
+    "city": "Dallas, TX",
+    "venue": "The Pavilion at Toyota Music Factory",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-06",
+    "city": "Houston, TX",
+    "venue": "White Oak Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-09",
+    "city": "Orlando, FL",
+    "venue": "Addition Financial Arena",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-10",
+    "city": "Atlanta, GA",
+    "venue": "Coca-Cola Roxy",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-12",
+    "city": "Nashville, TN",
+    "venue": "The Truth",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-13",
+    "city": "Birmingham, AL",
+    "venue": "Avondale Brewing Company",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-14",
+    "city": "Greensboro, NC",
+    "venue": "Greensboro Complex Special Events Center",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-16",
+    "city": "Baltimore, MD",
+    "venue": "Chesapeake Employers Insurance Arena",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-17",
+    "city": "Moon Township, PA",
+    "venue": "UPMC Events Center",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-19",
+    "city": "Philadelphia, PA",
+    "venue": "The Fillmore",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-20",
+    "city": "New York, NY",
+    "venue": "Terminal 5",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-21",
+    "city": "Boston, MA",
+    "venue": "Roadrunner",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-23",
+    "city": "Toronto, Canada",
+    "venue": "Great Canadian Toronto",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Detroit, MI",
+    "venue": "Masonic Temple Theatre",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-26",
+    "city": "Chicago, IL",
+    "venue": "Salt Shed",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-27",
+    "city": "Milwaukee, WI",
+    "venue": "Eagles Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-28",
+    "city": "St. Paul, MN",
+    "venue": "Myth Live",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-30",
+    "city": "Denver, CO",
+    "venue": "Mission Ballroom",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-03-31",
+    "city": "Salt Lake City, UT",
+    "venue": "The Complex",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-04-02",
+    "city": "Phoenix, AZ",
+    "venue": "Arizona Financial Theatre",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   },
+   {
+    "d": "2027-04-03",
+    "city": "Los Angeles, CA",
+    "venue": "Hollywood Palladium",
+    "src": [
+     "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
+     "https://www.melodicmag.com/news/tour-dates/dayseeker-announce-spring-2027-the-creature-in-the-black-night-headlining-tour-with-fit-for-a-king-rain-city-drive-colorblind/"
+    ]
+   }
+  ],
+  "tour_checked": "2026-12-31"
  }
 }

@@ -10,10 +10,10 @@ var NEWS = [
     tag: "News",
     title: "Lorna Shore's Will Ramos raises $25,000 for breast cancer research by auctioning off his pink hair",
     text: [
-      "Lorna Shore frontman Will Ramos turned a haircut into $25,000 for the Breast Cancer Research Foundation. He sold 15 pieces of his pink-dyed hair, each one numbered, signed and framed in a shadowbox, in a live sale on the shopping app Whatnot on December 30, and posted the total the same day.",
-      "Ramos had grown his hair long and dyed it pink in October for breast cancer awareness, then shaved it all off in November, saying goodbye to years of growth on video. Instead of sweeping it up, he put it to work for a good cause.",
-      "It caps a big stretch for the band, whose fifth album, \"I Feel the Everblack Festering Within Me\", came out in 2025. Ramos had pointed fans to the auction with a short video before the sale went live.",
-      "Source: Loudwire, ThePRP, See Rock Live"
+      "Lorna Shore frontman Will Ramos turned a haircut into $25,000 for the Breast Cancer Research Foundation. He sold 15 pieces of his pink-dyed hair, each one numbered and set in a signed shadowbox, in a live sale on the shopping app Whatnot on December 30, and posted the total the same day.",
+      "Ramos had dyed his long hair pink for breast cancer awareness, then shaved it all off. Instead of sweeping it up, he put it to work for a good cause.",
+      "It caps a big stretch for the band, whose fifth album, \"I Feel the Everblack Festering Within Me\", came out in 2025.",
+      "Source: Metal Injection, ThePRP, See Rock Live, Chaoszine"
     ]
   },
   {

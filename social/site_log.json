@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-31",
+  "by": "facts auditor",
+  "changed": [
+   "Fit For A King band page: added all 22 dates of Dayseeker's 'Creature in the Black Night' tour (Mar 4 Austin to Apr 3 Los Angeles, Phoenix Apr 2), src Blabbermouth + Melodic Magazine, tour_checked today. The page was created an hour earlier by the Radio Show update with no dates. Undo: remove 'tour' from fit-for-a-king in show/bands.json.",
+   "Lorna Shore / Will Ramos hair auction story (news.js, Dec 31): removed unconfirmed details (dyed pink 'in October', shaved 'in November', 'saying goodbye to years of growth on video', 'pointed fans with a short video'; sources disagree on the month); 'framed' changed to 'set in a signed shadowbox'; source line corrected to Metal Injection, ThePRP, See Rock Live, Chaoszine (no Loudwire article was found). Undo: git revert this commit's news.js hunk.",
+   "Inferno Metal Festival bill: 'Blasphemy' held off the site (festival search bill) until Heavy decides; the band's name and work center on blasphemy, which Heavy's line puts out. Not added to rotator/not_here.json. Undo: add 'Blasphemy' back to the Inferno bill in show/festivals.json.",
+   "CLAUDE.md: new line 'New band pages start with their dates' (gap closed)."
+  ],
+  "why": "Daily facts audit: only what two sources say; a new page must carry the dates our own shows list.",
+  "undo": "see each line"
+ },
+ {
+  "date": "2026-12-31",
   "by": "chat with Heavy",
   "changed": [
    "Metal shows (worldwide) and rock shows pages: Tonight and This weekend buttons under the city picker. The fan's city comes first, then the rest; with nothing on, it says so and shows what's next. Direct links: metal-shows.html#tonight and #weekend. Also touches: every city page (shared script); pages that link here are unchanged. Turned down: a separate search page (one more place to go) and putting it on the home page (home layout stays as is)."
