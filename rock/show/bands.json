@@ -14,7 +14,7 @@
 "region": "California",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 5,
+"songs": 6,
 "unsigned": false
 },
 "led-zeppelin": {
@@ -32,7 +32,7 @@
 "region": "Florida",
 "country": "United States",
 "genre": "Southern rock",
-"songs": 4,
+"songs": 5,
 "unsigned": false
 },
 "van-halen": {
@@ -42,6 +42,24 @@
 "country": "United States",
 "genre": "Hard rock",
 "songs": 4,
+"unsigned": false
+},
+"foreigner": {
+"name": "Foreigner",
+"city": "New York",
+"region": "New York",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 3,
+"unsigned": false
+},
+"def-leppard": {
+"name": "Def Leppard",
+"city": "Sheffield",
+"region": "",
+"country": "United Kingdom",
+"genre": "Hard rock",
+"songs": 6,
 "unsigned": false
 },
 "scorpions": {
@@ -59,7 +77,7 @@
 "region": "California",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 2,
+"songs": 3,
 "unsigned": false
 },
 "bon-jovi": {
@@ -71,13 +89,13 @@
 "songs": 4,
 "unsigned": false
 },
-"thin-lizzy": {
-"name": "Thin Lizzy",
-"city": "Dublin",
+"whitesnake": {
+"name": "Whitesnake",
+"city": "London",
 "region": "",
-"country": "Ireland",
+"country": "United Kingdom",
 "genre": "Hard rock",
-"songs": 2,
+"songs": 3,
 "unsigned": false
 },
 "free": {
@@ -89,31 +107,58 @@
 "songs": 1,
 "unsigned": false
 },
-"krokus": {
-"name": "Krokus",
-"city": "Solothurn",
+"nickelback": {
+"name": "Nickelback",
+"city": "Hanna",
+"region": "Alberta",
+"country": "Canada",
+"genre": "Hard rock",
+"songs": 3,
+"unsigned": false
+},
+"nazareth": {
+"name": "Nazareth",
+"city": "Dunfermline",
 "region": "",
-"country": "Switzerland",
+"country": "United Kingdom",
 "genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"sleep-theory": {
-"name": "Sleep Theory",
-"city": "Memphis",
-"region": "Tennessee",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"pearl-jam": {
-"name": "Pearl Jam",
-"city": "Seattle",
-"region": "Washington",
-"country": "United States",
-"genre": "Grunge",
 "songs": 2,
+"unsigned": false
+},
+"starset": {
+"name": "Starset",
+"city": "Columbus",
+"region": "Ohio",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
+"aerosmith": {
+"name": "Aerosmith",
+"city": "Boston",
+"region": "Massachusetts",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 6,
+"unsigned": false
+},
+"creed": {
+"name": "Creed",
+"city": "Tallahassee",
+"region": "Florida",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
+"cheap-trick": {
+"name": "Cheap Trick",
+"city": "Rockford",
+"region": "Illinois",
+"country": "United States",
+"genre": "Rock",
+"songs": 1,
 "unsigned": false
 },
 "billy-squier": {
@@ -134,12 +179,12 @@
 "songs": 3,
 "unsigned": false
 },
-"twisted-sister": {
-"name": "Twisted Sister",
-"city": "Ho-Ho-Kus",
-"region": "New Jersey",
+"queens-of-the-stone-age": {
+"name": "Queens of the Stone Age",
+"city": "Palm Desert",
+"region": "California",
 "country": "United States",
-"genre": "Glam metal",
+"genre": "Hard rock",
 "songs": 2,
 "unsigned": false
 },
@@ -149,25 +194,25 @@
 "region": "New York",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 3,
+"songs": 4,
 "unsigned": false
 },
-"firehouse": {
-"name": "FireHouse",
-"city": "Charlotte",
-"region": "North Carolina",
-"country": "United States",
-"genre": "Glam metal",
+"seether": {
+"name": "Seether",
+"city": "Pretoria",
+"region": "",
+"country": "South Africa",
+"genre": "Hard rock",
 "songs": 2,
 "unsigned": false
 },
-"sweet": {
-"name": "Sweet",
-"city": "London",
-"region": "",
-"country": "United Kingdom",
-"genre": "Glam rock",
-"songs": 1,
+"jimi-hendrix": {
+"name": "Jimi Hendrix",
+"city": "Seattle",
+"region": "Washington",
+"country": "United States",
+"genre": "Classic rock",
+"songs": 3,
 "unsigned": false
 },
 "three-days-grace": {
@@ -185,14 +230,14 @@
 "region": "Tennessee",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 1,
+"songs": 2,
 "unsigned": false
 },
-"queen": {
-"name": "Queen",
-"city": "London",
+"montrose": {
+"name": "Montrose",
+"city": "",
 "region": "",
-"country": "United Kingdom",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
@@ -204,6 +249,24 @@
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,
+"unsigned": false
+},
+"disturbed": {
+"name": "Disturbed",
+"city": "Chicago",
+"region": "Illinois",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
+"pat-benatar": {
+"name": "Pat Benatar",
+"city": "",
+"region": "",
+"country": "United States",
+"genre": "Rock",
+"songs": 2,
 "unsigned": false
 },
 "rolling-stones": {
@@ -224,29 +287,47 @@
 "songs": 1,
 "unsigned": false
 },
-"montrose": {
-"name": "Montrose",
-"city": "",
-"region": "",
+"twisted-sister": {
+"name": "Twisted Sister",
+"city": "Ho-Ho-Kus",
+"region": "New Jersey",
+"country": "United States",
+"genre": "Glam metal",
+"songs": 2,
+"unsigned": false
+},
+"papa-roach": {
+"name": "Papa Roach",
+"city": "Vacaville",
+"region": "California",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
 },
-"whitesnake": {
-"name": "Whitesnake",
-"city": "London",
-"region": "",
-"country": "United Kingdom",
+"breaking-benjamin": {
+"name": "Breaking Benjamin",
+"city": "Wilkes-Barre",
+"region": "Pennsylvania",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 3,
 "unsigned": false
 },
-"heart": {
-"name": "Heart",
-"city": "Seattle",
-"region": "Washington",
+"ram-jam": {
+"name": "Ram Jam",
+"city": "New York",
+"region": "New York",
 "country": "United States",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
+"thin-lizzy": {
+"name": "Thin Lizzy",
+"city": "Dublin",
+"region": "",
+"country": "Ireland",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
@@ -260,24 +341,6 @@
 "songs": 2,
 "unsigned": false
 },
-"ted-nugent": {
-"name": "Ted Nugent",
-"city": "Detroit",
-"region": "Michigan",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
-"smashing-pumpkins": {
-"name": "Smashing Pumpkins",
-"city": "Chicago",
-"region": "Illinois",
-"country": "United States",
-"genre": "Alternative rock",
-"songs": 1,
-"unsigned": false
-},
 "poison": {
 "name": "Poison",
 "city": "Mechanicsburg",
@@ -285,15 +348,6 @@
 "country": "United States",
 "genre": "Glam metal",
 "songs": 2,
-"unsigned": false
-},
-"aerosmith": {
-"name": "Aerosmith",
-"city": "Boston",
-"region": "Massachusetts",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 5,
 "unsigned": false
 },
 "mr-big": {
@@ -338,25 +392,16 @@
 "region": "Arizona",
 "country": "United States",
 "genre": "Shock rock",
-"songs": 2,
+"songs": 3,
 "unsigned": false
 },
-"nazareth": {
-"name": "Nazareth",
-"city": "Dunfermline",
-"region": "",
-"country": "United Kingdom",
-"genre": "Hard rock",
-"songs": 2,
-"unsigned": false
-},
-"disturbed": {
-"name": "Disturbed",
+"smashing-pumpkins": {
+"name": "Smashing Pumpkins",
 "city": "Chicago",
 "region": "Illinois",
 "country": "United States",
-"genre": "Hard rock",
-"songs": 1,
+"genre": "Alternative rock",
+"songs": 2,
 "unsigned": false
 },
 "motley-crue": {
@@ -365,7 +410,7 @@
 "region": "California",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 4,
+"songs": 6,
 "unsigned": false
 },
 "steppenwolf": {
@@ -374,6 +419,15 @@
 "region": "California",
 "country": "United States",
 "genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
+"firehouse": {
+"name": "FireHouse",
+"city": "Charlotte",
+"region": "North Carolina",
+"country": "United States",
+"genre": "Glam metal",
 "songs": 2,
 "unsigned": false
 },
@@ -410,7 +464,7 @@
 "region": "Tennessee",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 1,
+"songs": 3,
 "unsigned": false
 },
 "ratt": {
@@ -422,13 +476,22 @@
 "songs": 1,
 "unsigned": false
 },
+"heart": {
+"name": "Heart",
+"city": "Seattle",
+"region": "Washington",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
 "soundgarden": {
 "name": "Soundgarden",
 "city": "Seattle",
 "region": "Washington",
 "country": "United States",
 "genre": "Grunge",
-"songs": 2,
+"songs": 3,
 "unsigned": false
 },
 "george-thorogood": {
@@ -437,7 +500,7 @@
 "region": "Delaware",
 "country": "United States",
 "genre": "Blues rock",
-"songs": 1,
+"songs": 3,
 "unsigned": false
 },
 "rainbow": {
@@ -482,7 +545,7 @@
 "region": "Washington",
 "country": "United States",
 "genre": "Grunge",
-"songs": 1,
+"songs": 2,
 "unsigned": false
 },
 "t-rex": {
@@ -494,6 +557,15 @@
 "songs": 1,
 "unsigned": false
 },
+"deep-purple": {
+"name": "Deep Purple",
+"city": "Hertford",
+"region": "",
+"country": "United Kingdom",
+"genre": "Hard rock",
+"songs": 3,
+"unsigned": false
+},
 "boston": {
 "name": "Boston",
 "city": "Boston",
@@ -501,6 +573,15 @@
 "country": "United States",
 "genre": "Arena rock",
 "songs": 3,
+"unsigned": false
+},
+"david-lee-roth": {
+"name": "David Lee Roth",
+"city": "",
+"region": "",
+"country": "",
+"genre": "Hard rock",
+"songs": 2,
 "unsigned": false
 },
 "sammy-hagar": {
@@ -521,6 +602,15 @@
 "songs": 2,
 "unsigned": false
 },
+"triumph": {
+"name": "Triumph",
+"city": "Mississauga",
+"region": "Ontario",
+"country": "Canada",
+"genre": "Hard rock",
+"songs": 2,
+"unsigned": false
+},
 "dokken": {
 "name": "Dokken",
 "city": "Los Angeles",
@@ -530,40 +620,22 @@
 "songs": 1,
 "unsigned": false
 },
-"def-leppard": {
-"name": "Def Leppard",
-"city": "Sheffield",
-"region": "",
-"country": "United Kingdom",
-"genre": "Hard rock",
-"songs": 5,
-"unsigned": false
-},
-"cheap-trick": {
-"name": "Cheap Trick",
-"city": "Rockford",
-"region": "Illinois",
+"ted-nugent": {
+"name": "Ted Nugent",
+"city": "Detroit",
+"region": "Michigan",
 "country": "United States",
-"genre": "Rock",
+"genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
-"foreigner": {
-"name": "Foreigner",
-"city": "New York",
-"region": "New York",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 3,
-"unsigned": false
-},
-"jimi-hendrix": {
-"name": "Jimi Hendrix",
+"pearl-jam": {
+"name": "Pearl Jam",
 "city": "Seattle",
 "region": "Washington",
 "country": "United States",
-"genre": "Classic rock",
-"songs": 3,
+"genre": "Grunge",
+"songs": 2,
 "unsigned": false
 },
 "shinedown": {
@@ -581,7 +653,7 @@
 "region": "Ontario",
 "country": "Canada",
 "genre": "Progressive rock",
-"songs": 3,
+"songs": 4,
 "unsigned": false
 },
 "skid-row": {
@@ -593,13 +665,13 @@
 "songs": 3,
 "unsigned": false
 },
-"ram-jam": {
-"name": "Ram Jam",
-"city": "New York",
-"region": "New York",
+"evanescence": {
+"name": "Evanescence",
+"city": "Little Rock",
+"region": "Arkansas",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 1,
+"songs": 3,
 "unsigned": false
 },
 "grand-funk-railroad": {
@@ -629,6 +701,15 @@
 "songs": 1,
 "unsigned": false
 },
+"the-who": {
+"name": "The Who",
+"city": "London",
+"region": "",
+"country": "United Kingdom",
+"genre": "Rock",
+"songs": 3,
+"unsigned": false
+},
 "steelheart": {
 "name": "Steelheart",
 "city": "Norwalk",
@@ -638,13 +719,22 @@
 "songs": 1,
 "unsigned": false
 },
-"seether": {
-"name": "Seether",
-"city": "Pretoria",
+"krokus": {
+"name": "Krokus",
+"city": "Solothurn",
 "region": "",
-"country": "South Africa",
+"country": "Switzerland",
 "genre": "Hard rock",
-"songs": 1,
+"songs": 2,
+"unsigned": false
+},
+"five-finger-death-punch": {
+"name": "Five Finger Death Punch",
+"city": "",
+"region": "",
+"country": "",
+"genre": "Hard rock",
+"songs": 2,
 "unsigned": false
 },
 "rick-derringer": {
@@ -653,15 +743,6 @@
 "region": "",
 "country": "United States",
 "genre": "Rock",
-"songs": 1,
-"unsigned": false
-},
-"papa-roach": {
-"name": "Papa Roach",
-"city": "Vacaville",
-"region": "California",
-"country": "United States",
-"genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
@@ -689,7 +770,7 @@
 "region": "California",
 "country": "United States",
 "genre": "Hard rock",
-"songs": 2,
+"songs": 3,
 "unsigned": false
 },
 "bush": {
@@ -699,15 +780,6 @@
 "country": "United Kingdom",
 "genre": "Grunge",
 "songs": 1,
-"unsigned": false
-},
-"breaking-benjamin": {
-"name": "Breaking Benjamin",
-"city": "Wilkes-Barre",
-"region": "Pennsylvania",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 2,
 "unsigned": false
 },
 "cinderella": {
@@ -737,6 +809,15 @@
 "songs": 1,
 "unsigned": false
 },
+"judas-priest": {
+"name": "Judas Priest",
+"city": "",
+"region": "",
+"country": "",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
 "staind": {
 "name": "Staind",
 "city": "Springfield",
@@ -746,11 +827,11 @@
 "songs": 1,
 "unsigned": false
 },
-"evanescence": {
-"name": "Evanescence",
-"city": "Little Rock",
-"region": "Arkansas",
-"country": "United States",
+"queen": {
+"name": "Queen",
+"city": "London",
+"region": "",
+"country": "United Kingdom",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
@@ -773,15 +854,6 @@
 "songs": 2,
 "unsigned": false
 },
-"creed": {
-"name": "Creed",
-"city": "Tallahassee",
-"region": "Florida",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
 "slash": {
 "name": "Slash",
 "city": "Los Angeles",
@@ -797,16 +869,25 @@
 "region": "New York",
 "country": "United States",
 "genre": "Glam metal",
+"songs": 2,
+"unsigned": false
+},
+"sweet": {
+"name": "Sweet",
+"city": "London",
+"region": "",
+"country": "United Kingdom",
+"genre": "Glam rock",
 "songs": 1,
 "unsigned": false
 },
-"pat-benatar": {
-"name": "Pat Benatar",
+"sick-puppies": {
+"name": "Sick Puppies",
 "city": "",
 "region": "",
-"country": "United States",
-"genre": "Rock",
-"songs": 2,
+"country": "",
+"genre": "Hard rock",
+"songs": 1,
 "unsigned": false
 },
 "the-warning": {
@@ -827,24 +908,6 @@
 "songs": 2,
 "unsigned": false
 },
-"nickelback": {
-"name": "Nickelback",
-"city": "Hanna",
-"region": "Alberta",
-"country": "Canada",
-"genre": "Hard rock",
-"songs": 3,
-"unsigned": false
-},
-"the-who": {
-"name": "The Who",
-"city": "London",
-"region": "",
-"country": "United Kingdom",
-"genre": "Rock",
-"songs": 2,
-"unsigned": false
-},
 "extreme": {
 "name": "Extreme",
 "city": "Boston",
@@ -861,15 +924,6 @@
 "country": "United States",
 "genre": "Glam metal",
 "songs": 1,
-"unsigned": false
-},
-"deep-purple": {
-"name": "Deep Purple",
-"city": "Hertford",
-"region": "",
-"country": "United Kingdom",
-"genre": "Hard rock",
-"songs": 2,
 "unsigned": false
 },
 "faith-no-more": {
@@ -908,15 +962,6 @@
 "songs": 1,
 "unsigned": false
 },
-"starset": {
-"name": "Starset",
-"city": "Columbus",
-"region": "Ohio",
-"country": "United States",
-"genre": "Hard rock",
-"songs": 1,
-"unsigned": false
-},
 "queensryche": {
 "name": "Queensrÿche",
 "city": "Bellevue",
@@ -935,19 +980,19 @@
 "songs": 1,
 "unsigned": false
 },
-"joan-jett": {
-"name": "Joan Jett",
+"volbeat": {
+"name": "Volbeat",
 "city": "",
 "region": "",
-"country": "United States",
+"country": "",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 },
-"queens-of-the-stone-age": {
-"name": "Queens of the Stone Age",
-"city": "Palm Desert",
-"region": "California",
+"joan-jett": {
+"name": "Joan Jett",
+"city": "",
+"region": "",
 "country": "United States",
 "genre": "Hard rock",
 "songs": 1,
@@ -980,21 +1025,30 @@
 "songs": 1,
 "unsigned": false
 },
+"sleep-theory": {
+"name": "Sleep Theory",
+"city": "Memphis",
+"region": "Tennessee",
+"country": "United States",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
+"faster-pussycat": {
+"name": "Faster Pussycat",
+"city": "",
+"region": "",
+"country": "",
+"genre": "Hard rock",
+"songs": 1,
+"unsigned": false
+},
 "autograph": {
 "name": "Autograph",
 "city": "Pasadena",
 "region": "California",
 "country": "United States",
 "genre": "Glam metal",
-"songs": 1,
-"unsigned": false
-},
-"triumph": {
-"name": "Triumph",
-"city": "Mississauga",
-"region": "Ontario",
-"country": "Canada",
-"genre": "Hard rock",
 "songs": 1,
 "unsigned": false
 }
