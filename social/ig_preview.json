@@ -1,8 +1,44 @@
 {
+ "2026-12-31-special": {
+  "url": "https://www.instagram.com/reel/DhpG0MBNhcg/",
+  "checked": "2027-01-01 06:02 UTC",
+  "tries": 1,
+  "edges": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0
+  },
+  "logo": 0.823,
+  "verdict": "ok",
+  "why": "",
+  "shot": "rep/shots/ig/2026-12-31-special.png",
+  "seen": [
+   "From",
+   "HeavyMusix"
+  ]
+ },
+ "2026-12-31-rock": {
+  "url": "https://www.instagram.com/reel/DhodnJZhZaV/",
+  "checked": "2027-01-01 06:02 UTC",
+  "tries": 1,
+  "edges": {
+   "left": 0.1324,
+   "right": 0.0804,
+   "top": 0.0
+  },
+  "logo": 0.467,
+  "verdict": "fail",
+  "why": "words cut at the left; words cut at the right; our logo is not on it",
+  "shot": "rep/shots/ig/2026-12-31-rock.png",
+  "seen": [
+   "Rock",
+   "news"
+  ]
+ },
  "2026-12-31-morning": {
   "url": "https://www.instagram.com/reel/Dhnk5ONNO1N/",
-  "checked": "2026-12-31 22:05 UTC",
-  "tries": 1,
+  "checked": "2027-01-01 06:02 UTC",
+  "tries": 2,
   "edges": {
    "left": 0.158,
    "right": 0.0613,
@@ -15,6 +51,23 @@
   "seen": [
    "Blue",
    "Medusa"
+  ]
+ },
+ "2026-12-31-evening": {
+  "url": "https://www.instagram.com/reel/DhoiqXMNZ81/",
+  "checked": "2027-01-01 06:02 UTC",
+  "tries": 1,
+  "edges": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0
+  },
+  "logo": 0.823,
+  "verdict": "ok",
+  "why": "",
+  "shot": "rep/shots/ig/2026-12-31-evening.png",
+  "seen": [
+   "Anthrax"
   ]
  },
  "2026-12-30-rock": {
