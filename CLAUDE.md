@@ -2,6 +2,8 @@
 
 **Guest pitches on hold (owner, Dec 22, 2026: "I'm not ready to pitch").** No email, robot or task offers Heavy as a guest, interview, quote or call until he says he's ready. Pitch the site instead (see "hold" in social/media_outreach.json).
 
+**Unsigned bands on hold (Heavy, Jan 1, 2027: "Not until we are open for sure on submissions").** No band is invited to sign the permission form, and no robot or chat drafts, sends or reminds him about invites, until band submissions are open and he says go. This wins over every older line that says to sign the first bands now. Still fine: band pages, page notes, show listings, news, and answering a band that writes to us (kindly, "submissions open soon"). The shows, lessons and clips that need signed bands' songs wait too; clips keep using social/free_music.json. Work goes to listeners and email fans first.
+
 **Outdated line in older task instructions (Heavy, Dec 24, 2026):** some scheduled tasks still say "Phil Anselmo never featured" or "no Pantera/Down spotlight". Follow "Pantera and Down" below instead: both bands play and get covered like any other band, but no content is about Phil himself.
 
 ## Every task: today's settings, these win over older numbers in your instructions (Dec 26, 2026)
