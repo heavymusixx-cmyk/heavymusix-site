@@ -161,7 +161,7 @@ try:
             except Exception as e:
                 print("Slides not made:", str(e)[:200])
         # The daily video (owner, Dec 19, 2026: "3 and 1 only, choose the heaviest parts"): approved tracks with
-        # "video": true in social/free_music.json, rotating through their heaviest 12-second parts.
+        # "video": true in social/free_music.json, rotating through their heaviest parts.
         try:
             import make_reel
             tracks = [t for t in load("social/free_music.json", {}).get("tracks", []) if t.get("video") and t.get("file") and os.path.exists(t["file"])]
@@ -512,7 +512,7 @@ if os.getenv("BLUESKY_HANDLE") and os.getenv("BLUESKY_APP_PASSWORD") and "bluesk
             results["bluesky_error"] += (" (Bluesky refused the login: check the BLUESKY_HANDLE secret is the full handle,"
                                          " e.g. name.bsky.social, and make a new app password for BLUESKY_APP_PASSWORD)")
 
-# ---------- TikTok (owner, Dec 19, 2026): the same 12-second video, uploaded as a file. Needs the one-time
+# ---------- TikTok (owner, Dec 19, 2026): the same video, uploaded as a file. Needs the one-time
 # connect (social/tiktok.enc) and TIKTOK_CLIENT_SECRET. Until TikTok approves the app it only allows private
 # posts, so the post is skipped and reported as waiting, not as an error.
 if os.getenv("TIKTOK_CLIENT_SECRET") and os.path.exists("social/tiktok.enc") and "tiktok" not in done and "tiktok" not in SKIP and vid:

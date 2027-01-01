@@ -1,7 +1,7 @@
 """Animated vertical clip (Reels / Shorts / TikTok / Threads) in the new HeavyMusix post look (owner, Dec 19, 2026:
 "add the logo with the hand ... a better post that is exciting"; "We can work different vids").
 
-12 seconds, 1080x1920, 30 fps. Since Dec 27, 2026: quiet and black like the site (Style C). The hook fills the screen
+1080x1920, 30 fps, as long as its words need (scripts/read_time.py; 12 seconds fixed until Jan 1, 2027). Since Dec 27, 2026: quiet and black like the site (Style C). The hook fills the screen
 for the first second in New Rocker (its last sentence in red), then settles at the top while the checked facts arrive
 one at a time, every word inside the platforms' safe zone, then an end card:
 "ALL YOUR METAL. ONE PLACE." + HEAVYMUSIX.COM. Music: an approved track from assets/music (human-made, CC BY, not in
@@ -14,14 +14,13 @@ from PIL import ImageEnhance, Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig_card as C
-import song_line
+import song_line, read_time
 
-W, H, FPS, SECS = 1080, 1920, 30, 12
+W, H, FPS = 1080, 1920, 30
 # Story beats (Dec 26, 2026; Heavy: "you are not learning adjusting"). Our Shorts were watched 10-11 of 12 seconds on average:
 # people left when the 3.4-second end card about us came up, and the picture stood still for 8 seconds before it. Now the
 # hook is alone first, the facts arrive one sentence at a time (something new every 2-3 seconds), the site's name stays
-# small on screen the whole time, and the end card is short.
-END = 10.3
+# small on screen the whole time. Jan 1, 2027 (Heavy: "too fast based on the content"): each part stays up as long as its words need.
 # Dec 30, 2026 (Heavy, on the Blue Oyster Cult reel: "Our posts need to be flawless"): Instagram's phone preview zooms into the
 # middle of a Reel (about x 237-842, y 421-1494), which cut our logo off the top and letters off both sides. Every word and the logo
 # now sit inside x 285-795, y 460-1365, which also keeps clear of the apps' own name, buttons and caption. scripts/video_check.py
@@ -35,13 +34,13 @@ SIDE = 285           # and this far from each edge
 WIDE_TOP, WIDE_BOTTOM, WIDE_SIDE = 300, 1430, 160
 
 
-def beats(body):
-    """The body in up to 3 parts, split at sentence ends (never after No., St., vs. and the like)."""
+def beats(body, big=""):
+    """The body in up to 3 parts and the second each one arrives, split at sentence ends (never after No., St., vs. and the like)."""
     parts = [p for p in re.split(r"(?<=[.!?])(?<!\bNo\.)(?<!\bSt\.)(?<!\bvs\.)(?<!\bMr\.)(?<!\bDr\.)(?<!\bJr\.)(?<!\bInc\.)(?<!\bft\.)\s+", body.strip()) if p]
     while len(parts) > 3:
         i = min(range(len(parts) - 1), key=lambda k: len(parts[k]) + len(parts[k + 1]))
         parts[i:i + 2] = [parts[i] + " " + parts[i + 1]]
-    return parts, {1: [1.3], 2: [1.3, 4.6], 3: [1.3, 3.9, 6.6]}[max(1, len(parts))]
+    return parts, read_time.plan(big, parts)[0]
 
 
 def _ease(x):
@@ -230,7 +229,8 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
         if need <= WIDE_BOTTOM - 80 - body_top:
             break
         fs -= 2
-    times, body_ls, y0 = beats(body)[1], [], body_top
+    times, END, SECS = read_time.plan(big, beats(body)[0])   # the words set the length
+    body_ls, y0 = [], body_top
     for b in blocks:
         def one(im, b=b, y=y0):
             d = ImageDraw.Draw(im)
@@ -285,14 +285,14 @@ def make(out, kicker, big, body, music=None, start=0.0, credit="", series="", ch
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     if music and os.path.exists(music):
-        cmd += ["-ss", str(start), "-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},afade=t=in:d=0.05,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
+        cmd += ["-ss", str(start), "-i", music, "-filter_complex", f"[1:a]atrim=0:{SECS},apad=whole_dur={SECS},afade=t=in:d=0.05,afade=t=out:st={SECS - 1.2}:d=1.2[a]",
                 "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-f", "lavfi", "-t", str(SECS), "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v", "-map", "1:a"]
     cmd += ["-t", str(SECS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+            "-c:a", "aac", "-b:a", "160k", "-metadata", "comment=" + read_time.tag(big, beats(body)[0]), "-movflags", "+faststart", out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for i in range(FPS * SECS):
+    for i in range(int(FPS * SECS)):
         t = i / FPS
         fr = bg.copy()
         if t < END:

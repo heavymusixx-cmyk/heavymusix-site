@@ -801,10 +801,11 @@ try:
         _since = max("2026-12-31", (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"))
         _q = [x["video"] for x in json.load(open("social/queue.json", encoding="utf-8")) if x.get("video") and x.get("date", "") >= _since]
         _vids = [f for f in sorted(glob.glob("social/cards/*.mp4")) if os.path.basename(f)[:10] >= _since] + [f for f in _q if os.path.exists(f)]
-        _badv = [(f, video_check.problems(f)) for f in _vids]
+        # Time to read (Heavy, Jan 1, 2027): every video dated Jan 2, 2027 or later, and every queued promo, must prove its words stay up long enough.
+        _badv = [(f, video_check.problems(f, timed=os.path.basename(f)[:10] >= "2027-01-02")) for f in _vids]
         for f, b in _badv:
             if b:
-                problems.append(f"Video {f} has words or the logo where the apps put their buttons: " + "; ".join(b[:3]))
+                problems.append(f"Video {f} fails the look and reading-time check: " + "; ".join(b[:3]))
         notes.append(f"Video look check: {len(_vids)} recent videos, {sum(1 for _, b in _badv if b)} bad.")
     else:
         notes.append("Video look check skipped: no ffmpeg on this computer.")

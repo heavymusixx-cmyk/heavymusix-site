@@ -1,6 +1,18 @@
 [
   {
     "date": "2027-01-01",
+    "by": "Claude with Heavy (1:42 PM)",
+    "changed": [
+      "Reading time: the words now set each video's length (scripts/read_time.py, used by make_reel.py and make_clip_hook.py). Was 12 or 15 seconds fixed, last slide 1.7 seconds in story videos; now 13 to 20 seconds, last slide 4.5.",
+      "video_check.py refuses a clip whose words are up too short or that has no timing; health check 9g re-checks videos from Jan 2 on; rule in CLAUDE.md for the posts auditor."
+    ],
+    "why": "Heavy: 'Sometimes I think its too fast based on the content', 'make sure this is in the robots and auditor check before posting'.",
+    "also_touches": "Longer videos may lower the percentage watched; turned down: keeping 12 seconds and cutting facts.",
+    "check_on": "2027-01-15",
+    "undo": "git revert this commit"
+  },
+  {
+    "date": "2027-01-01",
     "by": "auditor (12:26 PM)",
     "changed": [
       "Bounce brake: 3 real band-note bounces in 7 days (Symphony X Dec 28, Nile Dec 29, Suicide Silence Jan 1) kept the health check red while the 'under 8 a day' alarm asked for 8 at the same time. scripts/outreach_check.py now sets the pace to 4 a day until the bounces age out (Jan 4), prints it as a PACE line, and only flags a day above 4; health check 9e2 measures 'under pace' against that. CLAUDE.md 'Band page notes' and the note in social/band_notes.json say so, plus: re-read label and management addresses on their own current pages the same day, prefer role addresses.",

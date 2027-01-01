@@ -3,7 +3,7 @@ Why: the Alice Cooper Reel ran edge to edge, so Instagram's name, buttons and ca
 Instagram, TikTok and YouTube cover the top, the bottom quarter and the lower right side, and tall phones trim the sides. Bright pixels
 (our words and logo) in those places = fail. Also fails on a wrong size, a missing sound track, or a blank picture.
 Usage: python3 scripts/video_check.py clip.mp4   (exit 1 = do not post)   or   video_check.problems(path) -> list of plain sentences."""
-import subprocess, sys
+import filecmp, glob, os, subprocess, sys
 from PIL import Image
 
 W, H = 1080, 1920
@@ -23,7 +23,20 @@ def _run(*a):
     return subprocess.run(a, capture_output=True, stdin=subprocess.DEVNULL)
 
 
-def problems(path):
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import read_time
+
+
+def timing(path, secs):
+    """Time to read everything (Heavy, Jan 1, 2027: "make sure this is in the robots and auditor check before posting"). Promo films
+    Heavy approved by eye (social/promo, like V9) carry no timing and pass."""
+    if any(filecmp.cmp(path, f, shallow=False) for f in glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "social", "promo", "*.mp4"))):
+        return []
+    c = _run("ffprobe", "-v", "error", "-show_entries", "format_tags=comment", "-of", "default=nw=1:nk=1", path).stdout.decode("utf-8", "replace").strip()
+    return read_time.too_fast(c, secs)
+
+
+def problems(path, timed=True):
     out = []
     info = _run("ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "default=nw=1", path).stdout.decode()
     if f"width={W}" not in info or f"height={H}" not in info:
@@ -31,6 +44,8 @@ def problems(path):
     if "codec_type=audio" not in info:
         out.append("the clip has no sound track")
     secs = float(next((l.split("=")[1] for l in info.splitlines() if l.startswith("duration=")), "0"))
+    if timed:
+        out += timing(path, secs)
     for t in (0.1, 0.7, secs * .3, secs * .6, secs - .4):
         raw = _run("ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", path, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "gray", "-").stdout
         if len(raw) != W * H:

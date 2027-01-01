@@ -1,4 +1,4 @@
-"""Daily news/history clips (owner approved Dec 19, 2026: "I like the change you made"): a 15-second vertical clip with a hard-hitting first second.
+"""Daily news/history clips (owner approved Dec 19, 2026: "I like the change you made"): a vertical clip, as long as its words need (scripts/read_time.py), with a hard-hitting first second.
 Usage: python3 scripts/make_clip_hook.py out.mp4 "KICKER" "Headline" "beat one" "beat two" "heavymusix.com/news"
 Changes from make_clip.py, to cut the skip rate (half of viewers swiped away in the first 3 seconds):
   - frame 1 already shows the horns-hand logo and the whole headline, big, in metal lettering (no typing out)
@@ -9,8 +9,13 @@ import json, os, random, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 out, kicker, headline, b1, b2, link = sys.argv[1:7]
-W, H, FPS, SECS = 1080, 1920, 30, 15
+W, H, FPS = 1080, 1920, 30
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import read_time   # Jan 1, 2027 (Heavy: "too fast based on the content"): the words set the length, not a fixed 15 seconds
+_at, END, SECS = read_time.plan(headline, [x for x in (b1, b2) if x])
+_at = iter(_at)
+AT1, AT2 = (next(_at) if b1 else 0), (next(_at) if b2 else 0)
 BOLD = os.path.join(ROOT, "assets", "fonts", "Poppins-Bold.ttf")
 METAL = os.path.join(ROOT, "assets", "fonts", "MetalMania-Regular.ttf")
 BONE, RED, HOT, INK = (244, 236, 220), (163, 18, 27), (226, 34, 44), (8, 8, 8)
@@ -97,7 +102,7 @@ def layout(L, R, TOP, BOT, LW, k, facts):
     return dict(L=L, R=R, TOP=TOP, BOT=BOT, logo=lg, k=k, BH=BH, y0=top_text, lines=lines, size=size, FS=FS, KZ=KZ)
 
 
-HOOK = layout(285, 795, 460, 1300, 360, 1, ("", ""))   # the first second: headline only, the facts come at 2.5 s
+HOOK = layout(285, 795, 460, 1300, 360, 1, ("", ""))   # the first second: headline only, the facts come once it has been read
 WIDE = layout(160, 920, 300, 1430, 480, 1.35, (b1, b2))
 
 
@@ -114,7 +119,7 @@ def main_picture(t, v):
     for ln in v["lines"]:
         shadow_text(d, (L, y), ln, fb(v["size"]), BONE); y += int(v["size"] * 1.12)
     BH, fs = v["BH"], v["FS"]   # one size for both boxes (Dec 30, 2026: the second box came out smaller than the first)
-    for k, (beat, start) in enumerate(((b1, 2.5), (b2, 5.0))):  # fact cards slide in
+    for k, (beat, start) in enumerate(((b1, AT1), (b2, AT2))):  # fact cards slide in
         a2 = ease((t - start) / 0.5)
         if a2 <= 0 or not beat: continue
         top = y + 24 + k * (BH + 16); x = int(L - (1 - a2) * 1000)
@@ -129,16 +134,16 @@ def main_picture(t, v):
 
 tmp = tempfile.mkdtemp()
 rng = random.Random(7)
-for i in range(FPS * SECS):
+for i in range(int(FPS * SECS)):
     t = i / FPS
-    if t < 10:
+    if t < END:
         im = main_picture(t, HOOK if t < 1.3 else WIDE)
         if 1.0 <= t < 1.3:   # grows from the small opening box to the full layout
             im = Image.blend(im, main_picture(t, WIDE), ease((t - 1.0) / 0.3))
     else:  # end card
         im = bg.copy(); d = ImageDraw.Draw(im)
         L, R, logo = WIDE["L"], WIDE["R"], WIDE["logo"]
-        a = ease((t - 10) / 0.6)
+        a = ease((t - END) / 0.6)
         im.paste(logo, (CX - logo.width // 2, 320), logo)
         shadow_text(d, (CX, 320 + logo.height + 80), CTA, fm(86 if len(CTA) < 14 else 70), BONE, anchor="mm")
         # Nothing in a video can be a button. Heavy, Dec 30, 2026: "On videos with arrows, no link or logo nothing": no arrow, no "tap
@@ -159,9 +164,9 @@ for i in range(FPS * SECS):
 start = track.get("clip_starts", [0])[0]
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%04d.jpg",
                 "-ss", str(start), "-t", str(SECS), "-i", os.path.join(ROOT, track["file"]),
-                "-af", f"afade=t=out:st={SECS - 1.5}:d=1.5", "-shortest",
+                "-af", f"apad=whole_dur={SECS},afade=t=out:st={SECS - 1.5}:d=1.5", "-shortest",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+                "-c:a", "aac", "-b:a", "128k", "-metadata", "comment=" + read_time.tag(headline, [x for x in (b1, b2) if x]), "-movflags", "+faststart", out], check=True)
 print("made", out, "|", track["credit"])
 
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
