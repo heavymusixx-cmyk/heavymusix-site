@@ -1,6 +1,14 @@
 [
  {
   "date": "2027-01-01",
+  "changed": [
+   "Second look: harsh-song breaks on the 24/7 playlist always get at least a third of the day's moves (rotator/playlist_rotator.py variety_budget; they got none on Dec 31 and Jan 1); doubled asks in posts become follow or share, not always share; a 'held' list in show/festivals.json keeps a band off festival bills until Heavy decides (Blasphemy); 7 more bands with no address rest 60 days; CLAUDE.md: Reel cover, Discord not connected, holiday greetings a week ahead."
+  ],
+  "why": "Daily review of the other robots' fixes, details in social/fix_reviews.json. Touches: order of the YouTube playlist, closing line of some posts, band-note list. Turned down: all moves to spacing first. Not reviewed: Threads topic tag (too early to read).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2027-01-01",
   "by": "auditor (every robot)",
   "changed": [
    "social/band_notes.json: 35 bands the band-notes task tried Dec 29-31 with no published address (Testament, Kreator, Exodus, Cannibal Corpse, Melvins, Opeth, Machine Head and others) moved from free-text blocked_retry notes into no_email with their checked date, so later runs stop re-trying them for 60 days and reach bands that have an address. Fetcher-refused pages (Vader, DevilDriver, Carnifex, Municipal Waste, The Halo Effect, Arch Enemy, At the Gates, BTBAM, Sepultura, Clutch, Channel Zero, Obscura, Crypta, Destrage) left in blocked_retry for a browser retry; Allegaeon and Kittie left out (addresses only on agency pages).",

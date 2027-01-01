@@ -52,7 +52,7 @@ for _f in _f_all["festivals"]:
     _tail = _pl.rsplit(",", 1)[-1].strip()
     _country = "At sea" if _f["kind"] == "cruise" else "United States" if re.fullmatch(r"[A-Z]{2}", _tail) and _tail != "UK" else {"UK": "United Kingdom"}.get(_tail, _tail)
     _ours = {re.sub(r"[^a-z0-9]+", "", _f_plain(bands[k]["name"])) for k in _ks}
-    _also = [n for n in dict.fromkeys(_f.get("bill") or []) if re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _ours and re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _f_skip]   # the rest of the announced bill: searchable, no page or Play
+    _also = [n for n in dict.fromkeys(_f.get("bill") or []) if re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _ours and re.sub(r"[^a-z0-9]+", "", _f_plain(n)) not in _f_skip | {_nh(h) for h in _f_all.get("held") or {}}]   # the rest of the announced bill: searchable, no page or Play
     FESTS.append({**_f, "also": sorted(_also, key=str.lower), "days": _days, "slug": _f_slug(_f["name"]), "country": _country,
                   "sort": _f.get("start") or min(_days.values()), "bands": sorted(_ks, key=lambda k: (-len(_f_songs.get(k, [])), bands[k]["name"].lower()))})
 FESTS.sort(key=lambda f: f["sort"])

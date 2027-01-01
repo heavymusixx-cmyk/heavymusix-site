@@ -273,6 +273,8 @@ hr0, (htr, hb2) = R.longest_runs(hb)[0], R.variety_trades(hb, {}, 400)
 expect(hr0 > R.HARSH_RUN and R.longest_runs(hb2)[0] <= R.HARSH_RUN, f"harsh songs still {R.longest_runs(hb2)[0]} in a row (was {hr0})")
 expect(sorted(x.id for x in hb) == sorted(x.id for x in hb2), "variety trades lost or repeated a song")
 
+expect(R.variety_budget(56, 40) == 18 and R.variety_budget(56, 0) == 28 and R.variety_budget(0, 5) == 0, "variety lost its share of the day's moves")
+
 # ---------------------------------------------------------------- tiny playlists
 for items in ([], [mk(1, "A - x")], [mk(1, "A - x"), mk(2, "A - y")], [mk(i, f"A - s{i}") for i in range(4)],
               [mk(i, f"B{i % 2} - s{i}") for i in range(5)]):

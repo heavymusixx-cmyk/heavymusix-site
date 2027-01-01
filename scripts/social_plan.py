@@ -934,7 +934,9 @@ def _ask_for(item):
     more = str(item.get("more", "")) + " " + str(item.get("page", ""))
     if (k == "email" and re.search(r"heavymusix\.com/join|free weekly email|newsletter", more, re.I)) or \
             (k == "listen" and re.search(r"press play|free metal radio|playlist", more, re.I)):
-        k = "share"
+        # Second look, Jan 1, 2027: always falling back to "share" made it 37 of the next 59 queued posts. Shares and follows now
+        # split evenly, because followers are the weak step. Undo: k = "share".
+        k = ("follow", "share")[sum(map(ord, item.get("hook", "") + item.get("big", ""))) // 5 % 2]
     return ASKS[k]
 
 

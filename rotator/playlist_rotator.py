@@ -776,6 +776,13 @@ def longest_runs(order):
     return best
 
 
+def variety_budget(budget, pairs):
+    """Moves set aside for variety: up to half the day, less when many bands play back to back, but never under a third.
+    Second look, Jan 1, 2027: with no floor, a few dozen new songs landing side by side (34 Job For A Cowboy songs) took the
+    whole day, so on Dec 31 and Jan 1 not one harsh run was broken up, although Heavy asked for exactly that."""
+    return max(0, budget // 3, min(VARIETY_MOVES, budget // 2, budget - 3 * pairs))
+
+
 def variety_trades(order, gaps, budget, keep=(), seconds=90):
     """Trades that break up long same-sounding stretches. Returns ([(item going away, item coming in)], new order)."""
     order, n, trades = list(order), len(order), []
@@ -1306,7 +1313,7 @@ def main():
     # nothing undoes it, and its trades keep the band rule too
     # (bands playing back to back come first: each such pair keeps three moves for the repairs before variety gets its share)
     pairs = sum(1 for _, d, _ in repeats(playable) if d == 0)
-    variety_share = max(0, min(VARIETY_MOVES, budget // 2, budget - 3 * pairs))
+    variety_share = variety_budget(budget, pairs)
     budget -= variety_share
     repaired = 0
     if not plan_fits and fresh:

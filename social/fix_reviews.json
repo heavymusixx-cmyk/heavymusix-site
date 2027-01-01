@@ -2,6 +2,142 @@
  "_about": "Second look: one entry per reviewed fix, newest first. verdict = keep, redo or undo. Written by the daily second look task; the Sunday end-of-week report counts these.",
  "reviews": [
   {
+   "date": "2027-01-01",
+   "fix": "Claude, Dec 30: never more than 2 harsh songs in a row on the 24/7 playlist (404a4771)",
+   "real": true,
+   "side_effect": "It has not worked yet: both runs since (Dec 31, Jan 1) made 0 of these trades, because new songs sitting side by side used every move",
+   "better": "Give spacing everything first? That could take weeks, and Heavy asked for the break between harsh songs himself",
+   "verdict": "redo",
+   "done": "At least a third of each day's moves now go to it, top of the list first; self-test added. The Jan 2 reshuffle is the first real run; its log must show a 'Variety' line. Spacing repairs go a bit slower"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Posts auditor, Dec 31: one ask per post (8336277f)",
+   "real": true,
+   "side_effect": "Every doubled ask became 'send it to a friend': 37 of the next 59 queued posts, with listen asks down from 29 to 10",
+   "better": "Make half of them a follow: followers are the weak step",
+   "verdict": "redo",
+   "done": "Doubled asks now split between follow and share: 28 share, 21 follow, 10 listen"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Posts auditor, Dec 31: Reel cover is the Reel's own opening frame (8336277f)",
+   "real": true,
+   "side_effect": "CLAUDE.md still said the story card is the cover, so a robot could have put the cropped one back",
+   "better": "Keep the card and shrink it? The opening frame is already built for that crop",
+   "verdict": "redo",
+   "done": "Cover kept: the two Reels since (Anthrax, New Year) pass the live check with the logo whole. CLAUDE.md corrected"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Facts auditor, Dec 31: the band Blasphemy held off the Inferno Festival bill (c14d8540)",
+   "real": true,
+   "side_effect": "Nothing stopped the next lineup check from adding it straight back, and Heavy had not been asked",
+   "better": "Leave it on, since a bill is only a list? Heavy's line covers what we list too",
+   "verdict": "redo",
+   "done": "A 'held' list now keeps it off until he decides. For Heavy: the singer told the Georgia Straight of an interest in Satanism and demonology; no racism claim turned up in a short search, and the lyrics were not read. Keep it off: fits his line, costs one name on one bill. Put it back: the bill is complete. My pick: block list",
+   "needs_heavy": true
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Auditor, Jan 1: 35 bands with no published address moved to no_email (c8cbd578)",
+   "real": true,
+   "side_effect": "Seven bands tried on Dec 28 were left out, and the 60-day rest was written only inside each entry",
+   "better": "Keep trying the big names? Three days of it gave 2 to 4 notes a day",
+   "verdict": "redo",
+   "done": "Blue Medusa, PeelingFlesh, Eternity's End, Decapitated, Cattle Decapitation, Dying Fetus and Converge added; the 60-day rest is now in the task's own note"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Claude, Dec 31: New Year post, headline shrinks for one long word, no truth number on greetings (65f2a20e)",
+   "real": true,
+   "side_effect": "The week-ahead lesson was only in a log. It also found that Discord gets nothing, while CLAUDE.md said it gets every post",
+   "better": "None",
+   "verdict": "redo",
+   "done": "All kept; every queued post still fits its video. Both facts are now in CLAUDE.md"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Risk watch, Dec 31: mailing address and 'no thanks' line on every email (8fcdcb89)",
+   "real": true,
+   "side_effect": "The line also lands on replies to insurers and on Heavy's own reports, where it reads a little odd",
+   "better": "Drop it there? One rule for all is safer than robots guessing which email counts",
+   "verdict": "keep",
+   "done": "Address matches terms.html. Writing again to a logged address is already flagged"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Outreach auditor, Dec 31: guest offers out of follow-ups, with a check (97be4a36)",
+   "real": true,
+   "side_effect": "Two stations did get the offer; no third email was sent to take it back",
+   "better": "A correction would only draw attention to it",
+   "verdict": "keep",
+   "done": "Check runs clean: 122 rows"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Auditor, Jan 1: genre hashtags taken off metal captions at posting time (c8cbd578)",
+   "real": true,
+   "side_effect": "None: band names and rock posts are untouched",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Posts auditor, Dec 31: hook fits inside the zoom, alarm when a video slot has no Short (9d013f16)",
+   "real": true,
+   "side_effect": "Very long words get slightly smaller letters in the first second",
+   "better": "None; the Kreator Short was posted the same day",
+   "verdict": "keep",
+   "done": "All queued posts fit"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Facts auditor, Dec 31: new band pages start with their dates; Fit For A King's 22 dates (c14d8540)",
+   "real": true,
+   "side_effect": "The Radio Show builder is a script and can't look dates up itself, so in practice the band pages task does it",
+   "better": "Stop the page until dates are in? It would hide a band we play",
+   "verdict": "keep",
+   "done": "Worked the same night: all 5 new pages were checked, no missing dates now"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Facts auditor, Dec 31: Lorna Shore hair auction story trimmed (c14d8540)",
+   "real": true,
+   "side_effect": "None: same headline, same address; the story is a little shorter",
+   "better": "None",
+   "verdict": "keep",
+   "done": "None needed"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Claude, Dec 31: Tonight and This weekend buttons on the show pages (4ef7a250)",
+   "real": true,
+   "side_effect": "Rock says 'Nothing on our list' tonight and this weekend, then shows what's next, which is honest",
+   "better": "None; Heavy asked for it",
+   "verdict": "keep",
+   "done": "Tested both pages on a phone size: no errors, right dates"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Design researcher, Dec 31: Play buttons' spoken names match the screen (7c92bdd4)",
+   "real": true,
+   "side_effect": "None: nothing on screen changed",
+   "better": "None",
+   "verdict": "keep",
+   "done": "Radio test and side test pass"
+  },
+  {
+   "date": "2027-01-01",
+   "fix": "Growth, Dec 31: Jan 7 ad swapped for an Opeth story (f3423f0f)",
+   "real": true,
+   "side_effect": "Alkaloid loses one plain ad",
+   "better": "None: stories get many times the views",
+   "verdict": "keep",
+   "done": "None needed; check Jan 9 stands"
+  },
+  {
    "date": "2026-12-31",
    "fix": "Claude, Dec 30: email box on Have your say, 'after answering' (c2fa495c)",
    "real": true,
