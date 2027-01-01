@@ -110,6 +110,8 @@ def collect_youtube(items, answered, cutoff, box):
             seen[v["id"]] = n
         return
     box.pop("youtube_mode", None)
+    for k in [k for k in items if k.startswith("yt-")]:  # old "go look" counts: real comments replace them (Jan 1, 2027)
+        del items[k]
     for t in threads:
         top, c = t["snippet"]["topLevelComment"], t["snippet"]["topLevelComment"]["snippet"]
         ours = lambda x: (x.get("authorChannelId") or {}).get("value") == me
@@ -128,7 +130,7 @@ def collect_youtube(items, answered, cutoff, box):
 
 
 def reply_youtube(cid, msg):
-    """Needs the youtube.force-ssl permission: refused until Heavy redoes the YouTube sign-in (rotator/sign_in.py)."""
+    """Needs the youtube.force-ssl permission: on the sign-in since Jan 1, 2027 (redo: rotator/sign_in.py)."""
     if cid.startswith("yt-"):
         raise RuntimeError("only a comment count, not a comment: the YouTube sign-in can't read comments yet")
     tk = json.loads(os.environ["YT_TOKEN"])
