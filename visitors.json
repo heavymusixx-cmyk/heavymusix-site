@@ -1356,5 +1356,104 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "all_visitors": 30,
+  "heavymusix_visitors": 30,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 10
+   },
+   {
+    "path": "/bands/anthrax.html",
+    "title": "Anthrax: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 5
+   },
+   {
+    "path": "/bands/blue-medusa.html",
+    "title": "Blue Medusa: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 5
+   },
+   {
+    "path": "/bands/kreator.html",
+    "title": "Kreator: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 4
+   },
+   {
+    "path": "/rock/news/2026-12-31-billy-idol-goes-global-in-2027-australia-in-april-then-germa.html",
+    "title": "Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer | HeavyMusix Rock",
+    "visitors": 3
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {},
+  "listeners": 0,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "metal_listeners": 0,
+  "metal_listening_hours": 0.0,
+  "rock_listeners": 0,
+  "rock_listening_hours": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {},
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "shirt_want": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 14
+   },
+   {
+    "name": "threads",
+    "visitors": 4
+   },
+   {
+    "name": "heavymusix.com/bands/blue-medusa.html",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com/bands/kreator.html",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com/rock/news/2026-12-31-billy-idol-goes-global-in-2027-australia-in-april-then-germa.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/anthrax.html",
+    "visitors": 2
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 1
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 34
+   },
+   {
+    "name": "Sweden",
+    "visitors": 4
+   }
+  ]
  }
 ]

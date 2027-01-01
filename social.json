@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T20:32+00:00",
+ "updated": "2027-01-01T08:04+00:00",
  "accounts": {
   "instagram": {
    "followers": 24,
-   "posts": 32
+   "posts": 35
   },
   "facebook": {
    "followers": 2,
@@ -13,20 +13,197 @@
    "followers": 1
   },
   "youtube": {
-   "subscribers": 19,
-   "views": 21720,
-   "videos": 31,
-   "radio_playlist_views": 4897,
+   "subscribers": 20,
+   "views": 22395,
+   "videos": 34,
+   "radio_playlist_views": 4929,
    "rock_playlist_views": 1,
    "radio_on_home_page": true
   }
  },
  "errors": [
-  "follows: (#100) The Media Insights API does not support the follows metric for this media product type.",
-  "ig_reels_avg_watch_time: (#100) The Media Insights API does not support the ig_reels_avg_watch_time metric for this media product type.",
-  "ig_reels_video_view_total_time: (#100) The Media Insights API does not support the ig_reels_video_view_total_time metric for this media product type."
+  "follows: (#100) The Media Insights API does not support the follows metric for this media product type."
  ],
  "posts": [
+  {
+   "platform": "youtube",
+   "id": "pfAPQwifsZ8",
+   "when": "2027-01-01T06:01:21Z",
+   "kind": "short",
+   "text": "Happy New Year, MetalHeads! 2027 starts loud",
+   "link": "https://youtube.com/shorts/pfAPQwifsZ8",
+   "privacy": "public",
+   "views": 12,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122109574179589764",
+   "when": "2027-01-01T06:00:42+0000",
+   "kind": "post",
+   "text": "🤘 HAPPY NEW YEAR, METALHEADS 🤘\n\nFrom all of us at HeavyMusix: thank you to every band and every MetalHead who found us in 2026. New year, sa",
+   "link": "https://www.facebook.com/reel/1727755512060968/",
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 8,
+   "post_clicks": 0,
+   "post_video_views": 1
+  },
+  {
+   "platform": "instagram",
+   "id": "17922337596657951",
+   "when": "2027-01-01T05:59:37+0000",
+   "kind": "reels",
+   "text": "🤘 HAPPY NEW YEAR, METALHEADS 🤘\n\nFrom all of us at HeavyMusix: thank you to every band and every MetalHead who found us in 2026. New year, sa",
+   "link": "https://www.instagram.com/reel/DhpG0MBNhcg/",
+   "likes": 2,
+   "comments": 0,
+   "views": 25,
+   "reach": 13,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 3128,
+   "ig_reels_video_view_total_time": 53192
+  },
+  {
+   "platform": "threads",
+   "id": "18110837198641053",
+   "when": "2027-01-01T05:58:51+0000",
+   "kind": "video",
+   "text": "🤘 HAPPY NEW YEAR, METALHEADS 🤘\n\nFrom all of us at HeavyMusix: thank you to every band and every MetalHead who found us in 2026. New year, sa",
+   "link": "https://www.threads.com/@heavymusix/post/DhpGulEB_7b",
+   "views": 1,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "threads",
+   "id": "17963084247295511",
+   "when": "2027-01-01T05:53:48+0000",
+   "kind": "repost_facade",
+   "text": "",
+   "link": "https://www.threads.com/@heavymusix/post/DhpGNNSGga7"
+  },
+  {
+   "platform": "youtube",
+   "id": "KAuFQ-R-JzE",
+   "when": "2027-01-01T00:45:31Z",
+   "kind": "short",
+   "text": "Anthrax: Scott Ian: born on New Year's Eve",
+   "link": "https://youtube.com/shorts/KAuFQ-R-JzE",
+   "privacy": "public",
+   "views": 918,
+   "likes": 14,
+   "comments": 1
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122109487887589764",
+   "when": "2027-01-01T00:44:47+0000",
+   "kind": "post",
+   "text": "⚡ ANTHRAX'S SCOTT IAN WAS BORN ON NEW YEAR'S EVE ⚡\n\nScott Ian was born on December 31, 1963, in Queens, New York. He co-founded Anthrax and ",
+   "link": "https://www.facebook.com/reel/1825673142316357/",
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 54,
+   "post_clicks": 0,
+   "post_video_views": 13
+  },
+  {
+   "platform": "instagram",
+   "id": "18124926893091735",
+   "when": "2027-01-01T00:43:43+0000",
+   "kind": "reels",
+   "text": "⚡ ANTHRAX'S SCOTT IAN WAS BORN ON NEW YEAR'S EVE ⚡\n\nScott Ian was born on December 31, 1963, in Queens, New York. He co-founded Anthrax and ",
+   "link": "https://www.instagram.com/reel/DhoiqXMNZ81/",
+   "likes": 0,
+   "comments": 0,
+   "views": 26,
+   "reach": 18,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2442,
+   "ig_reels_video_view_total_time": 56187
+  },
+  {
+   "platform": "threads",
+   "id": "18088003715348266",
+   "when": "2027-01-01T00:43:03+0000",
+   "kind": "video",
+   "text": "⚡ ANTHRAX'S SCOTT IAN WAS BORN ON NEW YEAR'S EVE ⚡\n\nScott Ian was born on December 31, 1963, in Queens, New York. He co-founded Anthrax and ",
+   "link": "https://www.threads.com/@heavymusix/post/DhoillehEXI",
+   "views": 16,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1501072919761452_122109479415589764",
+   "when": "2027-01-01T00:00:03+0000",
+   "kind": "post",
+   "text": "🎸 ROCK: Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer\n\nBilly Idol has a passport to fill in 20",
+   "link": "https://www.facebook.com/reel/1058848050631036/",
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "post_media_view": 206,
+   "post_clicks": 1,
+   "post_video_views": 52
+  },
+  {
+   "platform": "instagram",
+   "id": "18123745957810956",
+   "when": "2026-12-31T23:59:35+0000",
+   "kind": "reels",
+   "text": "🎸 ROCK: Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer\n\nBilly Idol has a passport to fill in 20",
+   "link": "https://www.instagram.com/reel/DhodnJZhZaV/",
+   "likes": 2,
+   "comments": 0,
+   "views": 11,
+   "reach": 8,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 7374,
+   "ig_reels_video_view_total_time": 88489
+  },
+  {
+   "platform": "threads",
+   "id": "18350161801261885",
+   "when": "2026-12-31T23:58:50+0000",
+   "kind": "video",
+   "text": "🎸 ROCK: Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer\n\nBilly Idol has a passport to fill in 20",
+   "link": "https://www.threads.com/@heavymusix/post/DhodhsEhMwb",
+   "views": 6,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "ydt02TL3yKg",
+   "when": "2026-12-31T23:57:26Z",
+   "kind": "short",
+   "text": "Kreator: their drummer sang too",
+   "link": "https://youtube.com/shorts/ydt02TL3yKg",
+   "privacy": "public",
+   "views": 324,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "platform": "youtube",
    "id": "VG0hNqE4Gwo",
@@ -35,8 +212,8 @@
    "text": "Blue Medusa: She left Arch Enemy. This is her new band.",
    "link": "https://youtube.com/shorts/VG0hNqE4Gwo",
    "privacy": "public",
-   "views": 247,
-   "likes": 3,
+   "views": 972,
+   "likes": 12,
    "comments": 0
   },
   {
@@ -49,9 +226,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 55,
+   "post_media_view": 86,
    "post_clicks": 0,
-   "post_video_views": 10
+   "post_video_views": 11
   },
   {
    "platform": "instagram",
@@ -62,13 +239,13 @@
    "link": "https://www.instagram.com/reel/Dhnk5ONNO1N/",
    "likes": 0,
    "comments": 0,
-   "views": 8,
-   "reach": 6,
+   "views": 10,
+   "reach": 8,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8779,
-   "ig_reels_video_view_total_time": 61459,
+   "ig_reels_avg_watch_time": 7199,
+   "ig_reels_video_view_total_time": 64797,
    "collabs": {
     "bluemedusamusic": "Pending"
    }
@@ -80,7 +257,7 @@
    "kind": "video",
    "text": "⚡ SHE LEFT ARCH ENEMY. THIS IS HER NEW BAND ⚡\n\nWhen Alissa White-Gluz walked away from Arch Enemy, Blue Medusa surfaced in 2026. 'Checkmate'",
    "link": "https://www.threads.com/@heavymusix/post/Dhnk0hgBlXU",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -95,9 +272,9 @@
    "text": "Iron Maiden: Their singer had a second job in the sky",
    "link": "https://youtube.com/shorts/efc78TgZOqo",
    "privacy": "public",
-   "views": 903,
-   "likes": 7,
-   "comments": 0
+   "views": 958,
+   "likes": 8,
+   "comments": 1
   },
   {
    "platform": "facebook",
@@ -122,13 +299,13 @@
    "link": "https://www.instagram.com/reel/Dhl951XJlk4/",
    "likes": 1,
    "comments": 0,
-   "views": 86,
-   "reach": 77,
+   "views": 89,
+   "reach": 80,
    "shares": 0,
    "saved": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 3612,
-   "ig_reels_video_view_total_time": 303490,
+   "ig_reels_avg_watch_time": 3562,
+   "ig_reels_video_view_total_time": 309904,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -168,15 +345,15 @@
    "kind": "reels",
    "text": "🎸 ROCK: Blue Öyster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27\n\nTwo bands with more than 50 years ",
    "link": "https://www.instagram.com/reel/Dhl4jgIB2gV/",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "views": 17,
-   "reach": 10,
+   "views": 20,
+   "reach": 13,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3434,
-   "ig_reels_video_view_total_time": 58386
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3539,
+   "ig_reels_video_view_total_time": 70788
   },
   {
    "platform": "threads",
@@ -185,7 +362,7 @@
    "kind": "video",
    "text": "🎸 ROCK: Blue Öyster Cult and Uriah Heep share eight US stages in early 2027, with Phoenix on February 27\n\nTwo bands with more than 50 years ",
    "link": "https://www.threads.com/@heavymusix/post/Dhl4e1BT6Wz",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -200,7 +377,7 @@
    "text": "Meshuggah: the drummer didn't play the drums",
    "link": "https://youtube.com/shorts/4NgnZ7KHI6I",
    "privacy": "public",
-   "views": 1000,
+   "views": 1041,
    "likes": 5,
    "comments": 0
   },
@@ -212,7 +389,7 @@
    "text": "Slayer: The day job that paid for album one",
    "link": "https://youtube.com/shorts/O7FvpZDCb_I",
    "privacy": "public",
-   "views": 910,
+   "views": 1005,
    "likes": 5,
    "comments": 0
   },
@@ -224,7 +401,7 @@
    "text": "Tour news: Overkill + Forbidden: 26 nights across Europe",
    "link": "https://youtube.com/shorts/z5IddvM-0Xs",
    "privacy": "public",
-   "views": 53,
+   "views": 54,
    "likes": 0,
    "comments": 0
   },
@@ -238,7 +415,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 19,
+   "post_media_view": 21,
    "post_clicks": 0,
    "post_video_views": 2
   },
@@ -284,7 +461,7 @@
    "text": "Black Sabbath and Rainbow: Cozy Powell: born on this day,…",
    "link": "https://youtube.com/shorts/QOP-gQyXEEY",
    "privacy": "public",
-   "views": 1099,
+   "views": 1103,
    "likes": 23,
    "comments": 3,
    "avg_view_seconds": 10,
@@ -349,9 +526,9 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 26,
+   "post_media_view": 34,
    "post_clicks": 0,
-   "post_video_views": 6
+   "post_video_views": 9
   },
   {
    "platform": "instagram",
@@ -392,7 +569,7 @@
    "text": "New on HeavyMusix Radio: Praetor",
    "link": "https://youtube.com/shorts/CbjiNVEYJhk",
    "privacy": "public",
-   "views": 112,
+   "views": 113,
    "likes": 0,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -455,8 +632,8 @@
    "text": "Lemmy: Before Motörhead, he hauled a legend's gear",
    "link": "https://youtube.com/shorts/ctAzYzs2gtw",
    "privacy": "public",
-   "views": 1155,
-   "likes": 19,
+   "views": 1199,
+   "likes": 21,
    "comments": 0,
    "avg_view_seconds": 12,
    "avg_percent_watched": 95.57,
@@ -472,7 +649,7 @@
    "likes": 4,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 270,
+   "post_media_view": 271,
    "post_clicks": 0,
    "post_video_views": 73
   },
@@ -606,7 +783,7 @@
    "likes": 0,
    "comments": 1,
    "shares": 0,
-   "post_media_view": 77,
+   "post_media_view": 78,
    "post_clicks": 0,
    "post_video_views": 19
   },
@@ -740,7 +917,7 @@
    "text": "Testament: 12 songs, free, press play",
    "link": "https://youtube.com/shorts/A8_tS9j7Trs",
    "privacy": "public",
-   "views": 116,
+   "views": 118,
    "likes": 1,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -839,11 +1016,11 @@
    "text": "Judas Priest: The sound on Metal Gods came from a kitchen",
    "link": "https://youtube.com/shorts/jD1SsUCLpIw",
    "privacy": "public",
-   "views": 1250,
+   "views": 1255,
    "likes": 17,
    "comments": 0,
    "avg_view_seconds": 9,
-   "avg_percent_watched": 74.19,
+   "avg_percent_watched": 75.12,
    "subscribers_gained": 0
   },
   {
@@ -930,11 +1107,11 @@
    "text": "Metallica: Lars Ulrich turns 63",
    "link": "https://youtube.com/shorts/eF-v_-TTQBU",
    "privacy": "public",
-   "views": 1602,
+   "views": 1604,
    "likes": 31,
    "comments": 10,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 87.24,
+   "avg_percent_watched": 87.31,
    "subscribers_gained": 1
   },
   {
@@ -1040,7 +1217,7 @@
    "likes": 39,
    "comments": 0,
    "avg_view_seconds": 11,
-   "avg_percent_watched": 86.83,
+   "avg_percent_watched": 86.86,
    "subscribers_gained": 2
   },
   {
@@ -1111,7 +1288,7 @@
    "likes": 5,
    "comments": 2,
    "avg_view_seconds": 10,
-   "avg_percent_watched": 80.63,
+   "avg_percent_watched": 81,
    "subscribers_gained": 0
   },
   {
@@ -1135,15 +1312,15 @@
    "kind": "reels",
    "text": "⚡ ENTOMBED'S GUITARIST PRODUCED THIS YOUNG SWEDISH THRASH BAND ⚡\n\nBloodstain formed in Stockholm in late 2023, and Entombed guitarist Alex H",
    "link": "https://www.instagram.com/reel/Dhas7feBCkw/",
-   "likes": 51,
+   "likes": 52,
    "comments": 1,
-   "views": 894,
-   "reach": 730,
+   "views": 895,
+   "reach": 731,
    "shares": 2,
    "saved": 0,
-   "total_interactions": 58,
-   "ig_reels_avg_watch_time": 5101,
-   "ig_reels_video_view_total_time": 3810556,
+   "total_interactions": 59,
+   "ig_reels_avg_watch_time": 5102,
+   "ig_reels_video_view_total_time": 3821900,
    "collabs": {
     "bloodstain.official": "Pending"
    }
@@ -1170,7 +1347,7 @@
    "text": "Iron Maiden: Born on Christmas Day",
    "link": "https://youtube.com/shorts/e2MJ7jzo5Jc",
    "privacy": "public",
-   "views": 1291,
+   "views": 1292,
    "likes": 18,
    "comments": 0,
    "avg_view_seconds": 12,
@@ -1200,13 +1377,13 @@
    "link": "https://www.instagram.com/reel/DhZE-cagQ2E/",
    "likes": 7,
    "comments": 0,
-   "views": 129,
-   "reach": 106,
+   "views": 130,
+   "reach": 107,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 3743,
-   "ig_reels_video_view_total_time": 449227,
+   "ig_reels_avg_watch_time": 3737,
+   "ig_reels_video_view_total_time": 452181,
    "collabs": {
     "ironmaiden": "Pending"
    }
@@ -1265,7 +1442,7 @@
    "likes": 5,
    "comments": 0,
    "avg_view_seconds": 8,
-   "avg_percent_watched": 61.57,
+   "avg_percent_watched": 61.65999999999999,
    "subscribers_gained": 0
   },
   {
@@ -1363,20 +1540,6 @@
    "ig_reels_video_view_total_time": 87453
   },
   {
-   "platform": "threads",
-   "id": "18094490309254905",
-   "when": "2026-12-24T20:43:58+0000",
-   "kind": "video",
-   "text": "🤘 A METAL HEADBANGING CHRISTMAS FROM HEAVYMUSIX 🤘\n\nMerry Christmas and happy holidays to the whole metal family. Spinning records by the tre",
-   "link": "https://www.threads.com/@heavymusix/post/DhWFqdjNaCP",
-   "views": 3,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "b9-OAEGTrUE",
    "when": "2026-12-24T17:15:32Z",
@@ -1384,26 +1547,12 @@
    "text": "From the HeavyMusix family: Happy birthday, Lemmy",
    "link": "https://youtube.com/shorts/b9-OAEGTrUE",
    "privacy": "public",
-   "views": 1388,
+   "views": 1391,
    "likes": 43,
    "comments": 2,
    "avg_view_seconds": 11,
    "avg_percent_watched": 84.85,
    "subscribers_gained": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122105305023589764",
-   "when": "2026-12-24T17:14:53+0000",
-   "kind": "post",
-   "text": "🖤 HAPPY BIRTHDAY, LEMMY 🖤\n\nLemmy Kilmister was born on Christmas Eve, 1945. He would have turned 81 today.\n\nHe lived for the music and gave ",
-   "link": "https://www.facebook.com/reel/1033569482582041/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
   },
   {
    "platform": "instagram",
@@ -1423,20 +1572,6 @@
    "ig_reels_video_view_total_time": 76099
   },
   {
-   "platform": "threads",
-   "id": "17918200506582979",
-   "when": "2026-12-24T17:13:51+0000",
-   "kind": "video",
-   "text": "🖤 HAPPY BIRTHDAY, LEMMY 🖤\n\nLemmy Kilmister was born on Christmas Eve, 1945. He would have turned 81 today.\n\nHe lived for the music and gave ",
-   "link": "https://www.threads.com/@heavymusix/post/DhVtnkEhfGe",
-   "views": 2,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "instagram",
    "id": "18116007092237331",
    "when": "2026-12-24T17:11:19+0000",
@@ -1454,48 +1589,6 @@
    "ig_reels_video_view_total_time": 110911
   },
   {
-   "platform": "threads",
-   "id": "18137391619694167",
-   "when": "2026-12-24T17:10:51+0000",
-   "kind": "video",
-   "text": "🤘 HAPPY BIRTHDAY, LEMMY 🤘\n\nLemmy Kilmister was born on December 24, 1945. He would have turned 81 today. From all of us in the HeavyMusix fa",
-   "link": "https://www.threads.com/@heavymusix/post/DhVtRcxNpsi",
-   "views": 7,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122105296551589764",
-   "when": "2026-12-24T17:04:53+0000",
-   "kind": "post",
-   "text": "⚡ LEMMY WAS BORN ON CHRISTMAS EVE ⚡\n\nIan Fraser \"Lemmy\" Kilmister was born on December 24, 1945, in Stoke-on-Trent, England. He founded Motö",
-   "link": "https://www.facebook.com/reel/1968603147633311/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
-  },
-  {
-   "platform": "threads",
-   "id": "17980926018179209",
-   "when": "2026-12-24T17:04:27+0000",
-   "kind": "video",
-   "text": "⚡ LEMMY WAS BORN ON CHRISTMAS EVE ⚡\n\nIan Fraser \"Lemmy\" Kilmister was born on December 24, 1945, in Stoke-on-Trent, England. He founded Motö",
-   "link": "https://www.threads.com/@heavymusix/post/DhVsipLK64X",
-   "views": 4,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
    "platform": "youtube",
    "id": "23SH-_W7srE",
    "when": "2026-12-24T15:45:36Z",
@@ -1509,20 +1602,6 @@
    "avg_view_seconds": 9,
    "avg_percent_watched": 75.86,
    "subscribers_gained": 2
-  },
-  {
-   "platform": "facebook",
-   "id": "1501072919761452_122105235333589764",
-   "when": "2026-12-24T15:44:59+0000",
-   "kind": "post",
-   "text": "⚡ IRON MAIDEN: BANNED BY THE BBC, NO. 1 ANYWAY ⚡\n\nIron Maiden released \"Bring Your Daughter... to the Slaughter\" as a UK single on December ",
-   "link": "https://www.facebook.com/reel/1217337791211535/",
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "post_media_view": 0,
-   "post_clicks": 0,
-   "post_video_views": 0
   },
   {
    "platform": "instagram",
@@ -1552,7 +1631,7 @@
    "text": "Iron Maiden: Dave Murray turns 70",
    "link": "https://youtube.com/shorts/sfZyQb060Uw",
    "privacy": "public",
-   "views": 1469,
+   "views": 1471,
    "likes": 43,
    "comments": 4,
    "avg_view_seconds": 11,
@@ -1584,7 +1663,7 @@
    "text": "Wacken Metal Battle USA sets its 2027 rounds: unsigned…",
    "link": "https://youtube.com/shorts/zCyFYJ7V9rU",
    "privacy": "public",
-   "views": 143,
+   "views": 145,
    "likes": 6,
    "comments": 0,
    "avg_view_seconds": 9,
@@ -1616,7 +1695,7 @@
    "text": "Destruction: Schmier turns 60",
    "link": "https://youtube.com/shorts/3VHKj-u2rgw",
    "privacy": "public",
-   "views": 486,
+   "views": 487,
    "likes": 15,
    "comments": 0,
    "avg_view_seconds": 10,
@@ -1648,7 +1727,7 @@
    "text": "Leaves' Eyes name former Cradle Of Filth singer Zoë Marie…",
    "link": "https://youtube.com/shorts/HPVI-yF7nuc",
    "privacy": "public",
-   "views": 742,
+   "views": 743,
    "likes": 2,
    "comments": 1,
    "avg_view_seconds": 10,
@@ -1705,21 +1784,6 @@
    "ig_reels_video_view_total_time": 155809
   },
   {
-   "platform": "youtube",
-   "id": "Nv2FMRRY5xQ",
-   "when": "2026-12-21T15:45:00Z",
-   "kind": "short",
-   "text": "Soulfly book a 35-date spring 2027 US tour with Nailbomb…",
-   "link": "https://youtube.com/shorts/Nv2FMRRY5xQ",
-   "privacy": "public",
-   "views": 340,
-   "likes": 10,
-   "comments": 0,
-   "avg_view_seconds": 11,
-   "avg_percent_watched": 90.77,
-   "subscribers_gained": 0
-  },
-  {
    "platform": "instagram",
    "id": "17965037148293751",
    "when": "2026-12-21T15:44:20+0000",
@@ -1735,36 +1799,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3162,
    "ig_reels_video_view_total_time": 44270
-  },
-  {
-   "platform": "youtube",
-   "id": "_9o_hvPWXwQ",
-   "when": "2026-12-21T05:26:27Z",
-   "kind": "short",
-   "text": "Free Metal Radio 24/7, Metal News & Shows Worldwide | HeavyMusix #Shorts",
-   "link": "https://youtube.com/shorts/_9o_hvPWXwQ",
-   "privacy": "public",
-   "views": 41,
-   "likes": 1,
-   "comments": 0,
-   "avg_view_seconds": 16,
-   "avg_percent_watched": 56.37,
-   "subscribers_gained": 1
-  },
-  {
-   "platform": "youtube",
-   "id": "yrZ-Xl-wJC8",
-   "when": "2026-12-21T00:45:05Z",
-   "kind": "short",
-   "text": "Free weekly email: Join the family #Shorts",
-   "link": "https://youtube.com/shorts/yrZ-Xl-wJC8",
-   "privacy": "public",
-   "views": 8,
-   "likes": 1,
-   "comments": 0,
-   "avg_view_seconds": 6,
-   "avg_percent_watched": 52.2,
-   "subscribers_gained": 0
   },
   {
    "platform": "instagram",
@@ -1799,56 +1833,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 5722,
    "ig_reels_video_view_total_time": 165947
-  },
-  {
-   "platform": "instagram",
-   "id": "18388121605233339",
-   "when": "2026-12-20T02:38:27+0000",
-   "kind": "reels",
-   "text": "Free metal radio 24/7, metal news & Arizona shows 🤘 Where every Band and MetalHead belongs. Link in bio! #metal #heavymetal #metalhead #ariz",
-   "link": "https://www.instagram.com/reel/DhJ2RzVzAEv/",
-   "likes": 3,
-   "comments": 0,
-   "views": 36,
-   "reach": 29,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 7344,
-   "ig_reels_video_view_total_time": 249721
-  },
-  {
-   "platform": "instagram",
-   "id": "17954558415125030",
-   "when": "2026-12-19T23:57:00+0000",
-   "kind": "reels",
-   "text": "Where every Band and MetalHead belongs. 🤘\n\nHeavyMusix: free metal radio 24/7, metal news, Arizona shows and tips for bands, all in one place",
-   "link": "https://www.instagram.com/reel/DhJjxqQPl1Z/",
-   "likes": 3,
-   "comments": 0,
-   "views": 39,
-   "reach": 31,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 10202,
-   "ig_reels_video_view_total_time": 377494
-  },
-  {
-   "platform": "instagram",
-   "id": "18004012055825794",
-   "when": "2026-12-19T22:47:57+0000",
-   "kind": "feed",
-   "text": "Today in metal history: 1947\n\nJimmy Bain is born in Newtonmore, Scotland. He played bass in Rainbow and then in Dio, and later in Last in Li",
-   "link": "https://www.instagram.com/p/DhJb3atGP0P/",
-   "likes": 0,
-   "comments": 0,
-   "views": 16,
-   "reach": 9,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "follows": 0
   }
  ]
 }
