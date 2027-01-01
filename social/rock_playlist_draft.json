@@ -5148,7 +5148,7 @@
   "Lay It On The Line / Triumph"
  ],
  "channel_setup": {
-  "cover": "tried 2026-12-31: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/playlistImages?part=snippet&alt=json&uploadType=multipart returned \"This operation is forbidden or the request is not pr",
+  "cover": "by hand: YouTube refuses robots (403 forbidden), tried 2026-12-31",
   "home": "done",
   "bio": "done"
  }

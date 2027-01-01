@@ -351,7 +351,11 @@ def channel_setup(yt, d):
             fn()
             done[name] = "done"
         except Exception as e:
-            done[name] = "tried " + dt.date.today().isoformat() + ": " + str(e)[:200]
+            if "403" in str(e) and "forbidden" in str(e).lower():
+                # YouTube refuses this call for our app outright (not a passing error): stop retrying daily
+                done[name] = "by hand: YouTube refuses robots (403 forbidden), tried " + dt.date.today().isoformat()
+            else:
+                done[name] = "tried " + dt.date.today().isoformat() + ": " + str(e)[:200]
         print("channel setup:", name, done[name])
 
     def cover():

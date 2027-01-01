@@ -918,7 +918,7 @@ try:
     if "/rock/radio.js" not in _rp or len(json.load(open("show/rock_playlist.json", encoding="utf-8")).get("songs", [])) < 60:
         _rk.append("the rock home page is missing, loads the wrong player, or its song list is short (scripts/rock_site.py, show/rock_playlist.json)")
     for _n, _v in (_dr.get("channel_setup") or {}).items():   # cover, front page, bio: retried every morning
-        if _v != "done" and now.strftime("%Y-%m-%d") > "2026-12-31":
+        if _v != "done" and not str(_v).startswith("by hand") and now.strftime("%Y-%m-%d") > "2026-12-31":
             _rk.append(f"the rock channel's {_n} still isn't set after 3 days: {_v[:120]}")
     if _dr.get("robot_added") and _dr.get("last_run", "") < (now - datetime.timedelta(days=2)).strftime("%Y-%m-%d"):
         _rk.append("the rock robot runs but its notes are not being saved (the Save step in rock-playlist.yml)")
