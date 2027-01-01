@@ -830,6 +830,17 @@ try:
 except Exception as e:
     problems.append(f"The Instagram preview check could not be read ({e}).")
 
+# 9g2b. The playlist's first song changed yesterday or today (Heavy, Jan 1, 2027: "It needs to change daily").
+try:
+    _ts = json.load(open("rotator/top_song.json", encoding="utf-8")).get("used", [])
+    _az = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=7)).date()
+    if _az >= datetime.date(2027, 1, 3) and (not _ts or (_az - datetime.date.fromisoformat(_ts[0]["date"])).days > 1):
+        problems.append("The 24/7 playlist's first song has not changed since " + (_ts[0]["date"] if _ts else "Jan 1") + ": check the last step of the Playlist reshuffle run.")
+    if len(_ts) > 1 and _ts[0]["v"] == _ts[1]["v"]:
+        problems.append("The 24/7 playlist opened with the same song two days in a row.")
+except Exception as e:
+    problems.append(f"The playlist starter check could not run ({e}).")
+
 # 9g3. Every video post of the next 7 days fits the video's safe area (Dec 30, 2026): a story too long for it posts as a picture
 # instead of a video, so the queue gets shortened days ahead, not on the morning.
 try:

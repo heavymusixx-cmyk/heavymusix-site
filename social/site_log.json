@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-01",
+    "by": "Claude with Heavy (1:54 PM)",
+    "changed": [
+      "The 24/7 playlist opens with a different big song every day (rotator/top_song.py, top_song.json). The old robot did nothing whenever a famous song was on top, so Megadeth stayed there."
+    ],
+    "why": "Heavy: 'its been the same one for a while', 'It needs to change daily'.",
+    "undo": "git revert this commit"
+  },
+  {
+    "date": "2027-01-01",
     "by": "Claude with Heavy (1:42 PM)",
     "changed": [
       "Reading time: the words now set each video's length (scripts/read_time.py, used by make_reel.py and make_clip_hook.py). Was 12 or 15 seconds fixed, last slide 1.7 seconds in story videos; now 13 to 20 seconds, last slide 4.5.",

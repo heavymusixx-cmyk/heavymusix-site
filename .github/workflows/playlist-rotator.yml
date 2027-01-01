@@ -92,7 +92,7 @@ jobs:
           BUDGET=$((100 - ADDED - ROOTS - REMOVED - AUTO - FILL))
           if [ "$BUDGET" -lt 0 ]; then BUDGET=0; fi
           python rotator/playlist_rotator.py --apply --scheduled --budget "$BUDGET"
-      - name: A famous song opens the playlist (one move; owner, Dec 22, 2026)
+      - name: A big song opens the playlist, a different one every day (one move; Heavy, Jan 1, 2027)
         continue-on-error: true
         run: python rotator/top_song.py --apply
       - name: Remove the sign-in file
@@ -103,7 +103,7 @@ jobs:
         run: |
           git config user.name "HeavyMusix Playlist Bot"
           git config user.email "playlist-bot@users.noreply.github.com"
-          [ -f rotator/hits_playlist.txt ] && git add rotator/hits_playlist.txt || true; git add rotator/top_fill.json rotator/rotator_memory.json rotator/add_queue.json rotator/roots_pending.json rotator/remove_queue.json rotator/removed_duplicates.json; [ -f rotator/roots_playlist.txt ] && git add rotator/roots_playlist.txt || true; [ -f rotator/review_playlist.txt ] && git add rotator/review_playlist.txt || true
+          [ -f rotator/hits_playlist.txt ] && git add rotator/hits_playlist.txt || true; git add rotator/top_song.json rotator/top_fill.json rotator/rotator_memory.json rotator/add_queue.json rotator/roots_pending.json rotator/remove_queue.json rotator/removed_duplicates.json; [ -f rotator/roots_playlist.txt ] && git add rotator/roots_playlist.txt || true; [ -f rotator/review_playlist.txt ] && git add rotator/review_playlist.txt || true
           if git diff --cached --quiet; then
             echo "Nothing to save."
           else

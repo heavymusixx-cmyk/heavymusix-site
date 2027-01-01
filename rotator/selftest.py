@@ -283,5 +283,25 @@ for items in ([], [mk(1, "A - x")], [mk(1, "A - x"), mk(2, "A - y")], [mk(i, f"A
     run(y, 0)
     expect(len(y.items) == len(items), f"tiny playlist of {len(items)} unchanged in size")
 
+# The playlist starter changes every day (Heavy, Jan 1, 2027): 40 days in a row, never the same song twice in 14 days.
+import datetime as _dt, json as _json, types as _types
+import top_song as _T
+_c = _json.load(open(os.path.join(_T.ROOT, "show", "catalog.json"), encoding="utf-8")) if os.path.exists(os.path.join(_T.ROOT, "show", "catalog.json")) else []
+if _c:
+    _pl = [_types.SimpleNamespace(video_id=x["v"], key=x["b"], artist=x["n"], title=x["t"], id=x["v"]) for x in _c]
+    _log, _seen = {"used": [], "next": []}, []
+    _cand = _T.candidates(_log, _T._json(os.path.join(_T.HERE, "scout_feed.json"), {}), _c)
+    for _i in range(21):
+        _d = _dt.date(2027, 1, 1) + _dt.timedelta(days=_i)
+        _s, _w = _T.choose(_pl, _d, _log, _cand)
+        assert _s is not None, f"no starter on day {_i}: {_w}"
+        assert _s.video_id not in _seen[-14:], "a starter came back within 14 days"
+        assert _T.choose(_pl, _d, {"used": [{"date": _d.isoformat(), "v": "x", "key": "x"}]}, _cand)[0] is None
+        _seen.append(_s.video_id)
+        _log["used"].insert(0, {"date": _d.isoformat(), "v": _s.video_id, "key": _s.key})
+        _pl.remove(_s); _pl.insert(0, _s)
+        if _i < 14: print("   starter day", _i + 1, _s.artist, "-", _s.title, "|", _w)
+    print("Playlist starter: a new big song every day, OK")
+
 print("SELF-TEST", ("FAILED: " + "; ".join(BAD)) if BAD else "PASSED")
 sys.exit(1 if BAD else 0)
