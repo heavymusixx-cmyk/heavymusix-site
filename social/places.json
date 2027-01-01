@@ -2,6 +2,13 @@
  "_about": "Every place HeavyMusix could be seen or posted: sites, zines, directories, apps, tools (Heavy, Dec 26, 2026: 'finding ways for listeners including apps sites to post, tools web world zines whatever it takes all the time'). The daily growth task finds and works at least one NEW place a day (Wed/Sat: three), logs it here, and never tries the same one twice. Press and zine pitches live in media_outreach.json; this file is listings, directories, apps and tools. status: done (live), submitted, next, needs stream, needs account (Heavy), paid (Heavy), no. A 'submitted' place is checked again on check_on.",
  "places": [
   {
+   "place": "Free newsletter directories (InboxReads, LetterList, Find Your Newsletter, InboxStash, SlickInbox, Rad Letters and others on Ghost's list)",
+   "kind": "directory",
+   "status": "next",
+   "date_found": "2027-01-01",
+   "note": "Free listing forms for the Tuesday email, no account on most (check each). Found Jan 1, 2027 via ghost.org/blog/newsletter-directories; not worked: every one is a web form and the daily growth run had no browser. A run or live session with a browser submits 3, using only our name, info@heavymusix.com and heavymusix.com/join. Aims at email fans (1 now)."
+  },
+  {
    "place": "Threads topic feeds ('Heavy Metal' and 'Hard Rock' topics)",
    "kind": "app",
    "status": "done",

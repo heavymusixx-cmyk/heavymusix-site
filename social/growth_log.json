@@ -1,6 +1,15 @@
 [
  {
   "date": "2027-01-01",
+  "who": "daily growth task",
+  "change": "Story hunt: Jan 12 matinee (3:41 PM) plain ad 'Mastodon: 16 songs. Free. Press play.' replaced by a checked At the Gates story: Slaughter of the Soul came out Nov 1995, the band split less than a year later and the Björler twins and Adrian Erlandsson started The Haunted (social/queue.json).",
+  "reason": "Ad Shorts get 50-120 views, story Shorts about 1,000 (Megadeth 1,080 today). Facts on two sources: Louder 'The story of At the Gates' Slaughter Of The Soul', The Stranger 'The End of the Flames'. Decision test: true, free, good for the band (its page linked), aims at views then subscribers. Also touches: nothing else; turned down a Machine Head or Entombed story because both are already queued.",
+  "number": "views on that Short vs 50-120 for ad Shorts",
+  "check_next": "2027-01-13",
+  "undo": "remove the 2027-01-12 matinee At the Gates entry from social/queue.json; the plan's ad comes back"
+ },
+ {
+  "date": "2027-01-01",
   "who": "Claude with Heavy",
   "change": "Warm bands: a band that comments, follows or shares gets a thank-you the same day, then one ask at a time (share, link list, follow). First: Praetor.",
   "reason": "42 cold notes brought 2 shares; a band that comes to us first is far likelier to say yes.",

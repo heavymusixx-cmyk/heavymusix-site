@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-01",
+  "listeners": "Dec 31: 30 visitors, 0 play taps, 0 listeners on the site; the YouTube 24/7 playlist went 4,897 to 4,929 (+32). Listening happens on YouTube, the site visit still doesn't turn into Play.",
+  "audience": "At the Gates and Haunted fans: the Jan 12 3:41 PM plain 'Mastodon: 16 songs' ad is now a checked At the Gates story (Slaughter of the Soul, split a year later).",
+  "views": "Won: Megadeth 'Fired in 1983' 1,080 in 8 hours, Blue Medusa 1,001, Iron Maiden 1,024. Lost: Happy New Year greeting 55, Overkill tour news 54. Subscribers 21 (+11 in 7 days on about 17,800 YouTube views = 0.62 per 1,000; baseline 0.8).",
+  "sharing": "Song shares 0 again. 'First At the Gates song you ever heard?' is a question fans answer and tag friends into.",
+  "email": "0 email starts on Dec 31, 1 email fan. The page-matched email box is judged Jan 13; no second email change before then.",
+  "missing": "Free newsletter directories (InboxReads, LetterList, Find Your Newsletter and others, per Ghost's list) could show our Tuesday email to people who browse for newsletters, but every one takes a web form and this run has no browser: logged as next in places.json for a run or live session that has one.",
+  "did": "Story hunt: Jan 12 matinee plain ad replaced by a two-source At the Gates story (fits() passes, no At the Gates post queued or posted). Stranger check: YouTube home and Shorts show today's Megadeth Short, Threads shows it, site phone view has Listen free first, radio test passes; TikTok blocks signed-out viewers (paused anyway). YouTube's coming 3-cut Shorts A/B test added to platforms.json.",
+  "number": "views on the Jan 12 At the Gates Short vs ad Shorts (50-120 views) and story Shorts (about 1,000); checked Jan 13"
+ },
+ {
   "date": "2026-12-31",
   "listeners": "Dec 30: 32 visitors, 1 play tap (home hero), 1 listener, 0.0 hours on the site; the YouTube 24/7 playlist went 4,878 to 4,897. The site still isn't where people listen.",
   "audience": "Opeth fans: the Jan 7 matinee ad (Alkaloid, 5 songs) is now a checked Opeth founding story; the band page link goes with it.",
