@@ -121,8 +121,8 @@ def make(plan, out):
 
     n = int(round(SECS * FPS)); bars = levels(p["voice"], n); ats = [c["at"] for c in cards]
     rows = [["headline", plain(p["hook"]), 0, ats[1]]] + ([["line", " ".join(sub_lines), sub_at, ats[1]]] if sub_lines else []) + [["fact", plain(" ".join(t for _, t in c["lines"])), c["at"], b] for c, b in zip(cards[1:], ats[2:] + [END])] + [["last slide", read_time.END_WORDS, END, SECS]]
-    mix = (f"[1:a]aresample=48000,apad=whole_dur={SECS},asplit[v][k];[2:a]atrim=0:{SECS},asetpts=PTS-STARTPTS,aresample=48000,loudnorm=I=-16.5:TP=-2:LRA=7,aresample=48000,afade=t=in:d=0.08,"
-           f"afade=t=out:st={SECS - 1.3}:d=1.3[m];[m][k]sidechaincompress=threshold=0.035:ratio=2.3:attack=15:release=350[u];[v][u]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=disabled[a]")
+    mix = (f"[1:a]aresample=48000,apad=whole_dur={SECS},asplit[v][k];[2:a]atrim=0:{SECS},asetpts=PTS-STARTPTS,aresample=48000,loudnorm=I=-13.5:TP=-1.5:LRA=7,equalizer=f=2200:t=o:w=1.8:g=-4,aresample=48000,afade=t=in:d=0.08,"
+           f"afade=t=out:st={SECS - 1.3}:d=1.3[m];[m][k]sidechaincompress=threshold=0.05:ratio=2:attack=15:release=350[u];[v][u]amix=inputs=2:normalize=0,alimiter=limit=0.84:level=disabled[a]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", p["voice"], "-ss", str(p["music_start"]), "-i", p["music"],
            "-filter_complex", mix, "-map", "0:v", "-map", "[a]", "-t", str(SECS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
            "-metadata", "comment=HMXTIME:" + json.dumps(rows), "-movflags", "+faststart", out]
