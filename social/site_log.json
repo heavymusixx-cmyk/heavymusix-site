@@ -1,6 +1,16 @@
 [
  {
   "date": "2027-01-01",
+  "by": "HeavyMusix site caretaker (daily, fixes only)",
+  "changed": [
+   "Footer copyright year: '© 2026 HeavyMusix' now reads '© 2026–2027 HeavyMusix' on every page (hand-made pages, article.html template, built pages, rock side, AZMusix page).",
+   "Daily rebuild: metal-2026.html song count (155 songs, 76 bands), feed.xml, og/week.png, show/albums.json."
+  ],
+  "why": "New year: the footer still said 2026 only. Plain text fix, same place and style, no design change. Checks: build clean (0 warnings), 12 pages at 390px and 1280px, no sideways scroll, no broken images, no local 404s. Numbers Dec 31: 30 visitors, 0 radio listeners, 0 play taps, 0 sign-up clicks (weakest step is still visitor -> presses play; ideas already saved in design_ideas.json).",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2027-01-01",
   "by": "Claude, decided for Heavy (2:45 PM)",
   "changed": [
    "14 of 19 stale or faulty posts deleted for good: 9 Instagram, 5 Facebook (words kept in social/taken_down.json). 5 on Threads stay for now."
