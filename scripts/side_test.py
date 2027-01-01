@@ -48,7 +48,14 @@ for pat, want in (("news/2*.html", "NewsArticle"), ("bands/*.html", "MusicGroup"
             note(f"page without its search label ({want})", f)
 cat = json.load(open("rock/show/catalog.json")); rb = json.load(open("rock/show/bands.json"))
 metal = {s["v"] for s in json.load(open("show/catalog.json"))}
-both = [s["n"] + " - " + s["t"] for s in cat if s["v"] in metal]
+# Posts auditor, Jan 1, 2027: a song Heavy names for the rock playlist ("heavy_ok": true in social/rock_playlist_draft.json;
+# first one Judas Priest "Breaking the Law", Jan 1, 2027) is allowed on both; it was flagged every night as a problem.
+try:
+    _dr = json.load(open("social/rock_playlist_draft.json"))
+    _ok = {str(x.get("videoId") or x.get("v")) for _l in _dr.values() if isinstance(_l, list) for x in _l if isinstance(x, dict) and x.get("heavy_ok")}
+except Exception:
+    _ok = set()
+both = [s["n"] + " - " + s["t"] for s in cat if s["v"] in metal and s["v"] not in _ok]
 if both: note("song on both radios", ", ".join(both[:5]))
 for s in cat:
     if s["b"] not in rb: note("rock song without a band", s["n"])

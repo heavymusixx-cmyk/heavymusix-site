@@ -528,9 +528,11 @@ def _site_promos():
             "hook": "🤘 PICKED FOR THE MUSIC. NOTHING ELSE. 🤘", "text": "Every song on HeavyMusix Radio is there because it's good metal. New bands play right next to the legends, and no band pays to be heard. Ever.",
             "ask": "Which band deserves more airplay? 👇", "page": "", "more": "Press play free: heavymusix.com", "tags": fair + TAGS + " #metalradio"})
     # Fair venues (Heavy, Dec 26, 2026: "Something for bands and fans to know"). Only clubs confirmed on two sources get the line.
-    out.append({"kicker": "Let's make metal fair", "big": "Buy the shirt. The band keeps every dollar.",
+    # Posts auditor, Jan 1, 2027: the big line said "The band keeps every dollar" for any shirt, which is only true at the
+    # clubs we marked; now it asks which clubs, and the text says the club takes no cut (not that every dollar is profit).
+    out.append({"kicker": "Let's make metal fair", "big": "Which clubs let bands keep their merch money?",
             "body": "Tap Club info on any show. When a club lets bands keep 100% of their merch, we say so.",
-            "hook": "🤘 YOUR MERCH MONEY. STRAIGHT TO THE BAND. 🤘", "text": "Tap Club info on any show on HeavyMusix. When a club lets bands keep 100% of their merch, we tell you, so you know your shirt money goes straight to the band.\n\nWe only mark it once we've checked it. More clubs every night.",
+            "hook": "🤘 WHICH CLUBS LET BANDS KEEP THEIR MERCH MONEY? 🤘", "text": "Tap Club info on any show on HeavyMusix. When a club lets bands keep 100% of their merch, we tell you, so you know the club takes no cut of your shirt money.\n\nWe only mark it once we've checked it. More clubs every night.",
             "ask": "What's the best band shirt you ever bought at a show? 👇", "page": "metal-shows.html", "more": "Find your city on heavymusix.com", "tags": fair + TAGS + " #bandmerch #supportlocalmusic"})
     # Support local metal (Heavy, Dec 27, 2026: "supporting local metal pay for shows and buy something if you liked them").
     out.append({"kicker": "Support local metal", "big": "Pay the cover. Buy the shirt.",
@@ -829,6 +831,21 @@ def _night_tip(day):
     return None if ev.get("kicker") in ("Tip for bands", "Bands ask") else _tip(day)
 
 
+def _request_friday(day):
+    """Request Friday (Heavy, Dec 28, 2026: 'Do what is best'): every Friday night asks which metal song to add.
+    Posts auditor, Jan 1, 2027: the first one (Jan 1) was hand-queued and Jan 8 fell back to a plain question, so the
+    plan now makes it every Friday; a queued night post still wins. Never promises a song will play."""
+    if day.weekday() != 4:
+        return None
+    return {"kicker": "Request Friday", "big": "Which metal song should we add?",
+            "body": "Name one metal song you want on HeavyMusix Radio. Heavy reads every request and picks what plays.",
+            "hook": "🤘 REQUEST FRIDAY: WHAT SHOULD WE ADD? 🤘",
+            "text": "It's Request Friday. Tell us one metal song you want on HeavyMusix Radio: any era, any kind of metal. "
+                    "Heavy reads every request, every song gets a lyrics check, and he picks what plays.",
+            "ask": "Band and song, drop it below 👇", "tags": "#RequestFriday #metal #HeavyMusix #metalhead",
+            "page": "radio/", "more": "Hear what's already on HeavyMusix Radio, free, on heavymusix.com"}
+
+
 def _plan(day, slot):
     """The post for this day and slot, with a fallback so there is always something worth posting."""
     wd = day.weekday()   # Mon=0
@@ -854,6 +871,7 @@ def _plan(day, slot):
         # So the night after a question runs one of today's metal history stories (hub plan: stories first) and the
         # promo is only the fallback when today has no unused story.
         order = [lambda: _night_story(day), lambda: _night_promo(day), lambda: _night_tip(day), lambda: _question(day, night=True)] if (wd in (2, 4, 6) and asked) else [lambda: _question(day, night=True)]
+        order = [lambda: _request_friday(day)] + order
     elif slot == "morning":
         order = [lambda: _week_band(day) if wd == 3 else None, lambda: _news(day), lambda: _history(day), lambda: _hear(day, famous=True)]
     elif slot == "afternoon":

@@ -3,6 +3,7 @@ name: HeavyMusix Rock Short (daily)
 # hours late or skipped; the second does nothing when the first one posted.
 on:
   schedule:
+    - cron: "7 20 * * *"    # 1:07 PM Arizona (posts auditor, Jan 1, 2027: the 3:07 PM timer was 2+ hours late Dec 31 and Jan 1; a hand start was needed both days)
     - cron: "7 22 * * *"    # 3:07 PM Arizona
     - cron: "37 0 * * *"    # 5:37 PM Arizona
   workflow_dispatch: {}

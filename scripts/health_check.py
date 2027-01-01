@@ -466,6 +466,21 @@ try:
         problems.append("Queued posts promise what isn't there: " + "; ".join(_bad) + ". Fix them in social/queue.json.")
     elif not _rep:
         notes.append("Spam guard: no post repeats within 3 days; queued posts' pages and radio claims check out.")
+    # Posts auditor, Jan 1, 2027: Request Friday (Heavy, Dec 28, 2026) lived only in a hand-queued post; the Jan 8 night
+    # had fallen back to a plain question. social_plan now makes it every Friday; this catches a queued post that takes
+    # the slot from it.
+    try:
+        _rf = []
+        for _i in range(8):
+            _dd = _d0 + datetime.timedelta(days=_i)
+            if _dd.weekday() == 4 and (_sp.plan(_dd, "night") or {}).get("kicker") not in ("Request Friday", "You asked, we added"):
+                _rf.append(_dd.isoformat())
+        if _rf:
+            problems.append("Request Friday missing on Friday night " + ", ".join(_rf) + ": a queued post took the 8:41 PM slot; move it (social/queue.json).")
+        else:
+            notes.append("Request Friday: every Friday night in the next week asks for a song.")
+    except Exception as _e:
+        notes.append(f"Request Friday check skipped ({_e}).")
 except Exception as e:
     notes.append(f"Queue truth check could not run ({e}).")
 
