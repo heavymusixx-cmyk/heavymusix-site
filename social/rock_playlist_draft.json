@@ -2333,50 +2333,61 @@
    "radio_plays_2014": 27,
    "spotify_streams": 350017634,
    "score": 0.509,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "4okh7Y25dmQ"
+   "videoId": "4okh7Y25dmQ",
+   "fit": true
   },
   {
    "band": "Five Finger Death Punch",
    "song": "Jekyll and Hyde",
    "spotify_streams": 407484136,
    "score": 0.503,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Breaking Benjamin",
    "song": "I Will Not Bow",
    "spotify_streams": 406434859,
    "score": 0.501,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Saliva",
    "song": "Click Click Boom",
    "spotify_streams": 381827464,
    "score": 0.495,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Judas Priest",
    "song": "Breaking the Law",
    "spotify_streams": 377781978,
    "score": 0.492,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)"
+   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "verdict": "ok",
+   "fit": false,
+   "why_not": "A band on HeavyMusix Radio (crossover band; plays on the metal radio only)."
   },
   {
    "band": "Montrose",
    "song": "Bad Motor Scooter",
    "radio_plays_2014": 30,
    "score": 0.49,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "_B2XJsKUtjQ"
+   "videoId": "_B2XJsKUtjQ",
+   "fit": true
   },
   {
    "band": "Alice in Chains",
@@ -2384,73 +2395,88 @@
    "spotify_streams": 307753815,
    "siriusxm_plays_week": 33,
    "score": 0.489,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Rainbow",
    "song": "Man On The Silver Mountain",
    "siriusxm_plays_week": 34,
    "score": 0.487,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "ORnvO1VyYMk"
+   "videoId": "ORnvO1VyYMk",
+   "fit": true
   },
   {
    "band": "Quiet Riot",
    "song": "Bang Your Head (Metal Health)",
    "siriusxm_plays_week": 34,
    "score": 0.487,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "video_note": "not found 2026-12-30",
-   "videoId": "vFQoYvrYIl0"
+   "videoId": "vFQoYvrYIl0",
+   "fit": true
   },
   {
    "band": "Winger",
    "song": "Easy Come Easy Go",
    "siriusxm_plays_week": 34,
    "score": 0.487,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Tesla",
    "song": "Hang Tough",
    "siriusxm_plays_week": 34,
    "score": 0.487,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "Y3cs1p2OHbk"
+   "videoId": "Y3cs1p2OHbk",
+   "fit": true
   },
   {
    "band": "Queens of the Stone Age",
    "song": "Go With The Flow",
    "spotify_streams": 363834115,
    "score": 0.481,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Guns N' Roses",
    "song": "Live and Let Die",
    "radio_plays_2014": 29,
    "score": 0.48,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Seether",
    "song": "Remedy",
    "spotify_streams": 363166235,
    "score": 0.479,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Sick Puppies",
    "song": "You're Going Down",
    "spotify_streams": 360718696,
    "score": 0.473,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Sammy Hagar",
@@ -2458,17 +2484,20 @@
    "radio_plays_2014": 40,
    "siriusxm_plays_week": 30,
    "score": 0.472,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "2Qf98egLWOk"
+   "videoId": "2Qf98egLWOk",
+   "fit": true
   },
   {
    "band": "Mötley Crüe",
    "song": "Smokin' in the Boys Room",
    "radio_plays_2014": 28,
    "score": 0.468,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Mountain",
@@ -2476,45 +2505,52 @@
    "radio_plays_2014": 25,
    "siriusxm_plays_week": 32,
    "score": 0.462,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
    "tempo": "slow",
-   "videoId": "VbP4qf8PjfI"
+   "videoId": "VbP4qf8PjfI",
+   "fit": true
   },
   {
    "band": "Shinedown",
    "song": "Sound of Madness",
    "spotify_streams": 355368475,
    "score": 0.462,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "pAf1KF9brXg"
+   "videoId": "pAf1KF9brXg",
+   "fit": true
   },
   {
    "band": "Triumph",
    "song": "Magic Power",
    "radio_plays_2014": 27,
    "score": 0.46,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Greta Van Fleet",
    "song": "Highway Tune",
    "spotify_streams": 351068457,
    "score": 0.46,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude from the known lyrics, Dec 28; the lyrics robot double-checks",
-   "videoId": "l3kg5lTswA0"
+   "videoId": "l3kg5lTswA0",
+   "fit": true
   },
   {
    "band": "Krokus",
    "song": "Ballroom Blitz",
    "siriusxm_plays_week": 33,
    "score": 0.459,
-   "lyrics_checked": false
+   "lyrics_checked": true,
+   "verdict": "ok",
+   "fit": true
   },
   {
    "band": "Skid Row",
@@ -2522,11 +2558,12 @@
    "radio_plays_2014": 17,
    "spotify_streams": 425508831,
    "score": 0.45,
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "tempo": "ballad",
    "check": "first pass by Claude, Dec 28; power ballad, Heavy asked for them",
-   "videoId": "ZLwwIe_PjhE"
+   "videoId": "ZLwwIe_PjhE",
+   "fit": true
   },
   {
    "band": "Pearl Jam",
@@ -2991,50 +3028,55 @@
    "song": "Dr. Feelgood",
    "score": 0.5,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
-   "videoId": "D3aaeGgxC8I"
+   "videoId": "D3aaeGgxC8I",
+   "fit": true
   },
   {
    "band": "Skid Row",
    "song": "Youth Gone Wild",
    "score": 0.5,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
-   "videoId": "uBaIPGnHxEk"
+   "videoId": "uBaIPGnHxEk",
+   "fit": true
   },
   {
    "band": "Whitesnake",
    "song": "Still of the Night",
    "score": 0.5,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
-   "videoId": "1lqrzGauUN4"
+   "videoId": "1lqrzGauUN4",
+   "fit": true
   },
   {
    "band": "Montrose",
    "song": "Rock Candy",
    "score": 0.5,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
-   "videoId": "z25xrCoTdZI"
+   "videoId": "z25xrCoTdZI",
+   "fit": true
   },
   {
    "band": "Thin Lizzy",
    "song": "Jailbreak",
    "score": 0.5,
    "score_note": "placeholder, not measured",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "verdict": "ok",
    "check": "first pass by Claude, Dec 28",
-   "videoId": "yFMVvSAeVO4"
+   "videoId": "yFMVvSAeVO4",
+   "fit": true
   },
   {
    "band": "Rush",
@@ -3043,8 +3085,9 @@
    "siriusxm_plays_week": 33,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Quiet Riot",
@@ -3053,9 +3096,10 @@
    "siriusxm_plays_week": 33,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "David Lee Roth",
@@ -3064,8 +3108,9 @@
    "siriusxm_plays_week": 33,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Aerosmith",
@@ -3074,8 +3119,9 @@
    "siriusxm_plays_week": 31,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Aerosmith",
@@ -3084,8 +3130,9 @@
    "siriusxm_plays_week": 30,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Kiss",
@@ -3094,8 +3141,9 @@
    "siriusxm_plays_week": 29,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Deep Purple",
@@ -3104,8 +3152,9 @@
    "siriusxm_plays_week": 29,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Alice Cooper",
@@ -3114,8 +3163,9 @@
    "siriusxm_plays_week": 29,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Def Leppard",
@@ -3124,8 +3174,9 @@
    "siriusxm_plays_week": 29,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Motley Crue",
@@ -3134,8 +3185,9 @@
    "siriusxm_plays_week": 29,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Def Leppard",
@@ -3144,8 +3196,9 @@
    "siriusxm_plays_week": 28,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Aerosmith",
@@ -3154,8 +3207,9 @@
    "siriusxm_plays_week": 28,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Sammy Hagar",
