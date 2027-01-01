@@ -2,6 +2,15 @@
  {
   "date": "2027-01-01",
   "who": "Claude with Heavy",
+  "change": "Best story of the day goes at 5:41 PM, second best at 8:41 AM (from Jan 4).",
+  "reason": "vidIQ benchmark: 5 to 9 PM Arizona is strongest for English Shorts, mornings are below average.",
+  "number": "views per Short, evening vs morning, vs Dec 24-Jan 1",
+  "check_on": "2027-01-18",
+  "undo": "put the strongest story back in the morning"
+ },
+ {
+  "date": "2027-01-01",
+  "who": "Claude with Heavy",
   "change": "TikTok paused and tested by hand: one corrected clip with the other track ('Insatiable Human', social/fixed/kreator.mp4) posted by Heavy inside the TikTok app, not through Buffer. All six waiting posts are drafts.",
   "reason": "2 videos removed in 2 days, both with 'Dark Wrath'; every TikTok has 0-1 views.",
   "number": "views on the hand-posted clip after 3 days (Buffer posts: 0-1)",

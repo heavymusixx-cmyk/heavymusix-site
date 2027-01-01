@@ -15,8 +15,9 @@ answered here: it goes to the owner in the daily report.
 Needs on the Page key: instagram_basic, instagram_manage_comments; for Facebook, pages_read_user_content and
 pages_manage_engagement. A missing permission is recorded in "last_error" and nothing is posted.
 
-YouTube and Threads (Heavy, Dec 25, 2026: "Can you monitor comments so I know to respond"): READ ONLY here, with
-YT_TOKEN and THREADS_TOKEN. They land in the same inbox; Heavy answers them in the app, the robot never does.
+YouTube and Threads (Heavy, Dec 25, 2026: "Can you monitor comments so I know to respond"): read here with
+YT_TOKEN and THREADS_TOKEN. They land in the same inbox. Since Jan 1, 2027 (Heavy: "comments, postings, all that stuff"
+on auto) the robot answers them too, from the same queue ("platform": "youtube" or "threads").
 A comment HeavyMusix already answered in the app, on any platform, drops out of the inbox by itself.
 """
 import datetime
@@ -126,6 +127,27 @@ def collect_youtube(items, answered, cutoff, box):
                                      "link": f"https://www.youtube.com/watch?v={vid}&lc={top['id']}"})
 
 
+def reply_youtube(cid, msg):
+    """Needs the youtube.force-ssl permission: refused until Heavy redoes the YouTube sign-in (rotator/sign_in.py)."""
+    if cid.startswith("yt-"):
+        raise RuntimeError("only a comment count, not a comment: the YouTube sign-in can't read comments yet")
+    tk = json.loads(os.environ["YT_TOKEN"])
+    at = fetch(tk.get("token_uri", "https://oauth2.googleapis.com/token"), data=urllib.parse.urlencode({
+        "client_id": tk["client_id"], "client_secret": tk["client_secret"], "refresh_token": tk["refresh_token"],
+        "grant_type": "refresh_token"}).encode())["access_token"]
+    fetch("https://www.googleapis.com/youtube/v3/comments?part=snippet",
+          headers={"Authorization": "Bearer " + at, "Content-Type": "application/json"},
+          data=json.dumps({"snippet": {"parentId": cid, "textOriginal": msg}}).encode())
+
+
+def reply_threads(cid, msg):
+    """Needs threads_manage_replies on the Threads key; a refusal is recorded and nothing is posted."""
+    tok = os.environ["THREADS_TOKEN"].strip().strip('"')
+    u = "https://graph.threads.net/v1.0/me/"
+    c = fetch(u + "threads", data=urllib.parse.urlencode({"media_type": "TEXT", "text": msg, "reply_to_id": cid, "access_token": tok}).encode())
+    fetch(u + "threads_publish", data=urllib.parse.urlencode({"creation_id": c["id"], "access_token": tok}).encode())
+
+
 def collect_threads(items, answered, cutoff, box):
     tok = os.environ["THREADS_TOKEN"].strip().strip('"')
 
@@ -217,8 +239,8 @@ def send(box):
         cid, msg = q.get("id"), (q.get("message") or "").strip()
         if not cid or not msg or cid in box["replied"]:
             continue
-        if q.get("platform") not in ("instagram", "facebook"):
-            errors.append(f"skipped {cid}: Heavy answers {q.get('platform')} in the app")
+        if q.get("platform") not in ("instagram", "facebook", "youtube", "threads"):
+            errors.append(f"skipped {cid}: no way to answer {q.get('platform')} from here")
             continue
         links = re.findall(r"https?://\S+", msg)
         if sent >= MAX_SEND or any("heavymusix.com" not in u for u in links):
@@ -230,6 +252,10 @@ def send(box):
         try:
             if q.get("platform") == "facebook":
                 api(f"{cid}/comments", {"message": msg})
+            elif q.get("platform") == "youtube":
+                reply_youtube(cid, msg)
+            elif q.get("platform") == "threads":
+                reply_threads(cid, msg)
             else:   # "new": true = a comment of our own under one of our posts (id = the post), e.g. thanking a band that shared it
                 api(f"{cid}/{'comments' if q.get('new') else 'replies'}", {"message": msg})
         except RuntimeError as e:
