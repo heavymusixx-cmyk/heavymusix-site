@@ -681,6 +681,15 @@ try:
 except Exception as e:
     problems.append(f"The festival day check could not run ({e}).")
 
+# 9e1e. Warm bands (Heavy, Jan 1, 2027): a band that came to us is never left waiting for its next step.
+try:
+    _late = [f"{w['who']} (step {w.get('step')}, due {w['next_on']})" for w in json.load(open("social/follow_list.json", encoding="utf-8")).get("warm", [])
+             if w.get("next_on") and w["next_on"] < (now.date() - datetime.timedelta(days=2)).isoformat()]
+    if _late:
+        problems.append("Warm bands waiting on us (CLAUDE.md 'Warm bands'; follow list and share-back task): " + ", ".join(_late[:6]))
+except (FileNotFoundError, ValueError, KeyError) as e:
+    notes.append(f"Warm band check skipped ({e}).")
+
 # 9e1d. Instagram handles for Collab invites (auditor, Dec 28, 2026: the Dec 28 follow-list run confirmed 2 new handles,
 # not the 5 a run CLAUDE.md asks, and sent 16 of 20 follows, and nothing caught it). The follow-list task logs each run's
 # newly confirmed handles in social/follow_list.json "confirmed": {date: [band keys]}; every key must really have ig + ig_ok.

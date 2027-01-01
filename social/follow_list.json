@@ -680,5 +680,19 @@
    "triviumband",
    "machineheadofficial"
   ]
- }
+ },
+ "warm": [
+  {
+   "who": "Praetor",
+   "handle": "praetor_thrash",
+   "page": "https://heavymusix.com/bands/praetor.html",
+   "what": "commented on our Reel about them (instagram.com/reel/DhibRiTJR4Q)",
+   "date": "2027-01-01",
+   "step": 1,
+   "next_on": "2027-01-04",
+   "log": [
+    "2027-01-01: thanked them, asked about a new song or show. Next: if they answer, answer them and ask for a share of that Reel with a tag; if not, ask once on Jan 4."
+   ]
+  }
+ ]
 }

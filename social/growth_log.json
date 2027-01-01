@@ -2,6 +2,15 @@
  {
   "date": "2027-01-01",
   "who": "Claude with Heavy",
+  "change": "Warm bands: a band that comments, follows or shares gets a thank-you the same day, then one ask at a time (share, link list, follow). First: Praetor.",
+  "reason": "42 cold notes brought 2 shares; a band that comes to us first is far likelier to say yes.",
+  "number": "yes answers per step",
+  "check_on": "2027-01-29",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2027-01-01",
+  "who": "Claude with Heavy",
   "change": "Best story of the day goes at 5:41 PM, second best at 8:41 AM (from Jan 4).",
   "reason": "vidIQ benchmark: 5 to 9 PM Arizona is strongest for English Shorts, mornings are below average.",
   "number": "views per Short, evening vs morning, vs Dec 24-Jan 1",

@@ -229,7 +229,22 @@ def collect(box):
     # forget unanswered comments older than 7 days (platforms stop showing them in the feed)
     box["items"] = {k: v for k, v in items.items()
                     if k not in answered and when(v["ts"]) >= cutoff}
+    mark_bands(box["items"])
     return errors
+
+
+def mark_bands(items):
+    """A comment from a band we cover (its confirmed Instagram handle) gets "band": answered first, by the warm-band steps
+    in CLAUDE.md (Heavy, Jan 1, 2027: "We should be asking and requesting when stuff like this gets noticed")."""
+    try:
+        with open(os.path.join(ROOT, "..", "show", "bands.json"), encoding="utf-8") as f:
+            ours = {str(b["ig"]).lower().lstrip("@"): b.get("name") or k for k, b in json.load(f).items()
+                    if isinstance(b, dict) and b.get("ig") and b.get("ig_ok")}
+    except (OSError, ValueError):
+        return
+    for v in items.values():
+        if v.get("platform") in ("instagram", "threads") and v.get("user", "").lower() in ours:
+            v["band"] = ours[v["user"].lower()]
 
 
 def send(box):
