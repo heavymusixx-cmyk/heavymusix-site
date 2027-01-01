@@ -197,21 +197,20 @@
   "Reigning Phoenix Music (addresses on reigningphoenixmusic.com/contact are hidden from page readers: open it in a real browser)",
   "Pure Noise (US press is Big Picture Media, dayna@bigpicturemediaonline.com, on purenoise.net/contact: first find one of its bands that has a page with us)",
   "Nuclear Blast Germany (new address)",
-  "Wilful & Sullivan (UK PR, named on saxon747.com/contact: confirm the address on its own site)",
   "Asher Media Relations (got a Narcotic Wasteland band note Dec 27: not before Jan 3)",
-  "Against PR (againstpr.com: look for its address and a client with a page with us)",
-  "Cosa Nostra PR (cosanostrapr.com: same)",
   "Purple Sage PR (purplesagepr.com: same)",
   "Imperative PR (contact@imperativepr.co.uk on its site: only once one of its bands has a page with us)",
+  "Against PR (againstpr.com/contact-us lists catia@againstpr.com and againstpr@gmail.com for general inquiries: write once one of its clients has a page with us; none found Jan 1, 2027)",
   "The PR firms named on our metal bands' own contact pages"
  ],
  "targets_rock": [
+  "READY, FIRST ROCK PICK: Glass Onyon PR, glassonyonpr@gmail.com, listed under \"Press inquiries\" on https://glassonyonpr.com/2024/02/29/foghat-cd-dvd-set-slow-ride-live-in-concert/ ; name Foghat (it handled the 2024 \"Slow Ride - Live In Concert\" release; page: heavymusix.com/rock/bands/foghat.html). Not sent Jan 1, 2027 because no metal request could go first",
   "Better Noise Music (SRO PR handled its press as of Jan 2026, asked Dec 29: only write if it has its own press address)",
   "Rise Records",
-  "Earache (rock roster)",
   "BMG (rock press)",
   "Big Machine Rock",
   "New Ocean Media (US PR, named on saxon747.com/contact; got a Saxon band note Dec 28: not before Jan 5)",
+  "Ken Phillips Publicity Group (KPPublicityGroup@gmail.com on kenphillipsgroup.com/contact; past clients Cheap Trick and Godsmack, but the current list has no band with a page with us: weak fit)",
   "The PR firms named on our rock bands' own contact pages"
  ],
  "_targets_note": "Names to look up, not confirmed contacts. Check each still exists and publishes a press address before writing.",
@@ -323,6 +322,67 @@
    "who": "Sumerian Records",
    "side": "rock",
    "notes": "search found no contact page or press address"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Cosa Nostra PR (UK and US)",
+   "side": "both",
+   "notes": "contact page has forms only; strong fit (its UK client list names Amon Amarth, Arch Enemy, Clutch, Cradle Of Filth, DevilDriver)"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Wilful & Sullivan (UK PR)",
+   "side": "both",
+   "notes": "who-we-are page shows no address or contact link; its contact page was not found in search"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Unique Leader Records",
+   "side": "metal",
+   "notes": "Bandcamp has a contact form only; its own site did not turn up in search: open uniqueleader.com in a real browser"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Deathwish Inc.",
+   "side": "metal",
+   "notes": "about page lists store and wholesale addresses only, no press one"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Epitaph",
+   "side": "both",
+   "notes": "contact page shows no address"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Earache",
+   "side": "both",
+   "notes": "only the general mail@ and webstore@ addresses, no press one"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "M-Theory Audio",
+   "side": "metal",
+   "notes": "only a general questions and band submissions address; none of its bands found on our site"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Clawhammer PR",
+   "side": "metal",
+   "notes": "search found no site of its own"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Kelleemack PR",
+   "side": "rock",
+   "notes": "no address on its about or clients pages; contact page not opened; no current client with a page with us"
+  }
+ ],
+ "runs": [
+  {
+   "date": "2027-01-01",
+   "sent": 0,
+   "why": "12 names tried, no metal company with a published press address and a band on our site; rock waits for metal. No replies or bounces visible; Gmail is still holding back one suspicious message (the Dec 30 one about the Sure Shot Worx note may be it)"
   }
  ]
 }
