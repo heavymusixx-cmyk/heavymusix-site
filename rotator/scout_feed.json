@@ -1,33 +1,28 @@
 {
  "_about": "Written by rotator/scout_feed.py on GitHub every Saturday before the song scout. Read-only input for the scout.",
- "made": "2026-12-31 19:02 UTC",
+ "made": "2027-01-01 19:04 UTC",
  "liquid_metal": {
   "source": "https://xmplaylist.com/api/station/liquidmetal/most-heard",
   "songs": [
    {
     "band": "Power Trip",
     "song": "Mutual Death Warrant",
-    "plays": 116
+    "plays": 113
    },
    {
     "band": "Kerry King",
     "song": "My War",
-    "plays": 113
-   },
-   {
-    "band": "PeelingFlesh",
-    "song": "T.D.C.U",
     "plays": 112
    },
    {
     "band": "Unto Others",
     "song": "Negative Charge",
-    "plays": 105
+    "plays": 111
    },
    {
-    "band": "Death Angel",
-    "song": "The Never Was",
-    "plays": 95
+    "band": "PeelingFlesh",
+    "song": "T.D.C.U",
+    "plays": 109
    },
    {
     "band": "Orbit Culture",
@@ -35,48 +30,53 @@
     "plays": 94
    },
    {
-    "band": "Filth",
-    "song": "Outta Pocket",
-    "plays": 88
-   },
-   {
-    "band": "Machine Head",
-    "song": "Sutures",
-    "plays": 88
-   },
-   {
-    "band": "Boundaries",
-    "song": "May this pain never leave",
-    "plays": 87
+    "band": "Death Angel",
+    "song": "The Never Was",
+    "plays": 93
    },
    {
     "band": "Showing Teeth",
     "song": "Hellraiser",
-    "plays": 86
+    "plays": 91
+   },
+   {
+    "band": "Boundaries",
+    "song": "May this pain never leave",
+    "plays": 89
+   },
+   {
+    "band": "Filth",
+    "song": "Outta Pocket",
+    "plays": 89
+   },
+   {
+    "band": "Machine Head",
+    "song": "Sutures",
+    "plays": 87
    },
    {
     "band": "Crowquill",
     "song": "Fused",
-    "plays": 80
-   },
-   {
-    "band": "Fear Factory",
-    "song": "Detonizer",
-    "plays": 70
+    "plays": 82
    },
    {
     "band": "Down",
     "song": "Blood Oath",
-    "plays": 68
+    "plays": 69
    },
    {
-    "band": "Amon Amarth",
-    "song": "Gjallarhorn",
-    "plays": 63
+    "band": "Fear Factory",
+    "song": "Detonizer",
+    "plays": 67
    },
    {
     "band": "Black Spikes",
     "song": "REVANA",
+    "plays": 64
+   },
+   {
+    "band": "Amon Amarth",
+    "song": "Gjallarhorn",
     "plays": 63
    },
    {
@@ -90,43 +90,43 @@
     "plays": 59
    },
    {
-    "band": "Guilt Trip vs Machine Head",
-    "song": "Davidian",
-    "plays": 58
-   },
-   {
     "band": "Ministry",
     "song": "Crickets",
-    "plays": 57
+    "plays": 58
    },
    {
     "band": "Burn Eternal",
     "song": "Wounds I’ve Made",
-    "plays": 57
+    "plays": 58
    },
    {
     "band": "Make Them Suffer",
     "song": "BLACK SHEEP",
-    "plays": 56
-   },
-   {
-    "band": "Crown Magnetar",
-    "song": "Godkiller",
-    "plays": 56
+    "plays": 57
    },
    {
     "band": "Starkill",
     "song": "Hanging Up My Halo",
-    "plays": 56
+    "plays": 57
    },
    {
-    "band": "To The Grave",
-    "song": "Limb From Lamb",
+    "band": "Guilt Trip vs Machine Head",
+    "song": "Davidian",
     "plays": 56
    },
    {
     "band": "Chained Saint",
     "song": "Uncrowned",
+    "plays": 56
+   },
+   {
+    "band": "Crown Magnetar",
+    "song": "Godkiller",
+    "plays": 55
+   },
+   {
+    "band": "To The Grave",
+    "song": "Limb From Lamb",
     "plays": 55
    },
    {
@@ -135,33 +135,23 @@
     "plays": 54
    },
    {
-    "band": "Bullet For My Valentine, Will Ramos",
-    "song": "I Don't Trust Tomorrow",
-    "plays": 53
-   },
-   {
-    "band": "Godflesh",
-    "song": "Living/Ending",
-    "plays": 53
-   },
-   {
-    "band": "Suicide Silence",
-    "song": "Make Your Exit",
-    "plays": 53
-   },
-   {
-    "band": "Tony Danza Tap Dance Extravaganza",
-    "song": "Nothing_Can_Stop_What_Is_Coming",
-    "plays": 53
+    "band": "Bitter Breath",
+    "song": "I Hope Your Light is Bleak",
+    "plays": 54
    },
    {
     "band": "200 Stab Wounds",
     "song": "Pangs of Conscience",
-    "plays": 53
+    "plays": 54
    },
    {
     "band": "Justifications",
     "song": "Urge to Kill",
+    "plays": 54
+   },
+   {
+    "band": "Tony Danza Tap Dance Extravaganza",
+    "song": "Nothing_Can_Stop_What_Is_Coming",
     "plays": 53
    },
    {
@@ -170,19 +160,24 @@
     "plays": 52
    },
    {
-    "band": "Black Spikes",
-    "song": "AUREA",
-    "plays": 50
+    "band": "Bullet For My Valentine, Will Ramos",
+    "song": "I Don't Trust Tomorrow",
+    "plays": 52
    },
    {
-    "band": "Bitter Breath",
-    "song": "I Hope Your Light is Bleak",
-    "plays": 50
+    "band": "Godflesh",
+    "song": "Living/Ending",
+    "plays": 52
+   },
+   {
+    "band": "Suicide Silence",
+    "song": "Make Your Exit",
+    "plays": 52
    },
    {
     "band": "Mastodon",
     "song": "Supernaut",
-    "plays": 50
+    "plays": 52
    },
    {
     "band": "Clutch",
@@ -190,29 +185,29 @@
     "plays": 50
    },
    {
+    "band": "Black Spikes",
+    "song": "AUREA",
+    "plays": 48
+   },
+   {
+    "band": "Forbidden",
+    "song": "Single Point Failure",
+    "plays": 47
+   },
+   {
     "band": "Crypta",
     "song": "A Portrait of Decay",
     "plays": 45
    },
    {
-    "band": "Forbidden",
-    "song": "Single Point Failure",
-    "plays": 45
-   },
-   {
     "band": "Aether Realm",
     "song": "Get Fukt",
-    "plays": 44
-   },
-   {
-    "band": "Down",
-    "song": "The Myth",
-    "plays": 44
+    "plays": 45
    },
    {
     "band": "BIG ASS TRUCK I.E.",
     "song": "DRAGGING MEAT",
-    "plays": 42
+    "plays": 41
    },
    {
     "band": "Anthrax",
@@ -220,8 +215,8 @@
     "plays": 40
    },
    {
-    "band": "Trivium",
-    "song": "The Terror",
+    "band": "Down",
+    "song": "The Myth",
     "plays": 40
    },
    {
@@ -230,28 +225,33 @@
     "plays": 39
    },
    {
+    "band": "The Hunt",
+    "song": "Onslaught",
+    "plays": 38
+   },
+   {
+    "band": "Trivium",
+    "song": "The Terror",
+    "plays": 38
+   },
+   {
     "band": "Amon Amarth",
     "song": "Eight Legs of Thunder",
-    "plays": 39
+    "plays": 37
    },
    {
     "band": "Anthrax",
     "song": "T.O.M.B.",
-    "plays": 37
+    "plays": 36
    },
    {
     "band": "Castle Rat",
     "song": "SIREN",
-    "plays": 36
+    "plays": 35
    },
    {
     "band": "Anthrax",
     "song": "The Edge Of Perfection",
-    "plays": 36
-   },
-   {
-    "band": "Hatebreed",
-    "song": "Kill Count Increase",
     "plays": 35
    }
   ]
@@ -259,6 +259,35 @@
  "metal_injection": {
   "source": "https://metalinjection.net/feed",
   "posts": [
+   {
+    "date": "2027-01-01",
+    "title": "Watch Metallica's Pro-Shot \"Master of Puppets\" Video From Their Las Vegas Sphere Residency",
+    "link": "https://metalinjection.net/news/watch-metallicas-pro-shot-master-of-puppets-video-from-their-las-vegas-sphere-residency",
+    "tags": [
+     "Latest News",
+     "Metallica"
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "title": "Watch The Smashing Pumpkins Play 'Dick Clark's New Year's Rockin' Eve' With My Chemical Romance's Frank Iero",
+    "link": "https://metalinjection.net/news/watch-the-smashing-pumpkins-play-dick-clarks-new-years-rockin-eve-with-my-chemical-romances-frank-iero",
+    "tags": [
+     "Latest News",
+     "my chemical romance",
+     "Smashing Pumpkins"
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Lorna Shore’s Will Ramos Raises $25,000 For Breast Cancer Research in Charity Auction",
+    "link": "https://metalinjection.net/news/lorna-shores-will-ramos-raises-25000-for-breast-cancer-research-in-charity-auction",
+    "tags": [
+     "Latest News",
+     "Lorna Shore",
+     "will ramos"
+    ]
+   },
    {
     "date": "2026-12-31",
     "title": "The 10 Best Doom Metal Bands of All Time",
@@ -410,29 +439,11 @@
      "type o negative",
      "i declare war"
     ]
-   },
-   {
-    "date": "2026-12-24",
-    "title": "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix",
-    "link": "https://metalinjection.net/news/gta-6-metal-station-cut-songs-korn-linkin-park",
-    "tags": [
-     "Latest News",
-     "kerry king"
-    ]
-   },
-   {
-    "date": "2026-12-24",
-    "title": "TesseracT Drummer Expects to Earn About $34 a Show on Upcoming US Tour",
-    "link": "https://metalinjection.net/news/tesseract-drummer-expects-to-earn-about-34-a-show-on-upcoming-us-tour",
-    "tags": [
-     "Latest News",
-     "tesseract"
-    ]
    }
   ]
  },
  "keepers": {
-  "songs_on_radio": 1367,
+  "songs_on_radio": 1438,
   "by_source": {
    "Heavy's request (they followed us on Instagram)": {
     "sent": 3,
@@ -460,7 +471,7 @@
    },
    "Liquid Metal": {
     "sent": 7,
-    "kept": 1
+    "kept": 3
    },
    "Label: Willowtip": {
     "sent": 1,
@@ -492,7 +503,7 @@
    },
    "Metal Injection best of 2026": {
     "sent": 8,
-    "kept": 0
+    "kept": 4
    },
    "Label: Bindrune Recordings": {
     "sent": 1,
@@ -500,10 +511,14 @@
    },
    "Christian metal (Heavy asked, Dec 27, 2026)": {
     "sent": 11,
-    "kept": 0
+    "kept": 3
    },
    "SiriusXM Liquid Metal": {
     "sent": 1,
+    "kept": 0
+   },
+   "Another song by a band you kept": {
+    "sent": 3,
     "kept": 0
    }
   }
@@ -515,7 +530,7 @@
     {
      "band": "Quiet Riot",
      "song": "Mama Weer All Crazee Now",
-     "plays": 36
+     "plays": 35
     },
     {
      "band": "Alice Cooper",
@@ -523,8 +538,8 @@
      "plays": 35
     },
     {
-     "band": "Quiet Riot",
-     "song": "Cum on Feel the Noize",
+     "band": "Blue Oyster Cult",
+     "song": "Burning For You",
      "plays": 34
     },
     {
@@ -533,18 +548,8 @@
      "plays": 34
     },
     {
-     "band": "The Cult",
-     "song": "Fire Woman",
-     "plays": 34
-    },
-    {
      "band": "Twisted Sister",
      "song": "I Wanna Rock",
-     "plays": 34
-    },
-    {
-     "band": "Queensryche",
-     "song": "Jet City Woman",
      "plays": 34
     },
     {
@@ -553,28 +558,28 @@
      "plays": 34
     },
     {
-     "band": "David Lee Roth",
-     "song": "Yankee Rose",
-     "plays": 34
+     "band": "Quiet Riot",
+     "song": "Cum on Feel the Noize",
+     "plays": 33
     },
     {
-     "band": "Blue Oyster Cult",
-     "song": "Burning For You",
+     "band": "The Cult",
+     "song": "Fire Woman",
+     "plays": 33
+    },
+    {
+     "band": "Queensryche",
+     "song": "Jet City Woman",
+     "plays": 33
+    },
+    {
+     "band": "David Lee Roth",
+     "song": "Yankee Rose",
      "plays": 33
     },
     {
      "band": "Jackyl",
      "song": "Down On Me",
-     "plays": 32
-    },
-    {
-     "band": "Nazareth",
-     "song": "Hair Of The Dog",
-     "plays": 32
-    },
-    {
-     "band": "Sammy Hagar",
-     "song": "I Can't Drive 55",
      "plays": 32
     },
     {
@@ -588,11 +593,6 @@
      "plays": 32
     },
     {
-     "band": "Mountain",
-     "song": "Mississippi Queen",
-     "plays": 32
-    },
-    {
      "band": "Deep Purple",
      "song": "Smoke On The Water",
      "plays": 32
@@ -603,18 +603,18 @@
      "plays": 32
     },
     {
-     "band": "Accept",
-     "song": "Balls To The Wall",
+     "band": "Rush",
+     "song": "Fly By Night",
      "plays": 31
     },
     {
-     "band": "Megadeth",
-     "song": "Peace Sells",
+     "band": "Nazareth",
+     "song": "Hair Of The Dog",
      "plays": 31
     },
     {
-     "band": "Def Leppard",
-     "song": "Photograph",
+     "band": "Mountain",
+     "song": "Mississippi Queen",
      "plays": 31
     },
     {
@@ -623,18 +623,33 @@
      "plays": 31
     },
     {
-     "band": "Dio",
-     "song": "We Rock",
+     "band": "Def Leppard",
+     "song": "Too Late For Love",
      "plays": 31
     },
     {
-     "band": "Rush",
-     "song": "Fly By Night",
+     "band": "Megadeth",
+     "song": "Angry Again",
      "plays": 30
     },
     {
-     "band": "Def Leppard",
-     "song": "Too Late For Love",
+     "band": "Accept",
+     "song": "Balls To The Wall",
+     "plays": 30
+    },
+    {
+     "band": "Dio",
+     "song": "Holy Diver",
+     "plays": 30
+    },
+    {
+     "band": "Sammy Hagar",
+     "song": "I Can't Drive 55",
+     "plays": 30
+    },
+    {
+     "band": "Megadeth",
+     "song": "Peace Sells",
      "plays": 30
     },
     {
@@ -643,13 +658,13 @@
      "plays": 30
     },
     {
-     "band": "Motorhead",
-     "song": "Ace Of Spades",
-     "plays": 29
+     "band": "Dio",
+     "song": "We Rock",
+     "plays": 30
     },
     {
-     "band": "Megadeth",
-     "song": "Angry Again",
+     "band": "Motorhead",
+     "song": "Ace Of Spades",
      "plays": 29
     },
     {
@@ -663,13 +678,23 @@
      "plays": 29
     },
     {
-     "band": "Deep Purple",
-     "song": "Highway Star",
+     "band": "Aerosmith",
+     "song": "Dream On",
      "plays": 29
     },
     {
-     "band": "Dio",
-     "song": "Holy Diver",
+     "band": "Motorhead",
+     "song": "Eat the Rich",
+     "plays": 29
+    },
+    {
+     "band": "Def Leppard",
+     "song": "Foolin",
+     "plays": 29
+    },
+    {
+     "band": "Sammy Hagar",
+     "song": "Heavy Metal",
      "plays": 29
     },
     {
@@ -679,12 +704,17 @@
     },
     {
      "band": "Def Leppard",
+     "song": "Photograph",
+     "plays": 29
+    },
+    {
+     "band": "Def Leppard",
      "song": "Rock Rock (Till You Drop)",
      "plays": 29
     },
     {
-     "band": "Kiss",
-     "song": "Shout It Out Loud",
+     "band": "Megadeth",
+     "song": "Sweating Bullets",
      "plays": 29
     },
     {
@@ -693,38 +723,28 @@
      "plays": 29
     },
     {
-     "band": "Aerosmith",
-     "song": "Dream On",
+     "band": "Def Leppard",
+     "song": "High 'N' Dry (Saturday Night)",
      "plays": 28
     },
     {
-     "band": "Motorhead",
-     "song": "Eat the Rich",
+     "band": "Deep Purple",
+     "song": "Highway Star",
      "plays": 28
     },
     {
      "band": "Def Leppard",
-     "song": "Foolin",
-     "plays": 28
-    },
-    {
-     "band": "Sammy Hagar",
-     "song": "Heavy Metal",
-     "plays": 28
-    },
-    {
-     "band": "Danzig",
-     "song": "Mother",
+     "song": "Let It Go",
      "plays": 28
     },
     {
      "band": "Aerosmith",
-     "song": "Rag Doll",
+     "song": "Same Old Song And Dance",
      "plays": 28
     },
     {
-     "band": "Dio",
-     "song": "Rainbow In The Dark",
+     "band": "Kiss",
+     "song": "Shout It Out Loud",
      "plays": 28
     },
     {
@@ -738,28 +758,23 @@
      "plays": 28
     },
     {
-     "band": "Megadeth",
-     "song": "Sweating Bullets",
-     "plays": 28
-    },
-    {
      "band": "Aerosmith",
      "song": "Sweet Emotion",
      "plays": 28
     },
     {
-     "band": "Motley Crue",
-     "song": "Too Fast For Love",
-     "plays": 28
-    },
-    {
-     "band": "Living Colour",
-     "song": "Cult Of Personality",
+     "band": "Danzig",
+     "song": "Mother",
      "plays": 27
     },
     {
-     "band": "Def Leppard",
-     "song": "High 'N' Dry (Saturday Night)",
+     "band": "Aerosmith",
+     "song": "Rag Doll",
+     "plays": 27
+    },
+    {
+     "band": "Dio",
+     "song": "Rainbow In The Dark",
      "plays": 27
     }
    ]
@@ -768,13 +783,13 @@
    "source": "https://xmplaylist.com/api/station/hairnation/most-heard",
    "songs": [
     {
-     "band": "Vixen",
-     "song": "Edge Of A Broken Heart",
-     "plays": 44
-    },
-    {
      "band": "Lita Ford",
      "song": "Kiss Me Deadly",
+     "plays": 45
+    },
+    {
+     "band": "Vixen",
+     "song": "Edge Of A Broken Heart",
      "plays": 44
     },
     {
@@ -783,23 +798,13 @@
      "plays": 43
     },
     {
-     "band": "Dokken",
-     "song": "Into The Fire",
-     "plays": 41
-    },
-    {
-     "band": "Saigon Kick",
-     "song": "Love Is On The Way",
-     "plays": 41
-    },
-    {
-     "band": "Krokus",
-     "song": "Screaming In The Night",
-     "plays": 41
-    },
-    {
      "band": "Autograph",
      "song": "Turn Up The Radio",
+     "plays": 42
+    },
+    {
+     "band": "Dokken",
+     "song": "Into The Fire",
      "plays": 41
     },
     {
@@ -808,18 +813,28 @@
      "plays": 40
     },
     {
-     "band": "Dokken",
-     "song": "Breaking The Chains",
-     "plays": 39
-    },
-    {
      "band": "Steelheart",
      "song": "I'll Never Let You Go",
-     "plays": 39
+     "plays": 40
+    },
+    {
+     "band": "Saigon Kick",
+     "song": "Love Is On The Way",
+     "plays": 40
+    },
+    {
+     "band": "Krokus",
+     "song": "Screaming In The Night",
+     "plays": 40
     },
     {
      "band": "BulletBoys",
      "song": "Smooth Up In Ya",
+     "plays": 40
+    },
+    {
+     "band": "Dokken",
+     "song": "Breaking The Chains",
      "plays": 39
     },
     {
@@ -828,13 +843,18 @@
      "plays": 39
     },
     {
+     "band": "FireHouse",
+     "song": "Don't Treat Me Bad",
+     "plays": 38
+    },
+    {
      "band": "Ugly Kid Joe",
      "song": "Everything About You",
      "plays": 38
     },
     {
-     "band": "FireHouse",
-     "song": "Don't Treat Me Bad",
+     "band": "Quiet Riot",
+     "song": "Cum On Feel The Noize",
      "plays": 37
     },
     {
@@ -843,13 +863,13 @@
      "plays": 37
     },
     {
-     "band": "Giant",
-     "song": "I'll See You In My Dreams",
+     "band": "Ratt",
+     "song": "Lay It Down",
      "plays": 37
     },
     {
-     "band": "Ratt",
-     "song": "Lay It Down",
+     "band": "Twisted Sister",
+     "song": "We're Not Gonna Take It",
      "plays": 37
     },
     {
@@ -858,18 +878,13 @@
      "plays": 36
     },
     {
-     "band": "FireHouse",
-     "song": "All She Wrote",
-     "plays": 36
-    },
-    {
-     "band": "Quiet Riot",
-     "song": "Cum On Feel The Noize",
-     "plays": 36
-    },
-    {
      "band": "Faster Pussycat",
      "song": "House Of Pain",
+     "plays": 36
+    },
+    {
+     "band": "Giant",
+     "song": "I'll See You In My Dreams",
      "plays": 36
     },
     {
@@ -878,9 +893,24 @@
      "plays": 36
     },
     {
-     "band": "Twisted Sister",
-     "song": "We're Not Gonna Take It",
+     "band": "Night Ranger",
+     "song": "When You Close Your Eyes",
      "plays": 36
+    },
+    {
+     "band": "FireHouse",
+     "song": "All She Wrote",
+     "plays": 35
+    },
+    {
+     "band": "Quiet Riot",
+     "song": "Bang Your Head (Metal Health)",
+     "plays": 35
+    },
+    {
+     "band": "Tesla",
+     "song": "Hang Tough",
+     "plays": 35
     },
     {
      "band": "Twisted Sister",
@@ -888,58 +918,48 @@
      "plays": 35
     },
     {
-     "band": "Night Ranger",
-     "song": "When You Close Your Eyes",
-     "plays": 35
-    },
-    {
-     "band": "Quiet Riot",
-     "song": "Bang Your Head (Metal Health)",
-     "plays": 34
-    },
-    {
-     "band": "Kix",
-     "song": "Don't Close Your Eyes",
-     "plays": 34
-    },
-    {
-     "band": "Cinderella",
-     "song": "Gypsy Road",
-     "plays": 34
-    },
-    {
-     "band": "Tesla",
-     "song": "Hang Tough",
-     "plays": 34
-    },
-    {
      "band": "Damn Yankees",
      "song": "High Enough",
      "plays": 34
     },
     {
+     "band": "Cinderella",
+     "song": "Gypsy Road",
+     "plays": 33
+    },
+    {
+     "band": "Cinderella",
+     "song": "Shake Me",
+     "plays": 33
+    },
+    {
+     "band": "Ratt",
+     "song": "You're In Love",
+     "plays": 33
+    },
+    {
+     "band": "Kix",
+     "song": "Don't Close Your Eyes",
+     "plays": 32
+    },
+    {
      "band": "Night Ranger",
      "song": "Don't Tell Me You Love Me",
-     "plays": 33
+     "plays": 32
     },
     {
      "band": "Winger",
      "song": "Easy Come Easy Go",
-     "plays": 33
+     "plays": 32
+    },
+    {
+     "band": "Scorpions",
+     "song": "I'm Leaving You",
+     "plays": 32
     },
     {
      "band": "Quiet Riot",
      "song": "Mama Weer All Crazee Now",
-     "plays": 33
-    },
-    {
-     "band": "Mr. Big",
-     "song": "Wild World",
-     "plays": 33
-    },
-    {
-     "band": "David Lee Roth",
-     "song": "Just Like Paradise",
      "plays": 32
     },
     {
@@ -948,13 +968,8 @@
      "plays": 32
     },
     {
-     "band": "Cinderella",
-     "song": "Shake Me",
-     "plays": 32
-    },
-    {
-     "band": "Ratt",
-     "song": "You're In Love",
+     "band": "Winger",
+     "song": "Seventeen",
      "plays": 32
     },
     {
@@ -963,23 +978,18 @@
      "plays": 31
     },
     {
-     "band": "Bon Jovi",
-     "song": "Born To Be My Baby",
-     "plays": 31
-    },
-    {
      "band": "Winger",
      "song": "Headed For A Heartbreak",
      "plays": 31
     },
     {
-     "band": "Scorpions",
-     "song": "I'm Leaving You",
+     "band": "Poison",
+     "song": "I Want Action",
      "plays": 31
     },
     {
-     "band": "Great White",
-     "song": "Once Bitten, Twice Shy",
+     "band": "David Lee Roth",
+     "song": "Just Like Paradise",
      "plays": 31
     },
     {
@@ -988,33 +998,38 @@
      "plays": 31
     },
     {
-     "band": "Winger",
-     "song": "Seventeen",
-     "plays": 31
-    },
-    {
      "band": "Ratt",
      "song": "Slip Of The Lip",
      "plays": 31
     },
     {
-     "band": "Cinderella",
-     "song": "Somebody Save Me",
+     "band": "Mr. Big",
+     "song": "Wild World",
+     "plays": 31
+    },
+    {
+     "band": "Night Ranger",
+     "song": "(You Can Still) Rock In America",
      "plays": 31
     },
     {
      "band": "Skid Row",
-     "song": "18 And Life (2026 Remaster)",
+     "song": "18 and Life (2026 Remaster)",
      "plays": 30
     },
     {
-     "band": "Winger",
-     "song": "Can't Get Enuff",
+     "band": "Bon Jovi",
+     "song": "In And Out Of Love",
      "plays": 30
     },
     {
-     "band": "Warrant",
-     "song": "Down Boys",
+     "band": "Great White",
+     "song": "Once Bitten, Twice Shy",
+     "plays": 30
+    },
+    {
+     "band": "Ozzy Osbourne",
+     "song": "Shot In The Dark",
      "plays": 30
     }
    ]
@@ -1025,22 +1040,17 @@
     {
      "band": "Green Day",
      "song": "When I Come Around",
-     "plays": 38
+     "plays": 39
     },
     {
      "band": "Bush",
      "song": "Comedown",
-     "plays": 37
-    },
-    {
-     "band": "Bush",
-     "song": "Everything Zen",
-     "plays": 37
+     "plays": 36
     },
     {
      "band": "Rage Against The Machine",
      "song": "Killing In The Name",
-     "plays": 37
+     "plays": 36
     },
     {
      "band": "Foo Fighters",
@@ -1058,19 +1068,14 @@
      "plays": 35
     },
     {
-     "band": "Smashing Pumpkins",
-     "song": "Bullet With Butterfly Wings",
+     "band": "Bush",
+     "song": "Everything Zen",
      "plays": 35
     },
     {
      "band": "Soundgarden",
      "song": "Fell On Black Days",
-     "plays": 35
-    },
-    {
-     "band": "Smashing Pumpkins",
-     "song": "Zero",
-     "plays": 35
+     "plays": 34
     },
     {
      "band": "Temple Of The Dog",
@@ -1078,38 +1083,33 @@
      "plays": 34
     },
     {
-     "band": "Soundgarden",
-     "song": "The Day I Tried To Live",
-     "plays": 34
+     "band": "Smashing Pumpkins",
+     "song": "Bullet With Butterfly Wings",
+     "plays": 33
     },
     {
-     "band": "Alice In Chains",
-     "song": "Them Bones",
+     "band": "Smashing Pumpkins",
+     "song": "Zero",
      "plays": 33
     },
     {
      "band": "Nirvana",
-     "song": "All Apologies (Unplugged)",
-     "plays": 32
-    },
-    {
-     "band": "Foo Fighters",
-     "song": "My Hero",
-     "plays": 32
-    },
-    {
-     "band": "Stone Temple Pilots",
-     "song": "Plush",
-     "plays": 32
-    },
-    {
-     "band": "Rage Against The Machine",
-     "song": "Sleep Now In The Fire",
+     "song": "All Apologies",
      "plays": 32
     },
     {
      "band": "Soundgarden",
-     "song": "Spoonman",
+     "song": "Blow Up The Outside World",
+     "plays": 32
+    },
+    {
+     "band": "Soundgarden",
+     "song": "The Day I Tried To Live",
+     "plays": 32
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Them Bones",
      "plays": 32
     },
     {
@@ -1118,33 +1118,33 @@
      "plays": 31
     },
     {
+     "band": "Foo Fighters",
+     "song": "Everlong",
+     "plays": 31
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Plush",
+     "plays": 31
+    },
+    {
      "band": "Soundgarden",
-     "song": "Blow Up The Outside World",
+     "song": "Spoonman",
      "plays": 31
     },
     {
      "band": "Red Hot Chili Peppers",
      "song": "Breaking The Girl",
-     "plays": 31
+     "plays": 30
+    },
+    {
+     "band": "Rage Against The Machine",
+     "song": "Bulls On Parade",
+     "plays": 30
     },
     {
      "band": "Red Hot Chili Peppers",
      "song": "Give It Away",
-     "plays": 31
-    },
-    {
-     "band": "Soundgarden",
-     "song": "Outshined",
-     "plays": 31
-    },
-    {
-     "band": "Foo Fighters",
-     "song": "Everlong",
-     "plays": 30
-    },
-    {
-     "band": "Nine Inch Nails",
-     "song": "Hurt",
      "plays": 30
     },
     {
@@ -1153,8 +1153,13 @@
      "plays": 30
     },
     {
-     "band": "Alice In Chains",
-     "song": "Man In The Box",
+     "band": "Foo Fighters",
+     "song": "My Hero",
+     "plays": 30
+    },
+    {
+     "band": "Rage Against The Machine",
+     "song": "Sleep Now In The Fire",
      "plays": 30
     },
     {
@@ -1163,28 +1168,28 @@
      "plays": 30
     },
     {
-     "band": "Red Hot Chili Peppers",
-     "song": "Under The Bridge",
-     "plays": 30
-    },
-    {
-     "band": "Jane's Addiction",
-     "song": "Been Caught Stealing",
-     "plays": 29
-    },
-    {
-     "band": "Rage Against The Machine",
-     "song": "Bulls On Parade",
-     "plays": 29
-    },
-    {
-     "band": "Stone Temple Pilots",
-     "song": "Dancing Days",
-     "plays": 29
-    },
-    {
      "band": "Stone Temple Pilots",
      "song": "Dead & Bloated",
+     "plays": 29
+    },
+    {
+     "band": "Nine Inch Nails",
+     "song": "Hurt",
+     "plays": 29
+    },
+    {
+     "band": "Nirvana",
+     "song": "In Bloom",
+     "plays": 29
+    },
+    {
+     "band": "Alice In Chains",
+     "song": "Man In The Box",
+     "plays": 29
+    },
+    {
+     "band": "Soundgarden",
+     "song": "Outshined",
      "plays": 29
     },
     {
@@ -1193,9 +1198,19 @@
      "plays": 29
     },
     {
+     "band": "Stone Temple Pilots",
+     "song": "Trippin' On A Hole In A Paper Heart",
+     "plays": 29
+    },
+    {
      "band": "Weezer",
      "song": "Undone - The Sweater Song",
      "plays": 29
+    },
+    {
+     "band": "Jane's Addiction",
+     "song": "Been Caught Stealing",
+     "plays": 28
     },
     {
      "band": "The Offspring",
@@ -1204,38 +1219,13 @@
     },
     {
      "band": "Stone Temple Pilots",
-     "song": "Creep",
+     "song": "Dancing Days",
      "plays": 28
     },
     {
-     "band": "Alice In Chains",
-     "song": "Heaven Beside You (Unplugged)",
+     "band": "Red Hot Chili Peppers",
+     "song": "Under The Bridge",
      "plays": 28
-    },
-    {
-     "band": "Nirvana",
-     "song": "In Bloom",
-     "plays": 28
-    },
-    {
-     "band": "Beastie Boys",
-     "song": "Sabotage",
-     "plays": 28
-    },
-    {
-     "band": "Stone Temple Pilots",
-     "song": "Trippin' On A Hole In A Paper Heart",
-     "plays": 28
-    },
-    {
-     "band": "Pearl Jam",
-     "song": "Yellow Ledbetter",
-     "plays": 28
-    },
-    {
-     "band": "Soundgarden",
-     "song": "Black Hole Sun",
-     "plays": 27
     },
     {
      "band": "Weezer",
@@ -1243,18 +1233,18 @@
      "plays": 27
     },
     {
-     "band": "Nirvana",
-     "song": "Dumb",
-     "plays": 27
-    },
-    {
-     "band": "Pearl Jam",
-     "song": "Even Flow",
+     "band": "Alice In Chains",
+     "song": "Got Me Wrong",
      "plays": 27
     },
     {
      "band": "Alice In Chains",
-     "song": "Got Me Wrong (Unplugged)",
+     "song": "Heaven Beside You (Unplugged)",
+     "plays": 27
+    },
+    {
+     "band": "Pearl Jam",
+     "song": "Yellow Ledbetter",
      "plays": 27
     },
     {
@@ -1263,13 +1253,38 @@
      "plays": 26
     },
     {
+     "band": "Pearl Jam",
+     "song": "Alive (Unplugged)",
+     "plays": 26
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Big Empty",
+     "plays": 26
+    },
+    {
+     "band": "Stone Temple Pilots",
+     "song": "Creep",
+     "plays": 26
+    },
+    {
      "band": "Nirvana",
-     "song": "About A Girl",
+     "song": "Dumb",
      "plays": 26
     },
     {
      "band": "Pearl Jam",
-     "song": "Better Man",
+     "song": "Even Flow",
+     "plays": 26
+    },
+    {
+     "band": "Nirvana",
+     "song": "Rape Me",
+     "plays": 26
+    },
+    {
+     "band": "Beastie Boys",
+     "song": "Sabotage",
      "plays": 26
     }
    ]
@@ -1280,36 +1295,41 @@
     {
      "band": "Deadlands",
      "song": "Savior",
-     "plays": 195
+     "plays": 199
     },
     {
      "band": "Overgrown",
      "song": "Waiting Room",
-     "plays": 195
+     "plays": 198
     },
     {
      "band": "Sleep Theory",
      "song": "Giving In",
-     "plays": 161
+     "plays": 159
     },
     {
      "band": "From Ashes to New",
      "song": "After Death",
-     "plays": 157
+     "plays": 155
+    },
+    {
+     "band": "Three Days Grace",
+     "song": "Dominate",
+     "plays": 155
     },
     {
      "band": "Ninth Key",
      "song": "HAPPY FEELS LIKE",
-     "plays": 156
+     "plays": 155
     },
     {
      "band": "The Funeral Portrait",
      "song": "My Future Prediction",
-     "plays": 155
+     "plays": 154
     },
     {
-     "band": "In This Moment, Dayseeker",
-     "song": "I Want To Believe",
+     "band": "Dayseeker",
+     "song": "Shapeshift",
      "plays": 154
     },
     {
@@ -1318,19 +1338,14 @@
      "plays": 153
     },
     {
+     "band": "In This Moment, Dayseeker",
+     "song": "I Want To Believe",
+     "plays": 153
+    },
+    {
      "band": "Imminence",
      "song": "Crestfallen",
-     "plays": 153
-    },
-    {
-     "band": "Three Days Grace",
-     "song": "Dominate",
-     "plays": 153
-    },
-    {
-     "band": "Dayseeker",
-     "song": "Shapeshift",
-     "plays": 152
+     "plays": 150
     },
     {
      "band": "Architects",
@@ -1340,27 +1355,22 @@
     {
      "band": "Staind",
      "song": "Ghosts",
-     "plays": 128
-    },
-    {
-     "band": "Scatterbrain",
-     "song": "HERE WE GO AGAIN",
-     "plays": 119
+     "plays": 129
     },
     {
      "band": "Never Obey Again",
      "song": "Coming Undone",
-     "plays": 115
+     "plays": 121
+    },
+    {
+     "band": "Scatterbrain",
+     "song": "HERE WE GO AGAIN",
+     "plays": 114
     },
     {
      "band": "Lakeview, The Ghost Inside",
      "song": "Kill Me First",
-     "plays": 105
-    },
-    {
-     "band": "Black Veil Brides, Lilith Czar",
-     "song": "Cut",
-     "plays": 103
+     "plays": 106
     },
     {
      "band": "Outlier",
@@ -1368,24 +1378,29 @@
      "plays": 103
     },
     {
-     "band": "If Not For Me, Wind Walkers",
-     "song": "Lie Awake",
+     "band": "Black Veil Brides, Lilith Czar",
+     "song": "Cut",
      "plays": 100
     },
     {
      "band": "Autumn Kings",
      "song": "Only Human",
-     "plays": 97
+     "plays": 99
     },
     {
      "band": "Nevertel",
      "song": "Last Breath",
-     "plays": 93
+     "plays": 96
+    },
+    {
+     "band": "If Not For Me, Wind Walkers",
+     "song": "Lie Awake",
+     "plays": 96
     },
     {
      "band": "Catch Your Breath",
      "song": "Red Alert",
-     "plays": 93
+     "plays": 94
     },
     {
      "band": "Evanescence",
@@ -1395,7 +1410,7 @@
     {
      "band": "Bullet For My Valentine",
      "song": "Social Apocalypse",
-     "plays": 89
+     "plays": 90
     },
     {
      "band": "Motionless In White, Skylar Grey",
@@ -1405,12 +1420,17 @@
     {
      "band": "Wage War",
      "song": "Blindfold",
-     "plays": 81
+     "plays": 82
     },
     {
      "band": "Motionless In White",
      "song": "Afraid Of The Dark",
-     "plays": 78
+     "plays": 79
+    },
+    {
+     "band": "Ice Nine Kills, Mckenna Grace",
+     "song": "Twisting The Knife",
+     "plays": 75
     },
     {
      "band": "Breaking Benjamin",
@@ -1423,28 +1443,33 @@
      "plays": 73
     },
     {
-     "band": "Ice Nine Kills, Mckenna Grace",
-     "song": "Twisting The Knife",
-     "plays": 72
+     "band": "Point North",
+     "song": "DEATHTRAP",
+     "plays": 71
     },
     {
-     "band": "Starset",
-     "song": "a n n 1 h 1 l a t 1 0 n",
+     "band": "Nathyn",
+     "song": "Down",
+     "plays": 71
+    },
+    {
+     "band": "Added Color",
+     "song": "Dust",
+     "plays": 71
+    },
+    {
+     "band": "Nickelback",
+     "song": "Lift Somebody Up",
+     "plays": 71
+    },
+    {
+     "band": "Heartline",
+     "song": "Seeing Double",
      "plays": 71
     },
     {
      "band": "Ninth Key",
      "song": "NO PLACE LIKE HOME",
-     "plays": 71
-    },
-    {
-     "band": "Ice Nine Kills",
-     "song": "Play Dead",
-     "plays": 71
-    },
-    {
-     "band": "Slash, Myles Kennedy & The Conspirators",
-     "song": "Flying Blind",
      "plays": 70
     },
     {
@@ -1453,18 +1478,8 @@
      "plays": 70
     },
     {
-     "band": "Heartline",
-     "song": "Seeing Double",
-     "plays": 70
-    },
-    {
-     "band": "Point North",
-     "song": "DEATHTRAP",
-     "plays": 69
-    },
-    {
-     "band": "Nickelback",
-     "song": "Lift Somebody Up",
+     "band": "Starset",
+     "song": "a n n 1 h 1 l a t 1 0 n",
      "plays": 69
     },
     {
@@ -1478,24 +1493,19 @@
      "plays": 69
     },
     {
-     "band": "Nathyn",
-     "song": "Down",
-     "plays": 68
-    },
-    {
-     "band": "Added Color",
-     "song": "Dust",
+     "band": "Slash, Myles Kennedy & The Conspirators",
+     "song": "Flying Blind",
      "plays": 68
     },
     {
      "band": "PRESIDENT",
      "song": "Sleepwalker",
-     "plays": 68
+     "plays": 67
     },
     {
      "band": "Rain City Drive",
      "song": "Slither",
-     "plays": 68
+     "plays": 67
     },
     {
      "band": "Kami Kehoe",
@@ -1510,7 +1520,12 @@
     {
      "band": "Chad Gray",
      "song": "Beautiful",
-     "plays": 64
+     "plays": 65
+    },
+    {
+     "band": "Ice Nine Kills",
+     "song": "Play Dead",
+     "plays": 65
     },
     {
      "band": "Trivium",
@@ -1518,14 +1533,14 @@
      "plays": 64
     },
     {
-     "band": "Ninth Key",
-     "song": "DARK TIME SUNSHINE",
-     "plays": 61
+     "band": "Evans Blue",
+     "song": "Speak",
+     "plays": 63
     },
     {
      "band": "From Ashes to New",
      "song": "Die For You",
-     "plays": 61
+     "plays": 62
     }
    ]
   }
@@ -1544,6 +1559,7 @@
   "accept|princessofthedawn",
   "accept|rollinthunder",
   "accept|teutonicterror",
+  "aetherrealm|getfukt",
   "aftertheburial|awolfamongstravens",
   "aftertheburial|beholdthecrown",
   "aftertheburial|berzerker",
@@ -1608,6 +1624,7 @@
   "angelusapatrida|youarenext",
   "annihilator|alisonhell",
   "annihilator|armedtotheteeth",
+  "anthrax|caughtinamosh",
   "anthrax|gotthetime",
   "anthrax|indians",
   "anthrax|itsforthekids",
@@ -1640,6 +1657,7 @@
   "atthegates|indarkdistortion",
   "atthegates|slaughterofthesoul",
   "atthegates|underaserpentsun",
+  "augustburnsred|composure",
   "baest|genesis",
   "baest|necrosapiens",
   "battlecross|notyourslave",
@@ -1670,6 +1688,7 @@
   "blacksabbath|turnupthenight",
   "blacksabbath|voodoo",
   "blacksabbath|warpigs",
+  "blacksabbath|waspbehindthewallofsleepbassicallynib",
   "blacksabbath|wishingwell",
   "blackspikes|dulkes",
   "blackspikes|mara",
@@ -1701,7 +1720,12 @@
   "bringmethehorizon|shadowmoses",
   "bringmethehorizon|sleepwalking",
   "bringmethehorizon|throne",
+  "bulletformyvalentine|allthesethingsihaterevolvearoundme",
+  "bulletformyvalentine|handofblood",
+  "bulletformyvalentine|hitthefloor",
   "bulletformyvalentine|idonttrusttomorrow",
+  "bulletformyvalentine|tearsdontfall",
+  "bulletformyvalentine|yourbetrayal",
   "burneternal|woundsivemade",
   "calvalouise|aimless",
   "calvalouise|chains",
@@ -1743,6 +1767,10 @@
   "chainedsaint|neanderthal",
   "chainedsaint|strongerthanstoneblindside",
   "chainedsaint|uncrowned",
+  "childrenofbodom|areyoudeadyet",
+  "childrenofbodom|downfall",
+  "childrenofbodom|everytimeidie",
+  "childrenofbodom|trashedlostandstrungout",
   "chronosphere|brutaldecay",
   "chronosphere|hypnosis",
   "chronosphere|killingmysins",
@@ -1763,13 +1791,39 @@
   "coroner|crisiumbound",
   "coroner|renewal",
   "coroner|sacrificiallamb",
+  "corrosionofconformity|13angels",
+  "corrosionofconformity|albatross",
+  "corrosionofconformity|baadman",
   "corrosionofconformity|cleanmywounds",
+  "corrosionofconformity|redemptioncity",
+  "corrosionofconformity|votewithabullet",
   "corrosionofconformity|wishbonesometomorrow",
   "cradleoffilth|bettertoreigninhell",
+  "cradleoffilth|hallowedbethyname",
+  "cradleoffilth|nymphetaminejezebeldevafix",
+  "cradleoffilth|temptation",
+  "cradleoffilth|thedeathoflove",
+  "crisix|brutalgadget",
   "crisix|criticalmass",
+  "crisix|fastmusic",
+  "crisix|gmmthegretmetalmotherfucker",
+  "crisix|macarenamosh",
+  "crisix|ultrathrash",
+  "cromags|fromthegrave",
+  "cromags|hardtimes",
+  "cromags|wegottaknow",
   "cromags|wiredforchaos",
+  "cromags|worldpeace",
+  "crowquill|bloodonmyhands",
+  "crowquill|comatosegagorder",
+  "crowquill|everythingineedtoknow",
+  "crowquill|flatliner",
   "crowquill|fused",
+  "crowquill|leadsmile",
+  "crucifyce|extinction",
   "crucifyce|freedomisgone",
+  "crucifyce|ondeestamos",
+  "crucifyce|whatlifeis2023",
   "crypta|agentsofchaos",
   "crypta|aportraitofdecay",
   "crypta|bloodstainedheritage",
@@ -1784,9 +1838,9 @@
   "crypta|theothersideofanger",
   "crypta|theoutsider",
   "crypta|trialoftraitors",
+  "cryptopsytopic|facelessunknown",
   "cryptopsy|angelskingarden",
   "cryptopsy|coldhatewarmblood",
-  "cryptopsy|facelessunknown",
   "cryptopsy|fearhisdispleasure",
   "cryptopsy|flayedtheswine",
   "cryptopsy|foolslastacclaim",
@@ -1807,8 +1861,16 @@
   "cryptopsy|thenimisadoration",
   "cryptopsy|twopoundtorch",
   "cryptopsy|webleed",
+  "cryptosis|ascending",
   "cryptosis|deathtechnology",
+  "cryptosis|facelessmatter",
+  "cryptosis|reignofinfinite",
+  "cryptosis|statichorizon",
+  "darkesthour|convalescence",
+  "darkesthour|demons",
   "darkesthour|sufferdivine",
+  "darkesthour|warrior",
+  "darkesthour|withathousandwordstosaybutone",
   "deathangel|aroomwithaview",
   "deathangel|bored",
   "deathangel|cultoftheused",
@@ -1827,6 +1889,7 @@
   "death|voiceofthesoul",
   "death|withoutjudgement",
   "death|zombieritual",
+  "decapitatedtopic|nihilityantihumanmanifesto",
   "decapitated|day69",
   "decapitated|deathvaluation",
   "decapitated|earthscar",
@@ -1835,11 +1898,15 @@
   "decapitated|homosum",
   "decapitated|instinct",
   "decapitated|killthecult",
-  "decapitated|nihilityantihumanmanifesto",
   "decapitated|spheresofmadness",
   "decapitated|veins",
   "decessus|darkflames",
+  "decessus|dyinghopeblossoms",
+  "deftones|bequietanddrivefaraway",
+  "deftones|changeinthehouseofflies",
   "deftones|myownsummershoveit",
+  "deftones|risk",
+  "deftones|sextape",
   "designingcreation|thekid",
   "destrage|aboutthat",
   "destrage|acommercialbreakthatlastsforever",
@@ -1927,11 +1994,11 @@
   "enforced|nationoffear",
   "enforced|retaliation",
   "enforced|warremains",
+  "entheostopic|goldencrown",
   "entheos|absolutezero",
   "entheos|anendtoeverything",
   "entheos|badchemicals",
   "entheos|emptyontheinside",
-  "entheos|goldencrown",
   "entheos|hellisapartofme",
   "entheos|mindalone",
   "entheos|perpetualmiscalculations",
@@ -2033,10 +2100,11 @@
   "fearfactory|replica",
   "fearfactory|roboticist",
   "firstfragment|gula",
+  "fitforaking|thepriceofagony",
+  "fkutopic|theyare237",
   "fku|1981",
   "fku|screambloodymosher",
   "fku|thepitandtheposer",
-  "fku|theyare237",
   "flotsamandjetsam|burnthesky",
   "flotsamandjetsam|doomsdayforthedeceiver",
   "flotsamandjetsam|dreamsofdeath",
@@ -2051,8 +2119,10 @@
   "forbidden|burningthelungsofearth",
   "forbidden|chaliceofblood",
   "forbidden|psyclops",
+  "forbidden|singlepointfailure",
   "forbidden|througheyesofglass",
   "forbidden|twistedintoform",
+  "fortoday|fightthesilence",
   "fulci|maniacunleashed",
   "funeraldancer|noescape",
   "funeraldancer|slaugh",
@@ -2074,6 +2144,7 @@
   "gojira|satanisalawyer",
   "gojira|silvera",
   "gojira|stranded",
+  "gojira|theartofdying",
   "gojira|thefall",
   "gojira|toxicgarbageisland",
   "gojira|vacuity",
@@ -2087,7 +2158,6 @@
   "harlott|void",
   "hatebreed|decisionsbecomedestinies",
   "hatebreed|fatalparadox",
-  "hatebreed|makethedemonsobey",
   "hatebreed|thecarrionchoir",
   "havok|fifthgenerationwarfare",
   "havok|givemelibertyorgivemedeath",
@@ -2110,6 +2180,8 @@
   "inception|transmutedintogold",
   "inception|visionsofanempire",
   "inflames|cloudconnected",
+  "inflames|iamabove",
+  "inflames|onlyfortheweak",
   "ingested|sovereign",
   "ingested|transcendenceofgods",
   "ironmaiden|22acaciaavenue",
@@ -2117,6 +2189,7 @@
   "ironmaiden|aceshigh",
   "ironmaiden|childrenofthedamned",
   "ironmaiden|diewithyourbootson",
+  "ironmaiden|fearofthedark",
   "ironmaiden|gangland",
   "ironmaiden|hallowedbethyname",
   "ironmaiden|invaders",
@@ -2240,6 +2313,7 @@
   "judaspriest|theripper",
   "judaspriest|thesentinel",
   "judaspriest|theserpentandtheking",
+  "judaspriest|turbolover",
   "judaspriest|victimofchanges",
   "judaspriest|youvegotanotherthingcomin",
   "justifications|urgetokill",
@@ -2248,12 +2322,17 @@
   "kerryking|residue",
   "kerryking|toxic",
   "khemmis|gildedchambers",
+  "killswitchengage|holydiver",
+  "killswitchengage|mycurse",
+  "killswitchengage|theendofheartache",
+  "killswitchengage|thisfire",
   "kittie|spitxxv",
   "konvent|exorcise",
   "konvent|firesky",
   "konvent|pipedreams",
   "konvent|puritanmasochism",
   "konvent|scorning",
+  "kreator|enemyofgod",
   "kreator|hailtothehordes",
   "kreator|peopleofthelie",
   "kreator|phantomantichrist",
@@ -2298,6 +2377,7 @@
   "lazarusad|theultimatesacrifice",
   "lazarusad|whoireallyam",
   "lefttosuffer|gunintheduffelbag",
+  "lexlegion|sleepeternally",
   "lowestcreature|hymnsofdeath",
   "lowestcreature|reapersfool",
   "lowestcreature|sacrilegiouspain",
@@ -2341,6 +2421,7 @@
   "megadeth|killtheking",
   "megadeth|lettherebeshred",
   "megadeth|lucretia",
+  "megadeth|madetokill",
   "megadeth|mechanix",
   "megadeth|paranoid",
   "megadeth|peacesells",
@@ -2363,6 +2444,7 @@
   "megadeth|wellbeback",
   "melvins|honeybucket",
   "memoriam|marchoftime",
+  "mentalcruelty|raisetheravenbanner",
   "mentalcruelty|rideofthevalkyries",
   "meshuggah|armiesofthepreposterous",
   "meshuggah|bleed",
@@ -2458,7 +2540,7 @@
   "necrot|shadowsandlight",
   "necrot|theblade",
   "necrot|yourhell",
-  "nervosa|30seconds",
+  "nervosatopic|30seconds",
   "nervosa|beastofburden",
   "nervosa|behindthewall",
   "nervosa|death",
@@ -2474,11 +2556,11 @@
   "nile|theoxfordhandbookofsavagegenocidalwarfare",
   "nocure|slowlyturningblue",
   "nothingface|villains",
+  "nuclearremainstopic|disintegratedinmisery",
   "nuclearremains|artificialeuphoricenslavement",
   "nuclearremains|cerebraldeterioration",
   "nuclearremains|consumedbyash",
   "nuclearremains|dawnofeternalsuffering",
-  "nuclearremains|disintegratedinmisery",
   "nuclearremains|genesisofsingularity",
   "nuclearremains|horrificdecapitation",
   "nuclearremains|omnipotentcarnage",
@@ -2506,7 +2588,7 @@
   "otep|smashthecontrolmachine",
   "otep|warhead",
   "otep|zero",
-  "overgrown|waitingroom",
+  "overgrowntopic|waitingroom",
   "overkill|elimination",
   "overkill|hellofromthegutter",
   "overkill|meangreenkillingmachine",
@@ -2514,6 +2596,7 @@
   "overkill|scorched",
   "overtenemy|atdawntheysleep",
   "ozzyosbourne|crazytrain",
+  "ozzyosbourne|dreamer",
   "ozzyosbourne|flyinghighagain",
   "ozzyosbourne|idontknow",
   "ozzyosbourne|mamaimcominghome",
@@ -2554,7 +2637,6 @@
   "pantera|cemeterygates",
   "pantera|cowboysfromhell",
   "pantera|domination",
-  "pantera|floods",
   "pantera|imbroken",
   "pantera|mouthforwar",
   "pantera|revolutionismyname",
@@ -2631,6 +2713,7 @@
   "psycroptic|cold",
   "psycroptic|immortalarmyofone",
   "publicenemy|bringthanoize",
+  "releasetopic|makethedemonsobey",
   "revocation|acrossforestsandfjords",
   "revocation|adebtowedtothegrave",
   "revocation|ageofiniquity",
@@ -2674,9 +2757,10 @@
   "riot|swordsandtequila",
   "ronniejamesdio|dreamon",
   "ronniejamesdio|godrestyemerrygentlemen",
+  "sablehills|godforsaken",
   "sanctuary|notoftheliving",
+  "savagelandstopic|armyofthetrees",
   "savagelands|addicted",
-  "savagelands|armyofthetrees",
   "savagelands|betterman",
   "savagelands|blackrockheart",
   "savagelands|blindarchitects",
@@ -2718,6 +2802,8 @@
   "slipknot|duality",
   "slipknot|gematriathekillingname",
   "slipknot|leftbehind",
+  "slipknot|psychosocial",
+  "slipknot|thedevilini",
   "spiritbox|circlewithme",
   "spiritbox|holyroller",
   "spiritworld|waitingonthereaper",
@@ -2806,11 +2892,11 @@
   "thezenithpassage|theaxiomoferror",
   "thrown|split",
   "tornadic|brights",
+  "triviumtopic|inwaves",
   "trivium|amongsttheshadowsandthestones",
   "trivium|crowninthegrave",
   "trivium|deadinsideofme",
   "trivium|dyinginyourarms",
-  "trivium|inwaves",
   "trivium|masterofpuppets",
   "trivium|pullharderonthestringsofyourmartyr",
   "trivium|strife",
@@ -2855,11 +2941,11 @@
   "veilofmaya|phoenix",
   "vendetta|hate",
   "venom|countessbathory",
+  "violencetopic|phobophobia",
   "violence|callinginthecoroner",
   "violence|eternalnightmare",
   "violence|gatonegro",
   "violence|killoncommand",
-  "violence|phobophobia",
   "violence|serialkiller",
   "visionofdisorder|imprint",
   "vomitory|erasedinred",
