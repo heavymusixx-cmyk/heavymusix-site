@@ -2,6 +2,18 @@
 "_about": "Rock tour dates for the rock side only (Heavy, Dec 28, 2026: 'Rock should also include the big arenas and stuff for the Rock bands'): arenas, stadiums, amphitheaters, clubs, Sphere. Same shape and rule as show/world_shows.json: two sources each, ok true, never guessed. The metal side never reads this file.",
 "shows": [
 {
+"d": "2027-01-14",
+"bands": "Night Ranger",
+"venue": "Keswick Theatre",
+"city": "Glenside, PA",
+"src": [
+"https://www.keswicktheatre.com/events/detail/1599574",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
+],
+"ok": true,
+"age": "All ages"
+},
+{
 "d": "2027-01-15",
 "bands": "Rush",
 "venue": "Movistar Arena",
@@ -13,6 +25,28 @@
 "ok": true
 },
 {
+"d": "2027-01-15",
+"bands": "Kansas",
+"venue": "Chumash Casino Resort",
+"city": "Santa Ynez, CA",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-15",
+"bands": "Night Ranger",
+"venue": "Sherman Theater",
+"city": "Stroudsburg, PA",
+"src": [
+"https://discovernepa.com/event/night-ranger/",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-01-16",
 "bands": "Five Finger Death Punch",
 "venue": "AO Arena",
@@ -20,6 +54,17 @@
 "src": [
 "https://themusicuniverse.com/five-finger-death-punch-expands-2027-european-tour/",
 "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-16",
+"bands": "Kansas",
+"venue": "Penn & Teller Theater",
+"city": "Las Vegas, NV",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -90,6 +135,28 @@
 "ok": true
 },
 {
+"d": "2027-01-22",
+"bands": "Kansas",
+"venue": "Emerald Queen Casino",
+"city": "Tacoma, WA",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-22",
+"bands": "Night Ranger",
+"venue": "Seminole Casino Hotel Immokalee",
+"city": "Immokalee, FL",
+"src": [
+"https://www.livenation.com/artist/K8vZ91712O0/night-ranger-events",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-01-23",
 "bands": "Five Finger Death Punch",
 "venue": "The O2",
@@ -97,6 +164,28 @@
 "src": [
 "https://themusicuniverse.com/five-finger-death-punch-expands-2027-european-tour/",
 "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-23",
+"bands": "Kansas",
+"venue": "Spokane Live",
+"city": "Airway Heights, WA",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-23",
+"bands": "Night Ranger",
+"venue": "Seminole Brighton Bay Hotel & Casino",
+"city": "Okeechobee, FL",
+"src": [
+"https://www.livenation.com/artist/K8vZ91712O0/night-ranger-events",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -156,6 +245,16 @@
 "ok": true
 },
 {
+"d": "2027-01-29",
+"bands": "Kansas",
+"venue": "Family Gras",
+"city": "Metairie, LA",
+"src": [
+"https://kansasband.com/tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-01-30",
 "bands": "Rush",
 "venue": "Estádio Nilton Santos (Engenhão)",
@@ -174,6 +273,17 @@
 "src": [
 "https://themusicuniverse.com/five-finger-death-punch-expands-2027-european-tour/",
 "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-01-31",
+"bands": "Kansas",
+"venue": "Saenger Theatre",
+"city": "Pensacola, FL",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -255,6 +365,17 @@
 "ok": true
 },
 {
+"d": "2027-02-04",
+"bands": "Kansas",
+"venue": "Hard Rock Live",
+"city": "Tulsa, OK",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-02-05",
 "bands": "Greta Van Fleet",
 "venue": "Benchmark International Arena",
@@ -273,6 +394,17 @@
 "src": [
 "https://ultimateclassicrock.com/deep-purple-tour-dates-2027/",
 "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates"
+],
+"ok": true
+},
+{
+"d": "2027-02-05",
+"bands": "Kansas",
+"venue": "Riverwind Casino",
+"city": "Norman, OK",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -306,6 +438,17 @@
 "src": [
 "https://ultimateclassicrock.com/deep-purple-tour-dates-2027/",
 "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates"
+],
+"ok": true
+},
+{
+"d": "2027-02-06",
+"bands": "Kansas",
+"venue": "7 Clans First Council Casino Hotel",
+"city": "Newkirk, OK",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -475,6 +618,28 @@
 "ok": true
 },
 {
+"d": "2027-02-12",
+"bands": "Kansas",
+"venue": "Hard Rock Live",
+"city": "Orlando, FL",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-02-12",
+"bands": "Night Ranger",
+"venue": "The Parker",
+"city": "Fort Lauderdale, FL",
+"src": [
+"https://www.livenation.com/artist/K8vZ91712O0/night-ranger-events",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-02-13",
 "bands": "Greta Van Fleet",
 "venue": "CHI Health Center",
@@ -493,6 +658,17 @@
 "src": [
 "https://loudwire.com/nickelback-2027-world-tour-dates/",
 "https://consequence.net/2026/10/nickelback-2027-world-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-02-13",
+"bands": "Kansas",
+"venue": "Seminole Casino Hotel Immokalee",
+"city": "Immokalee, FL",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -684,6 +860,17 @@
 "ok": true
 },
 {
+"d": "2027-02-19",
+"bands": "Kansas",
+"venue": "Hard Rock Live Rockford",
+"city": "Rockford, IL",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-02-20",
 "bands": "Five Finger Death Punch",
 "venue": "Avicii Arena",
@@ -724,6 +911,17 @@
 "src": [
 "https://blabbermouth.net/news/breaking-benjamin-announces-2027-tour-dates-with-starset-p-o-d-and-filter",
 "https://loudwire.com/breaking-benjamin-2027-us-tour-starset-pod-filter/"
+],
+"ok": true
+},
+{
+"d": "2027-02-20",
+"bands": "Kansas",
+"venue": "Hard Rock Casino Northern Indiana",
+"city": "Gary, IN",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
 ],
 "ok": true
 },
@@ -893,6 +1091,28 @@
 "ok": true
 },
 {
+"d": "2027-02-26",
+"bands": "Kansas",
+"venue": "Shooting Star Casino",
+"city": "Mahnomen, MN",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-02-26",
+"bands": "Night Ranger",
+"venue": "IP Casino Resort & Spa",
+"city": "Biloxi, MS",
+"src": [
+"https://www.livenation.com/artist/K8vZ91712O0/night-ranger-events",
+"https://ultimateclassicrock.com/night-ranger-new-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-02-27",
 "bands": "Bon Jovi",
 "venue": "Tokyo Dome",
@@ -981,6 +1201,17 @@
 "ok": true
 },
 {
+"d": "2027-02-28",
+"bands": "Kansas",
+"venue": "DECC Symphony Hall",
+"city": "Duluth, MN",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
 "d": "2027-03-02",
 "bands": "Blue Öyster Cult, Uriah Heep",
 "venue": "Paramount Theatre",
@@ -1043,6 +1274,17 @@
 "src": [
 "https://blabbermouth.net/news/breaking-benjamin-announces-2027-tour-dates-with-starset-p-o-d-and-filter",
 "https://loudwire.com/breaking-benjamin-2027-us-tour-starset-pod-filter/"
+],
+"ok": true
+},
+{
+"d": "2027-03-02",
+"bands": "The Funeral Portrait",
+"venue": "The Orange Peel",
+"city": "Asheville, NC",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -1135,6 +1377,17 @@
 "ok": true
 },
 {
+"d": "2027-03-04",
+"bands": "The Funeral Portrait",
+"venue": "The Underground",
+"city": "Charlotte, NC",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-03-05",
 "bands": "Blue Öyster Cult, Uriah Heep",
 "venue": "Coronado Performing Arts Center",
@@ -1208,6 +1461,17 @@
 "src": [
 "https://blabbermouth.net/news/breaking-benjamin-announces-2027-tour-dates-with-starset-p-o-d-and-filter",
 "https://loudwire.com/breaking-benjamin-2027-us-tour-starset-pod-filter/"
+],
+"ok": true
+},
+{
+"d": "2027-03-05",
+"bands": "The Funeral Portrait",
+"venue": "Baltimore Soundstage",
+"city": "Baltimore, MD",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -1300,6 +1564,28 @@
 "ok": true
 },
 {
+"d": "2027-03-06",
+"bands": "The Funeral Portrait",
+"venue": "Archer Music Hall",
+"city": "Allentown, PA",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-06",
+"bands": "Stone Temple Pilots",
+"venue": "Adelaide Entertainment Centre (Lookout)",
+"city": "Adelaide, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
 "d": "2027-03-07",
 "bands": "Blue Öyster Cult, Uriah Heep",
 "venue": "Brown County Music Center",
@@ -1351,6 +1637,28 @@
 "src": [
 "https://www.ticketnews.com/2026/12/avenged-sevenfold-2027-latin-america-tour/",
 "https://www.diarioextra.com/noticia/avenged-sevenfold-debutara-en-costa-rica/"
+],
+"ok": true
+},
+{
+"d": "2027-03-07",
+"bands": "The Funeral Portrait",
+"venue": "Irving Plaza",
+"city": "New York, NY",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-07",
+"bands": "Stone Temple Pilots",
+"venue": "Bendigo Racecourse (Lookout)",
+"city": "Bendigo, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
 ],
 "ok": true
 },
@@ -1465,6 +1773,17 @@
 "ok": true
 },
 {
+"d": "2027-03-09",
+"bands": "The Funeral Portrait",
+"venue": "Toad's Place",
+"city": "New Haven, CT",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-03-10",
 "bands": "Greta Van Fleet",
 "venue": "Xfinity Mobile Arena",
@@ -1509,6 +1828,28 @@
 "ok": true
 },
 {
+"d": "2027-03-10",
+"bands": "The Funeral Portrait",
+"venue": "The Stone Pony",
+"city": "Asbury Park, NJ",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-10",
+"bands": "Stone Temple Pilots",
+"venue": "AIS Arena (Lookout)",
+"city": "Canberra, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
 "d": "2027-03-11",
 "bands": "Bon Jovi",
 "venue": "Accor Stadium",
@@ -1538,6 +1879,28 @@
 "src": [
 "https://www.ticketnews.com/2026/12/avenged-sevenfold-2027-latin-america-tour/",
 "https://www.musictimes.com/articles/113446/20261201/avenged-sevenfold-announces-march-2027-latin-american-dates-including-first-visits.htm"
+],
+"ok": true
+},
+{
+"d": "2027-03-11",
+"bands": "The Funeral Portrait",
+"venue": "Paradise Rock Club",
+"city": "Boston, MA",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-11",
+"bands": "Stone Temple Pilots",
+"venue": "Rod Laver Arena (Lookout)",
+"city": "Melbourne, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
 ],
 "ok": true
 },
@@ -1630,6 +1993,17 @@
 "ok": true
 },
 {
+"d": "2027-03-12",
+"bands": "The Funeral Portrait",
+"venue": "Aura",
+"city": "Portland, ME",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-03-13",
 "bands": "Def Leppard",
 "venue": "Prudential Center",
@@ -1696,6 +2070,28 @@
 "ok": true
 },
 {
+"d": "2027-03-13",
+"bands": "Stone Temple Pilots",
+"venue": "Mornington Racecourse (Lookout)",
+"city": "Mornington, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
+"d": "2027-03-14",
+"bands": "The Funeral Portrait",
+"venue": "Théâtre Beanfield",
+"city": "Montreal, QC",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-03-15",
 "bands": "Greta Van Fleet",
 "venue": "Dickies Arena",
@@ -1703,6 +2099,17 @@
 "src": [
 "https://noflashneeded.com/greta-van-fleet-into-the-beginning/",
 "https://toursetlist.com/greta-van-fleet-announce-2027-north-american-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-03-15",
+"bands": "The Funeral Portrait",
+"venue": "The Opera House",
+"city": "Toronto, ON",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -1773,6 +2180,28 @@
 "ok": true
 },
 {
+"d": "2027-03-17",
+"bands": "The Funeral Portrait",
+"venue": "Roxian Theatre",
+"city": "McKees Rocks, PA",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-17",
+"bands": "Stone Temple Pilots",
+"venue": "WIN Entertainment Centre (Lookout)",
+"city": "Wollongong, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
 "d": "2027-03-18",
 "bands": "Rush",
 "venue": "The O2",
@@ -1791,6 +2220,28 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
 "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-03-18",
+"bands": "The Funeral Portrait",
+"venue": "Saint Andrew's Hall",
+"city": "Detroit, MI",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-18",
+"bands": "Stone Temple Pilots",
+"venue": "Afterpay Arena (Lookout)",
+"city": "Sydney, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
 ],
 "ok": true
 },
@@ -1835,6 +2286,27 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
 "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-03-19",
+"bands": "Kansas",
+"venue": "Paramount Theater",
+"city": "Charlottesville, VA",
+"src": [
+"https://kansasband.com/tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-19",
+"bands": "The Funeral Portrait",
+"venue": "Bogart's",
+"city": "Cincinnati, OH",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -1905,6 +2377,28 @@
 "ok": true
 },
 {
+"d": "2027-03-20",
+"bands": "Kansas",
+"venue": "Rivers Casino Portsmouth",
+"city": "Portsmouth, VA",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://ultimateclassicrock.com/kansas-new-concert-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-03-20",
+"bands": "Stone Temple Pilots",
+"venue": "Roche Estate (Lookout)",
+"city": "Hunter Valley, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
 "d": "2027-03-21",
 "bands": "Def Leppard",
 "venue": "Capital One Arena",
@@ -1923,6 +2417,28 @@
 "src": [
 "https://loudwire.com/nickelback-2027-world-tour-dates/",
 "https://consequence.net/2026/10/nickelback-2027-world-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-03-21",
+"bands": "The Funeral Portrait",
+"venue": "Elevation",
+"city": "Grand Rapids, MI",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-21",
+"bands": "Stone Temple Pilots",
+"venue": "Kurrawa Park (Lookout)",
+"city": "Broadbeach, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
 ],
 "ok": true
 },
@@ -1956,6 +2472,17 @@
 "src": [
 "https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
 "https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-03-23",
+"bands": "The Funeral Portrait",
+"venue": "House of Blues Chicago",
+"city": "Chicago, IL",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -2026,6 +2553,28 @@
 "ok": true
 },
 {
+"d": "2027-03-24",
+"bands": "The Funeral Portrait",
+"venue": "Varsity Theater",
+"city": "Minneapolis, MN",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-24",
+"bands": "Stone Temple Pilots",
+"venue": "Brisbane Entertainment Centre (Lookout)",
+"city": "Brisbane, Australia",
+"src": [
+"https://heavymag.com.au/lookout-returns-in-2027-with-live-stone-temple-pilots-and-4-non-blondes/",
+"https://musicfeeds.com.au/?p=575176"
+],
+"ok": true
+},
+{
 "d": "2027-03-25",
 "bands": "Def Leppard",
 "venue": "United Center",
@@ -2055,6 +2604,17 @@
 "src": [
 "https://ultimateclassicrock.com/zz-top-tour-dates-2027/",
 "https://themusicuniverse.com/zz-top-plots-2027-the-hot-one-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-03-25",
+"bands": "The Funeral Portrait",
+"venue": "Turner Hall Ballroom",
+"city": "Milwaukee, WI",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -2176,6 +2736,28 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
 "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-03-27",
+"bands": "The Funeral Portrait",
+"venue": "Mercury Ballroom",
+"city": "Louisville, KY",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-03-28",
+"bands": "The Funeral Portrait",
+"venue": "Brooklyn Bowl Nashville",
+"city": "Nashville, TN",
+"src": [
+"https://blabbermouth.net/news/the-funeral-portrait-announces-2027-a-hex-on-the-nation-tour",
+"https://www.ticketnews.com/2026/11/the-funeral-portrait-2027-tour-dates/"
 ],
 "ok": true
 },
@@ -2345,6 +2927,28 @@
 "ok": true
 },
 {
+"d": "2027-04-02",
+"bands": "Slash",
+"venue": "Teatro Caupolicán",
+"city": "Santiago, Chile",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-02",
+"bands": "Skillet",
+"venue": "Kodak Center",
+"city": "Rochester, NY",
+"src": [
+"https://www.livenation.com/event/k7vGF_b5-IN6g/skillet-after-the-storm-tour-with-pop-evil-and-autumn-kings",
+"https://themusicuniverse.com/skillet-reveals-spring-2027-tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-04-03",
 "bands": "Mötley Crüe",
 "venue": "The Colosseum at Caesars Palace",
@@ -2411,6 +3015,17 @@
 "ok": true
 },
 {
+"d": "2027-04-04",
+"bands": "Slash",
+"venue": "Arena Maipú",
+"city": "Mendoza, Argentina",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-06",
 "bands": "Nickelback",
 "venue": "Scotiabank Saddledome",
@@ -2455,6 +3070,17 @@
 "ok": true
 },
 {
+"d": "2027-04-06",
+"bands": "Slash",
+"venue": "Plaza de la Música",
+"city": "Córdoba, Argentina",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-07",
 "bands": "Deep Purple",
 "venue": "Arena Monterrey",
@@ -2473,6 +3099,17 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
 "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-04-07",
+"bands": "Slash",
+"venue": "Movistar Arena",
+"city": "Buenos Aires, Argentina",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -2609,6 +3246,17 @@
 "ok": true
 },
 {
+"d": "2027-04-10",
+"bands": "Slash",
+"venue": "Arena Opus",
+"city": "Florianópolis, Brazil",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-11",
 "bands": "Staind, Seether, Hoobastank, Hinder",
 "venue": "Vibrant Arena at The MARK",
@@ -2627,6 +3275,17 @@
 "src": [
 "https://www.theaureview.com/?p=314788",
 "https://www.impulsegamer.com/?p=283735"
+],
+"ok": true
+},
+{
+"d": "2027-04-11",
+"bands": "Slash",
+"venue": "Live Curitiba",
+"city": "Curitiba, Brazil",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -2686,6 +3345,17 @@
 "ok": true
 },
 {
+"d": "2027-04-13",
+"bands": "Slash",
+"venue": "Fundição Progresso",
+"city": "Rio de Janeiro, Brazil",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-14",
 "bands": "ZZ Top",
 "venue": "Tivoli Theatre",
@@ -2704,6 +3374,17 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
 "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-04-14",
+"bands": "Slash",
+"venue": "Espaço Unimed",
+"city": "São Paulo, Brazil",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -2803,6 +3484,17 @@
 "src": [
 "https://loudwire.com/nickelback-2027-world-tour-dates/",
 "https://consequence.net/2026/10/nickelback-2027-world-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-04-18",
+"bands": "The Warning",
+"venue": "The Van Buren",
+"city": "Phoenix, AZ",
+"src": [
+"https://blabbermouth.net/news/the-warning-announces-everythings-falling-early-2027-world-tour",
+"https://www.ticketmaster.com/the-warning-everythings-falling-world-tour-phoenix-arizona-04-18-2027/event/1900652AD29B9FD3"
 ],
 "ok": true
 },
@@ -2916,6 +3608,17 @@
 "ok": true
 },
 {
+"d": "2027-04-23",
+"bands": "Slash",
+"venue": "Grand Theatre at Grand Sierra Resort",
+"city": "Reno, NV",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-24",
 "bands": "Def Leppard",
 "venue": "Pinnacle Bank Arena",
@@ -2938,6 +3641,17 @@
 "ok": true
 },
 {
+"d": "2027-04-24",
+"bands": "Slash",
+"venue": "Graton Resort & Casino",
+"city": "Rohnert Park, CA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-26",
 "bands": "Def Leppard",
 "venue": "T-Mobile Center",
@@ -2945,6 +3659,17 @@
 "src": [
 "https://www.udiscovermusic.com/news/def-leppard-2027-tour-goo-goo-dolls/",
 "https://www.justjared.com/2026/10/08/def-leppard-2027-tour-dates-goo-goo-dolls-tickets/"
+],
+"ok": true
+},
+{
+"d": "2027-04-26",
+"bands": "Slash",
+"venue": "The Wiltern",
+"city": "Los Angeles, CA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -2971,6 +3696,28 @@
 "ok": true
 },
 {
+"d": "2027-04-27",
+"bands": "Slash",
+"venue": "The Wiltern",
+"city": "Los Angeles, CA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-04-27",
+"bands": "A Perfect Circle, The Cult",
+"venue": "MGM Music Hall at Fenway",
+"city": "Boston, MA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-04-28",
 "bands": "Disturbed",
 "venue": "Brisbane Entertainment Centre",
@@ -2978,6 +3725,17 @@
 "src": [
 "https://www.theaureview.com/music/disturbed-australia-tour-2027/",
 "https://www.austadiums.com/concerts/artist/Disturbed"
+],
+"ok": true
+},
+{
+"d": "2027-04-28",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Mohegan Sun Arena",
+"city": "Uncasville, CT",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3015,6 +3773,17 @@
 "ok": true
 },
 {
+"d": "2027-04-29",
+"bands": "Slash",
+"venue": "The Sound",
+"city": "Del Mar, CA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-04-30",
 "bands": "ZZ Top",
 "venue": "The Showroom at Wild Horse Pass",
@@ -3023,6 +3792,17 @@
 "src": [
 "https://playatgila.com/show/zz-top/",
 "https://ultimateclassicrock.com/zz-top-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-04-30",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Freedom Mortgage Pavilion",
+"city": "Camden, NJ",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3071,6 +3851,28 @@
 "ok": true
 },
 {
+"d": "2027-05-01",
+"bands": "Slash",
+"venue": "Route 66 Casino",
+"city": "Albuquerque, NM",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-01",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Prudential Center",
+"city": "Newark, NJ",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-02",
 "bands": "Scorpions",
 "venue": "Coliseum de La Coruña",
@@ -3093,6 +3895,17 @@
 "ok": true
 },
 {
+"d": "2027-05-02",
+"bands": "Slash",
+"venue": "Fillmore Auditorium",
+"city": "Denver, CO",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-05-03",
 "bands": "Disturbed",
 "venue": "Adelaide Entertainment Centre",
@@ -3111,6 +3924,28 @@
 "src": [
 "https://blabbermouth.net/news/queens-of-the-stone-age-announce-may-2027-u-s-tour",
 "https://loudwire.com/queens-of-the-stone-age-2027-tour-dates-pixies/"
+],
+"ok": true
+},
+{
+"d": "2027-05-04",
+"bands": "Slash",
+"venue": "The Midland Theatre",
+"city": "Kansas City, MO",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-04",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Truliant Amphitheater",
+"city": "Charlotte, NC",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3159,6 +3994,28 @@
 "ok": true
 },
 {
+"d": "2027-05-05",
+"bands": "Slash",
+"venue": "Val Air Ballroom",
+"city": "Des Moines, IA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-05",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Gas South Arena",
+"city": "Duluth, GA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-06",
 "bands": "Faith No More",
 "venue": "Welcome to Rockville",
@@ -3203,6 +4060,28 @@
 "ok": true
 },
 {
+"d": "2027-05-07",
+"bands": "Slash",
+"venue": "Caesars Windsor",
+"city": "Windsor, ON",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-07",
+"bands": "A Perfect Circle, The Cult",
+"venue": "The Cynthia Woods Mitchell Pavilion",
+"city": "The Woodlands, TX",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-08",
 "bands": "Scorpions",
 "venue": "Movistar Arena",
@@ -3210,6 +4089,28 @@
 "src": [
 "https://www.the-scorpions.com/tour/",
 "https://ultimateclassicrock.com/scorpions-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-05-08",
+"bands": "Slash",
+"venue": "OLG Stage at Fallsview Casino",
+"city": "Niagara Falls, ON",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-08",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Texas Trust CU Theatre",
+"city": "Grand Prairie, TX",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3243,6 +4144,17 @@
 "src": [
 "https://www.theaureview.com/music/disturbed-australia-tour-2027/",
 "https://www.austadiums.com/concerts/artist/Disturbed"
+],
+"ok": true
+},
+{
+"d": "2027-05-10",
+"bands": "Slash",
+"venue": "Citizens House of Blues",
+"city": "Boston, MA",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -3309,6 +4221,17 @@
 "src": [
 "https://blabbermouth.net/news/queens-of-the-stone-age-announce-may-2027-u-s-tour",
 "https://loudwire.com/queens-of-the-stone-age-2027-tour-dates-pixies/"
+],
+"ok": true
+},
+{
+"d": "2027-05-12",
+"bands": "Slash",
+"venue": "Beacon Theatre",
+"city": "New York, NY",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -3412,6 +4335,17 @@
 "ok": true
 },
 {
+"d": "2027-05-15",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Bridgestone Arena",
+"city": "Nashville, TN",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-16",
 "bands": "Def Leppard",
 "venue": "Rogers Place",
@@ -3474,6 +4408,28 @@
 "src": [
 "https://blabbermouth.net/news/queens-of-the-stone-age-announce-may-2027-u-s-tour",
 "https://loudwire.com/queens-of-the-stone-age-2027-tour-dates-pixies/"
+],
+"ok": true
+},
+{
+"d": "2027-05-17",
+"bands": "Slash",
+"venue": "Ryman Auditorium",
+"city": "Nashville, TN",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-17",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Chaifetz Arena",
+"city": "St. Louis, MO",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3555,6 +4511,28 @@
 "ok": true
 },
 {
+"d": "2027-05-19",
+"bands": "Slash",
+"venue": "The Factory",
+"city": "St. Louis, MO",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-20",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Blossom Music Center",
+"city": "Cuyahoga Falls, OH",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-21",
 "bands": "Greta Van Fleet",
 "venue": "Uber Arena",
@@ -3606,6 +4584,17 @@
 "src": [
 "https://blabbermouth.net/news/queens-of-the-stone-age-announce-may-2027-u-s-tour",
 "https://loudwire.com/queens-of-the-stone-age-2027-tour-dates-pixies/"
+],
+"ok": true
+},
+{
+"d": "2027-05-21",
+"bands": "Slash",
+"venue": "Riverwind Casino",
+"city": "Norman, OK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -3676,6 +4665,28 @@
 "ok": true
 },
 {
+"d": "2027-05-22",
+"bands": "Slash",
+"venue": "Hard Rock Hotel & Casino",
+"city": "Tulsa, OK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-05-22",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Wintrust Arena",
+"city": "Chicago, IL",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-23",
 "bands": "Rush",
 "venue": "Sphere",
@@ -3683,6 +4694,17 @@
 "src": [
 "https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
 "https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-05-23",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Mystic Lake Amphitheater",
+"city": "Shakopee, MN",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3807,6 +4829,17 @@
 "ok": true
 },
 {
+"d": "2027-05-27",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Red Rocks Amphitheatre",
+"city": "Morrison, CO",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-28",
 "bands": "Greta Van Fleet",
 "venue": "The O2",
@@ -3847,6 +4880,17 @@
 "src": [
 "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027",
 "https://themusicuniverse.com/smashing-pumpkins-announce-2027-european-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-05-28",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Maverik Center",
+"city": "West Valley City, UT",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -3939,6 +4983,17 @@
 "ok": true
 },
 {
+"d": "2027-05-30",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Climate Pledge Arena",
+"city": "Seattle, WA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-05-31",
 "bands": "Heart",
 "venue": "Pechanga Summit",
@@ -4012,6 +5067,17 @@
 "src": [
 "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027",
 "https://themusicuniverse.com/smashing-pumpkins-announce-2027-european-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-06-01",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Veterans Memorial Coliseum",
+"city": "Portland, OR",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -4126,6 +5192,28 @@
 "ok": true
 },
 {
+"d": "2027-06-03",
+"bands": "Kansas",
+"venue": "Indigo at The O2",
+"city": "London, UK",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
+"d": "2027-06-03",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Grand Theatre at Grand Sierra Resort",
+"city": "Reno, NV",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-06-04",
 "bands": "Creed, Shinedown",
 "venue": "Acrisure Amphitheater",
@@ -4166,6 +5254,17 @@
 "src": [
 "https://ultimateclassicrock.com/faith-no-more-2027-tour-dates/",
 "https://metalinjection.net/tour-dates/faith-no-more-adds-new-2027-tour-dates"
+],
+"ok": true
+},
+{
+"d": "2027-06-04",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Cow Palace",
+"city": "Daly City, CA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -4258,6 +5357,17 @@
 "ok": true
 },
 {
+"d": "2027-06-05",
+"bands": "Kansas",
+"venue": "Le Grand Rex",
+"city": "Paris, France",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-06",
 "bands": "Papa Roach",
 "venue": "Blossom Music Center",
@@ -4291,6 +5401,28 @@
 "ok": true
 },
 {
+"d": "2027-06-06",
+"bands": "Kansas",
+"venue": "RuhrCongress",
+"city": "Bochum, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
+"d": "2027-06-06",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Hollywood Bowl",
+"city": "Los Angeles, CA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-06-07",
 "bands": "Def Leppard",
 "venue": "Enterprise Center",
@@ -4309,6 +5441,28 @@
 "src": [
 "https://loudwire.com/nickelback-2027-world-tour-dates/",
 "https://consequence.net/2026/10/nickelback-2027-world-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-06-07",
+"bands": "Slash",
+"venue": "Zenith",
+"city": "Munich, Germany",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-07",
+"bands": "Kansas",
+"venue": "De Doelen",
+"city": "Rotterdam, Netherlands",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -4379,6 +5533,17 @@
 "ok": true
 },
 {
+"d": "2027-06-08",
+"bands": "A Perfect Circle, The Cult",
+"venue": "North Island Credit Union Amphitheatre",
+"city": "Chula Vista, CA",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-06-09",
 "bands": "Creed, Shinedown",
 "venue": "Morton Amphitheater",
@@ -4445,6 +5610,39 @@
 "ok": true
 },
 {
+"d": "2027-06-09",
+"bands": "Slash",
+"venue": "Letnia Scena Progresji",
+"city": "Warsaw, Poland",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-09",
+"bands": "Kansas",
+"venue": "Oslo Konserthus",
+"city": "Oslo, Norway",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
+"d": "2027-06-09",
+"bands": "Kansas",
+"venue": "Sweden Rock Festival (festival June 9-12, day not announced)",
+"city": "Sölvesborg, Sweden",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-10",
 "bands": "Faith No More",
 "venue": "Mystic Festival",
@@ -4474,6 +5672,28 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-june-2027-european-tour-dates-with-hoobastank",
 "https://themusicuniverse.com/staind-announces-2027-european-uk-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-06-10",
+"bands": "Slash",
+"venue": "Nova Rock Festival, Pannonia Fields II",
+"city": "Nickelsdorf, Austria",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-10",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Fontainebleau Las Vegas",
+"city": "Las Vegas, NV",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
 ],
 "ok": true
 },
@@ -4533,6 +5753,17 @@
 "ok": true
 },
 {
+"d": "2027-06-11",
+"bands": "A Perfect Circle, The Cult",
+"venue": "Fontainebleau Las Vegas",
+"city": "Las Vegas, NV",
+"src": [
+"https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour",
+"https://www.loudersound.com/bands-artists/a-perfect-circle-north-american-tour-2027-new-single-to-whom-it-may-concern"
+],
+"ok": true
+},
+{
 "d": "2027-06-12",
 "bands": "Alice Cooper",
 "venue": "Skovdalen",
@@ -4573,6 +5804,28 @@
 "src": [
 "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027",
 "https://themusicuniverse.com/smashing-pumpkins-announce-2027-european-tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-06-12",
+"bands": "Slash",
+"venue": "Carroponte",
+"city": "Milan, Italy",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-12",
+"bands": "Kansas",
+"venue": "Tampere Hall",
+"city": "Tampere, Finland",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -4650,6 +5903,28 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-june-2027-european-tour-dates-with-hoobastank",
 "https://themusicuniverse.com/staind-announces-2027-european-uk-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-06-13",
+"bands": "Slash",
+"venue": "Rock in Roma",
+"city": "Rome, Italy",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-13",
+"bands": "Kansas",
+"venue": "Kulttuuritalo",
+"city": "Helsinki, Finland",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -4753,6 +6028,17 @@
 "ok": true
 },
 {
+"d": "2027-06-15",
+"bands": "Kansas",
+"venue": "Letnia Scena Progresji",
+"city": "Warsaw, Poland",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-16",
 "bands": "Alice Cooper",
 "venue": "PreZero Arena Gliwice",
@@ -4841,6 +6127,17 @@
 "ok": true
 },
 {
+"d": "2027-06-16",
+"bands": "Kansas",
+"venue": "Wiener Stadthalle, Halle F",
+"city": "Vienna, Austria",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-17",
 "bands": "Def Leppard",
 "venue": "State Farm Arena",
@@ -4881,6 +6178,17 @@
 "src": [
 "https://blabbermouth.net/news/staind-announces-june-2027-european-tour-dates-with-hoobastank",
 "https://themusicuniverse.com/staind-announces-2027-european-uk-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-06-17",
+"bands": "Slash",
+"venue": "Azkena Rock Festival",
+"city": "Vitoria-Gasteiz, Spain",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5028,6 +6336,17 @@
 "ok": true
 },
 {
+"d": "2027-06-19",
+"bands": "Kansas",
+"venue": "Liederhalle, Beethovensaal",
+"city": "Stuttgart, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-20",
 "bands": "Nickelback",
 "venue": "Hallenstadion",
@@ -5057,6 +6376,17 @@
 "src": [
 "https://www.nme.com/news/music/queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets-3974781",
 "https://www.ticketnews.com/2026/11/queens-of-the-stone-age-expand-perfecth-world-tour-with-european-leg/"
+],
+"ok": true
+},
+{
+"d": "2027-06-20",
+"bands": "Kansas",
+"venue": "Graspop Metal Meeting",
+"city": "Dessel, Belgium",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5101,6 +6431,17 @@
 "src": [
 "https://www.nme.com/news/music/queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets-3974781",
 "https://www.ticketnews.com/2026/11/queens-of-the-stone-age-expand-perfecth-world-tour-with-european-leg/"
+],
+"ok": true
+},
+{
+"d": "2027-06-21",
+"bands": "Kansas",
+"venue": "TivoliVredenburg",
+"city": "Utrecht, Netherlands",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5200,6 +6541,28 @@
 "src": [
 "https://www.nme.com/news/music/queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets-3974781",
 "https://www.ticketnews.com/2026/11/queens-of-the-stone-age-expand-perfecth-world-tour-with-european-leg/"
+],
+"ok": true
+},
+{
+"d": "2027-06-23",
+"bands": "Slash",
+"venue": "Gröna Lund",
+"city": "Stockholm, Sweden",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-23",
+"bands": "Kansas",
+"venue": "O2 universum",
+"city": "Prague, Czech Republic",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5325,6 +6688,17 @@
 "ok": true
 },
 {
+"d": "2027-06-25",
+"bands": "Kansas",
+"venue": "Copenhell",
+"city": "Copenhagen, Denmark",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-26",
 "bands": "Creed, Shinedown",
 "venue": "The Cynthia Woods Mitchell Pavilion",
@@ -5376,6 +6750,17 @@
 "src": [
 "https://www.the-scorpions.com/tour/",
 "https://ultimateclassicrock.com/scorpions-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-06-26",
+"bands": "Kansas",
+"venue": "Congress Center Hamburg",
+"city": "Hamburg, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5446,6 +6831,17 @@
 "ok": true
 },
 {
+"d": "2027-06-27",
+"bands": "Kansas",
+"venue": "Tempodrom",
+"city": "Berlin, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-06-28",
 "bands": "Queens of the Stone Age",
 "venue": "Tollwood Festival",
@@ -5453,6 +6849,17 @@
 "src": [
 "https://www.nme.com/news/music/queens-of-the-stone-age-announce-european-2027-perfecth-tour-buy-tickets-3974781",
 "https://www.ticketnews.com/2026/11/queens-of-the-stone-age-expand-perfecth-world-tour-with-european-leg/"
+],
+"ok": true
+},
+{
+"d": "2027-06-28",
+"bands": "Slash",
+"venue": "Mitsubishi Electric Halle",
+"city": "Düsseldorf, Germany",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5486,6 +6893,17 @@
 "src": [
 "https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
 "https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-06-29",
+"bands": "Kansas",
+"venue": "The Hall",
+"city": "Zurich, Switzerland",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5545,6 +6963,28 @@
 "ok": true
 },
 {
+"d": "2027-06-30",
+"bands": "Slash",
+"venue": "Cardiff Castle",
+"city": "Cardiff, UK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-06-30",
+"bands": "Kansas",
+"venue": "Jahrhunderthalle",
+"city": "Frankfurt, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
+],
+"ok": true
+},
+{
 "d": "2027-07-01",
 "bands": "Nickelback",
 "venue": "Atlas Arena",
@@ -5563,6 +7003,28 @@
 "src": [
 "https://ultimateclassicrock.com/rush-more-sphere-show-dates-2027/",
 "https://neon.reviewjournal.com/kats/rush-expands-at-sphere-expect-more-to-come-3347868/"
+],
+"ok": true
+},
+{
+"d": "2027-07-01",
+"bands": "Slash",
+"venue": "Scarborough Open Air Theatre",
+"city": "Scarborough, UK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-01",
+"bands": "Kansas",
+"venue": "Circus Krone",
+"city": "Munich, Germany",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://themusicuniverse.com/kansas-announces-2027-european-return/"
 ],
 "ok": true
 },
@@ -5666,6 +7128,27 @@
 "ok": true
 },
 {
+"d": "2027-07-03",
+"bands": "Slash",
+"venue": "Trinity College",
+"city": "Dublin, Ireland",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-03",
+"bands": "Kansas",
+"venue": "Plaza de Toros de Murcia",
+"city": "Murcia, Spain",
+"src": [
+"https://kansasband.com/tour-dates/"
+],
+"ok": true
+},
+{
 "d": "2027-07-04",
 "bands": "Alice Cooper",
 "venue": "Barcelona Rock Fest",
@@ -5688,6 +7171,17 @@
 "ok": true
 },
 {
+"d": "2027-07-04",
+"bands": "Slash",
+"venue": "Custom House Square",
+"city": "Belfast, UK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
 "d": "2027-07-06",
 "bands": "Creed, Shinedown",
 "venue": "Truliant Amphitheater",
@@ -5706,6 +7200,17 @@
 "src": [
 "https://www.the-scorpions.com/tour/",
 "https://ultimateclassicrock.com/scorpions-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-06",
+"bands": "Slash",
+"venue": "The Piece Hall",
+"city": "Halifax, UK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5750,6 +7255,17 @@
 "src": [
 "https://ultimateclassicrock.com/faith-no-more-2027-tour-dates/",
 "https://metalinjection.net/tour-dates/faith-no-more-adds-new-2027-tour-dates"
+],
+"ok": true
+},
+{
+"d": "2027-07-07",
+"bands": "Slash",
+"venue": "Eventim Apollo",
+"city": "London, UK",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5831,6 +7347,39 @@
 "ok": true
 },
 {
+"d": "2027-07-09",
+"bands": "Slash",
+"venue": "Bospop",
+"city": "Weert, Netherlands",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-09",
+"bands": "Kansas, Night Ranger",
+"venue": "Summerfest, BMO Pavilion",
+"city": "Milwaukee, WI",
+"src": [
+"https://kansasband.com/tour-dates/",
+"https://www.livenation.com/artist/K8vZ91712O0/night-ranger-events"
+],
+"ok": true
+},
+{
+"d": "2027-07-09",
+"bands": "Royal Blood",
+"venue": "Millennium Square",
+"city": "Leeds, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
+],
+"ok": true
+},
+{
 "d": "2027-07-10",
 "bands": "Creed, Shinedown",
 "venue": "Jiffy Lube Live",
@@ -5853,6 +7402,17 @@
 "ok": true
 },
 {
+"d": "2027-07-10",
+"bands": "Royal Blood",
+"venue": "Castlefield Bowl",
+"city": "Manchester, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
+],
+"ok": true
+},
+{
 "d": "2027-07-11",
 "bands": "Nickelback",
 "venue": "Scandinavium",
@@ -5864,6 +7424,28 @@
 "ok": true
 },
 {
+"d": "2027-07-11",
+"bands": "Slash",
+"venue": "Masters of Rock",
+"city": "Vizovice, Czech Republic",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-11",
+"bands": "Royal Blood",
+"venue": "On The Beach",
+"city": "Brighton, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
+],
+"ok": true
+},
+{
 "d": "2027-07-12",
 "bands": "Scorpions",
 "venue": "Accor Arena",
@@ -5871,6 +7453,17 @@
 "src": [
 "https://www.the-scorpions.com/tour/",
 "https://ultimateclassicrock.com/scorpions-tour-dates-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-12",
+"bands": "Slash",
+"venue": "SRC Šalata",
+"city": "Zagreb, Croatia",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5893,6 +7486,28 @@
 "src": [
 "https://loudwire.com/nickelback-2027-world-tour-dates/",
 "https://consequence.net/2026/10/nickelback-2027-world-tour/"
+],
+"ok": true
+},
+{
+"d": "2027-07-13",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Globe Life Field",
+"city": "Arlington, TX",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-14",
+"bands": "Slash",
+"venue": "Budapest Park",
+"city": "Budapest, Hungary",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -5930,6 +7545,17 @@
 "ok": true
 },
 {
+"d": "2027-07-15",
+"bands": "Royal Blood",
+"venue": "Scarborough Open Air Theatre",
+"city": "Scarborough, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
+],
+"ok": true
+},
+{
 "d": "2027-07-16",
 "bands": "Foo Fighters",
 "venue": "Citi Field",
@@ -5937,6 +7563,39 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-16",
+"bands": "Slash",
+"venue": "Luka Beograd",
+"city": "Belgrade, Serbia",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-16",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Truist Park",
+"city": "Atlanta, GA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-16",
+"bands": "Royal Blood",
+"venue": "Cardiff Castle",
+"city": "Cardiff, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
 ],
 "ok": true
 },
@@ -5996,6 +7655,28 @@
 "ok": true
 },
 {
+"d": "2027-07-18",
+"bands": "Slash",
+"venue": "Lycabettus Theatre",
+"city": "Athens, Greece",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-18",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Nationals Park",
+"city": "Washington, DC",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-07-20",
 "bands": "Creed, Shinedown",
 "venue": "The Pavilion at Star Lake",
@@ -6025,6 +7706,17 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-20",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Fifth Third Park",
+"city": "Detroit, MI",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6073,6 +7765,28 @@
 "ok": true
 },
 {
+"d": "2027-07-22",
+"bands": "Slash",
+"venue": "Bonus Parkorman",
+"city": "Istanbul, Turkey",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-22",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Rogers Stadium",
+"city": "Toronto, ON",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-07-23",
 "bands": "Creed, Shinedown",
 "venue": "Xfinity Center",
@@ -6080,6 +7794,17 @@
 "src": [
 "https://metalinsider.net/news/creed-announce-2027-north-american-tour-with-shinedown",
 "https://www.nbcbayarea.com/entertainment/entertainment-news/creed-and-shinedown-announce-36-city-tour-including-stops-in-mass-conn/4187162/"
+],
+"ok": true
+},
+{
+"d": "2027-07-23",
+"bands": "Royal Blood",
+"venue": "Rock N Roll Circus, Gunnersbury Park",
+"city": "London, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
 ],
 "ok": true
 },
@@ -6117,6 +7842,28 @@
 "ok": true
 },
 {
+"d": "2027-07-24",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Soldier Field",
+"city": "Chicago, IL",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-24",
+"bands": "Royal Blood",
+"venue": "Ludlow Castle",
+"city": "Ludlow, UK",
+"src": [
+"https://www.radiox.co.uk/artists/royal-blood/2027-summer-outdoor-tour-dates-special-guests-tickets/",
+"https://www.clashmusic.com/?p=466604"
+],
+"ok": true
+},
+{
 "d": "2027-07-25",
 "bands": "Creed, Shinedown",
 "venue": "Albany Med Health System at SPAC",
@@ -6135,6 +7882,28 @@
 "src": [
 "https://themusicuniverse.com/five-finger-death-punch-expands-2027-european-tour/",
 "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-25",
+"bands": "Slash",
+"venue": "Hills of Rock",
+"city": "Plovdiv, Bulgaria",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
+],
+"ok": true
+},
+{
+"d": "2027-07-26",
+"bands": "Slash",
+"venue": "Rockstadt Extreme Festival",
+"city": "Ghimbav, Romania",
+"src": [
+"https://loudwire.com/slash-new-album-myles-kennedy-conspirators-2027-tour-dates/",
+"https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour"
 ],
 "ok": true
 },
@@ -6168,6 +7937,17 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-07-27",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "FirstBank Stadium",
+"city": "Nashville, TN",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6227,6 +8007,17 @@
 "ok": true
 },
 {
+"d": "2027-07-30",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Fenway Park",
+"city": "Boston, MA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-07-31",
 "bands": "Bon Jovi",
 "venue": "Nissan Stadium",
@@ -6260,6 +8051,28 @@
 "ok": true
 },
 {
+"d": "2027-08-01",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Citi Field",
+"city": "Queens, NY",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-08-03",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Atlantic City Beach",
+"city": "Atlantic City, NJ",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-04",
 "bands": "Bon Jovi",
 "venue": "Rogers Stadium",
@@ -6267,6 +8080,28 @@
 "src": [
 "https://www.bonjovi.com/updates",
 "https://metal-stop.com/bon-jovi-expands-2027-forever-tour-with-new-european-and-us-dates"
+],
+"ok": true
+},
+{
+"d": "2027-08-04",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Hersheypark Stadium",
+"city": "Hershey, PA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-08-06",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Roaming Hills",
+"city": "St. Charles, IA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6282,6 +8117,28 @@
 "ok": true
 },
 {
+"d": "2027-08-07",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Morton Amphitheater",
+"city": "Kansas City, MO",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
+"d": "2027-08-10",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Dick's Sporting Goods Park",
+"city": "Commerce City, CO",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-12",
 "bands": "Foo Fighters",
 "venue": "Washington-Grizzly Stadium",
@@ -6293,6 +8150,17 @@
 "ok": true
 },
 {
+"d": "2027-08-13",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "America First Field",
+"city": "Sandy, UT",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-14",
 "bands": "Foo Fighters",
 "venue": "America First Field",
@@ -6300,6 +8168,17 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-15",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Oracle Park",
+"city": "San Francisco, CA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6326,6 +8205,17 @@
 "ok": true
 },
 {
+"d": "2027-08-17",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Petco Park",
+"city": "San Diego, CA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-18",
 "bands": "Creed, Shinedown",
 "venue": "American Family Insurance Amphitheater",
@@ -6344,6 +8234,17 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-19",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Chase Field",
+"city": "Phoenix, AZ",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6392,6 +8293,17 @@
 "ok": true
 },
 {
+"d": "2027-08-21",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Dodger Stadium",
+"city": "Los Angeles, CA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-22",
 "bands": "Lynyrd Skynyrd, Foreigner",
 "venue": "Blossom Music Center",
@@ -6403,6 +8315,27 @@
 "ok": true
 },
 {
+"d": "2027-08-22",
+"bands": "Kansas",
+"venue": "The Mountain Festival",
+"city": "Gatlinburg, TN",
+"src": [
+"https://kansasband.com/tour-dates/"
+],
+"ok": true
+},
+{
+"d": "2027-08-24",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "T-Mobile Park",
+"city": "Seattle, WA",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
+],
+"ok": true
+},
+{
 "d": "2027-08-25",
 "bands": "Foo Fighters",
 "venue": "T-Mobile Park",
@@ -6410,6 +8343,17 @@
 "src": [
 "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour",
 "https://www.thatericalper.com/2026/12/02/foo-fighters-bring-take-cover-world-tour-to-stadiums-across-north-america-and-europe-in-2027/"
+],
+"ok": true
+},
+{
+"d": "2027-08-26",
+"bands": "Fall Out Boy, The Offspring",
+"venue": "Providence Park",
+"city": "Portland, OR",
+"src": [
+"https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+"https://www.audacy.com/national/music/fall-out-boy-twilight-of-the-punks-tour"
 ],
 "ok": true
 },
@@ -6806,17 +8750,6 @@
 "src": [
 "https://ultimateclassicrock.com/faith-no-more-2027-tour-dates/",
 "https://metalinjection.net/tour-dates/faith-no-more-adds-new-2027-tour-dates"
-],
-"ok": true
-},
-{
-"d": "2027-04-18",
-"bands": "The Warning",
-"venue": "The Van Buren",
-"city": "Phoenix, AZ",
-"src": [
-"https://blabbermouth.net/news/the-warning-announces-everythings-falling-early-2027-world-tour",
-"https://www.ticketmaster.com/the-warning-everythings-falling-world-tour-phoenix-arizona-04-18-2027/event/1900652AD29B9FD3"
 ],
 "ok": true
 }

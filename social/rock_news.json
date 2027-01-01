@@ -2,6 +2,30 @@
  "_about": "Rock-only news for heavymusix.com/rock (Heavy, Dec 28, 2026: 'Rock should be rock, Metal should be metal'). Same shape and rules as a story in news.js: date, tag, title, text (paragraphs, last one 'Source: ...' with links). Our own words, facts checked on two sources. Never shown on the metal side. Newest first. Stories in news.js about crossover bands show on the rock side by themselves: don't repeat them here.",
  "stories": [
   {
+   "date": "2027-01-01",
+   "tag": "Tours",
+   "title": "Kansas play Chandler on January 17, then head back to Europe for the first time since 2014",
+   "text": [
+    "Kansas start the new year close to home for us. They play The Showroom at Wild Horse Pass in Chandler on Sunday, January 17, the third night of a western weekend that opens in Santa Ynez, California, on January 15 and stops at the Penn & Teller Theater in Las Vegas on January 16.",
+    "Winter keeps them moving through Washington, Louisiana, Florida, Oklahoma, Illinois, Indiana and Minnesota, with two Virginia shows in March.",
+    "The long trip comes in June. Kansas have not toured Europe since 2014, and the new run opens June 3 at Indigo at The O2 in London. Paris, Oslo, Helsinki, Warsaw, Vienna, Prague, Berlin and Zurich are all on the list, along with the Sweden Rock, Graspop and Copenhell festivals. The band's own calendar ends the trip in Murcia, Spain, on July 3.",
+    "Six days later they are back in the States for Summerfest in Milwaukee on July 9, with Night Ranger as special guests.",
+    "Source: KansasBand.com, Ultimate Classic Rock, The Music Universe, Live Nation"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "Releases",
+   "title": "Slash has a new album, \"Flying Blind,\" coming February 26 and 48 shows booked behind it",
+   "text": [
+    "Slash and Myles Kennedy are back at it with the Conspirators. Their fifth album together, \"Flying Blind,\" comes out February 26 on Gibson Records, with 12 songs and the title track already out as the first single.",
+    "It follows 2022's \"4.\" The band cut it mostly live with producer Michael \"Elvis\" Baskette in Florida. Slash calls it \"a really fun, kind of spontaneous rock 'n' roll record.\"",
+    "Then comes the road: 48 shows from April 2 in Santiago, Chile, to July 26 at Rockstadt Extreme Festival in Romania. The US and Canada get 17 of them between April 23 and May 22, including two nights at The Wiltern in Los Angeles, the Beacon Theatre in New York and the Ryman Auditorium in Nashville.",
+    "No Arizona date is on the list. The nearest stops are in Southern California: The Wiltern on April 26 and 27 and The Sound in Del Mar on April 29.",
+    "Source: Loudwire, Louder, Ultimate Classic Rock"
+   ]
+  },
+  {
    "date": "2026-12-31",
    "tag": "Tours",
    "title": "Billy Idol goes global in 2027: Australia in April, then Germany and Istanbul in the summer",

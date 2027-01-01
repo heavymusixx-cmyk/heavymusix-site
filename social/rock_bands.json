@@ -49,10 +49,15 @@
 "genre": "Hard rock"
 },
 "Billy Squier": {
-"city": "",
-"region": "",
+"city": "Wellesley",
+"region": "Massachusetts",
 "country": "United States",
-"genre": "Hard rock"
+"genre": "Hard rock",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/Billy_Squier",
+"https://www.wellesleyfreelibrary.org/authors/billy-squier/"
+]
 },
 "Blue Öyster Cult": {
 "city": "Long Island",
