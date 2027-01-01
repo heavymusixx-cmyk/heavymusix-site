@@ -1,5 +1,34 @@
 [
   {
+    "date": "2027-01-01",
+    "run": "midday",
+    "stories_added": [],
+    "skipped": [
+      {
+        "item": "Feedspot digest (other blogs' stories incl. Lorna Shore's Will Ramos fundraiser), Bandsintown Marquee Theatre list, Reddit digest, out-of-office replies (Barracuda Music until Jan 6, MNRK until Jan 4), bounces for our own outreach (info@angermusicgroup.com, press@ and contact@metalnation.com; for the outreach tasks' bounce logs), SRO PR confirmation (Dec 31: HeavyMusix added to their press release list, already answered Dec 31)",
+        "why": "Not press releases sent to us. No label or PR releases arrived Dec 30-Jan 1 (holiday week; most press offices reopen Jan 4). SRO PR's list should start bringing releases after Jan 4."
+      }
+    ],
+    "waiting_for_confirmation": [
+      {
+        "item": "Heavy Psych Sounds Fest Switzerland 2027, June 11-12, Basel and Martigny (Heavy Psych Sounds, Dec 23)",
+        "why": "Searched again Jan 1: heavypsychsounds.com/fests and Basel tourism calendar still show no 2027 edition. Retry next run; check each band against the music rule first."
+      },
+      {
+        "item": "Mos Generator sign to Heavy Psych Sounds, new album spring 2027 (Dec 22)",
+        "why": "Still nothing beyond the release. Hard-rock leaning: rock corner (social/rock_news.json) only if confirmed."
+      },
+      {
+        "item": "Electric Citizen 2027 European tour, May 19 to June 4",
+        "why": "Still unconfirmed. Hard-rock leaning, same rule."
+      }
+    ],
+    "needs_heavy": [],
+    "thank_yous": [
+      "None: no stories ran this run."
+    ]
+  },
+  {
     "date": "2026-12-31",
     "run": "midday",
     "stories_added": [],
