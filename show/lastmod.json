@@ -1916,16 +1916,16 @@
 "2026-12-31"
 ],
 "rock/bands/aerosmith.html": [
-"032ee95a1def",
-"2026-12-31"
+"a93cb1722db9",
+"2027-01-01"
 ],
 "rock/bands/alice-cooper.html": [
-"b24f7f4f4199",
-"2026-12-31"
+"5faa2799570c",
+"2027-01-01"
 ],
 "rock/bands/alice-in-chains.html": [
-"96b00d623a7b",
-"2026-12-30"
+"d133e719f0f7",
+"2027-01-01"
 ],
 "rock/bands/audioslave.html": [
 "b2f977cb1b61",
@@ -1936,8 +1936,8 @@
 "2026-12-28"
 ],
 "rock/bands/avenged-sevenfold.html": [
-"49a33c0d9633",
-"2026-12-30"
+"4f1918ae5ba1",
+"2027-01-01"
 ],
 "rock/bands/bachman-turner-overdrive.html": [
 "544cdbe732d0",
@@ -1964,8 +1964,8 @@
 "2026-12-28"
 ],
 "rock/bands/breaking-benjamin.html": [
-"7c808362daea",
-"2026-12-31"
+"e9655b4783db",
+"2027-01-01"
 ],
 "rock/bands/bulletboys.html": [
 "5f240d070696",
@@ -1992,24 +1992,28 @@
 "2026-12-28"
 ],
 "rock/bands/creed.html": [
-"b4d71d01a797",
-"2026-12-31"
+"52ced87962ad",
+"2027-01-01"
 ],
 "rock/bands/damn-yankees.html": [
 "e32825c031b3",
 "2026-12-29"
 ],
+"rock/bands/david-lee-roth.html": [
+"cb6ed8faf256",
+"2027-01-01"
+],
 "rock/bands/deep-purple.html": [
-"5e9e90d67bbe",
-"2026-12-30"
+"96bf366bec93",
+"2027-01-01"
 ],
 "rock/bands/def-leppard.html": [
-"32c85b0be1d6",
-"2026-12-31"
+"34d718e178b0",
+"2027-01-01"
 ],
 "rock/bands/disturbed.html": [
-"6fa70b8f3e70",
-"2026-12-30"
+"45142bab1ceb",
+"2027-01-01"
 ],
 "rock/bands/dokken.html": [
 "72f8e765fdd3",
@@ -2020,8 +2024,8 @@
 "2026-12-28"
 ],
 "rock/bands/evanescence.html": [
-"64fb47be4285",
-"2026-12-31"
+"f40fd7e0182d",
+"2027-01-01"
 ],
 "rock/bands/extreme.html": [
 "cbace876bac8",
@@ -2031,9 +2035,17 @@
 "cc7bbe13aff4",
 "2026-12-31"
 ],
+"rock/bands/faster-pussycat.html": [
+"4db7a42e6266",
+"2027-01-01"
+],
 "rock/bands/firehouse.html": [
 "5fb3c36dc343",
 "2026-12-30"
+],
+"rock/bands/five-finger-death-punch.html": [
+"644605c367d7",
+"2027-01-01"
 ],
 "rock/bands/foghat.html": [
 "80977060e624",
@@ -2044,16 +2056,16 @@
 "2026-12-29"
 ],
 "rock/bands/foreigner.html": [
-"30120364649d",
-"2026-12-30"
+"5e0a8bc3e482",
+"2027-01-01"
 ],
 "rock/bands/free.html": [
 "265ca8452a65",
 "2026-12-28"
 ],
 "rock/bands/george-thorogood.html": [
-"efb9c0e8a728",
-"2026-12-28"
+"84ee7ead57e8",
+"2027-01-01"
 ],
 "rock/bands/godsmack.html": [
 "9b414f491a9a",
@@ -2076,20 +2088,20 @@
 "2026-12-29"
 ],
 "rock/bands/guns-n-roses.html": [
-"a53ffb48f553",
-"2026-12-31"
+"6caf34327159",
+"2027-01-01"
 ],
 "rock/bands/halestorm.html": [
 "6dd4f6011819",
 "2026-12-30"
 ],
 "rock/bands/heart.html": [
-"d193ee8b6251",
-"2026-12-31"
+"b01e0e6182c7",
+"2027-01-01"
 ],
 "rock/bands/jimi-hendrix.html": [
-"ef077a77696d",
-"2026-12-28"
+"b02991059cd0",
+"2027-01-01"
 ],
 "rock/bands/joan-jett.html": [
 "2e258d8e6ccd",
@@ -2099,41 +2111,45 @@
 "044cadc998bb",
 "2026-12-30"
 ],
+"rock/bands/judas-priest.html": [
+"87365be05816",
+"2027-01-01"
+],
 "rock/bands/kansas.html": [
 "e4a9908cf882",
 "2027-01-01"
 ],
 "rock/bands/kiss.html": [
-"cdb572a23aeb",
-"2026-12-29"
+"6fe225a29909",
+"2027-01-01"
 ],
 "rock/bands/krokus.html": [
-"fb211f7ed196",
-"2026-12-31"
+"56453434a47d",
+"2027-01-01"
 ],
 "rock/bands/led-zeppelin.html": [
-"7e8e8c812707",
-"2026-12-31"
+"830c3a3a47fe",
+"2027-01-01"
 ],
 "rock/bands/lita-ford.html": [
 "a90f9d1d2270",
 "2026-12-28"
 ],
 "rock/bands/lynyrd-skynyrd.html": [
-"59ef22591217",
-"2026-12-31"
+"209107a0004f",
+"2027-01-01"
 ],
 "rock/bands/molly-hatchet.html": [
 "6c9664f9afcd",
 "2026-12-28"
 ],
 "rock/bands/montrose.html": [
-"cccdee4ff84f",
-"2026-12-28"
+"e25d85e5be89",
+"2027-01-01"
 ],
 "rock/bands/motley-crue.html": [
-"3dafcbe9941a",
-"2026-12-29"
+"edca3554fcba",
+"2027-01-01"
 ],
 "rock/bands/mountain.html": [
 "04b157d10655",
@@ -2144,12 +2160,12 @@
 "2026-12-29"
 ],
 "rock/bands/nazareth.html": [
-"49d2013d09ae",
-"2026-12-29"
+"a2901ecda6cd",
+"2027-01-01"
 ],
 "rock/bands/nickelback.html": [
-"e05fc2dd78af",
-"2026-12-30"
+"cb73b3ad95c9",
+"2027-01-01"
 ],
 "rock/bands/night-ranger.html": [
 "f94a80bb4bed",
@@ -2160,36 +2176,36 @@
 "2026-12-31"
 ],
 "rock/bands/papa-roach.html": [
-"d92309077913",
-"2026-12-30"
+"12d184a9ddb1",
+"2027-01-01"
 ],
 "rock/bands/pat-benatar.html": [
-"ba668e9ac55a",
-"2026-12-28"
+"e09d7717eb5a",
+"2027-01-01"
 ],
 "rock/bands/pearl-jam.html": [
-"14e978b61ca2",
-"2026-12-30"
+"bb7c246bc073",
+"2027-01-01"
 ],
 "rock/bands/poison.html": [
 "5f7900f0d69e",
 "2026-12-30"
 ],
 "rock/bands/queen.html": [
-"e34b24fcdb21",
-"2026-12-29"
+"18dfca18fa20",
+"2027-01-01"
 ],
 "rock/bands/queens-of-the-stone-age.html": [
-"04c637008842",
-"2026-12-31"
+"9584f26d5ec0",
+"2027-01-01"
 ],
 "rock/bands/queensryche.html": [
 "cbdd7fef8e87",
 "2026-12-28"
 ],
 "rock/bands/quiet-riot.html": [
-"f397654a3e82",
-"2026-12-31"
+"c5a047fca986",
+"2027-01-01"
 ],
 "rock/bands/rainbow.html": [
 "0394b786d73d",
@@ -2212,35 +2228,39 @@
 "2026-12-28"
 ],
 "rock/bands/rush.html": [
-"ceda1a2b9687",
-"2026-12-30"
+"38475b858915",
+"2027-01-01"
 ],
 "rock/bands/saliva.html": [
-"b76c2ff3d095",
-"2026-12-31"
+"2dc87b53c7f9",
+"2027-01-01"
 ],
 "rock/bands/sammy-hagar.html": [
 "d01dc081569c",
 "2026-12-28"
 ],
 "rock/bands/scorpions.html": [
-"49d188ea6c8d",
-"2026-12-30"
+"f7987798e94e",
+"2027-01-01"
 ],
 "rock/bands/seether.html": [
-"9b43dd96f024",
-"2026-12-31"
+"44aba0fc96d9",
+"2027-01-01"
 ],
 "rock/bands/shinedown.html": [
 "4bc130da0adc",
 "2026-12-29"
+],
+"rock/bands/sick-puppies.html": [
+"f57799b869bf",
+"2027-01-01"
 ],
 "rock/bands/skid-row.html": [
 "5d891f12da1b",
 "2026-12-29"
 ],
 "rock/bands/skillet.html": [
-"61dcfc51650f",
+"e84d8676e26a",
 "2027-01-01"
 ],
 "rock/bands/slash.html": [
@@ -2256,20 +2276,20 @@
 "2026-12-30"
 ],
 "rock/bands/smashing-pumpkins.html": [
-"1531466bd978",
+"bc64d7a7c94d",
 "2027-01-01"
 ],
 "rock/bands/soundgarden.html": [
-"e1c6defb865e",
-"2026-12-30"
+"6a4af32ccac3",
+"2027-01-01"
 ],
 "rock/bands/staind.html": [
 "5f8171836ba5",
 "2026-12-31"
 ],
 "rock/bands/starset.html": [
-"0323329a51f5",
-"2026-12-31"
+"f98dcf3e6890",
+"2027-01-01"
 ],
 "rock/bands/steelheart.html": [
 "ab346e0c4e8a",
@@ -2312,8 +2332,8 @@
 "2026-12-31"
 ],
 "rock/bands/the-who.html": [
-"421cdc34f8d5",
-"2026-12-29"
+"5f66498dd49a",
+"2027-01-01"
 ],
 "rock/bands/thin-lizzy.html": [
 "a52779dc81e7",
@@ -2324,16 +2344,20 @@
 "2026-12-29"
 ],
 "rock/bands/triumph.html": [
-"61d8b8c59f4a",
-"2026-12-28"
+"a35499e8c085",
+"2027-01-01"
 ],
 "rock/bands/twisted-sister.html": [
-"4f72b7eee221",
-"2026-12-31"
+"69d09c176391",
+"2027-01-01"
 ],
 "rock/bands/van-halen.html": [
 "e4842f05d9c4",
 "2026-12-29"
+],
+"rock/bands/volbeat.html": [
+"9c527c4eb219",
+"2027-01-01"
 ],
 "rock/bands/warrant.html": [
 "3a0f46fcd905",
@@ -2348,8 +2372,8 @@
 "2026-12-31"
 ],
 "rock/bands/winger.html": [
-"98397b1413ac",
-"2026-12-29"
+"adf2cd1a24cd",
+"2027-01-01"
 ],
 "rock/bands/zz-top.html": [
 "d1c8afe68caa",
@@ -2396,7 +2420,7 @@
 "2026-12-28"
 ],
 "rock/shows.html": [
-"49e9c2356a32",
+"69403f86a8c2",
 "2027-01-01"
 ],
 "rock/shows/adelaide-australia.html": [
@@ -2412,11 +2436,11 @@
 "2027-01-01"
 ],
 "rock/shows/amsterdam-netherlands.html": [
-"d69504fb6e4b",
-"2026-12-31"
+"24befad1d7c1",
+"2027-01-01"
 ],
 "rock/shows/athens-greece.html": [
-"eca55ca786a6",
+"7e632b82dbe7",
 "2027-01-01"
 ],
 "rock/shows/atlanta-ga.html": [
@@ -2424,7 +2448,7 @@
 "2027-01-01"
 ],
 "rock/shows/atlantic-city-nj.html": [
-"bdb6c28a5338",
+"e35dc4026fc6",
 "2027-01-01"
 ],
 "rock/shows/austin-tx.html": [
@@ -2444,7 +2468,7 @@
 "2027-01-01"
 ],
 "rock/shows/berlin-germany.html": [
-"25f16dc97eac",
+"0f389dbfcc04",
 "2027-01-01"
 ],
 "rock/shows/biloxi-ms.html": [
@@ -2456,11 +2480,11 @@
 "2026-12-31"
 ],
 "rock/shows/birmingham-united-kingdom.html": [
-"1e330d2968d9",
-"2026-12-30"
+"46d1f0c20adb",
+"2027-01-01"
 ],
 "rock/shows/boston-ma.html": [
-"aef544cce3f0",
+"68a679f57906",
 "2027-01-01"
 ],
 "rock/shows/brisbane-australia.html": [
@@ -2468,11 +2492,11 @@
 "2027-01-01"
 ],
 "rock/shows/brussels-belgium.html": [
-"9b96573fc638",
-"2026-12-31"
+"e3bce3f8ea56",
+"2027-01-01"
 ],
 "rock/shows/budapest-hungary.html": [
-"635245b8d3f6",
+"230559c2c193",
 "2027-01-01"
 ],
 "rock/shows/buenos-aires-argentina.html": [
@@ -2500,7 +2524,7 @@
 "2027-01-01"
 ],
 "rock/shows/charlotte-nc.html": [
-"bdad1f42cd47",
+"88ea2efa3b1b",
 "2027-01-01"
 ],
 "rock/shows/chicago-il.html": [
@@ -2512,7 +2536,7 @@
 "2027-01-01"
 ],
 "rock/shows/cincinnati-oh.html": [
-"4150f4a693dd",
+"4e848aec17f1",
 "2027-01-01"
 ],
 "rock/shows/clarkston-mi.html": [
@@ -2532,7 +2556,7 @@
 "2026-12-31"
 ],
 "rock/shows/copenhagen-denmark.html": [
-"883029b74e95",
+"13bed3e630aa",
 "2027-01-01"
 ],
 "rock/shows/curitiba-brazil.html": [
@@ -2560,11 +2584,11 @@
 "2027-01-01"
 ],
 "rock/shows/dublin-ireland.html": [
-"33d90860e074",
+"14521a1c2b6e",
 "2027-01-01"
 ],
 "rock/shows/dusseldorf-germany.html": [
-"dc58411e5ada",
+"a85ac4d5482c",
 "2027-01-01"
 ],
 "rock/shows/edmonton-canada.html": [
@@ -2580,15 +2604,15 @@
 "2027-01-01"
 ],
 "rock/shows/glasgow-united-kingdom.html": [
-"9e8360d34360",
-"2026-12-31"
+"d6138e3efcde",
+"2027-01-01"
 ],
 "rock/shows/grand-rapids-mi.html": [
 "d52d8d48d29d",
 "2027-01-01"
 ],
 "rock/shows/hamburg-germany.html": [
-"c3e5f15bca00",
+"eaa12af4d1be",
 "2027-01-01"
 ],
 "rock/shows/hannover-germany.html": [
@@ -2596,7 +2620,7 @@
 "2026-12-31"
 ],
 "rock/shows/helsinki-finland.html": [
-"557f7d4de89e",
+"cdabe03b7912",
 "2027-01-01"
 ],
 "rock/shows/hershey-pa.html": [
@@ -2608,11 +2632,11 @@
 "2026-12-29"
 ],
 "rock/shows/indianapolis-in.html": [
-"abb5572ccee2",
-"2026-12-31"
+"9cc6c5965adf",
+"2027-01-01"
 ],
 "rock/shows/istanbul-turkey.html": [
-"42114989b9bd",
+"585f7b54ed4b",
 "2027-01-01"
 ],
 "rock/shows/kansas-city-mo.html": [
@@ -2624,7 +2648,7 @@
 "2026-12-29"
 ],
 "rock/shows/las-vegas-nv.html": [
-"b25be12c5f7f",
+"87af45eeb2e2",
 "2027-01-01"
 ],
 "rock/shows/leeds-united-kingdom.html": [
@@ -2632,15 +2656,15 @@
 "2027-01-01"
 ],
 "rock/shows/leipzig-germany.html": [
-"2f9775fb0e6a",
-"2026-12-30"
+"284385e4e543",
+"2027-01-01"
 ],
 "rock/shows/lisbon-portugal.html": [
 "e49e0b593264",
 "2026-12-30"
 ],
 "rock/shows/london-united-kingdom.html": [
-"e22e4b8b6a9c",
+"2ce4d2b6ade2",
 "2027-01-01"
 ],
 "rock/shows/los-angeles-ca.html": [
@@ -2656,7 +2680,7 @@
 "2026-12-30"
 ],
 "rock/shows/manchester-united-kingdom.html": [
-"a41068df2fa8",
+"a040de5d2c92",
 "2027-01-01"
 ],
 "rock/shows/melbourne-australia.html": [
@@ -2696,7 +2720,7 @@
 "2026-12-28"
 ],
 "rock/shows/munich-germany.html": [
-"db67d8d9566a",
+"09b0231d28cc",
 "2027-01-01"
 ],
 "rock/shows/nashville-tn.html": [
@@ -2720,15 +2744,15 @@
 "2026-12-31"
 ],
 "rock/shows/ocean-city-md.html": [
-"f9f4be0230a7",
-"2026-12-30"
+"957c925c1278",
+"2027-01-01"
 ],
 "rock/shows/oslo-norway.html": [
-"b84bd8295a95",
+"ee74d3346850",
 "2027-01-01"
 ],
 "rock/shows/paris-france.html": [
-"abee4d0c732d",
+"bd030c2a4666",
 "2027-01-01"
 ],
 "rock/shows/perth-australia.html": [
@@ -2748,7 +2772,7 @@
 "2027-01-01"
 ],
 "rock/shows/prague-czech-republic.html": [
-"48314479e79b",
+"3262358abb75",
 "2027-01-01"
 ],
 "rock/shows/raleigh-nc.html": [
@@ -2756,7 +2780,7 @@
 "2026-12-29"
 ],
 "rock/shows/reno-nv.html": [
-"907fa6602bd4",
+"dd52c773040b",
 "2027-01-01"
 ],
 "rock/shows/ridgefield-wa.html": [
@@ -2764,8 +2788,8 @@
 "2026-12-29"
 ],
 "rock/shows/riga-latvia.html": [
-"92733adc479e",
-"2026-12-30"
+"7ae90c8a3986",
+"2027-01-01"
 ],
 "rock/shows/rio-de-janeiro-brazil.html": [
 "b3c5963abe66",
@@ -2776,8 +2800,8 @@
 "2026-12-31"
 ],
 "rock/shows/salt-lake-city-ut.html": [
-"4251b2b7595d",
-"2026-12-31"
+"867aa4d3791a",
+"2027-01-01"
 ],
 "rock/shows/san-antonio-tx.html": [
 "5cf387c16e5a",
@@ -2812,15 +2836,15 @@
 "2026-12-31"
 ],
 "rock/shows/st-louis-mo.html": [
-"bb9668f409f6",
+"5e48bd099629",
 "2027-01-01"
 ],
 "rock/shows/stockholm-sweden.html": [
-"36fb5ef0f511",
+"1be871f45014",
 "2027-01-01"
 ],
 "rock/shows/stuttgart-germany.html": [
-"af8c217db17a",
+"a5821e1c83fc",
 "2027-01-01"
 ],
 "rock/shows/sydney-australia.html": [
@@ -2852,7 +2876,7 @@
 "2027-01-01"
 ],
 "rock/shows/uncasville-ct.html": [
-"1383301b509d",
+"a28c6918186e",
 "2027-01-01"
 ],
 "rock/shows/vancouver-canada.html": [
@@ -2860,7 +2884,7 @@
 "2026-12-31"
 ],
 "rock/shows/vienna-austria.html": [
-"927a9ca58360",
+"085f93b9e37e",
 "2027-01-01"
 ],
 "rock/shows/virginia-beach-va.html": [
@@ -2884,7 +2908,7 @@
 "2026-12-28"
 ],
 "rock/shows/zurich-switzerland.html": [
-"e852caf78bdd",
+"bb3db3f5f71a",
 "2027-01-01"
 ],
 "search.html": [
