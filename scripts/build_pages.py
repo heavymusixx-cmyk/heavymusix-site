@@ -374,6 +374,7 @@ with open("news-latest.js", "w", encoding="utf-8") as _f:
 SOURCE_SITES = {
     "Toilet ov Hell": "https://www.toiletovhell.com/", "Forgotten Scroll": "https://forgotten-scroll.net/",
     "Riff Relevant": "https://riffrelevant.com/",
+    "Rock Sins": "https://www.rocksins.com/", "Everything Is Noise": "https://everythingisnoise.net/",
     "Rockmagazine.net": "https://rockmagazine.net/",
     "LA Metal Media": "https://www.lametalmedia.com/", "DC Heavy Metal": "https://dcheavymetal.com/",
     "Blabbermouth": "https://blabbermouth.net/", "Metal Injection": "https://metalinjection.net/",
