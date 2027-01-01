@@ -94,7 +94,9 @@ def picks(d):
     for e in d.get("ranked", []) + [x for x in d.get("your_call", []) if x.get("in")]:
         if "fit" in e and e["fit"] is not True:
             continue
-        if e.get("verdict") == "ok" and not e.get("cut") and e.get("band", "").strip().lower() not in metal:
+        # "heavy_ok": Heavy asked by name for this one song in the rock playlist (e.g. Judas Priest "Breaking the Law",
+        # Jan 1, 2027), so a metal-radio band's song may go on; nothing else of that band does.
+        if e.get("verdict") == "ok" and not e.get("cut") and (e.get("heavy_ok") or e.get("band", "").strip().lower() not in metal):
             b = norm(e["band"])
             if per_band.get(b, 0) >= 6:   # no band takes over
                 continue

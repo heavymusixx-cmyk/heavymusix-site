@@ -876,7 +876,7 @@ try:
     _rockbands = {e["band"].strip().lower() for k in ("ranked", "your_call", "candidates", "songs") for e in _dr.get(k, []) if isinstance(e, dict) and e.get("band")}
     # (a) Metal is metal and rock is rock: a metal-radio band is never cleared for the rock playlist ...
     _both = sorted({e["band"] for e in _dr.get("ranked", []) + [x for x in _dr.get("your_call", []) if x.get("in")]
-                    if e.get("band", "").strip().lower() in _metal and not e.get("cut")})
+                    if e.get("band", "").strip().lower() in _metal and not e.get("cut") and not e.get("heavy_ok")})
     if _both:
         _rk.append("metal-radio bands not cut from the rock playlist draft (" + ", ".join(_both[:8]) + "); mark them \"cut\" with the reason")
     # ... and a rock-only band never reaches the metal radio (crossover bands share news and shows only)

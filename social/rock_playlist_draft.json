@@ -2372,11 +2372,11 @@
    "spotify_streams": 377781978,
    "score": 0.492,
    "lyrics_checked": true,
-   "cut": true,
-   "cut_reason": "metal side: playlists stay separate; crossover bands share news and shows only (Heavy, Dec 28, 2026)",
+   "cut": false,
    "verdict": "ok",
-   "fit": false,
-   "why_not": "A band on HeavyMusix Radio (crossover band; plays on the metal radio only)."
+   "fit": true,
+   "heavy_ok": true,
+   "why": "Heavy: add to hard rock (2027-01-01): \"Brea the law and quiet riot on hard rock\". Only this song; the metal radio keeps it too."
   },
   {
    "band": "Montrose",
@@ -3099,7 +3099,8 @@
    "lyrics_checked": true,
    "fit": false,
    "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
-   "verdict": "ok"
+   "verdict": "ok",
+   "heavy_note": "Heavy asked for it on hard rock (2027-01-01); it is on as 'Bang Your Head (Metal Health)' (same song, fit true), so this copy stays off to avoid a double."
   },
   {
    "band": "David Lee Roth",
