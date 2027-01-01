@@ -80,7 +80,8 @@ def todo():
         p = os.path.join(ROOT, "social", f)
         for k, v in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}).items():
             url = v.get("instagram", "")
-            if k[:10] >= since and "/reel/" in url and log.get(k, {}).get("verdict") != "ok" and log.get(k, {}).get("tries", 0) < 4:
+            if k[:10] >= since and "/reel/" in url and log.get(k, {}).get("verdict") != "ok" and (log.get(k, {}).get("tries", 0) < 4 or log.get(k, {}).get("on_heavys_list")):
+                # A fail handed to Heavy ("on_heavys_list") keeps being re-checked, so his re-cover turns it "ok" (auditor, Jan 1, 2027).
                 name = re.sub(r"^ROCK:\s*", "", str(v.get("what", ""))).split(":")[0].strip()
                 out.append((k, url, [x for x in re.findall(r"[A-Za-zÀ-ÿ]{4,}", name)][:3]))
     return log, out

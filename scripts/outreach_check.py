@@ -91,8 +91,21 @@ def main():
     week_ago = (today - datetime.timedelta(days=6)).isoformat()
     bounced = [e for e in bn.get("sent", []) if e.get("status") == "bounced" and e.get("date", "") >= week_ago]
     hard = [e for e in bounced if "auto-reply" not in (e.get("bounce") or "").lower()]
+    # The pace itself drops to 4 while 3+ real bounces sit in the last 7 days (auditor, Jan 1, 2027: the alarm stayed red
+    # and the "under 8 a day" alarm kept asking for 8 at the same time, so no robot knew which number to follow).
+    # Only a day ABOVE 4 while the drop is on is a PROBLEM; the drop itself is a NOTE with the date it ends.
+    band_limit = LIMITS["band"]
     if len(hard) > 2:
-        problems.append(f"{len(hard)} band-note bounces in 7 days ({', '.join(e.get('band', '?') for e in hard)}): CLAUDE.md says go back to 4 band notes a day and fix where the addresses come from")
+        band_limit = 4
+        _bd = sorted(e.get("date", "") for e in hard)
+        third = _bd[2]  # the day the third real bounce came in: the drop starts the day after
+        ends = (datetime.date.fromisoformat(_bd[-3]) + datetime.timedelta(days=7)).isoformat()
+        notes.append(f"PACE: 4 band notes a day until {ends} ({len(hard)} real bounces in 7 days: {', '.join(e.get('band', '?') for e in hard)}); "
+                     "prefer the band's own published address and re-read any label or management address on its own site the same day")
+        over = collections.Counter(e.get("date") for e in bn.get("sent", []) if e.get("date", "") > third and e.get("status") != "bounced")
+        for d, n in sorted(over.items()):
+            if n > 4:
+                problems.append(f"{d}: {n} band notes while the pace is 4 a day ({len(hard)} real bounces in 7 days)")
     elif bounced:
         notes.append(f"band-note bounces in 7 days: {len(hard)} real ({', '.join(e.get('band', '?') for e in hard) or 'none'}), {len(bounced) - len(hard)} dead-inbox auto-replies; at 3 real ones the pace drops to 4 a day")
 
@@ -132,8 +145,8 @@ def main():
         n = sum(1 for e in bn.get("sent", []) if e.get("date") == d and e.get("status") != "bounced")
         # Measured against bands still unwritten, not only 'retry' (auditor, Dec 29, 2026: 'retry' held 4 bands with no
         # address for days, which kept this alarm on while 170+ band pages were still waiting for a first note).
-        if n < LIMITS["band"] - 2 and (bn.get("retry") or unwritten):
-            notes.append(f"{d}: only {n} of {LIMITS['band']} band notes while {len(bn.get('retry', []))} 'retry' and {unwritten} unwritten bands wait")
+        if n < band_limit - 2 and (bn.get("retry") or unwritten):
+            notes.append(f"{d}: only {n} of {band_limit} band notes while {len(bn.get('retry', []))} 'retry' and {unwritten} unwritten bands wait")
         if d >= "2026-12-26" and per.get((d, "venue"), 0) < LIMITS["venue"] and len(mo.get("venue_queue", [])) > 10:
             notes.append(f"{d}: {per.get((d, 'venue'), 0)} of 3 venue notes with {len(mo['venue_queue'])} venues queued")
         # Media and festivals too (outreach auditor, Dec 28, 2026). Only days the media task ran at all.

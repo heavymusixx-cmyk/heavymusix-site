@@ -546,10 +546,17 @@ try:
     _quota = lambda d: 3 if d.weekday() in (2, 5) else 1
     _done = lambda d: sum(1 for x in _pl if x.get("date") == d.isoformat() and x.get("status") != "next"
                           and "(Heavy)" not in str(x.get("status")) and not str(x.get("status", "")).startswith("needs"))
-    _short = _quota(_yd) - _done(_yd) - max(0, _done(now.date()) - _quota(now.date()))
+    # Carried over a rolling week, not just yesterday (auditor, Jan 1, 2027: Wednesday Dec 30 worked 1 of 3, Dec 31 worked
+    # its own 1 and made up nothing, and the yesterday-only check went quiet on Jan 1 with the 2 still owed).
+    _days = [d for d in (now.date() - datetime.timedelta(days=i) for i in range(7, 0, -1)) if d >= datetime.date(2026, 12, 30)]
+    _need = sum(_quota(d) for d in _days)
+    _have = sum(min(_done(d), _quota(d)) for d in _days)
+    _extra = sum(max(0, _done(d) - _quota(d)) for d in _days + [now.date()])
+    _short = _need - _have - _extra
     if _short > 0:
-        problems.append(f"Places: {_yd} had {_done(_yd)} worked new place(s) in social/places.json, the rule is {_quota(_yd)} "
-                        f"('next' and ones waiting on Heavy don't count): the daily growth task adds {_short} extra today to make it up.")
+        _owed = ", ".join(f"{d} {_done(d)} of {_quota(d)}" for d in _days if _done(d) < _quota(d))
+        problems.append(f"Places: {_short} new place(s) still owed from the last 7 days ({_owed}) in social/places.json "
+                        f"('next' and ones waiting on Heavy don't count): the daily growth task adds {_short} on top of today's own.")
 except (FileNotFoundError, ValueError, KeyError):
     problems.append("social/places.json is missing or broken: the new-place-a-day log can't be read.")
 
@@ -699,8 +706,9 @@ try:
         problems.append("Outreach logs break the rules: " + " | ".join(_op[:6]))
     _under = [l for l in _oc if "band notes while" in l]
     if len(_under) >= 3:
-        problems.append(f"Band notes ran far under 8 a day on {len(_under)} of the last 4 days while unwritten bands wait (see "
-                        "social/band_notes.json): the band-notes task must keep going down its list until 8 are sent or 20 bands tried.")
+        _pace = next((l.split("PACE: ", 1)[1].split(" (")[0] for l in _oc if "PACE: " in l), "8 band notes a day")
+        problems.append(f"Band notes ran far under the pace ({_pace}) on {len(_under)} of the last 4 days while unwritten bands wait (see "
+                        "social/band_notes.json): the band-notes task must keep going down its list until the pace is met or 20 bands tried.")
 except Exception as e:
     problems.append(f"The outreach check could not run ({e}).")
 
@@ -808,7 +816,12 @@ except Exception as e:
 try:
     _ig = json.load(open("social/ig_preview.json", encoding="utf-8")) if os.path.exists("social/ig_preview.json") else {}
     _cut = max("2026-12-31", (datetime.date.today() - datetime.timedelta(days=3)).isoformat())   # Reels before the Dec 30 fix are known
-    _igbad = [f"{k} ({v.get('why')}) {v.get('url')}" for k, v in _ig.items() if k[:10] >= _cut and v.get("verdict") == "fail"]
+    # A fail already on Heavy's "Metal" list to re-cover by hand ("on_heavys_list": date) is a NOTE, not a problem every run
+    # (auditor, Jan 1, 2027: the Dec 31 Blue Medusa and Billy Idol Reels kept the check red after the cover fix and the list item).
+    _igbad = [f"{k} ({v.get('why')}) {v.get('url')}" for k, v in _ig.items() if k[:10] >= _cut and v.get("verdict") == "fail" and not v.get("on_heavys_list")]
+    _igheavy = [k for k, v in _ig.items() if k[:10] >= _cut and v.get("verdict") == "fail" and v.get("on_heavys_list")]
+    if _igheavy:
+        notes.append(f"Instagram preview check: waiting for Heavy to re-cover by hand (on his list): {', '.join(_igheavy)}.")
     if _igbad:
         problems.append("Instagram preview check: Reels that look wrong to a stranger: " + "; ".join(_igbad[:4]) +
                         ". Fix the video maker, then Heavy deletes or re-covers the Reel by hand (robots can't).")

@@ -1,6 +1,17 @@
 [
   {
     "date": "2027-01-01",
+    "by": "auditor (12:26 PM)",
+    "changed": [
+      "Bounce brake: 3 real band-note bounces in 7 days (Symphony X Dec 28, Nile Dec 29, Suicide Silence Jan 1) kept the health check red while the 'under 8 a day' alarm asked for 8 at the same time. scripts/outreach_check.py now sets the pace to 4 a day until the bounces age out (Jan 4), prints it as a PACE line, and only flags a day above 4; health check 9e2 measures 'under pace' against that. CLAUDE.md 'Band page notes' and the note in social/band_notes.json say so, plus: re-read label and management addresses on their own current pages the same day, prefer role addresses.",
+      "Instagram preview: the Dec 31 Blue Medusa and Billy Idol Reels (cover cut, already fixed in autopost.py for new Reels, already on Heavy's TONIGHT list) marked 'on_heavys_list' in social/ig_preview.json; health check 9g2 shows them as a note, not a problem every run, and ig_preview_check.py keeps re-checking them so his re-cover turns them 'ok'.",
+      "Places: health check 9d2 now counts places owed over the last 7 days, not just yesterday (Wednesday Dec 30 worked 1 of 3, Dec 31 made up nothing, and the check went quiet). It now tells the growth task 2 are owed on top of today's own."
+    ],
+    "why": "Auditor run. Also checked, fine: every enabled scheduled task's last run succeeded (press desk ran 34 s but logged its day); no GitHub robot failed in 24 h; Dec 31 had all six slots on their platforms (Facebook and Threads morning and evening only); Request Friday is tonight's night slot; tour check 0 MISSING, 0 STALE; build clean, radio test passes, home and Megadeth page fine at 390 and 1280 px; world shows: no past, duplicate, aggregator-only or unsourced; follow list confirmed 7 new handles Dec 31 (48 total); rock playlist ran Dec 31, no songs without an ok verdict flagged; launch-gate pages off main; no robot-made Radio Show episode. Bounces Dec 31-Jan 1 (Metal Nation x2, Anger Music Group) already logged as bounced.",
+    "undo": "git revert this commit (outreach_check.py, health_check.py 9d2/9e2/9g2, ig_preview_check.py, ig_preview.json 'on_heavys_list', band_notes.json note, two CLAUDE.md sentences)."
+  },
+  {
+    "date": "2027-01-01",
     "by": "morning check (10:47 AM)",
     "changed": [
       "Rock channel playlist cover: YouTube answers the robot's cover upload with 403 'operation is forbidden' (a refusal, not a passing error), so rotator/rock_playlist.py now marks a forbidden step 'by hand' and stops retrying it every morning, and scripts/health_check.py no longer raises it as a problem. The channel's front page and bio were already set. The cover can be set by hand in YouTube Studio if wanted; not urgent (YouTube shows the first song's picture meanwhile)."
