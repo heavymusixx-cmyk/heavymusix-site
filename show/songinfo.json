@@ -164,6 +164,7 @@
 },
 "1HNKQdzWDFE": {
 "al": "Pain of Truth",
+"chk": "2027-01-01",
 "y": 2026
 },
 "1J5sSE7rcmY": {
@@ -261,6 +262,7 @@
 },
 "2KeX1_o5FbE": {
 "al": "Pain of Truth",
+"ok": true,
 "y": 2026
 },
 "2L0-6DQDNTY": {
@@ -382,6 +384,7 @@
 },
 "3kaBMpLMN5g": {
 "al": "Not Through Blood",
+"chk": "2027-01-01",
 "y": 2023
 },
 "3qmefkPpwD0": {
@@ -409,6 +412,11 @@
 "al": "Inhale. Do Not Breathe",
 "ok": true,
 "y": 2012
+},
+"4-oTKOIE4HY": {
+"al": "Embracing Oblivion",
+"chk": "2027-01-01",
+"y": 2014
 },
 "426AMkZGfP4": {
 "al": "Dark Flames",
@@ -503,6 +511,11 @@
 "ok": true,
 "y": 1990
 },
+"4xARfc8XZ0w": {
+"al": "Coma of Souls",
+"ok": true,
+"y": 1990
+},
 "4zK7AlL65c4": {
 "miss": "2026-12-20"
 },
@@ -530,6 +543,11 @@
 "al": "Exhibit B: The Human Condition",
 "ok": true,
 "y": 2010
+},
+"5Mvm7rFcKi0": {
+"al": "Allegiance",
+"ok": true,
+"y": 2006
 },
 "5OYBIHFNX64": {
 "al": "Kill Grid",
@@ -608,6 +626,7 @@
 },
 "6AtplbofAwY": {
 "al": "Pain of Truth",
+"chk": "2027-01-01",
 "y": 2026
 },
 "6BNym9D--ao": {
@@ -986,6 +1005,7 @@
 },
 "APkJwgiXhUM": {
 "al": "Pain of Truth",
+"ok": true,
 "y": 2026
 },
 "ATb-Ea9kZzQ": {
@@ -1043,6 +1063,11 @@
 "ok": true,
 "y": 2026
 },
+"AxEIZFTNCzw": {
+"al": "Motörizer",
+"ok": true,
+"y": 2008
+},
 "B0hNhQ3ssnE": {
 "al": "The Great Heathen Army",
 "ok": true,
@@ -1072,6 +1097,11 @@
 "al": "The Violent Sleep of Reason",
 "ok": true,
 "y": 2016
+},
+"BGjpcFMywlk": {
+"al": "Blindside",
+"ok": true,
+"y": 2024
 },
 "BIwqw5XvBw4": {
 "al": "Reign Supreme",
@@ -1300,6 +1330,11 @@
 "al": "Ruination",
 "ok": true,
 "y": 2009
+},
+"DMdqsS0a9tY": {
+"al": "As Daylight Dies",
+"chk": "2027-01-01",
+"y": 2007
 },
 "DPBxofr7UaQ": {
 "al": "The Infinite Nothing",
@@ -1664,6 +1699,11 @@
 "ok": true,
 "y": 2026
 },
+"H8Wx8GV1Oiw": {
+"al": "Sempiternal",
+"chk": "2027-01-01",
+"y": 2013
+},
 "HCGPxEO5Q4c": {
 "al": "Macro",
 "ok": true,
@@ -1856,6 +1896,9 @@
 "chk": "2026-12-30",
 "y": 1992
 },
+"JMuDD1TiFXg": {
+"miss": "2027-01-01"
+},
 "JNm6bucMPmY": {
 "al": "Blizzard of Ozz",
 "ok": true,
@@ -1905,6 +1948,11 @@
 "al": "Machine",
 "chk": "2026-12-31",
 "y": 2017
+},
+"JgkStbt7vqg": {
+"al": "Practice What You Preach",
+"ok": true,
+"y": 1989
 },
 "JpUbqXXwpyc": {
 "al": "The Spiral of Addiction",
@@ -2127,6 +2175,11 @@
 "al": "Eternal Nightmare",
 "ok": true,
 "y": 1988
+},
+"MNynO3MpNMg": {
+"al": "Holy Hell",
+"ok": true,
+"y": 2018
 },
 "MOc__NwWZFg": {
 "al": "Macro",
@@ -2386,6 +2439,7 @@
 },
 "OUOFjl_3kWQ": {
 "al": "Not Through Blood",
+"chk": "2027-01-01",
 "y": 2023
 },
 "OX9QF23JN2I": {
@@ -2410,6 +2464,7 @@
 },
 "OkqLON2hoDM": {
 "al": "Pain of Truth",
+"ok": true,
 "y": 2026
 },
 "OpNUfqaGkSg": {
@@ -2681,6 +2736,11 @@
 "ok": true,
 "y": 2026
 },
+"ReDZ1xHP5W4": {
+"al": "Pain of Truth / Age of Apocalypse",
+"chk": "2027-01-01",
+"y": 2021
+},
 "RfEN-dHYNco": {
 "al": "Dark Skies",
 "ok": true,
@@ -2889,6 +2949,7 @@
 },
 "TbmMewDyczg": {
 "al": "Not Through Blood",
+"chk": "2027-01-01",
 "y": 2023
 },
 "Te5tIDyB0xI": {
@@ -2905,6 +2966,11 @@
 "al": "Hidden Evolution",
 "ok": true,
 "y": 2015
+},
+"TjCR7X9J328": {
+"al": "Edge of the Abyss",
+"ok": true,
+"y": 2025
 },
 "TlhwhCp8dx4": {
 "al": "You Will Never Be One of Us",
@@ -2946,6 +3012,11 @@
 "chk": "2026-12-10",
 "ok": true,
 "y": 1999
+},
+"UFeOgwFxYnE": {
+"al": "The Aura",
+"ok": true,
+"y": 2011
 },
 "UObs94oZRUU": {
 "al": "Diary of a Madman",
@@ -3034,6 +3105,11 @@
 "al": "Roboticist",
 "chk": "2026-12-09",
 "y": 2027
+},
+"VXuohkmlupA": {
+"al": "Sempiternal",
+"chk": "2027-01-01",
+"y": 2013
 },
 "Vd3BxlNfOPI": {
 "al": "Consequence of Personality",
@@ -3195,6 +3271,11 @@
 "al": "The Burning Red",
 "ok": true,
 "y": 1999
+},
+"WwaqQa19PyY": {
+"al": "The Bleeding",
+"chk": "2027-01-01",
+"y": 1994
 },
 "WwoJEKf5-G0": {
 "al": "Control and Resistance",
@@ -3483,6 +3564,11 @@
 "ok": true,
 "y": 2014
 },
+"_3_nu2aVsOs": {
+"al": "Once More ’Round the Sun",
+"ok": true,
+"y": 2014
+},
 "_42L6KLFXhI": {
 "miss": "2026-12-20"
 },
@@ -3666,6 +3752,7 @@
 },
 "agNkOoSMZZE": {
 "al": "Not Through Blood",
+"chk": "2027-01-01",
 "y": 2023
 },
 "ai2ATbYT3dE": {
@@ -3918,10 +4005,20 @@
 "ok": true,
 "y": 1981
 },
+"dWoQyC8_WtM": {
+"al": "The Cleansing",
+"chk": "2027-01-01",
+"y": 2007
+},
 "da-ZGY16xQo": {
 "al": "Duél",
 "ok": true,
 "y": 2025
+},
+"dg-HY7yjwOM": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
 },
 "dgn1996N-XE": {
 "al": "The Chosen One",
@@ -3942,6 +4039,9 @@
 "al": "Marrow Deep",
 "ok": true,
 "y": 2026
+},
+"dmG-ddTzZ3c": {
+"miss": "2027-01-01"
 },
 "drISyzDT0Io": {
 "al": "Wallflowers",
@@ -4324,6 +4424,11 @@
 "ok": true,
 "y": 2026
 },
+"h4QGc06KnBE": {
+"al": "The End of Heartache",
+"ok": true,
+"y": 2004
+},
 "h7BsCFMBIXc": {
 "al": "The Black Crown",
 "ok": true,
@@ -4423,6 +4528,11 @@
 "chk": "2026-12-31",
 "y": 2007
 },
+"hzRltUL5M3k": {
+"al": "White Pony",
+"ok": true,
+"y": 2000
+},
 "i-DXmEiRkKk": {
 "al": "Holy Diver",
 "ok": true,
@@ -4513,6 +4623,7 @@
 },
 "j57OGNbFT3Y": {
 "al": "Pain of Truth",
+"chk": "2027-01-01",
 "y": 2026
 },
 "j7AT-10DoDY": {
@@ -4542,6 +4653,7 @@
 },
 "jJ6T15sD9wU": {
 "al": "Pain of Truth",
+"chk": "2027-01-01",
 "y": 2026
 },
 "jNd4ej20aPc": {
@@ -4855,6 +4967,11 @@
 "ok": true,
 "y": 1995
 },
+"lp1oO56hnrQ": {
+"al": "Violent Revolution",
+"ok": true,
+"y": 2001
+},
 "lrNyB4RyO-w": {
 "al": "Once Was Not",
 "ok": true,
@@ -5085,6 +5202,11 @@
 "al": "Control and Resistance",
 "ok": true,
 "y": 1989
+},
+"olHoW0Oma5o": {
+"al": "I, the Mask",
+"ok": true,
+"y": 2018
 },
 "olhYrs_ym2Q": {
 "al": "The Call",
@@ -5400,6 +5522,11 @@
 "ok": true,
 "y": 2012
 },
+"s2EJ1AqPIPg": {
+"al": "The Sound of Perseverance",
+"ok": true,
+"y": 1998
+},
 "s9kxHQwj4lU": {
 "al": "4x4",
 "ok": true,
@@ -5569,6 +5696,11 @@
 "al": "Dead in My Arms",
 "ok": true,
 "y": 2007
+},
+"tTUGL6oTPFc": {
+"al": "Marrow Deep",
+"ok": true,
+"y": 2026
 },
 "tUo-iOV7Hgs": {
 "al": "Precinct 3 / Scavenger (single)",
@@ -5896,6 +6028,11 @@
 "al": "Cuatro",
 "ok": true,
 "y": 1992
+},
+"wMoc65NVhU0": {
+"al": "Dead in My Arms",
+"ok": true,
+"y": 2007
 },
 "wQchKv6OSQA": {
 "al": "Ace of Spades",
