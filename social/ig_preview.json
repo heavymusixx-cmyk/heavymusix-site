@@ -1,4 +1,21 @@
 {
+ "2027-01-01-morning": {
+  "url": "https://www.instagram.com/reel/DhqJp4GBPyO/",
+  "checked": "2027-01-01 22:26 UTC",
+  "tries": 1,
+  "edges": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0
+  },
+  "logo": 0.802,
+  "verdict": "ok",
+  "why": "",
+  "shot": "rep/shots/ig/2027-01-01-morning.png",
+  "seen": [
+   "Megadeth"
+  ]
+ },
  "2026-12-31-special": {
   "url": "https://www.instagram.com/reel/DhpG0MBNhcg/",
   "checked": "2027-01-01 06:02 UTC",
@@ -19,16 +36,16 @@
  },
  "2026-12-31-rock": {
   "url": "https://www.instagram.com/reel/DhodnJZhZaV/",
-  "checked": "2027-01-01 14:53 UTC",
-  "tries": 3,
+  "checked": "2027-01-01 22:26 UTC",
+  "tries": 4,
   "edges": {
    "left": 0.1324,
    "right": 0.0804,
    "top": 0.0
   },
   "logo": 0.467,
-  "verdict": "fail",
-  "why": "words cut at the left; words cut at the right; our logo is not on it",
+  "verdict": "unreadable",
+  "why": "no picture on the public page (login wall?)",
   "shot": "rep/shots/ig/2026-12-31-rock.png",
   "seen": [
    "Rock",
@@ -38,16 +55,16 @@
  },
  "2026-12-31-morning": {
   "url": "https://www.instagram.com/reel/Dhnk5ONNO1N/",
-  "checked": "2027-01-01 14:53 UTC",
-  "tries": 4,
+  "checked": "2027-01-01 22:26 UTC",
+  "tries": 5,
   "edges": {
    "left": 0.158,
    "right": 0.0613,
    "top": 0.2763
   },
   "logo": 0.525,
-  "verdict": "fail",
-  "why": "words cut at the left; words cut at the right; words cut at the top; our logo is not on it",
+  "verdict": "unreadable",
+  "why": "no picture on the public page (login wall?)",
   "shot": "rep/shots/ig/2026-12-31-morning.png",
   "seen": [
    "Blue",
