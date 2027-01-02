@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "playlist": "PLMVUlTBKM2zw",
 "songs": [
 {
@@ -46,29 +46,27 @@
 "m": []
 },
 {
-"v": "w131zCWI-w4",
-"n": "Def Leppard",
-"t": "Foolin",
+"v": "hsjjSm15h2U",
+"n": "Jimi Hendrix",
+"t": "Fire",
+"m": []
+},
+{
+"v": "l3kg5lTswA0",
+"n": "Greta Van Fleet",
+"t": "Highway Tune",
 "m": [
-"glam"
+"road",
+"new"
 ]
 },
 {
-"v": "qKhorc1aYro",
-"n": "Scorpions",
-"t": "No One Like You",
-"m": [
-"glam"
-]
-},
-{
-"v": "cb7BO6jY9JM",
-"n": "Quiet Riot",
-"t": "Cum On Feel the Noize",
+"v": "u7T2OR-O2Vk",
+"n": "Pearl Jam",
+"t": "Even Flow",
 "m": [
 "gym",
-"party",
-"glam"
+"grunge"
 ]
 },
 {
@@ -81,19 +79,21 @@
 ]
 },
 {
-"v": "1lqrzGauUN4",
-"n": "Whitesnake",
-"t": "Still of the Night",
+"v": "akoYOyky_3c",
+"n": "Seether",
+"t": "Fake It",
 "m": [
-"gym",
-"glam"
+"new"
 ]
 },
 {
-"v": "hhnBgoAL0xw",
-"n": "Lynyrd Skynyrd",
-"t": "Gimme Three Steps",
-"m": []
+"v": "z_59a_hnYdU",
+"n": "Queens of the Stone Age",
+"t": "No One Knows",
+"m": [
+"gym",
+"new"
+]
 },
 {
 "v": "7cQ4jNDRTOo",
@@ -121,25 +121,26 @@
 ]
 },
 {
-"v": "Or9FqF0qZBs",
-"n": "Starset",
-"t": "My Demons",
+"v": "T0ZmErXkbxE",
+"n": "Guns N' Roses",
+"t": "Paradise City",
 "m": [
-"new"
+"road"
 ]
 },
 {
-"v": "UYfixAc1Bcs",
-"n": "Aerosmith",
-"t": "Back In the Saddle",
+"v": "SYEIT-_qvX4",
+"n": "Sick Puppies",
+"t": "You're Going Down",
 "m": []
 },
 {
-"v": "FLTx18QMXmE",
-"n": "Creed",
-"t": "Higher",
+"v": "4KDaRcplcJ0",
+"n": "Skillet",
+"t": "Monster",
 "m": [
-"grunge"
+"gym",
+"new"
 ]
 },
 {
@@ -151,10 +152,13 @@
 ]
 },
 {
-"v": "5KOUEX_oG9k",
-"n": "Billy Squier",
-"t": "The Stroke",
-"m": []
+"v": "MjwttGizNEs",
+"n": "Avenged Sevenfold",
+"t": "Hail to the King",
+"m": [
+"gym",
+"new"
+]
 },
 {
 "v": "BMMGwtklEeE",
@@ -174,11 +178,12 @@
 ]
 },
 {
-"v": "_p85otVLTXg",
-"n": "Kiss",
-"t": "Forever",
+"v": "vSxkLHWPAjk",
+"n": "Mötley Crüe",
+"t": "Home Sweet Home",
 "m": [
-"ballads"
+"ballads",
+"glam"
 ]
 },
 {
@@ -190,10 +195,12 @@
 ]
 },
 {
-"v": "hsjjSm15h2U",
-"n": "Jimi Hendrix",
-"t": "Fire",
-"m": []
+"v": "w131zCWI-w4",
+"n": "Def Leppard",
+"t": "Foolin",
+"m": [
+"glam"
+]
 },
 {
 "v": "ysho2xTWUYo",
@@ -205,19 +212,17 @@
 ]
 },
 {
-"v": "kePCwuKnaEk",
-"n": "Saliva",
-"t": "Edge of a Knife",
-"m": [
-"new"
-]
+"v": "Jtb10ZwbReY",
+"n": "The Who",
+"t": "Won't Get Fooled Again",
+"m": []
 },
 {
-"v": "z25xrCoTdZI",
-"n": "Montrose",
-"t": "Rock Candy",
+"v": "2Qf98egLWOk",
+"n": "Sammy Hagar",
+"t": "I Can't Drive 55",
 "m": [
-"party"
+"road"
 ]
 },
 {
@@ -230,31 +235,31 @@
 ]
 },
 {
-"v": "VVLAnjtpXeM",
-"n": "Disturbed",
-"t": "Stricken",
+"v": "x5jJIZ8vYqQ",
+"n": "Led Zeppelin",
+"t": "Over the Hills and Far Away",
 "m": [
-"new"
+"road"
 ]
 },
 {
-"v": "9JtlCuIqcrM",
-"n": "Pat Benatar",
-"t": "Heartbreaker",
+"v": "-Oh6hNFZ2KA",
+"n": "Van Halen",
+"t": "You Really Got Me",
 "m": []
 },
 {
-"v": "QeglgSWKSIY",
-"n": "Rolling Stones",
-"t": "Gimme Shelter",
+"v": "N0F1aIcWudI",
+"n": "Aerosmith",
+"t": "Come Together",
 "m": []
 },
 {
-"v": "L6tpA9ltfqQ",
-"n": "Bachman-Turner Overdrive",
-"t": "Takin' Care Of Business",
+"v": "PAyOcwZggnA",
+"n": "ZZ Top",
+"t": "Sharp Dressed Man",
 "m": [
-"road"
+"party"
 ]
 },
 {
@@ -291,16 +296,20 @@
 ]
 },
 {
-"v": "wWk-uDrGxL0",
-"n": "Ram Jam",
-"t": "Black Betty",
-"m": []
+"v": "CwDtE8z_Lyg",
+"n": "Dokken",
+"t": "Breaking The Chains",
+"m": [
+"glam"
+]
 },
 {
-"v": "yFMVvSAeVO4",
-"n": "Thin Lizzy",
-"t": "Jailbreak",
-"m": []
+"v": "A0ubiwoCplE",
+"n": "Quiet Riot",
+"t": "Mama Weer All Crazee Now",
+"m": [
+"glam"
+]
 },
 {
 "v": "sUVZE_z9VdI",
@@ -320,9 +329,9 @@
 ]
 },
 {
-"v": "Ug1qRiLUwac",
+"v": "KDP1JCV7jDo",
 "n": "Foreigner",
-"t": "Hot Blooded",
+"t": "Double Vision",
 "m": []
 },
 {
@@ -334,13 +343,10 @@
 ]
 },
 {
-"v": "uHbneqNR2pE",
-"n": "Poison",
-"t": "Nothin' But A Good Time",
-"m": [
-"party",
-"glam"
-]
+"v": "j7f0WP30HUk",
+"n": "Rush",
+"t": "Fly By Night",
+"m": []
 },
 {
 "v": "gkWCLjxQqjU",
@@ -368,12 +374,11 @@
 ]
 },
 {
-"v": "l3kg5lTswA0",
-"n": "Greta Van Fleet",
-"t": "Highway Tune",
+"v": "qKhorc1aYro",
+"n": "Scorpions",
+"t": "No One Like You",
 "m": [
-"road",
-"new"
+"glam"
 ]
 },
 {
@@ -497,12 +502,11 @@
 ]
 },
 {
-"v": "4KDaRcplcJ0",
-"n": "Skillet",
-"t": "Monster",
+"v": "FLTx18QMXmE",
+"n": "Creed",
+"t": "Higher",
 "m": [
-"gym",
-"new"
+"grunge"
 ]
 },
 {
@@ -699,11 +703,11 @@
 "m": []
 },
 {
-"v": "2Qf98egLWOk",
-"n": "Sammy Hagar",
-"t": "I Can't Drive 55",
+"v": "z25xrCoTdZI",
+"n": "Montrose",
+"t": "Rock Candy",
 "m": [
-"road"
+"party"
 ]
 },
 {
@@ -719,12 +723,10 @@
 "m": []
 },
 {
-"v": "CwDtE8z_Lyg",
-"n": "Dokken",
-"t": "Breaking The Chains",
-"m": [
-"glam"
-]
+"v": "wWk-uDrGxL0",
+"n": "Ram Jam",
+"t": "Black Betty",
+"m": []
 },
 {
 "v": "hkG0P6OuTVM",
@@ -764,12 +766,13 @@
 "m": []
 },
 {
-"v": "u7T2OR-O2Vk",
-"n": "Pearl Jam",
-"t": "Even Flow",
+"v": "cb7BO6jY9JM",
+"n": "Quiet Riot",
+"t": "Cum On Feel the Noize",
 "m": [
 "gym",
-"grunge"
+"party",
+"glam"
 ]
 },
 {
@@ -905,12 +908,10 @@
 ]
 },
 {
-"v": "A0ubiwoCplE",
-"n": "Quiet Riot",
-"t": "Mama Weer All Crazee Now",
-"m": [
-"glam"
-]
+"v": "yFMVvSAeVO4",
+"n": "Thin Lizzy",
+"t": "Jailbreak",
+"m": []
 },
 {
 "v": "vrXNGQ5WQU0",
@@ -936,11 +937,12 @@
 "m": []
 },
 {
-"v": "akoYOyky_3c",
-"n": "Seether",
-"t": "Fake It",
+"v": "1lqrzGauUN4",
+"n": "Whitesnake",
+"t": "Still of the Night",
 "m": [
-"new"
+"gym",
+"glam"
 ]
 },
 {
@@ -985,12 +987,11 @@
 ]
 },
 {
-"v": "vSxkLHWPAjk",
-"n": "Mötley Crüe",
-"t": "Home Sweet Home",
+"v": "_p85otVLTXg",
+"n": "Kiss",
+"t": "Forever",
 "m": [
-"ballads",
-"glam"
+"ballads"
 ]
 },
 {
@@ -1035,11 +1036,11 @@
 ]
 },
 {
-"v": "PAyOcwZggnA",
-"n": "ZZ Top",
-"t": "Sharp Dressed Man",
+"v": "L6tpA9ltfqQ",
+"n": "Bachman-Turner Overdrive",
+"t": "Takin' Care Of Business",
 "m": [
-"party"
+"road"
 ]
 },
 {
@@ -1049,13 +1050,10 @@
 "m": []
 },
 {
-"v": "MjwttGizNEs",
-"n": "Avenged Sevenfold",
-"t": "Hail to the King",
-"m": [
-"gym",
-"new"
-]
+"v": "5KOUEX_oG9k",
+"n": "Billy Squier",
+"t": "The Stroke",
+"m": []
 },
 {
 "v": "W3f5l4K4xdM",
@@ -1184,9 +1182,9 @@
 ]
 },
 {
-"v": "N0F1aIcWudI",
-"n": "Aerosmith",
-"t": "Come Together",
+"v": "QeglgSWKSIY",
+"n": "Rolling Stones",
+"t": "Gimme Shelter",
 "m": []
 },
 {
@@ -1314,11 +1312,11 @@
 ]
 },
 {
-"v": "x5jJIZ8vYqQ",
-"n": "Led Zeppelin",
-"t": "Over the Hills and Far Away",
+"v": "VVLAnjtpXeM",
+"n": "Disturbed",
+"t": "Stricken",
 "m": [
-"road"
+"new"
 ]
 },
 {
@@ -1330,15 +1328,15 @@
 ]
 },
 {
-"v": "KDP1JCV7jDo",
+"v": "Ug1qRiLUwac",
 "n": "Foreigner",
-"t": "Double Vision",
+"t": "Hot Blooded",
 "m": []
 },
 {
-"v": "SYEIT-_qvX4",
-"n": "Sick Puppies",
-"t": "You're Going Down",
+"v": "UYfixAc1Bcs",
+"n": "Aerosmith",
+"t": "Back In the Saddle",
 "m": []
 },
 {
@@ -1408,18 +1406,20 @@
 ]
 },
 {
-"v": "T0ZmErXkbxE",
-"n": "Guns N' Roses",
-"t": "Paradise City",
+"v": "Or9FqF0qZBs",
+"n": "Starset",
+"t": "My Demons",
 "m": [
-"road"
+"new"
 ]
 },
 {
-"v": "Jtb10ZwbReY",
-"n": "The Who",
-"t": "Won't Get Fooled Again",
-"m": []
+"v": "kePCwuKnaEk",
+"n": "Saliva",
+"t": "Edge of a Knife",
+"m": [
+"new"
+]
 },
 {
 "v": "KvmNRXdb2ng",
@@ -1639,10 +1639,13 @@
 "m": []
 },
 {
-"v": "j7f0WP30HUk",
-"n": "Rush",
-"t": "Fly By Night",
-"m": []
+"v": "uHbneqNR2pE",
+"n": "Poison",
+"t": "Nothin' But A Good Time",
+"m": [
+"party",
+"glam"
+]
 },
 {
 "v": "wgwAENmHgBk",
@@ -1667,9 +1670,9 @@
 "m": []
 },
 {
-"v": "-Oh6hNFZ2KA",
-"n": "Van Halen",
-"t": "You Really Got Me",
+"v": "9JtlCuIqcrM",
+"n": "Pat Benatar",
+"t": "Heartbreaker",
 "m": []
 },
 {
@@ -1705,13 +1708,10 @@
 ]
 },
 {
-"v": "z_59a_hnYdU",
-"n": "Queens of the Stone Age",
-"t": "No One Knows",
-"m": [
-"gym",
-"new"
-]
+"v": "hhnBgoAL0xw",
+"n": "Lynyrd Skynyrd",
+"t": "Gimme Three Steps",
+"m": []
 },
 {
 "v": "zdTjzYOqhTo",
