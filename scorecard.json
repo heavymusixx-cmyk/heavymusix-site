@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01 18:43 Arizona",
+ "updated": "2027-01-02 00:41 Arizona",
  "summary": {
-  "visitors_last_7_days": 212,
+  "visitors_last_7_days": 228,
   "listening_hours_last_7_days": 1.0,
-  "youtube_radio_plays_last_7_days": null,
+  "youtube_radio_plays_last_7_days": 221,
   "money_milestones": {
    "youtube_entry_tier": {
     "subscribers": 21,
     "subscribers_goal": 500,
     "subscribers_pct": 4.2,
-    "shorts_views_90d": 23242,
+    "shorts_views_90d": 23825,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.8,
     "uploads_90d": 30,
@@ -33,15 +33,15 @@
   "change": {
    "visitors_yesterday": {
     "now": 30,
-    "vs_7d": 13
+    "vs_7d": 16
    },
    "azmusix_visitors_yesterday": {
     "now": 0,
     "vs_7d": 0
    },
    "listeners_yesterday": {
-    "now": 0,
-    "vs_7d": -2
+    "now": 1,
+    "vs_7d": 1
    },
    "listening_hours_yesterday": {
     "now": 0.0,
@@ -53,7 +53,7 @@
    },
    "instagram_followers": {
     "now": 10,
-    "vs_7d": 8
+    "vs_7d": 7
    },
    "facebook_followers": {
     "now": 3,
@@ -65,21 +65,22 @@
    },
    "youtube_subscribers": {
     "now": 21,
-    "vs_7d": 11
+    "vs_7d": 8
    },
    "youtube_views": {
-    "now": 24557,
-    "vs_7d": 17841
+    "now": 26071,
+    "vs_7d": 17880
    },
    "youtube_radio_views": {
-    "now": 4961
+    "now": 4961,
+    "vs_7d": 221
    },
    "youtube_rock_views": {
     "now": 1
    },
    "email_subscribers": {
     "now": 1,
-    "vs_7d": -1
+    "vs_7d": 1
    },
    "signup_clicks_yesterday": {
     "now": 0,
@@ -95,36 +96,36 @@
    },
    "instagram_followers_all": {
     "now": 25,
-    "vs_7d": 8
+    "vs_7d": 7
    }
   },
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 30,
-    "views": 23242,
-    "interactions": 385,
-    "views_per_post": 774.7,
-    "interactions_per_post": 12.83
+    "views": 23825,
+    "interactions": 391,
+    "views_per_post": 794.2,
+    "interactions_per_post": 13.03
    },
    "type:news": {
     "posts": 99,
-    "views": 25056,
-    "interactions": 504,
-    "views_per_post": 253.1,
-    "interactions_per_post": 5.09
+    "views": 25721,
+    "interactions": 512,
+    "views_per_post": 259.8,
+    "interactions_per_post": 5.17
    },
    "type:history": {
     "posts": 5,
-    "views": 1235,
+    "views": 1237,
     "interactions": 31,
-    "views_per_post": 247.0,
+    "views_per_post": 247.4,
     "interactions_per_post": 6.2
    },
    "platform:instagram": {
     "posts": 27,
-    "views": 2512,
+    "views": 2532,
     "interactions": 115,
-    "views_per_post": 93.0,
+    "views_per_post": 93.8,
     "interactions_per_post": 4.26
    },
    "type:shows": {
@@ -143,16 +144,16 @@
    },
    "platform:facebook": {
     "posts": 30,
-    "views": 409,
-    "interactions": 31,
-    "views_per_post": 13.6,
-    "interactions_per_post": 1.03
+    "views": 470,
+    "interactions": 33,
+    "views_per_post": 15.7,
+    "interactions_per_post": 1.1
    },
    "platform:threads": {
     "posts": 30,
-    "views": 404,
+    "views": 407,
     "interactions": 12,
-    "views_per_post": 13.5,
+    "views_per_post": 13.6,
     "interactions_per_post": 0.4
    },
    "type:tips": {
@@ -184,7 +185,7 @@
    },
    {
     "platform": "youtube",
-    "views": 1391,
+    "views": 1393,
     "text": "From the HeavyMusix family: Happy birthday, Lemmy",
     "link": "https://youtube.com/shorts/b9-OAEGTrUE"
    },
@@ -434,6 +435,26 @@
    "threads_followers": 1,
    "youtube_subscribers": 21,
    "youtube_views": 24557,
+   "youtube_radio_views": 4961,
+   "youtube_rock_views": 1,
+   "email_subscribers": 1,
+   "signup_clicks_yesterday": 0,
+   "follow_opens_yesterday": 0,
+   "song_shares_yesterday": 0,
+   "instagram_followers_all": 25
+  },
+  {
+   "date": "2027-01-02",
+   "visitors_yesterday": 30,
+   "azmusix_visitors_yesterday": 0,
+   "listeners_yesterday": 1,
+   "listening_hours_yesterday": 0.0,
+   "avg_listeners_now": 0.0,
+   "instagram_followers": 10,
+   "facebook_followers": 3,
+   "threads_followers": 1,
+   "youtube_subscribers": 21,
+   "youtube_views": 26071,
    "youtube_radio_views": 4961,
    "youtube_rock_views": 1,
    "email_subscribers": 1,

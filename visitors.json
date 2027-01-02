@@ -1463,5 +1463,125 @@
     "visitors": 1
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "all_visitors": 35,
+  "heavymusix_visitors": 30,
+  "azmusix_visitors": 0,
+  "top_pages": [
+   {
+    "path": "/submit.html",
+    "title": "For Metal Bands: Free Airplay, Band Pages and Help | HeavyMusix",
+    "visitors": 8
+   },
+   {
+    "path": "/bands/megadeth.html",
+    "title": "Megadeth: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 5
+   },
+   {
+    "path": "/rock/news/2027-01-01-kansas-play-chandler-on-january-17-then-head-back-to-europe-.html",
+    "title": "Kansas play Chandler on January 17, then head back to Europe for the first time since 2014 | HeavyMusix Rock",
+    "visitors": 3
+   },
+   {
+    "path": "/bands/judas-priest.html",
+    "title": "Judas Priest: Bio, Albums & Tour Dates | HeavyMusix",
+    "visitors": 3
+   },
+   {
+    "path": "/",
+    "title": "HeavyMusix | 24/7 Metal Radio, Metal News and Arizona Metal",
+    "visitors": 3
+   }
+  ],
+  "note": "Owner's own visits excluded (home IP ignored, his browsers switched off).",
+  "city_requests": {},
+  "city_picks": {
+   "belgrade-serbia": 1
+  },
+  "listeners": 1,
+  "listening_hours": 0.0,
+  "avg_listeners_now": 0.0,
+  "metal_listeners": 0,
+  "metal_listening_hours": 0.0,
+  "rock_listeners": 1,
+  "rock_listening_hours": 0.0,
+  "signup_clicks": 0,
+  "signup_clicks_by_page": {},
+  "follow_opens": 0,
+  "join_steps": {},
+  "menu_opens": 0,
+  "play_taps": {
+   "scroll": 1,
+   "band-top": 1
+  },
+  "play_blocked": 0,
+  "follow_taps": {},
+  "song_shares": 0,
+  "promo_plays": {},
+  "survey": {},
+  "shirt_want": 0,
+  "top_referrers": [
+   {
+    "name": "YouTube",
+    "visitors": 10
+   },
+   {
+    "name": "(direct or unknown)",
+    "visitors": 3
+   },
+   {
+    "name": "Google",
+    "visitors": 3
+   },
+   {
+    "name": "threads",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com",
+    "visitors": 3
+   },
+   {
+    "name": "heavymusix.com/bands/megadeth.html",
+    "visitors": 3
+   },
+   {
+    "name": "email",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/bands/necrophagist.html",
+    "visitors": 2
+   },
+   {
+    "name": "heavymusix.com/rock/news/2027-01-01-kansas-play-chandler-on-january-17-then-head-back-to-europe-.html",
+    "visitors": 2
+   },
+   {
+    "name": "bluesky",
+    "visitors": 1
+   }
+  ],
+  "top_countries": [
+   {
+    "name": "United States",
+    "visitors": 35
+   },
+   {
+    "name": "Bosnia and Herzegovina",
+    "visitors": 4
+   },
+   {
+    "name": "Ireland",
+    "visitors": 2
+   },
+   {
+    "name": "Sweden",
+    "visitors": 2
+   }
+  ]
  }
 ]
