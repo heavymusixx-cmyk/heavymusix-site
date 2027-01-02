@@ -86,7 +86,11 @@ def day(s, near=None):
 def from_text(text):
     """Lines that carry a date, with the lines around them, when the page has no known widget."""
     lines = [re.sub(r"\s+", " ", x).strip() for x in text.split("\n")]
-    lines = [x for x in lines if x]
+    cut = []
+    for x in lines:   # a whole tour written as one paragraph: start a new line at every date
+        at = [m.start() for m in re.finditer(r"(?:\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,? )?\b" + M + r"\s*\d{1,2}\b|\b\d{1,2}\.\d\d\.20\d\d", x, re.I)]
+        cut += [x[i:j].strip() for i, j in zip([0] + at, at + [len(x)])] if len(at) > 2 else [x]
+    lines = [x for x in cut if x]
     out, head = [], 0
     for i, x in enumerate(lines):
         h = re.fullmatch(r"(?:[A-Za-z/ &]{2,30}\s)?(20\d\d)(?:\s*[-–:]\s*[A-Za-z/ &]{2,30})?", x)   # "2026", "EUROPE/UK 2027", "2027 - USA"
@@ -171,7 +175,7 @@ async def read(ctx, key, band):
                 if f == pg.main_frame:
                     links = x["links"]
             m = re.search(r"(tour|live|upcoming|shows?|dates)\b", " ".join(texts), re.I)
-            peek = re.sub(r"\s+", " ", " ".join(texts))[m.start() if m else 0:][:300] or peek
+            peek = re.sub(r"\s+", " ", " ".join(texts))[m.start() if m else 0:][:600] or peek
             for e in found:
                 d, y = day(e["date"])
                 if d:
@@ -201,7 +205,7 @@ async def read(ctx, key, band):
     res = {"url": seen[-1] if seen else start, "checked": TODAY.isoformat(), "got": got, "shows": rows,
            "missing": sorted(theirs - ours), "extra": sorted(d for d in ours - theirs if theirs and min(theirs) <= d <= max(theirs))}
     if not rows:
-        res["peek"] = peek[:300]   # what the page showed, so the next fix doesn't have to guess
+        res["peek"] = peek[:600]   # what the page showed, so the next fix doesn't have to guess
     if err and not rows:
         res["error"] = err
     return key, res
