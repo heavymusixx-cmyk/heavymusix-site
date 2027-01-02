@@ -3,6 +3,15 @@
   "date": "2027-01-01",
   "by": "Claude, live chat with Heavy",
   "changed": [
+   "scripts/scorecard.py: Instagram followers leave out 15 family and friends, past days included."
+  ],
+  "why": "Heavy: they aren't fans we won. Real count Jan 1: 10 (25 shown).",
+  "undo": "set IG_FAMILY = 0"
+ },
+ {
+  "date": "2027-01-01",
+  "by": "Claude, live chat with Heavy",
+  "changed": [
    "Band pages: a band can have a \"lead\" song (bands.json) that is listed first and opens Play all; the rest still shuffle. Used for Enthronement (Lilith).",
    "Playlist starter: Heavy's pick can stay on top until a date (Lilith, with no end date, unless the band says no), and the health check knows."
   ],

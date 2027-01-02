@@ -75,6 +75,19 @@ def post_type(text):
     return "news"
 
 
+# 15 of our Instagram followers are family and friends (Heavy, Jan 1, 2027: "don't include 15 in statistics"). Our numbers leave them
+# out; the count Instagram itself shows stays in "instagram_followers_all" (its own follower bars use that one).
+IG_FAMILY = 15
+
+
+def ig_real(d):
+    """Split a day's Instagram count into all and real followers, once."""
+    if isinstance(d.get("instagram_followers"), (int, float)) and "instagram_followers_all" not in d:
+        d["instagram_followers_all"] = d["instagram_followers"]
+        d["instagram_followers"] = max(0, d["instagram_followers"] - IG_FAMILY)
+    return d
+
+
 def main():
     today = dt.datetime.now(AZ).date()
     visitors = load("visitors.json", [])
@@ -104,7 +117,8 @@ def main():
         "song_shares_yesterday": last_v.get("song_shares"),
     }
     card = load("scorecard.json", {"days": []})
-    days = [d for d in card.get("days", []) if d.get("date") != row["date"]]
+    days = [ig_real(d) for d in card.get("days", []) if d.get("date") != row["date"]]
+    ig_real(row)
     # keep yesterday's real number if a source failed today (None) so trends don't break
     if days:
         for k, v in row.items():
