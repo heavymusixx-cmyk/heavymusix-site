@@ -2584,21 +2584,27 @@
    "song": "Hot Down In Pig Town/Cybeercrime",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "GQuPf0UG5FQ",
+   "sent_on": "2027-01-02"
   },
   {
    "band": "Pestilence",
    "song": "Out of the Body",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "lsEzwKp5e18",
+   "sent_on": "2027-01-02"
   },
   {
    "band": "Falling In Reverse",
    "song": "Popular Monster",
    "src": "Another song by a band you kept",
    "why": "top-up: the list was running low",
-   "status": "queued"
+   "status": "sent",
+   "videoId": "ydK1vjQBvp0",
+   "sent_on": "2027-01-02"
   },
   {
    "band": "Bullet For My Valentine",
@@ -2851,6 +2857,111 @@
    "why": "Heavy listened Jan 1, 2027 and passed: not for the radio",
    "date": "2027-01-01",
    "status": "removed"
+  },
+  {
+   "band": "August Burns Red",
+   "song": "Cerebral Malfunction",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Mental Cruelty",
+   "song": "Ultima Hypocrita",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Nothingface",
+   "song": "Same Solution",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Lucky Shot",
+   "song": "womp womp",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Slaughter To Prevail",
+   "song": "Bratva",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "SpiritWorld",
+   "song": "U L C E R",
+   "src": "Another song by a band you kept",
+   "why": "top-up: the list was running low",
+   "status": "queued"
+  },
+  {
+   "band": "Slipknot",
+   "song": "Wait and Bleed",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "GOSTlT691O8",
+   "date": "2027-01-02",
+   "status": "hit_review"
+  },
+  {
+   "band": "Overkill",
+   "song": "Infectious",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "63cpRu2QnRY",
+   "date": "2027-01-02",
+   "status": "hit_added"
+  },
+  {
+   "band": "Bullet For My Valentine",
+   "song": "Waking the Demon",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "It4_3w59VMA",
+   "date": "2027-01-02",
+   "status": "hit_review"
+  },
+  {
+   "band": "Opeth",
+   "song": "To Bid You Farewell",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "An_h_uLHMNo",
+   "date": "2027-01-02",
+   "status": "hit_added"
+  },
+  {
+   "band": "Accept",
+   "song": "Midnight Mover",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "FOi3fPIqwo8",
+   "date": "2027-01-02",
+   "status": "hit_added"
+  },
+  {
+   "band": "Machine Head",
+   "song": "Imperium",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "3h77SBkJOI8",
+   "date": "2027-01-02",
+   "status": "hit_added"
+  },
+  {
+   "band": "Metallica",
+   "song": "For Whom The Bell Tolls",
+   "src": "Auto: most streamed",
+   "why": "top songs",
+   "videoId": "B_HSa1dEL9s",
+   "date": "2027-01-02",
+   "status": "hit_added"
   }
  ]
 }
