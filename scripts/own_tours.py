@@ -100,7 +100,7 @@ def from_text(text):
             continue
         two = x if day(x)[0] else (x + " " + lines[i + 1] if re.fullmatch(M + r"|\d{1,2}\.?", x, re.I) and i + 1 < len(lines) else "")   # "JAN" / "20"
         d, y = day(two)
-        nxt = re.fullmatch(r"\D{0,3}(20\d\d)\D{0,3}", lines[i + 1]) if i + 1 < len(lines) else None
+        nxt = re.fullmatch(r"[^\d©]{0,3}(20\d\d)\D{0,3}", lines[i + 1]) if i + 1 < len(lines) else None
         if d and not y and (nxt or head):   # "OCT 29" with "2026" on the next line, or under a year heading
             try:
                 d, y = d.replace(year=int(nxt.group(1)) if nxt else head), True
@@ -180,7 +180,7 @@ async def read(ctx, key, band):
                 d, y = day(e["date"])
                 if d:
                     shows.append({"d": d, "year": y, "city": e["city"][:80], "venue": e["venue"][:100], "text": e["text"][:220]})
-            if not shows and TOUR.search(u + " " + " ".join(texts)[:60000]):
+            if not shows:   # some bands list a tour without ever writing "tour" (Psycroptic, Jan 2, 2027)
                 shows = [s for s in from_text("\n".join(texts)) if s["d"] >= TODAY]
                 if not re.search(r"/(tour|shows?|live|dates|gigs|concerts?|events?)", u, re.I) and len({s["d"] for s in shows}) < 4:
                     shows = []   # a few dates on a home page are usually news (an album, a video), not a tour list
