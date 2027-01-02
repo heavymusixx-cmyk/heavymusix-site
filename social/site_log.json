@@ -1,6 +1,16 @@
 [
  {
   "date": "2027-01-01",
+  "by": "HeavyMusix facts auditor (daily)",
+  "changed": [
+   "Archspire page: added May 22, 2027, The Palladium, Worcester, MA (Shadow of Intent 'Reclaimer' 10th anniversary tour; Metal Injection + Lambgoat).",
+   "CLAUDE.md 'Take the fullest list': a ticket seller's artist page (Live Nation, Ticketmaster, AXS) is never the full tour list."
+  ],
+  "why": "Facts audit: the page held only the 13 Live Nation venues of a 27-date tour. Touches: Archspire band page, Mesa/Worcester city lists. Turned down: adding the other 11 tour dates (Cleveland, Chicago, Lawrence, Salt Lake City, Portland, Seattle, San Francisco, Austin, Dallas, Houston, Sayreville): the announcement gives no per-date bill, so the band-pages task confirms each on a second source first.",
+  "undo": "remove the 2027-05-22 entry from archspire 'tour' in show/bands.json and revert the CLAUDE.md sentence"
+ },
+ {
+  "date": "2027-01-01",
   "by": "Claude, live chat with Heavy",
   "changed": [
    "scripts/scorecard.py: Instagram followers leave out 15 family and friends, past days included."

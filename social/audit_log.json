@@ -2,6 +2,18 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2027-01-01",
+   "checked": 28,
+   "wrong": 1,
+   "fixed": 1,
+   "items": "5 news stories (Burning Witches/Kim Jennett fully re-checked on Blabbermouth + karlobag; Lorna Shore, Arizona weekend, Testament/Chuck Billy, Bleeding Through: tour_check no MISSING), 10 shows (Neurosis Wiltern Jan 2; Obituary Saint Vitus Jan 15 and 16; Tesseract Nile Mesa Jan 22; Wolves in the Throne Room Chicago Jan 19, Philadelphia Jan 25, Brooklyn Jan 26, Mesa Feb 5; Polyphia Phoenix Feb 5 rescheduled date; The Iron Maidens Glendale Jan 30 on the band's own site), 3 band pages (Architects incl. Brazil, Ozzfest UK, Summer Breeze; Archspire incl. Juno, Too Fast to Die, drummer change, tour; As Blood Runs Black), 3 festivals (Mangualde HardMetalFest Jan 9, 70000 Tons of Metal Jan 14-18, ShipRocked Jan 24-30), 2 merch venues (The Wiltern, The Belasco: on Live Nation's no-fee club list, no reversal found), block list (no build warnings), 5 pages at 390/1280 (one h1, no overflow, no broken images, no dead local links)",
+   "errors": [
+    "Archspire page: missing Worcester May 22 of the Shadow of Intent tour (only Live Nation venues copied)"
+   ],
+   "notes": "Archspire: 11 more Shadow of Intent tour dates (Cleveland, Chicago, Lawrence, Salt Lake City, Portland, Seattle, San Francisco, Austin, Dallas, Houston, Sayreville) need a per-date second source before they go on; Asia dates Jan 8 Bangkok, Jan 13-14 Tokyo seen only on concertful. System of a Down + Faith No More, Rio Jan 15, sits in show/world_shows.json on the metal side; both are off the metal radio (FNM is a rock-corner band): left for the world-shows task to judge, not a fact error.",
+   "gap_closed": "CLAUDE.md 'Take the fullest list': ticket-seller artist pages are never the full tour list; build from the announcement."
+  },
+  {
    "date": "2026-12-31",
    "checked": 29,
    "wrong": 3,

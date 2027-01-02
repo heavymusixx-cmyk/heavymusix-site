@@ -9718,7 +9718,8 @@
   "tour": [],
   "tour_checked": "2026-12-23",
   "country_checked": "2026-12-01",
-  "official_tried": "2026-12-08"
+  "official_tried": "2026-12-08",
+  "audited": "2027-01-01"
  },
  "cannibal-corpse": {
   "name": "Cannibal Corpse",
@@ -32373,6 +32374,15 @@
      "https://concertful.com/tour/archspire",
      "https://www.livenation.com/fr-ca/artist/K8vZ9173evf/archspire-events"
     ]
+   },
+   {
+    "d": "2027-05-22",
+    "city": "Worcester, MA",
+    "venue": "The Palladium",
+    "src": [
+     "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+     "https://lambgoat.com/tours/us/ma/worcester/"
+    ]
    }
   ],
   "tour_checked": "2026-12-31",
@@ -32384,7 +32394,8 @@
   "ig_src": [
    "https://www.season-of-mist.com/band/archspire",
    "https://archspire.bandcamp.com/community"
-  ]
+  ],
+  "audited": "2027-01-01"
  },
  "sikth": {
   "name": "SikTh",
@@ -41274,7 +41285,8 @@
    }
   ],
   "tour_checked": "2026-12-30",
-  "official_tried": "2026-12-09"
+  "official_tried": "2026-12-09",
+  "audited": "2027-01-01"
  },
  "converge": {
   "name": "Converge",
