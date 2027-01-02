@@ -296,8 +296,8 @@
 "2026-12-30"
 ],
 "bands/dio.html": [
-"8874a597d436",
-"2026-12-31"
+"44f2beecdcad",
+"2027-01-02"
 ],
 "bands/doomsday.html": [
 "6693ef585c68",
@@ -492,8 +492,8 @@
 "2027-01-02"
 ],
 "bands/iron-maiden.html": [
-"4f454ec09ce4",
-"2027-01-01"
+"2adc3c117075",
+"2027-01-02"
 ],
 "bands/jinjer.html": [
 "6177df8f6617",
@@ -572,7 +572,7 @@
 "2026-12-31"
 ],
 "bands/mastodon.html": [
-"beb2f25eaca7",
+"949130db556c",
 "2027-01-02"
 ],
 "bands/megadeth.html": [
@@ -964,8 +964,12 @@
 "2027-01-01"
 ],
 "history/01-02.html": [
-"5ddc43602744",
-"2027-01-01"
+"dc60e927f419",
+"2027-01-02"
+],
+"history/01-03.html": [
+"e33c23c83adb",
+"2027-01-02"
 ],
 "history/11-15.html": [
 "15a566386a85",
@@ -1296,7 +1300,7 @@
 "2027-01-02"
 ],
 "metal-shows.html": [
-"cba6a0fd0914",
+"653a69a95786",
 "2027-01-02"
 ],
 "metal-shows/adelaide-australia.html": [
@@ -1324,7 +1328,7 @@
 "2027-01-02"
 ],
 "metal-shows/atlanta-ga.html": [
-"a9a190af148f",
+"c10aba968c5a",
 "2027-01-02"
 ],
 "metal-shows/auburn-wa.html": [
@@ -1992,12 +1996,16 @@
 "2027-01-02"
 ],
 "news-archive.html": [
-"e77a9996c73f",
-"2027-01-01"
+"34118efe6f9a",
+"2027-01-02"
 ],
 "news.html": [
 "9bc8d016aa6e",
 ""
+],
+"news/2027-01-02-mastodon-s-troy-sanders-says-merch-not-streaming-pays-the-ba.html": [
+"4932f32bc3ce",
+"2027-01-02"
 ],
 "newsletter.html": [
 "00467fa9e202",
@@ -3044,7 +3052,7 @@
 "2026-12-28"
 ],
 "this-week-in-metal.html": [
-"04500d70ff14",
+"a2279fd817c0",
 "2027-01-02"
 ]
 }
