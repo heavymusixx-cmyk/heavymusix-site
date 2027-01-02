@@ -75,7 +75,7 @@ def from_text(text):
     lines = [x for x in lines if x]
     out = []
     for i, x in enumerate(lines):
-        two = x if day(x)[0] else (x + " " + lines[i + 1] if len(x) <= 9 and i + 1 < len(lines) else "")   # "JAN" / "20"
+        two = x if day(x)[0] else (x + " " + lines[i + 1] if re.fullmatch(M + r"|\d{1,2}\.?", x, re.I) and i + 1 < len(lines) else "")   # "JAN" / "20"
         d, y = day(two)
         if d and len(x) < 160:
             out.append({"d": d, "year": y, "city": "", "venue": "", "text": " | ".join(lines[i:i + 5])[:220]})
@@ -126,7 +126,7 @@ async def read(ctx, key, band):
                     await b.first.click(timeout=3000)
                     await pg.wait_for_timeout(3500)
                     break
-            more = pg.locator(".bit-play-my-city-button ~ .bit-show-more, .bit-show-more-button, text=/^(show all( tour)? dates|show more dates|view all dates|load more)$/i")
+            more = pg.get_by_text(re.compile(r"^\s*(show all( tour)? dates|show more( dates)?|view all( dates)?|load more|more dates)\s*$", re.I))
             if await more.count():
                 try:
                     await more.first.click(timeout=3000)
@@ -151,8 +151,8 @@ async def read(ctx, key, band):
                     shows.append({"d": d, "year": y, "city": e["city"][:80], "venue": e["venue"][:100], "text": e["text"][:220]})
             if not shows and TOUR.search(u + " " + " ".join(texts)[:60000]):
                 shows = [s for s in from_text("\n".join(texts)) if s["d"] >= TODAY]
-                if len(shows) < 2 and not re.search(r"/(tour|shows?|live|dates|gigs|concerts?|events?)", u, re.I):
-                    shows = []   # one stray date on a home page is usually news, not a tour list
+                if not re.search(r"/(tour|shows?|live|dates|gigs|concerts?|events?)", u, re.I) and len({s["d"] for s in shows}) < 4:
+                    shows = []   # a few dates on a home page are usually news (an album, a video), not a tour list
             for h, t in links:
                 if base in urllib.parse.urlparse(h).netloc and (TOUR.search(t[:30]) or re.search(r"/(tour|tours|shows?|live|dates|gigs|concerts?|tour-dates|events)/?$", h, re.I)) \
                         and not re.search(r"merch|product|collection|video|album|news|archive|past", h, re.I):
@@ -164,7 +164,7 @@ async def read(ctx, key, band):
     uniq = {}
     for s in sorted(shows, key=lambda s: s["d"]):
         if s["d"] >= TODAY:
-            uniq.setdefault((s["d"], s["city"] or s["text"][:40]), s)
+            uniq.setdefault((s["d"], s["city"]), s)
     rows = [{"d": s["d"].isoformat(), "city": s["city"], "venue": s["venue"], "text": s["text"], **({} if s["year"] else {"no_year": True})} for s in uniq.values()]
     got = "dates" if rows else "robots no" if blocked and not seen else "unreadable"
     ours = {t["d"] for t in band.get("tour") or [] if t["d"] >= TODAY.isoformat()}
