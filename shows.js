@@ -75,20 +75,20 @@ var SHOWS = [
   {date:"2027-04-13", bands:"Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour", "https://loudwire.com/power-trip-2027-tour-dates-north-america/"]},
   {date:"2027-04-18", bands:"Unto Others, Pallbearer", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://metalinjection.net/tour-dates/unto-others-2027-north-american-tour-dates"]},
   {date:"2027-04-24", bands:"President, Holding Absence, SACE6, Ando San", venue:"Arizona Financial Theatre", city:"Phoenix"},
-  {date:"2027-04-26", bands:"Iron Maiden", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
+  {date:"2027-04-26", bands:"Iron Maiden", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix", src:["https://blabbermouth.net/news/iron-maiden-announces-surprise-return-to-north-america-in-2027", "https://loudwire.com/iron-maiden-2027-north-american-tour/"]},
   {date:"2027-04-27", bands:"Meshuggah, Testament, Blood Incantation", venue:"Arizona Financial Theatre", city:"Phoenix", src:["https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation", "https://loudwire.com/meshuggah-2027-tour-testament-blood-incantation/"]},
   {date:"2027-05-04", bands:"Shadow of Intent, Archspire, Disembodied Tyrant, Enterprise Earth", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027","https://www.livenation.com/event/vv1ke8vPreGA1GoIA/shadow-of-intent-reclaimer-10th-anniversary-north-american-tour"]},
   {date:"2027-05-07", bands:"Seven Spires, Aether Realm", venue:"Nile Theater", city:"Mesa", age:"All ages"},
   {date:"2027-05-09", bands:"Carnifex, Left To Suffer, Winds Of Plague, Crown Magnetar, Pathology, The Crimson Armada", venue:"The Van Buren", city:"Phoenix", src:["https://metalinjection.net/tour-dates/carnifex-2027-tour-dates", "https://www.ticketmaster.com/carnifex-tickets/artist/1132149"]},
-  {date:"2027-05-12", bands:"Deftones, Knocked Loose, Julie", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
+  {date:"2027-05-12", bands:"Deftones, Knocked Loose, Julie", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix", src:["https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour", "https://loudwire.com/deftones-2027-north-american-tour-knocked-loose/"]},
   {date:"2027-05-13", bands:"The Dead Daisies, BulletBoys", venue:"Marquee Theatre", city:"Tempe"},
-  {date:"2027-05-15", bands:"Megadeth, Anthrax, Kerry King", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
+  {date:"2027-05-15", bands:"Megadeth, Anthrax, Kerry King", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix", src:["https://www.megadeth.com/pages/tour", "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"]},
   {date:"2027-05-15", bands:"Avatar, The Barbarians of California", venue:"Marquee Theatre", city:"Tempe"},
   {date:"2027-05-19", bands:"Powerman 5000, Aesthetic Perfection", venue:"Marquee Theatre", city:"Tempe"},
   {date:"2027-05-29", bands:"In This Moment", venue:"Rialto Theatre", city:"Tucson", src:["https://www.livenation.com/venue/KovZpZAdlFaA/rialto-theatre-tucson-events", "https://lambgoat.com/tours/us/az/tucson/"]},
   {date:"2027-06-13", bands:"A Perfect Circle, The Cult", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
-  {date:"2027-06-16", bands:"Papa Roach, Ice Nine Kills, Ninth Key", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix"},
-  {date:"2027-08-18", bands:"Slipknot, Bring Me The Horizon, Motionless In White", venue:"Chase Field", city:"Phoenix"}
+  {date:"2027-06-16", bands:"Papa Roach, Ice Nine Kills, Ninth Key", venue:"Talking Stick Resort Amphitheatre", city:"Phoenix", src:["https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills", "https://metalinjection.net/tour-dates/papa-roach-announces-2027-arena-tour-with-ice-nine-kills"]},
+  {date:"2027-08-18", bands:"Slipknot, Bring Me The Horizon, Motionless In White", venue:"Chase Field", city:"Phoenix", src:["https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour", "https://loudwire.com/slipknot-2027-tour-dates/"]}
 ];
 
 function azToday(){

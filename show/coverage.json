@@ -1,6 +1,6 @@
 {
  "_about": "Major metal cities and clubs HeavyMusix still lacks or covers thinly (owner, Dec 20, 2026: \"Any other major metal clubs and cities we missed ... Keep digging finding adding daily\"). The nightly world-shows task works through 'missing' first, then 'thin', moves a city to 'covered' once it has 3+ checked shows (a city page), and adds at least one newly found major metal city or club per run. Two sources per show, age when posted. priority_cities: cities Heavy flagged; the nightly task does these FIRST, a deep pass of every listed club, then removes the entry once the city has its shows checked.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "missing_cities": [
   "Athens, Greece (Dec 24, 2026: 3 checked shows at Gagarin 205: Up the Hammers XXI Mar 5-6, Moonspell Mar 31; still to check Kyttaro Live, An Club, Gazarte, Fuzz Club calendars; lead: Brujeria Mar 21 at Gazarte needs a second source; Dec 26: Brujeria and Criminal Mar 21 at Gazarte Ground Stage still on Lambgoat's listing only); Dec 28: still no second source for Brujeria Mar 21; leads needing a band or second source: Onslaught Jan 10 and Athens Extreme Festival Jan 9 at Kyttaro, Mammothfest Athens Feb 6 at Gazarte (Grand Magus), Suicidal Angels Apr 10 at Fuzz Club, Black Veil Brides Feb 11 at Floyd); Dec 31: +2 checked (Brujeria + Criminal Mar 21 Gazarte Ground Stage; Asphyx + Suicidal Angels Apr 10 Fuzz Club); Onslaught Jan 10 Kyttaro (Athens Extreme Fest day 2) on the official ticket seller only",
   "Rio de Janeiro, Brazil (Dec 23, 2026: 1 checked show, System of a Down + Faith No More at Maracanã Jan 15; leads: Hellripper Jan 14 at Experience Music, Alcest Feb 19 at Teatro Rival, Angra Apr 30 at Vivo Rio, just past 120 days) (Dec 28: Hellripper and Alcest leads still on aggregators only)",
@@ -17,10 +17,10 @@
   "Cape Town, South Africa",
   "Johannesburg, South Africa",
   "Tel Aviv, Israel",
-  "Tilburg, Netherlands (013, Roadburn's host club)",
+  "Tilburg, Netherlands (013, Roadburn's host club); Jan 1, 2027: 013 checked: +3 checked (Delain Feb 11, Amorphis Feb 14, Alcest Mar 21), Dragonforce Apr 11 already listed; leads: Imminence + August Burns Red Jan 10 (TBA in both announcements, lambgoat only), Emmure + Spite Feb 1",
   "Katowice, Poland (Spodek, Maniac Festival host; metal tours route through Poland)",
   "Padova, Italy (Hall: Anthrax, Kerry King, Sacred Reich Mar 27, 2027 lead; confirm venue name)",
-  "Birmingham, UK (birthplace of heavy metal; O2 Institute, The Asylum and Hare & Hounds host touring metal bands)",
+  "Birmingham, UK (birthplace of heavy metal; O2 Institute, The Asylum and Hare & Hounds host touring metal bands); Jan 1, 2027: O2 Institute, XOYO, O2 Academy and BP Pulse checked via tour announcements: +2 checked (Wage War Jan 20 O2 Institute; Alcest Mar 18 O2 Institute), Megadeth Mar 18 already listed and Whitechapel, Obscura, Pain Of Truth, Peelingflesh, Mastodon dates on band pages; leads: Kingdom of Giants Apr 7 O2 Institute 2, Chat Pile Feb 5 O2 Institute (lambgoat only)",
   "Thessaloniki, Greece (Dec 24, 2026: Principal Club hosts touring metal, e.g. Moonspell Mar 30, 2027)",
   "Leipzig, Germany (Dec 24, 2026: Hellraiser is a touring metal club)",
   "Lyon, France (Dec 25, 2026: Transbordeur and La Rayonne host touring metal: Dragonforce Apr 13, Whitechapel Feb 7, Revocation Apr 25)",
@@ -32,7 +32,8 @@
   "Turku, Finland (Dec 28, 2026: Finland's next city after Helsinki and Tampere; find its touring metal clubs and check their calendars)",
   "Dessel, Belgium (Dec 29, 2026: Graspop Metal Meeting's host town; check its festival dates and any club shows nearby in Antwerp province)",
   "Kaohsiung, Taiwan (Dec 30, 2026: Megaport Festival's host city, Taiwan's biggest rock and metal festival; check the 2027 lineup and dates)",
-  "Thessaloniki, Greece (Dec 31, 2026: clubs Principal Club Theater, Eightball Club, WE; leads on aggregators only, confirm each: Batushka Jan 17 WE, The Exploited Jan 22 Principal, Carcass Mar 16 Principal, Brujeria Mar 20 Eightball, Igorrr Mar 21 Principal, Moonspell Mar 30 Principal, Rage Apr 1 Principal, Gaerea Apr 8 Eightball, Asphyx + Suicidal Angels Apr 9 WE)"
+  "Thessaloniki, Greece (Dec 31, 2026: clubs Principal Club Theater, Eightball Club, WE; leads on aggregators only, confirm each: Batushka Jan 17 WE, The Exploited Jan 22 Principal, Carcass Mar 16 Principal, Brujeria Mar 20 Eightball, Igorrr Mar 21 Principal, Moonspell Mar 30 Principal, Rage Apr 1 Principal, Gaerea Apr 8 Eightball, Asphyx + Suicidal Angels Apr 9 WE)",
+  "Wiesbaden, Germany (Jan 1, 2027: Schlachthof, 2,300 standing per its own site, hosts touring metal: Amorphis Jan 30, Alcest Apr 1 checked; check its calendar)"
  ],
  "thin_countries": [
   "Finland (Dec 28, 2026: Tampere checked: U.D.O. Feb 20 at Tavara-asema added; Whitechapel Feb 26 and The Halo Effect Mar 18 already on band pages; leads: Bloodred Hourglass + Brymir Mar 12 Tavara-asema, Signs of the Swarm Feb 13 (venue unclear: Olympia or F54), In Flames & Trivium May 3 Nokia Arena (past 120 days); next: Turku, Oulu)",
@@ -275,6 +276,18 @@
    "Principal Club Theater",
    "Eightball Club",
    "WE Cultural & Sports Complex"
+  ],
+  "Birmingham, UK": [
+   "O2 Institute",
+   "XOYO",
+   "O2 Academy Birmingham",
+   "The Asylum",
+   "Hare & Hounds",
+   "BP Pulse Live"
+  ],
+  "Tilburg, Netherlands": [
+   "013",
+   "Little Devil"
   ]
  },
  "agency_rosters": {

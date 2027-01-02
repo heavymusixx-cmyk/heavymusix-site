@@ -159,12 +159,16 @@
   {
    "venue": "Gasometer | Vienna, Austria",
    "shows": 4,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2027-01-01",
+   "note": "planet.tt/standorte: \"variable\" capacity, no number"
   },
   {
    "venue": "Huxleys Neue Welt | Berlin, Germany",
    "shows": 4,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2027-01-01",
+   "note": "huxleysneuewelt.de gives no number"
   },
   {
    "venue": "La Riviera | Madrid, Spain",
@@ -174,7 +178,11 @@
   {
    "venue": "OVO Hydro | Glasgow, UK",
    "shows": 4,
-   "status": "todo"
+   "status": "done",
+   "date": "2027-01-01",
+   "cap": 14300,
+   "src": "https://www.sec.co.uk/organise-an-event/event-spaces/ovo-hydro",
+   "note": "up to 14,300"
   },
   {
    "venue": "Preserving Underground | New Kensington, PA",
@@ -189,12 +197,18 @@
   {
    "venue": "Rescue Rooms | Nottingham, UK",
    "shows": 4,
-   "status": "todo"
+   "status": "done",
+   "date": "2027-01-01",
+   "cap": 450,
+   "src": "https://www.rescuerooms.com/blog/venue-private-hire/",
+   "note": "main room; Red Room 100"
   },
   {
    "venue": "Rockhal | Esch-sur-Alzette, Luxembourg",
    "shows": 4,
-   "status": "todo"
+   "status": "not posted",
+   "date": "2027-01-01",
+   "note": "rockhal.lu/about gives only a 180-6,500 range for its four spaces"
   },
   {
    "venue": "Rose Bowl | Pasadena, CA",
@@ -204,7 +218,11 @@
   {
    "venue": "Schlachthof | Wiesbaden, Germany",
    "shows": 4,
-   "status": "todo"
+   "status": "done",
+   "date": "2027-01-01",
+   "cap": 2300,
+   "src": "https://schlachthof-wiesbaden.de/mieten",
+   "note": "Halle, standing; Kesselhaus 300"
   },
   {
    "venue": "Substage | Karlsruhe, Germany",

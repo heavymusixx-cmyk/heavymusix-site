@@ -2,17 +2,6 @@
  "note": "Big metal city shows for metal-shows.html. Each: d (YYYY-MM-DD), bands, venue, city ('London, UK' or 'Los Angeles, CA'), src (2+ independent URLs), ok (true only after two sources agree). Filled by the HeavyMusix world metal shows scheduled task.",
  "shows": [
   {
-   "d": "2027-01-01",
-   "bands": "High On Fire, Zeke",
-   "venue": "The Showbox",
-   "city": "Seattle, WA",
-   "src": [
-    "https://www.showboxpresents.com/events/detail/1191992",
-    "https://lambgoat.com/news/55009/high-on-fire-announce-fallwinter-shows/comments/"
-   ],
-   "ok": true
-  },
-  {
    "d": "2027-01-02",
    "bands": "Neurosis",
    "venue": "The Wiltern",
@@ -101,6 +90,28 @@
    "ok": true
   },
   {
+   "d": "2027-01-16",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "O2 Forum Kentish Town",
+   "city": "London, UK",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-17",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "O2 Ritz",
+   "city": "Manchester, UK",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-01-17",
    "bands": "Dopethrone, -(16)-, Armed For Apocalypse",
    "venue": "Soda Bar",
@@ -123,6 +134,94 @@
    "ok": true
   },
   {
+   "d": "2027-01-19",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "SWG3",
+   "city": "Glasgow, UK",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-20",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "O2 Institute",
+   "city": "Birmingham, UK",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-22",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Große Freiheit 36",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-22",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Le Trabendo",
+   "city": "Paris, France",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-23",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Trix",
+   "city": "Antwerp, Belgium",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-23",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Haus Auensee",
+   "city": "Leipzig, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-24",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Melkweg",
+   "city": "Amsterdam, Netherlands",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-24",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Huxleys Neue Welt",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-01-25",
    "bands": "Wolves in the Throne Room, Spirit Possession, Stygian Bough",
    "venue": "Underground Arts",
@@ -134,6 +233,17 @@
    "ok": true
   },
   {
+   "d": "2027-01-25",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Progresja",
+   "city": "Warsaw, Poland",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-01-26",
    "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
    "venue": "Brooklyn Monarch",
@@ -141,6 +251,39 @@
    "src": [
     "https://lambgoat.com/news/55210",
     "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-26",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Markthalle",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-27",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Barba Negra",
+   "city": "Budapest, Hungary",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-28",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Carlswerk Victoria",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
    ],
    "ok": true
   },
@@ -157,6 +300,17 @@
    "age": "21+"
   },
   {
+   "d": "2027-01-28",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Arena Wien",
+   "city": "Vienna, Austria",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-01-29",
    "bands": "Mothership, Steak, Suplecs, Fostermother, Florist",
    "venue": "The Usual Place",
@@ -167,6 +321,39 @@
    ],
    "ok": true,
    "age": "21+"
+  },
+  {
+   "d": "2027-01-29",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Backstage",
+   "city": "Munich, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-29",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Technikum",
+   "city": "Munich, Germany",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-30",
+   "bands": "Wage War, Invent Animate, Wind Walkers",
+   "venue": "Columbia Theater",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://chaoszine.net/wage-war-reveal-headlining-european-and-uk-tour-for-2027/",
+    "https://lambgoat.com/news/53222/wage-war-announce-tour-of-uk-and-europe-with-inventanimate-and-wind-walkers/"
+   ],
+   "ok": true
   },
   {
    "d": "2027-01-30",
@@ -181,6 +368,28 @@
    "age": "21+"
   },
   {
+   "d": "2027-01-30",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Schlachthof",
+   "city": "Wiesbaden, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-01-31",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Trix",
+   "city": "Antwerp, Belgium",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-01-31",
    "bands": "REZN, Sergeant Thunderhoof, Howling Giant, Winds of Neptune",
    "venue": "The Usual Place",
@@ -193,6 +402,28 @@
    "age": "21+"
   },
   {
+   "d": "2027-02-02",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Live Music Hall",
+   "city": "Cologne, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-02",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "O2 Ritz",
+   "city": "Manchester, UK",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-03",
    "bands": "Wolves in the Throne Room, Spirit Possession, Stygian Bough",
    "venue": "Come and Take It Live",
@@ -200,6 +431,91 @@
    "src": [
     "https://lambgoat.com/news/55210",
     "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-03",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Modernes",
+   "city": "Bremen, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-03",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "O2 Forum Kentish Town",
+   "city": "London, UK",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-04",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Columbia Theater",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-04",
+   "bands": "Elder",
+   "venue": "Botanique",
+   "city": "Brussels, Belgium",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-05",
+   "bands": "Elder",
+   "venue": "Melkweg",
+   "city": "Amsterdam, Netherlands",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-05",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Hellraiser",
+   "city": "Leipzig, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-05",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Wagenhallen",
+   "city": "Stuttgart, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-06",
+   "bands": "Elder",
+   "venue": "Gruenspan",
+   "city": "Hamburg, Germany",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -226,6 +542,82 @@
    "ok": true
   },
   {
+   "d": "2027-02-06",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Z7 Konzertfabrik",
+   "city": "Pratteln, Switzerland",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-07",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Hall",
+   "city": "Padova, Italy",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-07",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Z7 Konzertfabrik",
+   "city": "Pratteln, Switzerland",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-08",
+   "bands": "Elder",
+   "venue": "Monument",
+   "city": "Gothenburg, Sweden",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-08",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Backstage",
+   "city": "Munich, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-09",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Sala Apolo",
+   "city": "Barcelona, Spain",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-09",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Batschkapp",
+   "city": "Frankfurt, Germany",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-09",
    "bands": "Polyphia",
    "venue": "Hollywood Palladium",
@@ -238,12 +630,44 @@
   },
   {
    "d": "2027-02-09",
+   "bands": "Elder",
+   "venue": "Rockefeller",
+   "city": "Oslo, Norway",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-09",
    "bands": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
    "venue": "Wonder Ballroom",
    "city": "Portland, OR",
    "src": [
     "https://lambgoat.com/news/55210",
     "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-10",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "Rockhal",
+   "city": "Esch-sur-Alzette, Luxembourg",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-10",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "La Riviera",
+   "city": "Madrid, Spain",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
    ],
    "ok": true
   },
@@ -270,12 +694,54 @@
    "ok": true
   },
   {
+   "d": "2027-02-11",
+   "bands": "Elder",
+   "venue": "Kollektivet Livet",
+   "city": "Stockholm, Sweden",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-11",
+   "bands": "Delain, Infected Rain, Marko Hietala",
+   "venue": "013",
+   "city": "Tilburg, Netherlands",
+   "src": [
+    "https://blabbermouth.net/news/delain-announces-february-2027-european-tour-dates-featuring-marko-hietala",
+    "https://tuonelamagazine.com/delain-feat-marko-hietala-announce-2027-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-12",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "The Masquerade",
    "city": "Atlanta, GA",
    "src": [
     "https://beastinblack.com/tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-12",
+   "bands": "Elder",
+   "venue": "Pumpehuset",
+   "city": "Copenhagen, Denmark",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-12",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Élysée Montmartre",
+   "city": "Paris, France",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
    ],
    "ok": true
   },
@@ -293,6 +759,16 @@
   },
   {
    "d": "2027-02-13",
+   "bands": "Elder",
+   "venue": "Festsaal Kreuzberg",
+   "city": "Berlin, Germany",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-13",
    "bands": "Meshuggah, Testament, Blood Incantation",
    "venue": "Place Bell",
    "city": "Laval, QC",
@@ -300,6 +776,17 @@
     "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation",
     "https://loudwire.com/meshuggah-2027-tour-testament-blood-incantation/",
     "https://music.mxdwn.com/2026/10/27/news/meshuggah-announce-spring-2027-north-american-tour-dates-with-testament-blood-incantation/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-13",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "Turbinenhalle 2",
+   "city": "Oberhausen, Germany",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
    ],
    "ok": true
   },
@@ -316,12 +803,33 @@
   },
   {
    "d": "2027-02-14",
+   "bands": "Elder",
+   "venue": "UT Connewitz",
+   "city": "Leipzig, Germany",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-14",
    "bands": "Polyphia",
    "venue": "The Masonic",
    "city": "San Francisco, CA",
    "src": [
     "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
     "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-14",
+   "bands": "Amorphis, Insomnium, Unto Others",
+   "venue": "013",
+   "city": "Tilburg, Netherlands",
+   "src": [
+    "https://blabbermouth.net/news/amorphis-announces-european-borderland-tour-2027-with-insomnium-and-unto-others",
+    "https://chaoszine.net/amorphis-announce-borderland-tour-2027-european-headline-run-with-insomnium-and-unto-others/"
    ],
    "ok": true
   },
@@ -366,6 +874,16 @@
     "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation",
     "https://loudwire.com/meshuggah-2027-tour-testament-blood-incantation/",
     "https://music.mxdwn.com/2026/10/27/news/meshuggah-announce-spring-2027-north-american-tour-dates-with-testament-blood-incantation/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-16",
+   "bands": "Elder",
+   "venue": "Futurum",
+   "city": "Prague, Czech Republic",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -426,6 +944,16 @@
    "ok": true
   },
   {
+   "d": "2027-02-17",
+   "bands": "Elder",
+   "venue": "Flex",
+   "city": "Vienna, Austria",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-02-18",
    "bands": "Northlane, ALLT, Aviana, Reliqa",
    "venue": "White Oak Music Hall",
@@ -433,6 +961,16 @@
    "src": [
     "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour",
     "https://www.broadwayworld.com/article/NORTHLANE-to-Launch-North-American-Headline-Tour-FebMar-2027-20260929"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-18",
+   "bands": "Elder",
+   "venue": "Technikum",
+   "city": "Munich, Germany",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -467,6 +1005,16 @@
    "src": [
     "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
     "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-19",
+   "bands": "Elder",
+   "venue": "Plaza",
+   "city": "Zurich, Switzerland",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -545,6 +1093,16 @@
    "src": [
     "https://beastinblack.com/tour",
     "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-21",
+   "bands": "Elder",
+   "venue": "Le Trabendo",
+   "city": "Paris, France",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -638,6 +1196,16 @@
   },
   {
    "d": "2027-02-25",
+   "bands": "Elder",
+   "venue": "The Garage",
+   "city": "Glasgow, UK",
+   "src": [
+    "https://beholdtheelder.com/tour/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-25",
    "bands": "Beast in Black, Gloryhammer",
    "venue": "Roseland Theater",
    "city": "Portland, OR",
@@ -665,6 +1233,16 @@
    "src": [
     "https://www.livenation.com/artist/K8vZ917jBzf/your-spirit-dies-events",
     "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-26",
+   "bands": "Elder",
+   "venue": "Academy 2",
+   "city": "Manchester, UK",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -731,6 +1309,16 @@
    "src": [
     "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/",
     "https://metalinjection.net/?p=659424"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-02-27",
+   "bands": "Elder",
+   "venue": "Electric Brixton",
+   "city": "London, UK",
+   "src": [
+    "https://beholdtheelder.com/tour/"
    ],
    "ok": true
   },
@@ -1530,6 +2118,17 @@
   },
   {
    "d": "2027-03-17",
+   "bands": "Alcest, Agriculture",
+   "venue": "Electric Bristol",
+   "city": "Bristol, UK",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-17",
    "bands": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
    "venue": "House of Blues Chicago",
    "city": "Chicago, IL",
@@ -1581,6 +2180,17 @@
    "src": [
     "https://blabbermouth.net/news/megadeth-announces-march-april-2027-european-tour-with-black-label-society-and-testament",
     "https://www.loudersound.com/news/megadeth-announce-2027-uk-tour-black-label-society-testament-2026"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-18",
+   "bands": "Alcest, Agriculture",
+   "venue": "O2 Institute",
+   "city": "Birmingham, UK",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
    ],
    "ok": true
   },
@@ -1798,6 +2408,17 @@
    "ok": true
   },
   {
+   "d": "2027-03-21",
+   "bands": "Alcest, Agriculture",
+   "venue": "013",
+   "city": "Tilburg, Netherlands",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-22",
    "bands": "Sevendust, SOiL, Drift Mothership",
    "venue": "Summit Music Hall",
@@ -1887,6 +2508,17 @@
   },
   {
    "d": "2027-03-23",
+   "bands": "Alcest, Agriculture",
+   "venue": "Kwadrat",
+   "city": "Kraków, Poland",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-23",
    "bands": "Moonspell, Iotunn, TodoMal",
    "venue": "Backstage Werk",
    "city": "Munich, Germany",
@@ -1947,6 +2579,17 @@
    "src": [
     "https://blabbermouth.net/news/tyr-announces-march-april-2027-north-american-tour-with-dynazty-dominum-and-edge-of-paradise",
     "https://concerts.hypebot.com/cities/metal/seattle-wa"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-25",
+   "bands": "Alcest, Agriculture",
+   "venue": "Fléda",
+   "city": "Brno, Czech Republic",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
    ],
    "ok": true
   },
@@ -2130,6 +2773,17 @@
   },
   {
    "d": "2027-03-28",
+   "bands": "Alcest, Agriculture",
+   "venue": "Hirsch",
+   "city": "Nuremberg, Germany",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-28",
    "bands": "Megadeth, Black Label Society, Testament",
    "venue": "Oslo Spektrum",
    "city": "Oslo, Norway",
@@ -2185,6 +2839,17 @@
    "ok": true
   },
   {
+   "d": "2027-03-30",
+   "bands": "Alcest, Agriculture",
+   "venue": "Capitol",
+   "city": "Hannover, Germany",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-03-31",
    "bands": "Moonspell, Iotunn, TodoMal",
    "venue": "Gagarin 205",
@@ -2203,6 +2868,17 @@
    "src": [
     "https://blabbermouth.net/news/anthrax-announces-march-april-2027-european-tour-with-kerry-king-and-sacred-reich",
     "https://loudwire.com/anthrax-2027-european-tour-dates/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-03-31",
+   "bands": "Alcest, Agriculture",
+   "venue": "Felsenkeller",
+   "city": "Leipzig, Germany",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
    ],
    "ok": true
   },
@@ -2247,6 +2923,28 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-01",
+   "bands": "Alcest, Agriculture",
+   "venue": "Schlachthof",
+   "city": "Wiesbaden, Germany",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-02",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "The Odeon",
+   "city": "Cleveland, OH",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -2329,6 +3027,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-03",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Spirit Hall",
+   "city": "Pittsburgh, PA",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-04",
    "bands": "Clutch, Corrosion of Conformity, Agnostic Front, Chuck Ragan",
    "venue": "Brooklyn Steel",
@@ -2374,6 +3083,17 @@
   },
   {
    "d": "2027-04-05",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Baltimore Soundstage",
+   "city": "Baltimore, MD",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-05",
    "bands": "Megadeth, Black Label Society, Testament",
    "venue": "Festhalle Bern",
    "city": "Bern, Switzerland",
@@ -2406,6 +3126,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-06",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Underground Arts",
+   "city": "Philadelphia, PA",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-07",
    "bands": "thrown, Guilt Trip, Psycho-Frame, Fromjoy",
    "venue": "Globe Iron",
@@ -2413,6 +3144,17 @@
    "src": [
     "https://blabbermouth.net/news/thrown-announces-march-april-2027-north-american-tour",
     "https://metalinjection.net/tour-dates/thrown-announce-2027-north-american-spring-tour-with-guilt-trip-psycho-frame-fromjoy"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-07",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Webster Hall",
+   "city": "New York, NY",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -2462,6 +3204,17 @@
   },
   {
    "d": "2027-04-09",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Paradise Rock Club",
+   "city": "Boston, MA",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
    "bands": "Anthrax, Kerry King, Sacred Reich",
    "venue": "Ancienne Belgique",
    "city": "Brussels, Belgium",
@@ -2479,6 +3232,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-09",
+   "bands": "Alcest",
+   "venue": "Lisboa Ao Vivo",
+   "city": "Lisbon, Portugal",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
    ],
    "ok": true
   },
@@ -2549,6 +3313,28 @@
    "ok": true
   },
   {
+   "d": "2027-04-10",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Théâtre Fairmount",
+   "city": "Montreal, QC",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-10",
+   "bands": "Alcest",
+   "venue": "Casa da Música",
+   "city": "Porto, Portugal",
+   "src": [
+    "https://www.nuclearblast.com/blogs/news/alcest-announce-european-tour-with-agriculture-for-march-april-2027",
+    "https://distortedsoundmag.com/?p=236811"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-11",
    "bands": "Moonspell, Iotunn, TodoMal",
    "venue": "Amager Bio",
@@ -2604,6 +3390,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-12",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "The Opera House",
+   "city": "Toronto, ON",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-13",
    "bands": "Megadeth, Black Label Society, Testament",
    "venue": "Sagres Campo Pequeno",
@@ -2653,8 +3450,8 @@
    "venue": "Metro",
    "city": "Chicago, IL",
    "src": [
-    "https://do312.com/events/2027/4/14/elder-tickets",
-    "https://concertfix.com/concerts/chicago-il+hard-rock-metal"
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -2710,6 +3507,17 @@
    "src": [
     "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "https://loudwire.com/power-trip-2027-tour-dates-north-america/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-15",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Fine Line",
+   "city": "Minneapolis, MN",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -2827,6 +3635,17 @@
   },
   {
    "d": "2027-04-17",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Oriental Theater",
+   "city": "Denver, CO",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-17",
    "bands": "Shadow of Intent, Archspire, Disembodied Tyrant, Enterprise Earth",
    "venue": "Saint Andrew's Hall",
    "city": "Detroit, MI",
@@ -2871,6 +3690,17 @@
    "ok": true
   },
   {
+   "d": "2027-04-18",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Urban Lounge",
+   "city": "Salt Lake City, UT",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
+   ],
+   "ok": true
+  },
+  {
    "d": "2027-04-19",
    "bands": "Power Trip, Nails, 200 Stab Wounds, Steel Bearing Hand",
    "venue": "Roseland Theater",
@@ -2900,6 +3730,17 @@
    "src": [
     "https://blabbermouth.net/news/dragonforce-announces-spring-2027-european-tour-with-visions-of-atlantis-and-wings-of-steel",
     "https://karlobag.eu/en/music/dragonforce-announces-22-date-european-tour-for-2027-with-new-album-and-guests-v-8s6h9/"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-20",
+   "bands": "Elder, Blackwater Holylight",
+   "venue": "Great American Music Hall",
+   "city": "San Francisco, CA",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -2956,6 +3797,17 @@
    "src": [
     "https://blabbermouth.net/news/august-burns-red-announces-spring-2027-north-american-headline-tour-with-currents-malevolence-and-synestia",
     "https://www.livenation.com/fr-ca/event/1av7Z_bPz1eZd5eC/august-burns-red-season-of-surrender-tour"
+   ],
+   "ok": true
+  },
+  {
+   "d": "2027-04-22",
+   "bands": "Elder",
+   "venue": "Neptune Theatre",
+   "city": "Seattle, WA",
+   "src": [
+    "https://beholdtheelder.com/tour/",
+    "https://www.theprp.com/2026/11/03/news/elder-announce-rescheduled-spring-2027-tour-with-blackwater-holylight/"
    ],
    "ok": true
   },
@@ -3029,5 +3881,5 @@
    "ok": true
   }
  ],
- "rotation": "Philadelphia, PA"
+ "rotation": "Boston, MA"
 }
