@@ -17186,7 +17186,12 @@
   "official": "https://www.metallica.com/",
   "official_ok": true,
   "ig": "metallica",
-  "ig_ok": true
+  "ig_ok": true,
+  "tour_own": {
+   "url": "https://www.metallica.com/tour/",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "cradle-of-filth": {
   "name": "Cradle Of Filth",
@@ -21087,7 +21092,12 @@
   "ig_src": [
    "https://www.metalblade.com/us/news/the-black-dahlia-murder-releases-new-album-nightbringers-today/",
    "https://www.dirtyskunks.org/bandinfo/theblackdahliamurder.html"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.tbdmofficial.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "dillinger-escape-plan": {
   "name": "Dillinger Escape Plan",
@@ -24001,7 +24011,12 @@
   "ig_ok": true,
   "ig_src": [
    "https://www.realmofobscura.com/"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://realmofobscura.com/live/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "every-time-i-die": {
   "name": "Every Time I Die",
@@ -25847,7 +25862,12 @@
   "country_checked": "2026-12-03",
   "official": "https://www.deathangel.us",
   "official_ok": true,
-  "ig_tried": "2026-12-30: deathangelofficial on Nuclear Blast shop only"
+  "ig_tried": "2026-12-30: deathangelofficial on Nuclear Blast shop only",
+  "tour_own": {
+   "url": "https://www.deathangel.us/tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "beyond-creation": {
   "name": "Beyond Creation",
@@ -26159,7 +26179,12 @@
   "country_checked": "2026-11-30",
   "official": "https://beyondcreationofficial.com",
   "official_ok": true,
-  "ig_tried": "2026-12-29"
+  "ig_tried": "2026-12-29",
+  "tour_own": {
+   "url": "https://beyondcreationofficial.com/tour/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "whitechapel": {
   "name": "Whitechapel",
@@ -26737,7 +26762,12 @@
   "country_checked": "2026-12-01",
   "official": "https://whitechapelband.com",
   "official_ok": true,
-  "ig_tried": "2026-12-30: whitechapelband on Metal Blade only"
+  "ig_tried": "2026-12-30: whitechapelband on Metal Blade only",
+  "tour_own": {
+   "url": "https://whitechapelband.com/pages/tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "overkill": {
   "name": "Overkill",
@@ -33714,7 +33744,12 @@
   "official": "https://www.lamb-of-god.com",
   "official_ok": true,
   "ig": "lambofgod",
-  "ig_ok": true
+  "ig_ok": true,
+  "tour_own": {
+   "url": "https://www.lamb-of-god.com/tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "devildriver": {
   "name": "DevilDriver",
@@ -38359,7 +38394,12 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-04",
   "official": "https://www.ladrones.mx",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.ladrones.mx/tour/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "bullet-for-my-valentine": {
   "name": "Bullet For My Valentine",
@@ -38853,7 +38893,12 @@
   "tour_checked": "2026-12-30",
   "country_checked": "2026-12-03",
   "official": "https://www.bulletformyvalentine.com/",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.bulletformyvalentine.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "empty-shell-casing": {
   "name": "Empty Shell Casing",
@@ -40202,7 +40247,12 @@
   "tour_checked": "2026-12-30",
   "country_checked": "2026-12-03",
   "official": "https://www.pro-rock.com/",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.pro-rock.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "thrown": {
   "name": "thrown",
@@ -42685,7 +42735,12 @@
   ],
   "tour_checked": "2026-12-30",
   "official": "https://coc.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://coc.com/pages/tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "cro-mags": {
   "name": "Cro-Mags",
@@ -46320,7 +46375,12 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-27"
+  "tour_checked": "2026-12-27",
+  "tour_own": {
+   "url": "https://www.vomitory.net",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "necrot": {
   "name": "Necrot",
@@ -50865,7 +50925,12 @@
   "ig_src": [
    "https://napalmdeath.org/",
    "https://first-avenue.com/performer/napalm-death/"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://napalmdeath.org/tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "memoriam": {
   "name": "Memoriam",
@@ -60325,7 +60390,12 @@
   ],
   "tour_checked": "2026-12-31",
   "official": "https://www.augustburnsred.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://augustburnsred.com/#tour",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "for-today": {
   "name": "For Today",
