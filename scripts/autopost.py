@@ -62,7 +62,7 @@ else:
 # replace the planned ones; anything left out keeps the plan's version (owner, Dec 19, 2026: "adjust posts").
 for q in load("social/queue.json", []):
     if q.get("date") == today and q.get("slot") == slot:
-        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "collabs", "slides", "third_short") and v})
+        item.update({k: v for k, v in q.items() if k in ("kicker", "big", "body", "hook", "text", "ask", "page", "more", "tags", "video", "music_credit", "credit_on_screen", "collabs", "slides", "third_short") and v})
         # Dec 28, 2026: "third_short" was dropped here, so a queued 1:41/3:41 PM story marked for a Short (Slayer Dec 30,
         # DIO Dec 29) went out as a picture with no video, and yt_short.py then found no video to upload.
         print("Using the hand-written post from social/queue.json")
@@ -152,7 +152,7 @@ try:
     if item.get("video") and os.path.exists(item["video"]) and not os.path.exists(reel_path):
         import shutil
         shutil.copyfile(item["video"], reel_path)
-        json.dump({"credit": item.get("music_credit", "")}, open(reel_path + ".json", "w"))
+        json.dump({"credit": item.get("music_credit", ""), "credit_on_screen": bool(item.get("credit_on_screen"))}, open(reel_path + ".json", "w"))
     if not os.path.exists(card_path) or not (NO_VIDEO or os.path.exists(reel_path)):
         ig_card.make(card_path, item["kicker"], item["big"], item["body"])
         if item.get("slides"):

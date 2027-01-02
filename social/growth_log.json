@@ -1,6 +1,16 @@
 [
  {
   "date": "2027-01-01",
+  "who": "live session with Heavy",
+  "change": "Real-voice test: Heavy's own voice leads a story Short for the first time (Jinjer, Tue Jan 5 evening, 49 s, scripts/make_voice.py). First of five.",
+  "reason": "Shorts get about 800 views each but under 1 new subscriber per 1,000 views: people like the stories, but there is no person to follow.",
+  "number": "new subscribers per 1,000 views, average percentage viewed, and comments, against the text-only story Shorts of the same two weeks",
+  "check_on": "2027-01-12",
+  "next": "Read this one on Jan 12. Heavy records a batch only after that. All five judged Jan 31.",
+  "undo": "Take the video key off the queue entry; text Shorts carry on as before."
+ },
+ {
+  "date": "2027-01-01",
   "who": "posts auditor",
   "change": "(1) Jan 1 evening Judas Priest post said Dylan's John Wesley Harding was a 1968 album; it came out Dec 27, 1967 (fixed in queue.json 50 minutes before it posted). (2) Request Friday now comes from scripts/social_plan.py every Friday night (Jan 8 had fallen back to a plain question because only Jan 1 was hand-queued); health_check.py flags a Friday night without it. (3) Merch promo headline 'Buy the shirt. The band keeps every dollar.' became 'Which clubs let bands keep their merch money?' (the old line promised it for every shirt). (4) rock-short.yml gets a 1:07 PM timer: the 3:07 PM one was 2+ hours late Dec 31 and Jan 1 and the rock video needed a hand start both days (started by hand again today). (5) side_test.py no longer flags Breaking the Law on both radios (Heavy's heavy_ok exception).",
   "reason": "Decision test 1 (only what's true) and Heavy's Request Friday and daily rock video rules.",

@@ -557,8 +557,8 @@
   "note": "Heavy sent a label's post with these numbers, Dec 26, 2026. Facts: Ditto Independent Music Report 2026, Hypebot; IFPI, Variety ($31.7B)."
  },
  {
-  "date": "2027-01-05",
-  "slot": "evening",
+  "date": "2027-01-09",
+  "slot": "afternoon",
   "kicker": "Bands, save this",
   "big": "Your band could look very different a year from now",
   "body": "Five cheap moves: a split sheet, a fan email list, a fair merch deal, your own bookings, your royalties. All in our free kit.",
@@ -568,7 +568,7 @@
   "page": "newsletter.html",
   "more": "Join the free email and the whole kit is yours",
   "tags": "#metalband #bandlife #HeavyMusix #metal #musicbusiness",
-  "note": "Curiosity test for bands (Heavy, Dec 26, 2026: 'Things like this creating curiosity'). Pattern: a promise about YOU + save this. Every move is a checked tip in tips.js.",
+  "note": "Curiosity test for bands (Heavy, Dec 26, 2026: 'Things like this creating curiosity'). Pattern: a promise about YOU + save this. Every move is a checked tip in tips.js. Moved from Tue Jan 5 evening on Jan 1, 2027: that slot went to Heavy's first voice video.",
   "slides": [
    [
     "Your band could look very different a year from now",
@@ -1348,5 +1348,26 @@
   "yt_title": "At the Gates: They made a classic. A year later, they were gone.",
   "third_short": true,
   "note": "Growth task (story hunt), Jan 1, 2027: replaces the plain 'Mastodon: 16 songs. Free. Press play.' ad at 3:41 PM. Facts: Louder 'The story of At the Gates' Slaughter Of The Soul' (out Nov 14, 1995 on Earache; split less than a year later when Anders Björler quit; Anders, Jonas Björler and Adrian Erlandsson formed The Haunted) and The Stranger 'The End of the Flames' (split the year after the 1995 album; the Björlers formed The Haunted; 2008 reunion tour with all five Slaughter-era members)."
+ },
+ {
+  "date": "2027-01-05",
+  "slot": "evening",
+  "kicker": "Heavy's pick",
+  "big": "Which band should be as big as Metallica?",
+  "body": "Heavy says Jinjer. Hear why, then tell us yours.",
+  "hook": "⚡ WHICH BAND SHOULD BE AS BIG AS METALLICA? ⚡",
+  "text": "This is Heavy, and my pick is Jinjer.\n\nVlad on the drums. Eugene cranking it on the bass. Roman on the guitar. And Tatiana, my goddess of heavy metal vocals.\n\nEvery part serves the song, and live it's incredible. Sound on for this one.",
+  "ask": "Who's your pick? Tell me 👇",
+  "page": "bands/jinjer.html",
+  "more": "Hear Jinjer free on HeavyMusix Radio. Press play on heavymusix.com",
+  "tags": "#Jinjer #Metallica #metal #HeavyMusix #metalhead #metalcommunity",
+  "yt_title": "Which band should be as big as Metallica? Heavy's pick",
+  "video": "social/voice/2027-01-05-jinjer.mp4",
+  "music_credit": "Music: \"Insatiable Human\" by David J. Barrios, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+  "credit_on_screen": true,
+  "collabs": [
+   "jinjer"
+  ],
+  "note": "HEAVY'S OWN RECORDED VOICE, real-voice test 1 of 5. He heard the voice, watched this exact video and said yes (Jan 1, 2027, 4:59 PM). Never swap, shorten or re-make it without him. His opinion, not a news claim; lineup checked on jinjer-metal.com/bio."
  }
 ]
