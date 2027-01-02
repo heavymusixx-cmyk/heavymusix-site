@@ -631,5 +631,29 @@
   "src": [
    "https://www.keswicktheatre.com/events/detail/1599574"
   ]
+ },
+ "Scout Bar | Houston, TX": {
+  "address": "18307 Egret Bay Blvd, Houston, TX 77058",
+  "phone": "281-335-0002",
+  "src": [
+   "https://scoutbar.com/calendar/",
+   "https://gov.texas.gov/Apps/Music/Directory/results/nightclubs-dancehalls-small-venues/region/houston/p7",
+   "https://www.houstoniamag.com/bars/scout-bar"
+  ]
+ },
+ "Chop Suey | Seattle, WA": {
+  "address": "1325 E Madison St, Seattle, WA 98122",
+  "src": [
+   "https://chopsuey.com/",
+   "https://www.axs.com/venues/102540/chop-suey-seattle-tickets"
+  ]
+ },
+ "The Gem | Idaho Falls, ID": {
+  "address": "216 1st St, Idaho Falls, ID 83401",
+  "kids": "The Gem says most of its events are all ages. Check this show before you go.",
+  "src": [
+   "https://thegemvenue.com/",
+   "https://newblog.strangemusicinc.com/venues/the-gem-idaho-falls-id/"
+  ]
  }
 }

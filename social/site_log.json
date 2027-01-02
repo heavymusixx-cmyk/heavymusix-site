@@ -1,6 +1,17 @@
 [
  {
   "date": "2027-01-01",
+  "by": "Claude, live chat with Heavy",
+  "changed": [
+   "Enthronement page: 3 more tour dates (Phoenix Mar 12, Seattle Mar 16, Idaho Falls Mar 18).",
+   "shows.js: Phoenix show Mar 12 at Olla Olla Crepes.",
+   "Club info added: Olla Olla Crepes, Scout Bar, Chop Suey, The Gem."
+  ],
+  "why": "Heavy asked for the full tour and the clubs. Left off: Corpus Christi Mar 9 (only These Severed Hands named). Phones for Olla Olla, Chop Suey and The Gem left blank (one source or sources disagree).",
+  "undo": "remove those dates in show/bands.json and shows.js, and the clubs in venues.js and show/venues_world.json"
+ },
+ {
+  "date": "2027-01-01",
   "by": "HeavyMusix facts auditor (daily)",
   "changed": [
    "Archspire page: added May 22, 2027, The Palladium, Worcester, MA (Shadow of Intent 'Reclaimer' 10th anniversary tour; Metal Injection + Lambgoat).",
