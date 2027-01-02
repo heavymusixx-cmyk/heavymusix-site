@@ -1,6 +1,16 @@
 [
  {
   "date": "2027-01-01",
+  "by": "Claude, live chat with Heavy",
+  "changed": [
+   "New band page filled in: bands/enthronement.html (bio, records, March 8 Scout Bar show, official site).",
+   "rotator/top_song.py: a song Heavy names ('heavy': true in top_song.json 'next') opens the playlist right away, even when the day already has a starter. Used once tonight."
+  ],
+  "why": "Heavy asked for it by name. Touches: the daily starter robot only; the normal daily pick is unchanged and runs tomorrow morning. Turned down: moving the song by hand, which would leave no log.",
+  "undo": "git revert commit 76af5cb"
+ },
+ {
+  "date": "2027-01-01",
   "by": "HeavyMusix site caretaker (daily, fixes only)",
   "changed": [
    "Footer copyright year: '© 2026 HeavyMusix' now reads '© 2026–2027 HeavyMusix' on every page (hand-made pages, article.html template, built pages, rock side, AZMusix page).",
