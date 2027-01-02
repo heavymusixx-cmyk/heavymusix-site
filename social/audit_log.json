@@ -2,6 +2,12 @@
  "_about": "Facts and content auditor tally (daily 6:31 PM Arizona). One entry per run, newest first, so the error rate can be seen falling.",
  "runs": [
   {
+   "date": "2027-01-02",
+   "blueprint": "Shows and tour dates",
+   "result": "open",
+   "what": "About 320 missing shows added from the bands' own sites; own-site reader, checks and rule built. Open: 22 bands not yet read at their own site and 23 whose list can't be read."
+  },
+  {
    "date": "2027-01-01",
    "checked": 28,
    "wrong": 1,

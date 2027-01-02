@@ -582,7 +582,12 @@
   "country_checked": "2026-12-02",
   "official": "https://www.spiritbox.com/",
   "official_ok": true,
-  "ig_tried": "2026-12-30: spiritboxmusic on spiritbox.com only"
+  "ig_tried": "2026-12-30: spiritboxmusic on spiritbox.com only",
+  "tour_own": {
+   "url": "https://spiritbox.com/pages/tour",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "revocation": {
   "name": "Revocation",
@@ -28996,9 +29001,9 @@
   "ig": "slayerbandofficial",
   "ig_ok": true,
   "tour_own": {
-   "url": "https://www.slayer.net",
+   "url": "https://www.slayer.net/pages/live",
    "date": "2027-01-02",
-   "got": "unreadable"
+   "got": "none"
   }
  },
  "municipal-waste": {
@@ -29187,7 +29192,7 @@
   "tour_own": {
    "url": "https://www.municipalwaste.net",
    "date": "2027-01-02",
-   "got": "unreadable"
+   "got": "none"
   }
  },
  "metal-church": {
@@ -45713,9 +45718,9 @@
   "official": "https://www.slaughtertoprevail.com",
   "official_ok": true,
   "tour_own": {
-   "url": "https://www.slaughtertoprevail.com",
+   "url": "https://www.slaughtertoprevail.com/tour-dates",
    "date": "2027-01-02",
-   "got": "unreadable"
+   "got": "none"
   }
  },
  "in-flames": {

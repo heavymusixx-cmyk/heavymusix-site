@@ -896,6 +896,21 @@ try:
 except Exception as e:
     problems.append(f"The playlist starter check could not run ({e}).")
 
+# 9h. The blueprint is tested one row a day by the every-robot auditor (Heavy, Jan 2, 2027: "everything in HM is the
+# blueprint ... makes it perfect running system"; BLUEPRINT.md, "Kept true").
+try:
+    _bp = [r for r in json.load(open("social/audit_log.json", encoding="utf-8")).get("runs", []) if r.get("blueprint")]
+    _last = max((r.get("date", "")[:10] for r in _bp), default="")
+    if not _last or (datetime.date.today() - datetime.date.fromisoformat(_last)).days > 2:
+        problems.append("No blueprint row was tested in the last 2 days (BLUEPRINT.md, one row a day, logged in social/audit_log.json).")
+    _newest = {}
+    for r in sorted(_bp, key=lambda r: r.get("date", "")):
+        _newest[r["blueprint"]] = r.get("result")
+    notes.append("Blueprint rows passing: %d of 12; open: %s" % (sum(v in ("pass", "fixed") for v in _newest.values()),
+                                                                ", ".join(k for k, v in _newest.items() if v == "open") or "none"))
+except (FileNotFoundError, ValueError, KeyError) as e:
+    problems.append("social/audit_log.json can't be read for the blueprint check: " + str(e)[:80])
+
 # 9g3. Every video post of the next 7 days fits the video's safe area (Dec 30, 2026): a story too long for it posts as a picture
 # instead of a video, so the queue gets shortened days ahead, not on the morning.
 try:

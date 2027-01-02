@@ -24,6 +24,7 @@ MON = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun",
 MON.update({"mai": 5, "okt": 10, "dez": 12, "ene": 1, "abr": 4, "ago": 8, "dic": 12, "mär": 3})
 M = r"(?P<m>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|Mai|Okt|Dez|Ene|Abr|Ago|Dic|Mär)[a-zé]*\.?"
 PATS = [re.compile(r"\b(?P<d>\d\d)\.(?P<n>\d\d)\.?\s*[-–]\s*\d\d\.\d\d\.(?P<y>20\d\d)\b"),   # "29.04-01.05.2027": the first day
+        re.compile(r"^\W*(?P<d>\d{1,2})\s+" + M + r"\s+(?P<y>\d\d)\b(?![:.])", re.I),   # "27 Jan 17" = 2017
         re.compile(r"\b(?P<y>20\d\d)[-./](?P<n>\d\d)[-./](?P<d>\d\d)\b"),
         re.compile(r"\b" + M + r"\s*(?P<d>\d{1,2})(?:st|nd|rd|th)?\b(?:\s*[-–]\s*\d{1,2})?(?:[,\s]+(?P<y>20\d\d))?", re.I),
         re.compile(r"\b(?P<d>\d{1,2})(?:st|nd|rd|th|\.)?(?:\s*[-–]\s*\d{1,2})?\s*" + M + r"(?:[,\s]+(?P<y>(?:20)?\d\d)(?![\d:.]))?", re.I),
@@ -31,7 +32,14 @@ PATS = [re.compile(r"\b(?P<d>\d\d)\.(?P<n>\d\d)\.?\s*[-–]\s*\d\d\.\d\d\.(?P<y>
 TOUR = re.compile(r"\b(tour|tours|shows?|live|dates|gigs?|concerts?|konzerte|termine|fechas|events?)\b", re.I)
 
 # Album, video and news lines also carry dates: never shows.
-NOISE = re.compile(r"album|single|video|read more|pre-?(order|save)|premiere|last updated|soundtrack|on sale|posted|out now|release[sd]?\b|copyright|©|sold since", re.I)
+NOISE = re.compile(r"album|single|video|read more|pre-?(order|save)|premiere|last updated|soundtrack|on sale|posted|out now|unleash|released|was born|copyright|©|sold since", re.I)
+# Words a site uses when it truly has no shows, and when it is holding robots back (never pushed past: we wait).
+NONE = re.compile(r"no upcoming (shows|tour|events|dates)|(there are|currently) no (upcoming|shows|tour)", re.I)
+HELD = re.compile(r"request is being verified|checking (the site|your browser)|verify you are human|requires cookies to be enabled", re.I)
+REREAD = 2        # days before a site that was read fine is opened again: be a light visitor
+REREAD_HELD = 4   # days before a site that held us back is tried again
+KEEP = 14         # days a good result is kept when a later visit can't read the page
+
 # Places a show list service mixes up with a band (first run, Jan 2, 2027: "Down" got County Down's football ground).
 WRONG = {"down": r"pairc esler|wexford park"}
 
@@ -81,7 +89,7 @@ def from_text(text):
     lines = [x for x in lines if x]
     out, head = [], 0
     for i, x in enumerate(lines):
-        h = re.match(r"\D{0,6}(20\d\d)\b", x)
+        h = re.fullmatch(r"(?:[A-Za-z/ &]{2,30}\s)?(20\d\d)(?:\s*[-–:]\s*[A-Za-z/ &]{2,30})?", x)   # "2026", "EUROPE/UK 2027", "2027 - USA"
         if h and not day(x)[0] and not (i and len(x) < 8 and day(lines[i - 1])[0]):   # a bare year right after a date belongs to it
             head = int(h.group(1))   # a heading such as "2026" or "2027 - USA" gives the year for the lines under it
         if NOISE.search(x):
@@ -94,7 +102,7 @@ def from_text(text):
                 d, y = d.replace(year=int(nxt.group(1)) if nxt else head), True
             except ValueError:
                 pass
-        if d and len(x) < 160:
+        if d and len(x) < 120:
             out.append({"d": d, "year": y, "city": "", "venue": "", "text": " | ".join(lines[i:i + 5])[:220]})
     return out
 
@@ -187,7 +195,7 @@ async def read(ctx, key, band):
         if s["d"] >= TODAY:
             uniq.setdefault((s["d"], s["city"]), s)
     rows = [{"d": s["d"].isoformat(), "city": s["city"], "venue": s["venue"], "text": s["text"], **({} if s["year"] else {"no_year": True})} for s in uniq.values()]
-    got = "dates" if rows else "robots no" if blocked and not seen else "unreadable"
+    got = "dates" if rows else "robots no" if blocked and not seen else "held" if HELD.search(peek) else "none" if NONE.search(peek) else "unreadable"
     ours = {t["d"] for t in band.get("tour") or [] if t["d"] >= TODAY.isoformat()}
     theirs = {r["d"] for r in rows}
     res = {"url": seen[-1] if seen else start, "checked": TODAY.isoformat(), "got": got, "shows": rows,
@@ -208,7 +216,16 @@ async def main():
         old = json.load(open(OUT, encoding="utf-8"))["bands"]
     except (FileNotFoundError, ValueError, KeyError):
         old = {}
-    sem = asyncio.Semaphore(6)
+    def due(k):
+        r = old.get(k) or {}
+        try:
+            days = (TODAY - datetime.date.fromisoformat(r.get("tried") or r["checked"])).days
+        except (KeyError, ValueError):
+            return True
+        return days >= (REREAD_HELD if r.get("last_try") == "held" else REREAD if r.get("got") in ("dates", "none") else 1)
+    if not sys.argv[1:]:
+        keys = [k for k in keys if due(k)]
+    sem = asyncio.Semaphore(4)
     async with async_playwright() as p:
         br = await p.chromium.launch()
         ctx = await br.new_context(user_agent=UA, locale="en-US", viewport={"width": 1280, "height": 900})
@@ -222,9 +239,14 @@ async def main():
         res = dict(await asyncio.gather(*[one(k) for k in keys]))
         await br.close()
     for k, r in res.items():
-        if r["got"] == "unreadable" and (old.get(k) or {}).get("got") == "dates":
-            r["last_read"] = old[k].get("last_read") or old[k]["checked"]
-        old[k] = r
+        was = old.get(k) or {}
+        if r["got"] in ("unreadable", "held") and was.get("got") in ("dates", "none") \
+                and (TODAY - datetime.date.fromisoformat(was["checked"])).days <= KEEP:
+            was.update(tried=TODAY.isoformat(), last_try=r["got"])   # keep the last good read; "checked" stays its real day
+            old[k] = was
+        else:
+            r["tried"], r["last_try"] = TODAY.isoformat(), r["got"]
+            old[k] = r
     json.dump({"_about": "What each band's own site lists, read daily by scripts/own_tours.py. 'missing' = on their site, not on our page.",
                "updated": TODAY.isoformat(), "bands": dict(sorted(old.items()))}, open(OUT, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     from collections import Counter
