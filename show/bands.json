@@ -6351,7 +6351,8 @@
   "tour_checked": "2026-12-27",
   "official": "https://funeraldancer.bandcamp.com/",
   "official_ok": true,
-  "country_checked": "2026-12-07"
+  "country_checked": "2026-12-07",
+  "ig_tried": "2027-01-01: Bandcamp lists funeral.dancer, second source not found"
  },
  "gorod": {
   "name": "Gorod",
@@ -8501,7 +8502,13 @@
   "tour_checked": "2026-12-31",
   "country_checked": "2026-12-31",
   "official": "https://www.psycroptic.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "psycroptic_official",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.metalblade.com/Psycroptic/",
+   "https://psycroptic.bandcamp.com/community"
+  ]
  },
  "ozzy-osbourne": {
   "name": "Ozzy Osbourne",
@@ -13442,7 +13449,8 @@
   "tour_checked": "2026-12-22",
   "country_checked": "2026-12-01",
   "official": "https://cryptopsy.ca",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: Season of Mist lists cryptopsyofficial, second source not found"
  },
  "the-faceless": {
   "name": "The Faceless",
@@ -15244,7 +15252,8 @@
   "tour_checked": "2026-12-29",
   "country_checked": "2026-12-01",
   "official": "https://www.protestthehero.ca/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: Bandcamp lists protestthehero, second source not found"
  },
  "slipknot": {
   "name": "Slipknot",
@@ -19954,7 +19963,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://baestband.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "baestband",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.baestband.com/pages/bio",
+   "https://baestband.bandcamp.com/community"
+  ]
  },
  "the-black-dahlia-murder": {
   "name": "The Black Dahlia Murder",
@@ -21281,7 +21296,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-02",
   "official": "https://www.betweentheburiedandme.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: official site not reached"
  },
  "arch-enemy": {
   "name": "Arch Enemy",
@@ -30841,7 +30857,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.exhorder.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: own site lists exhorderofficial, second source not found"
  },
  "rings-of-saturn": {
   "name": "Rings of Saturn",
@@ -31085,7 +31102,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.cryptaofficial.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: Napalm page no handle"
  },
  "first-fragment": {
   "name": "First Fragment",
@@ -32066,7 +32084,8 @@
   "tour_checked": "2026-12-31",
   "country_checked": "2026-12-08",
   "official": "https://www.mentalcrueltyofficial.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: own site hides link, label page no handle"
  },
  "archspire": {
   "name": "Archspire",
@@ -32359,7 +32378,13 @@
   "tour_checked": "2026-12-31",
   "country_checked": "2026-12-31",
   "official": "https://archspire.net/",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "archspireofficial",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.season-of-mist.com/band/archspire",
+   "https://archspire.bandcamp.com/community"
+  ]
  },
  "sikth": {
   "name": "SikTh",
@@ -35435,7 +35460,13 @@
   "tour_checked": "2026-12-27",
   "official": "https://200stabwounds.bandcamp.com",
   "official_ok": true,
-  "audited": "2026-12-27"
+  "audited": "2026-12-27",
+  "ig": "200stabwounds",
+  "ig_ok": true,
+  "ig_src": [
+   "https://www.metalblade.com/200StabWounds/",
+   "https://www.morecore.de/band/200-stab-wounds"
+  ]
  },
  "starkill": {
   "name": "Starkill",
@@ -37306,7 +37337,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.bmthofficial.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: label page shows no band handle"
  },
  "showing-teeth": {
   "name": "Showing Teeth",
@@ -38333,7 +38365,8 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.castlerat.com/",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: no handle on Bandcamp"
  },
  "mastodon": {
   "name": "Mastodon",
@@ -41362,7 +41395,8 @@
   ],
   "tour_checked": "2026-12-27",
   "official": "https://convergecult.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: Epitaph page no band handle"
  },
  "corrosion-of-conformity": {
   "name": "Corrosion of Conformity",
@@ -46366,7 +46400,13 @@
     ]
    }
   ],
-  "country_checked": "2026-12-17"
+  "country_checked": "2026-12-17",
+  "ig": "nervosathrash",
+  "ig_ok": true,
+  "ig_src": [
+   "https://nervosaofficial.com/nervosaband",
+   "https://www.masqueradeatlanta.com/?p=23294"
+  ]
  },
  "inception": {
   "name": "INCEPTION",
@@ -50130,7 +50170,8 @@
   "tour_checked": "2026-12-24",
   "country_checked": "2026-12-24",
   "official": "https://khemmisdoom.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig_tried": "2027-01-01: own site lists khemmisdoom, second source not found"
  },
  "harlott": {
   "name": "Harlott",
@@ -51520,7 +51561,13 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-24",
   "official": "https://synestia.bandcamp.com",
-  "official_ok": true
+  "official_ok": true,
+  "ig": "synestia_band",
+  "ig_ok": true,
+  "ig_src": [
+   "https://synestia.bandcamp.com/community",
+   "https://www.nocleansinging.com/?p=256653"
+  ]
  },
  "doomsday": {
   "name": "Doomsday",

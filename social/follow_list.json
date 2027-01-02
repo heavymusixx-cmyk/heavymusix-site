@@ -608,6 +608,104 @@
    "kind": "venue",
    "why": "3 upcoming metal shows on our site",
    "followed": "2026-12-30"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "annihilatormetal",
+   "name": "Annihilator",
+   "kind": "band",
+   "why": "on our radio, Ottawa thrash"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "ozzyosbourne",
+   "name": "Ozzy Osbourne",
+   "kind": "band",
+   "why": "on our radio, Birmingham"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "fearfactory",
+   "name": "Fear Factory",
+   "kind": "band",
+   "why": "on our radio, Los Angeles"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "officialopeth",
+   "name": "Opeth",
+   "kind": "band",
+   "why": "on our radio, Stockholm"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "realmofobscura",
+   "name": "Obscura",
+   "kind": "band",
+   "why": "on our radio, Landshut, Germany"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "acceptworldwide",
+   "name": "Accept",
+   "kind": "band",
+   "why": "on our radio, crossover band, Solingen"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "mastodonrocks",
+   "name": "Mastodon",
+   "kind": "band",
+   "why": "on our radio, Atlanta"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "painoftruthnortheasthardcore",
+   "name": "Pain of Truth",
+   "kind": "band",
+   "why": "on our radio, Long Island hardcore"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "archspireofficial",
+   "name": "Archspire",
+   "kind": "band",
+   "why": "on our radio, Vancouver"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "baestband",
+   "name": "Baest",
+   "kind": "band",
+   "why": "on our radio, Aarhus, Denmark"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "psycroptic_official",
+   "name": "Psycroptic",
+   "kind": "band",
+   "why": "on our radio, Hobart, Tasmania"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "200stabwounds",
+   "name": "200 STAB WOUNDS",
+   "kind": "band",
+   "why": "on our radio, Cleveland"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "synestia_band",
+   "name": "Synestia",
+   "kind": "band",
+   "why": "on our radio, Minneapolis"
+  },
+  {
+   "date": "2027-01-01",
+   "handle": "nervosathrash",
+   "name": "NERVOSA",
+   "kind": "band",
+   "why": "on our radio, Brazilian thrash"
   }
  ],
  "shared_us": [],
@@ -640,6 +738,14 @@
    "obscura",
    "mastodon",
    "opeth"
+  ],
+  "2027-01-01": [
+   "archspire",
+   "baest",
+   "psycroptic",
+   "200-stab-wounds",
+   "synestia",
+   "nervosa"
   ]
  },
  "tried": {
@@ -687,6 +793,19 @@
    "angelus-apatrida",
    "death",
    "decapitated"
+  ],
+  "2027-01-01": [
+   "cryptopsy",
+   "exhorder",
+   "protest-the-hero",
+   "khemmis",
+   "funeral-dancer",
+   "bring-me-the-horizon",
+   "castle-rat",
+   "mental-cruelty",
+   "crypta",
+   "between-the-buried-and-me",
+   "converge"
   ]
  },
  "tiktok_followed": {
