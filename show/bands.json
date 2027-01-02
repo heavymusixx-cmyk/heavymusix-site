@@ -1884,7 +1884,12 @@
   "ig_src": [
    "https://jinjer-metal.com/news",
    "https://jinjer-jinjer.bandcamp.com/community"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://jinjer-metal.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "the-zenith-passage": {
   "name": "The Zenith Passage",
@@ -3883,7 +3888,12 @@
   "tour_checked": "2026-12-31",
   "country_checked": "2026-11-30",
   "official": "https://www.evilecult.com/",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.evilecult.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "diamond-head": {
   "name": "Diamond Head",
@@ -5010,7 +5020,12 @@
    "https://www.sepultura.com.br",
    "https://shop.nuclearblast.com/collections/sepultura"
   ],
-  "ig_checked": "2026-12-28"
+  "ig_checked": "2026-12-28",
+  "tour_own": {
+   "url": "https://www.sepultura.com.br",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "fusion-bomb": {
   "name": "Fusion Bomb",
@@ -6317,7 +6332,12 @@
   "country_checked": "2026-12-03",
   "official": "https://icedearth.com/",
   "official_ok": true,
-  "ig_tried": "2026-12-31"
+  "ig_tried": "2026-12-31",
+  "tour_own": {
+   "url": "https://icedearth.com/tour/",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "funeral-dancer": {
   "name": "Funeral Dancer",
@@ -7143,7 +7163,12 @@
    "https://www.annihilatormetal.com/epk",
    "https://annihilatormetal.com/about"
   ],
-  "audited": "2026-12-31"
+  "audited": "2026-12-31",
+  "tour_own": {
+   "url": "https://www.annihilatormetal.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "deftones": {
   "name": "Deftones",
@@ -7824,7 +7849,12 @@
   "tour_checked": "2026-12-24",
   "country_checked": "2026-12-01",
   "official": "https://otepsaves.me",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://otepsaves.me",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "pantera": {
   "name": "Pantera",
@@ -8055,7 +8085,12 @@
   "ig_src": [
    "https://pantera.com/",
    "Pantera official store Instagram (verified) tags @panteraofficial"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://pantera.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "after-the-burial": {
   "name": "After The Burial",
@@ -8498,8 +8533,216 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-31",
+  "tour": [
+   {
+    "d": "2027-01-20",
+    "city": "Oberhausen, Germany",
+    "venue": "Kulttempel",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-21",
+    "city": "Hamburg, Germany",
+    "venue": "Logo",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-22",
+    "city": "Berlin, Germany",
+    "venue": "Hole44",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-23",
+    "city": "Leipzig, Germany",
+    "venue": "Conne Island",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-24",
+    "city": "Prague, Czech Republic",
+    "venue": "Futurum Music Bar",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-26",
+    "city": "Vienna, Austria",
+    "venue": "Viper Room",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-27",
+    "city": "Munich, Germany",
+    "venue": "Backstage",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Lucerne, Switzerland",
+    "venue": "Sedel (Emmenbrücke)",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Karlsruhe, Germany",
+    "venue": "Die Stadtmitte",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Rotterdam, Netherlands",
+    "venue": "Baroeg",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Antwerp, Belgium",
+    "venue": "Zappa",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Paris, France",
+    "venue": "Backstage By The Mill",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Exeter, UK",
+    "venue": "Phoenix",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-04",
+    "city": "Bristol, UK",
+    "venue": "The Fleece",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Southampton, UK",
+    "venue": "Papillon",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-06",
+    "city": "Manchester, UK",
+    "venue": "Rebellion",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-07",
+    "city": "Glasgow, UK",
+    "venue": "Slay",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-08",
+    "city": "Newcastle, UK",
+    "venue": "Anarchy Brew Co",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Leeds, UK",
+    "venue": "The Key Club",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-11",
+    "city": "Nottingham, UK",
+    "venue": "Rescue Rooms",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-12",
+    "city": "Norwich, UK",
+    "venue": "The Waterfront",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-13",
+    "city": "Cambridge, UK",
+    "venue": "Mash",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-14",
+    "city": "London, UK",
+    "venue": "The Underworld",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-02",
   "country_checked": "2026-12-31",
   "official": "https://www.psycroptic.com/",
   "official_ok": true,
@@ -8508,7 +8751,12 @@
   "ig_src": [
    "https://www.metalblade.com/Psycroptic/",
    "https://psycroptic.bandcamp.com/community"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.psycroptic.com/",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "ozzy-osbourne": {
   "name": "Ozzy Osbourne",
@@ -9624,7 +9872,12 @@
   "country_checked": "2026-12-02",
   "official": "https://down-nola.com/",
   "official_ok": true,
-  "ig_tried": "2026-12-29"
+  "ig_tried": "2026-12-29",
+  "tour_own": {
+   "url": "https://down-nola.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "as-blood-runs-black": {
   "name": "As Blood Runs Black",
@@ -13031,7 +13284,12 @@
   "country_checked": "2026-11-30",
   "official": "https://www.analepsy.pt/",
   "official_ok": true,
-  "audited": "2026-12-30"
+  "audited": "2026-12-30",
+  "tour_own": {
+   "url": "https://www.analepsy.pt/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "cryptopsy": {
   "name": "Cryptopsy",
@@ -14193,7 +14451,12 @@
   "ig_src": [
    "https://machinehead1.com/blogs/news",
    "https://shop.nuclearblast.com/collections/machine-head"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.machinehead1.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "lazarus-a-d": {
   "name": "Lazarus A.D.",
@@ -14582,7 +14845,12 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-11-30",
   "official": "https://www.battlecrossmetal.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.battlecrossmetal.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "exodus": {
   "name": "Exodus",
@@ -14946,7 +15214,12 @@
    "https://exodus.bandcamp.com/community",
    "https://shop.nuclearblast.com/collections/exodus"
   ],
-  "ig_checked": "2026-12-28"
+  "ig_checked": "2026-12-28",
+  "tour_own": {
+   "url": "https://exodusattack.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "alkaloid": {
   "name": "Alkaloid",
@@ -15044,7 +15317,12 @@
   "official": "https://www.alkaloid-band.com/",
   "official_ok": true,
   "audited": "2026-12-28",
-  "ig_tried": "2026-12-29"
+  "ig_tried": "2026-12-29",
+  "tour_own": {
+   "url": "https://www.alkaloid-band.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "protest-the-hero": {
   "name": "Protest The Hero",
@@ -16418,7 +16696,12 @@
   "tour_checked": "2026-12-27",
   "country_checked": "2026-12-03",
   "official": "https://www.melvins.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.melvins.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "metallica": {
   "name": "Metallica",
@@ -17522,7 +17805,12 @@
   "country_checked": "2026-12-01",
   "official": "https://havokband.com",
   "official_ok": true,
-  "ig_tried": "2026-12-30: havokband on band linktree only"
+  "ig_tried": "2026-12-30: havokband on band linktree only",
+  "tour_own": {
+   "url": "https://havokband.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "walls-of-blood": {
   "name": "Walls Of Blood",
@@ -17892,11 +18180,33 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-30",
+  "tour": [
+   {
+    "d": "2027-07-07",
+    "city": "Trutnov, Czech Republic",
+    "venue": "Obscene Extreme festival July 7-11, 2027, day not announced",
+    "src": [
+     "https://www.moshoholics.com"
+    ]
+   },
+   {
+    "d": "2027-08-26",
+    "city": "Næstved, Denmark",
+    "venue": "Grønnegade Kaserne Kulturcenter, Naestved Metalfest August 26-28, 2027, day not announced",
+    "src": [
+     "https://www.moshoholics.com"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-02",
   "country_checked": "2026-12-30",
   "official": "https://www.moshoholics.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.moshoholics.com",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "riot": {
   "name": "Riot",
@@ -19221,8 +19531,65 @@
     "m_tried": "2026-12-07"
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-27",
+  "tour": [
+   {
+    "d": "2027-05-06",
+    "city": "Daytona Beach, FL",
+    "venue": "Welcome to Rockville",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Columbus, OH",
+    "venue": "Sonic Temple",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-05-16",
+    "city": "Milwaukee, WI",
+    "venue": "Milwaukee Metal Fest",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-07-02",
+    "city": "Zwierzyniec, Poland",
+    "venue": "Rockowisko Zwierzyniec Festival",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-07-03",
+    "city": "Velké Meziříčí, Czech Republic",
+    "venue": "Fajtfest",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-07-15",
+    "city": "Neukirchen-Vluyn, Germany",
+    "venue": "Dong Open Air",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   },
+   {
+    "d": "2027-07-17",
+    "city": "Vila Nova de Famalicão, Portugal",
+    "venue": "Laurus Nobilis",
+    "src": [
+     "https://www.fearfactory.com/"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-02",
   "country_checked": "2026-12-02",
   "official": "https://www.fearfactory.com/",
   "official_ok": true,
@@ -19231,7 +19598,12 @@
   "ig_src": [
    "https://fearfactory.com/category/uncategorized/page/3",
    "https://linktr.ee/fearfactory"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.fearfactory.com/",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "meshuggah": {
   "name": "Meshuggah",
@@ -19834,9 +20206,144 @@
      "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
      "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
     ]
+   },
+   {
+    "d": "2027-10-07",
+    "city": "Hamburg, Germany",
+    "venue": "Inselpark Arena",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-09",
+    "city": "Berlin, Germany",
+    "venue": "Uber Eats Music Hall",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-10",
+    "city": "Warsaw, Poland",
+    "venue": "COS Torwar",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-12",
+    "city": "Prague, Czech Republic",
+    "venue": "Forum Karlin",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-13",
+    "city": "Budapest, Hungary",
+    "venue": "Barba Negra",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-14",
+    "city": "Vienna, Austria",
+    "venue": "Gasometer",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-16",
+    "city": "Munich, Germany",
+    "venue": "Zenith",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-17",
+    "city": "Padova, Italy",
+    "venue": "Gran Teatro Geox",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-19",
+    "city": "Lyon, France",
+    "venue": "Halle Tony Garnier",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-21",
+    "city": "Madrid, Spain",
+    "venue": "Palacio Vistalegre",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-22",
+    "city": "Lisbon, Portugal",
+    "venue": "Sagres Campo Pequeno",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-24",
+    "city": "Paris, France",
+    "venue": "La Seine Musicale",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-27",
+    "city": "Dublin, Ireland",
+    "venue": "3Arena",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-29",
+    "city": "Manchester, UK",
+    "venue": "Aviva Studios",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
+   },
+   {
+    "d": "2027-10-30",
+    "city": "London, UK",
+    "venue": "OVO Arena Wembley",
+    "src": [
+     "https://blabbermouth.net/news/meshuggah-announces-european-leg-of-2027-the-forty-year-anomaly-tour",
+     "https://loudersound.com/bands-artists/meshuggah-40th-anniversary-tour-2027"
+    ]
    }
   ],
-  "tour_checked": "2026-12-27",
+  "tour_checked": "2027-01-02",
   "country_checked": "2026-12-02",
   "official": "https://www.meshuggah.net/",
   "official_ok": true,
@@ -20955,7 +21462,12 @@
   "country_checked": "2026-12-31",
   "official": "https://www.cattledecapitation.com",
   "official_ok": true,
-  "ig_tried": "2026-12-30: cattledecapitation on Metal Blade only"
+  "ig_tried": "2026-12-30: cattledecapitation on Metal Blade only",
+  "tour_own": {
+   "url": "https://www.cattledecapitation.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "ophidian-i": {
   "name": "Ophidian I",
@@ -21326,7 +21838,12 @@
   "country_checked": "2026-12-02",
   "official": "https://www.betweentheburiedandme.com",
   "official_ok": true,
-  "ig_tried": "2027-01-01: official site not reached"
+  "ig_tried": "2027-01-01: official site not reached",
+  "tour_own": {
+   "url": "https://www.betweentheburiedandme.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "arch-enemy": {
   "name": "Arch Enemy",
@@ -21765,7 +22282,12 @@
   "tour_checked": "2026-12-27",
   "official": "https://overtenemy.com/",
   "official_ok": true,
-  "country_checked": "2026-12-10"
+  "country_checked": "2026-12-10",
+  "tour_own": {
+   "url": "https://overtenemy.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "entombed": {
   "name": "Entombed",
@@ -22941,7 +23463,12 @@
   "ig_src": [
    "https://peaceville.com/bands/opeth/",
    "https://socialveins.com/influencer/instagram/officialopeth"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.opeth.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "obscura": {
   "name": "Obscura",
@@ -25013,7 +25540,12 @@
   "ig_ok": true,
   "ig_src": [
    "https://www.acceptworldwide.com/?p=109"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.acceptworldwide.com/concert",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "death-angel": {
   "name": "Death Angel",
@@ -27309,7 +27841,12 @@
   "official": "https://www.slayer.net",
   "official_ok": true,
   "ig": "slayerbandofficial",
-  "ig_ok": true
+  "ig_ok": true,
+  "tour_own": {
+   "url": "https://www.slayer.net",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "municipal-waste": {
   "name": "Municipal Waste",
@@ -27493,7 +28030,12 @@
   "country_checked": "2026-12-01",
   "official": "https://www.municipalwaste.net",
   "official_ok": true,
-  "ig_tried": "2026-12-31"
+  "ig_tried": "2026-12-31",
+  "tour_own": {
+   "url": "https://www.municipalwaste.net",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "metal-church": {
   "name": "Metal Church",
@@ -29183,7 +29725,12 @@
   "tour_checked": "2026-12-25",
   "country_checked": "2026-12-01",
   "official": "https://www.the-haunted.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.the-haunted.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "kittie": {
   "name": "Kittie",
@@ -31659,7 +32206,12 @@
   "tour_checked": "2026-12-31",
   "country_checked": "2026-11-30",
   "official": "https://spiritworldprophet.com/",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://spiritworldprophet.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "destrage": {
   "name": "Destrage",
@@ -31835,7 +32387,12 @@
   "tour_checked": "2026-12-30",
   "country_checked": "2026-12-30",
   "official": "https://www.destrage.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.destrage.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "mental-cruelty": {
   "name": "Mental Cruelty",
@@ -33423,7 +33980,12 @@
   "country_checked": "2026-12-03",
   "official": "https://www.devildriver.com",
   "official_ok": true,
-  "ig_tried": "2026-12-31"
+  "ig_tried": "2026-12-31",
+  "tour_own": {
+   "url": "https://www.devildriver.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "heathen": {
   "name": "Heathen",
@@ -33838,7 +34400,12 @@
   "ig_src": [
    "https://blackspikes.lt/",
    "https://blackspikes.bandcamp.com"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://blackspikes.lt/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "boundaries": {
   "name": "Boundaries",
@@ -36281,7 +36848,12 @@
   "country_checked": "2026-12-08",
   "official": "https://www.chainedsaint.com/",
   "official_ok": true,
-  "ig_tried": "2026-12-29"
+  "ig_tried": "2026-12-29",
+  "tour_own": {
+   "url": "https://www.chainedsaint.com/live",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "forbidden": {
   "name": "Forbidden",
@@ -42726,7 +43298,12 @@
   "ig_src": [
    "https://www.flotstildeath.com/category/news",
    "https://www.afm-records.com/blogs/news/flotsam-and-jetsam-i-am-the-weapon-3"
-  ]
+  ],
+  "tour_own": {
+   "url": "https://www.flotstildeath.com/",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "slaughter-to-prevail": {
   "name": "Slaughter To Prevail",
@@ -42784,7 +43361,12 @@
   "tour": [],
   "tour_checked": "2026-12-27",
   "official": "https://www.slaughtertoprevail.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.slaughtertoprevail.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "in-flames": {
   "name": "In Flames",
@@ -44085,7 +44667,12 @@
   "official_ok": true,
   "ig": "savagelands_project",
   "ig_ok": true,
-  "country_checked": "2026-12-28"
+  "country_checked": "2026-12-28",
+  "tour_own": {
+   "url": "https://savagelands.org",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "the-halo-effect": {
   "name": "The Halo Effect",
@@ -44876,7 +45463,12 @@
   "official": "https://www.monstrosity.us/",
   "official_ok": true,
   "tour": [],
-  "tour_checked": "2026-12-27"
+  "tour_checked": "2026-12-27",
+  "tour_own": {
+   "url": "https://www.monstrosity.us/",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "coroner": {
   "name": "Coroner",
@@ -46715,7 +47307,12 @@
    }
   ],
   "country_checked": "2026-12-30",
-  "tour_checked": "2027-01-02"
+  "tour_checked": "2027-01-02",
+  "tour_own": {
+   "url": "https://www.imperiummetal.com/gigs",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "entheos": {
   "name": "ENTHEOS",
@@ -48501,10 +49098,34 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2027-01-01",
+  "tour": [
+   {
+    "d": "2027-07-02",
+    "city": "Rottweil, Germany",
+    "venue": "Wolfweez Open Air festival July 2-3, 2027, day not announced",
+    "src": [
+     "https://www.primalfear.de/",
+     "https://www.imperiummetal.com/gigs"
+    ]
+   },
+   {
+    "d": "2027-07-16",
+    "city": "Eschenfelden, Germany",
+    "venue": "AHAU Open Air festival July 16-17, 2027, day not announced",
+    "src": [
+     "https://www.primalfear.de/",
+     "https://www.festivalhopper.de/festival/ahau-open-air-2027"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-02",
   "official": "https://www.primalfear.de/",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.primalfear.de/",
+   "date": "2027-01-02",
+   "got": "dates"
+  }
  },
  "as-i-lay-dying": {
   "name": "As I Lay Dying",
@@ -49064,6 +49685,7 @@
     "city": "Oberhausen, Germany",
     "venue": "Kulttempel",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://lambgoat.com/tours/de/oberhausen/"
@@ -49074,8 +49696,18 @@
     "city": "Hamburg, Germany",
     "venue": "Logo",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/ingested-20th-anniversary-euuk-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-22",
+    "city": "Berlin, Germany",
+    "venue": "Hole44",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
     ]
    },
    {
@@ -49083,6 +49715,7 @@
     "city": "Leipzig, Germany",
     "venue": "Conne Island",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.regioactive.de/musical/ingested-psycroptic-netherwalker-tracheotomy-conne-island-leipzig-2027-01-23-GNDdQtMCwG"
     ]
@@ -49092,6 +49725,7 @@
     "city": "Prague, Czech Republic",
     "venue": "Futurum Music Bar",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://goout.net/en/ingested+psycroptic+netherwalker+tracheotomy/szlmtoy/",
@@ -49099,10 +49733,20 @@
     ]
    },
    {
+    "d": "2027-01-26",
+    "city": "Vienna, Austria",
+    "venue": "Viper Room",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
     "d": "2027-01-27",
     "city": "Munich, Germany",
     "venue": "Backstage",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.in-muenchen.de/events/ingested.html",
      "https://metalinjection.net/?p=689621"
@@ -49113,8 +49757,54 @@
     "city": "Lucerne, Switzerland",
     "venue": "Sedel (Emmenbrücke)",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.guidle.com/de/veranstaltungen/musik/emmenbruecke/ingested-psycroptic-netherwalker_ASVgUrb"
+    ]
+   },
+   {
+    "d": "2027-01-29",
+    "city": "Karlsruhe, Germany",
+    "venue": "Die Stadtmitte",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-30",
+    "city": "Rotterdam, Netherlands",
+    "venue": "Baroeg",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-01-31",
+    "city": "Antwerp, Belgium",
+    "venue": "Zappa",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-01",
+    "city": "Paris, France",
+    "venue": "Backstage By The Mill",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
+    ]
+   },
+   {
+    "d": "2027-02-03",
+    "city": "Exeter, UK",
+    "venue": "Phoenix",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
     ]
    },
    {
@@ -49122,9 +49812,19 @@
     "city": "Bristol, UK",
     "venue": "The Fleece",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/bristol-events/the-fleece/ingested/7554304"
+    ]
+   },
+   {
+    "d": "2027-02-05",
+    "city": "Southampton, UK",
+    "venue": "Papillon",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
     ]
    },
    {
@@ -49132,6 +49832,7 @@
     "city": "Manchester, UK",
     "venue": "Rebellion",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/manchester-events/rebellion/ingested/7554248"
@@ -49142,6 +49843,7 @@
     "city": "Glasgow, UK",
     "venue": "Slay",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
@@ -49153,9 +49855,19 @@
     "city": "Newcastle, UK",
     "venue": "Anarchy Brew Co",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/newcastle-upon-tyne-events/anarchy-brewery/ingested/7554253"
+    ]
+   },
+   {
+    "d": "2027-02-10",
+    "city": "Leeds, UK",
+    "venue": "The Key Club",
+    "src": [
+     "https://www.psycroptic.com/",
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/"
     ]
    },
    {
@@ -49163,6 +49875,7 @@
     "city": "Nottingham, UK",
     "venue": "Rescue Rooms",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/nottingham-events/the-rescue-rooms/ingested/7554256"
@@ -49173,6 +49886,7 @@
     "city": "Norwich, UK",
     "venue": "The Waterfront",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
@@ -49184,6 +49898,7 @@
     "city": "Cambridge, UK",
     "venue": "Mash",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/cambridge-events/mash/ingested/7554305"
@@ -49194,6 +49909,7 @@
     "city": "London, UK",
     "venue": "The Underworld",
     "src": [
+     "https://www.psycroptic.com/",
      "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
@@ -49210,7 +49926,7 @@
     ]
    }
   ],
-  "tour_checked": "2027-01-01",
+  "tour_checked": "2027-01-02",
   "official_tried": "2026-12-22"
  },
  "benighted": {
@@ -50367,7 +51083,12 @@
   "country_checked": "2026-12-24",
   "official": "https://khemmisdoom.com",
   "official_ok": true,
-  "ig_tried": "2027-01-01: own site lists khemmisdoom, second source not found"
+  "ig_tried": "2027-01-01: own site lists khemmisdoom, second source not found",
+  "tour_own": {
+   "url": "https://khemmisdoom.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "harlott": {
   "name": "Harlott",
@@ -58234,7 +58955,12 @@
   "tour": [],
   "tour_checked": "2026-12-29",
   "official": "https://www.channel-zero.be",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.channel-zero.be",
+   "date": "2027-01-02",
+   "got": "none"
+  }
  },
  "eths": {
   "name": "Eths",
@@ -58533,7 +59259,12 @@
   "tour": [],
   "tour_checked": "2026-12-30",
   "official": "https://www.iamdarkbloom.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://www.iamdarkbloom.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "pain-of-truth": {
   "name": "Pain of Truth",
@@ -58864,7 +59595,12 @@
   "tour": [],
   "tour_checked": "2026-12-31",
   "official": "https://lexlegionofficial.com",
-  "official_ok": true
+  "official_ok": true,
+  "tour_own": {
+   "url": "https://lexlegionofficial.com",
+   "date": "2027-01-02",
+   "got": "unreadable"
+  }
  },
  "augustburnsred": {
   "name": "August Burns Red",

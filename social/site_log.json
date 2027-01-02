@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-02",
+  "by": "Claude, live chat with Heavy",
+  "changed": [
+   "59 missing tour dates added: Psycroptic 23, Meshuggah 15, Ingested 9, Fear Factory 7, F.K.U. 2, Primal Fear 2, Imperium 2 (Imperium went live a little earlier).",
+   "Band's own site first, then label, venue, media: new rule in CLAUDE.md, 'tour_own' record in show/bands.json, checks in tour_check.py and health_check.py.",
+   "Old 40-date limit dropped."
+  ],
+  "why": "Heavy: 'That should always be the source first ... Make sure it's right all the time', 'Labels too'. Causes: checks rarely opened the band's own site; a 40-date cap cut Meshuggah; support acts not copied from a story that named them.",
+  "undo": "git revert this commit"
+ },
+ {
   "date": "2027-01-01",
   "by": "Auditor (11:26 PM)",
   "changed": [

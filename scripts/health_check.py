@@ -604,6 +604,11 @@ try:
     _sg = next((l for l in _tc if l.startswith("SHARED-TOUR GAPS: ")), "")
     if _sg:
         notes.append(_sg.split(" (")[0] + " band-page dates another band on the same tour shows (tour_check.py CHECK lines)")
+    # The band's own site first, then label, venue, media (Heavy, Jan 2, 2027: "That should always be the source first").
+    _ow = next((l for l in _tc if l.startswith("OWN SITE SKIPPED: ")), "")
+    if _ow and not _ow.startswith("OWN SITE SKIPPED: 0 "):
+        problems.append(_ow + ". Open each band's own tour page and record it in \"tour_own\".")
+    notes += [l[:160] for l in _tc if l.startswith("OWN SITE TO DO: ") or l.startswith("OWN SITE UNREADABLE: ")]
     _st = next((l for l in _tc if l.startswith("STALE: ")), "")
     _n = int(re.search(r"STALE: (\d+)", _st).group(1)) if _st else 0
     if _n > 30:

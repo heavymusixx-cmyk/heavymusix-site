@@ -165,6 +165,45 @@ def main():
                                        f"{names[x]}'s page has it inside the {len(shared)} dates the two bands share; "
                                        f"check the full tour announcement and add it, or if {names[y]} truly isn't on it, add "
                                        f"it to show/tour_check_ok.json")
+    # A tour's own source link often names every band on it ("...ingested-announce-tour-with-psycroptic..."). If one of our
+    # bands is named there and its page lacks 3 or more of those dates, it is MISSING (Heavy, Jan 2, 2027: "This should be
+    # flawless people depend on it"; Psycroptic's page showed 0 of 23 dates while Ingested's page linked that very story).
+    # A band truly not on them goes in show/tour_check_ok.json as {"story": "named <source link>"[:60], "band": key}.
+    def slug(x):
+        return re.sub(r"[^a-z0-9]+", "-", (x or "").lower()).strip("-")
+    slugs = {k: slug(names[k]) for k in pages if len(slug(names[k])) >= 6}   # short names ("death") are ordinary words
+    named = {}
+    for k in pages:
+        for t in bands[k].get("tour") or []:
+            if t.get("d", "") < today.isoformat():
+                continue
+            for u in t.get("src") or []:
+                path = "-" + slug(u.split("//")[-1].partition("/")[2]) + "-"
+                for o, sl in slugs.items():
+                    if (o == k or f"-{sl}-" not in path or f"-ex-{sl}-" in path or f"-former-{sl}-" in path
+                            or any(sl != s2 and sl in s2 and f"-{s2}-" in path for s2 in slugs.values())
+                            or (f"named {u}"[:60], o) in ok):
+                        continue
+                    if not covered(bands[o], o, names[o], datetime.date.fromisoformat(t["d"]), fest):
+                        named.setdefault((o, u), set()).add((t["d"], k))
+    for (o, u), ds in named.items():
+        days = sorted({d for d, _ in ds})
+        if len(days) >= 3:
+            missing.append(f"MISSING: {names[o]} (bands/{o}.html) shows none of {len(days)} dates from {days[0]} to {days[-1]} on "
+                           f"{names[sorted(ds)[0][1]]}'s page whose source names it: {u}. Open {names[o]}'s own site and add them, or if "
+                           f"it truly isn't on them, add it to show/tour_check_ok.json")
+    # The band's own site comes first (same day). Every check writes "tour_own": {"url", "date", "got": "dates" | "none" |
+    # "unreadable"}. OWN SITE lists the pages whose last check did not open it, soonest show first: the band-pages task's queue.
+    social = ("bandcamp.", "facebook.", "instagram.", "linktr.", "x.com", "twitter.")
+    hasown = [k for k in pages if bands[k].get("official_ok") and not any(s in (bands[k].get("official") or "") for s in social)]
+    def nxt(k):
+        return min([t["d"] for t in bands[k].get("tour") or [] if t.get("d", "") >= today.isoformat()] or ["9999"])
+    todo = sorted((k for k in hasown if (bands[k].get("tour_own") or {}).get("date", "") < (bands[k].get("tour_checked") or "0")), key=nxt)
+    unread = sorted((k for k in hasown if (bands[k].get("tour_own") or {}).get("got") == "unreadable"), key=nxt)
+    skipped = [k for k in todo if (bands[k].get("tour_checked") or "") >= "2027-01-03"]   # the rule started Jan 2, 2027
+    print(f"OWN SITE SKIPPED: {len(skipped)} band pages were checked without opening the band's own site" + (": " + ", ".join(skipped[:25]) if skipped else ""))
+    print(f"OWN SITE TO DO: {len(todo)} of {len(hasown)} still to be read at the band's own site, soonest show first: " + ", ".join(todo[:25]))
+    print(f"OWN SITE UNREADABLE: {len(unread)} load their dates in a way we can't read; try the tour page in a browser, then the label: " + ", ".join(unread[:25]))
     stale = sorted(k for k in pages if bands[k].get("bio") and
                    (today - datetime.date.fromisoformat(bands[k].get("tour_checked") or "2000-01-01")).days > 14)
     for m in sorted(set(missing)):
