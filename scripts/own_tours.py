@@ -23,11 +23,17 @@ SOCIAL = ("bandcamp.", "facebook.", "instagram.", "linktr.", "//x.com", "twitter
 MON = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 MON.update({"mai": 5, "okt": 10, "dez": 12, "ene": 1, "abr": 4, "ago": 8, "dic": 12, "mär": 3})
 M = r"(?P<m>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|Mai|Okt|Dez|Ene|Abr|Ago|Dic|Mär)[a-zé]*\.?"
-PATS = [re.compile(r"\b(?P<y>20\d\d)[-./](?P<n>\d\d)[-./](?P<d>\d\d)\b"),
+PATS = [re.compile(r"\b(?P<d>\d\d)\.(?P<n>\d\d)\.?\s*[-–]\s*\d\d\.\d\d\.(?P<y>20\d\d)\b"),   # "29.04-01.05.2027": the first day
+        re.compile(r"\b(?P<y>20\d\d)[-./](?P<n>\d\d)[-./](?P<d>\d\d)\b"),
         re.compile(r"\b" + M + r"\s*(?P<d>\d{1,2})(?:st|nd|rd|th)?\b(?:\s*[-–]\s*\d{1,2})?(?:[,\s]+(?P<y>20\d\d))?", re.I),
-        re.compile(r"\b(?P<d>\d{1,2})(?:st|nd|rd|th|\.)?(?:\s*[-–]\s*\d{1,2})?\s*" + M + r"(?:[,\s]+(?P<y>20\d\d))?", re.I),
+        re.compile(r"\b(?P<d>\d{1,2})(?:st|nd|rd|th|\.)?(?:\s*[-–]\s*\d{1,2})?\s*" + M + r"(?:[,\s]+(?P<y>(?:20)?\d\d)(?![\d:.]))?", re.I),
         re.compile(r"\b(?P<d>\d\d)\.(?P<n>\d\d)\.(?P<y>20\d\d)\b")]
 TOUR = re.compile(r"\b(tour|tours|shows?|live|dates|gigs?|concerts?|konzerte|termine|fechas|events?)\b", re.I)
+
+# Album, video and news lines also carry dates: never shows.
+NOISE = re.compile(r"album|single|video|read more|pre-?(order|save)|premiere|last updated|soundtrack|on sale|posted|out now|release[sd]?\b|copyright|©|sold since", re.I)
+# Places a show list service mixes up with a band (first run, Jan 2, 2027: "Down" got County Down's football ground).
+WRONG = {"down": r"pairc esler|wexford park"}
 
 # Reads the known tour widgets (Bandsintown, Seated, Songkick), then schema.org events, then the page's own text.
 JS = r"""() => {
@@ -59,7 +65,7 @@ def day(s, near=None):
         try:
             mo = int(g["n"]) if g.get("n") else MON[g["m"].lower()[:3]]
             if g.get("y"):
-                return datetime.date(int(g["y"]), mo, int(g["d"])), True
+                return datetime.date(int(g["y"]) + (2000 if len(g["y"]) == 2 else 0), mo, int(g["d"])), True   # "27 Jan 17" = 2017
             d = datetime.date(TODAY.year, mo, int(g["d"]))
             if d < TODAY - datetime.timedelta(days=45):
                 d = d.replace(year=d.year + 1)
@@ -73,10 +79,21 @@ def from_text(text):
     """Lines that carry a date, with the lines around them, when the page has no known widget."""
     lines = [re.sub(r"\s+", " ", x).strip() for x in text.split("\n")]
     lines = [x for x in lines if x]
-    out = []
+    out, head = [], 0
     for i, x in enumerate(lines):
+        h = re.match(r"\D{0,6}(20\d\d)\b", x)
+        if h and not day(x)[0] and not (i and len(x) < 8 and day(lines[i - 1])[0]):   # a bare year right after a date belongs to it
+            head = int(h.group(1))   # a heading such as "2026" or "2027 - USA" gives the year for the lines under it
+        if NOISE.search(x):
+            continue
         two = x if day(x)[0] else (x + " " + lines[i + 1] if re.fullmatch(M + r"|\d{1,2}\.?", x, re.I) and i + 1 < len(lines) else "")   # "JAN" / "20"
         d, y = day(two)
+        nxt = re.fullmatch(r"\D{0,3}(20\d\d)\D{0,3}", lines[i + 1]) if i + 1 < len(lines) else None
+        if d and not y and (nxt or head):   # "OCT 29" with "2026" on the next line, or under a year heading
+            try:
+                d, y = d.replace(year=int(nxt.group(1)) if nxt else head), True
+            except ValueError:
+                pass
         if d and len(x) < 160:
             out.append({"d": d, "year": y, "city": "", "venue": "", "text": " | ".join(lines[i:i + 5])[:220]})
     return out
@@ -99,7 +116,7 @@ def robots(url, cache={}):
 
 async def read(ctx, key, band):
     start = (band.get("tour_own") or {}).get("url") or band["official"]
-    todo, seen, shows, err, blocked = [start], [], [], "", 0
+    todo, seen, shows, err, blocked, peek = [start], [], [], "", 0, ""
     if start.rstrip("/") != band["official"].rstrip("/"):
         todo.append(band["official"])
     base = urllib.parse.urlparse(band["official"]).netloc.replace("www.", "")
@@ -145,6 +162,8 @@ async def read(ctx, key, band):
                     texts.append(x["text"])
                 if f == pg.main_frame:
                     links = x["links"]
+            m = re.search(r"(tour|live|upcoming|shows?|dates)\b", " ".join(texts), re.I)
+            peek = re.sub(r"\s+", " ", " ".join(texts))[m.start() if m else 0:][:300] or peek
             for e in found:
                 d, y = day(e["date"])
                 if d:
@@ -155,7 +174,7 @@ async def read(ctx, key, band):
                     shows = []   # a few dates on a home page are usually news (an album, a video), not a tour list
             for h, t in links:
                 if base in urllib.parse.urlparse(h).netloc and (TOUR.search(t[:30]) or re.search(r"/(tour|tours|shows?|live|dates|gigs|concerts?|tour-dates|events)/?$", h, re.I)) \
-                        and not re.search(r"merch|product|collection|video|album|news|archive|past", h, re.I):
+                        and not re.search(r"merch|product|collection|video|album|news|archive|past|announce|/tag/|/category/", h, re.I):
                     todo.insert(0, h) if h not in todo else None
         except Exception as e:
             err = str(e).split("\n")[0][:120]
@@ -163,6 +182,8 @@ async def read(ctx, key, band):
             await pg.close()
     uniq = {}
     for s in sorted(shows, key=lambda s: s["d"]):
+        if key in WRONG and re.search(WRONG[key], s["venue"] + s["text"], re.I):
+            continue
         if s["d"] >= TODAY:
             uniq.setdefault((s["d"], s["city"]), s)
     rows = [{"d": s["d"].isoformat(), "city": s["city"], "venue": s["venue"], "text": s["text"], **({} if s["year"] else {"no_year": True})} for s in uniq.values()]
@@ -171,6 +192,8 @@ async def read(ctx, key, band):
     theirs = {r["d"] for r in rows}
     res = {"url": seen[-1] if seen else start, "checked": TODAY.isoformat(), "got": got, "shows": rows,
            "missing": sorted(theirs - ours), "extra": sorted(d for d in ours - theirs if theirs and min(theirs) <= d <= max(theirs))}
+    if not rows:
+        res["peek"] = peek[:300]   # what the page showed, so the next fix doesn't have to guess
     if err and not rows:
         res["error"] = err
     return key, res

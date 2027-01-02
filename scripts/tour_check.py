@@ -192,6 +192,25 @@ def main():
             missing.append(f"MISSING: {names[o]} (bands/{o}.html) shows none of {len(days)} dates from {days[0]} to {days[-1]} on "
                            f"{names[sorted(ds)[0][1]]}'s page whose source names it: {u}. Open {names[o]}'s own site and add them, or if "
                            f"it truly isn't on them, add it to show/tour_check_ok.json")
+    # What the real-browser reader found on each band's own site (scripts/own_tours.py, daily). A date there that our page
+    # lacks is a gap; one that truly isn't a show goes in show/tour_check_ok.json as {"story": "own <date>", "band": key}.
+    gaps = []
+    try:
+        own = json.load(open(os.path.join(ROOT, "show/own_tours.json"), encoding="utf-8"))
+        for k, r in own["bands"].items():
+            if k not in pages:
+                continue
+            have = {t["d"] for t in bands[k].get("tour") or []}
+            miss = [s for s in r.get("shows", []) if s["d"] >= today.isoformat() and s["d"] not in have and (f"own {s['d']}", k) not in ok]
+            if miss:
+                gaps.append((miss[0]["d"], f"OWN SITE GAP: {names[k]} (bands/{k}.html) lacks {len(miss)} date(s) its own site lists, first {miss[0]['d']}: "
+                             + "; ".join((s["d"] + " " + (s["city"] or s["text"]))[:70] for s in miss[:6]) + f" | {r['url']}"))
+        age = (today - datetime.date.fromisoformat(own["updated"])).days
+    except (FileNotFoundError, ValueError, KeyError):
+        age = 99
+    for _, g in sorted(gaps):
+        print(g)
+    print(f"OWN SITE GAPS: {len(gaps)} band page(s) lack dates the band's own site lists; its reader last ran {age} day(s) ago")
     # The band's own site comes first (same day). Every check writes "tour_own": {"url", "date", "got": "dates" | "none" |
     # "unreadable"}. OWN SITE lists the pages whose last check did not open it, soonest show first: the band-pages task's queue.
     social = ("bandcamp.", "facebook.", "instagram.", "linktr.", "x.com", "twitter.")

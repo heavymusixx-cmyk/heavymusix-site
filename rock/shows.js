@@ -44,6 +44,7 @@ var SHOWS = [
   {date:"2027-01-29", bands:"Brutal Bash 3: Nuclear Remains, Divulsive, Neuropsychosis, Moldavite, Necro Deformity", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://www.theniletheater.com/"]},
   {date:"2027-01-30", bands:"The Iron Maidens, The Jack", venue:"The 44", city:"Glendale", age:"21+", src:["https://theironmaidens.com/upcoming-events/"]},
   {date:"2027-01-31", bands:"The Iron Maidens", venue:"191 Toole", city:"Tucson", src:["https://theironmaidens.com/upcoming-events/","https://www.axs.com/sg/events/1744339/the-iron-maidens-iron-maiden-tribute-tickets"]},
+  {date:"2027-02-02", bands:"Nervosa", venue:"Rosetta Room", city:"Mesa", src:["https://www.nervosaofficial.com/slavemachinetour"]},
   {date:"2027-02-05", bands:"Polyphia, Ladrones, RJ Pasin", venue:"Arizona Financial Theatre", city:"Phoenix", src:["https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/", "https://metalinjection.net/?p=659424"]},
   {date:"2027-02-05", bands:"Wolves in the Throne Room, Stygian Bough, Spirit Possession", venue:"Nile Theater", city:"Mesa", age:"All ages", src:["https://lambgoat.com/news/55210", "https://music.mxdwn.com/2026/10/06/news/wolves-in-the-throne-room-announce-winter-2027-north-american-tour-dates-with-spirit-possession-stygian-bough/amp/"]},
   {date:"2027-02-06", bands:"Opal In Sky", venue:"The Rock", city:"Tucson", src:["https://www.livenation.com/venue/KovZpZA1eJ1A/the-rock-events", "https://www.ticketmaster.com/opal-in-sky-tucson-arizona-02-06-2027/event/1900656A7C552152"]},

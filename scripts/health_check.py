@@ -608,6 +608,11 @@ try:
     _ow = next((l for l in _tc if l.startswith("OWN SITE SKIPPED: ")), "")
     if _ow and not _ow.startswith("OWN SITE SKIPPED: 0 "):
         problems.append(_ow + ". Open each band's own tour page and record it in \"tour_own\".")
+    _og = next((l for l in _tc if l.startswith("OWN SITE GAPS: ")), "")
+    if _og and not _og.startswith("OWN SITE GAPS: 0 "):
+        problems.append(_og + ": " + " | ".join(l[14:120] for l in _tc if l.startswith("OWN SITE GAP: "))[:900])
+    if _og and int(re.search(r"ran (\d+) day", _og).group(1)) > 2:
+        problems.append("The band own-tour-page reader (own-tours.yml) has not run for over 2 days.")
     notes += [l[:160] for l in _tc if l.startswith("OWN SITE TO DO: ") or l.startswith("OWN SITE UNREADABLE: ")]
     _st = next((l for l in _tc if l.startswith("STALE: ")), "")
     _n = int(re.search(r"STALE: (\d+)", _st).group(1)) if _st else 0
