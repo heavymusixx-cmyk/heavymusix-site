@@ -1,0 +1,1008 @@
+{
+ "_about": "What each band's own site lists, read daily by scripts/own_tours.py. 'missing' = on their site, not on our page.",
+ "updated": "2027-01-02",
+ "bands": {
+  "accept": {
+   "url": "https://www.acceptworldwide.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "alkaloid": {
+   "url": "https://www.alkaloid-band.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "amon-amarth": {
+   "url": "https://www.amonamarth.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "analepsy": {
+   "url": "https://www.analepsy.pt/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "angelus-apatrida": {
+   "url": "https://www.angelusapatrida.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "annihilator": {
+   "url": "https://www.annihilatormetal.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "anthrax": {
+   "url": "https://www.anthrax.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "arch-enemy": {
+   "url": "https://www.archenemy.net",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "archspire": {
+   "url": "https://archspire.net/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "at-the-gates": {
+   "url": "https://atthegates.se",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "augustburnsred": {
+   "url": "https://www.augustburnsred.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "baest": {
+   "url": "https://baestband.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "battlecross": {
+   "url": "https://www.battlecrossmetal.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "HTTP 403"
+  },
+  "between-the-buried-and-me": {
+   "url": "https://www.betweentheburiedandme.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "beyond-creation": {
+   "url": "https://beyondcreationofficial.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "black-sabbath": {
+   "url": "https://www.blacksabbath.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "black-spikes": {
+   "url": "https://blackspikes.lt/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "body-count": {
+   "url": "https://www.bodycountband.com",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "bring-me-the-horizon": {
+   "url": "https://www.bmthofficial.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "bullet-for-my-valentine": {
+   "url": "https://www.bulletformyvalentine.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "cannibal-corpse": {
+   "url": "https://www.cannibalcorpse.net/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "carnifex": {
+   "url": "https://www.carnifexmetal.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "castle-rat": {
+   "url": "https://www.castlerat.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "cattle-decapitation": {
+   "url": "https://www.cattledecapitation.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "chained-saint": {
+   "url": "https://www.chainedsaint.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "channel-zero": {
+   "url": "https://www.channel-zero.be",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "children-of-bodom": {
+   "url": "https://www.cobhc.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "clutch": {
+   "url": "https://www.pro-rock.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "converge": {
+   "url": "https://convergecult.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "corrosion-of-conformity": {
+   "url": "https://coc.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "cradle-of-filth": {
+   "url": "https://www.cradleoffilth.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "crisix": {
+   "url": "https://www.crisixband.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "crypta": {
+   "url": "https://www.cryptaofficial.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "HTTP 404"
+  },
+  "cryptopsy": {
+   "url": "https://cryptopsy.ca",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "death": {
+   "url": "https://www.emptywords.org/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "death-angel": {
+   "url": "https://www.deathangel.us",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "decapitated": {
+   "url": "https://www.decapitatedband.net",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "deftones": {
+   "url": "https://www.deftones.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "destrage": {
+   "url": "https://www.destrage.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "devildriver": {
+   "url": "https://www.devildriver.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "dio": {
+   "url": "https://www.ronniejamesdio.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "down": {
+   "url": "https://down-nola.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "dying-fetus": {
+   "url": "https://dyingfetusband.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "enthronement": {
+   "url": "https://www.enthronementtx.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "evile": {
+   "url": "https://www.evilecult.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "exhorder": {
+   "url": "https://www.exhorder.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "exodus": {
+   "url": "https://exodusattack.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "f-k-ü": {
+   "url": "https://www.moshoholics.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "fear-factory": {
+   "url": "https://www.fearfactory.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "fit-for-a-king": {
+   "url": "https://www.fitforakingband.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "flotsam-and-jetsam": {
+   "url": "https://www.flotstildeath.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "gideon": {
+   "url": "https://www.gideonal.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "gojira": {
+   "url": "https://www.gojira-music.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "hatebreed": {
+   "url": "https://www.hatebreed.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "havok": {
+   "url": "https://havokband.com",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "iced-earth": {
+   "url": "https://icedearth.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "imperium": {
+   "url": "https://www.imperiummetal.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "in-flames": {
+   "url": "https://www.inflames.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "iron-maiden": {
+   "url": "https://www.ironmaiden.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "jinjer": {
+   "url": "https://jinjer-metal.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "judas-priest": {
+   "url": "https://judaspriest.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "kerry-king": {
+   "url": "https://kerrykingofficial.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "khemmis": {
+   "url": "https://khemmisdoom.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "killswitch-engage": {
+   "url": "https://www.killswitchengage.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "kreator": {
+   "url": "https://www.kreator-terrorzone.de/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "ladrones": {
+   "url": "https://www.ladrones.mx",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "lamb-of-god": {
+   "url": "https://www.lamb-of-god.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "lexlegion_official": {
+   "url": "https://lexlegionofficial.com",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "machine-head": {
+   "url": "https://www.machinehead1.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "mastodon": {
+   "url": "https://www.mastodonrocks.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "megadeth": {
+   "url": "https://www.megadeth.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "melvins": {
+   "url": "https://www.melvins.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "mental-cruelty": {
+   "url": "https://www.mentalcrueltyofficial.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "meshuggah": {
+   "url": "https://www.meshuggah.net/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "metal-church": {
+   "url": "https://www.metalchurchofficial.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "metallica": {
+   "url": "https://www.metallica.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "HTTP 403"
+  },
+  "monstrosity": {
+   "url": "https://www.monstrosity.us/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "motörhead": {
+   "url": "https://imotorhead.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "HTTP 520"
+  },
+  "municipal-waste": {
+   "url": "https://www.municipalwaste.net",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "napalm-death": {
+   "url": "https://napalmdeath.org/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "narcotic-wasteland": {
+   "url": "https://www.narcoticwasteland.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "nervosa": {
+   "url": "https://www.nervosaofficial.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "nile": {
+   "url": "https://nile-official.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "obscura": {
+   "url": "https://www.realmofobscura.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "opeth": {
+   "url": "https://www.opeth.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "otep": {
+   "url": "https://otepsaves.me",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "overkill": {
+   "url": "https://wreckingcrew.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "overt-enemy": {
+   "url": "https://overtenemy.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "ozzy-osbourne": {
+   "url": "https://www.ozzy.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "pantera": {
+   "url": "https://pantera.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "periphery": {
+   "url": "https://periphery.net/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "primal-fear": {
+   "url": "https://www.primalfear.de/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "protest-the-hero": {
+   "url": "https://www.protestthehero.ca/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "psycroptic": {
+   "url": "https://www.psycroptic.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "revocation": {
+   "url": "https://www.revocationband.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "savage-lands": {
+   "url": "https://savagelands.org",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "saxon": {
+   "url": "https://www.saxon747.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "sepultura": {
+   "url": "https://www.sepultura.com.br",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "slaughter-to-prevail": {
+   "url": "https://www.slaughtertoprevail.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "slayer": {
+   "url": "https://www.slayer.net",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "slipknot": {
+   "url": "https://slipknot1.com/",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "spiritbox": {
+   "url": "https://www.spiritbox.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "spiritworld": {
+   "url": "https://spiritworldprophet.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "symphony-x": {
+   "url": "https://www.symphonyx.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "testament": {
+   "url": "https://www.testamentlegions.com/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "the-black-dahlia-murder": {
+   "url": "https://www.tbdmofficial.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "the-halo-effect": {
+   "url": "https://www.thehaloeffect.band/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "the-haunted": {
+   "url": "https://www.the-haunted.com",
+   "checked": "2027-01-02",
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": []
+  },
+  "trivium": {
+   "url": "https://www.trivium.org",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "vader": {
+   "url": "https://www.vader.pl/",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "vomitory": {
+   "url": "https://www.vomitory.net",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "we-came-as-romans": {
+   "url": "https://www.iamdarkbloom.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  },
+  "whitechapel": {
+   "url": "https://whitechapelband.com",
+   "checked": "2027-01-02",
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "error": "Locator.count: Unexpected token \"=\" while parsing css selector \".bit-play-my-city-button ~ .bit-show-more, .bit-show-mor"
+  }
+ }
+}
