@@ -1,6 +1,15 @@
 [
  {
   "date": "2027-01-01",
+  "by": "Morning robot check",
+  "changed": [
+   "social/queue.json: Metallica story 'Who put them on a record first?' moved from Jan 7 evening to Jan 11 midday (a plain promo slot)."
+  ],
+  "why": "Health check spam guard: Metallica led Jan 5 evening (Heavy's pick asks which band should be as big as Metallica) and Jan 7 evening. Jan 11 midday is 3+ days from the Jan 14 Metallica matinee. Also touches: Jan 7 evening goes back to the planned 'Your metal shows' post. Turned down: rewording Heavy's own Jan 5 post, and loosening the guard.",
+  "undo": "set that entry back to date 2027-01-07, slot evening"
+ },
+ {
+  "date": "2027-01-01",
   "by": "Claude, live chat with Heavy",
   "changed": [
    "Enthronement page: 3 more tour dates (Phoenix Mar 12, Seattle Mar 16, Idaho Falls Mar 18).",
