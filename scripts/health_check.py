@@ -678,7 +678,7 @@ except Exception as e:
     problems.append(f"The show source check could not run ({e}).")
 
 # 9e0. The same song twice on the radio (Jan 2, 2027: 12 songs had two uploads on the playlist, so they played twice as often).
-# Only exact same band + same title; live versions keep their own title. Removing a song is Heavy's call, so this is a note.
+# Only exact same band + same title; live versions keep their own title. Heavy, Jan 2, 2027: "No duplicate": rotator/remove_songs.py takes the extra copy off at the next run; still here after a day = look at that robot.
 try:
     _cat = json.load(open("show/catalog.json", encoding="utf-8"))
     _cat = _cat if isinstance(_cat, list) else _cat.get("songs", [])
@@ -689,7 +689,7 @@ try:
             _twice.append(f"{_s.get('n')} - {_s.get('t')}")
         _seen.add(_k)
     if _twice:
-        notes.append(f"{len(_twice)} song(s) are on the radio twice (two uploads of the same song; Heavy decides): " + "; ".join(_twice[:15]))
+        notes.append(f"{len(_twice)} song(s) are on the radio twice (two uploads; the removal robot takes the extra copy off at its next run): " + "; ".join(_twice[:15]))
 except Exception as e:
     problems.append(f"The double song check could not run ({e}).")
 

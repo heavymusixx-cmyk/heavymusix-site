@@ -2,6 +2,16 @@
  {
   "date": "2027-01-02",
   "changed": [
+   "11 second uploads come off the 24/7 playlist (Pain of Truth 3, Bloodstain 3, Unburier 2, Jinjer, Dying Fetus, Fayence Dream); one copy of each stays",
+   "The removal robot now finds doubles by itself every day, with its own test"
+  ],
+  "why": "Heavy: \"No duplicate\". Same song from two uploads played twice as often.",
+  "touches": "Only those 11 video ids; the songs themselves stay on.",
+  "undo": "set the entry's status to \"cancelled\" in rotator/remove_queue.json and add the video back to the playlist"
+ },
+ {
+  "date": "2027-01-02",
+  "changed": [
    "Comment alerts task: YouTube and Threads comments no longer go to Heavy; only the ones truly his",
    "Daily growth task: a new free place, a studied player and a story swap are now finish checks, with the health check run at the end",
    "Jinjer at Welcome to Rockville: May 5 to May 6 (festival's own site: May 6-9, day not announced)",
