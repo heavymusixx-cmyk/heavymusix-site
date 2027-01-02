@@ -517,12 +517,6 @@
    "why": "Bandcamp contact form only"
   },
   {
-   "band": "Imperium",
-   "slug": "imperium",
-   "checked": "2026-12-22",
-   "why": "Bandcamp contact form only; own site not reachable from here"
-  },
-  {
    "band": "Chronosphere",
    "slug": "chronosphere",
    "checked": "2026-12-22",
@@ -1199,6 +1193,12 @@
    "slug": "suicide-silence",
    "date": "2027-01-01",
    "why": "info@angermusicgroup.com (management, on suicidesilence.net) bounced. The site's USA/UK/EU press addresses are hidden behind email protection: read them in a browser and use one."
+  },
+  {
+   "band": "Imperium",
+   "slug": "imperium",
+   "date": "2027-01-02",
+   "why": "Address found: imperiumheavymetal@gmail.com, under Contact Us on https://www.imperiummetal.com. Not written to yet. Signed (Heavy Metal Records), so a page note only, no permission form."
   }
  ],
  "blocked_retry": {

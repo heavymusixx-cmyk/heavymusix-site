@@ -46667,7 +46667,24 @@
   "songs": 3,
   "official": "https://www.imperiummetal.com",
   "official_ok": true,
-  "tour": [],
+  "tour": [
+   {
+    "d": "2027-07-02",
+    "city": "Rottweil, Germany",
+    "venue": "Wolfweez Open Air festival July 2-3, 2027, day not announced",
+    "src": [
+     "https://www.imperiummetal.com/gigs"
+    ]
+   },
+   {
+    "d": "2027-08-13",
+    "city": "Worthing, UK",
+    "venue": "The Factory Live, Hammerdown Festival August 13-15, 2027, day not announced",
+    "src": [
+     "https://www.imperiummetal.com/gigs"
+    ]
+   }
+  ],
   "albums": [
    {
     "t": "Exodus Unknown",
@@ -46698,7 +46715,7 @@
    }
   ],
   "country_checked": "2026-12-30",
-  "tour_checked": "2026-12-30"
+  "tour_checked": "2027-01-02"
  },
  "entheos": {
   "name": "ENTHEOS",
