@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-02",
+  "change": "Tuesday Jan 5 Jinjer voice video now shows Heavy's own concert footage instead of stock photos (scripts/make_live_voice.py). Same voice, words and timing.",
+  "why": "Heavy sent clips he filmed and said 'Looks great'. Real footage of the band he is talking about should hold people longer than stock photos.",
+  "undo": "git revert this commit",
+  "check_on": "2027-01-12",
+  "check_next": "2027-01-12: average percentage viewed and subscribers per 1,000 views against the last 10 story Shorts"
+ },
+ {
   "date": "2027-01-01",
   "who": "social manager",
   "change": "Jan 2 morning Entheos post: the video said '15 shows this January' but the band page lists 16 January dates (each with the Metal Injection announcement plus Live Nation), so it now says 16; dropped the extra 'Hear them on HeavyMusix Radio' line so the post has one play line (social/queue.json). No other levers pulled today: three tests are already running (Metal truth label and end card to Jan 13, best story at 5:41 PM from Jan 4, Heavy's voice Short Jan 5), and a fourth change now would muddy which one worked.",
