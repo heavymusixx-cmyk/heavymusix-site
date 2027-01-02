@@ -3,6 +3,18 @@
   "date": "2027-01-01",
   "by": "Claude, live chat with Heavy",
   "changed": [
+   "Band pages: a band can have a \"lead\" song (bands.json) that is listed first and opens Play all; the rest still shuffle. Used for Enthronement (Lilith).",
+   "Playlist starter: Heavy's pick can stay on top until a date (Lilith, with no end date, unless the band says no), and the health check knows."
+  ],
+  "why": "Heavy picked the song; the band may not open its letter until Monday. Touches radio.js (v130) on every page; other bands' Play buttons are unchanged.",
+  "number": "play-tap/band-page",
+  "check_on": "2027-01-06",
+  "undo": "remove \"lead\" from bands.json and the entry in top_song.json \"next\""
+ },
+ {
+  "date": "2027-01-01",
+  "by": "Claude, live chat with Heavy",
+  "changed": [
    "New band page filled in: bands/enthronement.html (bio, records, March 8 Scout Bar show, official site).",
    "rotator/top_song.py: a song Heavy names ('heavy': true in top_song.json 'next') opens the playlist right away, even when the day already has a starter. Used once tonight."
   ],

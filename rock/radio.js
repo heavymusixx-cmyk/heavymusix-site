@@ -1231,11 +1231,13 @@
   }
   /* "Play this band" (owner, Dec 1, 2026): every song by one band, in a shuffled order, then back to the radio. */
   window.hmxPlayBand = function(ids, label){
-    ids = (ids || []).filter(function(v){ return v && !BAD[v]; });
+    var lead = /^!/.test((ids || [])[0] || '') ? ids[0].slice(1) : '';   // "!id" = this song always plays first (Heavy, Jan 1, 2027: "this is the song I pick")
+    ids = (ids || []).map(function(v){ return String(v || '').replace(/^!/, ''); }).filter(function(v){ return v && !BAD[v]; });
     if (!ids.length) return;
     for (var i = ids.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = ids[i]; ids[i] = ids[j]; ids[j] = t; }
+    if (lead && ids.indexOf(lead) > 0){ ids.splice(ids.indexOf(lead), 1); ids.unshift(lead); }
     ids = ids.slice(0, 50);
-    if (tellPopout({cmd: 'band', ids: ids, label: label}, function(){ window.hmxPlayBand(ids, label); })) return;
+    if (tellPopout({cmd: 'band', ids: ids, label: label}, function(){ window.hmxPlayBand(lead && ids[0] === lead ? ['!' + lead].concat(ids.slice(1)) : ids, label); })) return;
     if (wantsPopout() && launchPopout({cmd: 'band', ids: ids, label: label})) return;
     mode = {kind: 'band', ids: ids, label: label};
     withPlayer(function(){ player.setLoop(false); player.loadPlaylist(ids.map(playId), 0); setLabel(label ? ' \u00b7 ' + label : ''); });

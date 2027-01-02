@@ -653,6 +653,7 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "festivals_pa
 
 for key, b in bands.items():
     songs = [s for s in catalog if s.get("b") == key]
+    songs.sort(key=lambda s: s["v"] != b.get("lead"))   # "lead" in bands.json: the song Heavy picked goes first (Jan 1, 2027)
     if not songs:
         continue
     loc = where(b)
@@ -765,7 +766,7 @@ for key, b in bands.items():
   <p class="kicker">{'HeavyMusix Bloodline' if b.get('merch_deal') else 'HeavyMusix unsigned pick' if b.get('unsigned') and b.get('signed_up') else 'On HeavyMusix Radio'}</p>
   <h1>{esc(b['name'])}</h1>
   <p class="lead">{esc(' · '.join(bits))}</p>{next_html}
-  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}" aria-label="{esc(_playall_aria(b["name"], songs))}">&#9654;&#xFE0E; {esc(_playall_text(songs))}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
+  <div class="btns">{(f'<button type="button" class="btn playband" data-playband="{esc(",".join(("!" if s["v"] == b.get("lead") else "") + s["v"] for s in songs if s["v"] not in UNPLAYABLE))}" data-label="{esc(b["name"])}" aria-label="{esc(_playall_aria(b["name"], songs))}">&#9654;&#xFE0E; {esc(_playall_text(songs))}</button>') if any(s["v"] not in UNPLAYABLE for s in songs) else ''}<button type="button" class="btn ghost mystar" data-myband="{esc(key)}" data-name="{esc(b['name'])}" aria-pressed="false">&#9734;&#xFE0E; Add to My bands</button></div></div>
   <p>{esc(intro)}</p>
   {f'<div class="btns">{link_html}</div>' if link_html else ''}
   <details class="listenbox"{' open' if len(songs) <= 3 else ''}><summary><span class="lb-icon" aria-hidden="true">&#9654;&#xFE0E;</span> Listen: {len(songs)} song{'s' if len(songs) != 1 else ''} on HeavyMusix Radio</summary>

@@ -6,7 +6,7 @@ back can see the playlist is always new and fresh"). Since Dec 22, 2026 a famous
 whenever a famous song was already on top, so Megadeth stayed there for days.
 
 How today's song is picked, first one that fits wins (nothing is ever added or removed, only moved):
-  0. "next" with "heavy": true: a song Heavy named himself; it goes up right away, even on a day that already has a starter
+  0. "next" with "heavy": true: a song Heavy named himself; it goes up right away, even on a day that already has a starter; with "until": "YYYY-MM-DD" it stays on top through that day
   1. "next" in top_song.json: a song that is blowing up right now, put there by the growth task (video id, already on the radio)
   2. what metal radio plays most right now (SiriusXM Liquid Metal, scout_feed.json, refreshed every morning), well-known bands only
   3. the all-time classics in OPENERS
@@ -82,7 +82,7 @@ def _json(path, default):
 def candidates(log, feed, catalog):
     """[(video id, why)] best first."""
     ids = {(norm(first_band(x["n"])), base(x["t"])): x["v"] for x in catalog}
-    out = [(x["v"], x.get("why", "blowing up now")) for x in log.get("next", []) if x.get("v")]
+    out = [(x["v"], x.get("why", "blowing up now")) for x in log.get("next", []) if x.get("v") and not x.get("heavy")]
     for x in sorted(feed.get("liquid_metal", {}).get("songs", []), key=lambda x: (norm(first_band(x["band"])) not in BIG, -(x.get("plays") or 0))):   # the biggest names first
         b = norm(first_band(x["band"]))
         v = ids.get((b, base(x["song"])))
@@ -136,7 +136,7 @@ def main():
     print("On top now:", playable[0].artist, "-", playable[0].title)
     checked = _json(os.path.join(ROOT, "show", "lyrics_checked.json"), {}).get("songs", {})
     ok = {v for v, x in checked.items() if x.get("verdict") in ("ok", "heavy_keep")} or None
-    named = next((x for x in log.get("next", []) if x.get("heavy") and (ok is None or x.get("v") in ok)), None)   # Heavy's own order (Jan 1, 2027: "get a song up there on the top")
+    named = next((x for x in log.get("next", []) if x.get("heavy") and x.get("until", "9999") >= today.isoformat() and (ok is None or x.get("v") in ok)), None)   # Heavy's own order (Jan 1, 2027: "get a song up there on the top")
     s, why = next(((p, named.get("why", "Heavy's pick")) for p in playable if named and p.video_id == named["v"]), (None, None))
     if s and playable[0].video_id == s.video_id:
         print("Already on top:", s.artist, "-", s.title)
@@ -152,7 +152,7 @@ def main():
         if not made:
             sys.exit("The move did not go through: " + str(stop))
         log["used"] = ([{"date": today.isoformat(), "v": s.video_id, "key": s.key, "band": s.artist, "song": s.title, "why": why}] + log.get("used", []))[:60]
-        log["next"] = [x for x in log.get("next", []) if x.get("v") != s.video_id]
+        log["next"] = [x for x in log.get("next", []) if x.get("v") != s.video_id or x.get("until", "") > today.isoformat()]   # "until": stays on top through that day
         json.dump(log, open(LOG, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         top = yt.playlistItems().list(part="snippet", playlistId=pl, maxResults=5).execute()["items"]
         print("Top 5 now:", *[t["snippet"]["title"] for t in top], sep="\n   ")
