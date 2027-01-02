@@ -8,7 +8,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Tour Dates Music Official videos Fan zone Submenu for \"Fan zone\" Merch Shop The Band Submenu for \"The Band\" Contact Humanoid Opens a new window Opens a new window Opens a new window Opens a new window Opens a new window Opens a new window Opens a new window Opens a new window TOUR DATES SEE ALL DATE"
   },
   "alkaloid": {
    "url": "https://www.alkaloid-band.com/",
@@ -16,7 +17,8 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "amon-amarth": {
    "url": "https://amonamarth.com/tour/",
@@ -120,23 +122,7 @@
      "text": "JUL 10, 2027 Rockharz Festival Ballenstedt, Germany TICKETS"
     }
    ],
-   "missing": [
-    "2027-04-25",
-    "2027-04-27",
-    "2027-04-29",
-    "2027-05-01",
-    "2027-05-03",
-    "2027-05-05",
-    "2027-06-04",
-    "2027-06-05",
-    "2027-06-11",
-    "2027-06-20",
-    "2027-06-23",
-    "2027-06-28",
-    "2027-07-01",
-    "2027-07-09",
-    "2027-07-10"
-   ],
+   "missing": [],
    "extra": []
   },
   "analepsy": {
@@ -145,84 +131,38 @@
    "got": "dates",
    "shows": [
     {
-     "d": "2027-01-02",
-     "city": "",
-     "venue": "",
-     "text": "Last updated: 02 Jan 2027, 08:56 UTC. | UPCOMING TOUR DATES | MAR 6 | SAT | Deathtoberfest 5.5 Spring Edition"
-    },
-    {
      "d": "2027-03-06",
      "city": "",
      "venue": "",
-     "text": "MAR 6 | SAT | Deathtoberfest 5.5 Spring Edition | Alleur, Belgium | TICKETS",
-     "no_year": true
+     "text": "06 Mar 2027 | Alleur | Belgium | Deathtoberfest 5.5 Spring Edition | Tickets"
     },
     {
      "d": "2027-05-22",
      "city": "",
      "venue": "",
-     "text": "MAY 22 | SAT | Triple Threat Metal Fest | Den Haag, Netherlands | TICKETS",
-     "no_year": true
+     "text": "22 May 2027 | Den Haag | Netherlands | Triple Threat Metal Fest | Tickets"
     }
    ],
-   "missing": [
-    "2027-01-02",
-    "2027-03-06",
-    "2027-05-22"
-   ],
+   "missing": [],
    "extra": []
   },
   "angelus-apatrida": {
    "url": "https://www.angelusapatrida.com/",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-01-14",
-     "city": "",
-     "venue": "70000TONS OF METAL 2027",
-     "text": "Jan. 14 - 18, 2027 Miami, FL 70000TONS OF METAL 2027 Tickets"
-    },
-    {
-     "d": "2027-03-20",
-     "city": "",
-     "venue": "Can Guitet",
-     "text": "Mar. 20, 2027 Barcelona, Spain Can Guitet Tickets"
-    },
-    {
-     "d": "2027-04-25",
-     "city": "",
-     "venue": "Bangers Open Air Brasil 2027",
-     "text": "Apr. 25, 2027 São Paulo, Brazil Bangers Open Air Brasil 2027 Tickets"
-    },
-    {
-     "d": "2027-07-07",
-     "city": "",
-     "venue": "Rockharz Festival 2027",
-     "text": "Jul. 7, 2027 Ballenstedt, Germany Rockharz Festival 2027 Tickets"
-    },
-    {
-     "d": "2027-08-13",
-     "city": "",
-     "venue": "Leyendas Del Rock 2027",
-     "text": "Aug. 13, 2027 Villena, Spain Leyendas Del Rock 2027 Tickets"
-    }
-   ],
-   "missing": [
-    "2027-01-14",
-    "2027-03-20",
-    "2027-04-25",
-    "2027-08-13"
-   ],
-   "extra": []
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": ""
   },
   "annihilator": {
    "url": "https://www.annihilatormetal.com/",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "anthrax": {
    "url": "https://www.anthrax.com/tour",
@@ -629,289 +569,18 @@
      "text": "March 05, 2027 @ 19:00 | LOCATION | Teatro Metropolitano - Santiago de Querétaro, Mexico | DESCRIPTION | Arch Enemy is coming to Teatro Metropolitano in Santiago de Querétaro on Mar 05, 2027. Find tickets and get exclusi"
     }
    ],
-   "missing": [
-    "2027-01-14",
-    "2027-02-28",
-    "2027-03-02",
-    "2027-03-04",
-    "2027-03-05"
-   ],
+   "missing": [],
    "extra": []
   },
   "archspire": {
-   "url": "https://archspire.net/tour",
+   "url": "https://archspire.net/",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-01-08",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 08, 2027 | BANGKOK | Mr Fox Livehouse | TICKETS | JAN. 09, 2027"
-    },
-    {
-     "d": "2027-01-09",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 09, 2027 | TAIPEI | Jack Studio | TICKETS | JAN. 10, 2027"
-    },
-    {
-     "d": "2027-01-10",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 10, 2027 | SINGAPORE | Aliwal Arts Centre | SOLD OUT | JAN. 13, 2027"
-    },
-    {
-     "d": "2027-01-13",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 13, 2027 | TOKYO | Space Odd | TICKETS | JAN. 14, 2027"
-    },
-    {
-     "d": "2027-01-14",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 14, 2027 | TOKYO | Space Odd | TICKETS | JAN. 15, 2027"
-    },
-    {
-     "d": "2027-01-15",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 15, 2027 | NAGOYA | 3Star Imaike | TICKETS | JAN. 16, 2027"
-    },
-    {
-     "d": "2027-01-16",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 16, 2027 | OSAKA | Socore Factory | TICKETS | JAN. 17, 2027"
-    },
-    {
-     "d": "2027-01-17",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 17, 2027 | SEOUL | Azito Live Hall | TICKETS | JAN. 19, 2027"
-    },
-    {
-     "d": "2027-01-19",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 19, 2027 | BEIJING | To Be Announced | TICKETS | JAN. 20, 2027"
-    },
-    {
-     "d": "2027-01-20",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 20, 2027 | SHANGHAI | Cave art venue | TICKETS | JAN. 21, 2027"
-    },
-    {
-     "d": "2027-01-21",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 21, 2027 | SHENZHEN | B10 live | TICKETS | JAN. 22, 2027"
-    },
-    {
-     "d": "2027-01-22",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 22, 2027 | GUANGZHOU | Mao Livehouse | TICKETS | JAN. 23, 2027"
-    },
-    {
-     "d": "2027-01-23",
-     "city": "",
-     "venue": "",
-     "text": "JAN. 23, 2027 | DUBAI | Oak Live Bar | TICKETS | APR. 16, 2027"
-    },
-    {
-     "d": "2027-04-16",
-     "city": "",
-     "venue": "",
-     "text": "APR. 16, 2027 | MCKEES ROCKS, PA, UNITED STATES | Roxian Theatre | TICKETS | APR. 17, 2027"
-    },
-    {
-     "d": "2027-04-17",
-     "city": "",
-     "venue": "",
-     "text": "APR. 17, 2027 | DETROIT, MI, UNITED STATES | Saint Andrew's Hall | TICKETS | APR. 18, 2027"
-    },
-    {
-     "d": "2027-04-18",
-     "city": "",
-     "venue": "",
-     "text": "APR. 18, 2027 | CLEVELAND, OH, UNITED STATES | Globe Iron | TICKETS | APR. 20, 2027"
-    },
-    {
-     "d": "2027-04-20",
-     "city": "",
-     "venue": "",
-     "text": "APR. 20, 2027 | CHICAGO, IL, UNITED STATES | Metro | TICKETS | APR. 21, 2027"
-    },
-    {
-     "d": "2027-04-21",
-     "city": "",
-     "venue": "",
-     "text": "APR. 21, 2027 | LAWRENCE, KS, UNITED STATES | The Granada | TICKETS | APR. 23, 2027"
-    },
-    {
-     "d": "2027-04-23",
-     "city": "",
-     "venue": "",
-     "text": "APR. 23, 2027 | DENVER, CO, UNITED STATES | Summit Music Hall | TICKETS | APR. 24, 2027"
-    },
-    {
-     "d": "2027-04-24",
-     "city": "",
-     "venue": "",
-     "text": "APR. 24, 2027 | SALT LAKE CITY, UT, UNITED STATES | Soundwell | TICKETS | APR. 26, 2027"
-    },
-    {
-     "d": "2027-04-26",
-     "city": "",
-     "venue": "",
-     "text": "APR. 26, 2027 | PORTLAND, OR, UNITED STATES | Roseland Theater | TICKETS | APR. 27, 2027"
-    },
-    {
-     "d": "2027-04-27",
-     "city": "",
-     "venue": "",
-     "text": "APR. 27, 2027 | SEATTLE, WA, UNITED STATES | Showbox Market | TICKETS | APR. 28, 2027"
-    },
-    {
-     "d": "2027-04-28",
-     "city": "",
-     "venue": "",
-     "text": "APR. 28, 2027 | VANCOUVER, BC, CANADA | Commodore Ballroom | TICKETS | APR. 30, 2027"
-    },
-    {
-     "d": "2027-04-30",
-     "city": "",
-     "venue": "",
-     "text": "APR. 30, 2027 | SAN FRANCISCO, CA, UNITED STATES | The Regency Ballroom | TICKETS | MAY. 01, 2027"
-    },
-    {
-     "d": "2027-05-01",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 01, 2027 | SAN DIEGO, CA, UNITED STATES | House of Blues | TICKETS | MAY. 02, 2027"
-    },
-    {
-     "d": "2027-05-02",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 02, 2027 | LOS ANGELES, CA, UNITED STATES | The Belasco | TICKETS | MAY. 04, 2027"
-    },
-    {
-     "d": "2027-05-04",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 04, 2027 | MESA, AZ, UNITED STATES | The Nile Theater | TICKETS | MAY. 06, 2027"
-    },
-    {
-     "d": "2027-05-06",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 06, 2027 | AUSTIN, TX, UNITED STATES | Moonline | TICKETS | MAY. 07, 2027"
-    },
-    {
-     "d": "2027-05-07",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 07, 2027 | DALLAS, TX, UNITED STATES | The Bomb Factory | TICKETS | MAY. 08, 2027"
-    },
-    {
-     "d": "2027-05-08",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 08, 2027 | HOUSTON, TX, UNITED STATES | Bad Astronaut | TICKETS | MAY. 09, 2027"
-    },
-    {
-     "d": "2027-05-09",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 09, 2027 | NEW ORLEANS, LA, UNITED STATES | Joy Theater | TICKETS | MAY. 11, 2027"
-    },
-    {
-     "d": "2027-05-11",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 11, 2027 | ATLANTA, GA, UNITED STATES | The Masquerade | TICKETS | MAY. 12, 2027"
-    },
-    {
-     "d": "2027-05-12",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 12, 2027 | CHARLOTTE, NC, UNITED STATES | The Underground | TICKETS | MAY. 14, 2027"
-    },
-    {
-     "d": "2027-05-14",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 14, 2027 | MILWAUKEE, WI, UNITED STATES | [Milwaukee Metal Fest 2027] | TICKETS | MAY. 16, 2027"
-    },
-    {
-     "d": "2027-05-16",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 16, 2027 | TORONTO, ON, CANADA | The Concert Hall | TICKETS | MAY. 18, 2027"
-    },
-    {
-     "d": "2027-05-18",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 18, 2027 | OTTAWA, ON, CANADA | Bronson Centre | TICKETS | MAY. 19, 2027"
-    },
-    {
-     "d": "2027-05-19",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 19, 2027 | MONTREAL, QC, CANADA | MTELUS | TICKETS | MAY. 20, 2027"
-    },
-    {
-     "d": "2027-05-20",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 20, 2027 | READING, PA, UNITED STATES | Reverb | TICKETS | MAY. 21, 2027"
-    },
-    {
-     "d": "2027-05-21",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 21, 2027 | SAYREVILLE, NJ, UNITED STATES | Starland Ballroom | TICKETS | MAY. 22, 2027"
-    },
-    {
-     "d": "2027-05-22",
-     "city": "",
-     "venue": "",
-     "text": "MAY. 22, 2027 | WORCESTER, MA, UNITED STATES | The Palladium | TICKETS | KEEP UP WITH THE LATEST"
-    }
-   ],
-   "missing": [
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10",
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-01-16",
-    "2027-01-17",
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-04-18",
-    "2027-04-20",
-    "2027-04-21",
-    "2027-04-24",
-    "2027-04-26",
-    "2027-04-27",
-    "2027-04-30",
-    "2027-05-06",
-    "2027-05-07",
-    "2027-05-08",
-    "2027-05-14",
-    "2027-05-21"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "at-the-gates": {
    "url": "https://atthegates.se",
@@ -919,7 +588,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Skip to content Home Music Videos Merch Store Contact Country/region United States | USD $ Log in Cart Info to US customers: Import fee will be added by customs and is NOT included in our shipping price. Slaughter of the Soul Flag Slaughter of the Soul textile flag 77x109 cm with 4 eyelets in the co"
   },
   "augustburnsred": {
    "url": "https://augustburnsred.com/#tour",
@@ -1227,12 +897,7 @@
      "text": "MAY 8, 2027 SAYREVILLE, NJ STARLAND BALLROOM withMalevolence, Currents, Synestia VIP TICKETS"
     }
    ],
-   "missing": [
-    "2027-01-10",
-    "2027-01-22",
-    "2027-01-26",
-    "2027-02-04"
-   ],
+   "missing": [],
    "extra": []
   },
   "baest": {
@@ -1255,9 +920,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-03-07"
-   ],
+   "missing": [],
    "extra": []
   },
   "battlecross": {
@@ -1267,321 +930,27 @@
    "shows": [],
    "missing": [],
    "extra": [],
+   "peek": "",
    "error": "HTTP 403"
   },
   "between-the-buried-and-me": {
    "url": "https://www.betweentheburiedandme.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-02-20",
-     "city": "Pomona, CA",
-     "venue": "Hellfest West 2027",
-     "text": "Feb. 20 - 21, 2027 Hellfest West 2027 Pomona, CA TICKETS"
-    },
-    {
-     "d": "2027-07-30",
-     "city": "Sheffield, United Kingdom",
-     "venue": "Radar Rock Fest 2027",
-     "text": "Fri, JUL 30 Radar Rock Fest 2027 Sheffield, United Kingdom TICKETS",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-02-20",
-    "2027-07-30"
-   ],
-   "extra": []
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": ""
   },
   "beyond-creation": {
-   "url": "https://beyondcreationofficial.com/tour/",
+   "url": "https://beyondcreationofficial.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-02-07",
-     "city": "Detroit, MI",
-     "venue": "The Sanctuary (Catacombs)",
-     "text": "Sun, FEB 7 The Sanctuary (Catacombs) Detroit, MI RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-08",
-     "city": "Chicago, IL",
-     "venue": "Reggies Rock Club",
-     "text": "Mon, FEB 8 Reggies Rock Club Chicago, IL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-09",
-     "city": "Minneapolis, MN",
-     "venue": "7th St Entry",
-     "text": "Tue, FEB 9 7th St Entry Minneapolis, MN RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-10",
-     "city": "Winnipeg, Canada",
-     "venue": "Sidestage",
-     "text": "Wed, FEB 10 Sidestage Winnipeg, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-11",
-     "city": "Regina, Canada",
-     "venue": "The Exchange",
-     "text": "Thu, FEB 11 The Exchange Regina, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-12",
-     "city": "Edmonton, Canada",
-     "venue": "The Starlite Room",
-     "text": "Fri, FEB 12 The Starlite Room Edmonton, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-13",
-     "city": "Calgary, Canada",
-     "venue": "Dickens Pub",
-     "text": "Sat, FEB 13 Dickens Pub Calgary, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-15",
-     "city": "Vancouver, Canada",
-     "venue": "Rickshaw Theatre",
-     "text": "Mon, FEB 15 Rickshaw Theatre Vancouver, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-16",
-     "city": "Seattle, WA",
-     "venue": "El Corazon",
-     "text": "Tue, FEB 16 El Corazon Seattle, WA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-17",
-     "city": "Portland, OR",
-     "venue": "Dante's",
-     "text": "Wed, FEB 17 Dante's Portland, OR RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-18",
-     "city": "San Francisco, CA",
-     "venue": "DNA Lounge",
-     "text": "Thu, FEB 18 DNA Lounge San Francisco, CA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-19",
-     "city": "West Hollywood, CA",
-     "venue": "Whisky A Go Go",
-     "text": "Fri, FEB 19 Whisky A Go Go West Hollywood, CA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-20",
-     "city": "Mesa, AZ",
-     "venue": "The Rosetta Room",
-     "text": "Sat, FEB 20 The Rosetta Room Mesa, AZ RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-21",
-     "city": "Albuquerque, NM",
-     "venue": "Launchpad",
-     "text": "Sun, FEB 21 Launchpad Albuquerque, NM RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-22",
-     "city": "Denver, CO",
-     "venue": "HQ",
-     "text": "Mon, FEB 22 HQ Denver, CO RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-24",
-     "city": "Dallas, TX",
-     "venue": "AM/FM Dallas",
-     "text": "Wed, FEB 24 AM/FM Dallas Dallas, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-25",
-     "city": "Austin, TX",
-     "venue": "Come and Take It Live",
-     "text": "Thu, FEB 25 Come and Take It Live Austin, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-26",
-     "city": "Houston, TX",
-     "venue": "The End",
-     "text": "Fri, FEB 26 The End Houston, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-27",
-     "city": "New Orleans, LA",
-     "venue": "Siberia",
-     "text": "Sat, FEB 27 Siberia New Orleans, LA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-28",
-     "city": "Winter Park, FL",
-     "venue": "Conduit",
-     "text": "Sun, FEB 28 Conduit Winter Park, FL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-01",
-     "city": "Atlanta, GA",
-     "venue": "Purgatory at The Masquerade",
-     "text": "Mon, MAR 1 Purgatory at The Masquerade Atlanta, GA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-02",
-     "city": "Raleigh, NC",
-     "venue": "Chapel of Bones",
-     "text": "Tue, MAR 2 Chapel of Bones Raleigh, NC RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-03",
-     "city": "Baltimore, MD",
-     "venue": "Metro Baltimore",
-     "text": "Wed, MAR 3 Metro Baltimore Baltimore, MD RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-04",
-     "city": "New York, NY",
-     "venue": "Le Poisson Rouge",
-     "text": "Thu, MAR 4 Le Poisson Rouge New York, NY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-05",
-     "city": "Montréal, Canada",
-     "venue": "Théâtre Beanfield",
-     "text": "Fri, MAR 5 Théâtre Beanfield Montréal, Canada RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-27",
-     "city": "Paris, France",
-     "venue": "Backstage By The Mill",
-     "text": "Sat, MAR 27 Backstage By The Mill Paris, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-29",
-     "city": "Bristol, United Kingdom",
-     "venue": "The Fleece",
-     "text": "Mon, MAR 29 The Fleece Bristol, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-30",
-     "city": "Manchester, United Kingdom",
-     "venue": "Rebellion",
-     "text": "Tue, MAR 30 Rebellion Manchester, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-31",
-     "city": "Glasgow, United Kingdom",
-     "venue": "Slay Glasgow",
-     "text": "Wed, MAR 31 Slay Glasgow Glasgow, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-01",
-     "city": "Birmingham, United Kingdom",
-     "venue": "Asylum",
-     "text": "Thu, APR 1 Asylum Birmingham, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-02",
-     "city": "London, United Kingdom",
-     "venue": "The Dome",
-     "text": "Fri, APR 2 The Dome London, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-06",
-     "city": "Hamburg, Germany",
-     "venue": "LOGO",
-     "text": "Tue, APR 6 LOGO Hamburg, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-07",
-     "city": "Berlin, Germany",
-     "venue": "Hole 44",
-     "text": "Wed, APR 7 Hole 44 Berlin, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-08",
-     "city": "Leipzig/engelsdorf, Germany",
-     "venue": "Hellraiser-Leipzig",
-     "text": "Thu, APR 8 Hellraiser-Leipzig Leipzig/engelsdorf, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-10",
-     "city": "Praha, Czech Republic",
-     "venue": "Futurum Music Bar",
-     "text": "Sat, APR 10 Futurum Music Bar Praha, Czech Republic RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-13",
-     "city": "Nürnberg, Germany",
-     "venue": "Z-Bau - Biergarten",
-     "text": "Tue, APR 13 Z-Bau - Biergarten Nürnberg, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-14",
-     "city": "Segrate, Italy",
-     "venue": "Circolo Magnolia",
-     "text": "Wed, APR 14 Circolo Magnolia Segrate, Italy RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-17",
-     "city": "Köln, Germany",
-     "venue": "Club Volta",
-     "text": "Sat, APR 17 Club Volta Köln, Germany RSVP TICKETS",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-03-27",
-    "2027-03-29",
-    "2027-03-30",
-    "2027-03-31",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-06",
-    "2027-04-07",
-    "2027-04-08",
-    "2027-04-10",
-    "2027-04-13",
-    "2027-04-14",
-    "2027-04-17"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "black-sabbath": {
    "url": "https://blacksabbath.com/pages/events",
@@ -1589,23 +958,26 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "upcoming events © 2027 Black Sabbath Terms and Policies "
   },
   "black-spikes": {
    "url": "https://blackspikes.lt/",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "body-count": {
    "url": "https://www.bodycountband.com",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "502 Bad Gateway nginx"
   },
   "bring-me-the-horizon": {
    "url": "https://www.bmthofficial.com/live/",
@@ -2009,18 +1381,9 @@
     }
    ],
    "missing": [
-    "2027-05-06",
-    "2027-05-15",
-    "2027-06-02",
-    "2027-06-03",
-    "2027-06-04",
-    "2027-06-05",
-    "2027-06-12",
-    "2027-06-17"
+    "2027-06-02"
    ],
-   "extra": [
-    "2027-05-13"
-   ]
+   "extra": []
   },
   "cannibal-corpse": {
    "url": "https://www.cannibalcorpse.net/",
@@ -2028,340 +1391,18 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "carnifex": {
    "url": "https://www.carnifexmetal.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-03-20",
-     "city": "Las Vegas, NV",
-     "venue": "Extreme Thing 2027",
-     "text": "Sat, MAR 20 Extreme Thing 2027 Las Vegas, NV TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-22",
-     "city": "Denver, CO",
-     "venue": "Marquis Theater",
-     "text": "Mon, MAR 22 Marquis Theater Denver, CO TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-23",
-     "city": "Colorado Springs, CO",
-     "venue": "Black Sheep",
-     "text": "Tue, MAR 23 Black Sheep Colorado Springs, CO TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-25",
-     "city": "Oklahoma City, OK",
-     "venue": "Tower Theater",
-     "text": "Thu, MAR 25 Tower Theater Oklahoma City, OK TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-26",
-     "city": "Houston, TX",
-     "venue": "Warehouse Live Midtown",
-     "text": "Fri, MAR 26 Warehouse Live Midtown Houston, TX TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-27",
-     "city": "Dallas, TX",
-     "venue": "Trees",
-     "text": "Sat, MAR 27 Trees Dallas, TX TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-29",
-     "city": "Wichita, KS",
-     "venue": "WAVE",
-     "text": "Mon, MAR 29 WAVE Wichita, KS TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-30",
-     "city": "Springfield, MO",
-     "venue": "The Regency Live",
-     "text": "Tue, MAR 30 The Regency Live Springfield, MO TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-31",
-     "city": "St. Louis, MO",
-     "venue": "Red Flag",
-     "text": "Wed, MAR 31 Red Flag St. Louis, MO TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-02",
-     "city": "Knoxville, TN",
-     "venue": "The 808 Knox",
-     "text": "Fri, APR 2 The 808 Knox Knoxville, TN TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-03",
-     "city": "Atlanta, GA",
-     "venue": "Variety Playhouse",
-     "text": "Sat, APR 3 Variety Playhouse Atlanta, GA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-04",
-     "city": "Orlando, FL",
-     "venue": "The Abbey",
-     "text": "Sun, APR 4 The Abbey Orlando, FL TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-06",
-     "city": "Greensboro, NC",
-     "venue": "Hangar 1819",
-     "text": "Tue, APR 6 Hangar 1819 Greensboro, NC TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-07",
-     "city": "Charlotte, NC",
-     "venue": "The Underground",
-     "text": "Wed, APR 7 The Underground Charlotte, NC TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-08",
-     "city": "Richmond, VA",
-     "venue": "The Canal Club",
-     "text": "Thu, APR 8 The Canal Club Richmond, VA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-09",
-     "city": "Reading, PA",
-     "venue": "Reverb",
-     "text": "Fri, APR 9 Reverb Reading, PA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-10",
-     "city": "Asbury Park, NJ",
-     "venue": "House Of Independents",
-     "text": "Sat, APR 10 House Of Independents Asbury Park, NJ TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-11",
-     "city": "Brooklyn, NY",
-     "venue": "Saint Vitus",
-     "text": "Sun, APR 11 Saint Vitus Brooklyn, NY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-14",
-     "city": "Scranton, PA",
-     "venue": "The Ritz Theater",
-     "text": "Wed, APR 14 The Ritz Theater Scranton, PA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-15",
-     "city": "Worcester, MA",
-     "venue": "Palladium",
-     "text": "Thu, APR 15 Palladium Worcester, MA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-16",
-     "city": "Syracuse, NY",
-     "venue": "The Song & Dance",
-     "text": "Fri, APR 16 The Song & Dance Syracuse, NY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-17",
-     "city": "Erie, PA",
-     "venue": "Centennial Hall",
-     "text": "Sat, APR 17 Centennial Hall Erie, PA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-18",
-     "city": "New Kensington, PA",
-     "venue": "Preserving",
-     "text": "Sun, APR 18 Preserving New Kensington, PA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-20",
-     "city": "Columbus, OH",
-     "venue": "The KING of CLUBS",
-     "text": "Tue, APR 20 The KING of CLUBS Columbus, OH TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-22",
-     "city": "Pontiac, MI",
-     "venue": "The Crofoot Ballroom",
-     "text": "Thu, APR 22 The Crofoot Ballroom Pontiac, MI TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-23",
-     "city": "West Chicago, IL",
-     "venue": "The WC Social Club",
-     "text": "Fri, APR 23 The WC Social Club West Chicago, IL TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-24",
-     "city": "Milwaukee, WI",
-     "venue": "The Rave / Eagles Club",
-     "text": "Sat, APR 24 The Rave / Eagles Club Milwaukee, WI TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-25",
-     "city": "Minneapolis, MN",
-     "venue": "Green Room",
-     "text": "Sun, APR 25 Green Room Minneapolis, MN TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-27",
-     "city": "Winnipeg, Canada",
-     "venue": "The Park Theater",
-     "text": "Tue, APR 27 The Park Theater Winnipeg, Canada TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-29",
-     "city": "Saskatoon, Canada",
-     "venue": "Coors Event Centre",
-     "text": "Thu, APR 29 Coors Event Centre Saskatoon, Canada TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-30",
-     "city": "Edmonton, Canada",
-     "venue": "The Starlite Room",
-     "text": "Fri, APR 30 The Starlite Room Edmonton, Canada TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-01",
-     "city": "Calgary, Canada",
-     "venue": "The Arrowhead",
-     "text": "Sat, MAY 1 The Arrowhead Calgary, Canada TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-03",
-     "city": "Spokane, WA",
-     "venue": "Knitting Factory - Spokane",
-     "text": "Mon, MAY 3 Knitting Factory - Spokane Spokane, WA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-05",
-     "city": "Bend, OR",
-     "venue": "Volcanic Theatre Pub",
-     "text": "Wed, MAY 5 Volcanic Theatre Pub Bend, OR TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-07",
-     "city": "Sacramento, CA",
-     "venue": "Ace Of Spades",
-     "text": "Fri, MAY 7 Ace Of Spades Sacramento, CA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-08",
-     "city": "Los Angeles, CA",
-     "venue": "The Belasco Theater",
-     "text": "Sat, MAY 8 The Belasco Theater Los Angeles, CA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-09",
-     "city": "Phoenix, AZ",
-     "venue": "The Van Buren",
-     "text": "Sun, MAY 9 The Van Buren Phoenix, AZ TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-07-29",
-     "city": "Wacken, Germany",
-     "venue": "Wacken Open Air 2027",
-     "text": "Jul. 29 - 31, 2027 Wacken Open Air 2027 Wacken, Germany TICKETS"
-    },
-    {
-     "d": "2027-08-04",
-     "city": "Jaroměř, Czech Republic",
-     "venue": "Brutal Assault 2027",
-     "text": "Aug. 4 - 7, 2027 Brutal Assault 2027 Jaroměř, Czech Republic TICKETS"
-    },
-    {
-     "d": "2027-08-05",
-     "city": "Kortrijk, Belgium",
-     "venue": "Alcatraz Festival 2027",
-     "text": "Aug. 5 - 8, 2027 Alcatraz Festival 2027 Kortrijk, Belgium TICKETS"
-    },
-    {
-     "d": "2027-08-05",
-     "city": "Walton-on-trent, United Kingdom",
-     "venue": "Bloodstock Open Air 2027",
-     "text": "Aug. 5 - 8, 2027 Bloodstock Open Air 2027 Walton-on-trent, United Kingdom TICKETS"
-    },
-    {
-     "d": "2027-08-12",
-     "city": "Sulingen, Germany",
-     "venue": "Reload Festival 2027",
-     "text": "Aug. 12 - 14, 2027 Reload Festival 2027 Sulingen, Germany TICKETS"
-    },
-    {
-     "d": "2027-08-13",
-     "city": "Eindhoven, Netherlands",
-     "venue": "Dynamo Metalfest 2027",
-     "text": "Aug. 13 - 15, 2027 Dynamo Metalfest 2027 Eindhoven, Netherlands TICKETS"
-    },
-    {
-     "d": "2027-08-18",
-     "city": "Wittelshofen, Germany",
-     "venue": "Summer Breeze Open Air 2027",
-     "text": "Aug. 18 - 21, 2027 Summer Breeze Open Air 2027 Wittelshofen, Germany TICKETS"
-    },
-    {
-     "d": "2027-08-19",
-     "city": "Löbnitz, Germany",
-     "venue": "Full Rewind Summer Open Air 2027",
-     "text": "Aug. 19 - 21, 2027 Full Rewind Summer Open Air 2027 Löbnitz, Germany TICKETS"
-    },
-    {
-     "d": "2027-08-20",
-     "city": "Szczecin, Poland",
-     "venue": "Hells Bells Festival 2027",
-     "text": "Aug. 20 - 21, 2027 Hells Bells Festival 2027 Szczecin, Poland NOTIFY ME"
-    }
-   ],
-   "missing": [
-    "2027-04-11",
-    "2027-04-29",
-    "2027-07-29",
-    "2027-08-04",
-    "2027-08-05",
-    "2027-08-12",
-    "2027-08-13",
-    "2027-08-18",
-    "2027-08-19",
-    "2027-08-20"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "castle-rat": {
    "url": "https://castlerat.com/pages/tour",
@@ -2458,20 +1499,14 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Please wait while your request is being verified..."
   },
   "chained-saint": {
    "url": "https://www.chainedsaint.com/live",
    "checked": "2027-01-02",
    "got": "dates",
    "shows": [
-    {
-     "d": "2027-10-29",
-     "city": "",
-     "venue": "",
-     "text": "OCT 29 | 2026 | CHURCHILL'S PUB | Miami, Florida · Rise to Fall EP release party · Headbangers Boat pre-party | Doors 7 PM · Hosted by SiriusXM Liquid Metal's Jose Mangin",
-     "no_year": true
-    },
     {
      "d": "2027-10-30",
      "city": "",
@@ -2481,7 +1516,6 @@
     }
    ],
    "missing": [
-    "2027-10-29",
     "2027-10-30"
    ],
    "extra": []
@@ -2492,7 +1526,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "bums such as Unsafe (1994), Black Fuel (1997), the legendary Live at the Ancienne Belgique (2010) and even an Unplugged (2015) album, Channel Zero put Belgium on the international map as a metal country. They were the primordial spark for a whole series of other Belgian metal bands to this day. Chan"
   },
   "children-of-bodom": {
    "url": "https://www.cobhc.com",
@@ -2506,7 +1541,7 @@
      "text": "24.04.2027 – Bangers Open Air, São Paulo (BR) | 29.04-01.05.2027 – Karmøygeddon, Kopervik (NO) | 05.06.2027 – South of Heaven, Maastricht (NL) | 09.06-12.06.2027 – Sweden Rock, Sölvesborg (SE) | 10.06-12.06.2027 – Mystic"
     },
     {
-     "d": "2027-05-01",
+     "d": "2027-04-29",
      "city": "",
      "venue": "",
      "text": "29.04-01.05.2027 – Karmøygeddon, Kopervik (NO) | 05.06.2027 – South of Heaven, Maastricht (NL) | 09.06-12.06.2027 – Sweden Rock, Sölvesborg (SE) | 10.06-12.06.2027 – Mystic Festival, Gdansk (PL) | 19.06.2027 – Hellfest, "
@@ -2518,10 +1553,16 @@
      "text": "05.06.2027 – South of Heaven, Maastricht (NL) | 09.06-12.06.2027 – Sweden Rock, Sölvesborg (SE) | 10.06-12.06.2027 – Mystic Festival, Gdansk (PL) | 19.06.2027 – Hellfest, Clisson (FR) | 01.07-03.07.2027 – Provinssi, Sein"
     },
     {
-     "d": "2027-06-12",
+     "d": "2027-06-09",
      "city": "",
      "venue": "",
      "text": "09.06-12.06.2027 – Sweden Rock, Sölvesborg (SE) | 10.06-12.06.2027 – Mystic Festival, Gdansk (PL) | 19.06.2027 – Hellfest, Clisson (FR) | 01.07-03.07.2027 – Provinssi, Seinäjoki (FIN) | 02.07.2027 – Tuska, Helsinki (FIN)"
+    },
+    {
+     "d": "2027-06-10",
+     "city": "",
+     "venue": "",
+     "text": "10.06-12.06.2027 – Mystic Festival, Gdansk (PL) | 19.06.2027 – Hellfest, Clisson (FR) | 01.07-03.07.2027 – Provinssi, Seinäjoki (FIN) | 02.07.2027 – Tuska, Helsinki (FIN) | 02.07-04.07.2027 – Rock Imperium, Cartagena (ES"
     },
     {
      "d": "2027-06-19",
@@ -2530,91 +1571,58 @@
      "text": "19.06.2027 – Hellfest, Clisson (FR) | 01.07-03.07.2027 – Provinssi, Seinäjoki (FIN) | 02.07.2027 – Tuska, Helsinki (FIN) | 02.07-04.07.2027 – Rock Imperium, Cartagena (ESP) | 24.07.2027 – Release Athens, Athens (GR)"
     },
     {
+     "d": "2027-07-01",
+     "city": "",
+     "venue": "",
+     "text": "01.07-03.07.2027 – Provinssi, Seinäjoki (FIN) | 02.07.2027 – Tuska, Helsinki (FIN) | 02.07-04.07.2027 – Rock Imperium, Cartagena (ESP) | 24.07.2027 – Release Athens, Athens (GR) | 28.07-31.07.2027 – Wacken, Wacken (DE)"
+    },
+    {
      "d": "2027-07-02",
      "city": "",
      "venue": "",
      "text": "02.07.2027 – Tuska, Helsinki (FIN) | 02.07-04.07.2027 – Rock Imperium, Cartagena (ESP) | 24.07.2027 – Release Athens, Athens (GR) | 28.07-31.07.2027 – Wacken, Wacken (DE) | 28.07-01.08.2027 – Tolminator, Tolmin (SVN)"
     },
     {
-     "d": "2027-07-03",
-     "city": "",
-     "venue": "",
-     "text": "01.07-03.07.2027 – Provinssi, Seinäjoki (FIN) | 02.07.2027 – Tuska, Helsinki (FIN) | 02.07-04.07.2027 – Rock Imperium, Cartagena (ESP) | 24.07.2027 – Release Athens, Athens (GR) | 28.07-31.07.2027 – Wacken, Wacken (DE)"
-    },
-    {
-     "d": "2027-07-04",
-     "city": "",
-     "venue": "",
-     "text": "02.07-04.07.2027 – Rock Imperium, Cartagena (ESP) | 24.07.2027 – Release Athens, Athens (GR) | 28.07-31.07.2027 – Wacken, Wacken (DE) | 28.07-01.08.2027 – Tolminator, Tolmin (SVN) | 04.08-07.08.2027 – Brutal Assault, Jar"
-    },
-    {
-     "d": "2027-07-24",
-     "city": "",
-     "venue": "",
-     "text": "24.07.2027 – Release Athens, Athens (GR) | 28.07-31.07.2027 – Wacken, Wacken (DE) | 28.07-01.08.2027 – Tolminator, Tolmin (SVN) | 04.08-07.08.2027 – Brutal Assault, Jaromer (CZ) | 05.08-08.08.2027 – Bloodstock, Catton Pa"
-    },
-    {
-     "d": "2027-07-31",
+     "d": "2027-07-28",
      "city": "",
      "venue": "",
      "text": "28.07-31.07.2027 – Wacken, Wacken (DE) | 28.07-01.08.2027 – Tolminator, Tolmin (SVN) | 04.08-07.08.2027 – Brutal Assault, Jaromer (CZ) | 05.08-08.08.2027 – Bloodstock, Catton Park (UK) | 12.08-14.08.2027 – Reload Festiva"
     },
     {
-     "d": "2027-08-01",
-     "city": "",
-     "venue": "",
-     "text": "28.07-01.08.2027 – Tolminator, Tolmin (SVN) | 04.08-07.08.2027 – Brutal Assault, Jaromer (CZ) | 05.08-08.08.2027 – Bloodstock, Catton Park (UK) | 12.08-14.08.2027 – Reload Festival, Sulingen (DE) | 18.08-21.08.2027 – Sum"
-    },
-    {
-     "d": "2027-08-07",
+     "d": "2027-08-04",
      "city": "",
      "venue": "",
      "text": "04.08-07.08.2027 – Brutal Assault, Jaromer (CZ) | 05.08-08.08.2027 – Bloodstock, Catton Park (UK) | 12.08-14.08.2027 – Reload Festival, Sulingen (DE) | 18.08-21.08.2027 – Summer Breeze, Dinkelsbühl (DE) | 20.08-22.08.202"
     },
     {
-     "d": "2027-08-08",
+     "d": "2027-08-05",
      "city": "",
      "venue": "",
      "text": "05.08-08.08.2027 – Bloodstock, Catton Park (UK) | 12.08-14.08.2027 – Reload Festival, Sulingen (DE) | 18.08-21.08.2027 – Summer Breeze, Dinkelsbühl (DE) | 20.08-22.08.2027 – Rock The Lakes, Cudrefin (SUI) | Henkka Blacks"
     },
     {
-     "d": "2027-08-14",
+     "d": "2027-08-12",
      "city": "",
      "venue": "",
      "text": "12.08-14.08.2027 – Reload Festival, Sulingen (DE) | 18.08-21.08.2027 – Summer Breeze, Dinkelsbühl (DE) | 20.08-22.08.2027 – Rock The Lakes, Cudrefin (SUI) | Henkka Blacksmith – Bass | Janne Warman – Keyboards"
     },
     {
-     "d": "2027-08-21",
+     "d": "2027-08-18",
      "city": "",
      "venue": "",
      "text": "18.08-21.08.2027 – Summer Breeze, Dinkelsbühl (DE) | 20.08-22.08.2027 – Rock The Lakes, Cudrefin (SUI) | Henkka Blacksmith – Bass | Janne Warman – Keyboards | Jaska Raatikainen – Drums"
     },
     {
-     "d": "2027-08-22",
+     "d": "2027-08-20",
      "city": "",
      "venue": "",
      "text": "20.08-22.08.2027 – Rock The Lakes, Cudrefin (SUI) | Henkka Blacksmith – Bass | Janne Warman – Keyboards | Jaska Raatikainen – Drums | Alexander Kuoppala – Guitars"
     }
    ],
-   "missing": [
-    "2027-04-24",
-    "2027-05-01",
-    "2027-06-05",
-    "2027-06-12",
-    "2027-06-19",
-    "2027-07-02",
-    "2027-07-03",
-    "2027-07-04",
-    "2027-07-24",
-    "2027-07-31",
-    "2027-08-01",
-    "2027-08-07",
-    "2027-08-08",
-    "2027-08-14",
-    "2027-08-21",
-    "2027-08-22"
-   ],
-   "extra": []
+   "missing": [],
+   "extra": [
+    "2027-07-24"
+   ]
   },
   "clutch": {
    "url": "https://www.pro-rock.com/",
@@ -2622,7 +1630,8 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "converge": {
    "url": "https://www.convergecult.com/tour",
@@ -2720,22 +1729,7 @@
      "text": "JUN 20, 2027 HELLFEST OPEN AIR FESTIVAL CLISSON, PAYS DE LA LOIRE W/ GOJIRA, POISON THE WELL, OATHBREAKER, MESSA, FUMING MOUTH, + MORE TICKETS"
     }
    ],
-   "missing": [
-    "2027-01-13",
-    "2027-01-14",
-    "2027-01-15",
-    "2027-03-11",
-    "2027-03-12",
-    "2027-03-13",
-    "2027-03-14",
-    "2027-03-17",
-    "2027-03-18",
-    "2027-03-20",
-    "2027-05-21",
-    "2027-06-04",
-    "2027-06-09",
-    "2027-06-10"
-   ],
+   "missing": [],
    "extra": []
   },
   "corrosion-of-conformity": {
@@ -2966,16 +1960,9 @@
      "text": "Aug. 13 - 15, 2027 EINDHOVEN, NETHERLANDS DYNAMO METALFEST 2027 RSVP NOTIFY ME"
     }
    ],
-   "missing": [
-    "2027-02-02",
-    "2027-05-09",
-    "2027-08-05",
-    "2027-08-06",
-    "2027-08-13"
-   ],
+   "missing": [],
    "extra": [
-    "2027-02-27",
-    "2027-05-06"
+    "2027-02-27"
    ]
   },
   "cradle-of-filth": {
@@ -2984,73 +1971,18 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "R VIDEOS BAND MERCH Majestic In Death II Tour More filth North America? We heard you! The Majestic In Death tour (with selective tracks from Dusk… And Her Embrace to celebrate the 30th anniversary) continues with Part II coming your way this fall! And we have Meet & Greet VIP packages available! We "
   },
   "crisix": {
    "url": "https://www.crisixband.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-03-27",
-     "city": "",
-     "venue": "THE BLACK LAB",
-     "text": "MAR. 27, 2027 Wasquehal, France THE BLACK LAB Remind Me Notify Me"
-    },
-    {
-     "d": "2027-04-01",
-     "city": "",
-     "venue": "La Puce A L'Oreille",
-     "text": "APR. 1, 2027 Riom, France La Puce A L'Oreille Remind Me Tickets"
-    },
-    {
-     "d": "2027-04-02",
-     "city": "",
-     "venue": "Bords 2 Scènes",
-     "text": "APR. 2, 2027 Vitry-Le-François, France Bords 2 Scènes Remind Me Tickets"
-    },
-    {
-     "d": "2027-04-03",
-     "city": "",
-     "venue": "Centre Culturel John Lennon",
-     "text": "APR. 3, 2027 Limoges, France Centre Culturel John Lennon Remind Me Notify Me"
-    },
-    {
-     "d": "2027-04-04",
-     "city": "",
-     "venue": "6MIC - Salle Des Musiques Actuelles Du Pays D'Aix",
-     "text": "APR. 4, 2027 Aix-En-Provence, France 6MIC - Salle Des Musiques Actuelles Du Pays D'Aix Remind Me Tickets"
-    },
-    {
-     "d": "2027-04-05",
-     "city": "",
-     "venue": "Rock N'Eat Live",
-     "text": "APR. 5, 2027 Lyon, France Rock N'Eat Live Remind Me Tickets"
-    },
-    {
-     "d": "2027-04-06",
-     "city": "",
-     "venue": "Le Rex De Toulouse",
-     "text": "APR. 6, 2027 Toulouse, France Le Rex De Toulouse Remind Me Notify Me"
-    },
-    {
-     "d": "2027-04-09",
-     "city": "",
-     "venue": "La Loco",
-     "text": "APR. 9, 2027 Quimperlé, France La Loco Remind Me Notify Me"
-    }
-   ],
-   "missing": [
-    "2027-03-27",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-03",
-    "2027-04-04",
-    "2027-04-05",
-    "2027-04-06",
-    "2027-04-09"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "crypta": {
    "url": "https://www.cryptaofficial.com",
@@ -3059,6 +1991,7 @@
    "shows": [],
    "missing": [],
    "extra": [],
+   "peek": "",
    "error": "HTTP 404"
   },
   "cryptopsy": {
@@ -3067,15 +2000,17 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "death": {
    "url": "https://www.emptywords.org/",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "death-angel": {
    "url": "https://www.deathangel.us/tour",
@@ -3083,7 +2018,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "ows Shop Music Video Log In / Sign Up Tour Dates ​ CONTACT Management: ​ Death Angel Management ​​ ​ ​ Booking: ​North America​ Dan Rozenblum 33 And West ​ Europe/UK/REST OF WORLD Mike Heinemann Decibel Touring ​ ​ Label & Press: Nuclear Blast Europe Arne Jamelle ​ ​US Austin Griswold ​ ​ Upcoming S"
   },
   "decapitated": {
    "url": "https://www.decapitatedband.net/tour",
@@ -3127,10 +2063,7 @@
      "text": "JUN. 23, 2027 Pilsen, Czechia Basinfirefest 2027 Remind Me Tickets & VIP"
     }
    ],
-   "missing": [
-    "2027-03-25",
-    "2027-06-23"
-   ],
+   "missing": [],
    "extra": []
   },
   "deftones": {
@@ -3314,10 +2247,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-05-19",
-    "2027-06-18"
-   ],
+   "missing": [],
    "extra": []
   },
   "destrage": {
@@ -3326,7 +2256,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "TOUR TICKETS \"SO MUCH. too much \" OUT NOW! Album · Destrage U.S. STORE EU / UK STORE Get your free Linktree Cookie Preferences • Report • Privacy • Explore • About this account • More from Linktree View on mobile Explore other Linktrees Best of Target @BestofTarget rachelscanlon @rachelscanlon Lolif"
   },
   "devildriver": {
    "url": "https://www.devildriver.com",
@@ -3369,13 +2300,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-08-04",
-    "2027-08-06",
-    "2027-08-07",
-    "2027-08-12",
-    "2027-08-15"
-   ],
+   "missing": [],
    "extra": []
   },
   "dio": {
@@ -3384,7 +2309,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Please wait while your request is being verified..."
   },
   "down": {
    "url": "https://down-nola.com/pages/tour",
@@ -3392,36 +2318,13 @@
    "got": "dates",
    "shows": [
     {
-     "d": "2027-01-30",
-     "city": "",
-     "venue": "PAIRC ESLER",
-     "text": "JAN. 30, 2027 NEWRY, UNITED KINGDOM PAIRC ESLER TICKETS"
-    },
-    {
-     "d": "2027-02-20",
-     "city": "",
-     "venue": "PAIRC ESLER",
-     "text": "FEB. 20, 2027 NEWRY, UNITED KINGDOM PAIRC ESLER TICKETS"
-    },
-    {
-     "d": "2027-02-28",
-     "city": "",
-     "venue": "CHADWICKS WEXFORD PARK",
-     "text": "FEB. 28, 2027 LOCH GARMAN, IRELAND CHADWICKS WEXFORD PARK TICKETS"
-    },
-    {
      "d": "2027-05-16",
      "city": "",
      "venue": "BOARDWALK ROCK 2027",
      "text": "MAY 16, 2027 OCEAN CITY, MD BOARDWALK ROCK 2027 TICKETS"
     }
    ],
-   "missing": [
-    "2027-01-30",
-    "2027-02-20",
-    "2027-02-28",
-    "2027-05-16"
-   ],
+   "missing": [],
    "extra": []
   },
   "dying-fetus": {
@@ -3605,9 +2508,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-03-05"
-   ],
+   "missing": [],
    "extra": []
   },
   "enthronement": {
@@ -3616,7 +2517,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "TOUR DATES Featured Items Rose T-Shirt $25.00 Low stock Tie-Dye Logo T-Shirt $20.00 Low stock Sailor T-Shirt $20.00 Low stock Heart T-Shirt $20.00 Low stock Siren T-Shirt $25.00 Low stock UPCOMING EVENTS: TOUR DATES Merch Store Biography Tour Dates Stay in the Loop Sign Up This form is protected by "
   },
   "evile": {
    "url": "https://www.evilecult.com/",
@@ -3624,7 +2526,8 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "exhorder": {
    "url": "https://www.exhorder.com/artists-1",
@@ -3632,15 +2535,17 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "ur US Store EU Store More Log In ​ 9/25 JEFFERSON, WV- LIVE AT THE BRICKHOUSE https://www.eventbrite.com/e/eyehategod-exhorder-and-nomas-live-at-the-brickhouse-in-jefferson-wv-tickets-1991517206575?aff=erelpanelorg ​ 9/26 LAFAYETTE, IN- NORTH END PUB https://www.eventbrite.com/e/exhorder-intoxicated"
   },
   "exodus": {
-   "url": "https://exodusattack.com/site/tour-dates/",
+   "url": "https://exodusattack.com/",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "f-k-ü": {
    "url": "https://www.moshoholics.com/tour.php",
@@ -3672,50 +2577,43 @@
      "d": "2027-05-06",
      "city": "",
      "venue": "",
-     "text": "May 6 DAYTONA BEACH, FL Welcome To Rockville Festival Tickets | May 15 COLUMBUS, OH Sonic Temple Festival Tickets | May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko",
-     "no_year": true
+     "text": "May 6 DAYTONA BEACH, FL Welcome To Rockville Festival Tickets | May 15 COLUMBUS, OH Sonic Temple Festival Tickets | May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko"
     },
     {
      "d": "2027-05-15",
      "city": "",
      "venue": "",
-     "text": "May 15 COLUMBUS, OH Sonic Temple Festival Tickets | May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUB",
-     "no_year": true
+     "text": "May 15 COLUMBUS, OH Sonic Temple Festival Tickets | May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUB"
     },
     {
      "d": "2027-05-16",
      "city": "",
      "venue": "",
-     "text": "May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERM",
-     "no_year": true
+     "text": "May 16 MILWAUKEE, WI Milwaukee Metal Fest Tickets | 2027 – Europe | Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERM"
     },
     {
      "d": "2027-07-02",
      "city": "",
      "venue": "",
-     "text": "Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, P",
-     "no_year": true
+     "text": "Jul 2 ZWIERZYNIEC, POLAND Rockowisko Zwierzyniec Festival Tickets | Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, P"
     },
     {
      "d": "2027-07-03",
      "city": "",
      "venue": "",
-     "text": "Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | W",
-     "no_year": true
+     "text": "Jul 3 VELKÉ MEZIRČI, CZECH REPUBLIC Fajtfest Tickets | Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | W"
     },
     {
      "d": "2027-07-15",
      "city": "",
      "venue": "",
-     "text": "Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | WEB DESIGN: | 9SG - INTERACTIVE AGENCY",
-     "no_year": true
+     "text": "Jul 15 NEUKIRCHEN-VLUYN, GERMANY Dong Open Air Festival Tickets | Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | WEB DESIGN: | 9SG - INTERACTIVE AGENCY"
     },
     {
      "d": "2027-07-17",
      "city": "",
      "venue": "",
-     "text": "Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | WEB DESIGN: | 9SG - INTERACTIVE AGENCY",
-     "no_year": true
+     "text": "Jul 17 VILA NOVA DE FAMALICÃ, PORTUGAL Laurus Nobilis Music Pub Tickets | © 2026 - FEAR FACTORY | WEB DESIGN: | 9SG - INTERACTIVE AGENCY"
     },
     {
      "d": "2027-12-17",
@@ -3932,33 +2830,26 @@
      "text": "JUN. 28, 2027 Villeurbanne, France La Rayonne withGideon, Currents, Beartooth RSVP TICKETS"
     }
    ],
-   "missing": [
-    "2027-06-04",
-    "2027-06-07",
-    "2027-06-08",
-    "2027-06-10",
-    "2027-06-11",
-    "2027-06-20",
-    "2027-06-23",
-    "2027-06-28"
-   ],
+   "missing": [],
    "extra": []
   },
   "flotsam-and-jetsam": {
    "url": "https://www.flotstildeath.com/",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "gideon": {
    "url": "https://www.gideonal.com/",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "gojira": {
    "url": "https://www.gojira-music.com",
@@ -4011,7 +2902,8 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "iced-earth": {
    "url": "https://icedearth.com/",
@@ -4019,7 +2911,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "TOUR BAND MEDIA MERCH DISCOGRAPHY LINKS Welcome The official website Jon Schaffer’s Sons Of Liberty Reignite “Thought Crimes” with New Mix, Live Drums, and Deluxe Vinyl Release VENGEANCE FEBRUARY 27, 2026NEWS Jon Schaffer returns with a powerful new chapter for Sons Of Liberty, unveiling Thought Cri"
   },
   "imperium": {
    "url": "https://www.imperiummetal.com/gigs",
@@ -4698,46 +3591,14 @@
    "extra": []
   },
   "iron-maiden": {
-   "url": "https://www.ironmaiden.com/bruce-announces-psychogod-tour-2027/",
+   "url": "https://www.ironmaiden.com/tour/",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-06-14",
-     "city": "",
-     "venue": "",
-     "text": "JUNE | 14 – Belfast, UK – Ulster Hall | 16 – Dublin, Ireland – 3Olympia Theatre | 19 – Clisson, France – Hellfest* | 20 – Dessel, Belgium – Graspop Metal Meeting*",
-     "no_year": true
-    },
-    {
-     "d": "2027-07-01",
-     "city": "",
-     "venue": "",
-     "text": "JULY | 01 – Athens, Greece – Release Athens Festival* | 02-04 – Cartagena, Spain – Rock Imperium* | 07 – Luxembourg City, Luxembourg – Den Atelier | 08 – Ballenstedt, Germany – Rockharz*",
-     "no_year": true
-    },
-    {
-     "d": "2027-11-10",
-     "city": "",
-     "venue": "",
-     "text": "NOVEMBER | 10 – Warsaw, Poland – Stodola | 12 – Helsinki, Finland – Black Box Jäähalli | 14 – Stockholm, Sweden – Annexet | 16 – Oslo, Norway – Sentrum Scene",
-     "no_year": true
-    },
-    {
-     "d": "2027-12-01",
-     "city": "",
-     "venue": "",
-     "text": "DECEMBER | 01 – Bristol, UK – O2 Academy | 03 – London, UK – Eventim Apollo | 04 – Birmingham, UK – O2 Academy | 07 – Lyon, France – Le Radiant-Bellevue",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-06-14",
-    "2027-07-01",
-    "2027-11-10",
-    "2027-12-01"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "ow details Allow all Allow selection Deny Skip to content NEWS TOUR MEDIA DISCOGRAPHY THE BAND NETWORK MERCH FAN CLUB TOUR DATES FILTER All Run For Your Lives North American Tour 2027 Run For Your Lives World Tour 2026 Run For Your Lives World Tour 2025 The Future Past Tour - 2023/24 Legacy Of The B",
+   "last_read": "2027-01-02"
   },
   "jinjer": {
    "url": "https://jinjer-metal.com",
@@ -4766,11 +3627,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-05-05",
-    "2027-06-05",
-    "2027-06-06"
-   ],
+   "missing": [],
    "extra": []
   },
   "judas-priest": {
@@ -4779,7 +3636,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": " Enter JudasPriest.com >> "
   },
   "kerry-king": {
    "url": "https://kerrykingofficial.com/",
@@ -5211,159 +4069,23 @@
    "extra": []
   },
   "khemmis": {
-   "url": "https://khemmisdoom.com/tag/tour/",
+   "url": "https://khemmisdoom.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-04-08",
-     "city": "",
-     "venue": "",
-     "text": "08 | APR | NEWS | AN INVOCATION 2026 | Our new single \"Invocation Of The Dreamer\" is out now! Not only that but we are thrilled to announce our new album \"Khemmis\"....",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-25",
-     "city": "",
-     "venue": "",
-     "text": "25 | MAY | NEWS | NEW SINGLE, FAN PACKAGE GIVEAWAY, & UPCOMING TOURS | Hot off the release of our new track, \"Beneath the Scythe\", which you can (and should) check out here, we're doing a one-of-a-kind...",
-     "no_year": true
-    },
-    {
-     "d": "2027-12-13",
-     "city": "",
-     "venue": "",
-     "text": "13 | DEC | 2022 | NEWS | DECEIVER HEADLINING TOUR 2023",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-04-08",
-    "2027-05-25",
-    "2027-12-13"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "killswitch-engage": {
    "url": "https://www.killswitchengage.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-05-29",
-     "city": "Leeds, United Kingdom",
-     "venue": "Slam Dunk Festival – North 2027",
-     "text": "Sat, MAY 29 Slam Dunk Festival – North 2027 Leeds, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-30",
-     "city": "Hatfield, United Kingdom",
-     "venue": "Slam Dunk Festival – South 2027",
-     "text": "Sun, MAY 30 Slam Dunk Festival – South 2027 Hatfield, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-01",
-     "city": "Wiesbaden, Germany",
-     "venue": "Schlachthof Wiesbaden",
-     "text": "Tue, JUN 1 Schlachthof Wiesbaden Wiesbaden, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-02",
-     "city": "Hradec Králové, Czechia",
-     "venue": "Rock For People 2027",
-     "text": "Wed, JUN 2 Rock For People 2027 Hradec Králové, Czechia RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-04",
-     "city": "Nürburg, Germany",
-     "venue": "Rock am Ring 2027",
-     "text": "Fri, JUN 4 Rock am Ring 2027 Nürburg, Germany RSVP NOTIFY ME",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-05",
-     "city": "Maastricht, Netherlands",
-     "venue": "South of Heaven Open Air 2027",
-     "text": "Sat, JUN 5 South of Heaven Open Air 2027 Maastricht, Netherlands RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-06",
-     "city": "Nürnberg, Germany",
-     "venue": "Rock im Park 2027",
-     "text": "Sun, JUN 6 Rock im Park 2027 Nürnberg, Germany RSVP NOTIFY ME",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-08",
-     "city": "Aarhus, Denmark",
-     "venue": "Train",
-     "text": "Tue, JUN 8 Train Aarhus, Denmark RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-09",
-     "city": "Sölvesborg, Sweden",
-     "venue": "Sweden Rock Festival 2027",
-     "text": "Wed, JUN 9 Sweden Rock Festival 2027 Sölvesborg, Sweden RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-11",
-     "city": "Gdańsk, Poland",
-     "venue": "Mystic Festival 2027",
-     "text": "Fri, JUN 11 Mystic Festival 2027 Gdańsk, Poland RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-12",
-     "city": "Nickelsdorf, Austria",
-     "venue": "Novarock 2027",
-     "text": "Sat, JUN 12 Novarock 2027 Nickelsdorf, Austria RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-13",
-     "city": "München, Germany",
-     "venue": "Kesselhaus",
-     "text": "Sun, JUN 13 Kesselhaus München, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-15",
-     "city": "Aarau, Switzerland",
-     "venue": "KIFF",
-     "text": "Tue, JUN 15 KIFF Aarau, Switzerland RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-17",
-     "city": "Dessel, Belgium",
-     "venue": "Graspop Metal Meeting 2027",
-     "text": "Thu, JUN 17 Graspop Metal Meeting 2027 Dessel, Belgium RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-18",
-     "city": "Clisson, France",
-     "venue": "Hellfest 2027",
-     "text": "Fri, JUN 18 Hellfest 2027 Clisson, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-07-24",
-     "city": "Kallithea, Greece",
-     "venue": "Water Square",
-     "text": "Sat, JUL 24 Water Square Kallithea, Greece RSVP TICKETS",
-     "no_year": true
-    }
-   ],
+   "got": "robots no",
+   "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "kreator": {
    "url": "https://www.kreator-terrorzone.de/",
@@ -5497,10 +4219,7 @@
      "text": "Kreator @ Reload Festival 2027 in Sulingen, Germany"
     }
    ],
-   "missing": [
-    "2027-07-02",
-    "2027-08-12"
-   ],
+   "missing": [],
    "extra": [
     "2027-06-26",
     "2027-06-30"
@@ -5740,18 +4459,7 @@
      "text": "JUN. 11, 2027 Derby, United Kingdom Download Festival 2027 RSVP TICKETS"
     }
    ],
-   "missing": [
-    "2027-01-20",
-    "2027-01-22",
-    "2027-01-24",
-    "2027-03-26",
-    "2027-03-27",
-    "2027-06-04",
-    "2027-06-05",
-    "2027-06-06",
-    "2027-06-10",
-    "2027-06-11"
-   ],
+   "missing": [],
    "extra": []
   },
   "lamb-of-god": {
@@ -5904,21 +4612,17 @@
      "text": "may 27 - 31, 2028 southampton, united kingdom headbangers boat 2028 set reminder tickets"
     }
    ],
-   "missing": [
-    "2027-01-31",
-    "2027-02-06",
-    "2027-02-17",
-    "2028-05-27"
-   ],
+   "missing": [],
    "extra": []
   },
   "lexlegion_official": {
    "url": "https://lexlegionofficial.com",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "machine-head": {
    "url": "https://www.machinehead1.com/pages/tour",
@@ -5933,9 +4637,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-05-07"
-   ],
+   "missing": [],
    "extra": []
   },
   "mastodon": {
@@ -6142,16 +4844,7 @@
      "text": "NOV. 07 2027 Estadio De Ferro CIUDAD AUTÓNOMA DE BUENOS AIRES, ARGENTINA RSVP TICKETS"
     }
    ],
-   "missing": [
-    "2027-03-25",
-    "2027-03-26",
-    "2027-03-27",
-    "2027-05-13",
-    "2027-10-29",
-    "2027-10-31",
-    "2027-11-04",
-    "2027-11-07"
-   ],
+   "missing": [],
    "extra": []
   },
   "megadeth": {
@@ -6574,10 +5267,11 @@
   "melvins": {
    "url": "https://www.melvins.com",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "mental-cruelty": {
    "url": "https://www.mentalcrueltyofficial.com/",
@@ -6585,426 +5279,18 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Sale price €29,99 Regular price €34,99 Choose FENRIR Shirt €29,99 Choose FROST Acid-Wash PREMUM Shirt €34,99 Add MENTAL CRUELTY LOGO Beanie Sale price €19,99 Regular price €24,99 Choose RAISE THE RAVEN BANNER Shirt €29,99 Choose THE SERPENT OF MIDGARD Shirt €29,99 Choose THE SERPENT OF MIDGARD ZipUp"
   },
   "meshuggah": {
    "url": "https://www.meshuggah.net/",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-02-12",
-     "city": "TORONTO, CANADA",
-     "venue": "COCA-COLA COLISEUM",
-     "text": "FRI, FEB 12 COCA-COLA COLISEUM TORONTO, CANADA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-13",
-     "city": "LAVAL, CANADA",
-     "venue": "PLACE BELL",
-     "text": "SAT, FEB 13 PLACE BELL LAVAL, CANADA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-16",
-     "city": "DETROIT, MI",
-     "venue": "MASONIC TEMPLE THEATRE",
-     "text": "TUE, FEB 16 MASONIC TEMPLE THEATRE DETROIT, MI RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-17",
-     "city": "CHICAGO, IL",
-     "venue": "THE SALT SHED",
-     "text": "WED, FEB 17 THE SALT SHED CHICAGO, IL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-19",
-     "city": "MINNEAPOLIS, MN",
-     "venue": "ARMORY",
-     "text": "FRI, FEB 19 ARMORY MINNEAPOLIS, MN RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-20",
-     "city": "KANSAS CITY, MO",
-     "venue": "THE MIDLAND THEATRE",
-     "text": "SAT, FEB 20 THE MIDLAND THEATRE KANSAS CITY, MO RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-21",
-     "city": "OMAHA, NE",
-     "venue": "STEELHOUSE OMAHA",
-     "text": "SUN, FEB 21 STEELHOUSE OMAHA OMAHA, NE RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-23",
-     "city": "CHESTERFIELD, MO",
-     "venue": "THE FACTORY",
-     "text": "TUE, FEB 23 THE FACTORY CHESTERFIELD, MO RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-24",
-     "city": "NASHVILLE, TN",
-     "venue": "THE TRUTH REVOLUTION",
-     "text": "WED, FEB 24 THE TRUTH REVOLUTION NASHVILLE, TN RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-26",
-     "city": "VIRGINIA BEACH, VA",
-     "venue": "THE DOME BY RUTTER MILLS",
-     "text": "FRI, FEB 26 THE DOME BY RUTTER MILLS VIRGINIA BEACH, VA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-27",
-     "city": "BALTIMORE, MD",
-     "venue": "THE PARAMOUNT",
-     "text": "SAT, FEB 27 THE PARAMOUNT BALTIMORE, MD RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-28",
-     "city": "PITTSBURGH, PA",
-     "venue": "CITIZENS LIVE AT THE WYLIE",
-     "text": "SUN, FEB 28 CITIZENS LIVE AT THE WYLIE PITTSBURGH, PA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-02",
-     "city": "PHILADELPHIA, PA",
-     "venue": "THE MET",
-     "text": "TUE, MAR 2 THE MET PHILADELPHIA, PA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-03",
-     "city": "BROOKLYN, NY",
-     "venue": "BROOKLYN PARAMOUNT",
-     "text": "WED, MAR 3 BROOKLYN PARAMOUNT BROOKLYN, NY WAITLIST SOLD OUT",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-05",
-     "city": "NEW HAVEN, CT",
-     "venue": "COLLEGE STREET MUSIC HALL",
-     "text": "FRI, MAR 5 COLLEGE STREET MUSIC HALL NEW HAVEN, CT RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-06",
-     "city": "BOSTON, MA",
-     "venue": "MGM MUSIC HALL AT FENWAY",
-     "text": "SAT, MAR 6 MGM MUSIC HALL AT FENWAY BOSTON, MA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-15",
-     "city": "VANCOUVER, CANADA",
-     "venue": "PNE FORUM",
-     "text": "THU, APR 15 PNE FORUM VANCOUVER, CANADA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-16",
-     "city": "PORTLAND, OR",
-     "venue": "THEATER OF THE CLOUDS",
-     "text": "FRI, APR 16 THEATER OF THE CLOUDS PORTLAND, OR RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-17",
-     "city": "SEATTLE, WA",
-     "venue": "PARAMOUNT THEATRE",
-     "text": "SAT, APR 17 PARAMOUNT THEATRE SEATTLE, WA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-19",
-     "city": "SALT LAKE CITY, UT",
-     "venue": "UNION EVENT CENTER",
-     "text": "MON, APR 19 UNION EVENT CENTER SALT LAKE CITY, UT RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-21",
-     "city": "MORRISON, CO",
-     "venue": "RED ROCKS AMPHITHEATRE",
-     "text": "WED, APR 21 RED ROCKS AMPHITHEATRE MORRISON, CO RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-24",
-     "city": "OAKLAND, CA",
-     "venue": "FOX THEATER",
-     "text": "SAT, APR 24 FOX THEATER OAKLAND, CA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-25",
-     "city": "LOS ANGELES, CA",
-     "venue": "YOUTUBE THEATER",
-     "text": "SUN, APR 25 YOUTUBE THEATER LOS ANGELES, CA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-27",
-     "city": "PHOENIX, AZ",
-     "venue": "ARIZONA FINANCIAL THEATRE",
-     "text": "TUE, APR 27 ARIZONA FINANCIAL THEATRE PHOENIX, AZ RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-30",
-     "city": "HOUSTON, TX",
-     "venue": "BAYOU MUSIC CENTER",
-     "text": "FRI, APR 30 BAYOU MUSIC CENTER HOUSTON, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-01",
-     "city": "SAN ANTONIO, TX",
-     "venue": "BOEING CENTER AT TECH PORT",
-     "text": "SAT, MAY 1 BOEING CENTER AT TECH PORT SAN ANTONIO, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-02",
-     "city": "OKLAHOMA CITY, OK",
-     "venue": "THE CRITERION",
-     "text": "SUN, MAY 2 THE CRITERION OKLAHOMA CITY, OK RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-04",
-     "city": "IRVING, TX",
-     "venue": "THE PAVILION AT TOYOTA MUSIC FACTORY",
-     "text": "TUE, MAY 4 THE PAVILION AT TOYOTA MUSIC FACTORY IRVING, TX RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-06",
-     "city": "NEW ORLEANS, LA",
-     "venue": "FILLMORE NEW ORLEANS",
-     "text": "THU, MAY 6 FILLMORE NEW ORLEANS NEW ORLEANS, LA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-07",
-     "city": "ATLANTA, GA",
-     "venue": "COCA-COLA ROXY",
-     "text": "FRI, MAY 7 COCA-COLA ROXY ATLANTA, GA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-08",
-     "city": "DAYTONA BEACH, FL",
-     "venue": "WELCOME TO ROCKVILLE 2027",
-     "text": "SAT, MAY 8 WELCOME TO ROCKVILLE 2027 DAYTONA BEACH, FL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-09",
-     "city": "FORT LAUDERDALE, FL",
-     "venue": "FTL WAR MEMORIAL",
-     "text": "SUN, MAY 9 FTL WAR MEMORIAL FORT LAUDERDALE, FL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-11",
-     "city": "GREENSBORO, NC",
-     "venue": "GREENSBORO SPECIAL EVENTS CENTER",
-     "text": "TUE, MAY 11 GREENSBORO SPECIAL EVENTS CENTER GREENSBORO, NC RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-13",
-     "city": "COLUMBUS, OH",
-     "venue": "SONIC TEMPLE ART & MUSIC FESTIVAL 2027",
-     "text": "THU, MAY 13 SONIC TEMPLE ART & MUSIC FESTIVAL 2027 COLUMBUS, OH RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-14",
-     "city": "MILWAUKEE, WI",
-     "venue": "MILWAUKEE METAL FEST 2027",
-     "text": "FRI, MAY 14 MILWAUKEE METAL FEST 2027 MILWAUKEE, WI RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-08-25",
-     "city": "HELSINKI, FINLAND",
-     "venue": "HELSINKI ICE HALL",
-     "text": "WED, AUG 25 HELSINKI ICE HALL HELSINKI, FINLAND RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-08-27",
-     "city": "OSLO, NORWAY",
-     "venue": "OSLO SPEKTRUM",
-     "text": "FRI, AUG 27 OSLO SPEKTRUM OSLO, NORWAY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-08-28",
-     "city": "RÄTTVIK, SWEDEN",
-     "venue": "DALHALLA",
-     "text": "SAT, AUG 28 DALHALLA RÄTTVIK, SWEDEN RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-09-29",
-     "city": "COPENHAGEN, DENMARK",
-     "venue": "K.B. HALLEN",
-     "text": "WED, SEP 29 K.B. HALLEN COPENHAGEN, DENMARK RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-01",
-     "city": "ROTTERDAM, NETHERLANDS",
-     "venue": "RTM STAGE ROTTERDAM AHOY",
-     "text": "FRI, OCT 1 RTM STAGE ROTTERDAM AHOY ROTTERDAM, NETHERLANDS RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-02",
-     "city": "KÖLN, GERMANY",
-     "venue": "PALLADIUM KÖLN",
-     "text": "SAT, OCT 2 PALLADIUM KÖLN KÖLN, GERMANY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-05",
-     "city": "FRANKFURT AM MAIN, GERMANY",
-     "venue": "JAHRHUNDERTHALLE",
-     "text": "TUE, OCT 5 JAHRHUNDERTHALLE FRANKFURT AM MAIN, GERMANY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-06",
-     "city": "ESCH/ALZETTE, LUXEMBOURG",
-     "venue": "ROCKHAL",
-     "text": "WED, OCT 6 ROCKHAL ESCH/ALZETTE, LUXEMBOURG RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-07",
-     "city": "HAMBURG, GERMANY",
-     "venue": "INSELPARK ARENA",
-     "text": "THU, OCT 7 INSELPARK ARENA HAMBURG, GERMANY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-09",
-     "city": "BERLIN, GERMANY",
-     "venue": "UBER EATS MUSIC HALL",
-     "text": "SAT, OCT 9 UBER EATS MUSIC HALL BERLIN, GERMANY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-10",
-     "city": "WARSZAWA, POLAND",
-     "venue": "COS TORWAR",
-     "text": "SUN, OCT 10 COS TORWAR WARSZAWA, POLAND RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-12",
-     "city": "PRAGUE, CZECHIA",
-     "venue": "FORUM KARLÍN",
-     "text": "TUE, OCT 12 FORUM KARLÍN PRAGUE, CZECHIA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-13",
-     "city": "BUDAPEST, HUNGARY",
-     "venue": "BARBA NEGRA",
-     "text": "WED, OCT 13 BARBA NEGRA BUDAPEST, HUNGARY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-14",
-     "city": "WIEN, AUSTRIA",
-     "venue": "GASOMETER",
-     "text": "THU, OCT 14 GASOMETER WIEN, AUSTRIA RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-16",
-     "city": "MUNICH, GERMANY",
-     "venue": "ZENITH",
-     "text": "SAT, OCT 16 ZENITH MUNICH, GERMANY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-17",
-     "city": "PADOVA, ITALY",
-     "venue": "GRAN TEATRO GEOX",
-     "text": "SUN, OCT 17 GRAN TEATRO GEOX PADOVA, ITALY RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-19",
-     "city": "LYON, FRANCE",
-     "venue": "HALLE TONY GARNIER",
-     "text": "TUE, OCT 19 HALLE TONY GARNIER LYON, FRANCE RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-21",
-     "city": "MADRID, SPAIN",
-     "venue": "PALACIO VISTALEGRE",
-     "text": "THU, OCT 21 PALACIO VISTALEGRE MADRID, SPAIN RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-22",
-     "city": "LISBOA, PORTUGAL",
-     "venue": "SAGRES CAMPO PEQUENO",
-     "text": "FRI, OCT 22 SAGRES CAMPO PEQUENO LISBOA, PORTUGAL RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-24",
-     "city": "BOULOGNE BILLANCOURT, FRANCE",
-     "venue": "LA SEINE MUSICALE",
-     "text": "SUN, OCT 24 LA SEINE MUSICALE BOULOGNE BILLANCOURT, FRANCE RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-27",
-     "city": "DUBLIN, IRELAND",
-     "venue": "3ARENA",
-     "text": "WED, OCT 27 3ARENA DUBLIN, IRELAND RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-29",
-     "city": "MANCHESTER, UNITED KINGDOM",
-     "venue": "AVIVA STUDIOS",
-     "text": "FRI, OCT 29 AVIVA STUDIOS MANCHESTER, UNITED KINGDOM RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-10-30",
-     "city": "LONDON, UNITED KINGDOM",
-     "venue": "OVO ARENA WEMBLEY",
-     "text": "SAT, OCT 30 OVO ARENA WEMBLEY LONDON, UNITED KINGDOM RSVP TICKETS",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-08-25",
-    "2027-08-27",
-    "2027-08-28"
-   ],
-   "extra": []
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "metal-church": {
    "url": "https://www.metalchurchofficial.com/tour",
@@ -7022,240 +5308,194 @@
      "d": "2027-03-19",
      "city": "",
      "venue": "",
-     "text": "Mar. | 19 | Come And Take It Live | Austin, TX | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 19 | Come And Take It Live | Austin, TX | VIP M&G's"
     },
     {
      "d": "2027-03-21",
      "city": "",
      "venue": "",
-     "text": "Mar. | 21 | Granada Theater | Dallas, TX | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 21 | Granada Theater | Dallas, TX | VIP M&G's"
     },
     {
      "d": "2027-03-23",
      "city": "",
      "venue": "",
-     "text": "Mar. | 23 | Radio Room | Greenville, SC | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 23 | Radio Room | Greenville, SC | VIP M&G's"
     },
     {
      "d": "2027-03-24",
      "city": "",
      "venue": "",
-     "text": "Mar. | 24 | Chapel Of Bones | Raleigh, NC | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 24 | Chapel Of Bones | Raleigh, NC | VIP M&G's"
     },
     {
      "d": "2027-03-25",
      "city": "",
      "venue": "",
-     "text": "Mar. | 25 | Tally Ho Theater | Leesburg, VA | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 25 | Tally Ho Theater | Leesburg, VA | VIP M&G's"
     },
     {
      "d": "2027-03-26",
      "city": "",
      "venue": "",
-     "text": "Mar. | 26 | The Ridgefield Playhouse | Ridgefield, CT | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 26 | The Ridgefield Playhouse | Ridgefield, CT | VIP M&G's"
     },
     {
      "d": "2027-03-27",
      "city": "",
      "venue": "",
-     "text": "Mar. | 27 | Saint Vitus | Brooklyn, NY | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 27 | Saint Vitus | Brooklyn, NY | VIP M&G's"
     },
     {
      "d": "2027-03-29",
      "city": "",
      "venue": "",
-     "text": "Mar. | 29 | Sherman Theater | Stroudsburg, PA | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 29 | Sherman Theater | Stroudsburg, PA | VIP M&G's"
     },
     {
      "d": "2027-03-30",
      "city": "",
      "venue": "",
-     "text": "Mar. | 30 | The Winchester | Lakewood, OH | VIP M&G's",
-     "no_year": true
+     "text": "Mar. | 30 | The Winchester | Lakewood, OH | VIP M&G's"
     },
     {
      "d": "2027-04-01",
      "city": "",
      "venue": "",
-     "text": "Apr. | 01 | The KING Of CLUBS | Columbus, OH | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 01 | The KING Of CLUBS | Columbus, OH | VIP M&G's"
     },
     {
      "d": "2027-04-02",
      "city": "",
      "venue": "",
-     "text": "Apr. | 02 | The Machine Shop | Flint, MI | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 02 | The Machine Shop | Flint, MI | VIP M&G's"
     },
     {
      "d": "2027-04-03",
      "city": "",
      "venue": "",
-     "text": "Apr. | 03 | Arcada Theatre | St Charles, IL | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 03 | Arcada Theatre | St Charles, IL | VIP M&G's"
     },
     {
      "d": "2027-04-04",
      "city": "",
      "venue": "",
-     "text": "Apr. | 04 | EPIC Event Center | Green Bay, WI | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 04 | EPIC Event Center | Green Bay, WI | VIP M&G's"
     },
     {
      "d": "2027-04-06",
      "city": "",
      "venue": "",
-     "text": "Apr. | 06 | Wooly's | Des Moines, IA | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 06 | Wooly's | Des Moines, IA | VIP M&G's"
     },
     {
      "d": "2027-04-07",
      "city": "",
      "venue": "",
-     "text": "Apr. | 07 | Matchbox | Omaha, NE | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 07 | Matchbox | Omaha, NE | VIP M&G's"
     },
     {
      "d": "2027-04-09",
      "city": "",
      "venue": "",
-     "text": "Apr. | 09 | Liquid Joe's | Salt Lake City, UT | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 09 | Liquid Joe's | Salt Lake City, UT | VIP M&G's"
     },
     {
      "d": "2027-04-10",
      "city": "",
      "venue": "",
-     "text": "Apr. | 10 | House Of Blues Las Vegas | Las Vegas, NV | VIP M&G's",
-     "no_year": true
+     "text": "Apr. | 10 | House Of Blues Las Vegas | Las Vegas, NV | VIP M&G's"
     },
     {
      "d": "2027-04-24",
      "city": "",
      "venue": "",
-     "text": "Apr | 24-25 | 2027 | Bangers Open Air Brasil 2027 | São Paulo, Brazil",
-     "no_year": true
+     "text": "Apr | 24-25 | 2027 | Bangers Open Air Brasil 2027 | São Paulo, Brazil"
     },
     {
      "d": "2027-05-07",
      "city": "",
      "venue": "",
-     "text": "May | 07 | Welcome To Rockville 2027 | Daytona Beach, FL | Tickets",
-     "no_year": true
+     "text": "May | 07 | Welcome To Rockville 2027 | Daytona Beach, FL | Tickets"
     },
     {
      "d": "2027-06-11",
      "city": "",
      "venue": "",
-     "text": "Jun. | 11 | John Dee | Oslo, Norway | Tickets",
-     "no_year": true
+     "text": "Jun. | 11 | John Dee | Oslo, Norway | Tickets"
     },
     {
      "d": "2027-06-15",
      "city": "",
      "venue": "",
-     "text": "Jun. | 15 | Kubana | Siegburg, Germany | Tickets",
-     "no_year": true
+     "text": "Jun. | 15 | Kubana | Siegburg, Germany | Tickets"
     },
     {
      "d": "2027-06-17",
      "city": "",
      "venue": "",
-     "text": "Jun | 17-20 | 2027 | Graspop Metal Meeting 2027 | Dessel, Belgium",
-     "no_year": true
+     "text": "Jun | 17-20 | 2027 | Graspop Metal Meeting 2027 | Dessel, Belgium"
     },
     {
      "d": "2027-06-18",
      "city": "",
      "venue": "",
-     "text": "Jun. | 18 | Bal Chavaux | Montreuil, France | Tickets",
-     "no_year": true
+     "text": "Jun. | 18 | Bal Chavaux | Montreuil, France | Tickets"
     },
     {
      "d": "2027-06-20",
      "city": "",
      "venue": "",
-     "text": "Jun. | 20 | Garage Saarbrücken | Saarbrücken, Germany | VIP M&G's",
-     "no_year": true
+     "text": "Jun. | 20 | Garage Saarbrücken | Saarbrücken, Germany | VIP M&G's"
     },
     {
      "d": "2027-06-22",
      "city": "",
      "venue": "",
-     "text": "Jun. | 22 | Club Vaudeville Lindau E.V. | Lindau, Germany | Tickets",
-     "no_year": true
+     "text": "Jun. | 22 | Club Vaudeville Lindau E.V. | Lindau, Germany | Tickets"
     },
     {
      "d": "2027-06-23",
      "city": "",
      "venue": "",
-     "text": "Jun. | 23 | Basinfirefest 2027 | Pilsen, Czechia | Tickets",
-     "no_year": true
+     "text": "Jun. | 23 | Basinfirefest 2027 | Pilsen, Czechia | Tickets"
     },
     {
      "d": "2027-06-26",
      "city": "",
      "venue": "",
-     "text": "Jun. | 26 | Metal Church | Akvárium Klub 2027 | Budapest, Hungary | Tickets",
-     "no_year": true
+     "text": "Jun. | 26 | Metal Church | Akvárium Klub 2027 | Budapest, Hungary | Tickets"
     },
     {
      "d": "2027-06-30",
      "city": "",
      "venue": "",
-     "text": "Jun. | 30 | Rock Planet | Cervia, Italy | Tickets",
-     "no_year": true
+     "text": "Jun. | 30 | Rock Planet | Cervia, Italy | Tickets"
     },
     {
      "d": "2027-07-01",
      "city": "",
      "venue": "",
-     "text": "Jul. | 01 | Rock Imperium Festival 2027 | Cartagena, Spain | Tickets",
-     "no_year": true
+     "text": "Jul. | 01 | Rock Imperium Festival 2027 | Cartagena, Spain | Tickets"
     },
     {
      "d": "2027-07-07",
      "city": "",
      "venue": "",
-     "text": "Jul. | 07 | Dynamo | Zürich, Switzerland | Tickets",
-     "no_year": true
+     "text": "Jul. | 07 | Dynamo | Zürich, Switzerland | Tickets"
     },
     {
      "d": "2027-09-09",
      "city": "",
      "venue": "",
-     "text": "Sep | 9-11 | 2027 | ProgPower USA 2027 | Atlanta, GA",
-     "no_year": true
+     "text": "Sep | 9-11 | 2027 | ProgPower USA 2027 | Atlanta, GA"
     }
    ],
    "missing": [
-    "2027-03-18",
-    "2027-04-24",
-    "2027-05-07",
-    "2027-06-11",
-    "2027-06-15",
-    "2027-06-17",
-    "2027-06-18",
-    "2027-06-20",
-    "2027-06-22",
-    "2027-06-23",
-    "2027-06-26",
-    "2027-06-30",
-    "2027-07-01",
-    "2027-07-07",
-    "2027-09-09"
+    "2027-03-18"
    ],
    "extra": [
     "2027-03-20",
-    "2027-05-06",
     "2027-05-15",
     "2027-06-27",
     "2027-06-29",
@@ -7269,15 +5509,17 @@
    "shows": [],
    "missing": [],
    "extra": [],
+   "peek": "",
    "error": "HTTP 403"
   },
   "monstrosity": {
    "url": "https://www.monstrosity.us/",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "monstrosity.us Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies (if disabled)"
   },
   "motörhead": {
    "url": "https://imotorhead.com",
@@ -7286,7 +5528,7 @@
    "shows": [],
    "missing": [],
    "extra": [],
-   "error": "HTTP 520"
+   "peek": "Web server is returning an unknown error Error code 520 Visit cloudflare.com for more information. 2027-01-02 09:05:49 UTC You Browser Working Ashburn Cloudflare Working imotorhead.com Host Error What happened? There is an unknown connection issue between Cloudflare and the origin web server. As a r"
   },
   "municipal-waste": {
    "url": "https://www.municipalwaste.net",
@@ -7294,148 +5536,17 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "IDEO MUSIC MERCH RYAN WASTE'S SIGNATURE GUITAR, THE MW-AX JSR MERCHANDISE OMERCH UK/EU ARTIST FIRST AUSTRALIA NUCLEAR BLAST USA NUCLEAR BLAST EUROPE INTERACT FACEBOOK INSTAGRAM TWITTER YOUTUBE TIKTOK CONTACT TOUR DATES No Upcoming Shows REQUEST A SHOW Past Shows SUBSCRIBE TO OUR NEWSLETTER SUBSCRIBE"
   },
   "napalm-death": {
    "url": "https://napalmdeath.org/tour",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-01-27",
-     "city": "PARIS, FRANCE",
-     "venue": "ALHAMBRA",
-     "text": "WED, JAN 27 ALHAMBRA PARIS, FRANCE TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-29",
-     "city": "KÖLN, GERMANY",
-     "venue": "ESSIGFABRIK",
-     "text": "FRI, JAN 29 ESSIGFABRIK KÖLN, GERMANY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-30",
-     "city": "BERLIN, GERMANY",
-     "venue": "ASTRA KULTURHAUS",
-     "text": "SAT, JAN 30 ASTRA KULTURHAUS BERLIN, GERMANY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-31",
-     "city": "WROCŁAW, POLAND",
-     "venue": "A2 - CENTRUM KONCERTOWE",
-     "text": "SUN, JAN 31 A2 - CENTRUM KONCERTOWE WROCŁAW, POLAND TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-04",
-     "city": "WIEN, AUSTRIA",
-     "venue": "ARENA WIEN",
-     "text": "THU, FEB 4 ARENA WIEN WIEN, AUSTRIA TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-05",
-     "city": "BRNO, CZECH REPUBLIC",
-     "venue": "FLÉDA CLUB",
-     "text": "FRI, FEB 5 FLÉDA CLUB BRNO, CZECH REPUBLIC TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-07",
-     "city": "SAARBRÜCKEN, GERMANY",
-     "venue": "GARAGE",
-     "text": "SUN, FEB 7 GARAGE SAARBRÜCKEN, GERMANY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-10",
-     "city": "KARLSRUHE, GERMANY",
-     "venue": "SUBSTAGE",
-     "text": "WED, FEB 10 SUBSTAGE KARLSRUHE, GERMANY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-13",
-     "city": "COESFELD, GERMANY",
-     "venue": "FABRIK COESFELD",
-     "text": "SAT, FEB 13 FABRIK COESFELD COESFELD, GERMANY TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-16",
-     "city": "FALMOUTH, UNITED KINGDOM",
-     "venue": "PRINCESS PAVILION",
-     "text": "TUE, FEB 16 PRINCESS PAVILION FALMOUTH, UNITED KINGDOM TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-17",
-     "city": "GLASGOW, UNITED KINGDOM",
-     "venue": "THE GARAGE",
-     "text": "WED, FEB 17 THE GARAGE GLASGOW, UNITED KINGDOM TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-18",
-     "city": "DUBLIN 1, IRELAND",
-     "venue": "THE ACADEMY",
-     "text": "THU, FEB 18 THE ACADEMY DUBLIN 1, IRELAND TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-19",
-     "city": "LIVERPOOL, UNITED KINGDOM",
-     "venue": "O2 ACADEMY LIVERPOOL",
-     "text": "FRI, FEB 19 O2 ACADEMY LIVERPOOL LIVERPOOL, UNITED KINGDOM TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-20",
-     "city": "LONDON, UNITED KINGDOM",
-     "venue": "ELECTRIC BRIXTON",
-     "text": "SAT, FEB 20 ELECTRIC BRIXTON LONDON, UNITED KINGDOM TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-04",
-     "city": "HRADEC KRÁLOVÉ 7, CZECHIA",
-     "venue": "ROCK FOR PEOPLE 2027",
-     "text": "FRI, JUN 4 ROCK FOR PEOPLE 2027 HRADEC KRÁLOVÉ 7, CZECHIA NOTIFY ME",
-     "no_year": true
-    },
-    {
-     "d": "2027-06-11",
-     "city": "CASTLE DONINGTON, UNITED KINGDOM",
-     "venue": "DONINGTON PARK FARMHOUSE",
-     "text": "FRI, JUN 11 DONINGTON PARK FARMHOUSE CASTLE DONINGTON, UNITED KINGDOM TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-08-28",
-     "city": "WACHTENDONK, GERMANY",
-     "venue": "DEATH FEAST OPEN AIR",
-     "text": "SAT, AUG 28 DEATH FEAST OPEN AIR WACHTENDONK, GERMANY NOTIFY ME",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-06-11",
-    "2027-08-28"
-   ],
-   "extra": [
-    "2027-01-28",
-    "2027-02-02",
-    "2027-02-03",
-    "2027-02-06",
-    "2027-02-11",
-    "2027-02-12",
-    "2027-02-14",
-    "2027-06-12",
-    "2027-06-18"
-   ]
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": ""
   },
   "narcotic-wasteland": {
    "url": "https://www.narcoticwasteland.com/tour",
@@ -7681,253 +5792,17 @@
      "text": "Mar 20, 2027 — Pomona, CA — Glass House | Tickets | https://nationalactsvip.com/nervosa | ASK FOR A SHOW IN YOUR CITY | PEÇA O SHOW NA SUA CIDADE! | NAME AND SURNAME - (NOME E SOBRENOME)*"
     }
    ],
-   "missing": [
-    "2027-02-02",
-    "2027-02-03",
-    "2027-02-05",
-    "2027-02-06",
-    "2027-02-07",
-    "2027-02-08",
-    "2027-02-10",
-    "2027-02-11",
-    "2027-02-12",
-    "2027-02-13",
-    "2027-02-16",
-    "2027-02-17",
-    "2027-02-18",
-    "2027-02-19",
-    "2027-02-20",
-    "2027-02-24",
-    "2027-02-25",
-    "2027-02-26",
-    "2027-02-27",
-    "2027-03-02",
-    "2027-03-03",
-    "2027-03-04",
-    "2027-03-05",
-    "2027-03-08",
-    "2027-03-09",
-    "2027-03-10",
-    "2027-03-14",
-    "2027-03-16",
-    "2027-03-17",
-    "2027-03-19",
-    "2027-03-20"
-   ],
+   "missing": [],
    "extra": []
   },
   "nile": {
    "url": "https://nile-official.com/tour-dates",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-03-02",
-     "city": "",
-     "venue": "Radio Room",
-     "text": "March 2, 2027 Greenville, SC Radio Room REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-03",
-     "city": "",
-     "venue": "The Basement East",
-     "text": "March 3, 2027 Nashville, TN The Basement East REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-05",
-     "city": "",
-     "venue": "AM/FM Backyard",
-     "text": "March 5, 2027 Dallas, TX AM/FM Backyard REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-06",
-     "city": "",
-     "venue": "House Of Rock - Come And Take It Productions",
-     "text": "March 6, 2027 Corpus Christi, TX House Of Rock - Come And Take It Productions REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-07",
-     "city": "",
-     "venue": "Come And Take It Live",
-     "text": "March 7, 2027 Austin, TX Come And Take It Live REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-09",
-     "city": "",
-     "venue": "Sunshine Theater",
-     "text": "March 9, 2027 Albuquerque, NM Sunshine Theater REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-10",
-     "city": "",
-     "venue": "The Nile Theater",
-     "text": "March 10, 2027 Mesa, AZ The Nile Theater REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-12",
-     "city": "",
-     "venue": "Shrine Social Club",
-     "text": "March 12, 2027 Boise, ID Shrine Social Club REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-13",
-     "city": "",
-     "venue": "Knitting Factory - Spokane",
-     "text": "March 13, 2027 Spokane, WA Knitting Factory - Spokane REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-14",
-     "city": "",
-     "venue": "El Corazon",
-     "text": "March 14, 2027 Seattle, WA El Corazon REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-15",
-     "city": "",
-     "venue": "Hawthorne Theatre",
-     "text": "March 15, 2027 Portland, OR Hawthorne Theatre REMIND ME NOTIFY ME"
-    },
-    {
-     "d": "2027-03-17",
-     "city": "",
-     "venue": "Goldfield Trading Post Roseville",
-     "text": "March 17, 2027 Roseville, CA Goldfield Trading Post Roseville REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-18",
-     "city": "",
-     "venue": "Great American Music Hall",
-     "text": "March 18, 2027 San Francisco, CA Great American Music Hall REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-19",
-     "city": "",
-     "venue": "Observatory",
-     "text": "March 19, 2027 Santa Ana, CA Observatory REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-20",
-     "city": "",
-     "venue": "Whisky A Go Go",
-     "text": "March 20, 2027 West Hollywood, CA Whisky A Go Go REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-21",
-     "city": "",
-     "venue": "House Of Blues San Diego",
-     "text": "March 21, 2027 San Diego, CA House Of Blues San Diego REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-23",
-     "city": "",
-     "venue": "The Oriental Theater",
-     "text": "March 23, 2027 Denver, CO The Oriental Theater REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-25",
-     "city": "",
-     "venue": "Bourbon Theatre",
-     "text": "March 25, 2027 Lincoln, NE Bourbon Theatre REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-26",
-     "city": "",
-     "venue": "Wooly's",
-     "text": "March 26, 2027 Des Moines, IA Wooly's REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-27",
-     "city": "",
-     "venue": "The Rave / Eagles Club",
-     "text": "March 27, 2027 Milwaukee, WI The Rave / Eagles Club REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-28",
-     "city": "",
-     "venue": "The Forge",
-     "text": "March 28, 2027 Joliet, IL The Forge REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-30",
-     "city": "",
-     "venue": "The Machine Shop",
-     "text": "March 30, 2027 Flint, MI The Machine Shop REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-03-31",
-     "city": "",
-     "venue": "The Winchester",
-     "text": "March 31, 2027 Lakewood, OH The Winchester REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-02",
-     "city": "",
-     "venue": "Starland Ballroom",
-     "text": "April 2, 2027 Sayreville, NJ Starland Ballroom REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-03",
-     "city": "",
-     "venue": "Gramercy Theatre",
-     "text": "April 3, 2027 New York, NY Gramercy Theatre REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-04",
-     "city": "",
-     "venue": "Palladium",
-     "text": "April 4, 2027 Worcester, MA Palladium REMIND ME NOTIFY ME"
-    },
-    {
-     "d": "2027-04-06",
-     "city": "",
-     "venue": "Mickey's Black Box",
-     "text": "April 6, 2027 Lititz, PA Mickey's Black Box REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-07",
-     "city": "",
-     "venue": "Baltimore Soundstage",
-     "text": "April 7, 2027 Baltimore, MD Baltimore Soundstage REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-09",
-     "city": "",
-     "venue": "Preserving",
-     "text": "April 9, 2027 New Kensington, PA Preserving REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-10",
-     "city": "",
-     "venue": "The KING Of CLUBS",
-     "text": "April 10, 2027 Columbus, OH The KING Of CLUBS REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-04-11",
-     "city": "",
-     "venue": "Tally Ho Theater",
-     "text": "April 11, 2027 Leesburg, VA Tally Ho Theater REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-08-19",
-     "city": "",
-     "venue": "Site De Kérampuilh",
-     "text": "August 19, 2027 Brest, France Site De Kérampuilh REMIND ME TICKETS"
-    },
-    {
-     "d": "2027-08-22",
-     "city": "",
-     "venue": "IF Performance Hall Beşiktaş",
-     "text": "August 22, 2027 İstanbul, Turkey IF Performance Hall Beşiktaş REMIND ME TICKETS"
-    }
-   ],
-   "missing": [
-    "2027-08-19",
-    "2027-08-22"
-   ],
-   "extra": [
-    "2027-06-23",
-    "2027-08-05"
-   ]
+   "got": "robots no",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": ""
   },
   "obscura": {
    "url": "https://realmofobscura.com/live/",
@@ -8181,19 +6056,18 @@
      "text": "MAY 27 - 30, 2027 BALTIMORE, MD Maryland Deathfest 2027 RSVP Tickets"
     }
    ],
-   "missing": [
-    "2027-01-14",
-    "2027-05-27"
-   ],
+   "missing": [],
    "extra": []
   },
   "opeth": {
-   "url": "https://www.opeth.com/tour-dates",
+   "url": "https://www.opeth.com",
    "checked": "2027-01-02",
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "",
+   "error": "HTTP 429"
   },
   "otep": {
    "url": "https://otepsaves.me",
@@ -8201,15 +6075,17 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "overkill": {
    "url": "https://wreckingcrew.com/",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Please wait while your request is being verified..."
   },
   "overt-enemy": {
    "url": "https://overtenemy.com/",
@@ -8217,7 +6093,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "t a Show Past Shows Spotify Youtube Apple Amazon Bandcamp Tidal Deezer iHeartRadio Soundcloud Facebook TikTok Instagram X Threads CD's & Vinyl Overt Enemy - Insurrection - Limited Edition CD Regular price $15.00 Overt Enemy - Insurrection - Limited Edition Vinyl Regular price $30.00 Overt Enemy - In"
   },
   "ozzy-osbourne": {
    "url": "https://www.ozzy.com/tour-history/ozzy-osbourne",
@@ -8225,7 +6102,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "TOUR HISTORY OZZY OSBOURNE BLACK SABBATH Ozzfest 2003 2003 Ozzfest 2002 2002 Far East 2002 Merry Mayhem 2001 Ozzfest 2000 2000 Ozzfest 1998 1998 The Ultimate Sin 1986 Bark At The Moon 1983 - 1985 Speak Of The Devil 1982 - 1983 Diary Of A Madman 1981 - 1982 Blizzard Of Ozz 1980 - 1981 SEND US FEEDBAC"
   },
   "pantera": {
    "url": "https://pantera.com/tour/",
@@ -8233,7 +6111,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Please wait while your request is being verified..."
   },
   "periphery": {
    "url": "https://periphery.net/",
@@ -8458,14 +6337,7 @@
      "no_year": true
     }
    ],
-   "missing": [
-    "2027-03-19",
-    "2027-03-21",
-    "2027-03-23",
-    "2027-03-25",
-    "2027-03-27",
-    "2027-04-07"
-   ],
+   "missing": [],
    "extra": [
     "2027-09-29"
    ]
@@ -8479,14 +6351,7 @@
      "d": "2027-03-30",
      "city": "",
      "venue": "",
-     "text": "Metalheads, the time has come. 2027 marks 30 years of Primal Fear, and we're celebrating the only way we know how – with more heavy metal! | Our 16th studio album, “Shadowriders,” will be unleashed on April 16, 2027, via",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-16",
-     "city": "",
-     "venue": "",
-     "text": "Our 16th studio album, “Shadowriders,” will be unleashed on April 16, 2027, via Reigning Phoenix Read More | 133 | 2.9K | Primal Fear | Last month"
+     "text": "Metalheads, the time has come. 2027 marks 30 years of Primal Fear, and we're celebrating the only way we know how – with more heavy metal! | Our 16th studio album, “Shadowriders,” will be unleashed on April 16, 2027, via"
     },
     {
      "d": "2027-07-02",
@@ -8543,52 +6408,21 @@
      "city": "",
      "venue": "",
      "text": "NOV. 06 2027 | Im Wizemann (Halle) | Stuttgart, Germany | Tickets | Latest News"
-    },
-    {
-     "d": "2027-11-15",
-     "city": "",
-     "venue": "",
-     "text": "tickets on sale from Fri, Nov 15! 🎫 | Read more | MORE NEWS | Spotify | PLAY",
-     "no_year": true
-    },
-    {
-     "d": "2027-12-17",
-     "city": "",
-     "venue": "",
-     "text": "🔥 December 17 – Official music video premiere on YouTube | 🔥 December 18 – Single release & album pre-orders | Pre-save now and turn it up! | 🔗 Link in bio Read More | 36",
-     "no_year": true
-    },
-    {
-     "d": "2027-12-18",
-     "city": "",
-     "venue": "",
-     "text": "🔥 December 18 – Single release & album pre-orders | Pre-save now and turn it up! | 🔗 Link in bio Read More | 36 | 964",
-     "no_year": true
     }
    ],
    "missing": [
-    "2027-03-30",
-    "2027-04-16",
-    "2027-10-21",
-    "2027-10-22",
-    "2027-10-23",
-    "2027-10-28",
-    "2027-10-29",
-    "2027-10-30",
-    "2027-11-06",
-    "2027-11-15",
-    "2027-12-17",
-    "2027-12-18"
+    "2027-03-30"
    ],
    "extra": []
   },
   "protest-the-hero": {
    "url": "https://www.protestthehero.ca/",
    "checked": "2027-01-02",
-   "got": "robots no",
+   "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "psycroptic": {
    "url": "https://www.psycroptic.com/",
@@ -8596,172 +6430,18 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": " EUROPE/UK 2027 January 20 OBERHAUSEN, DE Kulttempel January 21 HAMBURG, DE Logo January 22 BERLIN, DE Hole44 January 23 LEIPZIG, DE Conne Island January 24 PRAGUE, CZ Futurum January 26 VIENNA, AT Viper Room January 27 MUNICH, DE Backstage January 28 LUCERNE, CH Sedel January 29 KARLSRUHE, DE Die S"
   },
   "revocation": {
-   "url": "https://www.revocationband.com/tour",
+   "url": "https://www.revocationband.com/",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-04-09",
-     "city": "",
-     "venue": "SCHLACHTHOF WIESBADEN",
-     "text": "APR. 9, 2027 WIESBADEN, GERMANY SCHLACHTHOF WIESBADEN TICKETS"
-    },
-    {
-     "d": "2027-04-10",
-     "city": "",
-     "venue": "JUNKYARD",
-     "text": "APR. 10, 2027 DORTMUND, GERMANY JUNKYARD TICKETS"
-    },
-    {
-     "d": "2027-04-11",
-     "city": "",
-     "venue": "LOGO",
-     "text": "APR. 11, 2027 HAMBURG, GERMANY LOGO TICKETS"
-    },
-    {
-     "d": "2027-04-12",
-     "city": "",
-     "venue": "MONUMENT 031",
-     "text": "APR. 12, 2027 GÖTEBORG, SWEDEN MONUMENT 031 TICKETS"
-    },
-    {
-     "d": "2027-04-13",
-     "city": "",
-     "venue": "JOHN DEE",
-     "text": "APR. 13, 2027 OSLO, NORWAY JOHN DEE TICKETS"
-    },
-    {
-     "d": "2027-04-14",
-     "city": "",
-     "venue": "VEGA",
-     "text": "APR. 14, 2027 KØBENHAVN, DENMARK VEGA TICKETS"
-    },
-    {
-     "d": "2027-04-16",
-     "city": "",
-     "venue": "SO36",
-     "text": "APR. 16, 2027 BERLIN, GERMANY SO36 TICKETS"
-    },
-    {
-     "d": "2027-04-17",
-     "city": "",
-     "venue": "KLUB RUDEBOY",
-     "text": "APR. 17, 2027 BIELSKO-BIALA, POLAND KLUB RUDEBOY TICKETS"
-    },
-    {
-     "d": "2027-04-18",
-     "city": "",
-     "venue": "FUTURUM MUSIC BAR",
-     "text": "APR. 18, 2027 PRAHA, CZECH REPUBLIC FUTURUM MUSIC BAR TICKETS"
-    },
-    {
-     "d": "2027-04-19",
-     "city": "",
-     "venue": "HIRSCH",
-     "text": "APR. 19, 2027 NURNBERG, GERMANY HIRSCH TICKETS"
-    },
-    {
-     "d": "2027-04-20",
-     "city": "",
-     "venue": "ARENA",
-     "text": "APR. 20, 2027 VIENNA, AUSTRIA ARENA TICKETS"
-    },
-    {
-     "d": "2027-04-21",
-     "city": "",
-     "venue": "HANSA 39",
-     "text": "APR. 21, 2027 MÜNCHEN, GERMANY HANSA 39 TICKETS"
-    },
-    {
-     "d": "2027-04-23",
-     "city": "",
-     "venue": "KIFF",
-     "text": "APR. 23, 2027 AARAU, SWITZERLAND KIFF TICKETS"
-    },
-    {
-     "d": "2027-04-24",
-     "city": "",
-     "venue": "LEGEND CLUB",
-     "text": "APR. 24, 2027 MILANO, ITALY LEGEND CLUB TICKETS"
-    },
-    {
-     "d": "2027-04-25",
-     "city": "",
-     "venue": "LA RAYONNE",
-     "text": "APR. 25, 2027 LYON, FRANCE LA RAYONNE TICKETS"
-    },
-    {
-     "d": "2027-04-26",
-     "city": "",
-     "venue": "REVOCATION + DEFEATED SANITY + GOROD + CARNOSUS (BARCELONA)",
-     "text": "APR. 26, 2027 BARCELONA, SPAIN REVOCATION + DEFEATED SANITY + GOROD + CARNOSUS (BARCELONA) TICKETS"
-    },
-    {
-     "d": "2027-04-27",
-     "city": "",
-     "venue": "REVOCATION + DEFEATED SANITY + GOROD + CARNOSUS (MADRID)",
-     "text": "APR. 27, 2027 VICÁLVARO, SPAIN REVOCATION + DEFEATED SANITY + GOROD + CARNOSUS (MADRID) TICKETS"
-    },
-    {
-     "d": "2027-04-29",
-     "city": "",
-     "venue": "LA MACHINE DU MOULIN ROUGE",
-     "text": "APR. 29, 2027 PARIS, FRANCE LA MACHINE DU MOULIN ROUGE TICKETS"
-    },
-    {
-     "d": "2027-04-30",
-     "city": "",
-     "venue": "BOOSTRAAT",
-     "text": "APR. 30, 2027 HASSELT, BELGIUM BOOSTRAAT TICKETS"
-    },
-    {
-     "d": "2027-05-01",
-     "city": "",
-     "venue": "MELKWEG",
-     "text": "MAY 1, 2027 AMSTERDAM, NETHERLANDS MELKWEG TICKETS"
-    },
-    {
-     "d": "2027-05-03",
-     "city": "",
-     "venue": "UNDERWORLD",
-     "text": "MAY 3, 2027 LONDON, UNITED KINGDOM UNDERWORLD TICKETS"
-    },
-    {
-     "d": "2027-05-04",
-     "city": "",
-     "venue": "SLAY",
-     "text": "MAY 4, 2027 GLASGOW, UNITED KINGDOM SLAY TICKETS"
-    },
-    {
-     "d": "2027-05-05",
-     "city": "",
-     "venue": "ACADEMY",
-     "text": "MAY 5, 2027 DUBLIN, IRELAND ACADEMY TICKETS"
-    },
-    {
-     "d": "2027-05-06",
-     "city": "",
-     "venue": "REBELLION",
-     "text": "MAY 6, 2027 MANCHESTER, UNITED KINGDOM REBELLION TICKETS"
-    },
-    {
-     "d": "2027-05-07",
-     "city": "",
-     "venue": "RESCUE ROOMS",
-     "text": "MAY 7, 2027 NOTTINGHAM, UNITED KINGDOM RESCUE ROOMS TICKETS"
-    },
-    {
-     "d": "2027-05-08",
-     "city": "",
-     "venue": "THE FLEECE",
-     "text": "MAY 8, 2027 BRISTOL, UNITED KINGDOM THE FLEECE TICKETS"
-    }
-   ],
+   "got": "unreadable",
+   "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "savage-lands": {
    "url": "https://savagelands.org",
@@ -8769,7 +6449,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "ngs together our core lineup and confirmed guest artists. Giving nature a louder voice and building a lasting legacy! STREAM THE MUSIC MAKE A DONATION JOIN US NEW SINGLE · OUT NOW Blind Architects THIS SONG CAN HELP SAVE FORESTS. Savage Lands' new single and its official music video. 100% of our mus"
   },
   "saxon": {
    "url": "https://www.saxon747.com/tourdates",
@@ -8777,7 +6458,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "R BIOGRAPHY DISCOGRAPHY MERCH & MUSIC CONTACT TOUR DATES 2026 Follow us on: © 2026 7 PM Management Ltd."
   },
   "sepultura": {
    "url": "https://www.sepultura.com.br",
@@ -8785,7 +6467,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "slaughter-to-prevail": {
    "url": "https://www.slaughtertoprevail.com/tour-dates",
@@ -8793,7 +6476,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "LIVE 🚨 Skip to Content SHOP VIP TOUR DATES CONTACT GRIZZLY TOUR DATES There are no upcoming tour dates. Cookie Preferences"
   },
   "slayer": {
    "url": "https://www.slayer.net/pages/live",
@@ -8801,7 +6485,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "LIVE DATES DISCOGRAPHY STORES Facebook Instagram YouTube X (Twitter) Log in Cart NO UPCOMING SHOWS Request a Show SLAYTANIC COLLECTIBLES STORE SLAYER MERCH STORE HOME Join Facebook Instagram YouTube X (Twitter) © 2027, SLAYER. ALL RIGHTS RESERVED. PRIVACY POLICY | TERMS OF SERVICE SIGN UP FOR UPDATE"
   },
   "slipknot": {
    "url": "https://slipknot1.com/",
@@ -8809,51 +6494,18 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "spiritbox": {
-   "url": "https://www.spiritbox.com/",
+   "url": "https://spiritbox.com/pages/tour",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-07-07",
-     "city": "",
-     "venue": "",
-     "text": "Mark your calendars! Spiritbox will be performing on 'Jimmy Kimmel Live!' next week on Monday July 7th. Tune in at 11:35/10:35...READ MORE | March 7, 2025 | Jason Mageau | Tsunami Sea Is Out Now | Spiritbox have released",
-     "no_year": true
-    },
-    {
-     "d": "2027-09-12",
-     "city": "",
-     "venue": "",
-     "text": "The NHL 26 soundtrack has been officially revealed and features \"Perfect Soul\" by Spiritbox NHL 26 drops September 12th and is...READ MORE | September 4, 2025 | Jason Mageau | Courtney LaPlante, Poppy and Amy Lee Team Up",
-     "no_year": true
-    },
-    {
-     "d": "2027-11-17",
-     "city": "",
-     "venue": "",
-     "text": "SpiritBlock Party Nov 17th | You are invited to the SpiritBlock party! We are collaborating with four local businesses across two blocks in Highland Park...READ MORE | November 8, 2024 | Jason Mageau | Spiritbox earn sec",
-     "no_year": true
-    },
-    {
-     "d": "2027-11-21",
-     "city": "",
-     "venue": "",
-     "text": "Spiritbox will support Metallica on November 21st at Mohegan Sun Arena in Uncasville, CT! Tickets on-sale Friday, April 10 at 10:00am...READ MORE | January 28, 2026 | Jason Mageau | Tsunmai Sea Europe and United Kingdom ",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-07-07",
-    "2027-09-12",
-    "2027-11-17",
-    "2027-11-21"
-   ],
-   "extra": [
-    "2027-07-10"
-   ]
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Tour Tour There are no upcoming events. Get notified when new events are announced in your area FOLLOW SPIRITBOX powered by seated Contact Us Shipping Policy Privacy Policy Refund Policy Terms of Service Instagram Facebook YouTube Twitter TikTok (function(global) { var ttdcm = new TTDCM(); ttdcm.ini",
+   "last_read": "2027-01-02"
   },
   "spiritworld": {
    "url": "https://spiritworldprophet.com/",
@@ -8861,15 +6513,17 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "IRT from $30.95 ARMAGEDDON STOMP SHIRT from $30.95 DEATHWESTERN 2026 SHIRT from $30.95 HELLDORADO 2026 SHIRT from $30.95 SLINGIN' LEAD SHIRT from $30.95 SHE DEMON LONGSLEEVE (GLOW IN THE DARK) from $49.95 SHE DEMON SHIRT (GLOW IN THE DARK) from $36.95 18X24 SCREEN PRINTED POSTER (GLOW IN THE DARK) $"
   },
   "symphony-x": {
-   "url": "https://www.symphonyx.com/site/tour/",
+   "url": "https://www.symphonyx.com",
    "checked": "2027-01-02",
-   "got": "unreadable",
+   "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "testament": {
    "url": "https://www.testamentlegions.com/",
@@ -8877,193 +6531,18 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": " ENTER WEBSITE HERE © 1999-2025 Testament Legions | Ms. A All rights reserved. "
   },
   "the-black-dahlia-murder": {
    "url": "https://www.tbdmofficial.com",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-01-14",
-     "city": "Frankfurt Am Main, Germany",
-     "venue": "Batschkapp",
-     "text": "Thu, JAN 14 Batschkapp Frankfurt Am Main, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-15",
-     "city": "Köln, Germany",
-     "venue": "Essigfabrik",
-     "text": "Fri, JAN 15 Essigfabrik Köln, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-16",
-     "city": "Bochum, Germany",
-     "venue": "Matrix Bochum",
-     "text": "Sat, JAN 16 Matrix Bochum Bochum, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-17",
-     "city": "Berlin, Germany",
-     "venue": "Columbia Theater",
-     "text": "Sun, JAN 17 Columbia Theater Berlin, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-18",
-     "city": "Hamburg, Germany",
-     "venue": "Gruenspan",
-     "text": "Mon, JAN 18 Gruenspan Hamburg, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-20",
-     "city": "Copenhagen, Denmark",
-     "venue": "Pumpehuset",
-     "text": "Wed, JAN 20 Pumpehuset Copenhagen, Denmark RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-21",
-     "city": "Stockholm, Sweden",
-     "venue": "Debaser Hornstulls Strand",
-     "text": "Thu, JAN 21 Debaser Hornstulls Strand Stockholm, Sweden RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-22",
-     "city": "Oslo, Norway",
-     "venue": "John Dee",
-     "text": "Fri, JAN 22 John Dee Oslo, Norway RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-23",
-     "city": "Göteborg, Sweden",
-     "venue": "Gothenburg Film Studios",
-     "text": "Sat, JAN 23 Gothenburg Film Studios Göteborg, Sweden RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-24",
-     "city": "Hannover, Germany",
-     "venue": "Faust - 60er Jahre Halle",
-     "text": "Sun, JAN 24 Faust - 60er Jahre Halle Hannover, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-25",
-     "city": "Praha, Czech Republic",
-     "venue": "Futurum Music Bar",
-     "text": "Mon, JAN 25 Futurum Music Bar Praha, Czech Republic RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-26",
-     "city": "Kraków, Poland",
-     "venue": "Klub Kwadrat",
-     "text": "Tue, JAN 26 Klub Kwadrat Kraków, Poland RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-29",
-     "city": "Vienna, Austria",
-     "venue": "Flex",
-     "text": "Fri, JAN 29 Flex Vienna, Austria RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-30",
-     "city": "Salzburg, Austria",
-     "venue": "Rockhouse-Bar",
-     "text": "Sat, JAN 30 Rockhouse-Bar Salzburg, Austria RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-01-31",
-     "city": "München, Germany",
-     "venue": "Backstage",
-     "text": "Sun, JAN 31 Backstage München, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-02",
-     "city": "Paris, France",
-     "venue": "Petit Bain",
-     "text": "Tue, FEB 2 Petit Bain Paris, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-03",
-     "city": "Wasquehal, France",
-     "venue": "THE BLACK LAB",
-     "text": "Wed, FEB 3 THE BLACK LAB Wasquehal, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-04",
-     "city": "London, United Kingdom",
-     "venue": "The Dome",
-     "text": "Thu, FEB 4 The Dome London, United Kingdom RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-05",
-     "city": "Tilburg, Netherlands",
-     "venue": "The Black Dahlia Murder 20 Years Of Nocturnal",
-     "text": "Fri, FEB 5 The Black Dahlia Murder 20 Years Of Nocturnal Tilburg, Netherlands RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-06",
-     "city": "Drachten, Netherlands",
-     "venue": "Drachten Deathfest 2027",
-     "text": "Sat, FEB 6 Drachten Deathfest 2027 Drachten, Netherlands RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-08",
-     "city": "Nantes, France",
-     "venue": "Le Ferrailleur",
-     "text": "Mon, FEB 8 Le Ferrailleur Nantes, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-12",
-     "city": "Audincourt, France",
-     "venue": "Le Moloco",
-     "text": "Fri, FEB 12 Le Moloco Audincourt, France RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-02-14",
-     "city": "Karlsruhe, Germany",
-     "venue": "Substage",
-     "text": "Sun, FEB 14 Substage Karlsruhe, Germany RSVP TICKETS",
-     "no_year": true
-    },
-    {
-     "d": "2027-05-13",
-     "city": "Columbus, OH",
-     "venue": "Sonic Temple Art & Music Festival 2027",
-     "text": "Thu, MAY 13 Sonic Temple Art & Music Festival 2027 Columbus, OH RSVP TICKETS",
-     "no_year": true
-    }
-   ],
-   "missing": [
-    "2027-05-13"
-   ],
-   "extra": [
-    "2027-01-27",
-    "2027-01-28",
-    "2027-02-09",
-    "2027-02-10",
-    "2027-02-11",
-    "2027-02-13"
-   ]
+   "got": "unreadable",
+   "shows": [],
+   "missing": [],
+   "extra": [],
+   "peek": "Please wait while your request is being verified...",
+   "last_read": "2027-01-02"
   },
   "the-halo-effect": {
    "url": "https://www.thehaloeffect.band/",
@@ -9281,18 +6760,7 @@
      "text": "Aug 20-22, 2027 | Pindelo dos Milagres, Portugal | Milagre Metaleiro Open Air | TICKETS | V I P"
     }
    ],
-   "missing": [
-    "2027-05-17",
-    "2027-05-25",
-    "2027-05-27",
-    "2027-05-28",
-    "2027-05-29",
-    "2027-05-31",
-    "2027-06-01",
-    "2027-06-03",
-    "2027-08-06",
-    "2027-08-20"
-   ],
+   "missing": [],
    "extra": []
   },
   "the-haunted": {
@@ -9301,72 +6769,18 @@
    "got": "robots no",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": ""
   },
   "trivium": {
-   "url": "https://www.trivium.org",
+   "url": "https://www.trivium.org/tour",
    "checked": "2027-01-02",
-   "got": "dates",
-   "shows": [
-    {
-     "d": "2027-03-29",
-     "city": "DUBLIN, IRELAND",
-     "venue": "3ARENA",
-     "text": "MON, MAR 29 3ARENA DUBLIN, IRELAND RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-03-31",
-     "city": "GLASGOW, UNITED KINGDOM",
-     "venue": "OVO HYDRO",
-     "text": "WED, MAR 31 OVO HYDRO GLASGOW, UNITED KINGDOM RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-02",
-     "city": "MANCHESTER, UNITED KINGDOM",
-     "venue": "CO-OP LIVE",
-     "text": "FRI, APR 2 CO-OP LIVE MANCHESTER, UNITED KINGDOM RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-03",
-     "city": "LONDON, UNITED KINGDOM",
-     "venue": "ALEXANDRA PALACE",
-     "text": "SAT, APR 3 ALEXANDRA PALACE LONDON, UNITED KINGDOM RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-04",
-     "city": "CARDIFF, UNITED KINGDOM",
-     "venue": "UTILITA ARENA CARDIFF",
-     "text": "SUN, APR 4 UTILITA ARENA CARDIFF CARDIFF, UNITED KINGDOM RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-06",
-     "city": "FOREST, BELGIUM",
-     "venue": "FOREST NATIONAL",
-     "text": "TUE, APR 6 FOREST NATIONAL FOREST, BELGIUM RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-07",
-     "city": "PARIS, FRANCE",
-     "venue": "ZENITH",
-     "text": "WED, APR 7 ZENITH PARIS, FRANCE RSVP TICKETS VIP",
-     "no_year": true
-    },
-    {
-     "d": "2027-04-09",
-     "city": "HAMBURG, GERMANY",
-     "venue": "SPORTHALLE",
-     "text": "FRI, APR 9 SPORTHALLE HAMBURG, GERMANY RSVP VIP TICKETS",
-     "no_year": true
-    }
-   ],
+   "got": "unreadable",
+   "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "TOUR TRIVIUMWORLD TOUR SIGN UP I WANT WARNER MUSIC GROUP TO SEND ME MARKETING MESSAGES ABOUT TRIVIUM. UNSUBSCRIBE AT ANY TIME. PLEASE READ OUR PRIVACY POLICY FOR MORE INFORMATION ABOUT HOW WE HANDLE YOUR PERSONAL INFORMATION, INCLUDING FOR MARKETING. BY PROVIDING MY PHONE NUMBER ABOVE, I AGREE THAT ",
+   "last_read": "2027-01-02"
   },
   "vader": {
    "url": "https://www.vader.pl/",
@@ -9374,7 +6788,8 @@
    "got": "unreadable",
    "shows": [],
    "missing": [],
-   "extra": []
+   "extra": [],
+   "peek": "Dom i ogród Lifestyle Moda Moto Praca Rodzina Tech Uroda Zakupy Zdrowie Dieta Sport SOBOTA, STYCZEŃ 2, 2027 STRONA GŁÓWNA O NAS REKLAMA KONTAKT Vader.pl DOM I OGRÓD LIFESTYLE MODA MOTO PRACA RODZINA TECH URODA ZAKUPY ZDROWIE Zobacz więcej Słuchaj Metalu Filmy filmowe Oglądaj filmy filmy Muzyka Słuch"
   },
   "vomitory": {
    "url": "https://www.vomitory.net",
@@ -9400,58 +6815,10 @@
      "text": "Mar 05-06, 2027 Bucharest Deathfest Bucharest, Romania Buy Now | Mar 8, 2027 TBA São Paulo, Brazil — on sale soon! | Mar 13, 2027 Züri Gmätzlets Vol. VI Zűrich, Switzerland Buy Now | Mar 17, 2027 TBA Mexico City, Mexico "
     },
     {
-     "d": "2027-03-08",
-     "city": "",
-     "venue": "",
-     "text": "Mar 8, 2027 TBA São Paulo, Brazil — on sale soon! | Mar 13, 2027 Züri Gmätzlets Vol. VI Zűrich, Switzerland Buy Now | Mar 17, 2027 TBA Mexico City, Mexico — on sale soon! | Mar 18, 2027 TBA Managua, Nicaragua — on sale s"
-    },
-    {
      "d": "2027-03-13",
      "city": "",
      "venue": "",
      "text": "Mar 13, 2027 Züri Gmätzlets Vol. VI Zűrich, Switzerland Buy Now | Mar 17, 2027 TBA Mexico City, Mexico — on sale soon! | Mar 18, 2027 TBA Managua, Nicaragua — on sale soon! | Mar 19, 2027 TBA Tegucigalpa, Honduras — on s"
-    },
-    {
-     "d": "2027-03-17",
-     "city": "",
-     "venue": "",
-     "text": "Mar 17, 2027 TBA Mexico City, Mexico — on sale soon! | Mar 18, 2027 TBA Managua, Nicaragua — on sale soon! | Mar 19, 2027 TBA Tegucigalpa, Honduras — on sale soon! | Mar 20, 2027 TBA Bogotá, Colombia — on sale soon! | Ma"
-    },
-    {
-     "d": "2027-03-18",
-     "city": "",
-     "venue": "",
-     "text": "Mar 18, 2027 TBA Managua, Nicaragua — on sale soon! | Mar 19, 2027 TBA Tegucigalpa, Honduras — on sale soon! | Mar 20, 2027 TBA Bogotá, Colombia — on sale soon! | Mar 21, 2027 TBA Cali, Colombia — on sale soon! | Mar 26,"
-    },
-    {
-     "d": "2027-03-19",
-     "city": "",
-     "venue": "",
-     "text": "Mar 19, 2027 TBA Tegucigalpa, Honduras — on sale soon! | Mar 20, 2027 TBA Bogotá, Colombia — on sale soon! | Mar 21, 2027 TBA Cali, Colombia — on sale soon! | Mar 26, 2027 TBA Santiago, Chile — on sale soon! | Mar 27, 20"
-    },
-    {
-     "d": "2027-03-20",
-     "city": "",
-     "venue": "",
-     "text": "Mar 20, 2027 TBA Bogotá, Colombia — on sale soon! | Mar 21, 2027 TBA Cali, Colombia — on sale soon! | Mar 26, 2027 TBA Santiago, Chile — on sale soon! | Mar 27, 2027 TBA Buenos Aires, Argentina — on sale soon! | May 28-2"
-    },
-    {
-     "d": "2027-03-21",
-     "city": "",
-     "venue": "",
-     "text": "Mar 21, 2027 TBA Cali, Colombia — on sale soon! | Mar 26, 2027 TBA Santiago, Chile — on sale soon! | Mar 27, 2027 TBA Buenos Aires, Argentina — on sale soon! | May 28-29, 2027 Boarstream Open Air Mulfingen, Germany Buy N"
-    },
-    {
-     "d": "2027-03-26",
-     "city": "",
-     "venue": "",
-     "text": "Mar 26, 2027 TBA Santiago, Chile — on sale soon! | Mar 27, 2027 TBA Buenos Aires, Argentina — on sale soon! | May 28-29, 2027 Boarstream Open Air Mulfingen, Germany Buy Now | Jun 5, 2027 Southhammer Metal Fest Cancello e"
-    },
-    {
-     "d": "2027-03-27",
-     "city": "",
-     "venue": "",
-     "text": "Mar 27, 2027 TBA Buenos Aires, Argentina — on sale soon! | May 28-29, 2027 Boarstream Open Air Mulfingen, Germany Buy Now | Jun 5, 2027 Southhammer Metal Fest Cancello ed Arnone, Italy Buy Now | Jul 03-04, 2027 South of "
     },
     {
      "d": "2027-04-10",
@@ -9494,7 +6861,16 @@
    "missing": [
     "2027-04-10"
    ],
-   "extra": []
+   "extra": [
+    "2027-03-08",
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-19",
+    "2027-03-20",
+    "2027-03-21",
+    "2027-03-26",
+    "2027-03-27"
+   ]
   },
   "we-came-as-romans": {
    "url": "https://www.iamdarkbloom.com",
@@ -9508,9 +6884,7 @@
      "text": "jan 22, 2027 - jan 27, 2027 emo's not dead cruise miami, fl - great stirrup cay, bahamas tickets"
     }
    ],
-   "missing": [
-    "2027-01-22"
-   ],
+   "missing": [],
    "extra": []
   },
   "whitechapel": {
@@ -9529,204 +6903,175 @@
      "d": "2027-01-23",
      "city": "",
      "venue": "",
-     "text": "JAN | 23, | 2027 | Batschkapp | Frankfurt Am Main, Germany",
-     "no_year": true
+     "text": "JAN | 23, | 2027 | Batschkapp | Frankfurt Am Main, Germany"
     },
     {
      "d": "2027-01-24",
      "city": "",
      "venue": "",
-     "text": "JAN | 24, | 2027 | Trix | Antwerpen, Belgium",
-     "no_year": true
+     "text": "JAN | 24, | 2027 | Trix | Antwerpen, Belgium"
     },
     {
      "d": "2027-01-26",
      "city": "",
      "venue": "",
-     "text": "JAN | 26, | 2027 | Olympia Theatre | Dublin, Ireland",
-     "no_year": true
+     "text": "JAN | 26, | 2027 | Olympia Theatre | Dublin, Ireland"
     },
     {
      "d": "2027-01-28",
      "city": "",
      "venue": "",
-     "text": "JAN | 28, | 2027 | SWG3 Galvanizers | Glasgow, United Kingdom",
-     "no_year": true
+     "text": "JAN | 28, | 2027 | SWG3 Galvanizers | Glasgow, United Kingdom"
     },
     {
      "d": "2027-01-29",
      "city": "",
      "venue": "",
-     "text": "JAN | 29, | 2027 | Electric Ballroom | Camden, United Kingdom",
-     "no_year": true
+     "text": "JAN | 29, | 2027 | Electric Ballroom | Camden, United Kingdom"
     },
     {
      "d": "2027-01-30",
      "city": "",
      "venue": "",
-     "text": "JAN | 30, | 2027 | O2 Ritz | Manchester, United Kingdom",
-     "no_year": true
+     "text": "JAN | 30, | 2027 | O2 Ritz | Manchester, United Kingdom"
     },
     {
      "d": "2027-01-31",
      "city": "",
      "venue": "",
-     "text": "JAN | 31, | 2027 | O2 Academy Bristol | Bristol, United Kingdom",
-     "no_year": true
+     "text": "JAN | 31, | 2027 | O2 Academy Bristol | Bristol, United Kingdom"
     },
     {
      "d": "2027-02-01",
      "city": "",
      "venue": "",
-     "text": "FEB | 1, | 2027 | XOYO Birmingham | Birmingham, United Kingdom",
-     "no_year": true
+     "text": "FEB | 1, | 2027 | XOYO Birmingham | Birmingham, United Kingdom"
     },
     {
      "d": "2027-02-03",
      "city": "",
      "venue": "",
-     "text": "FEB | 3, | 2027 | Trabendo | Paris, France",
-     "no_year": true
+     "text": "FEB | 3, | 2027 | Trabendo | Paris, France"
     },
     {
      "d": "2027-02-05",
      "city": "",
      "venue": "",
-     "text": "FEB | 5, | 2027 | Sala Lab/Wagon | Madrid, Spain",
-     "no_year": true
+     "text": "FEB | 5, | 2027 | Sala Lab/Wagon | Madrid, Spain"
     },
     {
      "d": "2027-02-06",
      "city": "",
      "venue": "",
-     "text": "FEB | 6, | 2027 | Razzmatazz 2 | Barcelona, Spain",
-     "no_year": true
+     "text": "FEB | 6, | 2027 | Razzmatazz 2 | Barcelona, Spain"
     },
     {
      "d": "2027-02-07",
      "city": "",
      "venue": "",
-     "text": "FEB | 7, | 2027 | La Rayonne | Villeurbanne, France",
-     "no_year": true
+     "text": "FEB | 7, | 2027 | La Rayonne | Villeurbanne, France"
     },
     {
      "d": "2027-02-09",
      "city": "",
      "venue": "",
-     "text": "FEB | 9, | 2027 | Magazzini Generali | Milan, Italy",
-     "no_year": true
+     "text": "FEB | 9, | 2027 | Magazzini Generali | Milan, Italy"
     },
     {
      "d": "2027-02-10",
      "city": "",
      "venue": "",
-     "text": "FEB | 10, | 2027 | Z7 Konzertfabrik | Pratteln, Switzerland",
-     "no_year": true
+     "text": "FEB | 10, | 2027 | Z7 Konzertfabrik | Pratteln, Switzerland"
     },
     {
      "d": "2027-02-12",
      "city": "",
      "venue": "",
-     "text": "FEB | 12, | 2027 | Live Music Hall | Köln, Germany",
-     "no_year": true
+     "text": "FEB | 12, | 2027 | Live Music Hall | Köln, Germany"
     },
     {
      "d": "2027-02-13",
      "city": "",
      "venue": "",
-     "text": "FEB | 13, | 2027 | Grosse Freiheit 36 | Hamburg, Germany",
-     "no_year": true
+     "text": "FEB | 13, | 2027 | Grosse Freiheit 36 | Hamburg, Germany"
     },
     {
      "d": "2027-02-14",
      "city": "",
      "venue": "",
-     "text": "FEB | 14, | 2027 | Tivoli Vredenburg - Ronda | Utrecht, Netherlands",
-     "no_year": true
+     "text": "FEB | 14, | 2027 | Tivoli Vredenburg - Ronda | Utrecht, Netherlands"
     },
     {
      "d": "2027-02-16",
      "city": "",
      "venue": "",
-     "text": "FEB | 16, | 2027 | ROXY Prague | Prague, Czech Republic",
-     "no_year": true
+     "text": "FEB | 16, | 2027 | ROXY Prague | Prague, Czech Republic"
     },
     {
      "d": "2027-02-17",
      "city": "",
      "venue": "",
-     "text": "FEB | 17, | 2027 | Arena | Vienna, Austria",
-     "no_year": true
+     "text": "FEB | 17, | 2027 | Arena | Vienna, Austria"
     },
     {
      "d": "2027-02-19",
      "city": "",
      "venue": "",
-     "text": "FEB | 19, | 2027 | Backstage | München, Germany",
-     "no_year": true
+     "text": "FEB | 19, | 2027 | Backstage | München, Germany"
     },
     {
      "d": "2027-02-20",
      "city": "",
      "venue": "",
-     "text": "FEB | 20, | 2027 | Metropol | Berlin, Germany",
-     "no_year": true
+     "text": "FEB | 20, | 2027 | Metropol | Berlin, Germany"
     },
     {
      "d": "2027-02-21",
      "city": "",
      "venue": "",
-     "text": "FEB | 21, | 2027 | Amager Bio | København, Denmark",
-     "no_year": true
+     "text": "FEB | 21, | 2027 | Amager Bio | København, Denmark"
     },
     {
      "d": "2027-02-23",
      "city": "",
      "venue": "",
-     "text": "FEB | 23, | 2027 | Rockefeller Oslo | Oslo, Norway",
-     "no_year": true
+     "text": "FEB | 23, | 2027 | Rockefeller Oslo | Oslo, Norway"
     },
     {
      "d": "2027-02-24",
      "city": "",
      "venue": "",
-     "text": "FEB | 24, | 2027 | Fallan | Stockholm, Sweden",
-     "no_year": true
+     "text": "FEB | 24, | 2027 | Fallan | Stockholm, Sweden"
     },
     {
      "d": "2027-02-26",
      "city": "",
      "venue": "",
-     "text": "FEB | 26, | 2027 | Tampereen tavara-asema | Tampere, Finland",
-     "no_year": true
+     "text": "FEB | 26, | 2027 | Tampereen tavara-asema | Tampere, Finland"
     },
     {
      "d": "2027-02-27",
      "city": "",
      "venue": "",
-     "text": "FEB | 27, | 2027 | Kulttuuritalo | Helsinki, Finland",
-     "no_year": true
+     "text": "FEB | 27, | 2027 | Kulttuuritalo | Helsinki, Finland"
     },
     {
      "d": "2027-02-28",
      "city": "",
      "venue": "",
-     "text": "FEB | 28, | 2027 | Helitehas | Tallinn, Estonia",
-     "no_year": true
+     "text": "FEB | 28, | 2027 | Helitehas | Tallinn, Estonia"
     },
     {
      "d": "2027-03-01",
      "city": "",
      "venue": "",
-     "text": "MAR | 1, | 2027 | SPELET CONCERT HALL | Rīga, Latvia",
-     "no_year": true
+     "text": "MAR | 1, | 2027 | SPELET CONCERT HALL | Rīga, Latvia"
     },
     {
      "d": "2027-03-02",
      "city": "",
      "venue": "",
-     "text": "MAR | 2, | 2027 | Progresja | Warsaw, Poland",
-     "no_year": true
+     "text": "MAR | 2, | 2027 | Progresja | Warsaw, Poland"
     }
    ],
    "missing": [],
