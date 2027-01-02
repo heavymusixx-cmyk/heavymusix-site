@@ -438,7 +438,13 @@
    "channel": "email",
    "to": "curtis@csquared.info",
    "date": "2026-12-13",
-   "note": "Found in sent mail Dec 21: 'Unburier has a page on HeavyMusix' went out Dec 13. Already contacted."
+   "note": "Found in sent mail Dec 21: 'Unburier has a page on HeavyMusix' went out Dec 13. Already contacted.",
+   "band_contact": {
+    "email": "info@unburierband.com",
+    "source": "https://www.unburierband.com/ (shown as Booking; the link behind it still opens an old agent's address, so type it in)",
+    "checked": "2027-01-02",
+    "do_not_send": "Heavy decides first; no robot writes to this band"
+   }
   },
   {
    "band": "Enthronement",
