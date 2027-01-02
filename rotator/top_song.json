@@ -3,6 +3,14 @@
  "used": [
   {
    "date": "2027-01-01",
+   "v": "V-P3eeROD1o",
+   "key": "enthronement",
+   "band": "Enthronement",
+   "song": "Lilith",
+   "why": "Heavy's pick: a new band on the radio"
+  },
+  {
+   "date": "2027-01-01",
    "v": "RTOd_ivYqg0",
    "key": "machinehead",
    "band": "Machine Head",
@@ -10,11 +18,5 @@
    "why": "87 plays on SiriusXM Liquid Metal"
   }
  ],
- "next": [
-  {
-   "v": "V-P3eeROD1o",
-   "why": "Heavy's pick: a new band on the radio",
-   "heavy": true
-  }
- ]
+ "next": []
 }
