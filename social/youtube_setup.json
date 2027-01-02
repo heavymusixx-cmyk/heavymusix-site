@@ -1,134 +1,128 @@
 {
- "run_utc": "2026-12-26 14:05",
+ "run_utc": "2027-01-02 14:24",
  "apply": true,
  "done": [
   "24/7 playlist already set",
-  "channel description and keywords set",
-  "Fresh Adds filled with 20 songs",
-  "review playlist renamed: PRIVATE: Heavy's Review (New Songs)"
+  "channel already set",
+  "review playlist already labeled private"
  ],
- "errors": [],
+ "errors": [
+  "Fresh Adds: <HttpError 409 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned \"The operation was aborted.\". Details: \"[{'domain': 'youtube.CoreErrorDomain', 're"
+ ],
  "made_for_kids": false,
  "self_declared_made_for_kids": false,
  "country": "US",
  "fresh_songs": [
-  "Iwv6EjuX0Hs",
-  "u0ZMp3zDIzo",
-  "ZB_dFledL_M",
-  "tn4QjKcik8U",
-  "ysmRIgM9sko",
-  "33BfWrTpknk",
-  "FbA6OJDiaGU",
-  "YtWCjE6O7Z4",
-  "nW88iB8IPCs",
-  "SQytE1Z7KTw",
-  "45r5jM_gWDc",
-  "LwKt27NdrRk",
-  "prWkwH-exz4",
-  "GRILQcq4DZg",
-  "OqdCnNUrKjY",
-  "_GqxPfxObrc",
-  "ECOE4Hf3iJo",
-  "jTT25PTu064",
-  "y5D7ruAX63c",
-  "VOeSVH1k70s"
+  "V-P3eeROD1o",
+  "-EDk8Cr14GI",
+  "nlpoba7jXDc",
+  "HSkz81HdaF8",
+  "B_HSa1dEL9s",
+  "3h77SBkJOI8",
+  "FOi3fPIqwo8",
+  "An_h_uLHMNo",
+  "-tHr7CegdTs",
+  "63cpRu2QnRY",
+  "JeV-YKNg-7E",
+  "uBWV-M_z5Cc",
+  "dh_wb3-w7ew",
+  "Uv_J8Nevn4U",
+  "fk7-At6DFvo",
+  "h5DGPAMpvY8",
+  "6VnsHVftu9o",
+  "QbMwucTbSpI",
+  "ZA0x4mpsSgU",
+  "swiLoml6jL4"
  ],
- "fresh_playlist": "https://music.youtube.com/playlist?list=PLPuSDtpj-iEY",
- "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
- "home_page": {
-  "done": [
-   "channel description updated"
-  ],
-  "errors": [],
-  "home_before": [
-   [
-    "multipleplaylists",
-    0,
-    "\u25b6 Listen now: free metal radio, 24/7",
-    [
-     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
-     "PLPuSDtpj-iEY"
-    ]
-   ],
-   [
-    "recentuploads",
-    1,
-    "",
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    2,
-    "",
-    []
-   ],
-   [
-    "completedevents",
-    3,
-    "",
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    4,
-    "",
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    5,
-    "",
-    []
-   ]
-  ],
-  "home_playlists": [
+ "home_before": [
+  [
+   "multipleplaylists",
+   0,
+   "\u25b6 Listen now: free metal radio, 24/7",
    [
     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
-    "HeavyMusix Radio: Metal 24/7, Worldwide",
-    "public",
-    1092
-   ],
-   [
-    "PLPuSDtpj-iEY",
-    "HeavyMusix Radio: Fresh Adds",
-    "public",
-    20
+    "PLPuSDtpj-iEY"
    ]
   ],
-  "home_after": [
-   [
-    "multipleplaylists",
-    0,
-    [
-     "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
-     "PLPuSDtpj-iEY"
-    ]
-   ],
-   [
-    "recentuploads",
-    1,
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    2,
-    []
-   ],
-   [
-    "completedevents",
-    3,
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    4,
-    []
-   ],
-   [
-    "channelsectiontypeundefined",
-    5,
-    []
-   ]
+  [
+   "recentuploads",
+   1,
+   "",
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   2,
+   "",
+   []
+  ],
+  [
+   "completedevents",
+   3,
+   "",
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   4,
+   "",
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   5,
+   "",
+   []
   ]
- }
+ ],
+ "home_playlists": [
+  [
+   "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+   "HeavyMusix Radio: 24/7 Metal Playlist",
+   "public",
+   1480
+  ],
+  [
+   "PLPuSDtpj-iEY",
+   "HeavyMusix Radio: Fresh Adds",
+   "public",
+   1
+  ]
+ ],
+ "home_after": [
+  [
+   "multipleplaylists",
+   0,
+   [
+    "PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M",
+    "PLPuSDtpj-iEY"
+   ]
+  ],
+  [
+   "recentuploads",
+   1,
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   2,
+   []
+  ],
+  [
+   "completedevents",
+   3,
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   4,
+   []
+  ],
+  [
+   "channelsectiontypeundefined",
+   5,
+   []
+  ]
+ ],
+ "main_playlist": "https://music.youtube.com/playlist?list=PLcJENP7Pnf5xXQk-R_SlBiDXeaSlSSJ6M"
 }
