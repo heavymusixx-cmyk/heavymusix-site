@@ -59819,13 +59819,48 @@
  },
  "enthronement": {
   "name": "Enthronement",
-  "city": "",
-  "region": "",
-  "country": "",
+  "city": "Houston",
+  "region": "Texas",
+  "country": "USA",
   "genre": "",
   "unsigned": false,
   "links": {},
-  "bio": "",
-  "songs": 7
+  "bio": "Enthronement are five friends from Houston, Texas, who switch from soaring clean vocals to full-throated screams in a heartbeat. Singer Sarah Peterson and guitarist Alex started out writing post-hardcore before going heavier, and the band came out swinging in December 2024 with the single 'Crows'. Their debut EP, A World Not Made For Us, followed in January 2025 with 'Lilith', 'Wraith', 'The Mirror' and 'Cord Cutting'. 'Demiurge' and 'Siren' kept the pressure on, and October 2026 brought The False God EP and its battle cry, 'War Goddess'. The songs turn hurt and anger into something you can scream along to.",
+  "songs": 7,
+  "albums": [
+   {
+    "t": "A World Not Made For Us (EP)",
+    "y": 2025,
+    "rd": "2025-01-28",
+    "top": true,
+    "m_tried": "2027-01-01"
+   },
+   {
+    "t": "The False God (EP)",
+    "y": 2026,
+    "rd": "2026-10-09",
+    "m_tried": "2027-01-01"
+   }
+  ],
+  "tour": [
+   {
+    "d": "2027-03-08",
+    "city": "Houston, TX",
+    "venue": "Scout Bar",
+    "src": [
+     "https://scoutbar.com/calendar/"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-01",
+  "official": "https://www.enthronementtx.com",
+  "official_ok": true,
+  "ig": "enthronementtx",
+  "ig_ok": true,
+  "ig_src": [
+   "https://linktr.ee/Enthronementtx",
+   "https://www.instagram.com/enthronementtx/"
+  ],
+  "country_checked": "2027-01-01"
  }
 }

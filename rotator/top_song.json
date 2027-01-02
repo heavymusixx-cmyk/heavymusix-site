@@ -1,5 +1,5 @@
 {
- "_about": "Which song opened HeavyMusix Radio each day (rotator/top_song.py). 'next': a song blowing up right now, {\"v\",\"why\"}, already on the radio with lyrics ok; it goes first.",
+ "_about": "Which song opened HeavyMusix Radio each day (rotator/top_song.py). 'next': a song blowing up right now, {\"v\",\"why\"}, already on the radio with lyrics ok; it goes first. 'heavy': true = Heavy asked for this song by name: it goes up now, even if today's starter is already up.",
  "used": [
   {
    "date": "2027-01-01",
@@ -10,5 +10,11 @@
    "why": "87 plays on SiriusXM Liquid Metal"
   }
  ],
- "next": []
+ "next": [
+  {
+   "v": "V-P3eeROD1o",
+   "why": "Heavy's pick: a new band on the radio",
+   "heavy": true
+  }
+ ]
 }

@@ -6,6 +6,7 @@ back can see the playlist is always new and fresh"). Since Dec 22, 2026 a famous
 whenever a famous song was already on top, so Megadeth stayed there for days.
 
 How today's song is picked, first one that fits wins (nothing is ever added or removed, only moved):
+  0. "next" with "heavy": true: a song Heavy named himself; it goes up right away, even on a day that already has a starter
   1. "next" in top_song.json: a song that is blowing up right now, put there by the growth task (video id, already on the radio)
   2. what metal radio plays most right now (SiriusXM Liquid Metal, scout_feed.json, refreshed every morning), well-known bands only
   3. the all-time classics in OPENERS
@@ -135,7 +136,13 @@ def main():
     print("On top now:", playable[0].artist, "-", playable[0].title)
     checked = _json(os.path.join(ROOT, "show", "lyrics_checked.json"), {}).get("songs", {})
     ok = {v for v, x in checked.items() if x.get("verdict") in ("ok", "heavy_keep")} or None
-    s, why = choose(playable, today, log, candidates(log, _json(os.path.join(HERE, "scout_feed.json"), {}), _json(os.path.join(ROOT, "show", "catalog.json"), [])), ok)
+    named = next((x for x in log.get("next", []) if x.get("heavy") and (ok is None or x.get("v") in ok)), None)   # Heavy's own order (Jan 1, 2027: "get a song up there on the top")
+    s, why = next(((p, named.get("why", "Heavy's pick")) for p in playable if named and p.video_id == named["v"]), (None, None))
+    if s and playable[0].video_id == s.video_id:
+        print("Already on top:", s.artist, "-", s.title)
+        return
+    if not s:
+        s, why = choose(playable, today, log, candidates(log, _json(os.path.join(HERE, "scout_feed.json"), {}), _json(os.path.join(ROOT, "show", "catalog.json"), [])), ok)
     if not s:
         print("No change:", why)
         return
