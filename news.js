@@ -6,6 +6,18 @@
 */
 var NEWS = [
   {
+    date: "2027-01-02",
+    tag: "News",
+    title: "Mastodon's Troy Sanders says merch, not streaming, pays the band's bills: \"the album became the flyer\"",
+    text: [
+      "Mastodon bassist and singer Troy Sanders has laid out how one of metal's biggest bands really makes a living. Speaking on The Bob Lefsetz Podcast, he said the bulk of the band's income now comes from the merch table, not from record or ticket sales, and that streaming pays so little it would not cover the members' mortgages or car payments.",
+      "The way he sees it, an album now works mostly as advertising: it became \"the flyer\" that brings fans out to the shows, where the shirts get sold. He said it took about a decade after the band started in Atlanta in 2000, around the time of 2009's \"Crack the Skye\", before the members could afford modest homes. For years they split songwriting, merch and show money four ways; \"Marrow Deep\" is the first album with credits based on who wrote each part.",
+      "Sanders also said the band's recent six-week US headline run was its biggest yet, with 3,000 to 4,000 fans a night in several big cities, and that the crowd now runs from kids to grandparents. Mastodon take \"Marrow Deep\" across the UK and Europe from March 14.",
+      "The lesson for every band, big or small: the merch table is the business. And for fans, buying a shirt at the show is still the most direct way to keep a band on the road.",
+      "Source: Consequence, Lambgoat, Blabbermouth"
+    ]
+  },
+  {
     date: "2027-01-01",
     tag: "News",
     title: "Burning Witches name British singer Kim Jennett as their new voice, with more news promised for January",

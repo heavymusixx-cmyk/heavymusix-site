@@ -304,5 +304,11 @@ var HISTORY = {
     {year: 1983, type: "Album", text: "Belgian band Acid release their self-titled debut album, one of the first bands on mainland Europe to pick up the New Wave of British Heavy Metal sound.", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"},
     {year: 1985, type: "Album", text: "New York's Thrasher release their first album, \"Burning At The Speed Of Light\".", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"},
     {year: 1992, type: "Album", text: "Therion release their second album, \"Beyond Sanctorum\", recorded as a trio after their bassist left before the sessions.", band: "", source: "This Day In Metal, I Love Heavy Metal Radio"}
+  ],
+  "01-03": [
+    {year: 1954, type: "Born", text: "Ross \"The Boss\" Friedman is born in the Bronx, New York. He co-founded The Dictators in 1973 and Manowar in 1980, and played on Manowar's classic early albums. He died in March 2026 at 72.", band: "", source: "Wikipedia, Metal Shop Radio"},
+    {year: 1959, type: "Born", text: "Tracy G (Tracy Grijalva) is born in Whittier, California. He played guitar for Dio on \"Strange Highways\" (1993), \"Angry Machines\" (1996) and the live album \"Inferno: Last in Live\".", band: "dio", source: "Wikipedia, Metal Shop Radio"},
+    {year: 1985, type: "Event", text: "Iron Maiden pick up their \"World Slavery Tour\" again after the holiday break at Cincinnati Gardens in Ohio, with Twisted Sister opening.", band: "iron-maiden", source: "Wikipedia, Metal Shop Radio"},
+    {year: 1986, type: "Event", text: "W.A.S.P. open for KISS at Freedom Hall Civic Center in Johnson City, Tennessee, on KISS's \"Asylum\" tour.", band: "", source: "Wikipedia, Metal Shop Radio"}
   ]
 };
