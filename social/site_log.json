@@ -1,6 +1,19 @@
 [
  {
   "date": "2027-01-01",
+  "by": "Auditor (11:26 PM)",
+  "changed": [
+   "show/bands.json: src added to 3 festival days that named a day after the first with no source: Korn Sonic Temple Sun May 16 (Blabbermouth day-by-day lineup + Loudwire), Five Finger Death Punch ARTmania Jul 24 and Wacken Jul 31 (Blabbermouth tour announcement + The Music Universe).",
+   "scripts/health_check.py 9e1c: skips block-list bands (rotator/not_here.json) in the festival-day note; they get no page, so Mercyful Fate's Bloodstock date was noise.",
+   "CLAUDE.md Listings: a run without a browser still works places that take an emailed listing request; form-only places stay 'next' and never count (Jan 1 worked 0 places).",
+   "social/growth_playbook.md: one line on the AIR Media-Tech 18,000-channel Shorts finding."
+  ],
+  "why": "Auditor: all 37 recurring tasks succeeded; no GitHub robot failed in 24h (only superseded Pages deploys cancelled). Build, radio test and side test clean; home and a new band page look right at 390 and 1280. Bounces (Anger Music Group, Metal Nation) were already logged. Still open for their owners: 3 places owed (daily growth task), festival_queue empty because every festival with a page was tried (world-shows task adds new ones).",
+  "touches": "Festival day lines on 2 band pages; one health check note. Turned down: moving the 3 dates to each festival's first day, since two sources name the real day.",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2027-01-01",
   "by": "Morning robot check",
   "changed": [
    "social/queue.json: Metallica story 'Who put them on a record first?' moved from Jan 7 evening to Jan 11 midday (a plain promo slot)."

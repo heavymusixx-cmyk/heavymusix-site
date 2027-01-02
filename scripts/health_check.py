@@ -676,7 +676,11 @@ try:
     _bj = json.load(open("show/bands.json", encoding="utf-8"))
     _today = now.date().isoformat()
     _out, _nosrc = [], []
+    # Block-list bands (rotator/not_here.json) get no page, so their dates show nowhere: skip them (auditor, Jan 2, 2027).
+    _blocked = {str(x).lower() for x in json.load(open("rotator/not_here.json", encoding="utf-8")).get("bands", [])}
     for _k, _v in _bj.items():
+        if str(_v.get("name", "")).lower() in _blocked:
+            continue
         for _t in _v.get("tour") or []:
             _ven, _d = _t.get("venue", ""), _t.get("d", "")
             if _d < _today:
