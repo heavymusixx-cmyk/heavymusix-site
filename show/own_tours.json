@@ -7770,13 +7770,151 @@
   "psycroptic": {
    "url": "https://www.psycroptic.com/",
    "checked": "2027-01-02",
-   "got": "unreadable",
-   "shows": [],
+   "got": "dates",
+   "shows": [
+    {
+     "d": "2027-01-20",
+     "city": "",
+     "venue": "",
+     "text": "January 20 OBERHAUSEN, DE Kulttempel | January 21 HAMBURG, DE Logo | January 22 BERLIN, DE Hole44 | January 23 LEIPZIG, DE Conne Island | January 24 PRAGUE, CZ Futurum"
+    },
+    {
+     "d": "2027-01-21",
+     "city": "",
+     "venue": "",
+     "text": "January 21 HAMBURG, DE Logo | January 22 BERLIN, DE Hole44 | January 23 LEIPZIG, DE Conne Island | January 24 PRAGUE, CZ Futurum | January 26 VIENNA, AT Viper Room"
+    },
+    {
+     "d": "2027-01-22",
+     "city": "",
+     "venue": "",
+     "text": "January 22 BERLIN, DE Hole44 | January 23 LEIPZIG, DE Conne Island | January 24 PRAGUE, CZ Futurum | January 26 VIENNA, AT Viper Room | January 27 MUNICH, DE Backstage"
+    },
+    {
+     "d": "2027-01-23",
+     "city": "",
+     "venue": "",
+     "text": "January 23 LEIPZIG, DE Conne Island | January 24 PRAGUE, CZ Futurum | January 26 VIENNA, AT Viper Room | January 27 MUNICH, DE Backstage | January 28 LUCERNE, CH Sedel"
+    },
+    {
+     "d": "2027-01-24",
+     "city": "",
+     "venue": "",
+     "text": "January 24 PRAGUE, CZ Futurum | January 26 VIENNA, AT Viper Room | January 27 MUNICH, DE Backstage | January 28 LUCERNE, CH Sedel | January 29 KARLSRUHE, DE Die Stadtmitte"
+    },
+    {
+     "d": "2027-01-26",
+     "city": "",
+     "venue": "",
+     "text": "January 26 VIENNA, AT Viper Room | January 27 MUNICH, DE Backstage | January 28 LUCERNE, CH Sedel | January 29 KARLSRUHE, DE Die Stadtmitte | January 30 ROTTERDAM, NL Baroeg"
+    },
+    {
+     "d": "2027-01-27",
+     "city": "",
+     "venue": "",
+     "text": "January 27 MUNICH, DE Backstage | January 28 LUCERNE, CH Sedel | January 29 KARLSRUHE, DE Die Stadtmitte | January 30 ROTTERDAM, NL Baroeg | January 31 ANTWERP, BE Zappa"
+    },
+    {
+     "d": "2027-01-28",
+     "city": "",
+     "venue": "",
+     "text": "January 28 LUCERNE, CH Sedel | January 29 KARLSRUHE, DE Die Stadtmitte | January 30 ROTTERDAM, NL Baroeg | January 31 ANTWERP, BE Zappa | February 01 PARIS, FR Backstage By The Mill"
+    },
+    {
+     "d": "2027-01-29",
+     "city": "",
+     "venue": "",
+     "text": "January 29 KARLSRUHE, DE Die Stadtmitte | January 30 ROTTERDAM, NL Baroeg | January 31 ANTWERP, BE Zappa | February 01 PARIS, FR Backstage By The Mill | February 03 EXETER, UK Phoenix"
+    },
+    {
+     "d": "2027-01-30",
+     "city": "",
+     "venue": "",
+     "text": "January 30 ROTTERDAM, NL Baroeg | January 31 ANTWERP, BE Zappa | February 01 PARIS, FR Backstage By The Mill | February 03 EXETER, UK Phoenix | February 04 BRISTOL, UK The Fleece"
+    },
+    {
+     "d": "2027-01-31",
+     "city": "",
+     "venue": "",
+     "text": "January 31 ANTWERP, BE Zappa | February 01 PARIS, FR Backstage By The Mill | February 03 EXETER, UK Phoenix | February 04 BRISTOL, UK The Fleece | February 05 SOUTHAMPTON, UK Papillon"
+    },
+    {
+     "d": "2027-02-01",
+     "city": "",
+     "venue": "",
+     "text": "February 01 PARIS, FR Backstage By The Mill | February 03 EXETER, UK Phoenix | February 04 BRISTOL, UK The Fleece | February 05 SOUTHAMPTON, UK Papillon | February 06 MANCHESTER, UK Rebellion"
+    },
+    {
+     "d": "2027-02-03",
+     "city": "",
+     "venue": "",
+     "text": "February 03 EXETER, UK Phoenix | February 04 BRISTOL, UK The Fleece | February 05 SOUTHAMPTON, UK Papillon | February 06 MANCHESTER, UK Rebellion | February 07 GLASGOW, UK Slay"
+    },
+    {
+     "d": "2027-02-04",
+     "city": "",
+     "venue": "",
+     "text": "February 04 BRISTOL, UK The Fleece | February 05 SOUTHAMPTON, UK Papillon | February 06 MANCHESTER, UK Rebellion | February 07 GLASGOW, UK Slay | February 08 NEWCASTLE, UK Anarchy Brew"
+    },
+    {
+     "d": "2027-02-05",
+     "city": "",
+     "venue": "",
+     "text": "February 05 SOUTHAMPTON, UK Papillon | February 06 MANCHESTER, UK Rebellion | February 07 GLASGOW, UK Slay | February 08 NEWCASTLE, UK Anarchy Brew | February 10 LEEDS, UK The Key Club"
+    },
+    {
+     "d": "2027-02-06",
+     "city": "",
+     "venue": "",
+     "text": "February 06 MANCHESTER, UK Rebellion | February 07 GLASGOW, UK Slay | February 08 NEWCASTLE, UK Anarchy Brew | February 10 LEEDS, UK The Key Club | February 11 NOTTINGHAM, UK Rescue Rooms"
+    },
+    {
+     "d": "2027-02-07",
+     "city": "",
+     "venue": "",
+     "text": "February 07 GLASGOW, UK Slay | February 08 NEWCASTLE, UK Anarchy Brew | February 10 LEEDS, UK The Key Club | February 11 NOTTINGHAM, UK Rescue Rooms | February 12 NORWICH, UK The Adrian Flux Waterfront"
+    },
+    {
+     "d": "2027-02-08",
+     "city": "",
+     "venue": "",
+     "text": "February 08 NEWCASTLE, UK Anarchy Brew | February 10 LEEDS, UK The Key Club | February 11 NOTTINGHAM, UK Rescue Rooms | February 12 NORWICH, UK The Adrian Flux Waterfront | February 13 CAMBRIDGE, UK Mash"
+    },
+    {
+     "d": "2027-02-10",
+     "city": "",
+     "venue": "",
+     "text": "February 10 LEEDS, UK The Key Club | February 11 NOTTINGHAM, UK Rescue Rooms | February 12 NORWICH, UK The Adrian Flux Waterfront | February 13 CAMBRIDGE, UK Mash | February 14 LONDON, UK The Underworld"
+    },
+    {
+     "d": "2027-02-11",
+     "city": "",
+     "venue": "",
+     "text": "February 11 NOTTINGHAM, UK Rescue Rooms | February 12 NORWICH, UK The Adrian Flux Waterfront | February 13 CAMBRIDGE, UK Mash | February 14 LONDON, UK The Underworld | © Psycroptic 2026"
+    },
+    {
+     "d": "2027-02-12",
+     "city": "",
+     "venue": "",
+     "text": "February 12 NORWICH, UK The Adrian Flux Waterfront | February 13 CAMBRIDGE, UK Mash | February 14 LONDON, UK The Underworld | © Psycroptic 2026"
+    },
+    {
+     "d": "2027-02-13",
+     "city": "",
+     "venue": "",
+     "text": "February 13 CAMBRIDGE, UK Mash | February 14 LONDON, UK The Underworld | © Psycroptic 2026"
+    },
+    {
+     "d": "2027-02-14",
+     "city": "",
+     "venue": "",
+     "text": "February 14 LONDON, UK The Underworld | © Psycroptic 2026"
+    }
+   ],
    "missing": [],
    "extra": [],
-   "peek": " EUROPE/UK 2027 January 20 OBERHAUSEN, DE Kulttempel January 21 HAMBURG, DE Logo January 22 BERLIN, DE Hole44 January 23 LEIPZIG, DE Conne Island January 24 PRAGUE, CZ Futurum January 26 VIENNA, AT Viper Room January 27 MUNICH, DE Backstage January 28 LUCERNE, CH Sedel January 29 KARLSRUHE, DE Die Stadtmitte January 30 ROTTERDAM, NL Baroeg January 31 ANTWERP, BE Zappa February 01 PARIS, FR Backstage By The Mill February 03 EXETER, UK Phoenix February 04 BRISTOL, UK The Fleece February 05 SOUTHAMPTON, UK Papillon February 06 MANCHESTER, UK Rebellion February 07 GLASGOW, UK Slay February 08 NEWC",
    "tried": "2027-01-02",
-   "last_try": "unreadable"
+   "last_try": "dates"
   },
   "revocation": {
    "url": "https://www.revocationband.com/tour",
