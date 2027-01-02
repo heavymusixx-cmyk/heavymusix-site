@@ -65,6 +65,9 @@ def covered(band, key, name, d, fest):
 
 
 def main():
+    print("ORDERS FOR THE BAND PAGES TASK (these win over older numbers in its own prompt, Jan 2, 2027): no 40-date limit, put in "
+          "every date; read the band's own tour page first, then its label, then the venue; clear every MISSING and OWN SITE GAP line "
+          "this run; then work OWN SITE TO DO, soonest show first, 25 a run, and write \"tour_own\" each time.")
     today = datetime.date.today()
     bands = json.load(open(os.path.join(ROOT, "show/bands.json"), encoding="utf-8"))
     fest = json.load(open(os.path.join(ROOT, "show/festivals.json"), encoding="utf-8")).get("festivals", [])

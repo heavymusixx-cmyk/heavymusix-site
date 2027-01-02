@@ -1,6 +1,21 @@
 [
  {
   "date": "2027-01-02",
+  "changed": [
+   "Comment alerts task: YouTube and Threads comments no longer go to Heavy; only the ones truly his",
+   "Daily growth task: a new free place, a studied player and a story swap are now finish checks, with the health check run at the end",
+   "Jinjer at Welcome to Rockville: May 5 to May 6 (festival's own site: May 6-9, day not announced)",
+   "Hellfest West (Pomona) no longer counted as Hellfest France",
+   "Health check notes songs that are on the radio twice",
+   "tour_check.py opens with the own-site orders for the band-bios task",
+   "Lyrics verdicts copied to second uploads of two Unburier songs already checked"
+  ],
+  "why": "Heavy, Jan 2, 2027: 'Make sure the site processes bots all functions run flawlessly'. All GitHub robots passed their last run; these were the gaps between what two scheduled tasks were told and today's rules, plus what the health check flagged.",
+  "touches": "Two scheduled task prompts, show data, health check. Turned down: deleting the double songs without asking (songs on the radio are Heavy's).",
+  "undo": "git revert this commit; the old task prompts are in the task history"
+ },
+ {
+  "date": "2027-01-02",
   "by": "Claude, live chat with Heavy",
   "changed": [
    "59 missing tour dates added: Psycroptic 23, Meshuggah 15, Ingested 9, Fear Factory 7, F.K.U. 2, Primal Fear 2, Imperium 2 (Imperium went live a little earlier).",

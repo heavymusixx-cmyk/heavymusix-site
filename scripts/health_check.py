@@ -677,6 +677,22 @@ try:
 except Exception as e:
     problems.append(f"The show source check could not run ({e}).")
 
+# 9e0. The same song twice on the radio (Jan 2, 2027: 12 songs had two uploads on the playlist, so they played twice as often).
+# Only exact same band + same title; live versions keep their own title. Removing a song is Heavy's call, so this is a note.
+try:
+    _cat = json.load(open("show/catalog.json", encoding="utf-8"))
+    _cat = _cat if isinstance(_cat, list) else _cat.get("songs", [])
+    _seen, _twice = set(), []
+    for _s in _cat:
+        _k = (_s.get("b"), str(_s.get("t", "")).strip().lower())
+        if _k in _seen:
+            _twice.append(f"{_s.get('n')} - {_s.get('t')}")
+        _seen.add(_k)
+    if _twice:
+        notes.append(f"{len(_twice)} song(s) are on the radio twice (two uploads of the same song; Heavy decides): " + "; ".join(_twice[:15]))
+except Exception as e:
+    problems.append(f"The double song check could not run ({e}).")
+
 # 9e1c. Festival days on band pages (facts auditor, Dec 28, 2026): After The Burial's page named a single day at six
 # 2027 festivals (e.g. Rockville May 7) that no festival had announced. A band's festival date must fall inside the
 # festival's dates, and a day other than the first needs a "src" naming that day; otherwise use the start date and
@@ -696,7 +712,7 @@ try:
             if _d < _today:
                 continue
             for _f in _fests:
-                if _f.get("name") and _f["name"] in _ven and _f.get("start") and _f.get("end") and _d[:4] == _f["start"][:4]:
+                if _f.get("name") and _f["name"] in _ven and re.search(_f.get("match") or re.escape(_f["name"]), _ven, re.I) and _f.get("start") and _f.get("end") and _d[:4] == _f["start"][:4]:
                     if not (_f["start"] <= _d <= _f["end"]):
                         _out.append(f"{_k} {_d} {_f['name']} ({_f['start']}..{_f['end']})")
                     elif _d != _f["start"] and not _t.get("src"):
