@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Own tour pages (Heavy, Jan 2, 2027: "That should always be the source first ... people depend on it", then "Fix dude").
+
+Opens every band's OWN site in a real browser, because most tour lists are loaded by a widget a plain page reader can't
+see, and compares the shows there with our band page. It never changes a band page itself: it writes show/own_tours.json,
+and the band-bios task (or a live session) adds what is missing, by the "source comes first" rule in CLAUDE.md.
+
+For each band: {"url", "checked", "got": "dates" | "none" | "unreadable" | "robots no", "shows": [{"d", "city", "venue", "text"}],
+"missing": dates they list and we don't, "extra": dates we list inside their range and they don't (never removed by this alone)}.
+
+It reads a site's robots.txt first and leaves the site alone when that says no. Each site: at most 3 pages a day, no sign-in,
+no forms. Run: python3 scripts/own_tours.py [band keys...]   (GitHub: .github/workflows/own-tours.yml, daily)
+"""
+import asyncio, datetime, json, os, re, sys, urllib.parse, urllib.request, urllib.robotparser
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "show/own_tours.json")
+TODAY = datetime.date.today()
+AGENT = "HeavyMusixBot"
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 "
+      f"{AGENT}/1.0 (+https://heavymusix.com)")
+SOCIAL = ("bandcamp.", "facebook.", "instagram.", "linktr.", "//x.com", "twitter.")
+MON = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+MON.update({"mai": 5, "okt": 10, "dez": 12, "ene": 1, "abr": 4, "ago": 8, "dic": 12, "mär": 3})
+M = r"(?P<m>Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|Mai|Okt|Dez|Ene|Abr|Ago|Dic|Mär)[a-zé]*\.?"
+PATS = [re.compile(r"\b(?P<y>20\d\d)[-./](?P<n>\d\d)[-./](?P<d>\d\d)\b"),
+        re.compile(r"\b" + M + r"\s*(?P<d>\d{1,2})(?:st|nd|rd|th)?\b(?:\s*[-–]\s*\d{1,2})?(?:[,\s]+(?P<y>20\d\d))?", re.I),
+        re.compile(r"\b(?P<d>\d{1,2})(?:st|nd|rd|th|\.)?(?:\s*[-–]\s*\d{1,2})?\s*" + M + r"(?:[,\s]+(?P<y>20\d\d))?", re.I),
+        re.compile(r"\b(?P<d>\d\d)\.(?P<n>\d\d)\.(?P<y>20\d\d)\b")]
+TOUR = re.compile(r"\b(tour|tours|shows?|live|dates|gigs?|concerts?|konzerte|termine|fechas|events?)\b", re.I)
+
+# Reads the known tour widgets (Bandsintown, Seated, Songkick), then schema.org events, then the page's own text.
+JS = r"""() => {
+  const T = e => e ? e.innerText.replace(/\s+/g, ' ').trim() : '', out = [];
+  document.querySelectorAll('.bit-event').forEach(e => out.push({date: T(e.querySelector('.bit-date, .bit-event-date')) ||
+    (T(e.querySelector('.bit-topDate')) + ' ' + T(e.querySelector('.bit-bottomDate'))), city: T(e.querySelector('.bit-location')),
+    venue: T(e.querySelector('.bit-venue')), text: T(e)}));
+  document.querySelectorAll('.seated-event-row').forEach(e => out.push({date: T(e.querySelector('.seated-event-date-cell')),
+    city: T(e.querySelector('.seated-event-venue-location')), venue: T(e.querySelector('.seated-event-venue-name')), text: T(e)}));
+  const ld = [];
+  document.querySelectorAll('script[type="application/ld+json"]').forEach(s => { try {
+    const w = o => { if (Array.isArray(o)) o.forEach(w); else if (o && typeof o == 'object') {
+      if (/Event|Festival/.test(String(o['@type'])) && o.startDate) { const l = Array.isArray(o.location) ? o.location[0] : (o.location || {}), a = l.address || {};
+        ld.push({date: String(o.startDate).slice(0, 10), city: typeof a == 'string' ? a : [a.addressLocality, a.addressRegion, a.addressCountry && (a.addressCountry.name || a.addressCountry)].filter(Boolean).join(', '),
+                 venue: l.name || '', text: o.name || ''}); }
+      Object.values(o).forEach(w); } }; w(JSON.parse(s.textContent)); } catch (e) {} });
+  return {widget: out, ld, text: document.body ? document.body.innerText.slice(0, 60000) : '',
+          links: [...document.querySelectorAll('a[href]')].map(a => [a.href, (a.innerText || a.getAttribute('aria-label') || '').trim()]).slice(0, 400)};
+}"""
+
+
+def day(s, near=None):
+    """The first date in s. With no year written: the next time that day comes round."""
+    for p in PATS:
+        m = p.search(s or "")
+        if not m:
+            continue
+        g = m.groupdict()
+        try:
+            mo = int(g["n"]) if g.get("n") else MON[g["m"].lower()[:3]]
+            if g.get("y"):
+                return datetime.date(int(g["y"]), mo, int(g["d"])), True
+            d = datetime.date(TODAY.year, mo, int(g["d"]))
+            if d < TODAY - datetime.timedelta(days=45):
+                d = d.replace(year=d.year + 1)
+            return d, False
+        except (ValueError, KeyError):
+            continue
+    return None, False
+
+
+def from_text(text):
+    """Lines that carry a date, with the lines around them, when the page has no known widget."""
+    lines = [re.sub(r"\s+", " ", x).strip() for x in text.split("\n")]
+    lines = [x for x in lines if x]
+    out = []
+    for i, x in enumerate(lines):
+        two = x if day(x)[0] else (x + " " + lines[i + 1] if len(x) <= 9 and i + 1 < len(lines) else "")   # "JAN" / "20"
+        d, y = day(two)
+        if d and len(x) < 160:
+            out.append({"d": d, "year": y, "city": "", "venue": "", "text": " | ".join(lines[i:i + 5])[:220]})
+    return out
+
+
+def robots(url, cache={}):
+    host = "/".join(url.split("/")[:3])
+    if host not in cache:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            txt = urllib.request.urlopen(urllib.request.Request(host + "/robots.txt", headers={"User-Agent": UA}), timeout=15).read().decode("utf-8", "replace")
+            rp.parse(txt.splitlines())
+        except urllib.error.HTTPError as e:
+            rp.parse([] if 400 <= e.code < 500 and e.code not in (401, 403, 429) else ["User-agent: *", "Disallow: /"])
+        except Exception:
+            rp.parse(["User-agent: *", "Disallow: /"])   # can't read the rules: leave the site alone
+        cache[host] = rp
+    return cache[host].can_fetch(AGENT, url)
+
+
+async def read(ctx, key, band):
+    start = (band.get("tour_own") or {}).get("url") or band["official"]
+    todo, seen, shows, err, blocked = [start], [], [], "", 0
+    if start.rstrip("/") != band["official"].rstrip("/"):
+        todo.append(band["official"])
+    base = urllib.parse.urlparse(band["official"]).netloc.replace("www.", "")
+    while todo and len(seen) < 3 and not shows:
+        u = todo.pop(0)
+        if u.split("#")[0].rstrip("/") in [s.split("#")[0].rstrip("/") for s in seen]:
+            continue
+        if not await asyncio.to_thread(robots, u):
+            blocked += 1
+            continue
+        seen.append(u)
+        pg = await ctx.new_page()
+        try:
+            r = await pg.goto(u, wait_until="domcontentloaded", timeout=45000)
+            if r and r.status >= 400:
+                err = f"HTTP {r.status}"
+                continue
+            for _ in range(4):
+                await pg.mouse.wheel(0, 2500)
+                await pg.wait_for_timeout(1700)
+            for name in ("Accept all", "Accept", "Alle akzeptieren"):   # a cookie box often holds the widget back
+                b = pg.get_by_role("button", name=name, exact=True)
+                if await b.count():
+                    await b.first.click(timeout=3000)
+                    await pg.wait_for_timeout(3500)
+                    break
+            more = pg.locator(".bit-play-my-city-button ~ .bit-show-more, .bit-show-more-button, text=/^(show all( tour)? dates|show more dates|view all dates|load more)$/i")
+            if await more.count():
+                try:
+                    await more.first.click(timeout=3000)
+                    await pg.wait_for_timeout(3000)
+                except Exception:
+                    pass
+            found, texts, links = [], [], []
+            for f in pg.frames:
+                try:
+                    x = await f.evaluate(JS)
+                except Exception:
+                    continue
+                found += x["widget"] or x["ld"]
+                own = f == pg.main_frame or re.search(r"bandsintown|seated|songkick|tour|event", f.url, re.I)
+                if own:
+                    texts.append(x["text"])
+                if f == pg.main_frame:
+                    links = x["links"]
+            for e in found:
+                d, y = day(e["date"])
+                if d:
+                    shows.append({"d": d, "year": y, "city": e["city"][:80], "venue": e["venue"][:100], "text": e["text"][:220]})
+            if not shows and TOUR.search(u + " " + " ".join(texts)[:60000]):
+                shows = [s for s in from_text("\n".join(texts)) if s["d"] >= TODAY]
+                if len(shows) < 2 and not re.search(r"/(tour|shows?|live|dates|gigs|concerts?|events?)", u, re.I):
+                    shows = []   # one stray date on a home page is usually news, not a tour list
+            for h, t in links:
+                if base in urllib.parse.urlparse(h).netloc and (TOUR.search(t[:30]) or re.search(r"/(tour|tours|shows?|live|dates|gigs|concerts?|tour-dates|events)/?$", h, re.I)) \
+                        and not re.search(r"merch|product|collection|video|album|news|archive|past", h, re.I):
+                    todo.insert(0, h) if h not in todo else None
+        except Exception as e:
+            err = str(e).split("\n")[0][:120]
+        finally:
+            await pg.close()
+    uniq = {}
+    for s in sorted(shows, key=lambda s: s["d"]):
+        if s["d"] >= TODAY:
+            uniq.setdefault((s["d"], s["city"] or s["text"][:40]), s)
+    rows = [{"d": s["d"].isoformat(), "city": s["city"], "venue": s["venue"], "text": s["text"], **({} if s["year"] else {"no_year": True})} for s in uniq.values()]
+    got = "dates" if rows else "robots no" if blocked and not seen else "unreadable"
+    ours = {t["d"] for t in band.get("tour") or [] if t["d"] >= TODAY.isoformat()}
+    theirs = {r["d"] for r in rows}
+    res = {"url": seen[-1] if seen else start, "checked": TODAY.isoformat(), "got": got, "shows": rows,
+           "missing": sorted(theirs - ours), "extra": sorted(d for d in ours - theirs if theirs and min(theirs) <= d <= max(theirs))}
+    if err and not rows:
+        res["error"] = err
+    return key, res
+
+
+async def main():
+    from playwright.async_api import async_playwright
+    bands = json.load(open(os.path.join(ROOT, "show/bands.json"), encoding="utf-8"))
+    keys = sys.argv[1:] or [k for k, b in bands.items() if b.get("official_ok") and os.path.exists(os.path.join(ROOT, "bands", k + ".html"))
+                            and not any(s in b["official"] for s in SOCIAL)]
+    try:
+        old = json.load(open(OUT, encoding="utf-8"))["bands"]
+    except (FileNotFoundError, ValueError, KeyError):
+        old = {}
+    sem = asyncio.Semaphore(6)
+    async with async_playwright() as p:
+        br = await p.chromium.launch()
+        ctx = await br.new_context(user_agent=UA, locale="en-US", viewport={"width": 1280, "height": 900})
+
+        async def one(k):
+            async with sem:
+                try:
+                    return await asyncio.wait_for(read(ctx, k, bands[k]), 240)
+                except Exception as e:
+                    return k, {"url": bands[k]["official"], "checked": TODAY.isoformat(), "got": "unreadable", "shows": [], "missing": [], "extra": [], "error": str(e)[:120] or "too slow"}
+        res = dict(await asyncio.gather(*[one(k) for k in keys]))
+        await br.close()
+    for k, r in res.items():
+        if r["got"] == "unreadable" and (old.get(k) or {}).get("got") == "dates":
+            r["last_read"] = old[k].get("last_read") or old[k]["checked"]
+        old[k] = r
+    json.dump({"_about": "What each band's own site lists, read daily by scripts/own_tours.py. 'missing' = on their site, not on our page.",
+               "updated": TODAY.isoformat(), "bands": dict(sorted(old.items()))}, open(OUT, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    from collections import Counter
+    print("Own tour pages:", dict(Counter(r["got"] for r in res.values())))
+    for k, r in res.items():
+        print(f"{k}: {r['got']}, {len(r['shows'])} shows, missing {len(r['missing'])}, extra {len(r['extra'])} {r.get('error', '')} {r['url']}")
+
+
+if __name__ == "__main__":
+    asyncio.run(main())

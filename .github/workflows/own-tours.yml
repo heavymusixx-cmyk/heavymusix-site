@@ -1,0 +1,43 @@
+name: Band own tour pages
+
+# Reads every band's own tour page in a real browser and compares it with ours (Heavy, Jan 2, 2027: "That should always
+# be the source first ... people depend on it"). Writes show/own_tours.json only. Read only on the bands' sites.
+on:
+  workflow_dispatch:
+    inputs:
+      bands:
+        description: "Only these band keys (space-separated; empty = all)"
+        default: ""
+  schedule:
+    - cron: "23 17 * * *"   # 10:23 AM Arizona, before the band-bios runs (1:43 PM and 7:43 PM)
+
+permissions:
+  contents: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+      - name: Read the bands' own tour pages
+        env:
+          BANDS: ${{ inputs.bands }}
+        run: python scripts/own_tours.py $BANDS
+      - name: Save
+        run: |
+          git config user.name "HeavyMusix Bot"
+          git config user.email "heavymusixx@gmail.com"
+          cp show/own_tours.json /tmp/o.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/o.json show/own_tours.json && git add show/own_tours.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Band own tour pages $(date -u +%F)" && git push -q origin HEAD:main && exit 0
+            sleep $((i * 4))
+          done; exit 1
