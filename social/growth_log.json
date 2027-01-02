@@ -1,6 +1,17 @@
 [
  {
   "date": "2027-01-01",
+  "who": "social manager",
+  "change": "Jan 2 morning Entheos post: the video said '15 shows this January' but the band page lists 16 January dates (each with the Metal Injection announcement plus Live Nation), so it now says 16; dropped the extra 'Hear them on HeavyMusix Radio' line so the post has one play line (social/queue.json). No other levers pulled today: three tests are already running (Metal truth label and end card to Jan 13, best story at 5:41 PM from Jan 4, Heavy's voice Short Jan 5), and a fourth change now would muddy which one worked.",
+  "reason": "We say only what's true; one clear ask per post.",
+  "numbers": "YouTube story Shorts last 3 days: Megadeth 1,107, Iron Maiden 1,032, Blue Medusa 1,007, Anthrax 936, Kreator 755 views. Instagram best: Megadeth 121 (Collab). 21 YouTube subscribers (+11 in 7 days), 10 real Instagram followers, 1 email fan, 0 radio listeners Dec 31.",
+  "next": "Jan 2: read Necrophagist (94 after ~4 h) and Judas Priest (101 after ~2 h) Shorts at 24 h against the 750-1,100 band; Cannibal Corpse (Jan 5), Anthrax (Jan 8) and At the Gates (Jan 12) still have no confirmed Instagram handle, so those posts go without a Collab invite unless the follow-list task confirms them.",
+  "check_on": "2027-01-02",
+  "verdict": "keep (fact fix)",
+  "undo": "git revert this commit"
+ },
+ {
+  "date": "2027-01-01",
   "who": "live session with Heavy",
   "change": "Real-voice test: Heavy's own voice leads a story Short for the first time (Jinjer, Tue Jan 5 evening, 49 s, scripts/make_voice.py). First of five.",
   "reason": "Shorts get about 800 views each but under 1 new subscriber per 1,000 views: people like the stories, but there is no person to follow.",
