@@ -422,7 +422,7 @@
   ],
   "country_checked": "2026-12-01",
   "tour": [],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official": "https://www.facebook.com/jobforacowboy",
   "official_ok": true,
   "lineups_checked": "2026-12-05",
@@ -4109,8 +4109,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-23",
-  "country_checked": "2026-12-01",
+  "tour_checked": "2027-01-01",
+  "country_checked": "2027-01-01",
   "official": "https://www.facebook.com/DiamondHeadOfficial",
   "official_ok": true
  },
@@ -9716,8 +9716,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-23",
-  "country_checked": "2026-12-01",
+  "tour_checked": "2027-01-01",
+  "country_checked": "2027-01-01",
   "official_tried": "2026-12-08",
   "audited": "2027-01-01"
  },
@@ -10950,9 +10950,28 @@
     ]
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-21",
-  "country_checked": "2026-12-31",
+  "tour": [
+   {
+    "d": "2027-07-07",
+    "city": "Ballenstedt, Germany",
+    "venue": "Rockharz, festival July 7-10, 2027, day not announced",
+    "src": [
+     "https://www.festivalhopper.de/news/2026/11/12/rockharz-2027-dropkick-murphys-eluveitie/",
+     "https://www.metal1.info/metal-news/rockharz-komplettiert-line-up-fuer-2027-mit-zwoelf-acts/"
+    ]
+   },
+   {
+    "d": "2027-08-18",
+    "city": "Dinkelsbühl, Germany",
+    "venue": "Summer Breeze, festival August 18-21, 2027, day not announced",
+    "src": [
+     "https://www.summer-breeze.de/en/?p=216699",
+     "https://www.festivalhopper.de/bands/karten/angelus-apatrida.php"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-01",
+  "country_checked": "2027-01-01",
   "official": "https://www.angelusapatrida.com/",
   "official_ok": true,
   "audited": "2026-12-30",
@@ -13442,12 +13461,12 @@
     "city": "Clisson, France",
     "venue": "Hellfest (Altar stage)",
     "src": [
-     "https://karlobag.eu/en/music/hellfest-2027-adds-27-acts-including-insomnium-cryptopsy-and-nekrogoblikon-acros-3r5hn/",
+     "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/93202-hellfest-2027-308-bands-for-the-20th-edition-full-lineup-by-day-and-stage",
      "https://www.themetalverse.net/hellfest-2027-lineup/"
     ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://cryptopsy.ca",
   "official_ok": true,
@@ -13600,7 +13619,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://www.facebook.com/thefaceless",
   "official_ok": true,
@@ -17499,7 +17518,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-23",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://havokband.com",
   "official_ok": true,
@@ -18763,9 +18782,18 @@
      "https://blabbermouth.net/news/dying-fetus-announces-winter-2027-north-american-tour-with-cryptopsy-and-gorgasm",
      "https://metalinjection.net/tour-dates/dying-fetus-cryptopsy-gorgasm-tour-2027"
     ]
+   },
+   {
+    "d": "2027-05-15",
+    "city": "Milwaukee, WI",
+    "venue": "Milwaukee Metal Fest, The Rave/Eagles Club",
+    "src": [
+     "https://metalinjection.net/tour-dates/festivals/milwaukee-metal-fest-2027-lineup-announcement",
+     "https://www.themetalverse.net/milwaukee-metal-fest-2027-lineup/"
+    ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://dyingfetusband.com",
   "official_ok": true,
@@ -27832,84 +27860,177 @@
   ],
   "tour": [
    {
-    "d": "2027-03-18",
-    "city": "Houston, TX",
-    "venue": "Hell's Heroes"
-   },
-   {
     "d": "2027-03-19",
     "city": "Austin, TX",
-    "venue": "Come and Take It Live"
+    "venue": "Come and Take It Live",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
+   },
+   {
+    "d": "2027-03-20",
+    "city": "Houston, TX",
+    "venue": "Hell's Heroes (White Oak Music Hall)",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/",
+     "https://metalinjection.net/tour-dates/festivals/overkill-beherit-armored-saint-exhumer-more-announced-for-hells-heroes-2027"
+    ]
    },
    {
     "d": "2027-03-21",
     "city": "Dallas, TX",
-    "venue": "Granada Theater"
+    "venue": "Granada Theater",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-23",
     "city": "Greenville, SC",
-    "venue": "The Radio Room"
+    "venue": "The Radio Room",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
+   },
+   {
+    "d": "2027-03-24",
+    "city": "Raleigh, NC",
+    "venue": "Chapel of Bones",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-25",
     "city": "Leesburg, VA",
-    "venue": "Tally Ho Theater"
+    "venue": "Tally Ho Theater",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-26",
     "city": "Ridgefield, CT",
-    "venue": "The Ridgefield Playhouse"
+    "venue": "The Ridgefield Playhouse",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-27",
     "city": "Brooklyn, NY",
-    "venue": "Saint Vitus"
+    "venue": "Saint Vitus",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-29",
     "city": "Stroudsburg, PA",
-    "venue": "Sherman Theater"
+    "venue": "Sherman Theater",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-03-30",
     "city": "Lakewood, OH",
-    "venue": "Mercury Music Lounge"
+    "venue": "Mercury Music Lounge",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-04-01",
     "city": "Columbus, OH",
-    "venue": "The King of Clubs"
+    "venue": "The King of Clubs",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-04-02",
     "city": "Flint, MI",
-    "venue": "The Machine Shop"
+    "venue": "The Machine Shop",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-04-03",
     "city": "St. Charles, IL",
-    "venue": "Arcada Theatre"
+    "venue": "Arcada Theatre",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/",
+     "https://do312.com/events/2027/4/3/the-metal-saint-2027-tour-with-metal-church-armored-saint-and-one-machine-tickets"
+    ]
    },
    {
     "d": "2027-04-04",
     "city": "Green Bay, WI",
-    "venue": "EPIC Event Center"
+    "venue": "EPIC Event Center",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-04-06",
     "city": "Des Moines, IA",
-    "venue": "Wooly's"
+    "venue": "Wooly's",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
+   },
+   {
+    "d": "2027-04-07",
+    "city": "Omaha, NE",
+    "venue": "The Matchbox",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
+   },
+   {
+    "d": "2027-04-09",
+    "city": "Salt Lake City, UT",
+    "venue": "Liquid Joe's",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
     "d": "2027-04-10",
     "city": "Las Vegas, NV",
-    "venue": "House of Blues"
+    "venue": "House of Blues",
+    "src": [
+     "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+     "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+    ]
    },
    {
-    "d": "2027-05-07",
+    "d": "2027-05-06",
     "city": "Daytona Beach, FL",
-    "venue": "Welcome to Rockville"
+    "venue": "Welcome to Rockville, festival May 6-9, day not announced",
+    "src": [
+     "https://www.loudersound.com/news/blink-182-korn-alice-in-chains-judas-priest-more-confirmed-welcome-to-rockville-2027",
+     "https://www.clickorlando.com/news/local/2026/10/29/welcome-to-rockville-2027-announces-full-lineup-major-festival-upgrades/"
+    ]
    },
    {
     "d": "2027-05-15",
@@ -27948,7 +28069,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-30",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-31",
   "official": "https://www.metalchurchofficial.com/",
   "official_ok": true,
@@ -28761,8 +28882,18 @@
     "m_tried": "2026-12-06"
    }
   ],
-  "tour": [],
-  "tour_checked": "2026-12-22",
+  "tour": [
+   {
+    "d": "2027-08-05",
+    "city": "Schlotheim, Germany",
+    "venue": "Party.San Metal Open Air, festival Aug 5-7, day not announced",
+    "src": [
+     "https://www.party-san.de/en/banddetail/2027-vader",
+     "https://www.festivalhopper.de/news/2026/08/10/partysan-metal-festival-2027-erste-bands/"
+    ]
+   }
+  ],
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://www.vader.pl/",
   "official_ok": true,
@@ -29727,8 +29858,8 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-21",
-  "country_checked": "2026-12-08",
+  "tour_checked": "2027-01-01",
+  "country_checked": "2027-01-01",
   "official_tried": "2026-12-08",
   "audited": "2026-12-30"
  },
@@ -29945,9 +30076,18 @@
      "https://www.ebilet.pl/muzyka/hard-heavy/decapitated?partner=antyradio",
      "https://concerts.hypebot.com/artist/d/12449-decapitated"
     ]
+   },
+   {
+    "d": "2027-08-05",
+    "city": "Walton-on-Trent, UK",
+    "venue": "Bloodstock Open Air (Catton Park), festival Aug 5-8, day not announced",
+    "src": [
+     "https://distortedsoundmag.com/bloodstock-festival-announce-27-bands-for-2027/",
+     "https://metalinjection.net/tour-dates/bloodstock-2027-mercyful-fate-electric-callboy-motionless-in-white"
+    ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official": "https://www.decapitatedband.net",
   "official_ok": true,
@@ -36082,7 +36222,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official_tried": "2026-12-22"
  },
  "to-the-grave": {
@@ -37056,7 +37196,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-29",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-03",
   "official": "https://iceninekills.com/",
   "official_ok": true
@@ -40514,7 +40654,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-23",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-01",
   "official_tried": "2026-12-09"
  },
@@ -44523,41 +44663,6 @@
   "official_ok": true,
   "tour": [
    {
-    "d": "2026-12-09",
-    "city": "Seattle, WA",
-    "venue": "Paramount Theatre"
-   },
-   {
-    "d": "2026-12-11",
-    "city": "Reno, NV",
-    "venue": "Grand Sierra Resort (Grand Theatre)"
-   },
-   {
-    "d": "2026-12-13",
-    "city": "Denver, CO",
-    "venue": "Mission Ballroom"
-   },
-   {
-    "d": "2026-12-15",
-    "city": "Tulsa, OK",
-    "venue": "Tulsa Theater"
-   },
-   {
-    "d": "2026-12-16",
-    "city": "Omaha, NE",
-    "venue": "Steelhouse Omaha"
-   },
-   {
-    "d": "2026-12-18",
-    "city": "Pittsburgh, PA",
-    "venue": "Citizens Live at The Wylie"
-   },
-   {
-    "d": "2026-12-19",
-    "city": "Charlotte, NC",
-    "venue": "The Fillmore"
-   },
-   {
     "d": "2027-02-04",
     "city": "Manchester, UK",
     "venue": "Manchester Academy"
@@ -44565,10 +44670,14 @@
    {
     "d": "2027-02-24",
     "city": "Oslo, Norway",
-    "venue": "John Dee"
+    "venue": "John Dee",
+    "src": [
+     "https://www.livenation.no/en/event/frozen-soul-no-place-of-warmth-eu-uk-2027-oslo-tickets-edp1697748"
+    ],
+    "age": "18+"
    }
   ],
-  "tour_checked": "2026-12-08",
+  "tour_checked": "2027-01-01",
   "ig": "frozensoultx",
   "ig_ok": true,
   "ig_src": [
@@ -45871,7 +45980,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-13",
+  "tour_checked": "2027-01-01",
   "official": "https://www.facebook.com/Unfathomable.Ruination.Official",
   "official_ok": true
  },
@@ -47214,7 +47323,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-19",
+  "tour_checked": "2027-01-01",
   "country_checked": "2026-12-31",
   "official": "https://www.instagram.com/nuclear_remains/",
   "official_ok": true,
@@ -48376,7 +48485,7 @@
    }
   ],
   "tour": [],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official": "https://www.primalfear.de/",
   "official_ok": true
  },
@@ -48938,8 +49047,27 @@
     "city": "Oberhausen, Germany",
     "venue": "Kulttempel",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://lambgoat.com/tours/de/oberhausen/"
+    ]
+   },
+   {
+    "d": "2027-01-21",
+    "city": "Hamburg, Germany",
+    "venue": "Logo",
+    "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/ingested-20th-anniversary-euuk-tour-2027/"
+    ]
+   },
+   {
+    "d": "2027-01-23",
+    "city": "Leipzig, Germany",
+    "venue": "Conne Island",
+    "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.regioactive.de/musical/ingested-psycroptic-netherwalker-tracheotomy-conne-island-leipzig-2027-01-23-GNDdQtMCwG"
     ]
    },
    {
@@ -48947,8 +49075,10 @@
     "city": "Prague, Czech Republic",
     "venue": "Futurum Music Bar",
     "src": [
-     "https://metalinjection.net/?p=689621",
-     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
+     "https://goout.net/en/ingested+psycroptic+netherwalker+tracheotomy/szlmtoy/",
+     "https://metalinjection.net/?p=689621"
     ]
    },
    {
@@ -48956,8 +49086,18 @@
     "city": "Munich, Germany",
     "venue": "Backstage",
     "src": [
-     "https://metalinjection.net/?p=689621",
-     "https://www.in-muenchen.de/events/ingested.html"
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.in-muenchen.de/events/ingested.html",
+     "https://metalinjection.net/?p=689621"
+    ]
+   },
+   {
+    "d": "2027-01-28",
+    "city": "Lucerne, Switzerland",
+    "venue": "Sedel (Emmenbrücke)",
+    "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.guidle.com/de/veranstaltungen/musik/emmenbruecke/ingested-psycroptic-netherwalker_ASVgUrb"
     ]
    },
    {
@@ -48965,6 +49105,7 @@
     "city": "Bristol, UK",
     "venue": "The Fleece",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/bristol-events/the-fleece/ingested/7554304"
     ]
@@ -48974,6 +49115,7 @@
     "city": "Manchester, UK",
     "venue": "Rebellion",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/manchester-events/rebellion/ingested/7554248"
     ]
@@ -48983,9 +49125,10 @@
     "city": "Glasgow, UK",
     "venue": "Slay",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
-     "https://www.ents24.com/glasgow-events/slay/ingested/7554492",
-     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+     "https://www.ents24.com/glasgow-events/slay/ingested/7554492"
     ]
    },
    {
@@ -48993,6 +49136,7 @@
     "city": "Newcastle, UK",
     "venue": "Anarchy Brew Co",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/newcastle-upon-tyne-events/anarchy-brewery/ingested/7554253"
     ]
@@ -49002,6 +49146,7 @@
     "city": "Nottingham, UK",
     "venue": "Rescue Rooms",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/nottingham-events/the-rescue-rooms/ingested/7554256"
     ]
@@ -49011,6 +49156,8 @@
     "city": "Norwich, UK",
     "venue": "The Waterfront",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
      "https://www.bandsintown.com/e/1040789490-ingested-at-the-waterfront"
     ]
@@ -49020,6 +49167,7 @@
     "city": "Cambridge, UK",
     "venue": "Mash",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
      "https://metalinjection.net/?p=689621",
      "https://www.ents24.com/cambridge-events/mash/ingested/7554305"
     ]
@@ -49029,9 +49177,10 @@
     "city": "London, UK",
     "venue": "The Underworld",
     "src": [
+     "https://lambgoat.com/news/55569/ingested-announce-20th-anniversary-tour-of-europe-uk-with-psycroptic-netherwalker-tracheotomy/",
+     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533",
      "https://metalinjection.net/?p=689621",
-     "https://www.ents24.com/london-events/the-underworld/ingested/7554255",
-     "https://www.ticketmaster.co.uk/ingested-tickets/artist/5234533"
+     "https://www.ents24.com/london-events/the-underworld/ingested/7554255"
     ]
    },
    {
@@ -49044,7 +49193,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official_tried": "2026-12-22"
  },
  "benighted": {
@@ -49305,7 +49454,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official_tried": "2026-12-22"
  },
  "napalm-death": {
@@ -49851,6 +50000,15 @@
     ]
    },
    {
+    "d": "2027-02-10",
+    "city": "Stuttgart, Germany",
+    "venue": "Im Wizemann",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
+    ]
+   },
+   {
     "d": "2027-02-11",
     "city": "Magdeburg, Germany",
     "venue": "Factory",
@@ -49896,6 +50054,15 @@
      "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
      "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/",
      "https://www.ents24.com/falmouth-events/princess-pavilion-and-gyllyngdune-gardens/napalm-death/7551218"
+    ]
+   },
+   {
+    "d": "2027-02-17",
+    "city": "Glasgow, UK",
+    "venue": "Clydesdale Room",
+    "src": [
+     "https://lambgoat.com/news/55444/napalm-death-announce-2027-europeanuk-tour-with-misery-index-author-punisher-and-more/",
+     "https://chaoszine.net/napalm-death-2027-european-uk-tour-misery-index-author-punisher/"
     ]
    },
    {
@@ -49957,7 +50124,7 @@
     ]
    }
   ],
-  "tour_checked": "2026-12-22",
+  "tour_checked": "2027-01-01",
   "official": "https://napalmdeath.org/",
   "official_ok": true,
   "ig": "theofficialnapalmdeath",
@@ -59827,7 +59994,9 @@
     "m_tried": "2027-01-01"
    }
   ],
-  "official_tried": "2027-01-01"
+  "official_tried": "2027-01-01",
+  "tour": [],
+  "tour_checked": "2027-01-01"
  },
  "enthronement": {
   "name": "Enthronement",

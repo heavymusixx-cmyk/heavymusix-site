@@ -2,6 +2,25 @@
  "_about": "Why a show date came off our lists (Heavy, Dec 29, 2026, for the quarterly trends report). Newest first: d, band, city, why (cancelled | moved to <date> | wrong | could not confirm | removed by us), src.",
  "removed": [
   {
+   "d": "2027-05-07",
+   "band": "metal-church",
+   "city": "Daytona Beach, FL",
+   "why": "wrong",
+   "src": [
+    "https://www.loudersound.com/news/blink-182-korn-alice-in-chains-judas-priest-more-confirmed-welcome-to-rockville-2027"
+   ]
+  },
+  {
+   "d": "2027-03-18",
+   "band": "metal-church",
+   "city": "Houston, TX",
+   "why": "moved to 2027-03-20",
+   "src": [
+    "https://live-metal.com/2026/09/30/armored-saint-shares-not-on-your-life-visualizer-sets-spring-2027-leg-of-tour-with-metal-church/",
+    "https://themetallist.com/en/news/2026/09/armored-saint-metal-church-spring-2027-not-on-your-life/"
+   ]
+  },
+  {
    "d": "2027-03-15",
    "band": "soil",
    "city": "Mesa, AZ",
