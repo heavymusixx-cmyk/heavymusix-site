@@ -1160,6 +1160,30 @@
    "slug": "amon-amarth",
    "checked": "2027-01-01",
    "why": "management 5B (5bam.com got Slaughter To Prevail Dec 30); address hidden behind email protection"
+  },
+  {
+   "band": "Mosara",
+   "slug": "mosara",
+   "checked": "2027-01-01",
+   "why": "weekend kit: Phoenix doom, no email on its Bandcamp (mosaradoom.bandcamp.com); Instagram @mosaraband, Facebook only. No band page yet."
+  },
+  {
+   "band": "Thra",
+   "slug": "thra",
+   "checked": "2027-01-01",
+   "why": "weekend kit: Phoenix, no email on its band info page; Instagram @thra_phx, Facebook Thraphx; label Translation Loss. No band page yet."
+  },
+  {
+   "band": "Necrambulant",
+   "slug": "necrambulant",
+   "checked": "2027-01-01",
+   "why": "weekend kit: Phoenix, only the label publicist's address in its Gore House press release; Instagram @necrambulant. No band page yet."
+  },
+  {
+   "band": "Scattered Guts",
+   "slug": "scattered-guts",
+   "checked": "2027-01-01",
+   "why": "weekend kit: Tempe, Bandcamp contact form only; Facebook scatteredguts. No band page yet."
   }
  ],
  "tip": "Dec 22, 2026: bands with their OWN website (see 'official' in show/bands.json) and a /contact page work best; Bandcamp-only bands almost never publish an email. Try those first.",
