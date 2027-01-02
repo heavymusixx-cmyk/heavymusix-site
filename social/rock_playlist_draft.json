@@ -3261,8 +3261,9 @@
    "siriusxm_plays_week": 28,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Def Leppard",
@@ -3271,8 +3272,9 @@
    "siriusxm_plays_week": 28,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Sammy Hagar",
@@ -3281,8 +3283,9 @@
    "siriusxm_plays_week": 27,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Def Leppard",
@@ -3291,8 +3294,9 @@
    "siriusxm_plays_week": 27,
    "station": "ozzysboneyard",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Vixen",
@@ -3301,8 +3305,9 @@
    "siriusxm_plays_week": 45,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Steelheart",
@@ -3311,7 +3316,7 @@
    "siriusxm_plays_week": 41,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": true,
    "verdict": "ok",
    "tempo": "ballad",
@@ -3325,9 +3330,10 @@
    "siriusxm_plays_week": 39,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "FireHouse",
@@ -3336,8 +3342,9 @@
    "siriusxm_plays_week": 37,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Ugly Kid Joe",
@@ -3346,8 +3353,9 @@
    "siriusxm_plays_week": 37,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Dokken",
@@ -3356,9 +3364,10 @@
    "siriusxm_plays_week": 36,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Giant",
@@ -3367,9 +3376,10 @@
    "siriusxm_plays_week": 35,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Night Ranger",
@@ -3378,8 +3388,9 @@
    "siriusxm_plays_week": 34,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Night Ranger",
@@ -3388,9 +3399,10 @@
    "siriusxm_plays_week": 34,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Kix",
@@ -3399,9 +3411,10 @@
    "siriusxm_plays_week": 33,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Cinderella",
@@ -3410,8 +3423,9 @@
    "siriusxm_plays_week": 33,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Cinderella",
@@ -3420,8 +3434,9 @@
    "siriusxm_plays_week": 33,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Mr. Big",
@@ -3430,9 +3445,10 @@
    "siriusxm_plays_week": 33,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Bon Jovi",
@@ -3441,8 +3457,9 @@
    "siriusxm_plays_week": 32,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Cinderella",
@@ -3451,9 +3468,10 @@
    "siriusxm_plays_week": 32,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Winger",
@@ -3462,9 +3480,11 @@
    "siriusxm_plays_week": 32,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "off",
+   "why": "Sexual song aimed at a 17-year-old girl; not a fit anyway."
   },
   {
    "band": "Winger",
@@ -3473,8 +3493,9 @@
    "siriusxm_plays_week": 31,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Warrant",
@@ -3483,8 +3504,9 @@
    "siriusxm_plays_week": 31,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Cinderella",
@@ -3493,8 +3515,9 @@
    "siriusxm_plays_week": 31,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Tesla",
@@ -3503,8 +3526,9 @@
    "siriusxm_plays_week": 30,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Great White",
@@ -3513,8 +3537,9 @@
    "siriusxm_plays_week": 30,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Scorpions",
@@ -3523,8 +3548,9 @@
    "siriusxm_plays_week": 30,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Bon Jovi",
@@ -3533,8 +3559,9 @@
    "siriusxm_plays_week": 30,
    "station": "hairnation",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Soundgarden",
@@ -3543,8 +3570,9 @@
    "siriusxm_plays_week": 36,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Foo Fighters",
@@ -3553,8 +3581,9 @@
    "siriusxm_plays_week": 36,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Beastie Boys",
@@ -3563,9 +3592,10 @@
    "siriusxm_plays_week": 36,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Temple Of The Dog",
@@ -3574,8 +3604,9 @@
    "siriusxm_plays_week": 35,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Red Hot Chili Peppers",
@@ -3584,9 +3615,10 @@
    "siriusxm_plays_week": 32,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Nine Inch Nails",
@@ -3595,9 +3627,10 @@
    "siriusxm_plays_week": 32,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Foo Fighters",
@@ -3606,8 +3639,9 @@
    "siriusxm_plays_week": 32,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Soundgarden",
@@ -3616,8 +3650,9 @@
    "siriusxm_plays_week": 32,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Red Hot Chili Peppers",
@@ -3626,9 +3661,10 @@
    "siriusxm_plays_week": 32,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Nirvana",
@@ -3637,9 +3673,10 @@
    "siriusxm_plays_week": 31,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
+   "lyrics_checked": true,
    "fit": false,
-   "why_not": "soft, metal/metalcore, pop, or a double of a song already here"
+   "why_not": "soft, metal/metalcore, pop, or a double of a song already here",
+   "verdict": "ok"
   },
   {
    "band": "Soundgarden",
@@ -3648,8 +3685,9 @@
    "siriusxm_plays_week": 31,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Red Hot Chili Peppers",
@@ -3658,8 +3696,9 @@
    "siriusxm_plays_week": 31,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Rage Against The Machine",
@@ -3668,8 +3707,9 @@
    "siriusxm_plays_week": 31,
    "station": "lithium",
    "found": "2026-12-28",
-   "lyrics_checked": false,
-   "fit": true
+   "lyrics_checked": true,
+   "fit": true,
+   "verdict": "ok"
   },
   {
    "band": "Pearl Jam",
