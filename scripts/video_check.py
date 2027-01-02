@@ -3,7 +3,7 @@ Why: the Alice Cooper Reel ran edge to edge, so Instagram's name, buttons and ca
 Instagram, TikTok and YouTube cover the top, the bottom quarter and the lower right side, and tall phones trim the sides. Bright pixels
 (our words and logo) in those places = fail. Also fails on a wrong size, a missing sound track, or a blank picture.
 Usage: python3 scripts/video_check.py clip.mp4   (exit 1 = do not post)   or   video_check.problems(path) -> list of plain sentences."""
-import filecmp, glob, os, subprocess, sys
+import filecmp, glob, hashlib, json, os, subprocess, sys
 from PIL import Image
 
 W, H = 1080, 1920
@@ -49,6 +49,14 @@ def problems(path, timed=True):
     secs = float(next((l.split("=")[1] for l in info.splitlines() if l.startswith("duration=")), "0"))
     if timed:
         out += timing(path, secs)
+    # Heavy's own concert footage is bright everywhere, so the pixel look below can't tell lights from words. Its words were checked on
+    # plain black when it was made (scripts/make_live_voice.py); only that exact file, by fingerprint, skips it (Jan 2, 2027).
+    try:
+        live = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "social", "live_ok.json"), encoding="utf-8"))
+        if hashlib.sha256(open(path, "rb").read()).hexdigest() in live:
+            return out
+    except (OSError, ValueError):
+        pass
     # Look after each line has landed, never while it slides in (Jan 1, 2027: a good Def Leppard clip was refused mid-slide), and look
     # at every part: each fact and the last slide.
     starts = read_time.starts(_comment(path))
