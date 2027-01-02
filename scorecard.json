@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 18:41 Arizona",
+ "updated": "2027-01-01 18:43 Arizona",
  "summary": {
   "visitors_last_7_days": 212,
   "listening_hours_last_7_days": 1.0,
@@ -9,7 +9,7 @@
     "subscribers": 21,
     "subscribers_goal": 500,
     "subscribers_pct": 4.2,
-    "shorts_views_90d": 23227,
+    "shorts_views_90d": 23242,
     "shorts_views_goal": 3000000,
     "shorts_views_pct": 0.8,
     "uploads_90d": 30,
@@ -101,16 +101,16 @@
   "working_last_14_days": {
    "platform:youtube": {
     "posts": 30,
-    "views": 23227,
+    "views": 23242,
     "interactions": 385,
-    "views_per_post": 774.2,
+    "views_per_post": 774.7,
     "interactions_per_post": 12.83
    },
    "type:news": {
     "posts": 99,
-    "views": 25039,
+    "views": 25056,
     "interactions": 504,
-    "views_per_post": 252.9,
+    "views_per_post": 253.1,
     "interactions_per_post": 5.09
    },
    "type:history": {
@@ -122,7 +122,7 @@
    },
    "platform:instagram": {
     "posts": 27,
-    "views": 2510,
+    "views": 2512,
     "interactions": 115,
     "views_per_post": 93.0,
     "interactions_per_post": 4.26
