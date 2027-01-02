@@ -189,7 +189,12 @@
 "city": "Wilmington",
 "region": "Delaware",
 "country": "United States",
-"genre": "Blues rock"
+"genre": "Blues rock",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/George_Thorogood",
+"https://encyclopedia.com/education/news-wires-white-papers-and-books/thorogood-george"
+]
 },
 "Godsmack": {
 "city": "Lawrence",
@@ -452,7 +457,12 @@
 "city": "Toms River",
 "region": "New Jersey",
 "country": "United States",
-"genre": "Glam metal"
+"genre": "Glam metal",
+"ok": true,
+"src": [
+"https://en.wikipedia.org/wiki/Skid_Row_(American_band)",
+"https://www.patch.com/minnesota/roseville/skid-row-1986-1998-toms-river-nj"
+]
 },
 "Skillet": {
 "city": "Memphis",
@@ -690,6 +700,48 @@
 "city": "Solothurn",
 "region": "",
 "country": "Switzerland",
+"genre": "Hard rock"
+},
+"David Lee Roth": {
+"city": "",
+"region": "",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Faster Pussycat": {
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Glam metal"
+},
+"Five Finger Death Punch": {
+"city": "Las Vegas",
+"region": "Nevada",
+"country": "United States",
+"genre": "Hard rock"
+},
+"Judas Priest": {
+"city": "Birmingham",
+"region": "",
+"country": "United Kingdom",
+"genre": "Heavy metal"
+},
+"Motley Crue": {
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Glam metal"
+},
+"Sick Puppies": {
+"city": "Sydney",
+"region": "New South Wales",
+"country": "Australia",
+"genre": "Hard rock"
+},
+"Volbeat": {
+"city": "Copenhagen",
+"region": "",
+"country": "Denmark",
 "genre": "Hard rock"
 }
 }

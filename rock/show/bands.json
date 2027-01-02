@@ -136,9 +136,9 @@
 },
 "sick-puppies": {
 "name": "Sick Puppies",
-"city": "",
-"region": "",
-"country": "",
+"city": "Sydney",
+"region": "New South Wales",
+"country": "Australia",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -570,7 +570,7 @@
 "name": "David Lee Roth",
 "city": "",
 "region": "",
-"country": "",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
@@ -703,9 +703,9 @@
 },
 "five-finger-death-punch": {
 "name": "Five Finger Death Punch",
-"city": "",
-"region": "",
-"country": "",
+"city": "Las Vegas",
+"region": "Nevada",
+"country": "United States",
 "genre": "Hard rock",
 "songs": 2,
 "unsigned": false
@@ -793,10 +793,10 @@
 },
 "judas-priest": {
 "name": "Judas Priest",
-"city": "",
+"city": "Birmingham",
 "region": "",
-"country": "",
-"genre": "Hard rock",
+"country": "United Kingdom",
+"genre": "Heavy metal",
 "songs": 1,
 "unsigned": false
 },
@@ -982,9 +982,9 @@
 },
 "volbeat": {
 "name": "Volbeat",
-"city": "",
+"city": "Copenhagen",
 "region": "",
-"country": "",
+"country": "Denmark",
 "genre": "Hard rock",
 "songs": 1,
 "unsigned": false
@@ -1036,10 +1036,10 @@
 },
 "faster-pussycat": {
 "name": "Faster Pussycat",
-"city": "",
-"region": "",
-"country": "",
-"genre": "Hard rock",
+"city": "Los Angeles",
+"region": "California",
+"country": "United States",
+"genre": "Glam metal",
 "songs": 1,
 "unsigned": false
 },
